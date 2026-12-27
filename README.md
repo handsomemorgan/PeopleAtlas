@@ -2,6 +2,8 @@
 
 **[打开全球星图 → people.morganouyang.cn](https://people.morganouyang.cn/)**
 
+[下载离线星图](https://github.com/handsomemorgan/PeopleAtlas/releases/latest/download/PeopleAtlas-offline.zip) · [下载可编辑资料包](https://github.com/handsomemorgan/PeopleAtlas/releases/latest/download/PeopleAtlas-data.zip) · [历次发布](https://github.com/handsomemorgan/PeopleAtlas/releases)
+
 [探索硅谷](https://people.morganouyang.cn/#hub/valley) · [走进华尔街](https://people.morganouyang.cn/#hub/street) · [查看公司](https://people.morganouyang.cn/#orgs) · [搜索人物](https://people.morganouyang.cn/#people) · [回到 2008 年](https://people.morganouyang.cn/#era/2008)
 
 [![人物经纬的十一片星系。点击打开交互星图](docs/sky.jpg)](https://people.morganouyang.cn/)
@@ -27,7 +29,7 @@
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 11 | 356 | 905 | 3,067 | 397 | 22 |
 
-直接查看 [机构索引](docs/organizations.csv)、[人物索引](docs/people.csv)、[事件与出处](docs/events.csv)、[资料链接](docs/sources.csv) 和 [肖像署名](docs/portraits.csv)。完整编辑数据在 [data](data/) 目录，前端在 [src](src/)，星空绘制程序在 [art](art/)。
+可直接[取得五份 CSV 和完整 JSON](https://github.com/handsomemorgan/PeopleAtlas/releases/latest/download/PeopleAtlas-data.zip)，也可分表查看 [机构索引](docs/organizations.csv)、[人物索引](docs/people.csv)、[事件与出处](docs/events.csv)、[资料链接](docs/sources.csv) 和 [肖像署名](docs/portraits.csv)。完整编辑数据在 [data](data/) 目录，前端在 [src](src/)，星空绘制程序在 [art](art/)。
 
 星系按地域、行业或主题编排。恒星和行星表示人物在**这家机构**的角色，历史星区分离任和已故，伴星表示外部关联。灰暗的星系也可能代表并购或项目终止，具体状态以档案为准。案件中的检方指控、民事和解、认罪、判决、上诉和赦免按日期分别记录。共同出现在一页不表示同一法律责任。
 
