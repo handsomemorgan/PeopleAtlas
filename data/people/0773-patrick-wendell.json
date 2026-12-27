@@ -1,0 +1,120 @@
+{
+  "slug": "patrick-wendell",
+  "name": "Patrick Wendell",
+  "zh": "帕特里克·温德尔",
+  "role": "联合创始人、工程副总裁，负责扩大平台工程团队与交付能力。",
+  "org": "Databricks",
+  "orgZh": "Databricks 数据平台",
+  "field": "数据与人工智能",
+  "hub": "旧金山",
+  "summary": "帕特里克·温德尔在伯克利研究如何优化大规模分析任务，后来参与创办 Databricks。他既写面向开发者的 Spark 入门书，也领导工程团队建设企业人工智能产品，工作包括让业务人员直接用自然语言询问公司数据。",
+  "oids": [
+    282
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Patrick Wendell | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/patrick-wendell"
+    },
+    {
+      "title": "About the Authors - Learning Spark [Book]",
+      "url": "https://www.oreilly.com/library/view/learning-spark/9781449359034/colophon01.html"
+    },
+    {
+      "title": "Databricks: An entrepreneur’s journey from Princeton to founder | Princeton Alumni",
+      "url": "https://alumni.princeton.edu/events/databricks-entrepreneurs-journey-princeton-founder"
+    },
+    {
+      "title": "Databricks Founders - Company Overview | Databricks",
+      "url": "https://www.databricks.com/company/founders"
+    },
+    {
+      "title": "Who invented the lakehouse? | Databricks",
+      "url": "https://answers.databricks.com/who-invented-the-lakehouse"
+    },
+    {
+      "title": "Databricks Unveils Apache Spark-Based Cloud Platform; Announces Series B Funding | Databrick…",
+      "url": "https://www.databricks.com/blog/2014/06/30/databricks-unveils-spark-based-cloud-platform.html"
+    },
+    {
+      "title": "What open-source projects did Databricks create? (Spark, Delta Lake, MLflow, Unity Catalog O…",
+      "url": "https://answers.databricks.com/open-source-projects-databricks-create-spark-delta-lake"
+    },
+    {
+      "title": "Matei Zaharia | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/matei-zaharia"
+    },
+    {
+      "title": "Databricks Open Sources Delta Lake for Data Lake Reliability",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-open-sources-delta-lake-for-data-lake-reliability"
+    },
+    {
+      "title": "Databricks Completes Acquisition of MosaicML - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    },
+    {
+      "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+      "title": "Reynold Xin | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/reynold-xin"
+    },
+    {
+      "title": "Matei Zaharia | Bakar Computational Biomedicine Initiative",
+      "url": "https://bcbi.berkeley.edu/people/matei-zaharia"
+    },
+    {
+      "title": "Matei Zaharia awarded ACM Prize in Computing for contributions to data systems, enabling AI…",
+      "url": "https://cdss.berkeley.edu/news/matei-zaharia-awarded-acm-prize-computing-contributions-data-systems-enabling-ai"
+    }
+  ],
+  "timeline": [
+    [
+      "2013",
+      "共同创办 Databricks。"
+    ],
+    [
+      "2015",
+      "参与撰写《Learning Spark》第一版。"
+    ],
+    [
+      "2022",
+      "在普林斯顿大学校友活动上回顾从科研到创业的过程。"
+    ],
+    [
+      "2020年代",
+      "团队负责 Genie 和 Unity Gateway 等产品以及多家模型提供方的技术合作。"
+    ]
+  ],
+  "works": [
+    [
+      "Genie",
+      "让业务人员通过自然语言查询有权限使用的企业数据，背后仍需正确解释字段、指标和数据关系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2015 · 技术书籍",
+      "title": "Learning Spark · 第一版",
+      "desc": "温德尔与卡劳、康温斯基和扎哈里亚合著，覆盖数据读写、分布式计算和程序调优。",
+      "url": "https://www.oreilly.com/library/view/learning-spark/9781449359034/colophon01.html",
+      "together": [
+        "matei-zaharia"
+      ]
+    },
+    {
+      "type": "2022 · 普林斯顿校友活动",
+      "title": "Databricks 创业之路",
+      "desc": "讨论大学研究项目怎样发展为数据平台企业。",
+      "url": "https://alumni.princeton.edu/events/databricks-entrepreneurs-journey-princeton-founder",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学计算机科学工程学士，加州大学伯克利分校计算机科学硕士。",
+  "headline": "Databricks 联合创始人、工程副总裁",
+  "direct": 4
+}

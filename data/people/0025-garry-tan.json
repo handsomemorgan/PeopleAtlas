@@ -1,0 +1,70 @@
+{
+  "name": "Garry Tan",
+  "zh": "陈嘉兴",
+  "hub": "硅谷",
+  "org": "Y Combinator",
+  "orgZh": "YC",
+  "role": "总裁兼首席执行官",
+  "field": "风险投资",
+  "summary": "工程师、设计师和种子投资人，曾为 Coinbase 等公司提供早期资金。",
+  "education": "斯坦福大学计算机系统工程学士。",
+  "focus": "早期担任 Palantir 工程师和设计师，后联合创办博客平台 Posterous。参与建立 Initialized Capital 后，他投资 Coinbase、Instacart 和 Flexport 等企业。回到 YC 后仍直接为创业团队提供辅导。",
+  "timeline": [
+    [
+      "2008",
+      "Posterous 参加 YC。"
+    ],
+    [
+      "2011–2015",
+      "在 YC 工作，创建创始人交流工具。"
+    ],
+    [
+      "2023",
+      "以总裁兼首席执行官身份调整 YC 业务。"
+    ]
+  ],
+  "works": [
+    [
+      "Initialized Capital",
+      "共同创办种子基金并向 Coinbase 等团队提供早期投资。"
+    ],
+    [
+      "Bookface",
+      "为 YC 团队开发内部交流和资源共享工具。"
+    ]
+  ],
+  "other": [
+    "Initialized Capital",
+    "Posterous",
+    "Palantir"
+  ],
+  "sources": [
+    {
+      "title": "YC总裁履历",
+      "url": "https://www.ycombinator.com/people/garry-tan"
+    },
+    {
+      "title": "斯坦福大学创业讲座",
+      "url": "https://events.stanford.edu/event/garry_tan_y_combinator_entrepreneurial_thought_leader_speaker_series_etl_2283"
+    },
+    {
+      "title": "2023年YC业务调整说明",
+      "url": "https://www.ycombinator.com/blog/changes-at-yc/"
+    }
+  ],
+  "photo": null,
+  "slug": "garry-tan",
+  "credit": {
+    "url": "https://bookface-static.ycombinator.com/assets/ycdc/partners/garry-tan-now-compressed-285e8d782cad23c62dadac1cdde3a87305c1f92dd65d45d7f3bec2b08b70e136.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    16,
+    72,
+    73,
+    74
+  ]
+}

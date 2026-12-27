@@ -1,0 +1,102 @@
+{
+  "slug": "roger-van-overstraeten",
+  "name": "Roger Van Overstraeten",
+  "zh": "罗杰·范奥弗斯特拉滕",
+  "role": "创始人，将大学半导体团队发展为独立的联合研发中心。",
+  "org": "imec",
+  "orgZh": "比利时微电子研究中心",
+  "field": "半导体联合研发",
+  "hub": "鲁汶",
+  "summary": "范奥弗斯特拉滕在斯坦福完成博士研究后回到比利时。他先在鲁汶组织大学实验室，后来推动建立独立于单一企业的微电子研究中心。芯片试验设施成本不断上涨，imec 让不同公司和研究团队可以共同承担设备与工艺验证费用。",
+  "oids": [
+    221
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "In Memoriam 6 mei 1999 — Nieuws",
+      "url": "https://nieuws.kuleuven.be/nl/2012_en_vroeger/1999/07/in-memoriam-6-mei-1999"
+    },
+    {
+      "title": "A look back at imec's forty-year microchip odyssey | imec",
+      "url": "https://www.imec-int.com/en/articles/extremely-small-profoundly-big-imecs-forty-year-microchip-odyssey"
+    },
+    {
+      "title": "History | imec",
+      "url": "https://www.imec-int.com/en/about-imec/history"
+    },
+    {
+      "title": "Infrastructure: semiconductor cleanrooms and labs | imec",
+      "url": "https://www.imec-int.com/en/infrastructure"
+    },
+    {
+      "title": "Luc Van den hove reflects on his journey to imec CEO | imec",
+      "url": "https://www.imec-int.com/en/articles/lab-leadership-luc-van-den-hove-reflects-remarkable-journey-researcher-imec-ceo"
+    },
+    {
+      "title": "Imec demonstrates logic and DRAM structures using High NA | imec",
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-logic-and-dram-structures-using-high-na-euv-lithography"
+    },
+    {
+      "title": "Leadership Transition at imec | imec",
+      "url": "https://www.imec-int.com/en/press/leadership-transition-imec-luc-van-den-hove-becomes-chairman-patrick-vandenameele-appointed"
+    },
+    {
+      "title": "imec · 欧洲 NanoIC 试验线启用",
+      "url": "https://www.imec-int.com/en/press/imec-inaugurates-nanoic-pilot-line-accelerating-innovation-sub-2nm-systems-chip"
+    }
+  ],
+  "timeline": [
+    [
+      "求学",
+      "先在鲁汶学习，后在斯坦福大学取得博士学位。"
+    ],
+    [
+      "1968",
+      "成为鲁汶大学教授。"
+    ],
+    [
+      "大学时期",
+      "创立并领导 ESAT 实验室。"
+    ],
+    [
+      "1984",
+      "出任新成立的 imec 首任 CEO。"
+    ],
+    [
+      "1999",
+      "去世，研究中心由德克莱克接掌。"
+    ]
+  ],
+  "works": [
+    [
+      "联合研发",
+      "通过共享试验设施和产业合作，让大学研究能在更接近实际制造条件的环境中验证。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 四十周年回顾",
+      "title": "imec 成立四十年的技术与组织变迁",
+      "desc": "研究中心追溯从大学研究组到国际研发合作机构的过程。",
+      "url": "https://www.imec-int.com/en/articles/extremely-small-profoundly-big-imecs-forty-year-microchip-odyssey",
+      "together": [
+        "gilbert-declerck",
+        "luc-van-den-hove"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "鲁汶大学学习经历，斯坦福大学博士。",
+  "headline": "imec 创始人、首任 CEO",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Roger_Van_Overstraeten.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/roger-van-overstraeten.jpg"
+}

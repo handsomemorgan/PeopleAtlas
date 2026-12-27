@@ -1,0 +1,134 @@
+{
+  "id": 108,
+  "name": "Yammer",
+  "zh": "企业社交平台 Yammer",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "企业软件",
+  "state": "更名",
+  "until": "2023",
+  "dead": false,
+  "changed": true,
+  "title": "用工作邮箱绕过漫长的采购流程",
+  "story": "员工可以用公司邮箱加入内部网络，先邀请同事交流，再由企业为管理权限付费。这条由员工推动的采用路径，补足了微软通过 IT 部门销售办公软件的渠道。被收购后，产品逐步接入微软的账号与协作体系，最终更换品牌。",
+  "refs": [
+    {
+      "title": "Yammer is evolving to Viva Engage | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/viva_engage_blog/yammer-is-evolving-to-viva-engage/3738825"
+    },
+    {
+      "title": "Microsoft to Acquire Yammer - Source",
+      "url": "https://news.microsoft.com/source/2012/06/26/microsoft-to-acquire-yammer"
+    },
+    {
+      "title": "Microsoft Acquires Yammer to Accelerate Enterprise Social Networking - The Official Microsof…",
+      "url": "https://blogs.microsoft.com/blog/2012/06/25/microsoft-acquires-yammer-to-accelerate-enterprise-social-networking/"
+    },
+    {
+      "title": "Craft基金合伙人履历",
+      "url": "https://www.craftventures.com/team/david-sacks"
+    },
+    {
+      "title": "Brian Murray, Partner & COO | Craft Ventures",
+      "url": "https://www.craftventures.com/team/brian-murray"
+    },
+    {
+      "title": "Interview with Brian Murray from Yammer about Lean Startup and using Minimum Viable Products…",
+      "url": "https://www.infoq.com/articles/brian-murray-lean-startup/"
+    },
+    {
+      "title": "微软 · 2013 财年报告，企业合并附注",
+      "url": "https://www.microsoft.com/investor/reports/ar13/financial-review/notes/business-combinations/index.html"
+    },
+    {
+      "title": "Microsoft Welcomes Yammer to the Office Division - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2012/07/19/microsoft-welcomes-yammer-to-the-office-division/"
+    },
+    {
+      "title": "Microsoft Announces New Office 365 Updates to Help You Get Work Done – Microsoft News Center…",
+      "url": "https://news.microsoft.com/en-hk/2013/11/07/20131108/"
+    },
+    {
+      "title": "Introducing Viva Engage | Microsoft Community Hub",
+      "url": "https://techcommunity.microsoft.com/blog/viva_engage_blog/introducing-viva-engage/3571377"
+    },
+    {
+      "title": "Yammer is evolving to Microsoft Viva Engage | Microsoft Copilot Blog",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/2023/02/13/yammer-is-evolving-to-microsoft-viva-engage-with-new-experiences-rolling-out-today/"
+    }
+  ],
+  "links": [
+    51,
+    107,
+    79
+  ],
+  "metric": "2012 年 · 微软现金收购价 12 亿美元",
+  "cast": [
+    {
+      "slug": "david-sacks",
+      "kind": "^",
+      "role": "创始人兼 CEO，推动免费试用、员工邀请和企业付费管理，在出售后转向投资。"
+    },
+    {
+      "slug": "adam-pisoni",
+      "kind": "^",
+      "role": "联合创始人兼 CTO，负责企业社交服务的技术与工程团队。"
+    },
+    {
+      "slug": "brian-murray",
+      "kind": "-",
+      "role": "参与企业协作产品的设计和验证，离开后转向投资机构运营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2008",
+      "text": "从 Geni 团队内部使用的交流工具发展为独立企业社交网络。",
+      "refs": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2012.06.25",
+      "text": "微软宣布签订 12 亿美元现金收购协议。彼时 Yammer 披露已有超过 500 万名企业用户。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012.07.18",
+      "text": "微软完成收购，将团队并入 Office 部门。此后财报在企业合并附注中列示现金收购额 11 亿美元。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2013.11",
+      "text": "微软宣布把 Yammer Enterprise 纳入 Office 365 套餐。原有用户可获得授权，减少了单独采购的环节。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "微软将基于 Yammer 的 Viva Engage 引入 Teams。",
+      "refs": [
+        1,
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2023.02.13",
+      "text": "微软宣布将 Yammer 品牌逐步统一为 Viva Engage，原有的社区、内容和联系人随产品迁移。",
+      "refs": [
+        1,
+        11
+      ]
+    }
+  ]
+}

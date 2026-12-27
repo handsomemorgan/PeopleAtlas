@@ -1,0 +1,138 @@
+{
+  "id": 201,
+  "name": "Pixar",
+  "zh": "皮克斯动画工作室",
+  "other": [],
+  "hub": "pacific",
+  "city": "埃默里维尔",
+  "field": "数字动画",
+  "state": "并入",
+  "until": "2006",
+  "dead": false,
+  "changed": true,
+  "title": "从出售图形计算机到制作整部长片",
+  "story": "皮克斯最初需要把昂贵的图形计算技术卖给专业客户。短片既能测试软件，也能检验角色能否靠动作表达情绪。与迪士尼合作解决了长片融资和发行问题。票房成功后，决定作品版权和续集归属的合同又把双方推向股权合并。",
+  "refs": [
+    {
+      "title": "Our Story — Pixar Animation Studios",
+      "url": "https://www.pixar.com/our-story"
+    },
+    {
+      "title": "How Toy Story Changed Pixar — and Animation | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/toy-story-pixar-history/"
+    },
+    {
+      "title": "Disney Completes Pixar Acquisition | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/"
+    },
+    {
+      "title": "Disney To Acquire Pixar | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "美国电影艺术与科学学院 · 第 61 届奥斯卡奖",
+      "url": "https://www.oscars.org/oscars/ceremonies/1989"
+    },
+    {
+      "title": "迪士尼 · 2024 年全球票房回顾",
+      "url": "https://thewaltdisneycompany.com/news/walt-disney-studios-2024-box-office/"
+    },
+    {
+      "title": "How the Power of 'Toy Story' Extends Across The Walt Disney Company | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/the-story-of-toy-story/"
+    }
+  ],
+  "links": [
+    200,
+    46,
+    166,
+    210
+  ],
+  "metric": "《玩具总动员》全球票房约 3.62 亿美元",
+  "cast": [
+    {
+      "slug": "steve-jobs",
+      "kind": "!",
+      "role": "早期出资人、董事长兼 CEO，承担技术商业化初期的资金压力，并参与谈判发行与并购协议。"
+    },
+    {
+      "slug": "ed-catmull",
+      "kind": "^",
+      "role": "联合创始人，领导计算机图形技术研发和动画工作室管理。"
+    },
+    {
+      "slug": "alvy-ray-smith",
+      "kind": "^",
+      "role": "联合创始人，推动数字图像合成与早期计算机动画技术。"
+    },
+    {
+      "slug": "john-lasseter",
+      "kind": "^",
+      "role": "早期动画师和导演，执导第一部长片，曾负责工作室创意管理。"
+    },
+    {
+      "slug": "bob-iger",
+      "kind": "?",
+      "role": "担任迪士尼 CEO 时推动收购皮克斯，并安排两个动画团队之间的协作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1979",
+      "text": "卢卡斯影业组建计算机图形团队，研究数字特效与成像。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "乔布斯出资让团队独立，皮克斯兼做图形硬件和动画试验。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "短片《锡铁小兵》问世，随后获得奥斯卡最佳动画短片奖。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "《玩具总动员》上映，成为首部全电脑动画长片，全球票房约 3.62 亿美元。同月公司上市。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "迪士尼完成收购，皮克斯保留工作室品牌，部分负责人同时参与迪士尼动画管理。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "《头脑特工队 2》全球票房约 17 亿美元，原作上映九年后，续集带来新一轮影院收入。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "《玩具总动员 5》延续首部作品问世三十余年的系列，将玩具和智能设备争夺孩子注意力的冲突搬上银幕。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

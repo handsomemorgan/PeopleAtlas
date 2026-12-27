@@ -1,0 +1,123 @@
+{
+  "slug": "richard-branson",
+  "name": "Richard Branson",
+  "zh": "理查德·布兰森",
+  "role": "维珍集团创始人，支持从载人亚轨道飞行业务中分拆独立的小卫星发射公司。",
+  "org": "Virgin Orbit",
+  "orgZh": "维珍轨道",
+  "field": "小卫星发射",
+  "hub": "长滩",
+  "summary": "布兰森做过学生杂志、邮购唱片和跨大西洋航班，后来又以维珍品牌进入航天。理解他在维珍轨道的角色，需要分清集团创业者和负责具体发射任务的经营团队，也要分清载人亚轨道体验和小卫星发射两门生意。",
+  "oids": [
+    358
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Richard Branson: Biography & Background",
+      "url": "https://www.virginatlantic.com/content/dam/vaa/documents/footer/mediacentre/press-information-kit-14.pdf#page=52"
+    },
+    {
+      "title": "Richard Branson | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/e/expertskeynote-speaker-richard-branson"
+    },
+    {
+      "title": "Astronaut Bio - Richard Branson",
+      "url": "https://www.virgingalactic.com/richard-branson"
+    },
+    {
+      "title": "美国 SEC · 关于维珍轨道分拆与融资背景的文件",
+      "url": "https://www.sec.gov/files/litigation/complaints/2024/comp26031.pdf#page=4"
+    },
+    {
+      "title": "Ars Technica · 维珍轨道入轨与布兰森的回应",
+      "url": "https://arstechnica.com/science/2021/01/virgin-orbit-just-earned-the-orbit-part-of-its-name/"
+    },
+    {
+      "title": "维珍轨道 · 2023 年 6 月 8-K 报告中的交易价格及交割日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023020874/vorb-20230602.htm"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Richard Branson’s Virgin Orbit reaches space eight months after first flight | Space | The G…",
+      "url": "https://www.theguardian.com/science/2021/jan/17/richard-branson-virgin-orbit-space"
+    },
+    {
+      "title": "AAIB Statement on LauncherOne launch failure - GOV.UK",
+      "url": "https://www.gov.uk/aaib-reports/aaib-statement-on-launcherone-launch-failure"
+    },
+    {
+      "title": "Rocket Lab · 长滩原厂房的用途与设备采购",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/"
+    }
+  ],
+  "timeline": [
+    [
+      "学生时期",
+      "在英国创办杂志 Student。"
+    ],
+    [
+      "1970",
+      "创办维珍邮购唱片业务，随后开设唱片店。"
+    ],
+    [
+      "1984",
+      "参与创办维珍大西洋航空，开辟跨大西洋航线。"
+    ],
+    [
+      "2004",
+      "创建公益基金会 Virgin Unite。"
+    ],
+    [
+      "2017",
+      "维珍集团把小卫星发射业务从维珍银河分出。"
+    ],
+    [
+      "2021.01",
+      "就维珍轨道首次成功入轨公开发言。"
+    ],
+    [
+      "2023",
+      "维珍轨道进入破产程序，飞机和生产设备分开出售。"
+    ]
+  ],
+  "works": [
+    [
+      "维珍品牌",
+      "从唱片发行、航空运输扩展到航天等行业。"
+    ],
+    [
+      "卫星发射",
+      "通过集团推动独立的空中发射业务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物档案",
+      "title": "从唱片零售到维珍集团",
+      "desc": "世界银行活动档案中的品牌成长与公益经历。",
+      "url": "https://live.worldbank.org/en/experts/e/expertskeynote-speaker-richard-branson",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读英国斯托学校。",
+  "focus": "多行业创业、航空与航天",
+  "headline": "维珍集团创始人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:5.3.10RichardBransonByDavidShankbone.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "User:David Shankbone"
+  },
+  "pic": "portraits/richard-branson.jpg"
+}

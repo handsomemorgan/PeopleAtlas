@@ -1,0 +1,114 @@
+{
+  "slug": "eric-wu",
+  "name": "Eric Wu",
+  "zh": "埃里克·吴",
+  "role": "联合创始人、前 CEO，带领公司扩张和上市，2025 年重返董事会。",
+  "org": "Opendoor",
+  "orgZh": "在线房屋交易平台",
+  "field": "房地产科技",
+  "hub": "旧金山",
+  "summary": "埃里克·吴先做房屋周边数据服务，后来创办 Opendoor，让业主可以直接向平台获得报价。平台必须自己持有买来的房子。2022 年需求下滑暴露了持有库存的风险，他随后交出 CEO 职位，后来又以董事身份回归。",
+  "oids": [
+    173
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Form DEF 14A for Opendoor Technologies INC filed 04/28/2026",
+      "url": "https://investor.opendoor.com/static-files/9fa693ac-8da7-499d-9313-49691513011b#page=23"
+    },
+    {
+      "title": "Opendoor Names Kaz Nejatian as CEO; Founders Rabois and Wu Rejoin Board | Opendoor Technolog…",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-names-kaz-nejatian-ceo-founders-rabois-and-wu-rejoin"
+    },
+    {
+      "title": "An Interview with Opendoor CEO Eric Wu About Building a Marketplace in a Real Estate Slowdow…",
+      "url": "https://stratechery.com/2022/an-interview-with-opendoor-ceo-eric-wu-about-building-a-marketplace-in-a-real-estate-slowdown/"
+    },
+    {
+      "title": "TRULIA ACQUIRES MOVITY TO ACCELERATE AND ENHANCE THE ONLINE REAL ESTATE EXPERIENCE - Trulia…",
+      "url": "https://www.trulia.com/newsroom/press-releasesitem106128/"
+    },
+    {
+      "title": "Opendoor Appoints CFO Carrie Wheeler to CEO; Co-Founder and CEO Eric Wu Transitions to New R…",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-appoints-cfo-carrie-wheeler-ceo-co-founder-and-ceo-eric"
+    },
+    {
+      "title": "Moving Forward, Together | Opendoor",
+      "url": "https://www.opendoor.com/articles/moving-forward-together"
+    },
+    {
+      "title": "Opendoor raises $210 million in Series D financing | Opendoor",
+      "url": "https://www.opendoor.com/articles/opendoor-raises-210-million-in-series-d-financing"
+    },
+    {
+      "title": "Opendoor, a Leading Digital Platform for Residential Real Estate, to Become Publicly-traded…",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-leading-digital-platform-residential-real-estate-become/"
+    },
+    {
+      "title": "open-20221231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801169/000180116923000024/open-20221231.htm"
+    },
+    {
+      "title": "Opendoor股东大会委托书",
+      "url": "https://investor.opendoor.com/static-files/9fa693ac-8da7-499d-9313-49691513011b#page=24"
+    },
+    {
+      "title": "Opendoor · 公司合并与董事会披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801169/000180116926000010/open-20251231.htm"
+    },
+    {
+      "title": "Opendoor Reports Third Quarter 2026 Financial Results | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "2009—2011",
+      "领导房地产数据企业 Movity，后被 Trulia 收购。"
+    ],
+    [
+      "2014",
+      "与合作者创立 Opendoor。"
+    ],
+    [
+      "2020",
+      "率领公司进入公开市场。"
+    ],
+    [
+      "2022",
+      "转任交易平台业务总裁。"
+    ],
+    [
+      "2024.05",
+      "担任建筑项目管理企业 Navigate AI 联合创始人、联席 CEO。"
+    ],
+    [
+      "2025.09",
+      "重回 Opendoor 董事会。"
+    ]
+  ],
+  "works": [
+    [
+      "住房估价",
+      "把房屋和周边数据用于买卖决策。"
+    ],
+    [
+      "直接收购",
+      "由平台报价、购买并再次出售房产，改变业主等待买方的时间，也使公司承担库存波动。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人对谈 · Stratechery",
+      "title": "Eric Wu 谈住房交易平台",
+      "desc": "从直接收购房屋的角度理解平台的定价与库存风险。",
+      "url": "https://stratechery.com/2022/an-interview-with-opendoor-ceo-eric-wu-about-building-a-marketplace-in-a-real-estate-slowdown/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Opendoor 联合创始人、董事",
+  "direct": 5
+}

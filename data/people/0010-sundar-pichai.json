@@ -1,0 +1,88 @@
+{
+  "name": "Sundar Pichai",
+  "zh": "桑达尔·皮查伊",
+  "hub": "硅谷",
+  "org": "Google",
+  "orgZh": "谷歌",
+  "role": "Google 及 Alphabet 首席执行官",
+  "field": "互联网",
+  "summary": "他在 Google 负责工具栏、Chrome 和 Android，从分发搜索入口走向统筹搜索、云服务与 AI。",
+  "education": "印度理工学院卡拉格普尔分校冶金工程学士，斯坦福大学材料科学与工程硕士，宾夕法尼亚大学沃顿商学院 MBA。",
+  "focus": "曾就职于应用材料和麦肯锡。负责 Chrome 时，浏览器需要兼顾网页加载速度和复杂应用的稳定性。后来接手 Android 并统筹多个产品部门，在 Alphabet 层面推动 Gemini 模型进入搜索和办公软件。",
+  "timeline": [
+    [
+      "2004",
+      "加入 Google，早期负责工具栏。"
+    ],
+    [
+      "2008",
+      "Chrome 发布。"
+    ],
+    [
+      "2013",
+      "接管 Android 业务。"
+    ],
+    [
+      "2015",
+      "出任 Google CEO。"
+    ],
+    [
+      "2019",
+      "兼任母公司 Alphabet CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "Chrome",
+      "把网页应用视为浏览器需要长期承载的工作负载。"
+    ],
+    [
+      "Gemini",
+      "让基础模型服务于搜索、开发者工具与办公产品。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sundar Pichai | Google Blog",
+      "url": "https://blog.google/authors/sundar-pichai/"
+    },
+    {
+      "title": "Read Sundar Pichai’s Stanford commencement speech",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/stanford-commencement-speech-2026/"
+    },
+    {
+      "title": "维基百科 · 桑达尔·皮查伊生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Sundar_Pichai"
+    }
+  ],
+  "other": [
+    "Alphabet",
+    "Applied Materials",
+    "McKinsey & Company"
+  ],
+  "slug": "sundar-pichai",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_-_2023_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/sundar-pichai.webp",
+  "reading": [
+    {
+      "type": "2026 · 主题演讲",
+      "title": "Google I/O 2026 开幕演讲",
+      "desc": "介绍 Google 在搜索与应用等业务中推进 Gemini 智能体能力的计划。",
+      "url": "https://blog.google/innovation-and-ai/sundar-pichai-io-2026/",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    25,
+    29,
+    30,
+    28
+  ],
+  "photo": null
+}

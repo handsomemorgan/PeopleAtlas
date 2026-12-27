@@ -1,0 +1,98 @@
+{
+  "id": 114,
+  "name": "Eureka Labs",
+  "zh": "尤里卡实验室",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "技术教育",
+  "state": "历史项目",
+  "until": "2026",
+  "dead": false,
+  "changed": false,
+  "title": "用建造一套模型的过程来教人工智能",
+  "story": "卡帕西先将课堂讲解和程序练习公开，再提出由教师设计课程、AI 助教按学习者进度答疑的学校构想。首个课程设想是亲手搭建语言模型。后续开源代码能单独使用，和学校是否已完整招生运营是两个问题。",
+  "refs": [
+    {
+      "title": "Eureka Labs",
+      "url": "https://eurekalabs.ai/"
+    },
+    {
+      "title": "After Tesla and OpenAI, Andrej Karpathy’s startup aims to apply AI assistants to education |…",
+      "url": "https://techcrunch.com/2024/07/16/after-tesla-and-openai-andrej-karpathys-startup-aims-to-apply-ai-assistants-to-education/"
+    },
+    {
+      "title": "Introducing nanochat: The best ChatGPT that $100 can buy. · karpathy nanochat · Discussion #…",
+      "url": "https://github.com/karpathy/nanochat/discussions/1"
+    },
+    {
+      "title": "GitHub - karpathy/nanochat: The best ChatGPT that $100 can buy. · GitHub",
+      "url": "https://github.com/karpathy/nanochat"
+    },
+    {
+      "title": "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team | TechCrunch",
+      "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+    },
+    {
+      "title": "Andrej Karpathy",
+      "url": "https://karpathy.ai/"
+    },
+    {
+      "title": "LLM101n/README.md at master · karpathy/LLM101n · GitHub",
+      "url": "https://github.com/karpathy/LLM101n/blob/master/README.md"
+    }
+  ],
+  "links": [
+    112,
+    113,
+    14,
+    153
+  ],
+  "metric": "2024 年 7 月 · 公布 LLM101n 教学构想",
+  "cast": [
+    {
+      "slug": "andrej-karpathy",
+      "kind": "^",
+      "role": "创建教育项目，设计从代码理解大语言模型的课程路线。随后继续以个人名义发布教学与开源材料。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024.07.16",
+      "text": "宣布成立 Eureka Labs，并公布以 LLM101n 为起点的教学计划。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2024.08.01",
+      "text": "卡帕西将个人名下的 LLM101n 代码库标为只读。留存的课程说明写明课程尚在开发，计划从基础代码搭建一个讲故事的模型。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.10.13",
+      "text": "卡帕西个人发布 nanochat，将训练、微调和对话界面连成一个可阅读的项目。该项目按个人作品记录。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "卡帕西在 nanochat 中公开训练计时记录。每次实验同时标注代码版本、模型深度和训练耗时，读者可对照重做。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.05.19",
+      "text": "卡帕西宣布加入 Anthropic 的预训练团队。此后 Eureka Labs 的运营状态仍待确认。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 146,
+  "name": "KPMG",
+  "zh": "毕马威",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦 · 阿姆斯特丹",
+  "field": "审计与咨询",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "四个姓氏留在一张审计网络里",
+  "story": "跨国企业在不同国家设子公司，合并报表却需要一套可以相互核对的审计程序。英国、荷兰、美国和德国的会计师事务所经过几轮结盟，把客户关系和专业方法带进同一网络。四个字母沿用四位早期合伙人的姓氏，各地成员所依当地规则执业。",
+  "refs": [
+    {
+      "title": "History",
+      "url": "https://kpmg.com/sg/en/about/overview/history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/mk/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/id/en/about/our-history.html"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "Markus Braun - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Markus%2520Braun/00/31560"
+    },
+    {
+      "title": "KPMG and Microsoft enter landmark agreement",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2023/07/kpmg-and-microsoft-enter-landmark-agreement.html"
+    },
+    {
+      "title": "KPMG delivers 4.3% rise in global revenues to US$42.1 billion",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html"
+    }
+  ],
+  "links": [
+    147,
+    89,
+    28
+  ],
+  "metric": "1987 年 · 两个国际网络合并",
+  "cast": [
+    {
+      "slug": "william-barclay-peat",
+      "kind": "!",
+      "role": "执掌英国早期事务所，KPMG 名称中 P 的来源。"
+    },
+    {
+      "slug": "james-marwick",
+      "kind": "!",
+      "role": "纽约业务联合创始人，把英国会计专业经验带到美国，姓氏留下字母 M。"
+    },
+    {
+      "slug": "piet-klynveld",
+      "kind": "!",
+      "role": "荷兰事务所创始人，首字母 K 的由来。"
+    },
+    {
+      "slug": "reinhard-goerdeler",
+      "kind": "!",
+      "role": "曾任 KMG 主席，推动跨境会计师合作，G 取自其姓氏。"
+    },
+    {
+      "slug": "carlson-tong",
+      "kind": "^",
+      "role": "曾任中国及香港主席，参与香港资本市场的企业治理与上市制度工作。"
+    },
+    {
+      "slug": "markus-braun",
+      "kind": "-",
+      "role": "1998 年转入慕尼黑的毕马威咨询团队，后加入 Wirecard。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1891",
+      "text": "威廉·皮特接掌伦敦一家事务所，改以自己的名字为其命名。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1897",
+      "text": "马威克和米切尔在纽约合伙执业，逐步服务需要跨大西洋业务支持的客户。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1917",
+      "text": "克莱因费尔德在阿姆斯特丹创办事务所，形成荷兰一支。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "Peat Marwick International 与 Klynveld Main Goerdeler 合并，形成 KPMG 网络。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "唐家成出任毕马威中国及香港主席，任职至 2011 年。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "唐家成兼任亚太区主席并加入全球董事会。跨国客户的审计与咨询要由各地成员所共同交付。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.07",
+      "text": "与微软扩大云与人工智能合作，承诺在五年内投入数十亿美元，把相关工具引入审计、税务和顾问工作。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "公布截至 9 月的财年数据。各地成员所持续经营业务收入合计 421 亿美元，按当地货币计算增长 4.3%。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

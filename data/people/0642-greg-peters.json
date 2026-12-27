@@ -1,0 +1,117 @@
+{
+  "slug": "greg-peters",
+  "name": "Greg Peters",
+  "zh": "格雷格·彼得斯",
+  "role": "曾负责产品、国际拓展和运营，2023 年起任联席 CEO。",
+  "org": "Netflix",
+  "orgZh": "奈飞",
+  "field": "流媒体娱乐",
+  "hub": "洛斯盖图斯",
+  "summary": "彼得斯从消费电子和软件企业进入流媒体业务。在奈飞，他长期处理产品、运营和国际扩张问题。要让同一项服务进入不同国家和不同屏幕，团队需要同时做好设备接入、观看体验和本地商业合作。",
+  "oids": [
+    166
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Netflix - Environmental, Social & Governance - Leadership & Directors - Person Details",
+      "url": "https://ir.netflix.net/governance/Leadership-and-directors/person-details/default.aspx?ItemId=f23c3a43-5633-46e9-a77f-a58e28893a50"
+    },
+    {
+      "title": "Ted Sarandos and Greg Peters Are Now Co-CEOs of Netflix, With Reed Hastings as Executive Cha…",
+      "url": "https://about.netflix.com/en/news/ted-sarandos-greg-peters-co-ceos-netflix"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-2023-upfront-building-a-forever-business"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Reed Hastings | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reed-hastings/"
+    },
+    {
+      "title": "奈飞｜2026 年 4 月披露不参加连任选举",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+    },
+    {
+      "title": "Netflix Is Now Available Around the World - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-is-now-available-around-the-world"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-dvd-the-final-season"
+    },
+    {
+      "title": "Netflix Declines to Raise Offer for Warner Bros. - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros"
+    },
+    {
+      "title": "Netflix.com Transforms DVD Business Eliminating Late Fees and Due Dates From Movie Rentals -…",
+      "url": "https://about.netflix.com/en/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from"
+    },
+    {
+      "title": "Our Newest Plan - Now Available From $6.99 a Month - About Netflix",
+      "url": "https://about.netflix.com/en/news/our-newest-plan-now-available-us"
+    },
+    {
+      "title": "奈飞 · 2026 年第三季度股东信",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 Wine.com、Red Hat Network、Mediabolic 等企业工作。"
+    ],
+    [
+      "加入奈飞前",
+      "担任 Macrovision 消费电子产品高级副总裁。"
+    ],
+    [
+      "2008",
+      "加入 Netflix。"
+    ],
+    [
+      "此后",
+      "担任产品负责人和首席运营官。"
+    ],
+    [
+      "2023.01",
+      "与萨兰多斯共同担任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "终端与产品",
+      "发展流媒体服务在不同消费设备上的播放体验。"
+    ],
+    [
+      "经营模式",
+      "参与订阅、广告与国际业务调整，协调增长和内容投资。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 管理层公开信",
+      "title": "奈飞交接联席 CEO 职责",
+      "desc": "哈斯廷斯解释为何将经营交给萨兰多斯和彼得斯。",
+      "url": "https://about.netflix.com/en/news/ted-sarandos-greg-peters-co-ceos-netflix",
+      "together": [
+        "ted-sarandos",
+        "reed-hastings"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Netflix 联席 CEO",
+  "direct": 3
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Peter Thiel",
+  "zh": "彼得·蒂尔",
+  "hub": "硅谷",
+  "org": "Founders Fund",
+  "orgZh": "创始人基金",
+  "role": "联合创始人、合伙人",
+  "field": "风险投资",
+  "summary": "参与创办 PayPal 和 Palantir，也是 Facebook 早期外部投资者，后来在 Founders Fund 投资长期技术项目。",
+  "education": "斯坦福大学哲学学士、法学博士。",
+  "focus": "从法律和金融行业转入科技创业，与 Max Levchin 等人创办 Confinity，后与 X.com 合并发展为 PayPal。公司出售后，他参与组建多家投资及技术企业，并以奖学金资助年轻人尝试创业。",
+  "timeline": [
+    [
+      "1998",
+      "创办 Confinity。"
+    ],
+    [
+      "2002",
+      "PayPal 上市，随后被 eBay 收购。"
+    ],
+    [
+      "2003",
+      "共同创立 Palantir。"
+    ],
+    [
+      "2004",
+      "投资 Facebook。"
+    ],
+    [
+      "2005",
+      "参与创办 Founders Fund。"
+    ]
+  ],
+  "works": [
+    [
+      "《从 0 到 1》",
+      "与 Blake Masters 合著，源自斯坦福创业课程，讨论差异化与市场选择。"
+    ],
+    [
+      "Thiel Fellowship",
+      "支持年轻人用一段全职时间发展自己的项目。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "Peter Thiel | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/peter-thiel/"
+    },
+    {
+      "title": "维基百科 · 彼得·蒂尔生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+    }
+  ],
+  "other": [
+    "PayPal",
+    "Palantir",
+    "Confinity"
+  ],
+  "slug": "peter-thiel",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Peter_Thiel_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "by": "Gage Skidmore",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pic": "portraits/peter-thiel.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    129,
+    79,
+    74,
+    130,
+    162
+  ],
+  "photo": null
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "michael-lacey",
+  "name": "Michael Lacey",
+  "zh": "迈克尔·莱西",
+  "role": "创办人之一。2023 年一项跨境隐匿洗钱罪名被陪审团认定成立，2024 年获刑。",
+  "org": "Backpage",
+  "orgZh": "分类广告平台 Backpage",
+  "field": "分类广告",
+  "hub": "菲尼克斯",
+  "summary": "莱西参与创办分类广告网站 Backpage。纸媒广告向网络迁移的过程中，平台业务、资金归属和个人责任成为不同诉讼的争点。陪审团对他作出的有罪裁决具体涉及一项跨境隐匿洗钱罪名。",
+  "oids": [
+    367
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Case 2:18-cr-00422-SPL",
+      "url": "https://www.justice.gov/usao-az/media/1327916/dl#page=2"
+    },
+    {
+      "title": "美国参议院 · 2017 年 Backpage 平台调查报告",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Backpage%20Report%202017.01.10%20FINAL.pdf#page=46"
+    },
+    {
+      "title": "Office of Public Affairs | Three Owners of Notorious Prostitution Website Backpage Sentenced",
+      "url": "https://www.justice.gov/archives/opa/pr/three-owners-notorious-prostitution-website-backpagecom-sentenced"
+    },
+    {
+      "title": "District of Arizona | Backpage Principals Convicted of $500M Prostitution Enterprises Promot…",
+      "url": "https://www.justice.gov/usao-az/pr/backpage-principals-convicted-500m-prostitution-enterprises-promotion-scheme"
+    },
+    {
+      "title": "美国亚利桑那联邦检察官办公室 · 莱西等人案件进度",
+      "url": "https://www.justice.gov/usao-az/us-v-michael-lacey"
+    },
+    {
+      "title": "美国参议院 · 关于 Backpage 广告业务的调查材料",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/PSIActivities115th.pdf#page=89"
+    },
+    {
+      "title": "Central District of California | Justice Department Agrees to $215 Million Settlement Agreem…",
+      "url": "https://www.justice.gov/usao-cdca/pr/justice-department-agrees-215-million-settlement-agreement-related-assets-internet"
+    },
+    {
+      "title": "美国司法部 · 受害者补偿程序启动公告",
+      "url": "https://www.justice.gov/opa/pr/us-department-justice-announces-compensation-process-victims-trafficked-through-backpagecom"
+    },
+    {
+      "title": "Former Backpage CEO gets three years of probation after testifying at trial about site's sex ads",
+      "url": "https://apnews.com/article/bebc9b7a90154d195ce614c689a70e6c"
+    },
+    {
+      "title": "费勒的代理律所 · 2025 年 9 月量刑记录",
+      "url": "https://hwglaw.com/2025/09/10/hwg-secures-landmark-sentencing-result-in-high-profile-backpage-com-prosecution/"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "与合作者建立 Backpage。"
+    ],
+    [
+      "2017.01",
+      "美国参议院公开关于该平台的调查材料。"
+    ],
+    [
+      "2018.04",
+      "网站被查封，他面临联邦起诉。"
+    ],
+    [
+      "2023.11",
+      "陪审团认定一项跨境隐匿洗钱罪名成立。"
+    ],
+    [
+      "2024.08.28",
+      "被判五年监禁和三年监督释放。"
+    ],
+    [
+      "上诉阶段",
+      "第九巡回上诉法院准予上诉期间保释。"
+    ]
+  ],
+  "works": [
+    [
+      "分类广告",
+      "参与从纸媒到在线平台的业务转移。"
+    ],
+    [
+      "审判记录",
+      "本人的定罪内容及上诉保释决定可分别查阅。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "联邦案件进度",
+      "title": "量刑和上诉期间的保释",
+      "desc": "由亚利桑那州联邦检察官办公室汇集的案件程序记录。",
+      "url": "https://www.justice.gov/usao-az/us-v-michael-lacey",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "新闻出版、分类广告",
+  "headline": "Backpage 联合创办人",
+  "direct": 5
+}

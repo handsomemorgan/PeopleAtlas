@@ -1,0 +1,114 @@
+{
+  "slug": "joe-gebbia",
+  "name": "Joe Gebbia",
+  "zh": "乔·格比亚",
+  "role": "联合创始人，参与最早的房源和品牌设计，后来退出日常运营。",
+  "org": "Airbnb",
+  "orgZh": "爱彼迎",
+  "field": "旅行平台",
+  "hub": "旧金山",
+  "summary": "格比亚最初学习平面和工业设计。与布赖恩·切斯基在旧金山接待第一批客人后，他把设计问题从一间公寓扩大到成千上万套住房。客人怎样从一组照片判断房源，房东如何介绍自己，都会影响预订。",
+  "oids": [
+    76
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Joe Gebbia - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us/leadership/joe-gebbia"
+    },
+    {
+      "title": "About (Copy) — Joe Gebbia",
+      "url": "https://joegebbia.com/about-copy"
+    },
+    {
+      "title": "About us - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us"
+    },
+    {
+      "title": "An Important Announcement from Airbnb",
+      "url": "https://news.airbnb.com/an-important-announcement-from-airbnb"
+    },
+    {
+      "title": "2025 Summer Release: Now you can Airbnb more than an Airbnb",
+      "url": "https://news.airbnb.com/airbnb-2025-summer-release"
+    },
+    {
+      "title": "Brian Chesky - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "Airbnb 2026 Summer Release - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/product-releases/airbnb-2026-summer-release"
+    },
+    {
+      "title": "Airbnb Q3 2026 financial results",
+      "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "与切斯基在旧金山接待首批三位客人。"
+    ],
+    [
+      "2008",
+      "与布莱查齐克等共同推出 AirBed & Breakfast。"
+    ],
+    [
+      "2009",
+      "团队参加 YC，尝试通过实地拍摄改善房源展示。"
+    ],
+    [
+      "2020",
+      "Airbnb 上市。"
+    ],
+    [
+      "此后",
+      "退出日常运营，继续参与设计与创业活动。"
+    ]
+  ],
+  "works": [
+    [
+      "房源体验",
+      "参与设计从浏览照片到联系房东的用户体验。"
+    ],
+    [
+      "品牌",
+      "将最初气垫床住宿的试验延伸到更广泛的家庭空间。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "个人主页",
+      "title": "Joe Gebbia 的设计与创业",
+      "desc": "从设计学习、原型开发到 Airbnb 的第一批客人。",
+      "url": "https://joegebbia.com/about-copy",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "罗得岛设计学院平面设计和工业设计双学位，曾在布朗大学与麻省理工学院修读商科课程。",
+  "headline": "Airbnb 联合创始人、设计师",
+  "direct": 2,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Joe-gebbia-2024-cropped.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Ryan Lowry"
+  },
+  "pic": "portraits/joe-gebbia.png"
+}

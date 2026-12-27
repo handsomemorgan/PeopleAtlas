@@ -1,0 +1,596 @@
+{
+  "id": 9,
+  "name": "Stanford University",
+  "zh": "斯坦福大学",
+  "other": [
+    "史丹福大学"
+  ],
+  "hub": "orbit",
+  "city": "斯坦福",
+  "field": "大学",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让科研、工程和创业留在同一片土地",
+  "story": "校方把部分土地长期出租给技术企业，让公司靠近实验室，也给毕业生留下本地就业选择。半导体、网络和人工智能的创业者不断从校园进入相邻产业，企业家又回到学校捐资、教学和投资。",
+  "refs": [
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "links": [
+    11,
+    25,
+    45,
+    154,
+    53,
+    8,
+    153,
+    280,
+    200,
+    134,
+    0,
+    52
+  ],
+  "metric": "1951 年 · 斯坦福研究园起步",
+  "cast": [
+    {
+      "slug": "frederick-terman",
+      "kind": "!",
+      "role": "工程学院院长、后任教务长，鼓励师生创业，推动大学与本地电子产业合作。"
+    },
+    {
+      "slug": "jane-stanford",
+      "kind": "!",
+      "role": "与丈夫共同创校，在早期财政危机中继续支持学校运转。"
+    },
+    {
+      "slug": "fei-fei-li",
+      "kind": "+",
+      "role": "计算机科学教授，领导视觉研究并参与创建 HAI，后兼任大学 AI 事务特别顾问。"
+    },
+    {
+      "slug": "andrew-ng",
+      "kind": "+",
+      "role": "开设机器学习课程并推动网络教育，联合创办 Coursera。"
+    },
+    {
+      "slug": "sergey-brin",
+      "kind": "-",
+      "role": "在计算机科学研究生阶段参与建立 BackRub 和 Google 搜索原型。"
+    },
+    {
+      "slug": "andrej-karpathy",
+      "kind": "-",
+      "role": "读博期间参与设计与讲授 CS231n 视觉课程。"
+    },
+    {
+      "slug": "larry-page",
+      "kind": "-",
+      "role": "把网页链接的结构作为研究课题，与布林共同发展 PageRank。"
+    },
+    {
+      "slug": "james-landay",
+      "kind": "+",
+      "role": "计算机科学教授，从普适计算到人机交互，参与校内 AI 研究组织的整合。"
+    },
+    {
+      "slug": "john-etchemendy",
+      "kind": "^",
+      "role": "哲学教授、前教务长，曾领导语言与信息研究中心。"
+    },
+    {
+      "slug": "christopher-manning",
+      "kind": "^",
+      "role": "语言学与计算机科学荣休教授，研究自然语言理解、词向量与深度学习。"
+    },
+    {
+      "slug": "john-hennessy",
+      "kind": "^",
+      "role": "计算机体系结构研究者，曾任大学校长，后来参与学校 AI 事务咨询。"
+    },
+    {
+      "slug": "justin-johnson",
+      "kind": "?",
+      "role": "在李飞飞指导下完成博士研究，并参与计算机视觉课程教学。"
+    },
+    {
+      "slug": "jim-clark",
+      "kind": "-",
+      "role": "在电气工程系任教期间开发 Geometry Engine，为硅图公司的工作站提供研究基础。"
+    },
+    {
+      "slug": "andy-bechtolsheim",
+      "kind": "?",
+      "role": "攻读博士时设计 SUN 工作站，与同伴将原型转为商业产品。"
+    },
+    {
+      "slug": "jerry-yang",
+      "kind": "?",
+      "role": "从电气工程系研究生创业，后来参加学校董事会治理。"
+    },
+    {
+      "slug": "david-filo",
+      "kind": "?",
+      "role": "攻读电气工程博士时与杨致远共同编制早期网站目录。"
+    },
+    {
+      "slug": "silvana-konermann",
+      "kind": "+",
+      "role": "生物化学助理教授，研究神经退行性疾病的分子机制。"
+    },
+    {
+      "slug": "patrick-hsu",
+      "kind": "+",
+      "role": "病理学助理教授和 Sarafan ChEM-H 教员研究员，结合生命科学与机器学习。"
+    },
+    {
+      "slug": "daphne-koller",
+      "kind": "-",
+      "role": "1995 年开始在斯坦福任教，后来与吴恩达创办 Coursera。"
+    },
+    {
+      "slug": "vik-bajaj",
+      "kind": "+",
+      "role": "在斯坦福放射学与分子影像项目任兼职教授，研究横跨物理测量与生物成像。"
+    },
+    {
+      "slug": "caroline-ellison",
+      "kind": "?",
+      "role": "获得数学学士学位后进入交易行业。"
+    },
+    {
+      "slug": "hosain-rahman",
+      "kind": "?",
+      "role": "在斯坦福认识未来合伙人，两人后来将语音研究做成 Jawbone 产品。"
+    },
+    {
+      "slug": "alexander-asseily",
+      "kind": "?",
+      "role": "在校修读产品设计和机械工程，与拉赫曼共同创业。"
+    },
+    {
+      "slug": "chris-gronet",
+      "kind": "?",
+      "role": "曾在斯坦福学习化学与半导体工艺，后开发光伏设备。"
+    },
+    {
+      "slug": "brian-harrison",
+      "kind": "?",
+      "role": "毕业于化学工程专业，随后承担晶圆制造管理工作。"
+    },
+    {
+      "slug": "safra-catz",
+      "kind": "+",
+      "role": "据甲骨文管理层履历，在斯坦福大学商学院担任讲师。"
+    },
+    {
+      "slug": "sandy-lerner",
+      "kind": "-",
+      "role": "曾负责商学院计算机设施。跨院系联网需求促成思科的创办。"
+    },
+    {
+      "slug": "leonard-bosack",
+      "kind": "-",
+      "role": "曾主管计算机系的计算设施，与商学院的勒纳共同研究网络连接。"
+    },
+    {
+      "slug": "matei-zaharia",
+      "kind": "-",
+      "role": "发表 Delta Lake 系统论文时任职斯坦福，又在伯克利开展研究与教学。"
+    },
+    {
+      "slug": "jonathan-levin",
+      "kind": "*",
+      "role": "经济学家，曾任商学院院长，2024 年起任第十三任校长，关注研究、教育和学术开放。"
+    },
+    {
+      "slug": "vlad-tenev",
+      "kind": "?",
+      "role": "在斯坦福取得数学学士学位，后来联合创办 Robinhood 和数学人工智能公司 Harmonic。"
+    },
+    {
+      "slug": "baiju-bhatt",
+      "kind": "?",
+      "role": "在斯坦福学习物理和数学，后来参与创办 Robinhood 并从事卫星计算项目。"
+    },
+    {
+      "slug": "john-overdeck",
+      "kind": "?",
+      "role": "在斯坦福取得数学学士和统计学硕士学位，后来共同创办 Two Sigma。"
+    },
+    {
+      "slug": "kevin-warsh",
+      "kind": "-",
+      "role": "本科毕业于斯坦福，结束第一段联储理事任期后在胡佛研究所和商学院从事研究与教学。"
+    },
+    {
+      "slug": "bob-medearis",
+      "kind": "%",
+      "role": "在斯坦福学习土木工程，后回校讲授房地产融资，担任兼职教师三十多年。"
+    },
+    {
+      "slug": "myron-scholes",
+      "kind": "+",
+      "role": "1983 年转到斯坦福商学院任金融学教授，后任荣休教授，研究衍生品和风险管理。"
+    },
+    {
+      "slug": "david-velez",
+      "kind": "?",
+      "role": "在斯坦福完成本科和 MBA，后来将投资行业经验用于创办数字银行。"
+    },
+    {
+      "slug": "marcos-galperin",
+      "kind": "?",
+      "role": "1999 年取得 MBA，带着为拉美建设网络交易市场的设想创业。"
+    },
+    {
+      "slug": "ariel-szarfsztejn",
+      "kind": "?",
+      "role": "获斯坦福大学 MBA，加入 Mercado Libre 后从物流部门成长为集团 CEO。"
+    },
+    {
+      "slug": "osvaldo-gimenez",
+      "kind": "?",
+      "role": "取得斯坦福大学 MBA，后来长期掌管 Mercado Pago 及相关金融科技业务。"
+    },
+    {
+      "slug": "fabricio-bloisi",
+      "kind": "?",
+      "role": "在商学院进修，曾创办移动技术投资企业 Movile。"
+    },
+    {
+      "slug": "roberto-setubal",
+      "kind": "?",
+      "role": "1979 年取得工程硕士学位，次年进入伊塔乌银行。"
+    },
+    {
+      "slug": "derrick-rossi",
+      "kind": "-",
+      "role": "2003 至 2007 年在斯坦福做博士后研究，随后到哈佛任教。"
+    },
+    {
+      "slug": "alan-garber",
+      "kind": "-",
+      "role": "在斯坦福获医学学位，后来任教并创建卫生政策及初级医疗研究中心。"
+    },
+    {
+      "slug": "allen-blue",
+      "kind": "-",
+      "role": "从斯坦福毕业后曾在校讲授舞台设计，后来进入互联网产品领域。"
+    },
+    {
+      "slug": "scott-forstall",
+      "kind": "?",
+      "role": "在校学习符号系统与计算机科学，研究方向为人工智能，1992 年取得硕士学位。"
+    },
+    {
+      "slug": "julia-collins",
+      "kind": "?",
+      "role": "毕业于斯坦福大学商学院，此后参与纽约餐饮创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1885",
+      "text": "利兰和简·斯坦福为纪念去世的儿子设立大学。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1891",
+      "text": "学校正式开课，首届学生进入校园。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1930年代",
+      "text": "特曼鼓励学生在本地办企业，惠普成为早期代表。",
+      "refs": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "date": "1951",
+      "text": "斯坦福工业园建立，后来改称斯坦福研究园，企业通过租约进入校方土地。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1970",
+      "text": "成立技术许可办公室，专门评估校内发明、联系企业和管理技术授权。",
+      "refs": [
+        30
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "亨尼斯牵头研究精简指令集，随后创办 MIPS，把处理器研究推向工业应用。",
+      "refs": [
+        52
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "佩奇与布林把搜索原型 BackRub 放到斯坦福网站上，利用链接关系对网页排序。两人随后将项目改名为 Google，1998 年创办公司。",
+      "refs": [
+        4,
+        56
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "亨尼斯接任校长，任内扩展跨学科研究。2016 年卸任后主持研究生奖学金计划。",
+      "refs": [
+        52,
+        1
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "曼宁、彭宁顿与索彻发表 GloVe 论文，利用词语共现统计学习语义表示。",
+      "refs": [
+        53
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "以人为本人工智能研究院成立，把 AI 技术和人文政策研究结合。",
+      "refs": [
+        55
+      ]
+    },
+    {
+      "date": "2024.08",
+      "text": "前商学院院长乔纳森·莱文接任校长。",
+      "refs": [
+        32
+      ]
+    },
+    {
+      "date": "2026.05",
+      "text": "学校宣布合并 HAI 和数据科学团队，沿用 HAI 名称，由詹姆斯·兰迪领导。李飞飞转任校级 AI 特别顾问，与约翰·亨尼斯共同主持顾问委员会。",
+      "refs": [
+        31
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "斯坦福研究园首份土地租约签署满 75 年。园区仍通过长期租约连接校内研究和商业研发。",
+      "refs": [
+        2
+      ]
+    }
+  ]
+}

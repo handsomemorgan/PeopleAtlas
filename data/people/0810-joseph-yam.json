@@ -1,0 +1,122 @@
+{
+  "slug": "joseph-yam",
+  "name": "Joseph Yam",
+  "zh": "任志刚",
+  "role": "首任总裁，参与建立香港的货币管理与银行监管架构。",
+  "org": "Hong Kong Monetary Authority",
+  "orgZh": "香港金融管理局",
+  "field": "货币与银行监管",
+  "hub": "香港",
+  "summary": "任志刚从政府统计和经济分析工作转到货币管理。1983 年，他参与推行香港联系汇率制度，十年后成为香港金管局首任总裁。亚洲金融危机期间，如何在市场剧烈波动时维持港元汇率和金融体系稳定，是其任内的重要考验。",
+  "oids": [
+    209
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "第86届大会 (2018) | 頒授學位典禮 | 香港中文大學",
+      "url": "https://cong.cuhk.edu.hk/hongrads/438?lang=zh_cn"
+    },
+    {
+      "title": "香港金融管理局年報2008 - 總裁委員會",
+      "url": "https://www.hkma.gov.hk/media/chi/publications-and-research/annual-report/2008/06_ce_committee.pdf#page=1"
+    },
+    {
+      "title": "任志",
+      "url": "https://www.hkma.gov.hk/media/chi/publications-and-research/annual-report/2006/ar2006.pdf#page=29"
+    },
+    {
+      "title": "香港金融管理局 - 金管局歡迎陳德霖先生獲委任為金管局下任總裁",
+      "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2009/07/20090717-5/"
+    },
+    {
+      "title": "香港金融管理局 - 常见问题",
+      "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/frequently-asked-questions/banking/q/1/"
+    },
+    {
+      "title": "Hong Kong Monetary Authority - The HKMA",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/"
+    },
+    {
+      "title": "香港金融管理局 - 启动快速支付系统「转数快」",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180917-3/"
+    },
+    {
+      "title": "香港金融管理局总裁履历",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/the-chief-executives-committee/"
+    },
+    {
+      "title": "香港特区政府2019年委任公告",
+      "url": "https://www.info.gov.hk/gia/general/201907/25/P2019072500643.htm"
+    },
+    {
+      "title": "香港特区政府2024年再度委任公告",
+      "url": "https://www.info.gov.hk/gia/general/202407/26/P2024072600197.htm"
+    },
+    {
+      "title": "二零零二年年報摘錄",
+      "url": "https://www.hkma.gov.hk/media/chi/publications-and-research/annual-report/2002/Summary_c.pdf#page=10"
+    },
+    {
+      "title": "香港金融管理局 - 「转数快」开通仪式",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180928-3/"
+    },
+    {
+      "title": "香港金融管理局 - 金管局推进Ensemble项目试行阶段 透过代币化央行货币实现24/7结算",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/11/20261102-5/"
+    }
+  ],
+  "timeline": [
+    [
+      "1971",
+      "加入香港政府，任统计主任。"
+    ],
+    [
+      "1982",
+      "出任首席助理金融司。"
+    ],
+    [
+      "1983",
+      "参与推行联系汇率制度。"
+    ],
+    [
+      "1991",
+      "获任外汇基金管理局局长。"
+    ],
+    [
+      "1993.04",
+      "出任新成立的香港金融管理局首任总裁。"
+    ],
+    [
+      "2009",
+      "卸任，由陈德霖接任。"
+    ]
+  ],
+  "works": [
+    [
+      "货币管理",
+      "参与联系汇率制度的建立，统筹外汇基金管理与银行体系稳定工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 人物回顾",
+      "title": "香港中文大学第八十六届大会赞辞",
+      "desc": "从统计主任到金管局首任总裁的职业轨迹，重点回顾亚洲金融危机。",
+      "url": "https://cong.cuhk.edu.hk/hongrads/438?lang=zh_cn",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1970 年毕业于香港大学，1974 年获荷兰海牙社会学院统计与国民会计文凭。",
+  "headline": "香港金融管理局首任总裁",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Joseph_Yam_UBS.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "UBS Group"
+  },
+  "pic": "portraits/joseph-yam.jpg"
+}

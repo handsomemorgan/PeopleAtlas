@@ -1,0 +1,108 @@
+{
+  "slug": "i-w-burnham-ii",
+  "name": "I. W. Burnham II",
+  "zh": "艾萨克·伯纳姆二世",
+  "role": "创办经纪公司，通过合并建立综合投行业务。",
+  "org": "Drexel Burnham",
+  "orgZh": "德崇证券",
+  "field": "投资银行",
+  "hub": "纽约",
+  "summary": "伯纳姆在大萧条后的纽约开办证券经纪公司，随后通过合并扩大业务。他交出 CEO 和董事长职位后，米尔肯的高收益债部门成为公司增长引擎。伯纳姆后来对这种业务集中提出过警告。",
+  "oids": [
+    198
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "I.W. 'Tubby' Burnham, 93; Founded Securities Firm - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2002-jun-28-me-burnham28-story.html"
+    },
+    {
+      "title": "Vol. 49 No. 1 July 16, 2002",
+      "url": "https://almanac.upenn.edu/archive/v49pdf/020716/071602.pdf#page=4"
+    },
+    {
+      "title": "美国司法部 · 1989 年 9 月德崇证券案",
+      "url": "https://www.justice.gov/sites/default/files/usao/legacy/2010/10/12/usab3709.pdf#page=11"
+    },
+    {
+      "title": "Drexel Burnham Lambert",
+      "url": "https://static.moaf.org/docs/Drexel%20Burnham%20Finding%20Aid.pdf#page=2"
+    },
+    {
+      "title": "Managing the Crisis: The FDIC and RTC Experience, Volume 1: History",
+      "url": "https://www.fdic.gov/resources/publications/managing-the-crisis/documents/managing-the-crisis.pdf#page=281"
+    },
+    {
+      "title": "Drexel Burnham Lambert emerges from bankruptcy - UPI Archives",
+      "url": "https://www.upi.com/Archives/1992/04/30/Drexel-Burnham-Lambert-emerges-from-bankruptcy/2736704606400/"
+    },
+    {
+      "title": "It's Official: Drexel Burnham Is History - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-05-01-fi-1508-story.html"
+    },
+    {
+      "title": "Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000119312508077312/ds1.htm"
+    },
+    {
+      "title": "The Private-Equity Diaries - Wharton Magazine",
+      "url": "https://magazine.wharton.upenn.edu/issues/winter-2012/the-private-equity-diaries/"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "DREXEL ENTERS GUILTY PLEAS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1989/09/12/drexel-enters-guilty-pleas/a09648af-bb97-4e3b-9fe9-a178db95df45/"
+    }
+  ],
+  "timeline": [
+    [
+      "1931",
+      "毕业于沃顿商学院。"
+    ],
+    [
+      "1935",
+      "创立 Burnham & Company。"
+    ],
+    [
+      "1973",
+      "与 Drexel Firestone 合并，卸任 CEO。"
+    ],
+    [
+      "1976",
+      "公司再与朗贝尔集团美国业务合并。"
+    ],
+    [
+      "1984",
+      "卸任董事长。"
+    ],
+    [
+      "2002",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "证券经纪",
+      "从小型经纪公司起步，通过合并把客户分销渠道与投行、研究和交易部门连接起来。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2002 · 追记",
+      "title": "I. W. “Tubby” Burnham, 93, Founded Securities Firm",
+      "desc": "回顾从 1935 年开业到交出经营权的过程，以及他对高收益债业务的担忧。",
+      "url": "https://www.latimes.com/archives/la-xpm-2002-jun-28-me-burnham28-story.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "宾夕法尼亚大学沃顿商学院 1931 届。",
+  "headline": "Burnham & Company 创办人、德崇证券前董事长",
+  "direct": 3,
+  "deceased": true
+}

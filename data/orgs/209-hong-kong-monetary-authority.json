@@ -1,0 +1,135 @@
+{
+  "id": 209,
+  "name": "Hong Kong Monetary Authority",
+  "zh": "香港金融管理局",
+  "other": [],
+  "hub": "asia",
+  "city": "香港",
+  "field": "货币与银行监管",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把汇率、储备和银行结算放在一起",
+  "story": "香港实行联系汇率制度。金管局负责管理外汇基金、维护货币稳定和监督银行，同时建设跨银行清算设施。日常生活里的转数快和国际市场关注的港元流动性，看似毫无关系，背后都要以银行之间可靠的最终结算为基础。",
+  "refs": [
+    {
+      "title": "香港金融管理局 - 常见问题",
+      "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/frequently-asked-questions/banking/q/1/"
+    },
+    {
+      "title": "Hong Kong Monetary Authority - The HKMA",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/"
+    },
+    {
+      "title": "香港金融管理局 - 金管局歡迎陳德霖先生獲委任為金管局下任總裁",
+      "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2009/07/20090717-5/"
+    },
+    {
+      "title": "香港金融管理局 - 启动快速支付系统「转数快」",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180917-3/"
+    },
+    {
+      "title": "香港金融管理局总裁履历",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/the-chief-executives-committee/"
+    },
+    {
+      "title": "香港特区政府2019年委任公告",
+      "url": "https://www.info.gov.hk/gia/general/201907/25/P2019072500643.htm"
+    },
+    {
+      "title": "香港特区政府2024年再度委任公告",
+      "url": "https://www.info.gov.hk/gia/general/202407/26/P2024072600197.htm"
+    },
+    {
+      "title": "二零零二年年報摘錄",
+      "url": "https://www.hkma.gov.hk/media/chi/publications-and-research/annual-report/2002/Summary_c.pdf#page=10"
+    },
+    {
+      "title": "香港金融管理局 - 「转数快」开通仪式",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180928-3/"
+    },
+    {
+      "title": "香港金融管理局 - 金管局推进Ensemble项目试行阶段 透过代币化央行货币实现24/7结算",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/11/20261102-5/"
+    }
+  ],
+  "links": [
+    89,
+    147,
+    94,
+    315
+  ],
+  "metric": "2018 年 9 月 · 转数快启用",
+  "cast": [
+    {
+      "slug": "joseph-yam",
+      "kind": "^",
+      "role": "首任总裁，参与建立香港的货币管理与银行监管架构。"
+    },
+    {
+      "slug": "norman-chan",
+      "kind": "^",
+      "role": "第二任总裁，任内启动转数快，推进人民币业务基础设施。"
+    },
+    {
+      "slug": "eddie-yue",
+      "kind": "*",
+      "role": "创立当年加入，先后管理储备和外事等工作，2019 年出任总裁。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1993",
+      "text": "外汇基金管理局与银行业监理处合并成立金管局，任志刚任首任总裁。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "陈德霖接任，继续推进银行监管与离岸人民币业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "快速支付系统“转数快”启用，银行与电子钱包可以互通。",
+      "refs": [
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "余伟文从副总裁升任总裁，负责货币、储备和银行监管事务。",
+      "refs": [
+        6,
+        5
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "余伟文获再度委任，10 月起任期五年。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.11",
+      "text": "启动 Ensemble 试行阶段，参与机构在受控环境中使用代币化存款进行真实交易，最初通过港元即时支付结算系统完成银行间结算。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "金管局宣布在试行中以代币化央行货币支持银行间全天候结算。参与银行增至 12 家，另有 20 家业界先行者。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

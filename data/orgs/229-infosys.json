@@ -1,0 +1,151 @@
+{
+  "id": 229,
+  "name": "Infosys",
+  "zh": "印孚瑟斯",
+  "other": [],
+  "hub": "india",
+  "city": "班加罗尔",
+  "field": "软件服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把跨时区交付做成可重复的流程",
+  "story": "早期海外客户通常要求软件人员坐在自己办公室里。Infosys 把需求沟通和项目管理留在客户附近，把开发、测试和维护交给印度团队。两地协作需要明确接口和质量标准。公开上市与定期披露又帮助远在海外的客户判断一家承包商能否长期履约。",
+  "refs": [
+    {
+      "title": "Infosys - Company History & Defining Milestones | About Us",
+      "url": "https://www.infosys.com/about/history.html"
+    },
+    {
+      "title": "Infosys - N.R. Narayana Murthy: Founder | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/narayana-murthy.html"
+    },
+    {
+      "title": "Infosys | Global Leader in IT and Consulting - Our Story",
+      "url": "https://www.infosys.com/about/overview.html"
+    },
+    {
+      "title": "Infosys - Shareholder Structure INR | Shares | Investors",
+      "url": "https://www.infosys.com/investors/shares/share-details.html"
+    },
+    {
+      "title": "Board Leadership Structure",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/form20f/documents/form20f-2026.pdf#page=105"
+    },
+    {
+      "title": "Infosys Board Appoints Ashiss Kumar Dash as CEO Designate",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html"
+    },
+    {
+      "title": "Infosys - Ashiss Kumar Dash - CEO Designate | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/ashiss-kumar-dash.html"
+    },
+    {
+      "title": "Additional information on directors recommended for appointment / reappointment as required…",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/agm-notice.pdf#page=20"
+    },
+    {
+      "title": "Infosys · Topaz 服务发布",
+      "url": "https://www.infosys.com/newsroom/press-releases/2023/enterprises-generative-ai.html"
+    },
+    {
+      "title": "Infosys · 2027 财年第二季度业绩",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf#page=1"
+    }
+  ],
+  "links": [
+    230,
+    235,
+    329,
+    365,
+    238,
+    314
+  ],
+  "metric": "1981 年 · 七位工程师以约 250 美元起步",
+  "cast": [
+    {
+      "slug": "n-r-narayana-murthy",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，推动以印度为开发中心的全球交付模式。"
+    },
+    {
+      "slug": "nandan-nilekani",
+      "kind": "*",
+      "role": "联合创始人、前 CEO，离开后参与印度数字身份项目，2017 年回任非执行董事长。"
+    },
+    {
+      "slug": "salil-parekh",
+      "kind": "*",
+      "role": "曾长期从事国际咨询和软件服务，2018 年起领导 Infosys。"
+    },
+    {
+      "slug": "ashiss-kumar-dash",
+      "kind": "+",
+      "role": "主管多个行业业务，2026 年获提名为下任 CEO，拟于 2027 年 4 月接任。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981",
+      "text": "穆尔蒂等七位工程师在浦那创业，初始资金约 250 美元。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "在印度首次公开发行并挂牌。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "发行美国存托股份，在纳斯达克上市，扩大海外投资者基础。",
+      "refs": [
+        4,
+        1
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "联合创始人尼勒卡尼回任非执行董事长，参与治理与领导层交接。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "萨利尔·帕雷克接任 CEO 兼董事总经理，推动数字化和云服务。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2023.05",
+      "text": "发布 Infosys Topaz，把生成式 AI 开发工具、咨询和行业解决方案集中到一项服务中。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "董事会指定阿希什·库马尔·达什为 CEO 接班人，计划于 2027 年 4 月 1 日交接。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布截至 9 月的季度收入 51.45 亿美元。其中 AI 业务占 10.5%，这部分收入环比增长 29%。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

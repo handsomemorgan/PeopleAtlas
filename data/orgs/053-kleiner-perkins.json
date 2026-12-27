@@ -1,0 +1,153 @@
+{
+  "id": 53,
+  "name": "Kleiner Perkins",
+  "zh": "凯鹏华盈",
+  "other": [],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从芯片工程经验到创业公司的董事席",
+  "story": "两名创始人分别来自半导体和惠普体系。早期基金支持尚无成熟市场的基因工程，后来又资助工作站、电商和搜索。投资人进入董事会、帮助寻找高管和后续资金，投资组合中的工程师也成为下一代项目的介绍人。",
+  "refs": [
+    {
+      "title": "Brook Byers | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/brook-byers/"
+    },
+    {
+      "title": "Frank J. Caufield, Co-Founder and Partner (1939-2019) | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/frank-caufield/"
+    },
+    {
+      "title": "Genentech: Pioneering Medical Breakthroughs with Biotechnology | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/genentech/"
+    },
+    {
+      "title": "Google: Organizing the World’s Information and Making It Searchable | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/google/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "Netscape: Bringing the Internet to the World through the Web Browser | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/netscape/"
+    },
+    {
+      "title": "Our New Funds: KP22 and KP Select IV | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/our-new-funds-kp22-select-iv-flex/"
+    }
+  ],
+  "links": [
+    135,
+    52,
+    42,
+    82,
+    25,
+    95,
+    47,
+    41,
+    9,
+    68
+  ],
+  "metric": "1977 年 · 四位合伙人组成 KPCB",
+  "cast": [
+    {
+      "slug": "eugene-kleiner",
+      "kind": "!",
+      "role": "仙童半导体联合创始人，后与珀金斯共同建立风险投资机构。"
+    },
+    {
+      "slug": "tom-perkins",
+      "kind": "!",
+      "role": "在惠普经营计算机业务后转向投资，参与支持基因泰克。"
+    },
+    {
+      "slug": "john-doerr",
+      "kind": "*",
+      "role": "长期合伙人，投资亚马逊与 Google，帮助创始团队引入管理方法。"
+    },
+    {
+      "slug": "brook-byers",
+      "kind": "+",
+      "role": "推动生命科学投资，参与多家生物技术企业的建设。"
+    },
+    {
+      "slug": "vinod-khosla",
+      "kind": "-",
+      "role": "1986 年加盟，投资通信与网络设备，后来独立创办科斯拉创投。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "text": "尤金·克莱纳和汤姆·珀金斯共同成立风险投资机构。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1976",
+      "text": "支持基因泰克的早期创业，进入生物技术投资。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "考菲尔德与拜尔斯加盟，形成 KPCB 的四人署名。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "约翰·杜尔从英特尔转入，参与 Sun 等项目。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1994.09",
+      "text": "投资 Mosaic Communications，这家公司随后更名为 Netscape。杜尔等人把目光从工作站转到浏览器和互联网应用。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "1990年代中期",
+      "text": "投资从网上卖书起步的亚马逊，杜尔开始长期参与这家零售公司的董事会。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "经 Sun 联合创始人介绍，与红杉共同投资 Google。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.03.24",
+      "text": "公布 10 亿美元的第 22 只创业投资基金 KP22，并为成长阶段企业准备合计 25 亿美元的基金。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

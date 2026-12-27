@@ -1,0 +1,126 @@
+{
+  "slug": "mike-sicilia",
+  "name": "Mike Sicilia",
+  "zh": "迈克·西西利亚",
+  "role": "从行业应用业务升任联席 CEO，负责包括医疗软件在内的产品现代化。",
+  "org": "Oracle",
+  "orgZh": "甲骨文",
+  "field": "数据库与云服务",
+  "hub": "奥斯汀 · 硅谷起家",
+  "summary": "迈克·西西利亚随项目管理软件企业 Primavera 被甲骨文收购而加入集团，后来负责行业应用。在医疗等行业，客户需要软件配合已有的业务流程。西西利亚的团队把云服务与人工智能功能放进医生、项目经理等专业用户原有的工作环境。",
+  "oids": [
+    277
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Mike Sicilia | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/mike-sicilia/"
+    },
+    {
+      "title": "Oracle - Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs; S…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "2008",
+      "随 Primavera Systems 加入甲骨文。"
+    ],
+    [
+      "2022",
+      "甲骨文完成对医疗信息系统企业 Cerner 的收购，扩展 Oracle Health 业务。"
+    ],
+    [
+      "2020年代",
+      "主持行业应用业务，推动包括医疗软件在内的产品更新。"
+    ],
+    [
+      "2025.09",
+      "与马古伊尔克共同出任首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "行业软件",
+      "把项目排程、医疗记录等特定场景与云服务结合。软件必须适应行业的数据和工作流程，客户才愿意迁移。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 公司公告",
+      "title": "甲骨文为何同时任命两位 CEO",
+      "desc": "一个岗位来自云基础设施，另一个来自行业软件，公告交代了各自的职责和交接。",
+      "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx",
+      "together": [
+        "clay-magouyrk",
+        "safra-catz"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "美国圣约瑟夫大学计算机科学理学学士。",
+  "headline": "甲骨文联席首席执行官、行业应用负责人",
+  "direct": 3
+}

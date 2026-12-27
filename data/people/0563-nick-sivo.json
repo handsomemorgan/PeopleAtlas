@@ -1,0 +1,87 @@
+{
+  "slug": "nick-sivo",
+  "name": "Nick Sivo",
+  "zh": "尼克·西沃",
+  "role": "技术联合创始人，参与在早期移动网络条件下实现位置共享。",
+  "org": "Loopt",
+  "orgZh": "移动定位社交 Loopt",
+  "field": "互联网",
+  "hub": "山景城",
+  "summary": "西沃与奥特曼在斯坦福求学时一起创业。他负责移动社交产品的技术实现，要在不同运营商、不同型号的手机上实现基于位置的好友发现，同时控制位置的分享范围。",
+  "oids": [
+    15
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Generation GPS - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/generation-gps"
+    },
+    {
+      "title": "Page 58 - Release 2.0: Issue 10 [Book]",
+      "url": "https://www.oreilly.com/library/view/release-2-0-issue/9780596157579/chapter-58.html"
+    },
+    {
+      "title": "Nick Sivo - Crunchbase Person Profile",
+      "url": "https://www.crunchbase.com/person/nick-sivo"
+    },
+    {
+      "title": "Green Dot to Acquire Loopt | Green Dot Corporation",
+      "url": "https://ir.greendot.com/news-releases/news-release-details/green-dot-acquire-loopt"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Green Dot Completes Acquisition of Loopt",
+      "url": "https://ir.greendot.com/node/7186/pdf#page=1"
+    },
+    {
+      "title": "2014 Proxy Statement",
+      "url": "https://ir.greendot.com/static-files/13372ec9-e13a-46f2-9d5f-d5f5aa2cc8c6#page=16"
+    },
+    {
+      "title": "Loopt Service Coming To Sprint | TechCrunch",
+      "url": "https://techcrunch.com/2007/07/17/loopt-service-coming-to-sprint/"
+    },
+    {
+      "title": "TechCrunch · Loopt 在 iPhone 上尝试新的位置社交功能",
+      "url": "https://techcrunch.com/2008/10/01/got-an-iphone-join-the-techcrunch-loopt-mobile-social-network-and-never-be-lonely-again/"
+    },
+    {
+      "title": "Loopt Snags AT&T, Now Available On Every U.S. Carrier | TechCrunch",
+      "url": "https://techcrunch.com/2008/12/18/loopt-snags-att-now-available-on-every-us-carrier/"
+    },
+    {
+      "title": "Check In App Loopt Introduces Loopt Qs, Location Based Q&A Polls | TechCrunch",
+      "url": "https://techcrunch.com/2011/04/20/check-in-app-loopt-announces-loopt-qs-qa-polls-around-local/"
+    },
+    {
+      "title": "Green Dot 年报 · 收购 Loopt 产生的商誉",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001930.pdf#page=79"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "共同创办 Loopt，负责技术开发，团队进入 YC 首批项目。"
+    ],
+    [
+      "2012",
+      "Green Dot 收购 Loopt，位置服务团队转入移动金融场景。"
+    ]
+  ],
+  "works": [
+    [
+      "移动位置共享",
+      "早期产品先在 Boost 手机推出，后来支持多家运营商以及黑莓和 iPhone。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "曾在斯坦福大学学习，创业时休学。",
+  "headline": "联合创始人、首席技术官",
+  "direct": 3
+}

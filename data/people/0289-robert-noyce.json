@@ -1,0 +1,232 @@
+{
+  "slug": "robert-noyce",
+  "name": "Robert Noyce",
+  "zh": "罗伯特·诺伊斯",
+  "role": "联合创始人，曾在仙童参与平面集成电路发明，推动芯片产业化。",
+  "org": "Intel",
+  "orgZh": "英特尔",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "诺伊斯把让·霍尔尼的平面工艺向前推进了一步。他设想在硅片表面用金属线路把元件连接起来，使电路可以整体制造。离开仙童后，他与摩尔创办英特尔，最初押注的是半导体存储器。",
+  "oids": [
+    54,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "Robert N. Noyce",
+      "url": "https://www.computer.org/profiles/robert-noyce"
+    },
+    {
+      "title": "1959: Practical Monolithic Integrated Circuit Concept Patented | The Silicon Engine | Comput…",
+      "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+    },
+    {
+      "title": "ALUMNUS TRIBUTE",
+      "url": "https://www.rle.mit.edu/media/currents/8-2.pdf#page=4"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1949",
+      "毕业于格林内尔学院。"
+    ],
+    [
+      "1953",
+      "完成物理学博士研究。"
+    ],
+    [
+      "1957",
+      "参与创办仙童半导体。"
+    ],
+    [
+      "1959",
+      "提交半导体器件和互连结构专利申请。"
+    ],
+    [
+      "1968",
+      "与摩尔创办英特尔。"
+    ],
+    [
+      "1990",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "平面集成电路",
+      "使器件之间的连线也可在同一块硅片上制作，与基尔比的早期集成工作构成两条关键发明路径。"
+    ],
+    [
+      "英特尔",
+      "组织团队开发可量产的半导体存储产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1959 · 技术史",
+      "title": "平面工艺如何变成单片集成电路",
+      "desc": "计算机历史博物馆介绍诺伊斯的互连构想与霍尔尼平面工艺的联系。",
+      "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/",
+      "together": [
+        "jean-hoerni"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "格林内尔学院物理与数学学士、麻省理工学院物理学博士。",
+  "headline": "仙童与英特尔联合创始人",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Robert_Noyce_with_Motherboard_1959.png",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Intel Free Press"
+  },
+  "pic": "portraits/robert-noyce.png"
+}

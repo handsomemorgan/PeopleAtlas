@@ -1,0 +1,95 @@
+{
+  "name": "John Jumper",
+  "zh": "约翰·江珀",
+  "hub": "伦敦",
+  "org": "Google DeepMind",
+  "orgZh": "谷歌深度思维",
+  "role": "研究负责人、诺贝尔化学奖得主",
+  "field": "人工智能",
+  "summary": "他把物理建模训练带入机器学习团队，领导 AlphaFold 的关键研发工作，推动结构预测成为可用的科研工具。",
+  "education": "范德堡大学数学与物理学学士，剑桥大学理论凝聚态物理学硕士，芝加哥大学化学博士。",
+  "focus": "加入 DeepMind 前曾在 D. E. Shaw Research 工作。博士研究关注如何用计算方法研究复杂分子。进入 DeepMind 后负责跨学科团队协作，研究成果由公开论文和数据库传播。",
+  "timeline": [
+    [
+      "2017",
+      "加入 DeepMind。"
+    ],
+    [
+      "2020",
+      "团队在 CASP14 评测中取得突破。"
+    ],
+    [
+      "2021",
+      "在《自然》发表 AlphaFold 论文。"
+    ],
+    [
+      "2024",
+      "与 Demis Hassabis 共同获得诺贝尔化学奖的一半。"
+    ]
+  ],
+  "works": [
+    [
+      "Highly accurate protein structure prediction with AlphaFold",
+      "第一作者，报告了结构预测系统及其评测结果。"
+    ],
+    [
+      "AlphaFold Protein Structure Database",
+      "团队与欧洲生物信息研究所合作，向研究者开放预测结果。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Google DeepMind｜哈萨比斯与江珀获诺贝尔化学奖",
+      "url": "https://deepmind.google/blog/demis-hassabis-john-jumper-awarded-nobel-prize-in-chemistry/"
+    },
+    {
+      "title": "诺贝尔奖官网 · 2024 年化学奖",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "维基百科 · 约翰·江珀生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/John_M._Jumper"
+    }
+  ],
+  "other": [
+    "DeepMind",
+    "D. E. Shaw Research",
+    "Google"
+  ],
+  "slug": "john-jumper",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:John_Jumper,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "John Sears",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/john-jumper.webp",
+  "reading": [
+    {
+      "type": "2024 · 论文",
+      "title": "Accurate Structure Prediction of Biomolecular Interactions with AlphaFold 3",
+      "desc": "团队将研究对象扩展到不同分子之间的相互作用，给出预测表现与限制。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38718835/",
+      "together": [
+        "demis-hassabis"
+      ]
+    },
+    {
+      "type": "2021 · 论文",
+      "title": "Highly Accurate Protein Structure Prediction with AlphaFold",
+      "desc": "团队在《自然》发表 AlphaFold 结构预测成果，报告在盲测中的准确性及局限。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34265844",
+      "together": [
+        "demis-hassabis"
+      ]
+    }
+  ],
+  "full": true,
+  "oids": [
+    22,
+    145,
+    25,
+    26
+  ],
+  "photo": null
+}

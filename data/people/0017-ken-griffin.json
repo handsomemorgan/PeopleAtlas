@@ -1,0 +1,66 @@
+{
+  "name": "Ken Griffin",
+  "zh": "肯·格里芬",
+  "hub": "迈阿密",
+  "org": "Citadel",
+  "orgZh": "城堡投资",
+  "role": "创始人、首席执行官兼联席首席投资官",
+  "field": "对冲基金",
+  "summary": "从大学宿舍里的交易实践起步，分别创办投资管理机构和电子做市商。",
+  "education": "哈佛大学本科，1989 年毕业。",
+  "focus": "他在大学期间开始研究证券价格和交易机会，毕业次年成立 Citadel。投资管理业务结合金融研究、预测分析和软件工程，为机构投资者管理资产。他也是独立做市商 Citadel Securities 的创始人及非执行董事长，两家公司的业务和管理层各自独立。",
+  "timeline": [
+    [
+      "1986",
+      "在哈佛读书时开始投资。"
+    ],
+    [
+      "1990",
+      "创立 Citadel。"
+    ],
+    [
+      "2000年代初",
+      "与团队发展电子做市业务。"
+    ]
+  ],
+  "works": [
+    [
+      "Citadel",
+      "组织投资团队管理养老金、大学捐赠基金等机构委托的资产。"
+    ],
+    [
+      "Citadel Securities",
+      "投入电子报价和交易系统，通过做市为市场参与者提供流动性。"
+    ]
+  ],
+  "other": [
+    "Citadel Securities"
+  ],
+  "sources": [
+    {
+      "title": "Citadel创始人履历",
+      "url": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+    },
+    {
+      "title": "福布斯｜肯·格里芬人物专页",
+      "url": "https://www.forbes.com/profile/ken-griffin/"
+    },
+    {
+      "title": "Citadel证券·电子交易发展",
+      "url": "https://www.citadelsecurities.com/news-and-insights/jim-esposito/from-the-desk-of-jim-esposito/"
+    }
+  ],
+  "photo": null,
+  "slug": "ken-griffin",
+  "credit": {
+    "url": "https://imageio.forbes.com/specials-images/imageserve/6247575a5af6af682d503f2f/0x0.jpg?format=jpg&crop=1966,1966,x0,y0,safe&height=416&width=416&fit=bounds",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    49,
+    50
+  ]
+}

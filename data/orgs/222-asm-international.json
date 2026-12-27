@@ -1,0 +1,152 @@
+{
+  "id": 222,
+  "name": "ASM International",
+  "zh": "先域",
+  "other": [],
+  "hub": "europe",
+  "city": "阿尔梅勒",
+  "field": "薄膜沉积设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一层原子的厚度，怎样成为独立生意",
+  "story": "光刻负责把图形写出来，沉积设备则负责让极薄的材料均匀覆盖复杂表面。ASM 在合资开启光刻业务后，继续投资原子层沉积。器件从平面变成立体，薄膜在侧壁和深槽里的均匀程度越来越重要，多年前的工艺投入因此找到规模市场。",
+  "refs": [
+    {
+      "title": "Our story | ASM",
+      "url": "https://www.asm.com/our-company/our-story"
+    },
+    {
+      "title": "Annual Report 2025 text",
+      "url": "https://www.asm.com/media/3skhiimk/asm-2025-annual-report.pdf#page=12"
+    },
+    {
+      "title": "Annual Report 2024 text",
+      "url": "https://www.asm.com/media/3xuppljv/annual-report-2024-asm-final.pdf#page=10"
+    },
+    {
+      "title": "Hichem M'Saad | ASM",
+      "url": "https://www.asm.com/investors/corporate-governance-principles/hichem-msaad"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "ASM International appoints Frans van Houten as temporary advisor",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312509058245/dex991.htm"
+    },
+    {
+      "title": "Stichting Hanarth Fonds - About Arthur del Prado",
+      "url": "https://www.hanarthfonds.nl/en/about-arthur-del-prado"
+    },
+    {
+      "title": "ASMI Statutory annual report 2016",
+      "url": "https://www.asm.com/media/xeloot2f/2016_statutory_annual_report.pdf#page=5"
+    },
+    {
+      "title": "ASM · 2026 年第三季度报告",
+      "url": "https://www.asm.com/media/bebbzlnv/20261027-asm-reports-third-quarter-2026-results.pdf#page=1"
+    }
+  ],
+  "links": [
+    218,
+    219,
+    221,
+    30,
+    249
+  ],
+  "metric": "2007 年 · 原子层沉积进入高介电栅极量产",
+  "cast": [
+    {
+      "slug": "arthur-del-prado",
+      "kind": "!",
+      "role": "创办人，领导集团四十年，参与组建 ASML，并在原子层沉积尚未普及时持续投入。"
+    },
+    {
+      "slug": "chuck-del-prado",
+      "kind": "^",
+      "role": "2008 至 2020 年任 CEO，负责业务重组和沉积设备商业扩张。"
+    },
+    {
+      "slug": "benjamin-loh",
+      "kind": "^",
+      "role": "2020 至 2024 年任 CEO，任内扩大先进薄膜设备业务。"
+    },
+    {
+      "slug": "hichem-m-saad",
+      "kind": "*",
+      "role": "原技术负责人，2024 年接任 CEO，参与先进沉积技术和产品路线规划。"
+    },
+    {
+      "slug": "frans-van-houten",
+      "kind": "?",
+      "role": "2009 年受聘为管理委员会提供短期咨询，此前曾领导恩智浦。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1964–1968",
+      "text": "德尔普拉多从荷兰起家，向半导体行业供应设备和材料。创办人传记把起点记在 1964 年，ASM 公司史采用 1968 年。",
+      "refs": [
+        7,
+        1
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "在香港创立 ASM Pacific Technology，拓展半导体封装设备业务。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "与飞利浦成立 ASM Lithography，后者发展成 ASML。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "收购芬兰 Microchemistry，获得原子层沉积研究与设备能力。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "收购韩国 Genitech，补强薄膜工艺。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "Pulsar 设备被用于含铪高介电常数栅极材料的大规模生产。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "原 CTO 希沙姆·穆萨德接任 CEO，继续推进原子层沉积与外延业务。",
+      "refs": [
+        4,
+        2
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "第三季度收入达到 11.59 亿欧元。公司称，先进逻辑产线的设备投资与存储器客户需求共同带动增长。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

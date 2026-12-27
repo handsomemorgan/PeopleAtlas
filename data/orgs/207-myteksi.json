@@ -1,0 +1,101 @@
+{
+  "id": 207,
+  "name": "MyTeksi",
+  "zh": "马来西亚早期叫车服务",
+  "other": [],
+  "hub": "pacific",
+  "city": "吉隆坡",
+  "field": "出租车预约",
+  "state": "更名",
+  "until": "2016",
+  "dead": false,
+  "changed": true,
+  "title": "先让乘客知道谁来接自己",
+  "story": "MyTeksi 是 Grab 的早期产品和地区品牌。乘客曾经只能依靠电话调度或在路边等候，接单司机是谁、多久会到，都难以预知。把车辆位置和身份放进手机界面只是第一步，团队还得逐一说服司机使用智能手机。",
+  "refs": [
+    {
+      "title": "ck0001855612-20241231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855612/000185561225000013/ck0001855612-20241231.htm"
+    },
+    {
+      "title": "Grab | National Library of Singapore Reference Guides",
+      "url": "https://reference.nlb.gov.sg/launch/stories/grab/"
+    },
+    {
+      "title": "MyTeksi receives over US$350 million in additional funding | Grab MY",
+      "url": "https://www.grab.com/my/blog/myteksi-receives-over-us350-million-in-additional-funding/"
+    },
+    {
+      "title": "MyTeksi Celebrates Taxi Drivers | Grab MY",
+      "url": "https://www.grab.com/my/blog/myteksi-celebrates-taxi-drivers-2/"
+    },
+    {
+      "title": "GrabTaxi Rebrands To Grab To Reflect Market Dominance in Southeast Asia",
+      "url": "https://www.grab.com/sg/press/business/grabtaxi-rebrands-to-grab-to-reflect-market-dominance-in-southeast-asia/"
+    }
+  ],
+  "links": [
+    206,
+    342
+  ],
+  "metric": "2012 年 6 月 · 在马来西亚上线",
+  "cast": [
+    {
+      "slug": "anthony-tan",
+      "kind": "^",
+      "role": "发起人之一，早期走访司机、组织吉隆坡市场上线，后来带领集团扩张。"
+    },
+    {
+      "slug": "tan-hooi-ling",
+      "kind": "^",
+      "role": "共同提出叫车服务方案，把乘客安全问题转成预约产品和司机端工作流程。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "陈炳耀和陈慧玲在哈佛商学院创业竞赛中讨论东南亚出租车的安全和调度问题。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "6 月在马来西亚推出 MyTeksi，开始连接乘客和当地出租车司机。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "以 GrabTaxi 品牌进入菲律宾、新加坡和泰国，把同一套叫车服务带到马来西亚以外。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "进入印度尼西亚，区域扩张继续向东南亚人口最多的市场延伸。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "团队在吉隆坡举办司机活动，8 月又公布超过 3.5 亿美元融资，支持区域扩张。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "随集团统一品牌，MyTeksi 和 GrabTaxi 的产品历史汇入 Grab。",
+      "refs": [
+        2,
+        5
+      ]
+    }
+  ]
+}

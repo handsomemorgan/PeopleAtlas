@@ -1,0 +1,137 @@
+{
+  "id": 168,
+  "name": "Zappos",
+  "zh": "美捷步",
+  "other": [],
+  "hub": "pacific",
+  "city": "拉斯维加斯",
+  "field": "鞋服电商",
+  "state": "并入",
+  "until": "2009",
+  "dead": false,
+  "changed": true,
+  "title": "如何在顾客无法试穿时卖鞋",
+  "story": "鞋码不合适的风险让顾客不愿在网上下单。Zappos 用宽松退货、配送与可直接通话的客服降低第一次下单的顾虑，把仓储周转、退换成本和复购率变成同一个经营问题。亚马逊收购后保留了品牌和独立经营团队。",
+  "refs": [
+    {
+      "title": "Amazon.com-Acquires-Zappos.com - US Press Center",
+      "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+    },
+    {
+      "title": "Amazon.com-to-Acquire-Zappos.com - US Press Center",
+      "url": "https://press.aboutamazon.com/2009/7/amazon-com-to-acquire-zappos-com"
+    },
+    {
+      "title": "Zappos Finds the Perfect Fit",
+      "url": "https://www.harbert.auburn.edu/binaries/documents/center-for-ethical-organizational-cultures/cases/zappos.pdf#page=1"
+    },
+    {
+      "title": "Tony Hsieh, founder of Zappos, online shoe retailer, dies at 46 - The Washington Post",
+      "url": "https://www.washingtonpost.com/local/obituaries/tony-hsieh-dead/2020/11/28/9669a22a-3197-11eb-bae0-50bb17126614_story.html"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "哈佛创新实验室对谈",
+      "url": "https://innovationlabs.harvard.edu/articles/alfred-lin"
+    },
+    {
+      "title": "Zappos.com Launches Zappos Adaptive, a Shopping Experience with Functional and Fashionable P…",
+      "url": "https://www.prnewswire.com/news-releases/zapposcom-launches-zappos-adaptive-a-shopping-experience-with-functional-and-fashionable-products-to-make-life-easier-300447009.html"
+    }
+  ],
+  "links": [
+    169,
+    170,
+    68,
+    82,
+    272
+  ],
+  "metric": "2009 年 · 成为亚马逊子公司",
+  "cast": [
+    {
+      "slug": "nick-swinmurn",
+      "kind": "^",
+      "role": "创始人，通过实地拍照、接单再采购验证网上卖鞋需求。"
+    },
+    {
+      "slug": "tony-hsieh",
+      "kind": "!",
+      "role": "早期投资人兼长期 CEO，把配送、退货与客服文化作为主要竞争手段。"
+    },
+    {
+      "slug": "alfred-lin",
+      "kind": "^",
+      "role": "曾任财务负责人、运营负责人及董事长，负责扩张中的成本和组织管理。"
+    },
+    {
+      "slug": "jeff-bezos",
+      "kind": "?",
+      "role": "收购方亚马逊创始人，支持保留 Zappos 品牌文化。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "尼克·斯温默恩因线下选鞋不便，尝试把鞋店的库存搬到网上。",
+      "refs": [
+        3,
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "早期投资人谢家华进入经营团队，逐步把客户服务放在品牌中心。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "把总部迁往拉斯维加斯，当地有更多熟悉呼叫中心业务的员工，方便扩充客服队伍。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "林君睿加入，先后承担财务、运营和董事会职责。",
+      "refs": [
+        5,
+        3
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "报道称年销售额达到 10 亿美元。鞋类电商用免费送退和客服降低无法当场试穿带来的顾虑。",
+      "refs": [
+        4,
+        3
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "亚马逊完成收购，Zappos 以子公司形式继续运作。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2017.04",
+      "text": "推出 Zappos Adaptive，把易穿脱、可适配矫形器等特性的鞋款集中展示，用户可以直接按穿戴需求选购。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "谢家华卸任 CEO，同年去世，结束约二十年的领导期。",
+      "refs": [
+        4
+      ]
+    }
+  ]
+}

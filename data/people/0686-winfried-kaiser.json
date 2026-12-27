@@ -1,0 +1,123 @@
+{
+  "slug": "winfried-kaiser",
+  "name": "Winfried Kaiser",
+  "zh": "温弗里德·凯泽",
+  "role": "光刻光学工程研究人员，参与高数值孔径 EUV 光学系统的早期方案和论文。",
+  "org": "Zeiss SMT",
+  "orgZh": "蔡司半导体制造技术",
+  "field": "光刻光学",
+  "hub": "奥伯科亨",
+  "summary": "凯泽在蔡司从事投影光学开发，早期推动欧洲研究机构与设备厂商协作研究极紫外光刻。浸没式光刻与后来的极紫外光刻采用不同方法提高分辨率，他的工作覆盖了这两次技术变化。",
+  "oids": [
+    223
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Winfried Kaiser mit dem SPIE Frits Zernike Award ausgezeichnet",
+      "url": "https://www.zeiss.de/semiconductor-manufacturing-technology/news-und-events/smt-pressemeldung/winfried-kaiser-mit-dem-spie-frits-zernike-award-ausgezeichnet.html"
+    },
+    {
+      "title": "Winfried Kaiser honored with the SPIE Frits Zernike Award for Microlithography",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/winfried-kaiser-honored-with-the-spie-frits-zernike-award-for-microlithography.html"
+    },
+    {
+      "title": "PROCEEDINGS OF SPIESPIEDigitalLibrary.org/conference-proceedings-of-spieHigh-NA EUV lithogra…",
+      "url": "https://doi.org/10.1117/12.2543308"
+    },
+    {
+      "title": "Team 3 - 2007 | Deutscher Zukunftspreis",
+      "url": "https://www.deutscher-zukunftspreis.de/en/team-3-2007"
+    },
+    {
+      "title": "Development of Photolithography for Semiconductor Manufacturing – A Review | IEEE Journals &…",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11328068/authors"
+    },
+    {
+      "title": "About us as company & team | ZEISS Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html"
+    },
+    {
+      "title": "Lithography optics - How it all began | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/lithography-optics.html"
+    },
+    {
+      "title": "History of ZEISS subsidiaries | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/history-of-zeiss-subsidiaries.html"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "Deutscher Zukunftspreis 2020 won by ZEISS SMT EUV team",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/c/2020-deutscher-zukunftspreis-euv-won-by-zeiss-smt.html"
+    },
+    {
+      "title": "Anniversary 50 Years of Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/anniversary-50-years-smt.html"
+    },
+    {
+      "title": "High-NA-EUV Lithography: the next EUV generation | ZEISS SMT",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/high-na-euv-lithography.html"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "蔡司 · 光学设备研发与服务基地扩张",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/smt-capacity-expansion.html"
+    },
+    {
+      "title": "蔡司 · EUV 掩模检测设备",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/aims-euv-3-0-global-footprint.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1982",
+      "以研究人员身份进入蔡司。"
+    ],
+    [
+      "1995",
+      "发起欧洲极紫外光刻合作。"
+    ],
+    [
+      "2007",
+      "随光刻光学团队入围德国未来奖。"
+    ],
+    [
+      "2020",
+      "获国际光学工程学会的弗里茨·泽尼克微光刻奖，时任蔡司半导体制造技术部门产品战略负责人。"
+    ]
+  ],
+  "works": [
+    [
+      "光刻光学",
+      "与蔡司和阿斯麦的工程师联合撰文，介绍如何把更大的数值孔径用于下一代投影系统。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · SPIE 会议论文",
+      "title": "High-NA EUV lithography optics becomes reality",
+      "desc": "从光学方案到实际部件，讨论高数值孔径系统为什么需要改变投影设计。",
+      "url": "https://doi.org/10.1117/12.2543308",
+      "together": [
+        "peter-kurz"
+      ]
+    },
+    {
+      "type": "2020 · 获奖记录",
+      "title": "SPIE Frits Zernike Award for Microlithography",
+      "desc": "蔡司回顾凯泽在光刻分辨率和跨机构研发合作上的贡献。",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/winfried-kaiser-honored-with-the-spie-frits-zernike-award-for-microlithography.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "蔡司技术院士、光刻光学研究者",
+  "direct": 5
+}

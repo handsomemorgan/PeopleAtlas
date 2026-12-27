@@ -1,0 +1,337 @@
+{
+  "slug": "vik-bajaj",
+  "name": "Vik Bajaj",
+  "zh": "维克·巴贾杰",
+  "role": "联合创始人兼联席 CEO，曾参与创办谷歌生命科学业务 Verily，关注科研和工程流程的自动化。",
+  "org": "Project Prometheus",
+  "orgZh": "普罗米修斯",
+  "field": "工程人工智能",
+  "hub": "旧金山",
+  "summary": "巴贾杰早期研究如何提高核磁共振的灵敏度，后来在谷歌生命科学团队和 GRAIL 组织研发。转到 Foresite 后，他兼做生命科学投资与实验室建设。创办 Prometheus 时，他把兴趣扩展到如何让计算模型参与机器设计、制造和试验。",
+  "oids": [
+    176,
+    9
+  ],
+  "other": [
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "Functional and shunt states of bacteriorhodopsin resolved by 250 GHz dynamic nuclear polariz…",
+      "url": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Functional-and-shunt-states-of-bacteriorhodopsin/9923958491301921?institution=01BRAND_INST"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Foresite Capital Raises $969 Million to Invest in Early to Late-Stage Companies Transforming…",
+      "url": "https://www.foresitecapital.com/news/press-releases/foresite-capital-raises-969-million-to-invest-in-early-to-late-stage-companies-transforming-healthcare/"
+    },
+    {
+      "title": "Healthcare Investment Firm Foresite Capital Announces Four New Executives – Foresite Capital",
+      "url": "https://www.foresitecapital.com/news/press-releases/863/"
+    },
+    {
+      "title": "Meet Vikram \"Vik\" Bajaj, Jeff Bezos' Co-CEO For Ambitious AI Startup",
+      "url": "https://www.ndtv.com/india-news/meet-vikram-vik-bajaj-jeff-bezos-s-co-ceo-at-project-prometheus-9656392"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "Jeff Bezos to co-lead AI startup in first operational role since Amazon, NYT reports By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/jeff-bezos-to-colead-ai-startup-in-first-operational-role-since-amazon-nyt-reports-4361881"
+    },
+    {
+      "title": "Jeff Bezos's Prometheus raises $12B to build an 'artificial general engineer' for the physic…",
+      "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/"
+    },
+    {
+      "title": "Bezos' AI startup Prometheus raises $12B at $41B valuation, and the CEOs explain what they'r…",
+      "url": "https://www.geekwire.com/2026/bezos-ai-startup-prometheus-raises-12b-at-41b-valuation-and-the-ceos-explain-what-theyre-doing/"
+    },
+    {
+      "title": "Prometheus, the industrial AI startup from Jeff Bezos, is now worth $41 billion",
+      "url": "https://www.axios.com/2026/06/11/prometheus-bezos-industrial-ai"
+    },
+    {
+      "title": "Jeff Bezos reportedly wants $100 billion to buy and transform old manufacturing firms with A…",
+      "url": "https://techcrunch.com/2026/03/19/jeff-bezos-reportedly-wants-100-billion-to-buy-and-transform-old-manufacturing-firms-with-ai/"
+    },
+    {
+      "title": "The American Dynamism 50 2026: Production is Deterrence | Andreessen Horowitz",
+      "url": "https://a16z.com/american-dynamism-50-2026/"
+    },
+    {
+      "title": "亚马逊 · 2026 年股东大会委托书中的贝索斯任职时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "与同事在《美国国家科学院院刊》发表细菌视紫红质光循环研究。"
+    ],
+    [
+      "谷歌时期",
+      "参与创办后来成为 Verily 的生命科学业务，任首席科学家。"
+    ],
+    [
+      "此后",
+      "在肿瘤早筛公司 GRAIL 任首席科学家，后联合创办 Foresite Labs。"
+    ],
+    [
+      "2025",
+      "与杰夫·贝索斯共同领导 Project Prometheus。"
+    ]
+  ],
+  "works": [
+    [
+      "核磁共振",
+      "团队用动态核极化提高信号强度，区分蛋白质在光反应中的中间状态。"
+    ],
+    [
+      "技术投资",
+      "在 Foresite Capital 评估精准医疗和生命科学领域的投资机会。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2009 · 合著论文",
+      "title": "Functional and shunt states of bacteriorhodopsin resolved by 250 GHz dynamic nuclear polarization–enhanced solid-state NMR",
+      "desc": "论文用增强灵敏度的固态核磁共振，辨别光照后存量很低、难以分开的蛋白质中间状态。",
+      "url": "https://scholarworks.brandeis.edu/esploro/outputs/journalArticle/Functional-and-shunt-states-of-bacteriorhodopsin/9923958491301921?institution=01BRAND_INST",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Prometheus 联合创始人、联席 CEO",
+  "direct": 5
+}

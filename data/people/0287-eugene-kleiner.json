@@ -1,0 +1,158 @@
+{
+  "slug": "eugene-kleiner",
+  "name": "Eugene Kleiner",
+  "zh": "尤金·克莱纳",
+  "role": "仙童半导体联合创始人，后与珀金斯共同建立风险投资机构。",
+  "org": "Kleiner Perkins",
+  "orgZh": "凯鹏华盈",
+  "field": "风险投资",
+  "hub": "门洛帕克",
+  "summary": "克莱纳从西部电气转入肖克利实验室，再与七名同事一起创办仙童。创办芯片企业需要资金购买昂贵设备，还要承受生产初期良率不足的风险。这种亲身经验影响了他后来作为风险投资人评估创业团队的方式。",
+  "oids": [
+    53,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "Eugene Kleiner Obituary (2003) - New York, NY - New York Times",
+      "url": "https://www.legacy.com/us/obituaries/nytimes/name/eugene-kleiner-obituary?id=29746220"
+    },
+    {
+      "title": "People | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/people/"
+    },
+    {
+      "title": "Eugene Kleiner | The Independent | The Independent",
+      "url": "https://www.independent.co.uk/news/obituaries/eugene-kleiner-37690.html"
+    },
+    {
+      "title": "Brook Byers | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/brook-byers/"
+    },
+    {
+      "title": "Frank J. Caufield, Co-Founder and Partner (1939-2019) | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/frank-caufield/"
+    },
+    {
+      "title": "Genentech: Pioneering Medical Breakthroughs with Biotechnology | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/genentech/"
+    },
+    {
+      "title": "Google: Organizing the World’s Information and Making It Searchable | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/google/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "Netscape: Bringing the Internet to the World through the Web Browser | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/netscape/"
+    },
+    {
+      "title": "Our New Funds: KP22 and KP Select IV | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/our-new-funds-kp22-select-iv-flex/"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "离开奥地利，随家人迁往美国，在西部电气工作。"
+    ],
+    [
+      "1956",
+      "到加州加入肖克利实验室。"
+    ],
+    [
+      "1957",
+      "与诺伊斯、摩尔等人共同创立仙童半导体。"
+    ],
+    [
+      "1972",
+      "与汤姆·珀金斯创办凯鹏华盈。"
+    ]
+  ],
+  "works": [
+    [
+      "仙童半导体",
+      "与同伴将实验室团队组织成独立制造企业，参与硅晶体管产业化。"
+    ],
+    [
+      "风险投资",
+      "把工程管理经验带进早期投资，协助技术团队寻找建厂和扩张所需的资本。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "仙童与凯鹏华盈联合创始人",
+  "direct": 3,
+  "deceased": true
+}

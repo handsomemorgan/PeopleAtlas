@@ -1,0 +1,106 @@
+{
+  "slug": "brook-byers",
+  "name": "Brook Byers",
+  "zh": "布鲁克·拜尔斯",
+  "role": "推动生命科学投资，参与多家生物技术企业的建设。",
+  "org": "Kleiner Perkins",
+  "orgZh": "凯鹏华盈",
+  "field": "风险投资",
+  "hub": "门洛帕克",
+  "summary": "拜尔斯受过电气工程和工商管理训练。进入风险投资行业后，他把一部分时间放在公司成立前后，协助科研型创业者组建团队、找第一批管理者，必要时自己先担任总裁。",
+  "oids": [
+    53
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Brook Byers | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/brook-byers/"
+    },
+    {
+      "title": "Frank J. Caufield, Co-Founder and Partner (1939-2019) | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/frank-caufield/"
+    },
+    {
+      "title": "Byers.book",
+      "url": "https://digicoll.lib.berkeley.edu/record/103443/files/byers_brook.pdf#page=20"
+    },
+    {
+      "title": "Genentech: Pioneering Medical Breakthroughs with Biotechnology | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/genentech/"
+    },
+    {
+      "title": "Google: Organizing the World’s Information and Making It Searchable | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/google/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "Netscape: Bringing the Internet to the World through the Web Browser | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/netscape/"
+    },
+    {
+      "title": "Our New Funds: KP22 and KP Select IV | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/our-new-funds-kp22-select-iv-flex/"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "开始从事风险投资。"
+    ],
+    [
+      "1977",
+      "加入凯鹏华盈，姓氏成为 KPCB 中的 B。"
+    ],
+    [
+      "1982",
+      "接触正在融资的游戏公司 Electronic Arts。"
+    ],
+    [
+      "1984",
+      "组建专门的生命科学投资团队。"
+    ]
+  ],
+  "works": [
+    [
+      "企业孵化",
+      "先后在四家由凯鹏华盈孵化的生物技术公司担任创始总裁及董事长，这几家公司后来均上市。"
+    ],
+    [
+      "专业化投资",
+      "将医疗、生命科学和生物技术投资集中交给专门团队判断。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "投资史 · 凯鹏华盈",
+      "title": "Genentech: Pioneering Medical Breakthroughs",
+      "desc": "由机构回顾基因泰克的早期融资与治理，了解专门的生命科学投资团队成立前的行业背景。",
+      "url": "https://www.kleinerperkins.com/perspectives/genentech/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "佐治亚理工学院电气工程学士、斯坦福大学工商管理硕士。",
+  "headline": "生命科学投资合伙人",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Brook_Byers.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "David 'Doc' Searls"
+  },
+  "pic": "portraits/brook-byers.jpg"
+}

@@ -1,0 +1,165 @@
+{
+  "id": 274,
+  "name": "Blockbuster",
+  "zh": "百视达",
+  "other": [],
+  "hub": "ashes",
+  "city": "达拉斯",
+  "field": "影视媒体",
+  "state": "收缩",
+  "until": "2014",
+  "dead": false,
+  "changed": true,
+  "title": "最后一家店和消失的连锁网络",
+  "story": "百视达的门店越密集，顾客租碟越方便。邮寄订阅和在线播放出现后，同一批租约和门店人员却成了固定支出。公司确实推出过邮寄业务，但同时养两套渠道需要现金。直营网络最终消失，独立特许店仍能沿用招牌。",
+  "refs": [
+    {
+      "title": "Last Blockbuster Video Store in the U.S.",
+      "url": "https://www.oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/pdf/#page=1"
+    },
+    {
+      "title": "Who really killed Blockbuster?",
+      "url": "https://www.retaildive.com/news/who-really-killed-blockbuster/564314/"
+    },
+    {
+      "title": "Blockbuster to End Domestic Retail, DVD By Mail Services",
+      "url": "https://newsroom.notified.com/dish-tv/posts/pressreleases/blockbuster-to-end-domestic-retail-dvd-by-mai"
+    },
+    {
+      "title": "A timeline of Blockbuster's ride from megahit to flop",
+      "url": "https://www.retaildive.com/news/a-timeline-of-blockbusters-ride-from-megahit-to-flop/564305/"
+    },
+    {
+      "title": "First Blockbuster store opens | October 19, 1985 | HISTORY",
+      "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+    },
+    {
+      "title": "Academy of Achievement H Wayne Huizenga | SMEI",
+      "url": "https://smei.org/mission/aboutacademy/honoreesacademy/wayne_huizenga/"
+    },
+    {
+      "title": "Blockbuster CEO to leave in &#0039;07",
+      "url": "https://www.inquirer.com/philly/business/20070321_Blockbuster_CEO_to_leave_in_07.html"
+    },
+    {
+      "title": "How I Did It: Blockbuster’s Former CEO on Sparring with an Activist Shareholder",
+      "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder"
+    },
+    {
+      "title": "Blockbuster 向美国证交会提交的在线租赁业务报道",
+      "url": "https://www.sec.gov/Archives/edgar/data/905895/000119312505049476/d425.htm"
+    },
+    {
+      "title": "Blockbuster adds to online rental program - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2006-nov-02-fi-briefs2x.6-story.html"
+    },
+    {
+      "title": "DISH Network Completes Acquisition of Blockbuster Assets",
+      "url": "https://www.prnewswire.com/news-releases/dish-network-completes-acquisition-of-blockbuster-assets-120735549.html"
+    },
+    {
+      "title": "Experience: I manage the last Blockbuster in the world | Life and style | The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2019/may/17/i-manager-the-last-blockbuster-store-in-the-world"
+    }
+  ],
+  "links": [
+    166,
+    267
+  ],
+  "metric": "2014 年 · 美国直营租赁网络关闭",
+  "cast": [
+    {
+      "slug": "david-cook",
+      "kind": "^",
+      "role": "创始人，利用数据库提高录像带门店的库存可见度。"
+    },
+    {
+      "slug": "wayne-huizenga",
+      "kind": "!",
+      "role": "接手后的扩张者，通过并购和加盟把门店复制到全美。"
+    },
+    {
+      "slug": "john-antioco",
+      "kind": "-",
+      "role": "前 CEO，尝试用线上订阅与线下还片联动，回应邮寄租赁的竞争。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1985",
+      "text": "戴维·库克在达拉斯开出首店，用计算机跟踪库存和租借。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "休伊曾加等人入股，创始人离开，连锁扩张加速。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "维亚康姆收购连锁企业，百视达继续铺设门店。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "曾主持 Circle K 重组的安蒂奥科接任，十年后离开。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "公司上线网络租碟，和 Netflix 的邮寄订阅正面竞争。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "Total Access 允许网上订片的用户在实体门店换片，以缩短等待时间。",
+      "refs": [
+        7,
+        10
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "债务与门店经营压力使其进入破产保护。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2011.04",
+      "text": "4 月 26 日，DISH 宣布完成对百视达大部分资产的收购。原上市公司和被接手的门店网络走向不同结局。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "美国直营租赁门店及邮寄租碟业务终止。独立加盟店可以继续经营。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "澳大利亚珀斯门店关闭后，俄勒冈州本德的特许店成为最后一家。店长的回忆记录了这个地方生意的延续。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

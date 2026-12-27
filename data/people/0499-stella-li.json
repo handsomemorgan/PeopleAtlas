@@ -1,0 +1,107 @@
+{
+  "slug": "stella-li",
+  "name": "Stella Li",
+  "zh": "李柯",
+  "role": "集团执行副总裁，参与拓展国际客户和海外市场，负责多地汽车业务落地。",
+  "org": "BYD",
+  "orgZh": "比亚迪",
+  "field": "新能源汽车与电池",
+  "hub": "深圳",
+  "summary": "李柯加入比亚迪时，公司卖的是充电电池。她从市场、销售做起，后来管理电子制造业务和美洲市场。汽车出海需要同时处理经销、售后和本地生产，巴西工厂下线首辆车是这一进程中的一个节点。",
+  "oids": [
+    177
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Directors, Supervisors and Senior Management",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0326/2024032602560_c.pdf#page=60"
+    },
+    {
+      "title": "Vice-Presidente Executiva da BYD, Stella Li, é eleita Personalidade Mundial do Ano no setor…",
+      "url": "https://www.byd.com/br/noticias-byd-brasil/vice-presidente-executiva-da-byd--stella-li--e-eleita-personalid"
+    },
+    {
+      "title": "First BYD 100% Electric Vehicle Rolls off the Line in Brazil",
+      "url": "https://www.byd.com/en/news-list/First-BYD-Electric-Vehicle-Rolls-off-the-Line-in-Brazil.html"
+    },
+    {
+      "title": "比亚迪股份有限公司 2025 年年度报告全文",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF?n=%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=60"
+    },
+    {
+      "title": "Hello! We are BYD!",
+      "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+    },
+    {
+      "title": "About BYD Group | Company Profile",
+      "url": "https://www.bydglobal.com/en/about"
+    },
+    {
+      "title": "Wang Chuanfu - BYD",
+      "url": "https://media.byd.com/wang-chuanfu/?lang=eng"
+    },
+    {
+      "title": "比亚迪 · 2025 年 12 月产销快报",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-1/2026-01-05/11897406.PDF#page=1"
+    },
+    {
+      "title": "Stella Li - BYD",
+      "url": "https://media.byd.com/stella-li/?lang=eng"
+    },
+    {
+      "title": "Stella Li Honored with the Xataka Legend 2025 Award for Her Leadership in Global Sustainable…",
+      "url": "https://www.byd.com/mea/news-list/stella-li-honored-with-the-xataka-legend-2025-award-for-her-leadership-in-global-sustainable-mobility.html"
+    },
+    {
+      "title": "电动化上半场完美收官：比亚迪发布第二代刀片电池及闪充技术",
+      "url": "https://www.byd.com/cn/detail617"
+    },
+    {
+      "title": "比亚迪 · 2026 年 11 月产销快报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103292_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1992",
+      "从复旦大学毕业，曾在亚洲资源工作。"
+    ],
+    [
+      "1996.09",
+      "加入比亚迪电池业务，历任市场部经理、销售总经理。"
+    ],
+    [
+      "电子业务",
+      "任比亚迪电子执行董事及行政总裁。"
+    ],
+    [
+      "汽车业务",
+      "任集团执行副总裁兼美洲地区总裁。"
+    ],
+    [
+      "2025",
+      "获世界汽车大奖年度人物称号。"
+    ]
+  ],
+  "works": [
+    [
+      "美洲市场",
+      "推动从进口整车销售走向本地组装，2025 年巴西卡马萨里工厂下线首辆 Dolphin Mini。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 行业奖项",
+      "title": "世界汽车大奖年度人物",
+      "desc": "比亚迪巴西团队介绍授奖背景及李柯参与的国际业务。",
+      "url": "https://www.byd.com/br/noticias-byd-brasil/vice-presidente-executiva-da-byd--stella-li--e-eleita-personalid",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "复旦大学统计学学士。",
+  "headline": "比亚迪执行副总裁、美洲地区总裁",
+  "direct": 3
+}

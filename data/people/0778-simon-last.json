@@ -1,0 +1,107 @@
+{
+  "slug": "simon-last",
+  "name": "Simon Last",
+  "zh": "西蒙·拉斯特",
+  "role": "联合创始人，参与京都时期的产品重写，此后负责 AI 相关开发。",
+  "org": "Notion",
+  "orgZh": "Notion 工作空间",
+  "field": "协作软件",
+  "hub": "旧金山 · 京都",
+  "summary": "西蒙·拉斯特既做工程也做设计。京都重写期间，赵伊凡反复推敲页面，他把可组合的编辑器做成稳定产品。后来他开始试验如何让语言模型在用户正在编辑的内容上执行摘要、改写或生成草稿。",
+  "oids": [
+    285
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Simon Last",
+      "url": "https://simonlast.org/"
+    },
+    {
+      "title": "Report: Notion Business Breakdown & Founding Story | Contrary Research",
+      "url": "https://research2.contrary.com/company/notion"
+    },
+    {
+      "title": "Notion CEO Ivan Zhao: Augmenting Human Intellect | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/notion-spotlight"
+    },
+    {
+      "title": "Four key elements to building an AI team",
+      "url": "https://www.notion.com/ja/blog/four-key-elements-to-building-an-ai-team"
+    },
+    {
+      "title": "February 22, 2023 – Notion 2.21: Notion AI, for everyone",
+      "url": "https://www.notion.com/releases/2023-02-22"
+    },
+    {
+      "title": "How Notion pulled itself back from the brink of failure | Figma Blog",
+      "url": "https://www.figma.com/blog/design-on-a-deadline-how-notion-pulled-itself-back-from-the-brink-of-failure/"
+    },
+    {
+      "title": "Notion is now in Japanese! みなさん、こんにちは！",
+      "url": "https://www.notion.com/blog/notion-launching-in-japanese"
+    },
+    {
+      "title": "Notion: The $10 billion startup wants to build your AI everything app",
+      "url": "https://www.forbes.com.au/news/innovation/notion-wants-to-build-your-ai-everything-app/"
+    },
+    {
+      "title": "The Most Innovative Companies No Longer Rely On Product Roadmaps Due To AI",
+      "url": "https://www.forbes.com/sites/josipamajic/2026/04/22/the-most-innovative-companies-no-longer-rely-on-product-roadmaps-due-to-ai/"
+    },
+    {
+      "title": "100 Million of You",
+      "url": "https://www.notion.com/blog/100-million-of-you"
+    },
+    {
+      "title": "Notion、「2022年度グッドデザイン・ベスト100 」を受賞 | Notion Labs Japan合同会社のプレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000088144.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在空间望远镜科学研究所和 Nebula 从事软件工程。"
+    ],
+    [
+      "2013",
+      "与赵伊凡共同创办 Notion。"
+    ],
+    [
+      "2015",
+      "到京都重新开发，重构早期产品。"
+    ],
+    [
+      "2016",
+      "重做后的版本推出。"
+    ],
+    [
+      "2018",
+      "团队进一步加入数据库与多种视图。"
+    ],
+    [
+      "2023",
+      "Notion AI 向用户开放，创始团队继续扩充人工智能工程力量。"
+    ]
+  ],
+  "works": [
+    [
+      "编辑器里的助手",
+      "模型要用当前页面和选中文字理解任务，还要把结果放回用户能修改、撤销和继续编辑的位置。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工程团队 · Notion",
+      "title": "搭建人工智能团队的四个关键因素",
+      "desc": "团队成员回顾拉斯特何时开始制作原型，及产品如何从试验走向发布。",
+      "url": "https://www.notion.com/ja/blog/four-key-elements-to-building-an-ai-team",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "马里兰大学计算机科学专业。",
+  "headline": "Notion 联合创始人、工程与人工智能产品负责人",
+  "direct": 5
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "guillaume-luccisano",
+  "name": "Guillaume Luccisano",
+  "zh": "纪尧姆·吕奇萨诺",
+  "role": "联合创始人、工程师，参与移动端视频拍摄与分享服务研发。",
+  "org": "Socialcam",
+  "orgZh": "移动视频 Socialcam",
+  "field": "视频平台",
+  "hub": "旧金山",
+  "summary": "吕奇萨诺在 Socialcam 负责工程，帮助用户完成手机拍摄、上传和分享。公司被 Autodesk 收购后，他与巴特拉姆再次创业，把在线产品的试验方法用于技术招聘。后来还参与美法两地创业公司的天使投资。",
+  "oids": [
+    132
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Guillaume Luccisano | 3x YC Founder | Yuma AI CEO",
+      "url": "https://guillaume-luccisano.com/"
+    },
+    {
+      "title": "Socialcam: The easiest way to share videos with friends and family.",
+      "url": "https://www.ycombinator.com/companies/socialcam"
+    },
+    {
+      "title": "Autodesk Signs Agreement to Acquire Socialcam | Autodesk, Inc.",
+      "url": "https://investors.autodesk.com/news-releases/news-release-details/autodesk-signs-agreement-acquire-socialcam"
+    },
+    {
+      "title": "Socialcam",
+      "url": "https://en.wikipedia.org/wiki/Socialcam"
+    },
+    {
+      "title": "After A Hot Start, Justin.tv Spins Off Socialcam, Its 'Instagram for Video' | TechCrunch",
+      "url": "https://techcrunch.com/2011/08/29/after-a-hot-start-justin-tv-spins-off-socialcam-its-instagram-for-video/"
+    },
+    {
+      "title": "Mobile Video Sharing App Socialcam Acquired By Autodesk For $60 Million | TechCrunch",
+      "url": "https://techcrunch.com/2012/07/17/socialcam-autodesk-60-million/"
+    },
+    {
+      "title": "Socialcam ปิดให้บริการแล้ว | Blognone",
+      "url": "https://www.blognone.com/node/74259"
+    },
+    {
+      "title": "YC个人档案",
+      "url": "https://www.ycombinator.com/people/michael-seibel"
+    },
+    {
+      "title": "Socialcam Surpasses 1 Million Downloads, Now Lets Users Trim The Fat | TechCrunch",
+      "url": "https://techcrunch.com/2011/07/15/socialcam-surpasses-1-million-downloads-now-lets-users-trim-the-fat/"
+    },
+    {
+      "title": "Socialcam Crosses 2M Downloads, Adds (Wait For It...) Video Filters! | TechCrunch",
+      "url": "https://techcrunch.com/2011/10/05/socialcam-crosses-2m-downloads-adds-wait-for-it-video-filters/"
+    },
+    {
+      "title": "Autodesk · 2012 年 10 月末季度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939712000023/adsk-10x31x2012x10q.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2011",
+      "与迈克尔·塞贝尔和巴特拉姆共同创办 Socialcam，担任工程副总裁。"
+    ],
+    [
+      "2012",
+      "公司进入 YC 冬季批次，后以约 6,000 万美元被 Autodesk 收购。"
+    ],
+    [
+      "2015",
+      "共同创建工程师招聘平台 Triplebyte，进入 YC 夏季批次。"
+    ],
+    [
+      "2022年底",
+      "开始在新产品中试验大型语言模型。"
+    ]
+  ],
+  "works": [
+    [
+      "移动视频",
+      "缩短从手机拍摄到发布给朋友的流程。"
+    ],
+    [
+      "技术招聘",
+      "参与建立按实际技能评估和匹配软件工程师的平台。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人主页",
+      "title": "Socialcam、Triplebyte 与后续创业",
+      "desc": "记录创业伙伴、收购时间和早期投资经历。",
+      "url": "https://guillaume-luccisano.com/",
+      "together": [
+        "ammon-bartram"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Socialcam、Triplebyte 联合创始人",
+  "direct": 2
+}

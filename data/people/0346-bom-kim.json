@@ -1,0 +1,109 @@
+{
+  "slug": "bom-kim",
+  "name": "Bom Kim",
+  "zh": "金范锡",
+  "role": "创始人、董事长兼 CEO，决定投资自建履约网络并拓展会员、生鲜和新市场。",
+  "org": "Coupang",
+  "orgZh": "酷澎",
+  "field": "电商与物流",
+  "hub": "首尔 · 西雅图",
+  "summary": "金范锡创办 Coupang 后选择自建仓库和配送队伍，把下单、库存、干线运输与最后一公里放在同一家公司管理。仓配网络建成后，平台又用它承接会员、生鲜和更广泛的零售业务。",
+  "oids": [
+    245
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Board of Directors | Coupang, Inc. (CPNG) Governance",
+      "url": "https://ir.aboutcoupang.com/English/governance/board-of-directors/default.aspx"
+    },
+    {
+      "title": "Management Team | Coupang, Inc. (CPNG) Executive Leadership",
+      "url": "https://ir.aboutcoupang.com/governance/management/"
+    },
+    {
+      "title": "“亚洲版亚马逊”首次跻身《财富》美国500强 - 财富中文网",
+      "url": "https://www.fortunechina.com/shangye/c/2023-06/09/content_434182.htm"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Announces Results for Fourth Quarter 2025",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2026/Coupang-Announces-Results-for-Fourth-Quarter-2025/default.aspx"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Announces Results for Third Quarter 2026",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2026/Coupang-Announces-Results-for-Third-Quarter-2026/default.aspx"
+    },
+    {
+      "title": "COUPANG, INC. FQ3 2026 EARNINGS CALL NOV 03, 2026",
+      "url": "https://s206.q4cdn.com/919117365/files/content_files/Q3-26-Earnings-Call-Script.pdf#page=4"
+    },
+    {
+      "title": "회사소개",
+      "url": "https://news.coupang.com/company/#page=14"
+    },
+    {
+      "title": "Coupang, a giant, decade-old start-up, prepares for listing",
+      "url": "https://www.koreajoongangdaily.com/business/coupang-a-giant-decadeold-startup-prepares-for-listing/11129482"
+    },
+    {
+      "title": "Investor FAQs | Coupang, Inc. (CPNG) Investor Relations",
+      "url": "https://ir.aboutcoupang.com/resources/faqs/default.aspx"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Completes Acquisition of Farfetch",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2024/Coupang-Completes-Acquisition-of-Farfetch/default.aspx"
+    },
+    {
+      "title": "개인정보보호위원회",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12171"
+    }
+  ],
+  "timeline": [
+    [
+      "2010.05",
+      "创办 Coupang，任董事长兼 CEO。"
+    ],
+    [
+      "2014",
+      "推出火箭配送。"
+    ],
+    [
+      "2019",
+      "公司上线 WOW 会员和生鲜晨配等服务。"
+    ],
+    [
+      "2021",
+      "率公司在纽约证券交易所挂牌。"
+    ],
+    [
+      "2024",
+      "公司完成对 Farfetch 资产的收购。"
+    ],
+    [
+      "2026.11",
+      "与财务负责人共同说明集团第三季度的经营表现。"
+    ]
+  ],
+  "works": [
+    [
+      "履约网络",
+      "以直接管理配送和仓库的方式提高到货时间的确定性，为会员服务提供基础。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 三季度业绩会",
+      "title": "Coupang 2026 年第三季度业绩会发言稿",
+      "desc": "金范锡和阿南德分别介绍客户服务、零售经营和新业务的进展。",
+      "url": "https://s206.q4cdn.com/919117365/files/content_files/Q3-26-Earnings-Call-Script.pdf#page=4",
+      "together": [
+        "gaurav-anand"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛大学政府学学士。",
+  "headline": "Coupang 创办人、董事长兼 CEO",
+  "direct": 6
+}

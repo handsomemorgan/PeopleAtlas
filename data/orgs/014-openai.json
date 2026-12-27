@@ -1,0 +1,480 @@
+{
+  "id": 14,
+  "name": "OpenAI",
+  "zh": "OpenAI",
+  "other": [
+    "ChatGPT",
+    "GPT"
+  ],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "人工智能",
+  "state": "改组",
+  "until": "2025",
+  "dead": false,
+  "changed": true,
+  "title": "从开放研究到面向数亿用户的产品",
+  "story": "早期研究团队要解决一个难题，模型越大，算力需求越难靠捐赠维持。OpenAI 先允许外部投资，又用 API 和聊天产品把研究带到市场。2023 年的治理危机暴露了董事会使命与商业组织运转之间的张力，后续重组明确了控制权和经济权益的关系。",
+  "refs": [
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    }
+  ],
+  "links": [
+    51,
+    92,
+    112,
+    185,
+    101,
+    163,
+    34,
+    336,
+    153,
+    15,
+    16,
+    71,
+    95,
+    100,
+    286,
+    287,
+    293,
+    208,
+    114,
+    117,
+    93,
+    25,
+    0,
+    82,
+    277
+  ],
+  "metric": "2022 年 11 月 30 日 · ChatGPT 首次公开预览",
+  "cast": [
+    {
+      "slug": "sam-altman",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，连接融资、算力伙伴和产品发布，2023 年治理危机后回归。"
+    },
+    {
+      "slug": "greg-brockman",
+      "kind": "*",
+      "role": "联合创始人，负责早期工程与技术组织，参与从研究到大规模部署的过渡。"
+    },
+    {
+      "slug": "ilya-sutskever",
+      "kind": "^",
+      "role": "联合创始人、前首席科学家，推动深度学习研究和模型扩展，2024 年离开创办 SSI。"
+    },
+    {
+      "slug": "mira-murati",
+      "kind": "^",
+      "role": "前首席技术官、曾代理 CEO，负责 ChatGPT、DALL·E 等产品的研发落地，后创办 Thinking Machines Lab。"
+    },
+    {
+      "slug": "elon-musk",
+      "kind": "^",
+      "role": "创立时的联席主席，2018 年离开董事会，后来创办 xAI。"
+    },
+    {
+      "slug": "andrej-karpathy",
+      "kind": "-",
+      "role": "创始研究成员，后来负责特斯拉视觉团队，回归 OpenAI 后再次离开。"
+    },
+    {
+      "slug": "dario-amodei",
+      "kind": "-",
+      "role": "前研究副总裁，参与语言模型开发，之后联合创办 Anthropic。"
+    },
+    {
+      "slug": "daniela-amodei",
+      "kind": "-",
+      "role": "曾负责安全与政策工作，后联合创办 Anthropic。"
+    },
+    {
+      "slug": "jony-ive",
+      "kind": "?",
+      "role": "工业设计合作方，围绕 AI 设备展开合作，另见 LoveFrom 和 io。"
+    },
+    {
+      "slug": "john-schulman",
+      "kind": "^",
+      "role": "联合创始人，研究强化学习和语言模型对齐，离开后参与其他前沿模型团队。"
+    },
+    {
+      "slug": "brad-lightcap",
+      "kind": "-",
+      "role": "曾管理财务、法务和运营等团队，2022 年起任首席运营官，2026 年 4 月转岗，同年 8 月宣布离开创业。"
+    },
+    {
+      "slug": "daniel-levy",
+      "kind": "-",
+      "role": "曾领导优化团队，研究和改进大规模模型的训练方法。"
+    },
+    {
+      "slug": "tang-tan",
+      "kind": "+",
+      "role": "io 加入后出任首席硬件官，组织消费设备产品开发。"
+    },
+    {
+      "slug": "scott-cannon",
+      "kind": "+",
+      "role": "作为 io 的共同创始人，随团队参与硬件产品开发。"
+    },
+    {
+      "slug": "evans-hankey",
+      "kind": "+",
+      "role": "以 io 联合创始人身份参与设备造型与产品研发工作。"
+    },
+    {
+      "slug": "jack-clark",
+      "kind": "-",
+      "role": "曾任政策主管，参与发表 GPT-3 论文，后来共同创办 Anthropic。"
+    },
+    {
+      "slug": "jared-kaplan",
+      "kind": "-",
+      "role": "参与 GPT-3 及 Codex，研究语言模型规模定律。"
+    },
+    {
+      "slug": "emmett-shear",
+      "kind": "^",
+      "role": "2023 年 11 月董事会更换 CEO 期间短暂出任临时负责人。"
+    },
+    {
+      "slug": "isa-fulford",
+      "kind": "+",
+      "role": "负责深度研究和 ChatGPT 智能体相关后训练工作，也参与开发者课程。"
+    },
+    {
+      "slug": "igor-babuschkin",
+      "kind": "-",
+      "role": "曾在 OpenAI 工作，2023 年与马斯克等人创立 xAI。"
+    },
+    {
+      "slug": "barret-zoph",
+      "kind": "+",
+      "role": "曾负责后训练研究，参与 GPT-4o。2026 年 1 月从 Thinking Machines 回到 OpenAI。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "以非营利研究机构形式成立。山姆·奥特曼和埃隆·马斯克任联席主席，伊利亚·苏茨克维负责科研。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "设立可引入外部资本的业务实体，与微软建立长期计算合作。",
+      "refs": [
+        2,
+        43
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "开放 API，第三方开发者可以调用模型，将研究变成按使用量交付的服务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021.01",
+      "text": "公布 DALL·E，用自然语言描述生成图像，研究范围从文本处理走向跨模态生成。",
+      "refs": [
+        27
+      ]
+    },
+    {
+      "date": "2022.05",
+      "text": "莱特卡普升任 COO，除了原有财务与运营管理，开始与应用研究团队一起负责商业策略。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2022.11.30",
+      "text": "ChatGPT 以研究预览形式上线。多轮对话使没有编程背景的用户也可以测试模型。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.03",
+      "text": "发布 GPT-4，模型能力逐步进入办公软件和开发工具。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023.11",
+      "text": "董事会解除奥特曼职务，米拉·穆拉蒂短暂代理 CEO。数日后奥特曼回归，首批新董事人选公布。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "苏茨克维和穆拉蒂先后离开，之后各自创办新的 AI 研究团队。",
+      "refs": [
+        14,
+        44
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "与软银、甲骨文等宣布 Stargate 项目。最初公布的 5,000 亿美元是四年建设计划金额。",
+      "refs": [
+        28
+      ]
+    },
+    {
+      "date": "2025.08",
+      "text": "推出 GPT-5，把快速回答和较长时间的推理整合到同一产品体验。",
+      "refs": [
+        29
+      ]
+    },
+    {
+      "date": "2025.10",
+      "text": "完成资本结构调整，非营利的 OpenAI Foundation 控制公益公司 OpenAI Group PBC。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "宣布与 ServiceNow 合作，将模型接入企业已有的工作流。",
+      "refs": [
+        40
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "宣布 1,100 亿美元新投资安排，披露的投资方包括软银、英伟达和亚马逊。",
+      "refs": [
+        31
+      ]
+    },
+    {
+      "date": "2026.03.31",
+      "text": "公司公布本轮融资最终认缴金额 1,220 亿美元，投后估值 8,520 亿美元。该总额包含二月公布的投资安排。",
+      "refs": [
+        35
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "发布 GPT-5.5。同月更新与微软的协议，微软保留主要云伙伴地位，OpenAI 可以通过其他云平台向客户提供全部产品。",
+      "refs": [
+        30,
+        39
+      ]
+    },
+    {
+      "date": "2026.06.08",
+      "text": "公司公告已向美国证券交易委员会保密提交 S-1 注册声明草案。当时尚未决定上市时间。",
+      "refs": [
+        36
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "莱特卡普宣布离开创业，此前已从 COO 转到专项项目。",
+      "refs": [
+        42,
+        41
+      ]
+    },
+    {
+      "date": "2026.09.03",
+      "text": "开放 GPT-6 Astra 的 API，产品继续拓展到软件开发、网页与计算机操作场景。",
+      "refs": [
+        33,
+        37
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "官方更新日志记录 GPT-6.3 Astra 进入 API，面向编程、分析与研究任务。",
+      "refs": [
+        38,
+        37
+      ]
+    }
+  ]
+}

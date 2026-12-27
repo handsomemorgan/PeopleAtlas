@@ -1,0 +1,145 @@
+{
+  "id": 13,
+  "name": "Buffett Partnership",
+  "zh": "巴菲特合伙企业",
+  "other": [],
+  "hub": "street",
+  "city": "奥马哈",
+  "field": "资产管理",
+  "state": "清算",
+  "until": "1969",
+  "dead": true,
+  "changed": false,
+  "title": "主动结束的一只盈利基金",
+  "story": "巴菲特为亲友管理资金，逐步合并几只合伙企业。便宜资产变少、资金规模上升时，继续按原来的方式投资变得困难。他选择把资金交回合伙人，并提供保留伯克希尔股份的选择。主动清盘给一家长期控股公司留下了股东基础。",
+  "refs": [
+    {
+      "title": "BUFFETT PARTNERSHIP. LTD.",
+      "url": "https://www.safalniveshak.com/wp-content/uploads/2013/12/Warren-Buffett-Berkshire-Letters-1957-2012.pdf#page=137"
+    },
+    {
+      "title": "1969 Partnership Letter (1)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1969-Partnership-Letter-%281%29"
+    },
+    {
+      "title": "1969 Partnership Letter (4)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1969-Partnership-Letter-%284%29"
+    },
+    {
+      "title": "1961 Partnership Letter (2)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1961-Partnership-Letter-%282%29"
+    },
+    {
+      "title": "WARREN BUFFETT: Well, I appreciate what you had to say, and I will — I would pay to have thi…",
+      "url": "https://sorfis.com/wp-content/uploads/2021/09/1-Berkshire-Transcripts-1994-2018.pdf#page=1159"
+    },
+    {
+      "title": "History",
+      "url": "https://www.sunshineladyfoundation.org/history"
+    },
+    {
+      "title": "In Memoriam: Doris Buffett 1928-2020 - HACUSA",
+      "url": "https://hacusa.org/in-memoriam-doris-buffett-1928-2020/"
+    },
+    {
+      "title": "Doris’ Life – Doris Buffett Legacy Project",
+      "url": "https://dorisbuffettlegacy.com/life/"
+    },
+    {
+      "title": "1960 Partnership Letter",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1960-Partnership-Letter"
+    },
+    {
+      "title": "1963 Partnership Letter (3)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1963-Partnership-Letter-%283%29"
+    },
+    {
+      "title": "Chairman's Letter - 1977",
+      "url": "https://www.berkshirehathaway.com/letters/1977.html"
+    },
+    {
+      "title": "Chairman's Letter - 1985",
+      "url": "https://berkshirehathaway.com/letters/1985.html"
+    }
+  ],
+  "links": [
+    12
+  ],
+  "metric": "1969 年 · 宣布结束合伙安排",
+  "cast": [
+    {
+      "slug": "warren-buffett",
+      "kind": "!",
+      "role": "普通合伙人，管理投资组合、撰写合伙人信并决定终止募集和管理。"
+    },
+    {
+      "slug": "doris-buffett",
+      "kind": "%",
+      "role": "1956 年首批合伙人之一，参与出资，后来创办阳光女士基金会从事慈善。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1956",
+      "text": "巴菲特返乡后发起首家合伙企业，姐姐多丽丝等人参与出资。合伙企业主要投资低估证券和特殊机会。",
+      "refs": [
+        1,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "在桑伯恩地图公司，证券投资的价值与地图业务的经营表现出现分歧。重组让约 72% 的股份按公允价值换回投资组合中的证券。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1961",
+      "text": "巴菲特团队增持农机制造商 Dempster Mill。8 月和 9 月的买入与随后的要约使持股从约三成升至七成以上。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1962",
+      "text": "多只合伙企业合并为 Buffett Partnership Ltd.，统一核算和管理。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1962.04.23",
+      "text": "任命哈里·博特尔出任 Dempster 总裁，要求他处理卖不动的库存，让占用的现金回到企业手中。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1963.07",
+      "text": "Dempster 的库存从 1961 年 11 月末的 420.3 万美元降至 89 万美元，现金及证券则从 16.6 万美元升至约 243.6 万美元。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1965",
+      "text": "取得伯克希尔控制权，让主动参与公司经营成为投资方式之一。",
+      "refs": [
+        11,
+        12
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "巴菲特通知合伙人结束合伙安排，说明市场环境与个人目标的变化。随后陆续分配现金和证券。",
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ]
+}

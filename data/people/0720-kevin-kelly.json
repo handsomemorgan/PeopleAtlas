@@ -1,0 +1,70 @@
+{
+  "slug": "kevin-kelly",
+  "name": "Kevin Kelly",
+  "zh": "凯文·凯利",
+  "role": "HRTG 官网列为合伙人兼首席投资官，负责长期投资组合。",
+  "org": "Sequoia Heritage",
+  "orgZh": "红杉传承基金 · HRTG Partners",
+  "field": "财富管理",
+  "hub": "门洛帕克",
+  "summary": "凯利负责 HRTG Partners 的投资业务，与负责公司整体经营的基思·约翰逊分工。机构为企业家、家庭和慈善组织管理跨周期资金，投资载体包含不同形式的基金及共同投资安排。",
+  "oids": [
+    70
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Home Page - HRTG",
+      "url": "https://hrtg.com/"
+    },
+    {
+      "title": "9AT: HRTG GPE, LLC - Summary",
+      "url": "https://9at.com/Home/FundDetails/801-73343"
+    },
+    {
+      "title": "Board of Directors | Brookfield Asset Management (BAM)",
+      "url": "https://bam.brookfield.com/governance/board-directors"
+    },
+    {
+      "title": "Sequoia Capital partner Michael Moritz to exit firm after 38 years By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/sequoia-capital-partner-michael-moritz-to-exit-firm-after-38-years-3129185"
+    },
+    {
+      "title": "BAM - 2022 Management Information Circular",
+      "url": "https://bam.brookfield.com/sites/brookfield-bam-v2/files/brookfield-bam-v2/report-fillings/investor-downloads/shareholder-meeting-materials/bam-management-information-circular-may-9-2023.pdf#page=22"
+    },
+    {
+      "title": "Michael Moritz moves on, book-ending a long chapter at Sequoia Capital | TechCrunch",
+      "url": "https://techcrunch.com/2023/07/19/michael-moritz-moves-on-bookmarking-a-long-chapter-at-sequoia-capital/"
+    },
+    {
+      "title": "布鲁克菲尔德 · 董事履历与 HRTG 名称沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000162828026013098/bam-20251231.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "机构沿革",
+      "Sequoia Heritage 于 2010 年成立，后以 HRTG Partners 名称开展业务。"
+    ],
+    [
+      "登记文件",
+      "SCHF Management 的投资顾问披露将凯利与约翰逊列为主要所有人。"
+    ],
+    [
+      "官网分工",
+      "HRTG 团队页列凯利为合伙人兼首席投资官。"
+    ]
+  ],
+  "works": [
+    [
+      "投资组合",
+      "负责常青型合伙平台的投资管理，需兼顾长期配置和不同载体的资金安排。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "HRTG 合伙人、首席投资官",
+  "direct": 3
+}

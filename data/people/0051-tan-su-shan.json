@@ -1,0 +1,80 @@
+{
+  "name": "Tan Su Shan",
+  "zh": "陈淑珊",
+  "hub": "新加坡",
+  "org": "DBS",
+  "orgZh": "星展集团",
+  "role": "首席执行官、董事",
+  "field": "银行",
+  "summary": "从机构股票销售、私人财富管理跨到企业银行，2025 年接任星展集团首席执行官。",
+  "education": "毕业于牛津大学林肯学院，学习哲学、政治学与经济学。",
+  "focus": "早年曾在伦敦、东京及香港从事机构股票销售，其后在新加坡担任投资顾问。加入星展后先负责财富管理，再承担零售银行与机构银行业务，最终由集团副首席执行官升任首席执行官。",
+  "timeline": [
+    [
+      "1997",
+      "转入摩根士丹利新加坡，任职至2005年。"
+    ],
+    [
+      "2010",
+      "6月加入星展，任集团财富管理主管。"
+    ],
+    [
+      "2025",
+      "3月接任集团首席执行官及董事。"
+    ]
+  ],
+  "works": [
+    [
+      "财富管理",
+      "负责星展为高净值客户提供投资和银行服务的业务。"
+    ],
+    [
+      "机构银行",
+      "将管理范围从个人客户拓展到企业及机构融资与交易服务。"
+    ]
+  ],
+  "other": [
+    "Morgan Stanley",
+    "ING Barings"
+  ],
+  "sources": [
+    {
+      "title": "星展香港｜陈淑珊中文履历",
+      "url": "https://www.dbs.com/hongkong/zh/about-us/our-management/tan-su-shan.page"
+    },
+    {
+      "title": "星展集团历任首席执行官",
+      "url": "https://www.dbs.com/dbs-heritage/ceos.html"
+    },
+    {
+      "title": "星展集团年报履历",
+      "url": "https://www.dbs.com/iwov-resources/pdf/indonesia/investor/AR_2015.pdf#page=40"
+    },
+    {
+      "title": "星展香港董事会任命公告",
+      "url": "https://www.dbs.com/newsroom/DBS_Hong_Kong_appoints_Ms_Tan_Su_Shan_as_member_and_vice_chairman_of_board_of_directors_of_DBS_Hong_Kong"
+    },
+    {
+      "title": "星展2025年年报",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/annual-report/dbs-annual-report-2025.pdf#page=90"
+    }
+  ],
+  "photo": null,
+  "slug": "tan-su-shan",
+  "reading": [],
+  "credit": {
+    "url": "https://www.iif.com/Events/Speaker-Profile?returnurl=%2Fevents%2F2026_AMM%2Fmeetingid%2Fa98a41a9-db97-f011-b4cb-000d3a9dc126&spid=b426d726-6e79-f111-ab0f-000d3a9ea5eb",
+    "title": "Institute of International Finance｜Tan Su Shan",
+    "by": "Institute of International Finance",
+    "photo": "https://www.iif.com/Portals/0/assets/images/speakers/tansushanpicture.jpg",
+    "image": "https://www.iif.com/Portals/0/assets/images/speakers/tansushanpicture.jpg",
+    "license": "机构公开肖像，版权归原权利人",
+    "licenseUrl": ""
+  },
+  "full": true,
+  "oids": [
+    115,
+    90,
+    116
+  ]
+}

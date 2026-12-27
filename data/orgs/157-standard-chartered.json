@@ -1,0 +1,137 @@
+{
+  "id": 157,
+  "name": "Standard Chartered",
+  "zh": "渣打集团",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "商业银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "两条旧商路接成跨境银行",
+  "story": "一家银行沿印度、东南亚和中国贸易线发展，另一家在非洲南部扩张。两行合并后，企业可以在同一个银行网络内为不同市场的货款换汇、融资和结算。与依靠本国大规模零售网点的银行相比，渣打的业务更依赖跨境客户往来。",
+  "refs": [
+    {
+      "title": "Our history | Standard Chartered",
+      "url": "https://www.sc.com/en/about/our-history"
+    },
+    {
+      "title": "Standard Chartered Investor Overview Dec'25",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-investor-overview-december-2025.pdf#page=2"
+    },
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "渣打股东大会董事重选资料",
+      "url": "https://www.sc.com/global/av/hk-e-agm-notice-announcement.pdf#page=8"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的 Grindlays 收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=99"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的韩国第一银行收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=95"
+    },
+    {
+      "title": "We've announced a comprehensive package of changes to our Board | Standard Chartered",
+      "url": "https://www.sc.com/en/press-release/weve-announced-a-comprehensive-package-of-changes-to-our-board/"
+    },
+    {
+      "title": "Third quarter 2026 results | Standard Chartered",
+      "url": "https://www.sc.com/EN/press-release/q3-2026-financial-results/"
+    },
+    {
+      "title": "Annual integrated report 2010",
+      "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/2010%20SBG%20annual%20integrated%20report.pdf#page=26"
+    }
+  ],
+  "links": [
+    159,
+    94,
+    3,
+    115,
+    213
+  ],
+  "metric": "1969 年 · 标准银行与特许银行合并",
+  "cast": [
+    {
+      "slug": "james-wilson",
+      "kind": "!",
+      "role": "参与创建特许银行，支持其沿亚洲商路发展。"
+    },
+    {
+      "slug": "john-paterson",
+      "kind": "!",
+      "role": "推动成立英属南非标准银行，构成合并前非洲业务的一支。"
+    },
+    {
+      "slug": "bill-winters",
+      "kind": "*",
+      "role": "集团行政总裁，曾任投资银行负责人，领导集团重整业务和资本配置。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1853",
+      "text": "詹姆斯·威尔逊参与创立印度新金山中国汇理银行，即后来的特许银行。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1858",
+      "text": "在孟买、加尔各答和上海等城市开始服务客户。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1862",
+      "text": "约翰·帕特森等人组织成立英属南非标准银行，发展非洲业务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "标准银行和特许银行合并，形成今天的渣打。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "收购 Grindlays 在印度的业务，把当地已有客户与网点纳入渣打网络。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2005.04.15",
+      "text": "买下韩国第一银行全部股权，取得当地一家大型银行的客户基础。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2015.06",
+      "text": "温拓思接任集团行政总裁，开始调整风险敞口与业务组合。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "第三季度税前利润为 23 亿美元，同比增长 29%。财富管理解决方案收入增长 26%，投资产品和银行保险是主要推动因素。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

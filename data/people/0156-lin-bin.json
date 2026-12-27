@@ -1,0 +1,492 @@
+{
+  "slug": "lin-bin",
+  "name": "Lin Bin",
+  "zh": "林斌",
+  "role": "联合创始人，曾任总裁，参与早期团队搭建、手机业务与国际化。",
+  "org": "Xiaomi",
+  "orgZh": "小米集团",
+  "field": "消费电子与汽车",
+  "hub": "北京",
+  "summary": "林斌在微软和谷歌做了十五年软件工程及团队管理，2010 年与雷军共同创立小米。创业团队先发布 MIUI，再推出手机，把用户对软件的持续反馈带入硬件规划。小米从手机扩展到联网设备后，他由总裁转任副董事长。",
+  "oids": [
+    148,
+    25,
+    51
+  ],
+  "other": [
+    "Google",
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "管理层团队 | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/corporate-information/management"
+    },
+    {
+      "title": "Lin Bin | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/board-member-management/lin-bin"
+    },
+    {
+      "title": "Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/corporate-information/management"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "Company Profile | Xiaomi Corporation",
+      "url": "https://ir.mi.com/corporate-information/company-profile"
+    },
+    {
+      "title": "Smart EV, AI and Other New Initiatives",
+      "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/03/24/5-35-03/25Q4%20EN%20AC%20Xiaomi.pdf#page=13"
+    },
+    {
+      "title": "平安证券-小米集团-W(1810.HK)生态优势稳，汽车绘蓝图-250326.pdf",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202503261647822743_1.pdf#page=5"
+    },
+    {
+      "title": "小米大事记（2010年4月6日至今）",
+      "url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=12017942"
+    },
+    {
+      "title": "TikTok Names CEO and COO - Newsroom | TikTok",
+      "url": "https://newsroom.tiktok.com/tiktok-names-ceo-and-coo?lang=en"
+    },
+    {
+      "title": "字节跳动新加坡籍高管周受资 将兼任Tiktok首席执行官 | 联合早报",
+      "url": "https://www.zaobao.com.sg/news/china/story20210502-1143655"
+    },
+    {
+      "title": "许达来，46岁，非执行董事，现任本公司多家附属公司的董事。许达来",
+      "url": "https://cnbj1.fds.api.xiaomi.com/company/financial/zh-CN/IPO_c.pdf#page=406"
+    },
+    {
+      "title": "顺为资本迎来今年第 4 起 IPO：祝贺小米成功上市！ – 顺为资本",
+      "url": "https://shunwei.com/news/100"
+    },
+    {
+      "title": "卢伟冰 | Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/management/luweibing"
+    },
+    {
+      "title": "小米手机发布：双核1.5GHz主频 售价1999元_手机_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/mobile/n/2011-08-16/15355936576.shtml"
+    },
+    {
+      "title": "小米集团 · 智能电动汽车业务公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033000825_c.pdf#page=1"
+    },
+    {
+      "title": "小米集团 · 2026 年第三季度业绩",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf#page=2"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "timeline": [
+    [
+      "1993—1995",
+      "在 ADP 任网络工程师。"
+    ],
+    [
+      "1995—2006",
+      "在微软从软件设计工程师升至工程总监。"
+    ],
+    [
+      "2006—2010",
+      "任谷歌工程总监。"
+    ],
+    [
+      "2010",
+      "与雷军等共同创办小米并任总裁。"
+    ],
+    [
+      "2019",
+      "转任副董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "工程管理",
+      "在两家大型软件公司管理开发团队。"
+    ],
+    [
+      "消费硬件",
+      "参与小米从操作系统、手机到联网设备的产品扩展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "小米 · 董事履历",
+      "title": "林斌的工程与管理经历",
+      "desc": "小米列明其软件工程、共同创业和董事会任职阶段。",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "中山大学无线电电子工程学士，德雷塞尔大学理学硕士。",
+  "headline": "小米联合创始人、副董事长",
+  "direct": 3
+}

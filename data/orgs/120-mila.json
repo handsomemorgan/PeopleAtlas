@@ -1,0 +1,158 @@
+{
+  "id": 120,
+  "name": "Mila",
+  "zh": "魁北克人工智能研究院",
+  "other": [],
+  "hub": "orbit",
+  "city": "蒙特利尔",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把分散在几所大学的研究生放在一起",
+  "story": "本吉奥在蒙特利尔大学组织学生研究神经网络，团队后来发展成跨大学的研究机构。共享研究空间、算力与合作项目，降低了学生在不同学科之间交流的成本。加入全国人工智能战略后，研究院进一步承担人才培养和产业合作。",
+  "refs": [
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Facebook invests over $7M U.S. in MILA and AI research in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/facebook-invests-over-7m-us-in-mila-and-ai-research-in-montreal"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "title": "Télé-Québec and Mila Join Forces to Harness AI in the Service of Quebec Culture | Mila",
+      "url": "https://mila.quebec/en/news/tele-quebec-and-mila-join-forces-to-harness-ai-in-the-service-of-quebec-culture"
+    }
+  ],
+  "links": [
+    121,
+    122,
+    335,
+    212,
+    58
+  ],
+  "metric": "2025 年 3 月 · 科学管理职责交接",
+  "cast": [
+    {
+      "slug": "yoshua-bengio",
+      "kind": "*",
+      "role": "创始人及科学顾问，长期研究深度学习、语言建模和生成模型，后创办 LawZero。"
+    },
+    {
+      "slug": "laurent-charlin",
+      "kind": "+",
+      "role": "研究机器学习与推荐系统，2025 年 3 月受命担任临时科学总监。"
+    },
+    {
+      "slug": "joumana-ghosn",
+      "kind": "-",
+      "role": "曾任应用机器学习研究高级总监，后转向 LawZero 的模型安全研究。"
+    },
+    {
+      "slug": "catherine-saine",
+      "kind": "-",
+      "role": "曾为 Mila 首席执行官推进战略项目，参与孵化 LawZero。"
+    },
+    {
+      "slug": "hugo-larochelle",
+      "kind": "*",
+      "role": "曾任谷歌蒙特利尔 AI 实验室负责人，2025 年 9 月接任科学总监。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1993",
+      "text": "本吉奥在蒙特利尔大学建立机器学习研究组。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2003.02",
+      "text": "研究团队发表神经概率语言模型成果，在连续向量空间表示词语。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "作为加拿大人工智能战略的重要研究机构，与埃德蒙顿、多伦多的研究伙伴共同发展。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "研究组以独立非营利机构的形式运作，开始整合多所大学的研究团队。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018.10.22",
+      "text": "任命戈恩为技术转移主管，随后组织跨企业的应用机器学习研究。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "研究人员进入蒙特利尔的新联合科研空间。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.03.28",
+      "text": "本吉奥由科学总监转任创始人兼科学顾问，洛朗·沙兰出任临时科学总监。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025.09.02",
+      "text": "雨果·拉罗谢尔正式接任科学总监。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.08.26",
+      "text": "与魁北克电视台 Télé-Québec 共建实验室，研究观众如何在推荐系统和搜索平台上发现魁北克本地文化作品。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

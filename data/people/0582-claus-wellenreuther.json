@@ -1,0 +1,238 @@
+{
+  "slug": "claus-wellenreuther",
+  "name": "Claus Wellenreuther",
+  "zh": "克劳斯·韦伦罗伊特",
+  "role": "联合创始人，参与早期财务会计软件的开发。",
+  "org": "SAP",
+  "orgZh": "思爱普",
+  "field": "企业管理软件",
+  "hub": "瓦尔多夫",
+  "summary": "韦伦罗伊特参与设计 SAP 早期的财务会计系统。财务数据能在录入后立即用于核对和过账，是早期企业软件的重要变化。离开 SAP 后，他又联合创办 DCW，继续为使用 IBM 中型计算机的企业开发财务软件。",
+  "oids": [
+    227,
+    17
+  ],
+  "other": [
+    "IBM"
+  ],
+  "sources": [
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "SAP History | About SAP",
+      "url": "https://www.sap.com/about/company/history.html"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "History | 2011 - 2020 | About SAP",
+      "url": "https://www.sap.com/about/company/history/2011-2020.html"
+    },
+    {
+      "title": "SAP Co-Chief Executive Officer Christian Klein Continues as CEO, Jennifer Morgan Departs - S…",
+      "url": "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"
+    },
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/taiwan/about/company/leadership/christian-klein.html"
+    },
+    {
+      "title": "SAP 2015 Annual Report",
+      "url": "https://www.sap.com/docs/download/investors/2015/sap-2015-annual-report.pdf#page=7"
+    },
+    {
+      "title": "The SAP HANA Revolution - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-hana-revolution/ba-p/13446823"
+    },
+    {
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/"
+    },
+    {
+      "title": "Shai Agassi | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/shai-agassi"
+    },
+    {
+      "title": "SAP · 2026 年第三季度业绩",
+      "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "离开 IBM，与四位同事共同创办 SAP。"
+    ],
+    [
+      "1973",
+      "SAP 推出首套财务会计系统 RF。"
+    ],
+    [
+      "1970年代后期",
+      "参与 R/2 财务会计模块的架构与设计。"
+    ],
+    [
+      "1980",
+      "离开 SAP。"
+    ],
+    [
+      "1982",
+      "与于尔根·普利希特创办 DCW Software。"
+    ],
+    [
+      "2026.03",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "财务会计",
+      "在 SAP 参与财务模块设计，在 DCW 转向 IBM System/38 及后续平台。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 纪念文章",
+      "title": "Nachruf auf Dr. Claus Wellenreuther",
+      "desc": "从 R/2 财务会计模块到 DCW，追溯他在两家软件公司的设计工作。",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "SAP 与 DCW 联合创始人",
+  "direct": 2,
+  "deceased": true
+}

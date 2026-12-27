@@ -1,0 +1,119 @@
+{
+  "id": 49,
+  "name": "Citadel",
+  "zh": "城堡投资",
+  "other": [],
+  "hub": "street",
+  "city": "迈阿密",
+  "field": "多策略投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把交易团队放进同一套风险管理系统",
+  "story": "格里芬从可转换债券的定价差异起步，随后为股票、信用、利率和大宗商品分别建立团队。气象、船运和库存也变成投资研究的一部分。不同团队共用资金与技术，管理层需要同时检查它们是否在无意中押注同一种风险。",
+  "refs": [
+    {
+      "title": "Who We Are - Citadel",
+      "url": "https://www.citadel.com/who-we-are/"
+    },
+    {
+      "title": "Credit & Convertibles | Citadel",
+      "url": "https://www.citadel.com/what-we-do/credit-and-convertibles/"
+    },
+    {
+      "title": "Kenneth C. Griffin - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+    },
+    {
+      "title": "Commodities | Citadel",
+      "url": "https://www.citadel.com/what-we-do/commodities/"
+    },
+    {
+      "title": "Citadel and Citadel Securities to Relocate HQ from Chicago to Miami - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-to-relocate-hq-from-chicago-to-miami/"
+    },
+    {
+      "title": "Citadel - Identifying the Highest and Best Uses of Capital",
+      "url": "https://www.citadel.com/"
+    },
+    {
+      "title": "Pablo Salame - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/pablo-salame/"
+    }
+  ],
+  "links": [
+    50,
+    251,
+    124,
+    37,
+    174,
+    310,
+    311
+  ],
+  "metric": "1990 年 · 首只基金起始资金 460 万美元",
+  "cast": [
+    {
+      "slug": "ken-griffin",
+      "kind": "*",
+      "role": "创始人兼 CEO，从可转换债券交易起步，领导跨资产投资及风险管理。"
+    },
+    {
+      "slug": "sebastian-barrack",
+      "kind": "+",
+      "role": "负责大宗商品业务，将气象、工程和供应链研究引入交易决策。"
+    },
+    {
+      "slug": "pablo-salame",
+      "kind": "+",
+      "role": "曾负责高盛全球市场业务，加入城堡后领导信用与可转债团队并参与投资决策。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1990",
+      "text": "格里芬以 460 万美元起步，设立后来成为旗舰基金的 Wellington。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "安然倒下后，招募能源交易员及气象研究人员，建立大宗商品业务。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "成立 Citadel Energy Marketing，为能源生产者和用户提供价格风险管理。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "塞巴斯蒂安·巴拉克加入，扩建全球大宗商品研究和交易团队。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "宣布与城堡证券分别将全球总部由芝加哥迁至迈阿密。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "公司披露各基金合计投资资本约 780 亿美元。该数字按基金合计，与独立做市商 Citadel Securities 的交易量分开计算。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

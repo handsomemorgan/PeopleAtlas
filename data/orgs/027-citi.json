@@ -1,0 +1,204 @@
+{
+  "id": 27,
+  "name": "Citi",
+  "zh": "花旗集团",
+  "other": [
+    "Citigroup",
+    "花旗集团"
+  ],
+  "hub": "street",
+  "city": "纽约",
+  "field": "综合银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从金融超市回到跨境银行",
+  "story": "纽约城市银行先靠贸易结算和海外分支建立网络。与旅行者合并后，集团一度同时拥有银行、保险、经纪和投行。危机后的资本和管理要求提高，花旗逐步缩减外围业务，把资金转向企业跨境服务与重点消费市场。",
+  "refs": [
+    {
+      "title": "A new bank born in New York",
+      "url": "https://www.citigroup.com/global/about-us/heritage/1812/new-bank-born-in-new-york"
+    },
+    {
+      "title": "Heritage | About Us | Citi",
+      "url": "https://www.citigroup.com/global/about-us/heritage"
+    },
+    {
+      "title": "Citigroup and World Timeline: 1998–2011",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1202/12025572.pdf#page=12"
+    },
+    {
+      "title": "Citi Provides Historical Financial Data for Businesses Within Citicorp, Citi Holdings and Co…",
+      "url": "https://www.citigroup.com/global/news/press-release/2009/citi-provides-historical-financial-data-for-businesses-within-citicorp-citi-holdings-and-corporateother"
+    },
+    {
+      "title": "Pablo Salame - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/pablo-salame/"
+    },
+    {
+      "title": "Ajay Banga - Penguin Random House India",
+      "url": "https://www.penguin.co.in/book_author/ajay-banga/"
+    },
+    {
+      "title": "The following table presents information regarding each director nominee as of March 31, 201…",
+      "url": "https://ir.mondelezinternational.com/static-files/c137ad6e-8c82-4655-a181-6c83696b26a9#page=9"
+    },
+    {
+      "title": "Ep. 32 The Long-Short | The Wirecard Saga with the FT’s Dan McCrum",
+      "url": "https://www.aima.org/article/ep-32-the-long-short-the-wirecard-saga-with-the-ft-s-dan-mccrum.html"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "U.S. Government Finalizes Terms of Citi Guarantee Announced in November | U.S. Department of…",
+      "url": "https://home.treasury.gov/news/press-releases/hp1358"
+    },
+    {
+      "title": "First Quarter 2021 Results and Key Metrics",
+      "url": "https://www.citigroup.com/global/news/press-release/2021/first-quarter-2021-results-and-key-metrics"
+    },
+    {
+      "title": "花旗集团 · 2021 年报及消费金融业务调整",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/ar21_en.pdf#page=31"
+    },
+    {
+      "title": "Citi Aligns Organizational Structure with Its Strategy and Simplifies Operating Model",
+      "url": "https://www.citigroup.com/global/news/press-release/2023/citi-aligns-organizational-structure-strategy-simplifies-operating-model"
+    },
+    {
+      "title": "Citi Announces Successful Completion of the Sale of Equity Stake in Banamex",
+      "url": "https://www.citigroup.com/global/news/press-release/2025/citi-announces-successful-completion-of-the-sale-of-equity-stake-in-banamex"
+    },
+    {
+      "title": "花旗集团 · 2026 年第三季度业绩",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Earnings/Q32026/2026prqtr3rslt.pdf#page=1"
+    }
+  ],
+  "links": [
+    6,
+    33,
+    115,
+    3,
+    50,
+    319,
+    332,
+    188,
+    4,
+    28,
+    90
+  ],
+  "metric": "1998 年 · 银行、保险和证券组成新集团",
+  "cast": [
+    {
+      "slug": "jane-fraser",
+      "kind": "*",
+      "role": "自麦肯锡加入花旗，历经战略、私人银行和消费金融岗位，2021 年起主持集团简化。"
+    },
+    {
+      "slug": "john-reed",
+      "kind": "^",
+      "role": "推动消费银行与自动柜员机网络，参与 1998 年大合并。"
+    },
+    {
+      "slug": "sanford-weill",
+      "kind": "^",
+      "role": "把旅行者集团的业务组合带入花旗，先任联席董事长后独掌集团。"
+    },
+    {
+      "slug": "jamie-dimon",
+      "kind": "-",
+      "role": "随旅行者合并进入，1998 年离开。"
+    },
+    {
+      "slug": "piyush-gupta",
+      "kind": "-",
+      "role": "在花旗亚洲多地管理业务，2009 年转往星展集团。"
+    },
+    {
+      "slug": "pablo-salame",
+      "kind": "-",
+      "role": "在厄瓜多尔的花旗业务开始职业生涯，后进入高盛全球市场团队。"
+    },
+    {
+      "slug": "ajay-banga",
+      "kind": "^",
+      "role": "在花旗负责国际消费银行业务，后任亚太地区 CEO，2009 年离开并加入万事达卡。"
+    },
+    {
+      "slug": "dan-mccrum",
+      "kind": "-",
+      "role": "早年在研究部门担任分析师，离职后从事商业新闻报道。"
+    },
+    {
+      "slug": "charlie-scharf",
+      "kind": "-",
+      "role": "担任过花旗集团全球企业及投资银行业务的财务负责人，后来转向零售银行管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1812",
+      "text": "纽约城市银行开业，为纽约商人提供存款和信贷服务。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1914",
+      "text": "在布宜诺斯艾利斯开设分行，扩展跨境网络。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "Citicorp 与旅行者集团合并，形成花旗集团。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2008.11",
+      "text": "面对信贷损失，美国政府宣布为花旗部分资产提供损失保护。次年集团按核心业务和待处置资产重组财报。",
+      "refs": [
+        4,
+        10
+      ]
+    },
+    {
+      "date": "2021.03",
+      "text": "简·弗雷泽就任 CEO。4 月花旗宣布计划退出亚洲及欧洲、中东、非洲地区的 13 个消费金融市场。",
+      "refs": [
+        2,
+        11,
+        12
+      ]
+    },
+    {
+      "date": "2023.09.13",
+      "text": "宣布精简管理层级，五大业务负责人改为直接向 CEO 汇报。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2025.12.15",
+      "text": "完成出售墨西哥 Banamex 约 25% 股权。买方由费尔南多·奇科·帕尔多及其家人持有，花旗继续在当地经营机构业务。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.10.13",
+      "text": "公布第三季度营收 238 亿美元、净利润 52 亿美元。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

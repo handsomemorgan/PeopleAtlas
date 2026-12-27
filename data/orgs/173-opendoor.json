@@ -1,0 +1,126 @@
+{
+  "id": 173,
+  "name": "Opendoor",
+  "zh": "在线房屋交易平台",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "房地产科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "即时买房报价的另一面是库存风险",
+  "story": "传统房产平台撮合买家和卖家。Opendoor 先给卖家一个可直接接受的报价，买入房屋、修缮后再出售。它替客户承担了等待和议价的不确定性，同时把价格变化和持有成本留在自己的资产负债表上。市场转向时，库存估值就成了关键。",
+  "refs": [
+    {
+      "title": "Moving Forward, Together | Opendoor",
+      "url": "https://www.opendoor.com/articles/moving-forward-together"
+    },
+    {
+      "title": "Opendoor raises $210 million in Series D financing | Opendoor",
+      "url": "https://www.opendoor.com/articles/opendoor-raises-210-million-in-series-d-financing"
+    },
+    {
+      "title": "Opendoor, a Leading Digital Platform for Residential Real Estate, to Become Publicly-traded…",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-leading-digital-platform-residential-real-estate-become/"
+    },
+    {
+      "title": "open-20221231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801169/000180116923000024/open-20221231.htm"
+    },
+    {
+      "title": "Opendoor Names Kaz Nejatian as CEO; Founders Rabois and Wu Rejoin Board | Opendoor Technolog…",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-names-kaz-nejatian-ceo-founders-rabois-and-wu-rejoin"
+    },
+    {
+      "title": "Opendoor股东大会委托书",
+      "url": "https://investor.opendoor.com/static-files/9fa693ac-8da7-499d-9313-49691513011b#page=24"
+    },
+    {
+      "title": "Opendoor · 公司合并与董事会披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801169/000180116926000010/open-20251231.htm"
+    },
+    {
+      "title": "Opendoor Reports Third Quarter 2026 Financial Results | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "links": [
+    333,
+    95,
+    106
+  ],
+  "metric": "2022 年存货估值调整 7.37 亿美元",
+  "cast": [
+    {
+      "slug": "keith-rabois",
+      "kind": "*",
+      "role": "联合创始人、董事长，从早期交易模型设计到董事会治理持续参与公司。"
+    },
+    {
+      "slug": "eric-wu",
+      "kind": "+",
+      "role": "联合创始人、前 CEO，带领公司扩张和上市，2025 年重返董事会。"
+    },
+    {
+      "slug": "kaz-nejatian",
+      "kind": "*",
+      "role": "曾任 Shopify 首席运营官，2025 年起负责平台经营和产品调整。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014",
+      "text": "埃里克·吴和拉博伊斯等人创业，用数据估价和标准化交割压缩卖房周期。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "宣布 2.1 亿美元 D 轮融资，为跨城市扩张提供资金。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "通过企业合并进入公开市场，获得进一步购买和周转房屋的资金。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "市场需求转弱，库存房屋降价。年报记录了约 7.37 亿美元存货估值调整。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "卡兹·内贾蒂安出任 CEO，两位联合创始人重回董事会。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "股东文件列拉博伊斯为董事长。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "第三季度买入 4,865 套房屋，售出 2,728 套。收入同比增长 12% 至 10.22 亿美元，毛利率从 7.2% 降至 3.7%，净亏损 2.18 亿美元。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

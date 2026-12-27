@@ -1,0 +1,208 @@
+{
+  "id": 1,
+  "name": "AMD",
+  "zh": "超威半导体",
+  "other": [],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "半导体",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把资源押在新一代处理器上",
+  "story": "AMD 曾经同时为处理器架构和自有晶圆厂筹资。分拆制造环节后，团队有机会集中力量重新设计 CPU。Zen 被带进桌面与服务器两条产品线，同一轮技术投入得以服务两种市场。收购赛灵思又让可编程逻辑进入产品组合。",
+  "refs": [
+    {
+      "title": "FAQ :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/contacts-faq/faq"
+    },
+    {
+      "title": "AMD at 50: Five Decades of Computing Advancements - Tom's Hardware | Tom's Hardware",
+      "url": "https://www.tomshardware.com/picturestory/872-amd-50th-anniversary-milestones-highlights.html"
+    },
+    {
+      "title": "AMD Ryzen(TM) 7 Desktop Processors Featuring Record-Breaking Overclocking Performance Availa…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring-record-breaking-overclocking-performance-available-worldwide-today"
+    },
+    {
+      "title": "AMD Completes Acquisition of Xilinx",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2022-2-14-amd-completes-acquisition-of-xilinx.html"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "AMD · 完成收购 ATI 的公告",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-06-217735/dex991.htm"
+    },
+    {
+      "title": "AMD · 晶圆厂交易与后续供货安排",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-12-075837/0001193125-12-075837.pdf#page=66"
+    },
+    {
+      "title": "AMD Appoints Dr. Lisa Su as President and Chief Executive Officer :: Advanced Micro Devices,…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer"
+    },
+    {
+      "title": "AMD EPYC™ Datacenter Processor Launches with Record-Setting Performance, Optimized Platforms…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/773/amd-epyc-datacenter-processor-launches-with-record-setting-performance-optimized-platforms-and-global-server-ecosystem-support"
+    },
+    {
+      "title": "AMD Completes Acquisition of ZT Systems :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems"
+    },
+    {
+      "title": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs :: Advanced…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus"
+    },
+    {
+      "title": "AMD Completes Divestiture of ZT Systems Data Center Infrastructure Manufacturing Business to…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1263/amd-completes-divestiture-of-zt-systems-data-center-infrastructuremanufacturing-business-to-sanmina"
+    },
+    {
+      "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "links": [
+    0,
+    8,
+    54,
+    38,
+    240,
+    18,
+    19,
+    135
+  ],
+  "metric": "2017 年 3 月 · 首批三款 Ryzen 7 上市",
+  "cast": [
+    {
+      "slug": "lisa-su",
+      "kind": "*",
+      "role": "董事长兼 CEO，推动 Zen 回归高性能市场和赛灵思整合。"
+    },
+    {
+      "slug": "fei-fei-li",
+      "kind": "*",
+      "role": "2026 年 11 月随 World Labs 加入，任执行副总裁兼首席科学家，推进空间智能与模型研究。"
+    },
+    {
+      "slug": "jerry-sanders",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，从逻辑芯片和兼容产品做起，推动公司进入微处理器市场。"
+    },
+    {
+      "slug": "jensen-huang",
+      "kind": "-",
+      "role": "职业早期在 AMD 从事芯片设计，后来创办英伟达。"
+    },
+    {
+      "slug": "liang-mong-song",
+      "kind": "-",
+      "role": "早年在 AMD 从事存储器相关工作，之后转往台积电。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1969.05.01",
+      "text": "杰里·桑德斯等八人在硅谷创业，最初为市场提供逻辑芯片等产品的替代供应。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "Opteron 把可兼容既有软件的 64 位 x86 架构带入服务器。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2006.10.25",
+      "text": "完成约 54 亿美元的 ATI 收购，获得图形处理器研发能力，为在同一芯片上整合 CPU 和 GPU 打下基础。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2009.03",
+      "text": "分拆晶圆制造业务，形成后来独立发展的格芯。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2014.10.08",
+      "text": "苏姿丰接任 CEO，压缩产品重心，集中在高性能计算。",
+      "refs": [
+        6,
+        9
+      ]
+    },
+    {
+      "date": "2017.03.02",
+      "text": "首批 Ryzen 7 上市。新一代 Zen 架构先在桌面处理器上与英特尔争夺高端用户。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017.06.20",
+      "text": "推出 EPYC 7000 系列，将同一架构带回服务器市场。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2022.02.14",
+      "text": "完成收购赛灵思，将 FPGA 等自适应计算产品纳入 AMD。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025.03.31",
+      "text": "收购 ZT Systems，将单颗芯片的设计能力延伸至整机柜的供电、散热和交付。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025.10.06",
+      "text": "与 OpenAI 宣布分阶段部署合计 6 吉瓦 AMD GPU 的计划。双方预计首阶段采用 Instinct MI450 系列。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2025.10.27",
+      "text": "完成将 ZT 的数据中心设备制造业务出售给 Sanmina，AMD 留下机柜设计和客户支持团队。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.11.03",
+      "text": "公布第三季度营收 134 亿美元、净利润 24 亿美元。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.11.16",
+      "text": "收购 World Labs 完成交割。李飞飞出任执行副总裁兼首席科学家，空间智能团队加入。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

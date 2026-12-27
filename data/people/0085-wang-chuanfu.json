@@ -1,0 +1,80 @@
+{
+  "name": "Wang Chuanfu",
+  "zh": "王传福",
+  "hub": "深圳",
+  "org": "BYD",
+  "orgZh": "比亚迪",
+  "role": "创始人、董事长兼总裁",
+  "field": "智能制造",
+  "summary": "他在深圳从充电电池创业，逐步把电池、电机和整车制造放进同一家公司。",
+  "education": "中南工业大学冶金物理化学专业学士，北京有色金属研究总院硕士。",
+  "focus": "毕业后留在科研机构工作。创立比亚迪后，先进入消费电子供应链，再通过收购秦川汽车取得整车业务基础。进入新能源汽车市场后，公司同时发展插电式混合动力和纯电动产品。",
+  "timeline": [
+    [
+      "1995",
+      "创办比亚迪。"
+    ],
+    [
+      "2002",
+      "公司在香港上市。"
+    ],
+    [
+      "2003",
+      "进入汽车行业。"
+    ],
+    [
+      "2008",
+      "推出 F3DM。"
+    ],
+    [
+      "2020",
+      "发布刀片电池。"
+    ],
+    [
+      "2022",
+      "停止纯燃油汽车整车生产。"
+    ]
+  ],
+  "works": [
+    [
+      "刀片电池",
+      "围绕电芯结构和电池包空间利用推出的动力电池产品。"
+    ],
+    [
+      "DM-i",
+      "以电驱为主的混合动力系统，覆盖多款乘用车。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Wang Chuanfu - BYD",
+      "url": "https://media.byd.com/wang-chuanfu/?lang=eng"
+    },
+    {
+      "title": "比亚迪｜王传福与匈牙利总理会谈",
+      "url": "https://media.byd.com/a-shared-vision-of-innovation-byd-founder-and-chairman-wang-chuanfu-meets-hungarian-prime-minister-peter-magyar/?lang=eng"
+    },
+    {
+      "title": "维基百科 · 王传福生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Wang_Chuanfu"
+    }
+  ],
+  "other": [
+    "北京有色金属研究总院"
+  ],
+  "slug": "wang-chuanfu",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Wang_Chuanfu_IAA_2023_1X7A0154.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Alexander-93",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/wang-chuanfu.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    177,
+    178
+  ],
+  "photo": null
+}

@@ -1,0 +1,165 @@
+{
+  "id": 305,
+  "name": "SMIC",
+  "zh": "中芯国际",
+  "other": [],
+  "hub": "asia",
+  "city": "上海",
+  "field": "晶圆代工",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从引进第一支团队到建设多座晶圆厂",
+  "story": "芯片设计公司需要稳定的制造伙伴。中芯国际早期通过引入工程人员、设备和工艺，在上海建立纯代工厂。规模扩大后，同一家公司既要在不同厂区维持成熟工艺的良率，也要为新工艺承担高昂的验证与设备投入。两地上市为持续的资本开支提供了资金渠道。",
+  "refs": [
+    {
+      "title": "中国银河证券 | CGS",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202509301753272988_1.pdf#page=4"
+    },
+    {
+      "title": "国盛证券-中芯国际系列一：中国“芯”，制造崛起-200629.pdf",
+      "url": "https://stock.tianyancha.com/ResearchReport/eastmoney/75c8dc18c9fc176bad256f7d8ffeebd8.pdf#page=5"
+    },
+    {
+      "title": "中芯国际 · 环境、社会与管治报告，公司发展历史",
+      "url": "https://www.smics.com/uploads/629ef3f0/SMICesgreport-cn.pdf#page=10"
+    },
+    {
+      "title": "中芯国际 · 2019 年企业社会责任报告，工艺量产进展",
+      "url": "https://www.smics.com/uploads/2019%20SMIC%20CSR%20Report%20Final%201.pdf#page=19"
+    },
+    {
+      "title": "2020 年年度报告公司代码：688981公司简称： 中芯国际中芯国际集成电路制造有限公司",
+      "url": "https://www.smics.com/uploads/2.2020%26e5%26b9%26b4%26e5%26b9%26b4%26e5%26ba%26a6%26e6%268a%26a5%26e5%2691%268a-A%20cn.pdf#page=88"
+    },
+    {
+      "title": "ANNUAL REPORT",
+      "url": "https://www.smics.com/uploads/67f6423d/e00981.pdf#page=45"
+    },
+    {
+      "title": "ANNUAL REPORT",
+      "url": "https://www.smics.com/uploads/67f6423d/e00981.pdf#page=42"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "案例中心- 同济大学经济与管理学院 » 张汝京：使命型创业者",
+      "url": "https://sem.tongji.edu.cn/case/?p=1843"
+    },
+    {
+      "title": "TSMC Announces Settlement of SMIC Trade Secret Litigation",
+      "url": "https://pr.tsmc.com/english/news/1586"
+    },
+    {
+      "title": "中芯国际 · 2017 年 5 月管理层交接",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2017/0510/ltn20170510548_c.pdf#page=1"
+    },
+    {
+      "title": "中芯国际 · 年报中的核心技术人员与任职时间",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0427/2021042701322_c.pdf#page=88"
+    },
+    {
+      "title": "中芯国际 · 公司治理、董事及高级管理人员",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0327/2025032701165.pdf#page=46"
+    },
+    {
+      "title": "中芯国际 · 2026 年第三季度报告",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200706_c.pdf#page=1"
+    }
+  ],
+  "links": [
+    38,
+    239,
+    218,
+    89,
+    313,
+    86
+  ],
+  "metric": "2026 年第三季度晶圆产能利用率 97.3%",
+  "cast": [
+    {
+      "slug": "zhao-haijun",
+      "kind": "*",
+      "role": "联席 CEO，长期从事晶圆制造与运营，参与多厂区扩产和量产管理。"
+    },
+    {
+      "slug": "liang-mong-song",
+      "kind": "*",
+      "role": "联席 CEO，拥有长期半导体技术研发经历，推动晶圆工艺平台迭代。"
+    },
+    {
+      "slug": "richard-chang",
+      "kind": "^",
+      "role": "创始人，组织早期工程与管理团队，将纯晶圆代工业务落地上海。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2000",
+      "text": "张汝京创立中芯国际，在上海组建运营与制造团队。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "在香港和纽约两地上市，扩展八英寸和十二英寸晶圆生产。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2009.11",
+      "text": "中芯与台积电就商业秘密等诉讼达成和解，按新协议同意支付 2 亿美元并终止原专利交叉许可。张汝京同月离任。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2013.07",
+      "text": "赵海军在担任首席运营官期间，兼任北京合资企业中芯北方总经理。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2017.05",
+      "text": "赵海军接替邱慈云担任集团首席执行官。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2017.10",
+      "text": "梁孟松加入，赵海军和梁孟松共同出任联席 CEO。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "第一代 14 纳米 FinFET 工艺实现量产，同年公司从纽约证券交易所退市。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "7 月 16 日在上海证券交易所科创板上市，拓展境内融资渠道。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公布三季度销售收入 31.9 亿美元。月产能由上季约 109.7 万片增至 111.7 万片，均折合八英寸晶圆，产能利用率升至 97.3%。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "slug": "brian-harrison",
+  "name": "Brian Harrison",
+  "zh": "布赖恩·哈里森",
+  "role": "接任 CEO 后负责工厂爬坡和企业融资，公司在其任内停止生产。",
+  "org": "Solyndra",
+  "orgZh": "Solyndra",
+  "field": "清洁能源",
+  "hub": "弗里蒙特",
+  "summary": "布赖恩·哈里森在英特尔管理过晶圆厂、区域销售和闪存业务，后来负责独立闪存企业 Numonyx。Solyndra 请他接手时，新产线即将投入使用，传统太阳能组件却在快速降价。新产线尚未能靠产量摊薄投入，公司就失去了维持经营的资金。",
+  "oids": [
+    271,
+    54,
+    9
+  ],
+  "other": [
+    "Intel",
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Harrison Joins Solyndra as President, CEO | Business | Jul 2010 | Photonics Spectra",
+      "url": "https://www.photonics.com/Articles/Harrison-Joins-Solyndra-as-President-CEO/a43316"
+    },
+    {
+      "title": "Solyndra CEO Brian Harrison Resigns - ABC News",
+      "url": "https://abcnews.com/Blotter/solyndra-ceo-brian-harrison-resigns/story?id=14731054"
+    },
+    {
+      "title": "Special Report: 11-0078-I | Department of Energy",
+      "url": "https://www.energy.gov/ig/articles/special-report-11-0078-i"
+    },
+    {
+      "title": "美国国会 · Solyndra 贷款担保听证材料",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg74874/pdf/CHRG-112hhrg74874.pdf#page=20"
+    },
+    {
+      "title": "Vice President Biden Announces Finalized $535 Million Loan Guarantee for Solyndra | The Whit…",
+      "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/vice-president-biden-announces-finalized-535-million-loan-guarantee-solyndra"
+    },
+    {
+      "title": "- SOLYNDRA AND THE DOE LOAN GUARANTEE PROGRAM",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg74404/html/CHRG-112hhrg74404.htm"
+    },
+    {
+      "title": "Solyndra 破产宣誓书 · 新工厂商用投产与停运",
+      "url": "https://media.bizj.us/view/archive/sanfrancisco/pdf/Solyndra-affidavit.pdf#page=3"
+    },
+    {
+      "title": "美国能源部监察长 · Solyndra 贷款担保特别报告（2015 年 8 月）",
+      "url": "https://www.energy.gov/documents/11-0078-ipdf#page=1"
+    },
+    {
+      "title": "Solar panel firm Solyndra to cease operations - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2011-sep-01-la-fi-solar-shutdown-20110901-story.html"
+    },
+    {
+      "title": "美国能源部贷款项目办公室 · 2011 年 9 月 14 日听证证词",
+      "url": "https://www.energy.gov/sites/prod/files/9-14-11%20Final_Testimony_LP.pdf#page=5"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "2008",
+      "从英特尔闪存业务转任 Numonyx 总裁兼首席执行官。"
+    ],
+    [
+      "2010.07",
+      "出任 Solyndra 总裁兼首席执行官。"
+    ],
+    [
+      "2011.08",
+      "公司停止生产。"
+    ],
+    [
+      "2011.09",
+      "公司申请破产保护。"
+    ],
+    [
+      "2011.10",
+      "根据法院文件，哈里森已在当月七日离职。"
+    ]
+  ],
+  "works": [
+    [
+      "规模制造",
+      "在英特尔曾领导多地晶圆生产和测试业务。切换到太阳能制造后，新厂的良率和单位成本需要追赶不断下调的市场售价。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "管理履历 · Numonyx",
+      "title": "从晶圆厂管理到闪存产业整合",
+      "desc": "记录哈里森在进入光伏行业之前的工厂及产品管理职责。",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学化学工程专业，圣克拉拉大学工商管理硕士。",
+  "headline": "Solyndra 前首席执行官、英特尔前闪存业务负责人",
+  "direct": 5
+}

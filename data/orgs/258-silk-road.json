@@ -1,0 +1,129 @@
+{
+  "id": 258,
+  "name": "Silk Road",
+  "zh": "丝绸之路（初代）",
+  "other": [],
+  "hub": "abyss",
+  "city": "美国",
+  "field": "非法交易平台",
+  "state": "查封",
+  "until": "2013",
+  "dead": true,
+  "changed": false,
+  "title": "匿名市场的第一轮关停",
+  "story": "平台将分散的非法交易集中到统一市场，犯罪活动也因此留下可以由不同司法辖区共同调查的证据。2013 年的查封结束了初代平台的运营。此后案件涉及刑事定罪、财产没收与总统赦免，三个程序的法律效果各不相同。",
+  "refs": [
+    {
+      "title": "Southern District of New York | Ross Ulbricht, A/K/A “Dread Pirate Roberts,” Sentenced In Ma…",
+      "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison"
+    },
+    {
+      "title": "Southern District of New York | Ross Ulbricht, The Creator And Owner Of The “Silk Road” Webs…",
+      "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-creator-and-owner-silk-road-website-found-guilty-manhattan-federal-court"
+    },
+    {
+      "title": "Southern District of New York | Manhattan U.S. Attorney Announces Seizure Of Additional $28…",
+      "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-seizure-additional-28-million-worth-bitcoins-belonging"
+    },
+    {
+      "title": "2025-01-21 Pardon Warrant Ulbricht",
+      "url": "https://www.justice.gov/pardon/media/1386096/dl#page=1"
+    },
+    {
+      "title": "Notorious 'Silk Road' drug dealer ordered to give up almost £500k in ill-gotten gains | ITV…",
+      "url": "https://www.itv.com/news/granada/2021-11-02/notorious-silk-road-drug-dealer-ordered-to-give-up-ill-gotten-gains"
+    },
+    {
+      "title": "UK man jailed for being 'guiding mind' behind Silk Road drugs site | Silk Road | The Guardian",
+      "url": "https://www.theguardian.com/technology/2019/apr/12/uk-man-jailed-guiding-mind-behind-silk-road-drugs-site-dark-web"
+    },
+    {
+      "title": "Trump pardons founder of Silk Road website",
+      "url": "https://halifax.citynews.ca/2025/01/21/trump-pardons-founder-of-silk-road-website/"
+    },
+    {
+      "title": "United States v. Ulbricht, No. 15-1815 (2d Cir. 2017) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html"
+    },
+    {
+      "title": "美国最高法院 · Ulbricht v. United States 案卷 17-950",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/17-950.html"
+    }
+  ],
+  "links": [
+    262,
+    259,
+    366
+  ],
+  "metric": "2025 年 1 月 21 日 · 总统赦免令",
+  "cast": [
+    {
+      "slug": "ross-ulbricht",
+      "kind": "^",
+      "role": "初代平台创办人。2015 年被定罪，2025 年获总统赦免。"
+    },
+    {
+      "slug": "preet-bharara",
+      "kind": "?",
+      "role": "当时的纽约南区联邦检察官，其办公室负责起诉并公布案件进展。"
+    },
+    {
+      "slug": "thomas-white",
+      "kind": "-",
+      "role": "据英国法庭报道，早期曾在初代平台承担管理职责，之后参与重建同名二代平台。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "初代平台上线，成为非法药物等商品的网络交易场所。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013.10",
+      "text": "美国执法部门查封网站并逮捕罗斯·乌布利希。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "2015.02",
+      "text": "联邦陪审团裁定七项罪名成立。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015.05",
+      "text": "法院作出包括终身监禁在内的量刑裁判。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.05",
+      "text": "美国联邦第二巡回上诉法院维持定罪和量刑。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2018.06",
+      "text": "最高法院拒绝受理复审申请，原判继续有效。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "美国总统签署完全且无条件赦免令。此后获释，赦免与法院改判无罪有别。",
+      "refs": [
+        4,
+        7
+      ]
+    }
+  ]
+}

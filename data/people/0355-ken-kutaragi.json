@@ -1,0 +1,113 @@
+{
+  "slug": "ken-kutaragi",
+  "name": "Ken Kutaragi",
+  "zh": "久多良木健",
+  "role": "组织 PlayStation 硬件和平台开发，领导索尼电脑娱乐跨越多代游戏机。",
+  "org": "Sony",
+  "orgZh": "索尼",
+  "field": "电子与内容",
+  "hub": "东京",
+  "summary": "久多良木健在索尼内部负责早期 PlayStation 项目。索尼成立专门的电脑娱乐公司后，他从硬件与研发主管转向经营整个游戏平台，任内经历了初代主机到后续几代设备的扩张。",
+  "oids": [
+    247
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Kutaragi.PDF",
+      "url": "https://media.corporate-ir.net/media_files/nys/sne/custom/5-09-02/pdf_bio/kutaragi.pdf#page=1"
+    },
+    {
+      "title": "Sony Interactive Entertainment Timeline | PlayStation Milestones",
+      "url": "https://sonyinteractive.com/en/our-company/expanded-company-timeline/"
+    },
+    {
+      "title": "SCEI and Sony announce Executive Management Transition<br>at Sony Computer Entertainment Inc…",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/"
+    },
+    {
+      "title": "【近畿大学】2023年7月オープンキャンパス 近大まるわかり講座",
+      "url": "https://www.kindai.ac.jp/e540a8c739efd7fd6b358d3f444cb90033eeb24e.pdf#page=14"
+    },
+    {
+      "title": "Corporate History - Sony Global - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Sony Celebrates Walkman® 20th Anniversary - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199907/99-059/"
+    },
+    {
+      "title": "Volume 2 Chapter 9 The PlayStation - 80th Anniversary - Sony Group History - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-09.html"
+    },
+    {
+      "title": "Changes to Sony Group's Management Structure - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/202501/25-005E/"
+    },
+    {
+      "title": "（英）年譜 - 盛田昭夫 公式サイト-Akio Morita Official Website",
+      "url": "https://akiomorita.com/en/chronology/"
+    },
+    {
+      "title": "索尼与 TCL 签署家庭娱乐业务合作协议（2026 年 3 月）",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/20260331_E.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1975",
+      "加入索尼。"
+    ],
+    [
+      "1991",
+      "出任 PS 项目经理。"
+    ],
+    [
+      "1993",
+      "出任索尼电脑娱乐董事兼研发负责人。"
+    ],
+    [
+      "1994",
+      "初代 PlayStation 在日本发售。"
+    ],
+    [
+      "1999",
+      "接任索尼电脑娱乐社长兼 CEO。"
+    ],
+    [
+      "2007",
+      "退出日常经营。"
+    ],
+    [
+      "2022",
+      "出任日本近畿大学信息学部首任学部长。"
+    ]
+  ],
+  "works": [
+    [
+      "游戏主机",
+      "组织硬件和系统研发，在集团内建立专门面向主机、开发商和软件发行的业务团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2007 · 管理层公告",
+      "title": "SCEI and Sony announce Executive Management Transition",
+      "desc": "索尼说明久多良木健离任和游戏业务管理层交接。",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "PlayStation 项目早期负责人、索尼电脑娱乐前 CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ken_kutaragi.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Joi Ito"
+  },
+  "pic": "portraits/ken-kutaragi.jpg"
+}

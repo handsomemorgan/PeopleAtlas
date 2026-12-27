@@ -1,0 +1,279 @@
+{
+  "id": 349,
+  "name": "W3C",
+  "zh": "万维网联盟",
+  "other": [],
+  "hub": "orbit",
+  "city": "剑桥 · 国际协作",
+  "field": "网络技术标准",
+  "state": "改组",
+  "until": "2023",
+  "dead": false,
+  "changed": true,
+  "title": "让同一份网页在不同浏览器上读得通",
+  "story": "万维网软件开放之后，新的浏览器纷纷出现，同一个标签在不同产品里却可能有不同的表现。伯纳斯-李把浏览器厂商、研究人员和使用者组织起来，一起制定可以实现和检验的规范。CSS 分开内容和表现，专利政策降低实施标准的成本，通用测试又把规范的文字变成可以反复检查的行为。",
+  "refs": [
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    }
+  ],
+  "links": [
+    344,
+    341,
+    42,
+    51
+  ],
+  "metric": "1996 年 12 月 17 日 · CSS 首版成为推荐标准",
+  "cast": [
+    {
+      "slug": "tim-berners-lee",
+      "kind": "^",
+      "role": "1994 年创办联盟，任主任至 2023 年 6 月，后任荣休主任。"
+    },
+    {
+      "slug": "dominique-hazael-massieux",
+      "kind": "*",
+      "role": "2000 年进入网站维护团队，2026 年 5 月获任临时 CEO，并负责欧洲合作伙伴 ERCIM 的管理。"
+    },
+    {
+      "slug": "bert-bos",
+      "kind": "*",
+      "role": "CSS 共同发明人，建立国际化工作组，长期领导 CSS 标准工作，后转向隐私技术。"
+    },
+    {
+      "slug": "hakon-wium-lie",
+      "kind": "^",
+      "role": "1994 年在 CERN 提出层叠样式表，随后与博斯合作制定 CSS 规范，后加入 Opera。"
+    },
+    {
+      "slug": "philippe-le-hegaret",
+      "kind": "+",
+      "role": "技术战略副总裁，曾主持文档对象模型工作组，推动跨浏览器测试和新规范孵化。"
+    },
+    {
+      "slug": "jeff-jaffe",
+      "kind": "^",
+      "role": "2010 至 2022 年任 CEO，协调研究机构、会员企业与技术团队。"
+    },
+    {
+      "slug": "seth-dobbs",
+      "kind": "^",
+      "role": "2023 年 11 月至 2026 年 5 月任总裁兼 CEO，负责联盟独立后的运营及财务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994.10",
+      "text": "伯纳斯-李在麻省理工学院计算机科学实验室创立 W3C，与 CERN 合作推进万维网标准。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1995.04",
+      "text": "法国国家信息与自动化研究所成为首个欧洲托管单位。次年日本庆应义塾大学加入托管网络。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1996.12.17",
+      "text": "发布 CSS 首版推荐标准，网页作者可以为结构化文档单独定义字体、色彩和布局。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1997.12.18",
+      "text": "HTML 4.0 成为推荐标准。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1998.02.10",
+      "text": "采纳 XML 1.0，让应用之间交换结构化文档有了统一的语法。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1999.05",
+      "text": "发布首版网页内容无障碍指南，开始系统整理不同能力用户访问网页需要的条件。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2003.05.21",
+      "text": "通过专利政策，以让实施者能免付标准必要专利许可费为目标，明确披露和授权机制。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "勒埃加雷提议共建网页测试项目，后来演变为 web-platform-tests，让浏览器实现接受同一组测试。",
+      "refs": [
+        8,
+        20
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "贾菲接任 CEO，任职至 2022 年。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2012.12.17",
+      "text": "HTML5 与 Canvas 2D 的功能定义完成，浏览器厂商可以据此检验实现。当时两者尚未成为正式推荐标准。",
+      "refs": [
+        19
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "北京航空航天大学成为第四个托管单位。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2019.05.28",
+      "text": "W3C 与 WHATWG 公布协作安排，围绕同一套 HTML 和 DOM 规范开展工作，减少版本分歧。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.01",
+      "text": "从多家机构共同托管的模式转为独立公益非营利组织，保留会员协作机制。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "伯纳斯-李卸任主任，转为荣休主任。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2023.10.05",
+      "text": "网页内容无障碍指南 WCAG 2.2 成为推荐标准。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2023.11",
+      "text": "塞思·多布斯就任总裁兼 CEO。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.03.03",
+      "text": "发布 WCAG 3.0 需求草案，仍处于研究和讨论阶段。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.05.28",
+      "text": "多布斯离任，董事会任命阿扎埃尔-马西厄为临时 CEO。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

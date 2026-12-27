@@ -1,0 +1,92 @@
+{
+  "name": "Andrej Karpathy",
+  "zh": "安德烈·卡帕西",
+  "hub": "硅谷",
+  "org": "Anthropic",
+  "orgZh": "Anthropic",
+  "role": "研究员、Eureka Labs 创始人",
+  "field": "人工智能",
+  "summary": "他既参与视觉模型与自动驾驶团队建设，也用公开课程把神经网络研究带给开发者。",
+  "education": "多伦多大学学士、英属哥伦比亚大学硕士，斯坦福大学计算机科学博士，师从李飞飞。",
+  "focus": "读博时参与设计和讲授斯坦福 CS231n。作为创始团队成员加入 OpenAI，随后转到特斯拉领导计算机视觉团队。再次离开 OpenAI 后创建教育公司 Eureka Labs。2026 年 5 月公开宣布加入 Anthropic 从事模型预训练研究。",
+  "timeline": [
+    [
+      "2015",
+      "参与创办 OpenAI。"
+    ],
+    [
+      "2017",
+      "加入特斯拉。"
+    ],
+    [
+      "2023",
+      "回到 OpenAI。"
+    ],
+    [
+      "2024",
+      "创办 Eureka Labs。"
+    ],
+    [
+      "2026",
+      "加入 Anthropic。"
+    ]
+  ],
+  "works": [
+    [
+      "CS231n",
+      "把视觉研究、课堂讲授与编程作业结合成可公开学习的课程。"
+    ],
+    [
+      "Neural Networks: Zero to Hero",
+      "通过系列视频解释神经网络和语言模型的基本原理。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Andrej Karpathy 个人主页与研究经历",
+      "url": "https://karpathy.ai/"
+    },
+    {
+      "title": "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team | TechCrunch",
+      "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+    },
+    {
+      "title": "维基百科 · 安德烈·卡帕西生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Andrej_Karpathy"
+    }
+  ],
+  "other": [
+    "OpenAI",
+    "Tesla",
+    "Eureka Labs",
+    "Stanford University"
+  ],
+  "slug": "andrej-karpathy",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Andrej_Karpathy,_OpenAI.png",
+    "license": "CC BY 3.0",
+    "by": "Gladwin Analytics",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/andrej-karpathy.webp",
+  "reading": [
+    {
+      "type": "2015 · 论文",
+      "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions",
+      "desc": "把图片中的局部区域与句子片段相匹配，研究如何自动生成对画面的自然语言描述。",
+      "url": "https://cs.stanford.edu/people/karpathy/deepimagesent/devisagen.pdf#page=1",
+      "together": [
+        "fei-fei-li"
+      ]
+    }
+  ],
+  "full": true,
+  "oids": [
+    112,
+    14,
+    113,
+    114,
+    9
+  ],
+  "photo": null
+}

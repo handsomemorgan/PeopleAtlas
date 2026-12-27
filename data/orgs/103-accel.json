@@ -1,0 +1,185 @@
+{
+  "id": 103,
+  "name": "Accel",
+  "zh": "阿克塞尔",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托／伦敦",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把早期软件投资带到不同市场",
+  "story": "创始合伙人从企业软件和通信系统切入，随后在伦敦和印度建立本地团队。许多项目在初期只解决一个小团队的使用问题，真正决定市场大小的是产品能否从单个用户扩散到整家公司，或延伸到多个国家。",
+  "refs": [
+    {
+      "title": "Accel | Jim Swartz",
+      "url": "https://www.accel.com/team/jim-swartz"
+    },
+    {
+      "title": "Accel | Team",
+      "url": "https://www.accel.com/team"
+    },
+    {
+      "title": "Accel | Cursor",
+      "url": "https://www.accel.com/companies/cursor"
+    },
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Slack项目档案",
+      "url": "https://www.accel.com/companies/slack"
+    },
+    {
+      "title": "Accel伦敦团队履历",
+      "url": "https://www.accel.com/team/sonali-de-rycker"
+    },
+    {
+      "title": "布雷耶资本创始人简介",
+      "url": "https://breyercapital.com/jim-breyer/"
+    },
+    {
+      "title": "哈佛大学董事会任命资料",
+      "url": "https://news.harvard.edu/gazette/story/2013/02/breyer_elected/"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Accel | Our commitment to exceptional teams across Europe and Israel",
+      "url": "https://www.accel.com/news/our-commitment-to-exceptional-teams-across-europe-and-israel"
+    },
+    {
+      "title": "Accel | Facebook",
+      "url": "https://www.accel.com/companies/facebook"
+    },
+    {
+      "title": "Accel | Flipkart: Realizing the India Opportunity",
+      "url": "https://www.accel.com/news/flipkart-realizing-the-india-opportunity"
+    },
+    {
+      "title": "Accel | Flipkart: From an Accel-led $800K seed in 2008 to $4B+ in cash in 2017",
+      "url": "https://www.accel.com/news/flipkart-from-an-accel-led-800k-seed-in-2008-to-4b-in-cash-in-2017"
+    },
+    {
+      "title": "Accel | Fueling the Future: Announcing our VIII Fund for India’s Boldest Founders",
+      "url": "https://www.accel.com/news/fueling-the-future-announcing-our-viii-fund-for-indias-boldest-founders"
+    },
+    {
+      "title": "Accel | Our Series D in Cursor: Pushing the Frontier of AI Forward",
+      "url": "https://www.accel.com/news/our-series-d-in-cursor-pushing-the-frontier-of-ai-forward"
+    },
+    {
+      "title": "Accel | Our Enduring Commitment to Investing at the Earliest Stages",
+      "url": "https://www.accel.com/news/our-enduring-commitment-to-investing-at-the-earliest-stages"
+    }
+  ],
+  "links": [
+    194,
+    60,
+    231,
+    286,
+    109,
+    165,
+    237,
+    104
+  ],
+  "metric": "2005 年 · 投资 Facebook",
+  "cast": [
+    {
+      "slug": "jim-swartz",
+      "kind": "^",
+      "role": "创始合伙人，早期专注技术企业，参与指导伦敦团队。"
+    },
+    {
+      "slug": "arthur-patterson",
+      "kind": "^",
+      "role": "联合创始人，参与建立早期投资策略和国际业务。"
+    },
+    {
+      "slug": "andrew-braccia",
+      "kind": "*",
+      "role": "合伙人，投资 Slack、Squarespace 和 Cursor 等软件产品。"
+    },
+    {
+      "slug": "sonali-de-rycker",
+      "kind": "*",
+      "role": "伦敦合伙人，关注消费互联网、金融科技与欧洲软件团队。"
+    },
+    {
+      "slug": "jim-breyer",
+      "kind": "^",
+      "role": "曾参与设立欧洲业务，主导对 Facebook 的早期投资，后成立布雷耶资本。"
+    },
+    {
+      "slug": "jeff-weiner",
+      "kind": "-",
+      "role": "前往 LinkedIn 之前曾担任驻场高管。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983",
+      "text": "吉姆·斯沃茨和阿瑟·帕特森创办 Accel。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "设立伦敦办公室，首只面向欧洲和以色列的基金瞄准早期创业团队。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "参与 Facebook 的 A 轮融资。布雷耶在这家大学生社交网站走向更大市场前成为早期投资人。",
+      "refs": [
+        11,
+        7
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "在印度募集当地基金，领投 Flipkart 的 80 万美元种子轮，支持当时刚起步的线上零售。",
+      "refs": [
+        12,
+        13
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "布拉恰参与后来发展出 Slack 的团队的种子轮。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "宣布募集第八只印度早期基金，规模 6.5 亿美元。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2025.11",
+      "text": "当年首次投资 AI 编程工具 Cursor。11 月公布 D 轮投资，布拉恰等人参与。",
+      "refs": [
+        3,
+        15
+      ]
+    },
+    {
+      "date": "2026.08.11",
+      "text": "宣布通过四只基金合计募集 35 亿美元，覆盖美国、欧洲、以色列和印度的早期投资及后续跟投。",
+      "refs": [
+        16
+      ]
+    }
+  ]
+}

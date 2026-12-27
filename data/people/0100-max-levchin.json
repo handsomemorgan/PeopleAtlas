@@ -1,0 +1,74 @@
+{
+  "name": "Max Levchin",
+  "zh": "马克斯·列夫琴",
+  "hub": "硅谷",
+  "org": "Affirm",
+  "orgZh": "Affirm",
+  "role": "创始人兼首席执行官",
+  "field": "金融科技",
+  "summary": "早年为 PayPal 建立反欺诈能力，后来通过创业实验室推出面向消费者和商家的分期支付服务。",
+  "education": "1997 年获伊利诺伊大学厄巴纳－香槟分校计算机科学学士学位。",
+  "focus": "联合创办 PayPal 后，他把技术精力投入交易安全和欺诈识别。离开后又创办个人媒体分享服务 Slide，随后通过旧金山创业实验室 HVF 孵化 Affirm 和 Glow。他也曾担任 Yelp 董事长及雅虎董事。",
+  "timeline": [
+    [
+      "1998",
+      "共同创办后来发展为 PayPal 的早期公司。"
+    ],
+    [
+      "2002",
+      "在首席技术官任内见证 PayPal 上市并被 eBay 收购。"
+    ],
+    [
+      "2010",
+      "Slide 被谷歌收购。"
+    ],
+    [
+      "2015",
+      "结束在 Yelp 的董事长任期。"
+    ]
+  ],
+  "works": [
+    [
+      "PayPal 反欺诈系统",
+      "利用交易信息识别高风险支付，为支付网络规模扩大提供技术基础。"
+    ],
+    [
+      "Affirm",
+      "在商家收款环节向消费者提供分期付款选择，重新进入支付领域。"
+    ]
+  ],
+  "other": [
+    "PayPal",
+    "Slide",
+    "HVF",
+    "Yelp"
+  ],
+  "sources": [
+    {
+      "title": "Affirm创始人履历",
+      "url": "https://investors.affirm.com/management/max-levchin"
+    },
+    {
+      "title": "伊利诺伊大学工程学院校友档案",
+      "url": "https://grainger.illinois.edu/alumni/hall-of-fame/max-levchin"
+    }
+  ],
+  "photo": null,
+  "slug": "max-levchin",
+  "credit": {
+    "url": "https://investors.affirm.com/system/files-encrypted/styles/large/encrypt/nasdaq_kms/people/2026/04/24/11-35-39/Max%20Levchin.png?itok=t8S0XBnf",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    203,
+    79,
+    204,
+    205,
+    78,
+    104,
+    130
+  ]
+}

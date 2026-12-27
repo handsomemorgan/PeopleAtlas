@@ -1,0 +1,130 @@
+{
+  "id": 208,
+  "name": "Microsoft AI",
+  "zh": "微软人工智能部门",
+  "other": [],
+  "hub": "pacific",
+  "city": "雷德蒙德 · 伦敦",
+  "field": "人工智能产品",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从助手产品反推模型研发",
+  "story": "微软先将消费端助手、搜索和浏览器相关团队组织起来，随后又增加语音和语言模型的自主研发。助手既需要对用户请求作答，也要在多款应用里完成多步操作。这让交互设计、办公软件接入和底层模型训练有了不同的负责人。",
+  "refs": [
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft Introduces a More Personalized Copilot with Voice and Vision Features - Source Asia",
+      "url": "https://news.microsoft.com/source/asia/2024/10/09/microsoft-introduces-a-more-personalized-copilot-with-voice-and-vision-features/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Two in-house models in support of our mission | Microsoft AI",
+      "url": "https://microsoft.ai/news/two-new-in-house-models/"
+    },
+    {
+      "title": "Announcing 3 new world class MAI models, available in Foundry | Microsoft AI",
+      "url": "https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/"
+    },
+    {
+      "title": "Summary of phase 1 decision",
+      "url": "https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf#page=1"
+    },
+    {
+      "title": "Introducing MAI Thinking 1 | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-thinking-1/"
+    },
+    {
+      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7/"
+    }
+  ],
+  "links": [
+    51,
+    192,
+    14,
+    22
+  ],
+  "metric": "2025 年 8 月 · 两款自研模型对外公布",
+  "cast": [
+    {
+      "slug": "mustafa-suleyman",
+      "kind": "*",
+      "role": "执行副总裁、Microsoft AI 负责人，组织消费端 AI 团队，随后聚焦自研前沿模型。"
+    },
+    {
+      "slug": "karen-simonyan",
+      "kind": "+",
+      "role": "随 Inflection 核心团队加入，担任首席科学家，负责模型研究。"
+    },
+    {
+      "slug": "jacob-andreou",
+      "kind": "+",
+      "role": "2026 年在跨团队调整中负责 Copilot 的用户体验。"
+    },
+    {
+      "slug": "satya-nadella",
+      "kind": "?",
+      "role": "微软集团 CEO，决定成立该部门并任命管理层。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024年3月",
+      "text": "微软成立 Microsoft AI，聘请来自 Inflection 的苏莱曼和西蒙尼扬加入，统筹消费端人工智能项目。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2024年10月",
+      "text": "Copilot 引入更自然的语音、个性化内容和视觉体验。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "推出语音模型 MAI-Voice-1 及 MAI-1-preview，开始在自家产品测试。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026年3月",
+      "text": "微软重新划分 Copilot 体验、平台、办公应用和模型职责，苏莱曼更集中于模型和超级智能研究。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "公布转写、语音和图像生成三款模型，让开发者能通过微软的 Foundry 平台调用。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "推出 MAI Thinking 1，公布自研推理模型在编程和数学任务中的评测。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "发布 MAI Image 2.7，重点改进按文字指令编辑已有图片的能力。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

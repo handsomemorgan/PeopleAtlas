@@ -1,0 +1,132 @@
+{
+  "id": 191,
+  "name": "SocialNet",
+  "zh": "早期社交匹配网站",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "网络社交",
+  "state": "并入",
+  "until": "2001",
+  "dead": false,
+  "changed": true,
+  "title": "一张资料表承担了太多种需求",
+  "story": "约会、合租、找球友都需要找到合适的人，但用户在不同场合愿意展示的信息和联系频率并不一样。SocialNet 尝试用同一个系统满足多种需求。霍夫曼后来回顾，团队把精力花在完善产品上，低估了如何让合适的人持续加入。",
+  "refs": [
+    {
+      "title": "Reid Hoffman | Academy of Achievement",
+      "url": "https://achievement.org/achiever/reid-hoffman/"
+    },
+    {
+      "title": "How I Did It: Reid Hoffman of LinkedIn",
+      "url": "https://www.inc.com/magazine/20090501/how-i-did-it-reid-hoffman-of-linkedin.html"
+    },
+    {
+      "title": "Masters of Scale: In a crisis, steer toward the emerging opportunities: Reid’s 2020 Commence…",
+      "url": "https://mastersofscale.com/commencement-2020/"
+    },
+    {
+      "title": "MatchNet.com makes profit pledge | Online dating | The Guardian",
+      "url": "https://www.theguardian.com/media/2001/jan/11/newmedia.internet"
+    },
+    {
+      "title": "Reid Hoffman: The network philosopher | WIRED",
+      "url": "https://www.wired.com/story/reid-hoffman-network-philosopher/"
+    },
+    {
+      "title": "Reid Hoffman | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reid-hoffman/"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "LinkedIn turns 20: An oral history of an unlikely champion - Fast Company Middle East | The…",
+      "url": "https://fastcompanyme.com/technology/linkedin-turns-20-an-oral-history-of-an-unlikely-champion/"
+    },
+    {
+      "title": "20140306_rapport_Tariq_KRIM",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/144000190.pdf#page=50"
+    },
+    {
+      "title": "All Time Speakers -> Jean-Luc Vaillant",
+      "url": "https://jaoo.dk/gotocon-common-content/archives/alltimespeakers/show_speaker.jsp?OID=661"
+    },
+    {
+      "title": "MatchNet · 公司年报中的 SocialNet 换股条款",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03628907/filing-history/NDU1ODA5ODNhZGlxemtjeA/document#page=16"
+    }
+  ],
+  "links": [
+    190,
+    79,
+    171
+  ],
+  "metric": "被收购时约 150 万注册会员",
+  "cast": [
+    {
+      "slug": "reid-hoffman",
+      "kind": "^",
+      "role": "创始人，负责早期社交匹配产品，后来把获客和使用场景的教训带到领英。"
+    },
+    {
+      "slug": "allen-blue",
+      "kind": "-",
+      "role": "早期产品设计总监，负责线上社交产品设计，后与霍夫曼等人共同创办 LinkedIn。"
+    },
+    {
+      "slug": "jean-luc-vaillant",
+      "kind": "^",
+      "role": "曾任技术负责人，后来参与创办领英，负责技术架构。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "霍夫曼离开富士通创办 SocialNet，尝试用资料匹配陌生人。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "团队面对获客和业务聚焦难题，霍夫曼开始重新评估职业方向。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "霍夫曼离开，转为全职参与 PayPal。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "MatchNet 宣布收购 SocialNet，报道披露当时约有 150 万注册会员。",
+      "refs": [
+        4,
+        11
+      ]
+    },
+    {
+      "date": "2001.08",
+      "text": "收购合同为潜在赔偿请求预留了部分股份。因未提出索赔，MatchNet 于 8 月 17 日向原 SocialNet 股东交付剩余 714,974 股。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "霍夫曼开始筹建 LinkedIn，把个人网络的使用场景收窄到职业关系。",
+      "refs": [
+        8,
+        1
+      ]
+    }
+  ]
+}

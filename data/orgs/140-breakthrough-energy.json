@@ -1,0 +1,122 @@
+{
+  "id": 140,
+  "name": "Breakthrough Energy",
+  "zh": "突破能源",
+  "other": [],
+  "hub": "orbit",
+  "city": "美国／欧洲",
+  "field": "能源投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "实验室成果和第一座工厂之间缺什么",
+  "story": "低碳产品在小规模样品阶段可以获得风险投资，到了首座商业工厂，资本开支很高，银行又缺少运营记录评估风险。突破能源将早期股权、科研支持、企业采购和示范项目融资放在不同计划中，试图帮助项目跨越这个阶段。",
+  "refs": [
+    {
+      "title": "Breakthrough Energy Catalyst",
+      "url": "https://www.breakthroughenergy.org/wp-content/uploads/2022/09/EU-RFP-1.11.2022.pdf#page=7"
+    },
+    {
+      "title": "People",
+      "url": "https://www.breakthroughenergy.org/people"
+    },
+    {
+      "title": "Breakthrough Energy | Foreword from Bill Gates",
+      "url": "https://2023.breakthroughenergy.org/bill-foreword/"
+    },
+    {
+      "title": "Breakthrough Energy Catalyst",
+      "url": "https://www.breakthroughenergy.org/wp-content/uploads/2022/09/BEC-UK-RFP-REV1_01.18.2022.pdf#page=6"
+    },
+    {
+      "title": "Energy Secretary Moniz Statement on Breakthrough Energy Coalition Fund Announcement | Depart…",
+      "url": "https://www.energy.gov/articles/energy-secretary-moniz-statement-breakthrough-energy-coalition-fund-announcement"
+    },
+    {
+      "title": "Commission, Breakthrough Energy Catalyst and European Investment Bank advance partnership in…",
+      "url": "https://cyprus.representation.ec.europa.eu/news/commission-breakthrough-energy-catalyst-and-european-investment-bank-advance-partnership-climate-2021-11-02_en"
+    },
+    {
+      "title": "Greener food, fuel and chemical production in Europe boosted by EIB, European Commission and…",
+      "url": "https://www.eib.org/en/press/all/2024-224-greener-food-fuel-and-chemical-production-in-europe-boosted-by-eib-european-commission-and-breakthrough-energy-catalyst-support-for-groundbreaking-energy-storage-project"
+    },
+    {
+      "title": "Germany: INERATEC secures €70 million financing commitment for Europe’s largest e-Fuel-produ…",
+      "url": "https://www.eib.org/en/press/all/2025-119-ineratec-secures-eur70-million-financing-commitment-for-europe-s-largest-e-fuel-production-plant-in-frankfurt"
+    }
+  ],
+  "links": [
+    139,
+    80,
+    81,
+    275,
+    298,
+    271
+  ],
+  "metric": "2021 年 · Catalyst 示范项目融资启动",
+  "cast": [
+    {
+      "slug": "bill-gates",
+      "kind": "*",
+      "role": "发起人，组织投资者与公共部门共同支持早期能源技术和示范工厂。"
+    },
+    {
+      "slug": "carmichael-roberts",
+      "kind": "+",
+      "role": "参与领导风险投资业务，负责从材料与能源技术中选择可商业化项目。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "巴黎气候大会期间，盖茨等发起突破能源联盟。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2016.12",
+      "text": "设立 Breakthrough Energy Ventures，计划用超过 10 亿美元的长期资本投资早期清洁能源技术。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2021.11",
+      "text": "在格拉斯哥气候大会上与欧盟委员会和欧洲投资银行启动合作，用 Catalyst 计划为首批商业示范项目组织资金。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "与欧洲等地的合作计划征集可持续航空燃料、储能、清洁氢能等方向的项目。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "年度报告将技术进展、生产成本与扩大部署的障碍分别讨论。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024.06",
+      "text": "Rondo Energy 获得总额 7,500 万欧元的有条件资助和贷款安排。储热设备把间歇性的可再生电力转为工厂可持续使用的热能。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.03",
+      "text": "与欧洲投资银行共同支持 INERATEC 在法兰克福建合成燃料厂。Catalyst 提供最高 3,000 万欧元补助，银行提供最高 4,000 万欧元贷款。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

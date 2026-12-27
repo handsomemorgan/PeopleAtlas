@@ -1,0 +1,109 @@
+{
+  "slug": "david-spergel",
+  "name": "David Spergel",
+  "zh": "戴维·斯佩格尔",
+  "role": "天体物理学家，创建计算天体物理中心，2021 年接任基金会总裁。",
+  "org": "Simons Foundation",
+  "orgZh": "西蒙斯基金会",
+  "field": "科学资助",
+  "hub": "纽约",
+  "summary": "斯佩格尔通过宇宙微波背景的微小温度差异，推算宇宙的年龄、组成和几何形状。他在熨斗研究所组建计算天体物理中心，将观测、模拟与软件开发放在一起。接掌基金会后，工作范围扩大到多个基础科学领域。",
+  "oids": [
+    99
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "David Spergel",
+      "url": "https://www.simonsfoundation.org/people/david-spergel/"
+    },
+    {
+      "title": "David Spergel - Simons Foundation",
+      "url": "https://www.simonsfoundation.org/leadership/david-spergel/"
+    },
+    {
+      "title": "Simons Foundation Selects Astrophysicist David Spergel as Next President",
+      "url": "https://www.simonsfoundation.org/2020/12/17/simons-foundation-selects-astrophysicist-david-spergel-as-next-president/"
+    },
+    {
+      "title": "First Year Wilkinson Microwave Anisotropy Probe (WMAP) Observations: Determination of Cosmol…",
+      "url": "https://arxiv.org/abs/astro-ph/0302209"
+    },
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/our-history/"
+    },
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/About/Our%20History/"
+    },
+    {
+      "title": "About – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Simons Foundation Announces Historic $500M Gift to Stony Brook University Endowment - SBU News",
+      "url": "https://news.stonybrook.edu/university/simons-foundation-announces-historic-500m-gift-to-stony-brook-university-endowment/"
+    },
+    {
+      "title": "Letter From the President | Simons Foundation 2023 Annual Report",
+      "url": "https://annualreports.simonsfoundation.org/2023/letter-from-the-president/"
+    },
+    {
+      "title": "Now Available: Largest-Ever Whole-Genome Sequencing Dataset for Autism Research – Simons Fou…",
+      "url": "https://www.simonsfoundation.org/news/now-available-largest-ever-whole-genome-sequencing-dataset-for-autism-research/"
+    },
+    {
+      "title": "Simons Foundation Launches $15M Effort To Help Mathematicians Navigate AI Era – Simons Found…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "领衔发表 WMAP 首年观测的宇宙学参数分析。"
+    ],
+    [
+      "2016",
+      "加入熨斗研究所，担任计算天体物理中心创始主任。"
+    ],
+    [
+      "2021.07",
+      "接任西蒙斯基金会总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "宇宙微波背景",
+      "结合卫星和地面望远镜收集的观测数据，检验不同宇宙学模型。"
+    ],
+    [
+      "计算天体物理",
+      "组织研究人员通过数值模拟对比理论预测和真实天空中的信号。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2003 · 宇宙学论文",
+      "title": "First Year WMAP Observations: Determination of Cosmological Parameters",
+      "desc": "用微波背景测量和其他天文观测约束宇宙年龄、物质密度和形状等参数。",
+      "url": "https://arxiv.org/abs/astro-ph/0302209",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "天体物理学家、西蒙斯基金会总裁",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:David_Spergel.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "NASA/Joel Kowsky"
+  },
+  "pic": "portraits/david-spergel.jpg"
+}

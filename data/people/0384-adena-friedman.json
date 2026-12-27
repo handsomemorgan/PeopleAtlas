@@ -1,0 +1,141 @@
+{
+  "slug": "adena-friedman",
+  "name": "Adena Friedman",
+  "zh": "阿德娜·弗里德曼",
+  "role": "2017 年起任 CEO，2023 年兼任董事长，推动金融技术和合规软件并购。",
+  "org": "Nasdaq",
+  "orgZh": "纳斯达克",
+  "field": "交易所与金融技术",
+  "hub": "纽约",
+  "summary": "阿德娜·弗里德曼从纳斯达克实习生开始做数据产品，后来负责战略、财务和跨国收购。她离开三年帮助凯雷上市，再回来领导一家既经营证券市场又为其他市场提供技术的公司。",
+  "oids": [
+    314
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Adena T. Friedman | Nasdaq",
+      "url": "https://www.nasdaq.com/about/our-people/adena-t-friedman"
+    },
+    {
+      "title": "Adena Friedman | Biography | Owen Graduate School of Managment | Vanderbilt University",
+      "url": "https://business.vanderbilt.edu/bio/adena-friedman/"
+    },
+    {
+      "title": "Nasdaq Names Adena Friedman Chief Executive Officer | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-names-adena-friedman-chief-executive-officer"
+    },
+    {
+      "title": "Nasdaq OMX · 2012 年度报告",
+      "url": "https://ir.nasdaq.com/index.php/static-files/c7199d61-778b-48fd-ac49-e79cf7329274#page=6"
+    },
+    {
+      "title": "Nasdaq Completes Acquisition of Adenza | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/node/106776"
+    },
+    {
+      "title": "纳斯达克 · 2026 年第三季度业绩",
+      "url": "https://ir.nasdaq.com/static-files/83ca6992-6374-4358-838f-402a1d65daf4#page=8"
+    },
+    {
+      "title": "NDAQ 12.31.2021 10-K",
+      "url": "https://ir.nasdaq.com/static-files/a6d48019-710d-40ed-9dd5-0f256b579b47#page=6"
+    },
+    {
+      "title": "Celebrating the 40-year Rise of the Nasdaq-100 Index | Nasdaq",
+      "url": "https://www.nasdaq.com/newsroom/celebrating-40-year-rise-nasdaq-100-index"
+    },
+    {
+      "title": "Robert Greifeld Named President and CEO of NASDAQ | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/node/58571"
+    },
+    {
+      "title": "Bernie Madoff, disgraced Ponzi schemer, dies at 82 By Reuters",
+      "url": "https://www.investing.com/news/world-news/federal-bureau-of-prisons-says-ponzi-schemer-bernard-madoff-has-passed-away-2474286"
+    },
+    {
+      "title": "23/5 Trading Information Hub | Nasdaq",
+      "url": "https://www.nasdaq.com/23-5-trading"
+    },
+    {
+      "title": "Nasdaq to Launch Issuer-Centric Venue for Tokenized Equities | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-launch-issuer-centric-venue-tokenized-equities"
+    },
+    {
+      "title": "Stacey Cunningham - SIFMA",
+      "url": "https://www.sifma.org/people/stacey-cunningham"
+    },
+    {
+      "title": "Keeping the markets in line: Stacey Cunningham '96 | P.C. Rossin College of Engineering & Ap…",
+      "url": "https://engineering.lehigh.edu/news/article/keeping-markets-line-stacey-cunningham-96"
+    }
+  ],
+  "timeline": [
+    [
+      "1993",
+      "以实习生身份加入纳斯达克。"
+    ],
+    [
+      "2000年代",
+      "在数据产品、战略和财务岗位上参与收购 INET、OMX 及费城和波士顿的交易所。"
+    ],
+    [
+      "2011.03",
+      "赴凯雷集团任财务总监和董事总经理。"
+    ],
+    [
+      "2012.05",
+      "参与推动凯雷公开上市。"
+    ],
+    [
+      "2014",
+      "返回纳斯达克。"
+    ],
+    [
+      "2017.01",
+      "接任 CEO。"
+    ],
+    [
+      "2023.01",
+      "兼任董事长。同年十一月公司完成收购 Adenza，扩展银行风险管理与监管报告软件业务。"
+    ],
+    [
+      "2026.08",
+      "加入 Intuit 董事会，参与审计风险、提名与治理工作。"
+    ]
+  ],
+  "works": [
+    [
+      "交易所并购",
+      "交易技术业务随并购拓展到北欧市场，指数、行情和软件成为交易费用之外的收入来源。"
+    ],
+    [
+      "金融软件",
+      "纳斯达克披露，2026 年第三季度金融技术收入达到 5.29 亿美元，约为公司同期净营收的三分之一。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 继任公告",
+      "title": "纳斯达克首席执行官交接",
+      "desc": "董事会解释弗里德曼的工作背景和格雷菲尔德转任董事长的安排。",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-names-adena-friedman-chief-executive-officer",
+      "together": [
+        "robert-greifeld"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "威廉姆斯学院政治学学士，范德堡大学欧文管理研究生院工商管理硕士。",
+  "focus": "金融技术、交易所运营与并购",
+  "headline": "纳斯达克董事长兼 CEO",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adena_Friedman,_President,_NASDAQ_(40040735371).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Financial Times"
+  },
+  "pic": "portraits/adena-friedman.jpg"
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "kwak-noh-jung",
+  "name": "Kwak Noh-Jung",
+  "zh": "郭鲁正",
+  "role": "担任首席执行官，负责 AI 存储器扩产和下一代制程的投资决策。",
+  "org": "SK hynix",
+  "orgZh": "SK 海力士",
+  "field": "存储芯片",
+  "hub": "利川",
+  "summary": "郭鲁正从现代电子的工艺工程师做起，历经海力士更名和加入 SK 集团。担任工厂与制造技术负责人之后，他把存储芯片的量产经验带入经营层。生成式人工智能带来的订单增长使先进存储器的产能安排成为核心议题。",
+  "oids": [
+    240
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "SK hynix appoints chief safety officer Kwak as co-CEO - The Korea Times",
+      "url": "https://www.koreatimes.co.kr/amp/business/companies/20220331/sk-hynix-appoints-chief-safety-officer-kwak-as-co-ceo"
+    },
+    {
+      "title": "SK하이닉스, 신규 각자대표이사에 곽노정 사장 선임 | SK hynix Newsroom",
+      "url": "https://news.skhynix.co.kr/noh-jung-kwak-appointed-as-independent-representation/"
+    },
+    {
+      "title": "[프로필] 곽노정 SK하이닉스 안전개발제조총괄 사장 - 이비엔(EBN)뉴스센터",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1510573"
+    },
+    {
+      "title": "About Us < Company < SK hynix",
+      "url": "https://www.skhynix.com/company/UI-FR-CP02/"
+    },
+    {
+      "title": "SK 海力士 · 2026 年第三季度业绩",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+    },
+    {
+      "title": "HYUNDAI ELECTRONICS SUCCESSFULLY ACQUIRES HYUNDAI SEMICONDUCTOR | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-successfully-acquires-hyundai-semiconductor/"
+    },
+    {
+      "title": "Past 10 Years We Built Together & Next 100 Years We Will Build Together : 10th Anniversary o…",
+      "url": "https://news.skhynix.com/en/past-10-years-we-built-together-next-100-years-we-will-build-together-10th-anniversary-of-sk-hynix/"
+    },
+    {
+      "title": "Hyundai Electronics Name Change to ‘hynix Semiconductor Inc.’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-name-change-to-hynix-semiconductor-inc/"
+    },
+    {
+      "title": "SK hynix Declared its Taking off for ‘World’s Best Semiconductor Company’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-declared-its-taking-off-for-worlds-best-semiconductor-company/"
+    },
+    {
+      "title": "SK hynix’s HBM Design Head Myeong-Jae Park: “Unrivalled Tech Prowess Key to Our HBM Success”…",
+      "url": "https://news.skhynix.com/en/hbm-design-head-myeong-jae-park/"
+    },
+    {
+      "title": "Continuing to Make HBM History: The Story of SK hynix’s HBM Development | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/the-story-of-sk-hynixs-hbm-development/"
+    },
+    {
+      "title": "“First Movers on a Path That No-one Has Taken Before” – Meet the Engineers Leading the World…",
+      "url": "https://news.skhynix.com/en/meet-the-engineers-leading-the-worlds-first-mass-production-of-hbm3/"
+    },
+    {
+      "title": "SK hynix to Supply Industry’s First HBM3 DRAM to NVIDIA | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-to-supply-industrys-first-hbm3-dram-to-nvidia/"
+    },
+    {
+      "title": "SK hynix Announces FY25 Financial Results | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/"
+    },
+    {
+      "title": "SK hynix CEO Kwak Noh-Jung’s Commemorative Remarks at the Nasdaq Opening Bell Ceremony in th…",
+      "url": "https://news.skhynix.com/en/fact-09/"
+    }
+  ],
+  "timeline": [
+    [
+      "1994",
+      "加入现代电子工艺技术团队。"
+    ],
+    [
+      "2017",
+      "负责清州晶圆厂的相关业务。"
+    ],
+    [
+      "2021",
+      "获任主管安全、开发与制造的社长。"
+    ],
+    [
+      "2022.03",
+      "获任 SK 海力士代表理事、联席 CEO。"
+    ],
+    [
+      "2026",
+      "公司将其列为 CEO，继续负责集团存储器业务经营。"
+    ]
+  ],
+  "works": [
+    [
+      "半导体制造",
+      "协调制程研发和工厂运营，将产能规划与高带宽内存等产品的客户需求衔接。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 任命公告",
+      "title": "SK 海力士任命郭鲁正为代表理事",
+      "desc": "从工厂、制造技术到公司经营的职责变化。",
+      "url": "https://news.skhynix.co.kr/noh-jung-kwak-appointed-as-independent-representation/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "高丽大学材料工程博士。",
+  "headline": "SK 海力士首席执行官",
+  "direct": 5
+}

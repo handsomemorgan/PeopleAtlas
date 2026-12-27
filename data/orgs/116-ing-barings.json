@@ -1,0 +1,131 @@
+{
+  "id": 116,
+  "name": "ING Barings",
+  "zh": "荷兰国际霸菱",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦／阿姆斯特丹",
+  "field": "投资银行",
+  "state": "重组",
+  "until": "2001",
+  "dead": false,
+  "changed": true,
+  "title": "一英镑收购之后，老牌商行去了哪里",
+  "story": "交易员在新加坡积累未获授权的衍生品头寸，损失超过巴林银行自身资本。ING 接手后保留了客户、人员与亚洲经纪业务。随着综合金融集团重新规划国际投行版图，北美部门被转让，其他团队则在集团内整合。",
+  "refs": [
+    {
+      "title": "Decision - 11 April 1995 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.1995.114.01.0006.01.ENG"
+    },
+    {
+      "title": "DUTCH GROUP REACHES DEAL ON BARINGS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/politics/1995/03/06/dutch-group-reaches-deal-on-barings/94b1337e-6ace-4e14-95f2-cfed3862ea52/"
+    },
+    {
+      "title": "ABN Amro Adds to North American Wholesale Clients Operation - Blackstone",
+      "url": "https://www.blackstone.com/news/press/abn-amro-adds-to-north-american-wholesale-clients-operation/"
+    },
+    {
+      "title": "星展香港｜陈淑珊中文履历",
+      "url": "https://www.dbs.com/hongkong/zh/about-us/our-management/tan-su-shan.page"
+    },
+    {
+      "title": "星展集团年报履历",
+      "url": "https://www.dbs.com/iwov-resources/pdf/indonesia/investor/AR_2015.pdf#page=40"
+    },
+    {
+      "title": "ING Exec to Be a Jefferies' Vice Chairman - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2001-may-08-fi-60783-story.html"
+    },
+    {
+      "title": "美国证券交易委员会存档 · Furman Selz 收购年份",
+      "url": "https://www.sec.gov/Archives/edgar/data/744187/000095011706001921/a41834.txt"
+    },
+    {
+      "title": "DBS hires Morgan Stanley banker Tan Su Shan | Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/investment-banking/people/dbs-hires-morgan-stanley-banker-tan-su-shan"
+    },
+    {
+      "title": "荷兰银行 · 2001 年北美收购的交割时间和业务范围",
+      "url": "https://www.sec.gov/Archives/edgar/data/1038727/000090266401500165/srz9042152v1.txt"
+    },
+    {
+      "title": "Speakers - Asian Insights Conference (Singapore) - DBS Asian Insights",
+      "url": "https://www.dbs.com/insights/conference/sg/speakers.html"
+    }
+  ],
+  "links": [
+    115,
+    90,
+    94,
+    321
+  ],
+  "metric": "1995 年 4 月 · 欧盟批准收购",
+  "cast": [
+    {
+      "slug": "tan-su-shan",
+      "kind": "-",
+      "role": "曾在巴林及其后的 ING Barings 体系从事机构股票销售，覆盖伦敦、东京及香港，1997 年转向投资顾问岗位。"
+    },
+    {
+      "slug": "nick-leeson",
+      "kind": "?",
+      "role": "原巴林银行新加坡交易员，违规交易造成巨额损失，事件发生在 ING 收购前。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995.02",
+      "text": "巴林银行因衍生品损失进入管理程序。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1995.03",
+      "text": "ING 同意以象征性的一英镑买入相关业务，并承担更大的资金与重组责任。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1995.04",
+      "text": "欧盟委员会审查并批准交易。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "ING 收购美国投资银行 Furman Selz，扩充北美投行业务。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "陈淑珊结束在巴林及 ING Barings 体系约七年的机构股票和衍生品业务工作，转入摩根士丹利。",
+      "refs": [
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2001.01.30",
+      "text": "与荷兰银行达成协议，拟以 2.75 亿美元转让北美主经纪、企业融资、本土股票以及期货期权业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2001.05.01",
+      "text": "荷兰银行完成这笔业务收购，交割范围不包括贷款组合。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

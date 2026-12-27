@@ -1,0 +1,136 @@
+{
+  "slug": "jarek-kutylowski",
+  "name": "Jarek Kutylowski",
+  "zh": "雅罗斯瓦夫·库蒂洛夫斯基",
+  "role": "DeepL 创始人兼 CEO，领导神经翻译研发、产品发布和企业服务扩张。",
+  "org": "DeepL",
+  "orgZh": "DeepL 翻译",
+  "field": "语言技术",
+  "hub": "科隆",
+  "summary": "雅罗斯瓦夫·库蒂洛夫斯基在波兰和德国两种语言环境间长大。加入在线词典 Linguee 后，他带领团队将已有双语材料用于神经网络翻译。DeepL 从整段文字走到文档和实时语音，产品要处理的内容也从词义扩展到说话的节奏与语调。",
+  "oids": [
+    294
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "DeepL — Media kit",
+      "url": "https://images.ctfassets.net/pplyeawnfzc7/9bWeZuLJvPs1DcYHmD2U2/33f686abb27e92f817a82dfbebad048c/Media_Kit_Update_EN.pdf#page=2"
+    },
+    {
+      "title": "DAVIDS ERBE UND IGELS STRATEGIE - forbes.swiss",
+      "url": "https://forbes.swiss/app.php/artikel/davids-erbe-und-igels-strategie"
+    },
+    {
+      "title": "Wo setzt sich die Stadt ab?",
+      "url": "https://koeln.business/fileadmin/user_upload/user_upload/Standort/Magazin_Made_in_Koeln_2023.pdf#page=9"
+    },
+    {
+      "title": "DeepL Questions - American Translators Association (ATA)",
+      "url": "https://www.atanet.org/tools-and-technology/deepl-questions/"
+    },
+    {
+      "title": "Leading with Transparency and Trust: Jarek Kutylowski, CEO of DeepL - The Trium Group",
+      "url": "https://triumgroup.com/perspective/leading-with-transparency-and-trust-jarek-kutylowski-ceo-of-deepl/"
+    },
+    {
+      "title": "DeepL unveils Aure, its most lifelike Voice AI translation model yet",
+      "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    },
+    {
+      "title": "About Us: DeepL's mission to break down language barriers",
+      "url": "https://www.deepl.com/en/about-us"
+    },
+    {
+      "title": "DeepL Press Information | Setting Records!",
+      "url": "https://www.deepl.com/en/press-release"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "Report: DeepL Business Breakdown & Founding Story | Contrary Research",
+      "url": "https://research.contrary.com/report/deepl"
+    },
+    {
+      "title": "Impressum",
+      "url": "https://www.deepl.com/nl/publisher"
+    },
+    {
+      "title": "DeepL announces $300 million investment at $2 billion valuation fueled by global demand for…",
+      "url": "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions"
+    },
+    {
+      "title": "Make some noise for DeepL Voice: instant translations as you speak",
+      "url": "https://www.deepl.com/en/blog/deepl-voice"
+    },
+    {
+      "title": "DeepL unveils autonomous AI agent for businesses",
+      "url": "https://www.deepl.com/en/press-release/deepl-unveils-autonomous-ai-agent-for-businesses"
+    },
+    {
+      "title": "Inside DeepL: World Most Secretive Machine Translation Company",
+      "url": "https://slator.com/inside-deepl-the-worlds-fastest-growing-most-secretive-machine-translation-company/"
+    }
+  ],
+  "timeline": [
+    [
+      "研究阶段",
+      "在帕德博恩大学研究理论计算机科学。"
+    ],
+    [
+      "2012",
+      "加入科隆的 Linguee，出任技术负责人。"
+    ],
+    [
+      "2017.08",
+      "带队推出基于神经网络的 DeepL Translator。"
+    ],
+    [
+      "2018",
+      "发布面向专业用户的 DeepL Pro，提供订阅和开发接口。"
+    ],
+    [
+      "2019年中",
+      "开始担任 DeepL CEO。"
+    ],
+    [
+      "2024",
+      "公司推出实时翻译服务 DeepL Voice。"
+    ],
+    [
+      "2026.11",
+      "团队发布语音翻译模型 Aure。"
+    ]
+  ],
+  "works": [
+    [
+      "例句到翻译",
+      "字典检索把含有一个词的真实句子并列给人看。完整翻译还要根据上下文选择含义、安排语序，并让文档中的术语保持一致。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创始人访谈 · The Trium Group",
+      "title": "在两种语言之间成长",
+      "desc": "库蒂洛夫斯基回顾在波兰与德国生活的经历，谈研发路线与团队管理。",
+      "url": "https://triumgroup.com/perspective/leading-with-transparency-and-trust-jarek-kutylowski-ceo-of-deepl/",
+      "together": []
+    },
+    {
+      "type": "2017 · 美国翻译协会",
+      "title": "从词典语料到 DeepL Translator",
+      "desc": "美国翻译协会文章讨论了 Linguee 的双语材料与 2017 年推出的神经翻译服务之间的关联。",
+      "url": "https://www.atanet.org/tools-and-technology/deepl-questions/",
+      "together": [
+        "gereon-frahling"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "帕德博恩大学理论计算机科学博士。",
+  "headline": "DeepL 创始人兼 CEO",
+  "direct": 6
+}

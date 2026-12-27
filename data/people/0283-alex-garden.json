@@ -1,0 +1,296 @@
+{
+  "slug": "alex-garden",
+  "name": "Alex Garden",
+  "zh": "亚历克斯·加登",
+  "role": "联合创始人，从游戏及软件行业转向自动化餐饮，后来带领团队开发可持续包装。",
+  "org": "Zume",
+  "orgZh": "祖姆披萨与包装",
+  "field": "餐饮自动化",
+  "hub": "芒廷维尤",
+  "summary": "加登早年做游戏工作室和网络游戏平台，后来尝试用软件和机械设备组织厨房。他在 Zume 先把披萨制作搬到自动化产线和配送车上，又将机器人业务转向纤维包装工厂。",
+  "oids": [
+    357,
+    51
+  ],
+  "other": [
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "Alex Garden - RestaurantSpaces",
+      "url": "https://restaurantspaces.co/speaker/alex-garden-zume/"
+    },
+    {
+      "title": "Changing the Pizza Paradigm, One Pie at a Time | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/insights/changing-pizza-paradigm-one-pie-time"
+    },
+    {
+      "title": "Zynga's head of game studios quietly left before CEO change from Mattrick to Pincus - GamesBeat",
+      "url": "https://gamesbeat.com/zyngas-head-of-studios-quietly-left-before-ceo-change/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    },
+    {
+      "title": "Relic Entertainment | Game with us.",
+      "url": "https://www.relic.com/article/8349"
+    },
+    {
+      "title": "Zume Pizza Is Baked in the Van on the Way to Your Front Door | Fortune",
+      "url": "https://fortune.com/2016/09/29/this-robot-made-pizza-is-baked-in-the-van-on-the-way-to-your-front-door/"
+    },
+    {
+      "title": "Zume shuts down its robot-powered pizza business",
+      "url": "https://www.restaurantbusinessonline.com/technology/zume-shuts-down-its-robot-powered-pizza-business"
+    },
+    {
+      "title": "ABB and Zume to accelerate transition away from single use plastics | News center",
+      "url": "https://new.abb.com/news/detail/84742/abb-and-zume-to-accelerate-transition-away-from-single-use-plastics"
+    },
+    {
+      "title": "Fallen Pizza Startup Zume Shuts Down After Raising Millions",
+      "url": "https://news.bloomberglaw.com/private-equity/fallen-pizza-startup-zume-shuts-down-after-raising-millions"
+    },
+    {
+      "title": "Zume, Startup That Tried to Reinvent Pizza Delivery, Shuts Down — The Information",
+      "url": "https://www.theinformation.com/briefings/zume-startup-that-tried-to-reinvent-pizza-delivery-shuts-down"
+    },
+    {
+      "title": "Hungry startup uses robots to grab slice of pizza",
+      "url": "https://www.houstonchronicle.com/business/article/Hungry-startup-uses-robots-to-grab-slice-of-pizza-9223906.php"
+    },
+    {
+      "title": "Zume reportedly snags $375 million from SoftBank for its robotic food operations | TechCrunch",
+      "url": "https://techcrunch.com/2018/11/01/zume-reportedly-snags-375-million-from-softbank-for-its-robotic-food-operations/"
+    },
+    {
+      "title": "Robot pizza maker Zume to lay off more than half its workforce, stop making pizzas",
+      "url": "https://www.sfchronicle.com/business/article/Robot-pizza-maker-Zume-to-lay-off-over-half-its-14965354.php"
+    },
+    {
+      "title": "ABB · 2021 年报中的植物纤维包装合作",
+      "url": "https://library.e.abb.com/public/c6dae9af148d4d5fb87efc97bb4b460a/ABB-Group-Annual-Report-2021-English.pdf#page=45"
+    },
+    {
+      "title": "Fallen pizza startup Zume shuts down after raising millions - The Business Times",
+      "url": "https://www.businesstimes.com.sg/startups-tech/startups/fallen-pizza-startup-zume-shuts-down-after-raising-millions"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "在温哥华创办游戏开发商 Relic Entertainment。"
+    ],
+    [
+      "2004",
+      "在自己担任 CEO 约七年后，Relic 被 THQ 收购。"
+    ],
+    [
+      "其后",
+      "在微软管理 Xbox LIVE。"
+    ],
+    [
+      "2014",
+      "起任游戏公司 Zynga 旗下工作室总裁，次年离任。"
+    ],
+    [
+      "2015",
+      "参与创立 Zume Pizza，与柯林斯共同运营。"
+    ],
+    [
+      "2020",
+      "披萨生产停止，团队转向包装等业务。"
+    ],
+    [
+      "2023.06",
+      "媒体报道 Zume 关停并处置资产。"
+    ]
+  ],
+  "works": [
+    [
+      "游戏工作室",
+      "建立研发团队并管理 Relic 的早期经营。"
+    ],
+    [
+      "餐饮自动化",
+      "尝试把订单、备餐、烤制和路线安排交给同一套系统协调。"
+    ],
+    [
+      "可持续包装",
+      "转向用机器人生产纤维餐具。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "商学院访谈",
+      "title": "改变披萨的制作和配送方式",
+      "desc": "回看机器辅助备餐与车上烘烤如何配合。",
+      "url": "https://www.gsb.stanford.edu/insights/changing-pizza-paradigm-one-pie-time",
+      "together": [
+        "julia-collins"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "游戏、物流、制造自动化",
+  "headline": "Relic Entertainment、Zume 联合创始人",
+  "direct": 9
+}

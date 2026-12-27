@@ -1,0 +1,208 @@
+{
+  "id": 217,
+  "name": "Lehman Brothers",
+  "zh": "雷曼兄弟",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "投资银行",
+  "state": "破产",
+  "until": "2008",
+  "dead": true,
+  "changed": false,
+  "title": "当长期资产失去隔夜融资",
+  "story": "一家从棉花贸易起步的商行，最后成为全球投行。雷曼用大量短期借款持有房地产相关证券，资产价格下跌时，借款方既要补抵押又很难出售资产。9 月的周末，收购谈判未能赶在下一个交易日前完成。",
+  "refs": [
+    {
+      "title": "Lehman Brothers declares bankruptcy | September 15, 2008 | HISTORY",
+      "url": "https://www.history.com/this-day-in-history/September-15/lehman-brothers-collapses"
+    },
+    {
+      "title": "Bankruptcy | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/bankruptcy"
+    },
+    {
+      "title": "Lehman Brothers Timeline | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/timeline"
+    },
+    {
+      "title": "Written Statement Of Richard S. Fuld, Jr.",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-testimony/2010-0901-Fuld.pdf#page=1"
+    },
+    {
+      "title": "Support for Specific Institutions",
+      "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+    },
+    {
+      "title": "My Personal History Chapter 13 - Blackstone",
+      "url": "https://www.blackstone.com/insights/article/my-personal-history-chapter-13/"
+    },
+    {
+      "title": "LSEG Investor Update - 12 June 2017",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/events/presentation/lseg-investor-event-update-presentation-12jun2017.pdf#page=78"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2025",
+      "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+    },
+    {
+      "title": "摩根大通亚太投行主席加盟造车新势力，小鹏汽车引入融资高手_汽车圈_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_2014000"
+    },
+    {
+      "title": "哈佛商学院贝克图书馆 · 雷曼投行业务的起源",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/investment-banking-securities-underwriting"
+    },
+    {
+      "title": "高盛 · 与雷曼兄弟共同承销首批股票",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1906-united-cigar.html"
+    },
+    {
+      "title": "巴克莱 · 2008 年年度报告及雷曼业务收购",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/annualreports/ar2008/2008-barclays-bank-plc-annual-report.pdf#page=34"
+    },
+    {
+      "title": "野村 · 2008 年收购雷曼海外业务的范围",
+      "url": "https://www.nomuraholdings.com/investor/library/sec/6k/100602/100602.pdf#page=74"
+    },
+    {
+      "title": "雷曼控股 · 截至 2021 年 4 月 1 日的破产财务报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/806085/000119312521176712/d130562dex991.htm"
+    }
+  ],
+  "links": [
+    197,
+    213,
+    216,
+    5,
+    124,
+    320,
+    323,
+    315,
+    182,
+    291
+  ],
+  "metric": "2008 年 9 月 15 日 · 控股公司申请破产",
+  "cast": [
+    {
+      "slug": "henry-lehman",
+      "kind": "!",
+      "role": "在美国南部经营商店的家族先行者，与弟弟把商行扩展到棉花贸易。"
+    },
+    {
+      "slug": "richard-fuld",
+      "kind": "^",
+      "role": "1990 年代率领雷曼恢复独立，担任 CEO 直至破产，主导其固定收益和房地产扩张。"
+    },
+    {
+      "slug": "stephen-schwarzman",
+      "kind": "-",
+      "role": "从投行职业生涯起步，曾主持并购业务，离开后与彼得森创办黑石。"
+    },
+    {
+      "slug": "peter-g-peterson",
+      "kind": "!",
+      "role": "上世纪七十年代出任 CEO，期间与苏世民共事，后来两人共同创办黑石。"
+    },
+    {
+      "slug": "xavier-rolet",
+      "kind": "^",
+      "role": "2000 至 2008 年担任高管，最后一项职务是法国业务 CEO。"
+    },
+    {
+      "slug": "nik-storonsky",
+      "kind": "-",
+      "role": "创业前曾在雷曼从事新兴市场股票衍生品交易，后参与创办 Revolut。"
+    },
+    {
+      "slug": "brian-gu",
+      "kind": "-",
+      "role": "在纽约参与雷曼兄弟全球并购及医疗行业项目，2004 年转入摩根大通。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1850",
+      "text": "亨利·雷曼与两个弟弟以雷曼兄弟名义在蒙哥马利经营商行，从商品交易逐渐进入金融。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "1899",
+      "text": "为 International Steam Pump Company 办理首宗公开股票发行，业务从商品经纪逐步延伸到证券承销。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1906",
+      "text": "菲利普·雷曼与亨利·高盛合作承销联合雪茄公司的股票。按高盛的统计，到 1924 年两家共为 56 家发行人经办 114 次发行。",
+      "refs": [
+        11,
+        10
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "美国运通旗下希尔森收购雷曼，投行成为综合金融集团的一部分。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "美国运通把雷曼兄弟分拆为独立公司，理查德·富尔德出任 CEO。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "美国楼市转弱，住房抵押贷款和商业地产敞口成为估值难题。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2008.09.15",
+      "text": "无法取得持续融资和整体收购方案，控股公司申请第十一章破产保护。",
+      "refs": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2008.09",
+      "text": "巴克莱于 9 月 22 日完成北美业务收购，承接部分投行和证券交易团队。",
+      "refs": [
+        3,
+        12
+      ]
+    },
+    {
+      "date": "2008.10",
+      "text": "野村接收大部分亚太业务，以及欧洲和中东的股票与投资银行业务。原集团的团队分散到不同机构。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2012.03",
+      "text": "破产计划于 3 月 6 日生效，后续工作集中在处置资产、清理债权和向债权人分配资金。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2021.04",
+      "text": "截至第 22 次分配，破产主体累计分配 1,288 亿美元，其中 958 亿美元对应由第三方持有或曾持有的债权。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

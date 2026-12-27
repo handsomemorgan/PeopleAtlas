@@ -1,0 +1,124 @@
+{
+  "slug": "john-lasseter",
+  "name": "John Lasseter",
+  "zh": "约翰·拉塞特",
+  "role": "早期动画师和导演，执导第一部长片，曾负责工作室创意管理。",
+  "org": "Pixar",
+  "orgZh": "皮克斯动画工作室",
+  "field": "数字动画",
+  "hub": "埃默里维尔",
+  "summary": "拉塞特用一盏会移动的台灯探索怎样靠姿态、节奏和重心表达角色的意图。短片为他的第一部动画长片积累了经验。皮克斯并入迪士尼后，他又承担两家动画工作室的创意管理，后来转往天舞动画。",
+  "oids": [
+    201
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our Story — Pixar Animation Studios",
+      "url": "https://www.pixar.com/our-story"
+    },
+    {
+      "title": "JOHN LASSETER",
+      "url": "https://archive.aec.at/asset/1385553/#page=1"
+    },
+    {
+      "title": "In his new role, Lasseter will be responsible for setting the overall strategy and creative…",
+      "url": "https://skydance.com/wp-content/uploads/2019/01/SDA-Release.pdf#page=2"
+    },
+    {
+      "title": "John Lasseter To Leave Disney By Year's End | Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/News/2018/John-Lasseter-To-Leave-Disney-By-Years-End.aspx"
+    },
+    {
+      "title": "How Toy Story Changed Pixar — and Animation | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/toy-story-pixar-history/"
+    },
+    {
+      "title": "Disney Completes Pixar Acquisition | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/"
+    },
+    {
+      "title": "Disney To Acquire Pixar | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "美国电影艺术与科学学院 · 第 61 届奥斯卡奖",
+      "url": "https://www.oscars.org/oscars/ceremonies/1989"
+    },
+    {
+      "title": "迪士尼 · 2024 年全球票房回顾",
+      "url": "https://thewaltdisneycompany.com/news/walt-disney-studios-2024-box-office/"
+    },
+    {
+      "title": "How the Power of 'Toy Story' Extends Across The Walt Disney Company | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/the-story-of-toy-story/"
+    }
+  ],
+  "timeline": [
+    [
+      "1984–85",
+      "以全职人员身份进入卢卡斯影业的计算机图形团队。"
+    ],
+    [
+      "1986",
+      "执导的动画短片《顽皮跳跳灯》公开展映。"
+    ],
+    [
+      "1995",
+      "首次执导长片《玩具总动员》。"
+    ],
+    [
+      "1996",
+      "因领导该片创作团队获奥斯卡特别成就奖。"
+    ],
+    [
+      "2006",
+      "在迪士尼收购皮克斯后承担两家工作室的创意管理。"
+    ],
+    [
+      "2018",
+      "年底离开迪士尼。"
+    ],
+    [
+      "2019.01",
+      "获任命领导 Skydance Animation。"
+    ]
+  ],
+  "works": [
+    [
+      "短片实验",
+      "通过两个造型相近、动作不同的角色，让观众辨认年龄、情绪和关系。"
+    ],
+    [
+      "长片制作",
+      "参与把电脑动画扩展到完整叙事，统筹镜头表演、故事与技术制作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工作室档案 · 动画史",
+      "title": "Pixar, Our Story",
+      "desc": "从短片展映、广告委托到第一部长片，查看团队如何积累制作能力。",
+      "url": "https://www.pixar.com/our-story",
+      "together": [
+        "ed-catmull",
+        "alvy-ray-smith"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "动画导演、皮克斯前创意负责人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:JohnLasseterOct2011.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Vanessa Lua"
+  },
+  "pic": "portraits/john-lasseter.jpg"
+}

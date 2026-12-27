@@ -1,0 +1,76 @@
+{
+  "name": "Daniela Amodei",
+  "zh": "丹妮拉·阿莫代伊",
+  "hub": "硅谷",
+  "org": "Anthropic",
+  "orgZh": "Anthropic",
+  "role": "联合创始人兼总裁",
+  "field": "人工智能",
+  "summary": "她从支付公司的招聘和运营工作转向管理 AI 企业，在 Anthropic 负责公司运营、商业增长与团队建设。",
+  "education": "毕业于加州大学圣克鲁兹分校，主修英语文学。",
+  "focus": "早年从事公共事务与全球健康相关工作。加入 Stripe 后，亲历初创公司快速扩大人员规模。她在 OpenAI 负责过人才、安全与政策工作，随后与研究团队共同创业。其职责包括把研究机构的成果对接外部客户、招聘人才和建立治理流程。",
+  "timeline": [
+    [
+      "2013",
+      "加入 Stripe。"
+    ],
+    [
+      "2018",
+      "加入 OpenAI。"
+    ],
+    [
+      "2021",
+      "共同创办 Anthropic。"
+    ],
+    [
+      "2023",
+      "团队向外部客户开放 Claude。"
+    ]
+  ],
+  "works": [
+    [
+      "Claude 企业业务",
+      "推进研究团队与付费企业客户之间的协作。"
+    ],
+    [
+      "组织建设",
+      "与技术联合创始人分工，负责跨部门运营和人员扩张。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "斯坦福大学｜丹妮拉·阿莫代伊创业讲座",
+      "url": "https://events.stanford.edu/event/daniela_amodei_entrepreneurial_thought_leader_speaker_series_etl"
+    },
+    {
+      "title": "Leadership at Anthropic \\ Anthropic",
+      "url": "https://www.anthropic.com/company/leadership"
+    },
+    {
+      "title": "维基百科 · 丹妮拉·阿莫代伊生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Daniela_Amodei"
+    },
+    {
+      "title": "Who are Dario and Daniela Amodei, Anthropic's CEO and president?",
+      "url": "https://finance.yahoo.com/technology/article/who-are-dario-and-daniela-amodei-anthropics-ceo-and-president-174718570.html"
+    }
+  ],
+  "other": [
+    "Stripe",
+    "OpenAI"
+  ],
+  "slug": "daniela-amodei",
+  "credit": {
+    "url": "https://assets.claude.com/000c86f4aeb7d6ed39676616e25c923b231cc12c.jpg?w=2560&q=70&fm=webp&fit=max",
+    "by": "原机构公开资料",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    112,
+    71,
+    14
+  ],
+  "photo": null
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "juan-trippe",
+  "name": "Juan Trippe",
+  "zh": "胡安·特里普",
+  "role": "创办人和长期负责人，开拓跨洋航线，并通过大宗订单推动宽体客机商业化。",
+  "org": "Pan Am",
+  "orgZh": "泛美航空",
+  "field": "航空航天",
+  "hub": "纽约",
+  "summary": "胡安·特里普靠航空邮运合同进入民航市场，随后带领泛美建设横跨大洋的航线。他既是航空公司经营者，也是飞机制造商的重要首批客户。泛美对波音 747 的大额订单让航空公司有机会用更多座位分摊单次远程飞行成本。",
+  "oids": [
+    273
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Juan Terry Trippe Collection | Smithsonian Institution",
+      "url": "https://www.si.edu/object/archives/sova-nasm-xxxx-0179"
+    },
+    {
+      "title": "The man who shrank the world | Old Yale | Yale Alumni Magazine",
+      "url": "https://www.yalealumnimagazine.com/articles/3561"
+    },
+    {
+      "title": "Pan Am founder -- pioneer in commercial aviation - UPI Archives",
+      "url": "https://www.upi.com/Archives/1981/04/03/Pan-Am-founder-pioneer-in-commercial-aviation/8891355122000/"
+    },
+    {
+      "title": "Juan Trippe (1899 – 1981)",
+      "url": "https://hermes.aero/wp-content/uploads/2024/12/HALL-OF-FAME_BOOKLET.pdf#page=90"
+    },
+    {
+      "title": "The Pan Am Historical Foundation - JTT & the Jet Age/2",
+      "url": "https://www.panam.org/juan-trippe/jtt-the-jet-age-b-747s"
+    },
+    {
+      "title": "Realizing the Dream of Flight",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4112.pdf#page=82"
+    },
+    {
+      "title": "Pan Am",
+      "url": "https://deltamuseum.org/family-tree/pan-am"
+    },
+    {
+      "title": "Pan Am Ceases Operations After 64 Years in Sky - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-12-05-mn-607-story.html"
+    },
+    {
+      "title": "Pan Am Collections Guide | University of Miami Libraries",
+      "url": "https://guides.library.miami.edu/panam"
+    },
+    {
+      "title": "Pan Am",
+      "url": "https://en.wikipedia.org/wiki/Pan_Am"
+    },
+    {
+      "title": "The Man Who Tried to Rescue Pan Am : Transportation: Russell Ray was hired to save the troub…",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-01-26-fi-1172-story.html"
+    },
+    {
+      "title": "Airbus A310 1991-1995",
+      "url": "https://www.deltamuseum.org/research/history/aircraft/jets/jets/airbus-a310-1991-1995"
+    },
+    {
+      "title": "The Pan Am Historical Foundation - 1958 Jet Inaugural",
+      "url": "https://www.panam.org/jet-age/1958-first-jet-inaugural-new-york-to-paris-2"
+    },
+    {
+      "title": "United Airlines to Buy Pan Am Pacific Division - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1985-04-22-mn-22005-story.html"
+    },
+    {
+      "title": "Pan Am Profit Sags in Quarter - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1986-11-05-fi-15037-story.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1920",
+      "从耶鲁大学毕业。"
+    ],
+    [
+      "1924",
+      "出任 Colonial Air Transport 负责人，争取美国国内邮运合同。"
+    ],
+    [
+      "1927",
+      "创办泛美，开始经营佛罗里达与古巴之间的邮运。"
+    ],
+    [
+      "1958",
+      "泛美将波音 707 引入跨大西洋定期航班。"
+    ],
+    [
+      "1966.04",
+      "泛美签下首批 25 架波音 747 的订单。"
+    ],
+    [
+      "1968",
+      "从泛美董事长岗位退休。"
+    ],
+    [
+      "1970",
+      "泛美将 747 投入客运。"
+    ],
+    [
+      "1981",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "机型与票价",
+      "提前订购大型客机，为制造商提供开发新机型所需的首批需求，航空公司则必须找到足够多的旅客填满新增座位。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "历史档案 · 史密森学会",
+      "title": "Juan Terry Trippe Collection",
+      "desc": "馆藏包括演讲、航空邮运、跨洋航线与喷气客机时代的资料。",
+      "url": "https://www.si.edu/object/archives/sova-nasm-xxxx-0179",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "耶鲁大学谢菲尔德科学学院。",
+  "headline": "泛美航空创始人、前董事长",
+  "direct": 7,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Trippe_with_Stratocruiser_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/juan-trippe.jpg"
+}

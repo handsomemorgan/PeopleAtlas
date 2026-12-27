@@ -1,0 +1,227 @@
+{
+  "slug": "guibert-englebienne",
+  "name": "Guibert Englebienne",
+  "zh": "吉伯特·恩格尔比恩",
+  "role": "联合创始人，任 CTO 至 2021 年，转向 Globant X、创投部门及拉丁美洲业务。",
+  "org": "Globant",
+  "orgZh": "Globant 软件服务",
+  "field": "软件与数字服务",
+  "hub": "布宜诺斯艾利斯",
+  "summary": "恩格尔比恩曾在 IBM 做研究，之后负责网络公司的技术。在 Globant，他带领工程团队近二十年，后来把精力转向孵化产品、投资新公司和拓展拉美业务。",
+  "oids": [
+    329,
+    17
+  ],
+  "other": [
+    "IBM"
+  ],
+  "sources": [
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Globant · 2025 年年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1557860/000162828026012910/glob-20251231.htm"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=2"
+    },
+    {
+      "title": "Globant Reports 2026 Third Quarter Financial Results - Nov 19, 2026",
+      "url": "https://investors.globant.com/2026-11-19-Globant-Reports-2026-Third-Quarter-Financial-Results"
+    },
+    {
+      "title": "Globant · 业务沿革和组织架构",
+      "url": "https://statics.globant.com/com/public/2024-02/Sustainability_report_2016.pdf#page=59"
+    },
+    {
+      "title": "Globant Investor Relations - FAQs",
+      "url": "https://investors.globant.com/faq"
+    },
+    {
+      "title": "Globant Shakes the Creative and Tech Industries by acquiring GUT, Cannes Lions 2023's Indepe…",
+      "url": "https://investors.globant.com/2023-11-28-Globant-Shakes-the-Creative-and-Tech-Industries-by-acquiring-GUT%2C-Cannes-Lions-2023s-Independent-Network-of-the-Year"
+    },
+    {
+      "title": "Globant Reports 2024 Fourth Quarter and Full Year Financial Results - Feb 20, 2025",
+      "url": "https://investors.globant.com/2025-02-20-Globant-Reports-2024-Fourth-Quarter-and-Full-Year-Financial-Results"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=3"
+    },
+    {
+      "title": "Néstor Nocetti - ISE 2027",
+      "url": "https://www.iseurope.org/past-speakers/nestor-nocetti"
+    },
+    {
+      "title": "Globant selected by Harvard as a case study | Globant News",
+      "url": "https://www.globant.com/news/globant-selected-harvard-case-study-second-time-its-history"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在 IBM 从事科研，后来担任 CallNow.com 技术负责人。"
+    ],
+    [
+      "2003",
+      "联合创办 Globant，参与董事会并任首席技术官。"
+    ],
+    [
+      "2005",
+      "与三位合伙人一起入选 Endeavor 创业者计划。"
+    ],
+    [
+      "2021",
+      "结束 CTO 任期，出任 Globant X 和 Globant Ventures 总裁，同时负责拉丁美洲业务。"
+    ]
+  ],
+  "works": [
+    [
+      "工程体系",
+      "负责为不同客户项目组织开发团队，并帮助公司持续积累能在多个项目中使用的技术。"
+    ],
+    [
+      "创业投资",
+      "通过 Globant X 和投资部门孵化产品与创业团队，也参与 Endeavor 在阿根廷的创业者网络。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "布宜诺斯艾利斯省中部国立大学计算机科学与软件工程学士。",
+  "focus": "软件工程、创业投资",
+  "headline": "Globant 联合创始人、Globant X 与 Ventures 总裁",
+  "direct": 4
+}

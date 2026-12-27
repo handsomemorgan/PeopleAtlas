@@ -1,0 +1,76 @@
+{
+  "name": "Chad Hurley",
+  "zh": "查德·赫尔利",
+  "hub": "硅谷",
+  "org": "YouTube",
+  "orgZh": "优兔",
+  "role": "联合创始人、首任首席执行官",
+  "field": "互联网",
+  "summary": "以设计师身份进入 PayPal，与两位前同事共同创办 YouTube，并担任公司早期首席执行官。",
+  "education": "毕业于宾夕法尼亚印第安纳大学，学习美术与设计。",
+  "focus": "早年参与 PayPal 用户界面和视觉标志设计。创办 YouTube 时，他与技术合伙人共同解决普通用户上传、播放和分享视频的操作难题。担任首席执行官期间，平台先后完成红杉融资和谷歌收购。",
+  "timeline": [
+    [
+      "1999",
+      "进入 PayPal 从事设计。"
+    ],
+    [
+      "2005",
+      "联合创办 YouTube，以首席执行官身份公布350万美元红杉融资。"
+    ],
+    [
+      "2006",
+      "谷歌完成对 YouTube 的收购。"
+    ]
+  ],
+  "works": [
+    [
+      "PayPal 早期设计",
+      "参与支付网站界面和品牌标志设计。"
+    ],
+    [
+      "YouTube",
+      "团队将视频上传、搜索和分享整合在浏览器中，使用户能在其他网站传播视频。"
+    ]
+  ],
+  "other": [
+    "PayPal"
+  ],
+  "sources": [
+    {
+      "title": "设计教育与创业经历",
+      "url": "https://www.prnewswire.com/news-releases/youtube-co-founder-chad-hurley-makes-canadian-debut-as-discoverys-featured-keynote-speaker-296882151.html"
+    },
+    {
+      "title": "联合创始人职业履历",
+      "url": "https://www.encyclopedia.com/journals/culture-magazines/chen-steve-and-hurley-chad"
+    },
+    {
+      "title": "宾夕法尼亚印第安纳大学校长致辞",
+      "url": "https://www.iup.edu/president/speeches/archive/freshman-convocation-2012.html"
+    },
+    {
+      "title": "YouTube首轮融资公告",
+      "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/"
+    },
+    {
+      "title": "谷歌完成YouTube收购公告",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    }
+  ],
+  "photo": null,
+  "slug": "chad-hurley",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Streamy_Awards_Photo_1214_(4513304983).jpg",
+    "license": "CC BY-SA 2.0",
+    "by": "The Bui Brothers",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "pic": "portraits/chad-hurley.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    105,
+    79
+  ]
+}

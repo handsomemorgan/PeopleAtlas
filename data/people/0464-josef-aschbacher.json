@@ -1,0 +1,119 @@
+{
+  "slug": "josef-aschbacher",
+  "name": "Josef Aschbacher",
+  "zh": "约瑟夫·阿施巴赫",
+  "role": "长期从事地球观测，2021 年起负责 ESA 的运载、导航、科学与卫星项目。",
+  "org": "ESA",
+  "orgZh": "欧洲空间局",
+  "field": "航天与科学",
+  "hub": "巴黎",
+  "summary": "阿施巴赫从卫星如何观测地球做起。在欧洲空间局主管地球观测时，他参与领导哥白尼计划。出任总干事后，职责扩展到运载、导航、通信、载人飞行和深空探测，还要让成员国就跨年度投入达成一致。",
+  "oids": [
+    347
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Josef Aschbacher",
+      "url": "https://www.esa.int/leaderships/news-media/news/josef-aschbacher"
+    },
+    {
+      "title": "ESA - New ESA Director of Earth Observation",
+      "url": "https://www.esa.int/About_Us/Corporate_news/New_ESA_Director_of_Earth_Observation"
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    },
+    {
+      "title": "The story of ESA",
+      "url": "https://www.esa.int/about-us/who-we-are/history"
+    },
+    {
+      "title": "ESA - Roy Gibson",
+      "url": "https://www.esa.int/About_Us/Corporate_news/Roy_Gibson"
+    },
+    {
+      "title": "Ariane (also known as LIIIS) | ESA Archives Portal",
+      "url": "https://historicalarchives.esa.int/node/420"
+    },
+    {
+      "title": "Philae’s extraordinary comet landing relived",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived"
+    },
+    {
+      "title": "Governance Q&A",
+      "url": "https://www.esa.int/about-us/who-we-are/governance/governance-q-a"
+    },
+    {
+      "title": "ESA - Europe's new Ariane 6 rocket powers into space",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    },
+    {
+      "title": "More power: first Ariane 6 with four boosters lifts off",
+      "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/ariane/more-power-first-ariane-6-with-four-boosters-lifts-off"
+    }
+  ],
+  "timeline": [
+    [
+      "1991–1993",
+      "任欧洲空间局驻东南亚代表，同时在曼谷的亚洲理工学院任副教授。"
+    ],
+    [
+      "1994–2000",
+      "在欧盟委员会联合研究中心工作。"
+    ],
+    [
+      "2001",
+      "回到欧洲空间局，先后在巴黎与弗拉斯卡蒂任职。"
+    ],
+    [
+      "2016–2021",
+      "主管地球观测项目及意大利 ESRIN 中心。"
+    ],
+    [
+      "2021.03.01",
+      "就任欧洲空间局总干事，提出「2025 议程」。"
+    ],
+    [
+      "2025.03.01",
+      "开始第二个四年任期。"
+    ],
+    [
+      "2025",
+      "在部长级理事会上推动成员国作出总计 223 亿欧元的出资承诺。"
+    ]
+  ],
+  "works": [
+    [
+      "哥白尼计划",
+      "推动卫星观测服务将地球数据交给气象、环境监测等领域的使用者。"
+    ],
+    [
+      "贝皮科伦坡号",
+      "与日本宇宙航空研究开发机构共同公布两艘水星轨道器成功分离。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 任务日志",
+      "title": "贝皮科伦坡号抵达水星",
+      "desc": "欧洲空间局按日期记录轨道器分离、地面遥测和遮阳罩状态复核。",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "奥地利因斯布鲁克大学自然科学硕士、博士。",
+  "focus": "对地观测、欧洲空间计划",
+  "headline": "欧洲空间局总干事",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Josef_Aschbacher.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Kedrik.space"
+  },
+  "pic": "portraits/josef-aschbacher.jpg"
+}

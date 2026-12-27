@@ -1,0 +1,142 @@
+{
+  "slug": "albert-gallatin",
+  "name": "Albert Gallatin",
+  "zh": "阿尔伯特·加勒廷",
+  "role": "早期办学倡议者，参与筹建面向纽约城市社会的新大学。",
+  "org": "New York University",
+  "orgZh": "纽约大学",
+  "field": "高等教育",
+  "hub": "纽约",
+  "summary": "加勒廷从日内瓦移居美国，长期处理财政、立法和外交事务。公共财政工作让他关心制度如何提供持续的专业训练。回到纽约后，他参与创建一所面向城市人口的新大学。",
+  "oids": [
+    58
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Papers of Albert Gallatin | National Archives",
+      "url": "https://www.archives.gov/nhprc/projects/catalog/albert-gallatin"
+    },
+    {
+      "title": "Albert Gallatin (1801 - 1814) | U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/about/history/prior-secretaries/albert-gallatin-1801-1814"
+    },
+    {
+      "title": "About Us | NYU Bulletins",
+      "url": "https://bulletins.nyu.edu/nyu/about/"
+    },
+    {
+      "title": "History of Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/dynamic/about/history-of-courant/"
+    },
+    {
+      "title": "Biography of Richard Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/about/courant_bio.html"
+    },
+    {
+      "title": "Overview | NYU Center for Data Science",
+      "url": "https://cds.nyu.edu/overview/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "AI Pioneer Yann LeCun Will Address the Class of 2026 at the NYU",
+      "url": "https://engineering.nyu.edu/news/ai-pioneer-yann-lecun-will-address-class-2026-nyu-tandon-commencement"
+    },
+    {
+      "title": "About Us",
+      "url": "https://bulletins.nyu.edu/nyu/about/about.pdf#page=1"
+    },
+    {
+      "title": "Preet Bharara to join NYU Law | NYU School of Law",
+      "url": "https://www.law.nyu.edu/news/Preet-Bharara-distinguished-scholar-criminal-justice-national-security-financial-crime"
+    },
+    {
+      "title": "Ernst Malmsten, Kajsa Leander | Internet | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/oct/05/netrich.internet19"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "Scott D. Hoffman - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/scott-hoffman-two-sigma-impact/791517"
+    },
+    {
+      "title": "Robert Greifeld Named President and CEO of NASDAQ | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/node/58571"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "Yann LeCun has been awarded Queen Elizabeth Prize for Engineering | The NYU AI Institute",
+      "url": "https://aiinstitute.nyu.edu/news/yann-lecun-has-been-awarded-queen-elizabeth-prize-for-engineering"
+    },
+    {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead i…",
+      "url": "https://aiinstitute.nyu.edu/news/nyu-launches-faculty-led-artificial-intelligence-institute"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    },
+    {
+      "title": "Timeline - NYU Stern",
+      "url": "https://www.stern.nyu.edu/experience-stern/fast-facts/timeline"
+    }
+  ],
+  "timeline": [
+    [
+      "1780",
+      "从瑞士移居美国。"
+    ],
+    [
+      "1801",
+      "由杰斐逊任命为财政部长，同年提交年度财政报告。"
+    ],
+    [
+      "此后",
+      "转入外交工作，归国后参与筹办高等教育机构。"
+    ],
+    [
+      "1831",
+      "纽约大学成立。"
+    ],
+    [
+      "1849",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "联邦财政报告",
+      "推动建立由财政部长每年向国会报告财政状况的制度。"
+    ],
+    [
+      "大学筹建",
+      "作为创办人之一参与建立纽约大学，拓展城市居民接受高等教育的途径。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "纽约大学创办人之一、美国前财政部长",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:AlbertGallatin.jpeg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "The original uploader was Hephaestos at English Wikipedia."
+  },
+  "pic": "portraits/albert-gallatin.jpg"
+}

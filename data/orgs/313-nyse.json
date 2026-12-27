@@ -1,0 +1,207 @@
+{
+  "id": 313,
+  "name": "NYSE",
+  "zh": "纽约证券交易所",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "证券交易所",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从梧桐树下的协议到混合交易市场",
+  "story": "早期经纪人用共同规则解决报价、佣金和履约问题。电报行情和电话让更多人能从场外参与交易，电子化进一步压缩了传递订单的时间。今天仍保留的交易大厅，主要价值在开收盘集中撮合以及异常行情中的协调机制。",
+  "refs": [
+    {
+      "title": "The History of NYSE",
+      "url": "https://www.nyse.com/history-of-nyse"
+    },
+    {
+      "title": "洲际交易所 · 完成对纽约泛欧交易所的收购",
+      "url": "https://ir.theice.com/press/news-details/2013/ICE-Reports-5-Increase-in-November-Daily-Futures-Volume/default.aspx"
+    },
+    {
+      "title": "Episode 431: Josh King's Exit Interview: One More Trip Around the World with ICE CEO Jeff Sp…",
+      "url": "https://status.ice.com/insights/conversations/inside-the-ice-house/josh-king-exit-interview-one-more-trip-around-the-world-with-ice-ceo-jeff-sprecher"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "NYSE In Action - 3Q 2018[3] - Read-Only",
+      "url": "https://www.ice.com/publicdocs/NYSE_In_Action_3Q2018.pdf#page=4"
+    },
+    {
+      "title": "Former NYSE President Stacey Cunningham ’96 to Address Graduates at Lehigh’s 158th Spring Co…",
+      "url": "https://news.lehigh.edu/former-nyse-president-stacey-cunningham-96-to-address-graduates-at-lehighs-158th-spring"
+    },
+    {
+      "title": "Intercontinental Exchange - The New York Stock Exchange Reports an Unprecedented Year of Act…",
+      "url": "https://ir.theice.com/press/news-details/2022/The-New-York-Stock-Exchange-Reports-an-Unprecedented-Year-of-Activity-in-2022/default.aspx"
+    },
+    {
+      "title": "纽交所集团总裁琳恩·马丁向美国众议院提交的书面证词",
+      "url": "https://www.nyse.com/publicdocs/Testimony_of_Lynn_Martin.pdf#page=1"
+    },
+    {
+      "title": "Intercontinental Exchange - NYSE Introduces Extended Trading Hours, Expanding Market Access…",
+      "url": "https://ir.theice.com/press/news-details/2026/NYSE-Introduces-Extended-Trading-Hours-Expanding-Market-Access-for-Global-Investors/default.aspx"
+    },
+    {
+      "title": "NYSE | A Necessary Step: All-Electronic Trading at the NYSE",
+      "url": "https://www.nyse.com/article/necessary-step-all-electronic-trading"
+    }
+  ],
+  "links": [
+    314,
+    316,
+    123,
+    89,
+    3,
+    124,
+    245,
+    278,
+    283,
+    284,
+    50,
+    302,
+    305,
+    310,
+    312,
+    325,
+    329,
+    193,
+    211,
+    109
+  ],
+  "metric": "1792 年 24 名经纪人签署协议",
+  "cast": [
+    {
+      "slug": "lynn-martin",
+      "kind": "*",
+      "role": "曾经营 ICE 数据服务，接掌纽交所后负责上市、交易平台和市场发展。"
+    },
+    {
+      "slug": "stacey-cunningham",
+      "kind": "+",
+      "role": "第 67 任总裁，也是首位女性总裁。卸任后继续担任纽交所董事。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1792",
+      "text": "5 月 17 日，24 名经纪人签署梧桐树协议，确立交易关系和规则。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1817",
+      "text": "纽约股票与交易委员会建立正式章程。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1867",
+      "text": "股票行情自动收报机投入使用，使价格传播不再完全依靠人工传递。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1878",
+      "text": "交易所安装电话，场内外订单的通信速度进一步提升。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1903",
+      "text": "迁入布罗德街新楼，扩大交易大厅。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1987.10",
+      "text": "黑色星期一，道琼斯工业指数一天跌去约 22%。此后交易所调整价格波动管理措施，并提高电子系统的处理能力。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "交易大厅引入手持设备，现场经纪人可以更快处理订单。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1997.10.28",
+      "text": "首次单日成交突破十亿股。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "推出混合市场，电子撮合与交易大厅拍卖并存。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "与 Archipelago、太平洋交易所整合，形成上市公司 NYSE Group。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "洲际交易所集团完成收购 NYSE Euronext。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "推出 Pillar 交易平台第一阶段，用标准协议连接不同股票和期权市场。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "斯泰西·坎宁安出任纽交所首位女性总裁。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020.03.23",
+      "text": "交易大厅因疫情关闭，纽交所首次暂时转入全电子运行。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "琳恩·马丁主持纽交所，延续交易、清算与数据业务的整合。",
+      "refs": [
+        4,
+        7
+      ]
+    },
+    {
+      "date": "2026.12.07",
+      "text": "旗下 NYSE Arca 宣布已将美股交易时段由每天 16 小时扩展到 23 小时，每周五天。纽约证券交易所的核心交易时段和收盘竞价时间保持不变。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

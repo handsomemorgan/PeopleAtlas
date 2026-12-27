@@ -1,0 +1,90 @@
+{
+  "slug": "dmitry-pavlov",
+  "name": "Dmitry Pavlov",
+  "zh": "德米特里·帕夫洛夫",
+  "role": "美国起诉书指其为相关服务器提供管理服务。这里记录指控，不将其写成定罪。",
+  "org": "Hydra Market",
+  "orgZh": "九头蛇市场",
+  "field": "非法交易平台",
+  "hub": "德国与俄语区",
+  "summary": "美国检方指控德米特里·帕夫洛夫经营的公司为 Hydra 提供服务器管理服务。俄媒也报道了与此姓名相关的羁押消息。两国程序分开记录，公开起诉书能够说明美方主张，不能据此认定被告有罪。",
+  "oids": [
+    260
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "22-cr-00143-CRB Pavlov Dmitry 04-05-2022 - Indictment_Redacted.pdf",
+      "url": "https://www.justice.gov/opa/press-release/file/1490906/dl#page=2"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Investigation Leads to Shutdown of Largest Onl…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace"
+    },
+    {
+      "title": "В Москве арестовали предполагаемого сооснователя даркнет-площадки Hydra",
+      "url": "https://www.interfax.ru/russia/835070"
+    },
+    {
+      "title": "How To Strengthen International Law Enforcement Cooperation For Detecting, Investigating, An…",
+      "url": "https://www.justice.gov/usdoj-media/ag/media/1225896/dl#page=37"
+    },
+    {
+      "title": "Организатор русскоязычного даркнет-рынка по продаже наркотиков Hydra осужден пожизненно",
+      "url": "https://www.interfax.ru/russia/995517"
+    },
+    {
+      "title": "Russia delivers historic life sentence to suspected founder of darknet marketplace | The Rec…",
+      "url": "https://therecord.media/hyrda-darknet-drug-marketplace-kingpin-sentenced-life-russia"
+    },
+    {
+      "title": "Russia Sentences Alleged Founder of Hydra Darknet Market to Life in Prison - The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2024/12/02/russia-sentences-alleged-founder-of-hydra-darknet-site-to-life-in-prison-a87198"
+    },
+    {
+      "title": "德国联邦刑警局 · 查封 Hydra 市场",
+      "url": "https://bka.de/DE/Presse/Listenseite_Pressemitteilungen/2022/Presse2022/220405_PM_IllegalerDarknetMarktplatz.html"
+    },
+    {
+      "title": "Treasury Sanctions Russia-Based Hydra, World’s Largest Darknet Market, and Ransomware-Enabli…",
+      "url": "https://home.treasury.gov/news/press-releases/jy0701"
+    },
+    {
+      "title": "Прокуратура обжаловала приговор сооснователю «Гидры»",
+      "url": "https://www.kommersant.ru/doc/9166534"
+    }
+  ],
+  "timeline": [
+    [
+      "2015.11",
+      "按美方起诉书的说法，此前后开始经营涉案服务企业。"
+    ],
+    [
+      "2022.04",
+      "德国查封 Hydra 相关设施，美国公布对其涉嫌共谋分销受管制物质和洗钱的指控。"
+    ],
+    [
+      "2022.04",
+      "国际文传电讯社报道莫斯科法院的羁押决定，身份联系按报道归因。"
+    ]
+  ],
+  "works": [
+    [
+      "案件范围",
+      "检方将企业提供的服务、收费关系和对客户业务的了解程度作为争点。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 起诉书",
+      "title": "美国诉德米特里·帕夫洛夫",
+      "desc": "美国加州北区联邦检方对被告所提指控的原始文件。",
+      "url": "https://www.justice.gov/opa/press-release/file/1490906/dl#page=2",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Hydra 相关服务商案件被告",
+  "direct": 3
+}

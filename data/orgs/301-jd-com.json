@@ -1,0 +1,211 @@
+{
+  "id": 301,
+  "name": "JD.com",
+  "zh": "京东集团",
+  "other": [],
+  "hub": "asia",
+  "city": "北京",
+  "field": "零售与物流",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从中关村柜台到自建仓配",
+  "story": "卖电子产品的商家要处理真假、退换货和送货时间等问题。京东选择直接采购和持有库存，随后自建仓配来控制交付。这一路线提前占用仓库、货物和配送资源，也让商品从下单到售后的体验更容易统一。",
+  "refs": [
+    {
+      "title": "北京京东世纪贸易有限公司 2024 年面向专业投资者公开发行公司债券募集说明书",
+      "url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202408/048481_20240812_C2QX.pdf#page=32"
+    },
+    {
+      "title": "Form 20-F for Jdcom INC filed 04/18/2024",
+      "url": "https://ir.jd.com/static-files/e7146fb6-3103-4e66-8cf6-1f4e6b142929#page=88"
+    },
+    {
+      "title": "刘强东 | Board Member,Management | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/management/liuqiangdong"
+    },
+    {
+      "title": "公司管理层 | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/5846"
+    },
+    {
+      "title": "许冉 | Board Member | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/10591"
+    },
+    {
+      "title": "許冉 | Board Member | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hant/board-member/xuran"
+    },
+    {
+      "title": "京东集团 · 年度报告",
+      "url": "https://ir.jd.com/static-files/29a4e752-24b9-43a0-b653-da4097ee7cf1#page=52"
+    },
+    {
+      "title": "About Us: Company Overview, Businesses & Milestones | JD.com",
+      "url": "https://corporate.jd.com/about/"
+    },
+    {
+      "title": "JD.com Announces New Appointments for JD.com and JD Retail | JD.Com, Inc.",
+      "url": "https://ir.jd.com/node/9581"
+    },
+    {
+      "title": "JD.com Announces Management and Board Changes | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/9981"
+    },
+    {
+      "title": "JD.com Announces Management Changes | JD.Com, Inc.",
+      "url": "https://ir.jd.com/news-releases/news-release-details/jdcom-announces-management-changes"
+    },
+    {
+      "title": "京东集团 · 物流业务发展历程",
+      "url": "https://zhaopin.jd.com/home"
+    },
+    {
+      "title": "JD.com Announces First Quarter 2025 Results | JD.Com, Inc.",
+      "url": "https://ir.jd.com/node/11681"
+    },
+    {
+      "title": "JD.com Announces First Quarter 2026 Results | JD.Com, Inc.",
+      "url": "https://ir.jd.com/node/12206"
+    },
+    {
+      "title": "JD.com Completes Voluntary Public Takeover Offer of CECONOMY | JD.Com, Inc.",
+      "url": "https://ir.jd.com/node/12406"
+    },
+    {
+      "title": "JD.com Announces Third Quarter 2026 Results | JD.Com, Inc.",
+      "url": "https://ir.jd.com/node/12441"
+    },
+    {
+      "title": "京东集团 · 2023 年度报告，业务沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312524099926/d784709dex991.pdf#page=112"
+    },
+    {
+      "title": "JD.com Announces Pricing of Initial Public Offering | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/6531"
+    },
+    {
+      "title": "京东集团 · 2022 财年 20-F，仓配基础设施",
+      "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312523107486/d416083d20f.htm"
+    }
+  ],
+  "links": [
+    63,
+    300,
+    245,
+    82,
+    299,
+    155,
+    314,
+    231,
+    151,
+    265
+  ],
+  "metric": "2026 年第三季度净收入 3,096 亿元",
+  "cast": [
+    {
+      "slug": "richard-liu",
+      "kind": "*",
+      "role": "创始人、董事局主席，决定将零售搬到网上并自建仓配体系。"
+    },
+    {
+      "slug": "sandy-xu",
+      "kind": "*",
+      "role": "曾任审计合伙人和集团 CFO，2023 年起担任 CEO，负责集团经营与资源配置。"
+    },
+    {
+      "slug": "lei-xu",
+      "kind": "^",
+      "role": "曾负责品牌营销和零售业务，2022 年接任集团 CEO，2023 年向许冉交接。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "刘强东在中关村经营电子产品柜台。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "上线零售网站，把销售从线下延伸到互联网。",
+      "refs": [
+        3,
+        17
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "开始自建物流体系，逐渐把仓储与末端配送纳入自己管理。",
+      "refs": [
+        19
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "5 月 22 日在纳斯达克挂牌。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "京东物流独立运营，逐步向外部客户开放仓配服务。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2021.05",
+      "text": "京东物流在香港上市。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2021.09",
+      "text": "京东零售负责人徐雷升任集团总裁，协调各业务条线。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "刘强东卸任集团 CEO，继续担任董事局主席，徐雷接任 CEO。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "5 月，原 CFO 许冉接任集团 CEO。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025.02",
+      "text": "正式推出京东外卖，尝试用高频餐饮需求扩展即时零售的商户和末端运力。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "Joybuy 在英国、德国、荷兰、法国、比利时和卢森堡推出线上零售服务。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "完成对欧洲消费电子零售集团 CECONOMY 的要约收购，京东取得约 59.8% 股份及表决权，计划将当地门店资源与仓配网络结合。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

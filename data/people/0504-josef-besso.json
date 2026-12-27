@@ -1,0 +1,91 @@
+{
+  "slug": "josef-besso",
+  "name": "Josef Besso",
+  "zh": "约瑟夫·贝索",
+  "role": "在第一个营业年度结束前后接任经理，任职至 1879 年，负责再保险业务早期扩张。",
+  "org": "Swiss Re",
+  "orgZh": "瑞士再保险",
+  "field": "再保险",
+  "hub": "苏黎世",
+  "summary": "贝索在瑞士再保险第一个营业年度结束之际接替施密特，随后主持经营约十四年。他面对的难题是让境内外的保险公司愿意把一部分承保责任交给苏黎世这家年轻企业。",
+  "oids": [
+    180
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Established 1863 | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history/established-1863.html"
+    },
+    {
+      "title": "Fundamentals of success",
+      "url": "https://www.swissre.com/dam/jcr%3A6d43806f-86b7-4f99-a6e3-6f1a52a1d4db/150Y-Markt-Broschuere_ANZ_EN_Inhalt_web.pdf#page=19"
+    },
+    {
+      "title": "Swiss Reinsurance Company (Schweizerische Rückversicherungs-Gesellschaft) | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/swiss-reinsurance-company-schweizerische-ruckversicherungs-gesellschaft"
+    },
+    {
+      "title": "The Swiss Re Journey | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history.html"
+    },
+    {
+      "title": "Swiss Re: The making of a global leader",
+      "url": "https://www.swissre.com/dam/jcr%3Ad06472ab-2625-48cf-8b4e-7c7ac8aa63f0/The-essential-guide-to-reinsurance.pdf#page=13"
+    },
+    {
+      "title": "瑞银2023年集团首席执行官任命公告",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230329-change.html"
+    },
+    {
+      "title": "Swiss Re shareholders approved all proposals put forward by the Board of Directors at Swiss…",
+      "url": "https://www.swissre.com/media/press-release/nr-20210416-annual-general-meeting.html"
+    },
+    {
+      "title": "Sergio P. Ermotti to step down as Swiss Re Chairman on 30 April 2023 after handover to Vice…",
+      "url": "https://www.swissre.com/media/press-release/pr-20230427-chairman-ermotti-vaucleroy-press-release.html"
+    },
+    {
+      "title": "Swiss Re delivers 3% increase in net income to USD 4.2 billion for the first nine months of…",
+      "url": "https://www.swissre.com/media/press-release/pr-20261105-q3-2026-press-release.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1839",
+      "出生，意大利文名为 Giuseppe Besso。"
+    ],
+    [
+      "1864–65",
+      "接手瑞再经营。公司大事记把交接列在 1864 年，另一份公司史从 1865 年起算总经理任期。"
+    ],
+    [
+      "1879",
+      "结束在瑞再的经理任期。"
+    ],
+    [
+      "1901",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "再保险网络",
+      "延续早期以分保合同分散集中风险的业务，帮助新公司在首年受挫后继续经营。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "历史档案 · 瑞再",
+      "title": "Fundamentals of success",
+      "desc": "瑞再的历史出版物收录贝索和多位继任者的生平及具体职务。",
+      "url": "https://www.swissre.com/dam/jcr%3A6d43806f-86b7-4f99-a6e3-6f1a52a1d4db/150Y-Markt-Broschuere_ANZ_EN_Inhalt_web.pdf#page=19",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "瑞士再保险早期总经理",
+  "direct": 3,
+  "deceased": true
+}

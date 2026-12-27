@@ -1,0 +1,182 @@
+{
+  "slug": "zhou-feng",
+  "name": "Zhou Feng",
+  "zh": "周枫",
+  "role": "从大规模软件基础设施研究转入教育业务，主持网易有道的词典、翻译和学习硬件产品。",
+  "org": "NetEase",
+  "orgZh": "网易",
+  "field": "游戏与互联网",
+  "hub": "杭州 · 广州",
+  "summary": "学生时代，周枫带同学在清华宿舍架设局域网。到伯克利读博后，他研究分布式系统和垃圾邮件过滤。丁磊读到他的论文，邀请他协助网易处理垃圾邮件。后来周枫组建有道团队，把搜索、翻译和文字识别技术做进词典、课程和学习硬件。",
+  "oids": [
+    303
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "关于我 · 周枫",
+      "url": "https://www.zhoufeng.net/about.html"
+    },
+    {
+      "title": "周枫：枫芒初露，成功有道-清华大学",
+      "url": "https://www.tsinghua.edu.cn/info/1867/74338.htm"
+    },
+    {
+      "title": "周枫在计算机系2014级本科生迎新大会上的发言-清华大学计算机科学与技术系",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1088/2430.htm"
+    },
+    {
+      "title": "有道 · 智能硬件与词典笔业务",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm"
+    },
+    {
+      "title": "{SafeDrive}: Safe and Recoverable Extensions Using {Language-Based} Techniques",
+      "url": "https://www.usenix.org/conference/osdi-06/safedrive-safe-and-recoverable-extensions-using-language-based-techniques"
+    },
+    {
+      "title": "Appears in *Proc. of ACM/IFIP/USENIX Intl. Middleware Conf.* (Middleware 2003)",
+      "url": "https://oceanstore.cs.berkeley.edu/publications/papers/pdf/ata_middleware.pdf#page=1"
+    },
+    {
+      "title": "2026 年第三季度和近期運營要點",
+      "url": "https://ir.netease.com/static-files/22858eea-116b-47f2-8975-4286b0f9d3c2#page=3"
+    },
+    {
+      "title": "网易 · 企业发展历史与产品时间轴",
+      "url": "https://ir.netease.com/static-files/e6bd53c9-f554-4200-962e-e74ccd8078a3#page=5"
+    },
+    {
+      "title": "网易 · 1997 至 2021 年发展年表",
+      "url": "https://ir.netease.com/static-files/24dd170d-c05c-4dd2-96a6-8d3abe3d1bf8#page=4"
+    },
+    {
+      "title": "管理团队 | NetEase, Inc.",
+      "url": "https://ir.netease.com/zh-hans/company-overview/management-team"
+    },
+    {
+      "title": "丁磊 | Board Member | NetEase, Inc.",
+      "url": "https://ir.netease.com/zh-hans/board-member/dinglei"
+    },
+    {
+      "title": "Blizzard Entertainment and NetEase Renew Agreement to Bring Beloved Titles Back to China; Mi…",
+      "url": "https://ir.netease.com/node/14401/pdf#page=1"
+    },
+    {
+      "title": "网易有道CEO周枫入选2020北京市百千万人才工程-清华校友总会",
+      "url": "https://www.tsinghua.org.cn/info/1014/32723.htm"
+    },
+    {
+      "title": "网易 · 2025 年度 20-F 报告中的公司沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm"
+    },
+    {
+      "title": "NetEase Announces Pricing of Initial Public Offering of Youdao, Inc. | NetEase, Inc.",
+      "url": "https://ir.netease.com/news-releases/news-release-details/netease-announces-pricing-initial-public-offering-youdao-inc"
+    },
+    {
+      "title": "莫斌 | Management | NetEase, Inc.",
+      "url": "https://ir.netease.com/zh-hans/node/15251"
+    },
+    {
+      "title": "网易 · 云音乐股份在香港联交所挂牌时间公告",
+      "url": "https://ir.netease.com/static-files/cb708901-348f-4436-ab47-5acc3c77d20b#page=5"
+    },
+    {
+      "title": "网络游戏停服，用户虚拟财产如何保护",
+      "url": "https://paper.people.com.cn/zgcsb/html/2023-02/06/content_25963416.htm"
+    },
+    {
+      "title": "NetEase Cloud Music Receives More Industry Awards | NetEase, Inc.",
+      "url": "https://ir.netease.com/node/11161"
+    },
+    {
+      "title": "教育是翻译机走量市场，网易有道发布二代词典笔_手机新浪网",
+      "url": "https://finance.sina.cn/stock/relnews/us/2019-08-06/detail-ihytcitm7308180.d.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "进入清华大学计算机系。"
+    ],
+    [
+      "1998",
+      "担任学生科协主席，和同学铺设宿舍网线、调试交换机。"
+    ],
+    [
+      "2000至2002",
+      "在清华先后取得学士和硕士学位，赴加州大学伯克利分校读博。"
+    ],
+    [
+      "2003",
+      "在 Middleware 发表论文，研究如何在分布式网络中寻找相似文本并过滤垃圾邮件。"
+    ],
+    [
+      "2004",
+      "与丁磊取得联系，随后协助处理网易邮箱的垃圾邮件问题。"
+    ],
+    [
+      "2006",
+      "参与发表 SafeDrive 论文。同年网易内部创办有道业务。"
+    ],
+    [
+      "2007",
+      "取得计算机科学博士学位。有道年报将这一年列为他加入公司的时间，同年有道词典上线。"
+    ],
+    [
+      "2018.04",
+      "出任有道董事，同年团队推出词典笔。"
+    ],
+    [
+      "2019.10",
+      "有道在纽约证券交易所挂牌。"
+    ]
+  ],
+  "works": [
+    [
+      "从纸面到释义",
+      "词典笔的第一步是辨认纸上的文字，然后才是查词或翻译。有道把文字识别、机器翻译和词库做进手持设备，让读者在书页上直接取词。"
+    ],
+    [
+      "从研究到产品",
+      "他还曾在 ChinaRen 担任软件工程师，主持互联网邮件系统开发。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2003 · Middleware 论文",
+      "title": "Approximate Object Location and Spam Filtering on Peer-to-peer Systems",
+      "desc": "周枫等人测试了借助相似文本定位过滤垃圾邮件的办法。论文列出了约 3 万封垃圾邮件和 1 万封正常邮件组成的测试集。",
+      "url": "https://oceanstore.cs.berkeley.edu/publications/papers/pdf/ata_middleware.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "2006 · OSDI 论文",
+      "title": "SafeDrive",
+      "desc": "周枫与合作者研究怎样让扩展模块发生错误时，系统可以隔离错误并恢复运行。",
+      "url": "https://www.usenix.org/conference/osdi-06/safedrive-safe-and-recoverable-extensions-using-language-based-techniques",
+      "together": []
+    },
+    {
+      "type": "2014 · 发言",
+      "title": "回到清华谈研究、选择与创业",
+      "desc": "周枫讲述伯克利博士阶段如何遇到丁磊，以及他在学术工作与回国创业之间的选择。",
+      "url": "https://www.cs.tsinghua.edu.cn/info/1088/2430.htm",
+      "together": [
+        "william-ding"
+      ]
+    },
+    {
+      "type": "2025 财年 · 年报",
+      "title": "有道词典与学习硬件的产品史",
+      "desc": "年报分别记录有道团队成立、词典上线、词典笔推出的年份和 AI 支持的学习业务。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1781753/000119312526155933/dao-20251231.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "清华大学计算机科学学士、硕士，加州大学伯克利分校计算机科学博士。",
+  "headline": "网易有道联合创始人兼 CEO",
+  "direct": 7
+}

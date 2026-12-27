@@ -1,0 +1,156 @@
+{
+  "slug": "seth-dobbs",
+  "name": "Seth Dobbs",
+  "zh": "塞思·多布斯",
+  "role": "2023 年 11 月至 2026 年 5 月任总裁兼 CEO，负责联盟独立后的运营及财务。",
+  "org": "W3C",
+  "orgZh": "万维网联盟",
+  "field": "网络技术标准",
+  "hub": "剑桥 · 国际协作",
+  "summary": "多布斯在 Bounteous 从第四名员工做到首席技术官，负责组建跨国技术团队。W3C 刚从几所机构共同托管转为独立法人时，他接手联盟经营，既要向会员解释技术方向，也要向董事会负责组织的财务稳定。",
+  "oids": [
+    349
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "Introduction and CEO goals and aspirations | 2023 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2023/introduction-and-ceo-goals-and-aspirations/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在伊利诺伊理工学院学习计算机科学，毕业后从事软件和系统架构工作。"
+    ],
+    [
+      "在Bounteous期间",
+      "任首席技术官，参与把团队从创业初期扩展到两千多人。"
+    ],
+    [
+      "2023.10",
+      "万维网联盟公布新 CEO 人选。"
+    ],
+    [
+      "2023.11.13",
+      "出任 W3C 总裁兼首席执行官，负责运营与财务。"
+    ],
+    [
+      "2026.05.28",
+      "卸任，董事会任命阿扎埃尔-马西厄临时接任。"
+    ]
+  ],
+  "works": [
+    [
+      "工程组织",
+      "在 Bounteous 组建覆盖多个地区的技术团队，参与大型电子商务系统设计与开发。"
+    ],
+    [
+      "非营利机构治理",
+      "负责独立运作后的收入保障、财务管理及与会员的合作，向董事会汇报。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 就职文章",
+      "title": "新任 CEO 的目标",
+      "desc": "多布斯介绍自己的工程经历，以及对会员、技术团队和组织发展的设想。",
+      "url": "https://www.w3.org/blog/2023/introduction-and-ceo-goals-and-aspirations/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "伊利诺伊理工学院计算机科学学士。",
+  "focus": "软件架构、技术管理、组织治理",
+  "headline": "W3C 原总裁兼 CEO",
+  "direct": 4
+}

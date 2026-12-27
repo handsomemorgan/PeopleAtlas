@@ -1,0 +1,142 @@
+{
+  "id": 142,
+  "name": "Rakuten",
+  "zh": "乐天集团",
+  "other": [],
+  "hub": "asia",
+  "city": "东京",
+  "field": "电子商务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家网上商城为什么要经营移动网络",
+  "story": "乐天让商家在同一商城里保留店铺风格和客户关系。积分成为用户跨业务使用的共同凭证，信用卡和银行业务又提高了使用频率。自建移动通信网络使会员体系多了一个入口，同时引入了基站、频谱和长期建设成本。",
+  "refs": [
+    {
+      "title": "Our History | Rakuten Group, Inc.",
+      "url": "https://global.rakuten.com/corp/about/history.html"
+    },
+    {
+      "title": "25 years of Rakuten History | Rakuten Group, Inc.",
+      "url": "https://global.rakuten.com/corp/event/anniversary25th/history/"
+    },
+    {
+      "title": "Rakuten History",
+      "url": "https://global.rakuten.com/corp/investors/assets/doc/documents/Rakuten%20Group%20Introduction%20updated%20September%202020.pdf#page=47"
+    },
+    {
+      "title": "Rakuten Symphony｜乐天创始人履历",
+      "url": "https://symphony.rakuten.com/leadership/hiroshi-mikitani"
+    },
+    {
+      "title": "乐天集团｜三木谷浩史董事履历",
+      "url": "https://global.rakuten.com/corp/about/team/01.html"
+    },
+    {
+      "title": "Rakuten Mobile Announces New Representative Directors and New Management Structure | Press R…",
+      "url": "https://corp.mobile.rakuten.co.jp/english/news/press/2022/0225_01/"
+    },
+    {
+      "title": "Announcement Regarding Changes of Representative Directors | Media Room",
+      "url": "https://global.rakuten.com/corp/news/press/2013/1219_04.html"
+    },
+    {
+      "title": "ヴィッセル神戸 クラブ情報 : クラブ概要",
+      "url": "https://www.vissel-kobe.co.jp/club/"
+    },
+    {
+      "title": "Rakuten Acquires Football Club Vissel Kobe andJoins the J-League | Media Room",
+      "url": "https://global.rakuten.com/corp/news/press/2014/1206_01.html"
+    },
+    {
+      "title": "Rakuten Group Q3 FY2026 Financial Results Highlights | Rakuten Group, Inc.",
+      "url": "https://global.rakuten.com/corp/news/press/2026/1113_01.html"
+    }
+  ],
+  "links": [
+    143,
+    144,
+    63,
+    82,
+    34,
+    241
+  ],
+  "metric": "1997 年 · 13 家商户开张",
+  "cast": [
+    {
+      "slug": "hiroshi-mikitani",
+      "kind": "*",
+      "role": "创始人兼 CEO，主导从商城到积分、金融服务和移动通信的扩张。"
+    },
+    {
+      "slug": "yoshihisa-yamada",
+      "kind": "^",
+      "role": "曾任集团 CFO，后参与领导移动业务，2022 年公告安排转任执行顾问。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "三木谷浩史创立 MDM，乐天市场最初由 13 家商户开张。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "公司上市，持续扩充电商和线上服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "启动乐天超级积分，连接不同店铺与会员账户。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "推出乐天信用卡，将购物奖励延伸到线下支付。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "收购通信应用 Viber，拓展海外用户网络。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2015.01",
+      "text": "从 Crimson Group 取得神户胜利船运营公司的股份。乐天在赞助球队十多年后直接参与经营。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "在日本以自有网络正式推出移动通信服务。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "集团第三季度收入 6,971 亿日元，同比增长 10.9%。移动业务收入增至 1,404 亿日元，按公司调整口径仍有 287 亿日元营业亏损。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

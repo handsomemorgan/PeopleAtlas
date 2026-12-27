@@ -1,0 +1,429 @@
+{
+  "id": 342,
+  "name": "Harvard University",
+  "zh": "哈佛大学",
+  "other": [],
+  "hub": "orbit",
+  "city": "剑桥 · 马萨诸塞州",
+  "field": "大学与研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "以捐赠者命名的学院如何成为研究型大学",
+  "story": "哈佛的校名常让人以为约翰·哈佛创办了学校。实际上，殖民地议会先决定设立学院，他的遗赠随后带来藏书和经费。医学、商学等专业学院逐步形成，校园也成了创业者找到合作伙伴和最早用户的场所。",
+  "refs": [
+    {
+      "title": "The history of Harvard University",
+      "url": "https://www.harvard.edu/about/history/"
+    },
+    {
+      "title": "History timeline - Harvard University",
+      "url": "https://www.harvard.edu/about/history/timeline/"
+    },
+    {
+      "title": "History of Harvard Medicine | Medical Education",
+      "url": "https://medstudenthandbook.hms.harvard.edu/history-harvard-medicine"
+    },
+    {
+      "title": "These Entrepreneurs Take a Pragmatic Approach to Solving Social Problems | Working Knowledge",
+      "url": "https://www.library.hbs.edu/working-knowledge/these-entrepreneurs-take-a-pragmatic-approach-to-solving-social-problems"
+    },
+    {
+      "title": "Facebook, 10 years after — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2014/02/facebook-10-years-after/"
+    },
+    {
+      "title": "History of the Presidency - Harvard University",
+      "url": "https://www.harvard.edu/president/history/"
+    },
+    {
+      "title": "Biography - Harvard University President",
+      "url": "https://www.harvard.edu/president/biography/"
+    },
+    {
+      "title": "Gates recalls Harvard past, sees problem-solving future — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/04/gates-recalls-harvard-past-sees-problem-solving-future/"
+    },
+    {
+      "title": "Two appointed to HMC Board of Directors — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/newsplus/two-appointed-to-hmc-board-of-directors/"
+    },
+    {
+      "title": "Commencement | Preet Bharara | Pace University New York",
+      "url": "https://www.pace.edu/law/academics/registrar/commencement/preet-bharara"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Paul A. Volcker - FEDERAL RESERVE BANK of NEW YORK",
+      "url": "https://www.newyorkfed.org/aboutthefed/PVolckerbio"
+    },
+    {
+      "title": "John Connaughton | Bain Capital",
+      "url": "https://www.baincapital.com/people/john-connaughton"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "274 — Congressional Directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2022-10-26/pdf/CDIR-2022-10-26-UT.pdf#page=1"
+    },
+    {
+      "title": "Johnson, Abigail | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/culture-magazines/johnson-abigail"
+    },
+    {
+      "title": "Edward C. Johnson II",
+      "url": "https://en.wikipedia.org/wiki/Edward_C._Johnson_II"
+    },
+    {
+      "title": "EDWARD C. JOHNSON 3RD",
+      "url": "https://fiasi.org/wp-content/uploads/2024/09/2016-Hall-of-Fame-Journal.pdf#page=4"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Andre Street - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/andre-street-stoneco-ltd/28469501"
+    },
+    {
+      "title": "Pedro Moreira Salles | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/pedro-moreira-salles"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "Who was the first woman to graduate from Harvard College? - Ask an Archivist",
+      "url": "https://askarc.hul.harvard.edu/faq/367683"
+    },
+    {
+      "title": "Garber to lead Harvard beyond 2026-27 academic year — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2025/12/garber-to-lead-harvard-beyond-2026-27-academic-year/"
+    },
+    {
+      "title": "Drew Faust | Department of History",
+      "url": "https://history.fas.harvard.edu/people/drew-faust"
+    },
+    {
+      "title": "Where is the John Harvard Statue? - Ask a Librarian",
+      "url": "https://ask.library.harvard.edu/faq/81910"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Lenk - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/lenk-2/"
+    },
+    {
+      "title": "LA500 2022: Dan Hart - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/special-editions/la500/2022-la500/manufacturing-2022/la500-2022-dan-hart/"
+    },
+    {
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312516551530/d151116dex991.htm"
+    },
+    {
+      "title": "Mission North Star as Satyam&#8217;s road map",
+      "url": "https://www.livemint.com/Industry/OIIFKHMxBxwn5ASxvmjkgK/Mission-North-Star-as-Satyam8217s-road-map.html"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "links": [
+    341,
+    60,
+    51,
+    338,
+    97,
+    194,
+    207
+  ],
+  "metric": "1879 年，开设面向女性的课程，首批 27 名学生",
+  "cast": [
+    {
+      "slug": "alan-garber",
+      "kind": "*",
+      "role": "经济学家、医生，曾任教务长，2024 年成为哈佛大学校长。"
+    },
+    {
+      "slug": "drew-gilpin-faust",
+      "kind": "+",
+      "role": "历史学家，曾主持拉德克利夫高等研究院，2007 至 2018 年任校长。"
+    },
+    {
+      "slug": "john-harvard",
+      "kind": "?",
+      "role": "早期主要捐赠者，将藏书和部分财产留给学院，学校因这份遗赠得名。"
+    },
+    {
+      "slug": "mark-zuckerberg",
+      "kind": "?",
+      "role": "在柯克兰宿舍与同学创建校园社交网站，后来发展为 Facebook。"
+    },
+    {
+      "slug": "bill-gates",
+      "kind": "?",
+      "role": "在校期间开始软件创业，离校后共同建立微软，2007 年返校获荣誉学位。"
+    },
+    {
+      "slug": "keith-johnson",
+      "kind": "?",
+      "role": "获任哈佛管理公司董事，参与大学捐赠基金的投资监督。"
+    },
+    {
+      "slug": "preet-bharara",
+      "kind": "?",
+      "role": "1990 年从哈佛学院政府学专业毕业。"
+    },
+    {
+      "slug": "michael-bloomberg",
+      "kind": "?",
+      "role": "在哈佛商学院取得 MBA 后进入所罗门兄弟，后来创办彭博。"
+    },
+    {
+      "slug": "kevin-warsh",
+      "kind": "?",
+      "role": "1995 年获哈佛法学院法律博士学位，随后进入投资银行工作。"
+    },
+    {
+      "slug": "paul-volcker",
+      "kind": "?",
+      "role": "1951 年取得政治经济与政府研究硕士学位，后来出任美联储主席。"
+    },
+    {
+      "slug": "john-connaughton",
+      "kind": "?",
+      "role": "在哈佛商学院取得 MBA，获贝克学者荣誉，后进入贝恩资本。"
+    },
+    {
+      "slug": "jonathan-lavine",
+      "kind": "?",
+      "role": "在哈佛商学院取得 MBA，后来创建贝恩资本的信贷投资业务。"
+    },
+    {
+      "slug": "mitt-romney",
+      "kind": "?",
+      "role": "在哈佛完成工商管理和法学教育，之后投身管理咨询和私募股权投资。"
+    },
+    {
+      "slug": "abigail-johnson",
+      "kind": "?",
+      "role": "1988 年从哈佛商学院毕业，同年全职加入富达研究股票。"
+    },
+    {
+      "slug": "edward-c-johnson-ii",
+      "kind": "?",
+      "role": "在哈佛学院与法学院完成学业，曾任律师，后创办富达管理与研究公司。"
+    },
+    {
+      "slug": "edward-c-johnson-iii",
+      "kind": "?",
+      "role": "1954 年从哈佛学院毕业，后领衔富达的基金直销与退休服务业务。"
+    },
+    {
+      "slug": "bob-medearis",
+      "kind": "?",
+      "role": "在海军服役后到波士顿，就读哈佛商学院，后来参与创办硅谷银行。"
+    },
+    {
+      "slug": "bill-biggerstaff",
+      "kind": "?",
+      "role": "1947 年取得哈佛商学院 MBA，曾在福特、富国银行负责市场开拓。"
+    },
+    {
+      "slug": "robert-c-merton",
+      "kind": "+",
+      "role": "1988 至 2010 年在哈佛任教，后任荣休大学教授，研究衍生品和金融机构。"
+    },
+    {
+      "slug": "fabricio-bloisi",
+      "kind": "?",
+      "role": "完成过哈佛商学院的进修，后来担任 iFood 及其母集团 CEO。"
+    },
+    {
+      "slug": "andre-street",
+      "kind": "?",
+      "role": "2008 年完成哈佛商学院企业所有者与总裁管理课程，后来联合创办 Stone。"
+    },
+    {
+      "slug": "pedro-moreira-salles",
+      "kind": "?",
+      "role": "1997 年参加哈佛商学院企业管理课程，2013 年接受该校研究项目的口述史访谈。"
+    },
+    {
+      "slug": "stephane-bancel",
+      "kind": "?",
+      "role": "在哈佛商学院取得 MBA，后供职多家跨国药企，2011 年出任 Moderna CEO。"
+    },
+    {
+      "slug": "derrick-rossi",
+      "kind": "-",
+      "role": "在哈佛任教期间参与创建 Moderna，2018 年退休。"
+    },
+    {
+      "slug": "joseph-park",
+      "kind": "?",
+      "role": "取得哈佛商学院工商管理硕士学位。"
+    },
+    {
+      "slug": "toby-lenk",
+      "kind": "?",
+      "role": "1987 年取得哈佛商学院工商管理硕士学位。"
+    },
+    {
+      "slug": "dan-hart",
+      "kind": "?",
+      "role": "参加过哈佛商学院高级管理课程。"
+    },
+    {
+      "slug": "steve-girsky",
+      "kind": "?",
+      "role": "在哈佛商学院完成工商管理硕士课程，后来参与通用汽车和 Nikola 的管理。"
+    },
+    {
+      "slug": "b-ramalinga-raju",
+      "kind": "?",
+      "role": "1991 至 1993 年参加商学院企业管理课程。"
+    },
+    {
+      "slug": "stuart-levey",
+      "kind": "?",
+      "role": "获得哈佛学院学士学位和哈佛法学院法律博士学位。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1636",
+      "text": "马萨诸塞湾殖民地议会决定创设学院。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1638",
+      "text": "约翰·哈佛去世，向学院遗赠半数财产及约四百册书。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1639",
+      "text": "为纪念约翰·哈佛的遗赠，学院采用他的姓氏。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1650",
+      "text": "特许状确立 Harvard Corporation 等治理安排。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1782",
+      "text": "医学院成立，专业教育向医学扩展。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1879",
+      "text": "开设面向女性的高等教育课程，首批 27 名学生入读。1894 年拉德克利夫学院正式成立。",
+      "refs": [
+        28
+      ]
+    },
+    {
+      "date": "1908",
+      "text": "商学院以首批 59 名学生开办。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1947",
+      "text": "美国国务卿乔治·马歇尔在毕业典礼演讲中提出对欧援助主张，后来被称为马歇尔计划。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1963",
+      "text": "女性毕业生获授哈佛学位，证书由哈佛与拉德克利夫两校校长签署。",
+      "refs": [
+        28
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "两校合并招生，按统一的入学标准招收学生。",
+      "refs": [
+        28
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "扎克伯格和同学从学生宿舍推出 The Facebook，早期用户来自校园。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "德鲁·福斯特就任哈佛首位女性校长。",
+      "refs": [
+        6,
+        30
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "艾伦·加伯先任临时校长，8 月正式出任第 31 任校长。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.12",
+      "text": "加伯同意在 2026–27 学年结束后继续任职，未再确定任期截止日期。",
+      "refs": [
+        29
+      ]
+    }
+  ]
+}

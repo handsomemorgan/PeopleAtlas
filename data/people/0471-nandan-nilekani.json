@@ -1,0 +1,122 @@
+{
+  "slug": "nandan-nilekani",
+  "name": "Nandan Nilekani",
+  "zh": "南丹·尼勒卡尼",
+  "role": "联合创始人、前 CEO，离开后参与印度数字身份项目，2017 年回任非执行董事长。",
+  "org": "Infosys",
+  "orgZh": "印孚瑟斯",
+  "field": "软件服务",
+  "hub": "班加罗尔",
+  "summary": "尼勒卡尼先是软件服务公司的联合创始人和 CEO，随后负责印度数字身份项目 Aadhaar。他对公共技术的兴趣还延伸到基础教育，参与建立了面向儿童读写和计算能力的 EkStep。",
+  "oids": [
+    229
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Infosys - Nandan M. Nilekani: Co-founder and Chairman of the Board | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/nandan-nilekani.html"
+    },
+    {
+      "title": "Infosys - Company History & Defining Milestones | About Us",
+      "url": "https://www.infosys.com/about/history.html"
+    },
+    {
+      "title": "Additional information on directors recommended for appointment / reappointment as required…",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/agm-notice.pdf#page=20"
+    },
+    {
+      "title": "Infosys - N.R. Narayana Murthy: Founder | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/narayana-murthy.html"
+    },
+    {
+      "title": "Infosys | Global Leader in IT and Consulting - Our Story",
+      "url": "https://www.infosys.com/about/overview.html"
+    },
+    {
+      "title": "Infosys - Shareholder Structure INR | Shares | Investors",
+      "url": "https://www.infosys.com/investors/shares/share-details.html"
+    },
+    {
+      "title": "Board Leadership Structure",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/form20f/documents/form20f-2026.pdf#page=105"
+    },
+    {
+      "title": "Infosys Board Appoints Ashiss Kumar Dash as CEO Designate",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html"
+    },
+    {
+      "title": "Infosys - Ashiss Kumar Dash - CEO Designate | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/ashiss-kumar-dash.html"
+    },
+    {
+      "title": "Infosys · Topaz 服务发布",
+      "url": "https://www.infosys.com/newsroom/press-releases/2023/enterprises-generative-ai.html"
+    },
+    {
+      "title": "Infosys · 2027 财年第二季度业绩",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1981",
+      "参与创办 Infosys。"
+    ],
+    [
+      "2002–2007",
+      "接替穆尔蒂出任 CEO，之后转任联席董事长。"
+    ],
+    [
+      "2009–2014",
+      "任印度唯一身份识别管理局首任主席。"
+    ],
+    [
+      "2017.08",
+      "回到 Infosys，任非执行董事长。"
+    ],
+    [
+      "2023",
+      "出任二十国集团数字公共基础设施专题工作组联席主席。"
+    ],
+    [
+      "2026.07",
+      "获任印度考试改革工作组负责人。"
+    ]
+  ],
+  "works": [
+    [
+      "Aadhaar",
+      "负责数字身份基础设施早期建设，为跨机构身份核验提供公共服务。"
+    ],
+    [
+      "《重启印度》",
+      "与维拉尔·沙合著，探讨如何用技术提高公共服务的覆盖范围。"
+    ],
+    [
+      "《想象印度》",
+      "从人口、教育与制度变化讨论印度的发展选择。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "著作目录 · Infosys",
+      "title": "Nandan M. Nilekani",
+      "desc": "页面列出《想象印度》《重启印度》和《The Art of Bitfulness》等著作及合作者。",
+      "url": "https://www.infosys.com/about/management-profiles/nandan-nilekani.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度理工学院孟买分校学士。",
+  "headline": "Infosys 联合创始人、董事长",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nandan_M._Nilekani.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "World Economic Forum from Cologny, Switzerland"
+  },
+  "pic": "portraits/nandan-nilekani.jpg"
+}

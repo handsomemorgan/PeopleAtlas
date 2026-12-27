@@ -1,0 +1,104 @@
+{
+  "slug": "toshio-ikeda",
+  "name": "Toshio Ikeda",
+  "zh": "池田敏雄",
+  "role": "计算机工程先驱，领导 FACOM 系列早期机器开发，推动从通信向通用计算拓展。",
+  "org": "Fujitsu",
+  "orgZh": "富士通",
+  "field": "计算与信息服务",
+  "hub": "日本川崎",
+  "summary": "池田敏雄入职时，富士通还是通信设备制造商。团队把电话交换领域积累的继电器技术用到自动计算，后来尝试存储程序和不同的逻辑元件。FACOM 系列让公司逐步形成计算机业务。",
+  "oids": [
+    190
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "池田記念室 | 富士通",
+      "url": "https://global.fujitsu/ja-jp/about/corporate/museum/ikeda"
+    },
+    {
+      "title": "池田 敏雄-コンピュータ博物館",
+      "url": "https://museum.ipsj.or.jp/pioneer/t-ikeda.html"
+    },
+    {
+      "title": "FACOM 100-Computer Museum",
+      "url": "https://museum.ipsj.or.jp/en/computer/dawn/0008.html"
+    },
+    {
+      "title": "Ikeda Toshio-Computer Museum",
+      "url": "https://museum.ipsj.or.jp/en/pioneer/t-ikeda.html"
+    },
+    {
+      "title": "Company milestones | Fujitsu Global",
+      "url": "https://global.fujitsu/en-global/about/corporate/museum/history"
+    },
+    {
+      "title": "Fujitsu's History (Chronology) ( - 1960) | Fujitsu Benelux",
+      "url": "https://global.fujitsu/en-benelux/about/corporate/history"
+    },
+    {
+      "title": "History of Fujitsu",
+      "url": "https://www.fujitsu.com/us/imagesgig5/2004report68_e.pdf#page=1"
+    },
+    {
+      "title": "Reid Hoffman | Academy of Achievement",
+      "url": "https://achievement.org/achiever/reid-hoffman/"
+    },
+    {
+      "title": "富士通 · 从“京”到“富岳”的研发与交付",
+      "url": "https://www.fujitsu.com/downloads/SUPER/topics/sc20/supercomputer-fugaku-and-beyond-en-202011.pdf#page=2"
+    },
+    {
+      "title": "理化学研究所 · FugakuNEXT 基本设计报告",
+      "url": "https://www.r-ccs.riken.jp/fugaku-next/fugakunext_basicdesign-technicalreport_en.pdf#page=10"
+    }
+  ],
+  "timeline": [
+    [
+      "1946",
+      "从东京工业大学电气工程专业毕业，进入富士通信机制造。"
+    ],
+    [
+      "1954",
+      "领导团队完成继电器式自动计算机 FACOM 100。"
+    ],
+    [
+      "1956",
+      "完成后续型号 FACOM 128A。"
+    ],
+    [
+      "1959",
+      "参与开发采用存储程序方式的 FACOM 212。"
+    ],
+    [
+      "1961",
+      "取得工学博士学位。"
+    ],
+    [
+      "1974",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "FACOM系列",
+      "早期机器承接企业内外的委托计算。后续设计利用磁芯存储和读卡设备，让机器按存储的程序执行。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "技术史 · 日本信息处理学会",
+      "title": "FACOM 100",
+      "desc": "从继电器电路和运算方法了解这台早期自动计算机。",
+      "url": "https://museum.ipsj.or.jp/en/computer/dawn/0008.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "东京工业大学电气工程专业，后取得工学博士学位。",
+  "headline": "富士通计算机研发先驱",
+  "direct": 4,
+  "deceased": true
+}

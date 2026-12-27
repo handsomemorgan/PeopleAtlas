@@ -1,0 +1,157 @@
+{
+  "id": 115,
+  "name": "DBS",
+  "zh": "星展银行",
+  "other": [],
+  "hub": "pacific",
+  "city": "新加坡",
+  "field": "综合银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家开发银行如何走进普通储户的手机",
+  "story": "星展最早为新加坡工业化提供长期资金。收购邮政储蓄银行后，大量个人和家庭成为客户。零售业务的高频请求促使银行重做开户、转账和客服流程，后来更在海外用手机银行尝试减少对实体网点的依赖。",
+  "refs": [
+    {
+      "title": "Our Journey | DBS Bank",
+      "url": "https://www.dbs.com/dbs-heritage/our-journey.html"
+    },
+    {
+      "title": "DBS Bank to acquire POSBank",
+      "url": "https://www.dbs.com/newsroom/DBS_Bank_to_acquire_POSBank_MIGRT"
+    },
+    {
+      "title": "Chief Executive Officers | DBS Bank",
+      "url": "https://www.dbs.com/dbs-heritage/ceos.html"
+    },
+    {
+      "title": "星展香港｜陈淑珊中文履历",
+      "url": "https://www.dbs.com/hongkong/zh/about-us/our-management/tan-su-shan.page"
+    },
+    {
+      "title": "星展2025年年报",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/annual-report/dbs-annual-report-2025.pdf#page=90"
+    },
+    {
+      "title": "星展2009年任命公告",
+      "url": "https://www.dbs.com/newsroom/DBS_appoints_Piyush_Gupta_as_CEO"
+    },
+    {
+      "title": "星展银行 · 收购道亨银行的交易安排和财务影响",
+      "url": "https://www.dbs.com/annualreports/2003/docs/Pages/dbs_mda.pdf#page=2"
+    },
+    {
+      "title": "星展银行 · 完成收购花旗台湾消费金融业务",
+      "url": "https://www.dbs.com/newsroom/DBS_completes_acquisition_of_Citis_consumer_banking_business_in_Taiwan"
+    },
+    {
+      "title": "Annual Report 2025",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/annual-report/dbs-annual-report-2025.pdf#page=23"
+    },
+    {
+      "title": "星展银行 · 2026 年第三季度业绩",
+      "url": "https://www.dbs.com/NewsPrinter.page?locale=en&newsId=mu8oho2k"
+    },
+    {
+      "title": "Shareholding statistics",
+      "url": "https://www.dbs.com/iwov-resources/images/investors/other-materials/2026/DBS%20Annual%20Report%202025.pdf#page=98"
+    }
+  ],
+  "links": [
+    84,
+    90,
+    116,
+    94,
+    157,
+    27,
+    206,
+    141
+  ],
+  "metric": "1998 年 · 并入邮政储蓄银行 POSB",
+  "cast": [
+    {
+      "slug": "tan-su-shan",
+      "kind": "*",
+      "role": "从财富管理负责人做起，先后掌管消费和机构银行，2025 年出任 CEO。"
+    },
+    {
+      "slug": "piyush-gupta",
+      "kind": "^",
+      "role": "2009 至 2025 年任 CEO，推动数字化改造和亚洲业务增长。"
+    },
+    {
+      "slug": "dilhan-pillay-sandrasegara",
+      "kind": "?",
+      "role": "其所在的淡马锡为星展的重要投资方，关联体现股东关系。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1968",
+      "text": "新加坡发展银行成立，承接部分产业融资任务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "收购邮政储蓄银行 POSB，扩充本地存款和分行网络，保留 POSB 品牌。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2001.06.29",
+      "text": "通过控股子公司取得香港道亨银行集团 71.6% 股权，扩大香港商业银行业务。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2003.01.10",
+      "text": "行使购买权，收购控股公司余下 28.4% 股份，道亨由此成为星展全资子公司。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "高博德就任 CEO，推动亚洲市场扩张及数字服务。",
+      "refs": [
+        6,
+        1
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "在印度推出以手机为中心的 digibank，尝试远程开户与服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023.08.14",
+      "text": "完成收购花旗台湾消费金融业务，接手当地零售银行、信用卡及财富管理客户。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025.03.28",
+      "text": "陈淑珊接替高博德，由财富管理、消费与机构银行走向集团管理。",
+      "refs": [
+        3,
+        9
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公布三季度净利润 28.1 亿新元。财富管理业务的客户资产增长至 5,440 亿新元。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

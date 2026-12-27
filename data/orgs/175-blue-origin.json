@@ -1,0 +1,185 @@
+{
+  "id": 175,
+  "name": "Blue Origin",
+  "zh": "蓝色起源",
+  "other": [],
+  "hub": "pacific",
+  "city": "肯特 · 华盛顿州",
+  "field": "商业航天",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从几分钟失重走向轨道和月球",
+  "story": "新谢泼德号在亚轨道往返中反复检验垂直降落、乘员舱和地面操作。新格伦号则必须把有效载荷送到轨道，再把更大的一级火箭降到海上。两种飞行的能量和客户不同。当月球项目加快，团队决定暂时把载人亚轨道业务的资源转过去。",
+  "refs": [
+    {
+      "title": "Statement by Jeff Bezos to the U.S. House Committee on the Judiciary",
+      "url": "https://www.aboutamazon.com/news/policy-news-views/statement-by-jeff-bezos-to-the-u-s-house-committee-on-the-judiciary"
+    },
+    {
+      "title": "Blue Origin safely launches four commercial astronauts to space and back | Blue Origin",
+      "url": "https://www.blueorigin.com/news/first-human-flight-updates"
+    },
+    {
+      "title": "Blue Origin’s New Glenn Reaches Orbit | Blue Origin",
+      "url": "https://www.blueorigin.com/news/new-glenn-ng-1-mission"
+    },
+    {
+      "title": "New Glenn Launches NASA’s ESCAPADE, Lands Fully Reusable Booster | Blue Origin",
+      "url": "https://www.blueorigin.com/news/new-glenn-launches-nasa-escapade-lands-fully-reusable-booster"
+    },
+    {
+      "title": "Blue Origin to Pause New Shepard Flights for No Less Than Two Years | Blue Origin",
+      "url": "https://www.blueorigin.com/news/new-shepard-to-pause-flights"
+    },
+    {
+      "title": "NG-3 | Missions | Blue Origin",
+      "url": "https://www.blueorigin.com/missions/ng-3"
+    },
+    {
+      "title": "Wally Funk belonged to the sky",
+      "url": "https://aopa.org/news-and-media/all-news/2026/july/16/wally-funk-belonged-to-the-sky"
+    },
+    {
+      "title": "Blue Origin: Quiet plans for spaceships | Space",
+      "url": "https://www.space.com/19584-blue-origin-quiet-plans-for-spaceships.html"
+    },
+    {
+      "title": "First Developmental Test Flight of New Shepard | Blue Origin",
+      "url": "https://www.blueorigin.com/news/first-developmental-test-flight-of-new-shepard"
+    },
+    {
+      "title": "NS-2 | Missions | Blue Origin",
+      "url": "https://www.blueorigin.com/missions/ns-2"
+    },
+    {
+      "title": "Blue Origin Completes the Delivery of Flight Engines to ULA for Vulcan’s Initial Launch | Bl…",
+      "url": "https://www.blueorigin.com/news/blue-origin-completes-the-delivery-of-flight-engines-to-ula-for-vulcan-initial-launch"
+    },
+    {
+      "title": "美国联邦航空局 · 新格伦号第三次任务事故调查",
+      "url": "https://www.faa.gov/newsroom/statements/general-statements"
+    },
+    {
+      "title": "New Glenn Return to Flight | Blue Origin",
+      "url": "https://www.blueorigin.com/news/new-glenn-return-to-flight"
+    },
+    {
+      "title": "Amazon Leo Secures 120 Incremental New Glenn Launches Beginning in 2029 | Blue Origin",
+      "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches"
+    },
+    {
+      "title": "Wally Funk, aviation pioneer who was the oldest woman to travel into space, dies at 87",
+      "url": "https://toronto.citynews.ca/2026/07/09/wally-funk-aviation-pioneer-who-was-the-oldest-woman-to-travel-into-space-dies-at-87/"
+    }
+  ],
+  "links": [
+    82,
+    160,
+    343,
+    346,
+    176,
+    360
+  ],
+  "metric": "2025 年 11 月 · 首次回收新格伦一级",
+  "cast": [
+    {
+      "slug": "jeff-bezos",
+      "kind": "*",
+      "role": "创始人和长期出资人，亲自参与首次载人亚轨道飞行。"
+    },
+    {
+      "slug": "dave-limp",
+      "kind": "*",
+      "role": "曾负责亚马逊设备业务，任 CEO 期间组织新格伦号首飞和回收任务。"
+    },
+    {
+      "slug": "wally-funk",
+      "kind": "?",
+      "role": "早期女性飞行员和航天候选人，2021 年作为特邀乘员参加首次载人飞行。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2000",
+      "text": "贝索斯创办蓝色起源，长期资助可重复使用的飞行器研发。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2015.04",
+      "text": "新谢泼德号首次开发试飞，乘员舱在高空与推进舱成功分离。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2015.11",
+      "text": "第二次任务升至约 100.5 公里高度，助推器随后在西得克萨斯发射场垂直降落。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "新谢泼德号首次载人飞行，贝索斯和沃利·芬克等四人越过卡门线。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2022.10",
+      "text": "向联合发射联盟交付首套 BE-4 飞行发动机，供火神火箭首飞使用。公司也开始给其他运载火箭厂商供应核心部件。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025年1月",
+      "text": "新格伦号首飞入轨，未能回收第一级。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025年11月",
+      "text": "第二次新格伦任务发射 NASA 的 ESCAPADE 双探测器，第一级成功降落海上平台。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "宣布新谢泼德号至少停飞两年，将人力和资金转向载人登月项目。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.04.19",
+      "text": "新格伦号第三次任务二级推力异常。美国联邦航空局随后披露，低温介质泄漏导致一条液压管线冻结。",
+      "refs": [
+        6,
+        12
+      ]
+    },
+    {
+      "date": "2026.05.28",
+      "text": "新格伦号地面点火测试发生事故，发射场的避雷塔和运输起竖设备受损。公司在 6 月底说明修复计划。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.12.03",
+      "text": "亚马逊 Leo 追加订购 120 次新格伦号发射服务，计划从 2029 年起执行，其中包括对 9×4 构型的首笔订单。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "slug": "richard-courant",
+  "name": "Richard Courant",
+  "zh": "理查德·柯朗",
+  "role": "建设应用数学研究生项目，推动数学、物理和数值计算结合。",
+  "org": "New York University",
+  "orgZh": "纽约大学",
+  "field": "高等教育",
+  "hub": "纽约",
+  "summary": "在哥廷根受训的柯朗把数学研究、实验问题和人才培养组织在一起。迁到纽约后，他从一支小团队开始，吸收数学家、物理学家和工程研究者。新的计算机器又让以往只能近似讨论的问题可以直接数值求解。",
+  "oids": [
+    58
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Biography of Richard Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/about/courant_bio.html"
+    },
+    {
+      "title": "Search or Print: Richard Courant Papers: NYU Special Collections Finding Aids",
+      "url": "https://findingaids.library.nyu.edu/archives/mc_150/all/"
+    },
+    {
+      "title": "History of Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/dynamic/about/history-of-courant/"
+    },
+    {
+      "title": "Richard Courant (1888 - 1972) - Biography - MacTutor History of Mathematics",
+      "url": "https://mathshistory.st-andrews.ac.uk//Biographies/Courant/"
+    },
+    {
+      "title": "Richard Courant: Scientific Ambassador",
+      "url": "https://cims.nyu.edu/newsletters/Spring2017.pdf#page=13"
+    },
+    {
+      "title": "About Us | NYU Bulletins",
+      "url": "https://bulletins.nyu.edu/nyu/about/"
+    },
+    {
+      "title": "Overview | NYU Center for Data Science",
+      "url": "https://cds.nyu.edu/overview/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "AI Pioneer Yann LeCun Will Address the Class of 2026 at the NYU",
+      "url": "https://engineering.nyu.edu/news/ai-pioneer-yann-lecun-will-address-class-2026-nyu-tandon-commencement"
+    },
+    {
+      "title": "About Us",
+      "url": "https://bulletins.nyu.edu/nyu/about/about.pdf#page=1"
+    },
+    {
+      "title": "Preet Bharara to join NYU Law | NYU School of Law",
+      "url": "https://www.law.nyu.edu/news/Preet-Bharara-distinguished-scholar-criminal-justice-national-security-financial-crime"
+    },
+    {
+      "title": "Ernst Malmsten, Kajsa Leander | Internet | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/oct/05/netrich.internet19"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "Scott D. Hoffman - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/scott-hoffman-two-sigma-impact/791517"
+    },
+    {
+      "title": "Robert Greifeld Named President and CEO of NASDAQ | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/node/58571"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "Yann LeCun has been awarded Queen Elizabeth Prize for Engineering | The NYU AI Institute",
+      "url": "https://aiinstitute.nyu.edu/news/yann-lecun-has-been-awarded-queen-elizabeth-prize-for-engineering"
+    },
+    {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead i…",
+      "url": "https://aiinstitute.nyu.edu/news/nyu-launches-faculty-led-artificial-intelligence-institute"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    },
+    {
+      "title": "Timeline - NYU Stern",
+      "url": "https://www.stern.nyu.edu/experience-stern/fast-facts/timeline"
+    }
+  ],
+  "timeline": [
+    [
+      "哥廷根时期",
+      "从事数学研究与教材编写，参与组织数学研究团队。"
+    ],
+    [
+      "1934",
+      "加入纽约大学，开始组建研究小组。"
+    ],
+    [
+      "1936",
+      "受命建设研究生培养中心。"
+    ],
+    [
+      "1952",
+      "大型计算设备进入纽约大学，数值研究条件改善。"
+    ],
+    [
+      "1972",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "应用数学团队",
+      "建立连接数学理论与物理问题的研究环境，成为后来柯朗数学科学研究所的基础。"
+    ],
+    [
+      "数学教育",
+      "通过教材与研究生课程传播对偏微分方程和数学物理方法的研究。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究所档案 · 纽约大学",
+      "title": "Richard Courant: Scientific Ambassador",
+      "desc": "从国际学术交流角度回看战后数学研究机构的建设。",
+      "url": "https://cims.nyu.edu/newsletters/Spring2017.pdf#page=13",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在德国哥廷根大学学习并开展数学研究。",
+  "headline": "纽约大学柯朗研究所奠基人",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Richard_Courant.jpg",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "by": "Konrad Jacobs, Erlangen"
+  },
+  "pic": "portraits/richard-courant.jpg"
+}

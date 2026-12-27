@@ -1,0 +1,318 @@
+{
+  "slug": "cameron-adams",
+  "name": "Cameron Adams",
+  "zh": "卡梅伦·亚当斯",
+  "role": "联合创始人、产品负责人，将专业工具简化为可在浏览器里协作的交互。",
+  "org": "Canva",
+  "orgZh": "可画",
+  "field": "设计软件",
+  "hub": "悉尼",
+  "summary": "亚当斯先经营设计咨询业务，后来在 Google 与网络应用团队合作，又做过电子邮件创业项目。加入 Canva 时，他要把排版、选图、协作编辑和导出安排在一个初学者也能使用的浏览器界面里。",
+  "oids": [
+    66,
+    25
+  ],
+  "other": [
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Cameron Adams on Masters of Scale",
+      "url": "https://mastersofscale.com/people/cameron-adams/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Wisdom and Action Forum",
+      "url": "https://www.wisdomandaction.com.au/speakers/cameron-adams"
+    },
+    {
+      "title": "About Canva",
+      "url": "https://www.canva.com/about/"
+    },
+    {
+      "title": "Welcome to Canva, Affinity!",
+      "url": "https://www.canva.com/newsroom/news/affinity/"
+    },
+    {
+      "title": "Introducing Visual Suite 2.0: Productivity, meet creativity",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2025/"
+    },
+    {
+      "title": "Melanie Perkins & Cliff Obrecht - Canva Newsroom",
+      "url": "https://www.canva.com/newsroom/news/author/melanie-cliff/"
+    },
+    {
+      "title": "800K Users in One Year With SaaS Product-Led Growth",
+      "url": "https://saasclub.io/podcast/melanie-perkins-canva/"
+    },
+    {
+      "title": "21 Questions from Aussie Startups: Highs, lows & lessons learned during Canva’s journey so f…",
+      "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-1/"
+    },
+    {
+      "title": "Introducing the all-new Affinity: Professional design, now free for everyone",
+      "url": "https://www.canva.com/newsroom/news/all-new-affinity/"
+    },
+    {
+      "title": "Introducing Canva AI 2.0: Reimagining how the world creates",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2026-ai/"
+    },
+    {
+      "title": "60 billion designs and counting: the moments behind the milestone",
+      "url": "https://www.canva.com/newsroom/news/60-billion-designs/"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "从事设计咨询，后在 Google 负责产品设计。"
+    ],
+    [
+      "创业阶段",
+      "参与开发电子邮件产品，积累在线协作工具经验。"
+    ],
+    [
+      "2012",
+      "加入珀金斯和奥布雷希特的团队，共同创办 Canva。"
+    ],
+    [
+      "2013",
+      "以产品负责人身份推进 Canva 发布。"
+    ]
+  ],
+  "works": [
+    [
+      "编辑器交互",
+      "将专业设计步骤拆成模板选择、拖放、文字与版面修改。"
+    ],
+    [
+      "产品团队",
+      "负责设计工具的长期产品方向，探索将生成式工具纳入编辑流程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · Masters of Scale",
+      "title": "设计工具怎样引入人工智能",
+      "desc": "亚当斯讲述设计工作流、团队组织和用户需求的变化。",
+      "url": "https://mastersofscale.com/people/cameron-adams/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在墨尔本大学学习科学与法律。",
+  "headline": "Canva 联合创始人、产品负责人",
+  "direct": 3
+}

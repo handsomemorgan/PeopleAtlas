@@ -1,0 +1,102 @@
+{
+  "slug": "rachel-thomas",
+  "name": "Rachel Thomas",
+  "zh": "雷切尔·托马斯",
+  "role": "联合创办人，领导研究与教育项目，参与发起年度职场研究。",
+  "org": "Lean In",
+  "orgZh": "向前一步",
+  "field": "职业发展与公益",
+  "hub": "帕洛阿尔托",
+  "summary": "托马斯做过教育软件和营销。与桑德伯格等人创建 Lean In 后，她把小组互助和职场研究结合起来，既提供讨论材料，也通过企业数据查找女性在哪一级晋升时开始落后。",
+  "oids": [
+    195
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Interview with Rachel Thomas, Lean In — Business Today Online Journal",
+      "url": "https://journal.businesstoday.org/bt-online/2017/5/29/interview-with-rachel-thomas"
+    },
+    {
+      "title": "Women in the Workplace 2023",
+      "url": "https://leanin.org/media/documents/Women_in_the_Workplace_2023.pdf#page=43"
+    },
+    {
+      "title": "Rachel Schall Thomas | Keynote Speaker | AAE Speakers Bureau",
+      "url": "https://www.aaespeakers.com/keynote-speakers/rachel-thomas"
+    },
+    {
+      "title": "Lean In 与麦肯锡 · 2025 年调查结果",
+      "url": "https://leanin.org/report/women-in-the-workplace/"
+    },
+    {
+      "title": "Women in the Workplace 2025",
+      "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/people%20and%20organizational%20performance/our%20insights/women%20in%20the%20workplace%202025/women%20in%20the%20workplace%202025_final.pdf#page=48"
+    },
+    {
+      "title": "Lean In FAQ: Programs, Circles, and Research | Lean In",
+      "url": "https://leanin.org/frequently-asked-questions/"
+    },
+    {
+      "title": "Lean In Circles: Leadership Groups for Women | Lean In",
+      "url": "https://leanin.org/circles/"
+    },
+    {
+      "title": "What Is Lean In? About the Organization | Lean In",
+      "url": "https://leanin.org/about/"
+    },
+    {
+      "title": "Women in the Workplace 2024: Print Version",
+      "url": "https://cdn-static.leanin.org/women-in-the-workplace/2024-pdf#page=54"
+    },
+    {
+      "title": "Meet the Lean In Authors: Bios and Backgrounds | Lean In",
+      "url": "https://leanin.org/about/author-biographies/"
+    },
+    {
+      "title": "Lean In 与麦肯锡 · 2024 年职场女性研究",
+      "url": "https://cdn-static.leanin.org/women-in-the-workplace/2024-pdf#page=4"
+    }
+  ],
+  "timeline": [
+    [
+      "创业时期",
+      "任协作阅读平台 Subtext 总裁兼首席营销官。"
+    ],
+    [
+      "2013",
+      "共同发起 LeanIn.Org，推动小组互助计划。"
+    ],
+    [
+      "2015",
+      "共同发起 Women in the Workplace 年度研究。"
+    ],
+    [
+      "2025",
+      "团队继续跟踪不同层级的晋升机会、管理者支持及员工体验。"
+    ]
+  ],
+  "works": [
+    [
+      "互助小组",
+      "通过小规模的定期聚会，把求职、谈判和晋升中的经验变成可讨论的问题。"
+    ],
+    [
+      "职业研究",
+      "与麦肯锡合作，借助晋升比例和员工问卷分析首次升任经理时出现的差距。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 团队报告",
+      "title": "Women in the Workplace",
+      "desc": "Lean In 与麦肯锡汇总公司和员工的观察，比较不同职级的机会和晋升体验。",
+      "url": "https://leanin.org/report/women-in-the-workplace/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "LeanIn.Org 联合创始人、CEO",
+  "direct": 5
+}

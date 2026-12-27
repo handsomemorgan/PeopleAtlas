@@ -1,0 +1,178 @@
+{
+  "id": 71,
+  "name": "Stripe",
+  "zh": "斯特莱普",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山／都柏林",
+  "field": "金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把接入支付变成开发者的几行调用",
+  "story": "商户过去要分别处理银行卡收款、身份核验和银行对账。Stripe 把这些环节包装成开发接口。平台客户又需要向许多卖家分账，订阅软件则反复遇到试用、换套餐和续费问题。这些具体需求把单一支付工具扩展成一组收入管理产品。",
+  "refs": [
+    {
+      "title": "About · Patrick Collison",
+      "url": "https://patrickcollison.com/about"
+    },
+    {
+      "title": "The Story Behind Payment Disruptor Stripe.com And Its Founder Patrick Collison | TechCrunch",
+      "url": "https://techcrunch.com/2012/05/20/the-story-behind-payment-disruptor-stripe-com-and-its-founder-patrick-collison/"
+    },
+    {
+      "title": "Stripe Connect at 10: embedded finance and the next decade of software growth",
+      "url": "https://stripe.com/blog/connect-ten-years"
+    },
+    {
+      "title": "Announcing Stripe Atlas—helping entrepreneurs start a global business from anywhere",
+      "url": "https://stripe.com/en-ca/newsroom/news/stripe-launches-atlas"
+    },
+    {
+      "title": "Stripe launches Stripe Billing to accelerate boom in subscription-based businesses",
+      "url": "https://stripe.com/newsroom/news/stripe-launches-billing"
+    },
+    {
+      "title": "Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to curre…",
+      "url": "https://stripe.com/en-sg/newsroom/news/stripe-2025-update"
+    },
+    {
+      "title": "Stripe Board of Director Bios",
+      "url": "https://assets.ctfassets.net/fzn2n1nzq965/1nX2h51bIxpKBvYrzanFSC/1a90be4c061fe8b05fd3d45113b34fa0/Stripe_Board_of_Director_Bios.pdf#page=1"
+    },
+    {
+      "title": "斯坦福大学｜丹妮拉·阿莫代伊创业讲座",
+      "url": "https://events.stanford.edu/event/daniela_amodei_entrepreneurial_thought_leader_speaker_series_etl"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "Stripe Open-Source Retreat",
+      "url": "https://stripe.com/en-de/blog/stripe-open-source-retreat"
+    },
+    {
+      "title": "Improving Connect to enable more platforms",
+      "url": "https://stripe.com/en-it/blog/connect-updates"
+    },
+    {
+      "title": "Stripe completes Bridge acquisition",
+      "url": "https://stripe.com/newsroom/news/stripe-completes-bridge-acquisition"
+    },
+    {
+      "title": "Everything we announced at Sessions 2026",
+      "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026"
+    }
+  ],
+  "links": [
+    133,
+    134,
+    14,
+    79,
+    295,
+    289,
+    112,
+    333,
+    233,
+    16,
+    187,
+    292,
+    255
+  ],
+  "metric": "2025 年 · 客户业务总量 1.9 万亿美元",
+  "cast": [
+    {
+      "slug": "patrick-collison",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，主导支付接口与面向全球创业者的金融工具。"
+    },
+    {
+      "slug": "john-collison",
+      "kind": "*",
+      "role": "联合创始人兼总裁，和哥哥一起开发早期产品，随后负责商业合作和全球拓展。"
+    },
+    {
+      "slug": "michael-moritz",
+      "kind": "?",
+      "role": "早期投资人和董事，参与公司治理。"
+    },
+    {
+      "slug": "daniela-amodei",
+      "kind": "-",
+      "role": "在 Stripe 从事招募与组织建设，后负责 OpenAI 的人员与安全等事务。"
+    },
+    {
+      "slug": "greg-brockman",
+      "kind": "^",
+      "role": "曾任首席技术官，参与早期工程和开源项目，后联合创办 OpenAI。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "爱尔兰兄弟帕特里克和约翰·科里森开始开发线上收款产品。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "向公众开放支付服务，以简化程序员的接入步骤起家。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "推出 Connect，为平台上的多个入驻商家安排收款和分账。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2016.02.24",
+      "text": "发布 Atlas，协助海外创业者设立公司并开通经营服务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2018.04.05",
+      "text": "发布 Billing，处理订阅、按用量收费及发票。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.02.04",
+      "text": "完成收购稳定币基础设施公司 Bridge，把跨境资金流转接入已有支付服务。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "使用 Stripe 的企业全年业务总量达到 1.9 万亿美元，同比增长 34%。该数值表示平台上的交易规模。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.02.24",
+      "text": "公布为现任和离职员工提供变现机会的股份要约收购，定价对应估值 1,590 亿美元。投资者和 Stripe 自身均提供资金。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.04.29",
+      "text": "在 Sessions 大会上宣布与 Meta、Google 扩大智能体购物合作，并公布允许用户授权智能体代为付款的 Link 钱包。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

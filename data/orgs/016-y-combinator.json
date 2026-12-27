@@ -1,0 +1,288 @@
+{
+  "id": 16,
+  "name": "Y Combinator",
+  "zh": "YC 创业加速器",
+  "other": [
+    "YC"
+  ],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一批一批地投资刚成立的公司",
+  "story": "如果每个项目只需少量资金就能做出原型，投资人可以把辅导、招聘和融资介绍集中到同一批次。YC 用短周期训练和 Demo Day 降低双方寻找彼此的成本，又用标准文件减少早期融资的谈判负担。",
+  "refs": [
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston Shares 9 Things She Learned From Founding YC | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-shares-9-things-she-learned-from-founding-yc"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "Welcome Home, Garry Tan | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes"
+    },
+    {
+      "title": "Sam Altman for President | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/"
+    },
+    {
+      "title": "Two New Partners: Kirsty Nathoo and Carolynn Levy | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-kirsty-nathoo-and-carolyn"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Two New YC Partners: Justin Kan and Aaron Harris | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-justin-kan-and-aaron-harris/"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Harj Taggar: YC Partner",
+      "url": "https://www.ycombinator.com/people/harj-taggar"
+    },
+    {
+      "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+      "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+    },
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Airbnb: Book accommodations around the world.",
+      "url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "title": "Startup School Week 4 Recap - Kat Mañalac and Gustaf Alströmer | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/"
+    },
+    {
+      "title": "YC’s $500,000 Standard Deal | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
+    },
+    {
+      "title": "The Y Combinator Standard Deal",
+      "url": "https://www.ycombinator.com/deal/"
+    },
+    {
+      "title": "2026 Demo Day Dates | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/2026-demo-days"
+    },
+    {
+      "title": "Beeper: One chat app to rule them all",
+      "url": "https://www.ycombinator.com/companies/beeper"
+    }
+  ],
+  "links": [
+    15,
+    76,
+    71,
+    72,
+    14,
+    233,
+    330,
+    73,
+    215,
+    127,
+    131,
+    132,
+    133,
+    355
+  ],
+  "metric": "2013 年 · 首份 SAFE 标准文件发布",
+  "cast": [
+    {
+      "slug": "garry-tan",
+      "kind": "*",
+      "role": "曾以 Posterous 创始人身份参加 YC，后来创建 Initialized Capital，再回到 YC 领导加速器。"
+    },
+    {
+      "slug": "paul-graham",
+      "kind": "^",
+      "role": "联合创始人，设计按批次投资和公开演示的流程，长期撰写创业文章。"
+    },
+    {
+      "slug": "jessica-livingston",
+      "kind": "^",
+      "role": "联合创始人，负责早期创业者筛选、访谈和社区关系，编著《Founders at Work》。"
+    },
+    {
+      "slug": "sam-altman",
+      "kind": "^",
+      "role": "从首批创始人转为总裁，随后将精力转向 OpenAI。"
+    },
+    {
+      "slug": "michael-seibel",
+      "kind": "+",
+      "role": "前加速器负责人、现荣誉合伙人，曾创办 Justin.tv 和 Socialcam。"
+    },
+    {
+      "slug": "brian-chesky",
+      "kind": "?",
+      "role": "Airbnb 联合创始人，以 2009 年冬季批次创业者身份参与。"
+    },
+    {
+      "slug": "carolynn-levy",
+      "kind": "+",
+      "role": "起草 SAFE 标准融资文件，帮助种子轮团队处理可转换投资安排。"
+    },
+    {
+      "slug": "robert-tappan-morris",
+      "kind": "^",
+      "role": "联合创始人，带来 Viaweb 的技术创业经验，也在麻省理工学院研究计算机系统。"
+    },
+    {
+      "slug": "trevor-blackwell",
+      "kind": "^",
+      "role": "联合创始人，曾参与 Viaweb，后来在早期团队中提供工程与产品支持。"
+    },
+    {
+      "slug": "daniel-gross",
+      "kind": "-",
+      "role": "曾任合伙人并发起人工智能项目，支持 AI 创业团队。"
+    },
+    {
+      "slug": "justin-kan",
+      "kind": "-",
+      "role": "在直播创业后加入 YC 担任合伙人，辅导早期公司。"
+    },
+    {
+      "slug": "emmett-shear",
+      "kind": "-",
+      "role": "曾以兼职合伙人身份协助创业者梳理产品与市场策略。"
+    },
+    {
+      "slug": "harjeet-taggar",
+      "kind": "+",
+      "role": "2010 年加入，2014 年离开筹办 Triplebyte，2020 年重返 YC。"
+    },
+    {
+      "slug": "harshil-mathur",
+      "kind": "?",
+      "role": "与联合创始人库马尔一起参加 2015 年冬季创业项目，展示印度在线支付服务。"
+    },
+    {
+      "slug": "shashank-kumar",
+      "kind": "?",
+      "role": "Razorpay 联合创始人，参加 2015 年冬季创业项目，负责产品和技术。"
+    },
+    {
+      "slug": "simon-borrero",
+      "kind": "?",
+      "role": "共同创办的 Rappi 进入 2016 年冬季班。博雷罗担任 CEO，随后在拉美拓展即时配送。"
+    },
+    {
+      "slug": "brad-lightcap",
+      "kind": "-",
+      "role": "2016 年加入 YC Continuity 成长投资团队，后转入 OpenAI。"
+    },
+    {
+      "slug": "eric-migicovsky",
+      "kind": "^",
+      "role": "曾担任约四年合伙人，之后联合创办通讯软件 Beeper。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "保罗·格雷厄姆、杰西卡·利文斯顿、罗伯特·莫里斯和特雷弗·布莱克韦尔在剑桥启动首批暑期计划，Loopt 是其中之一。",
+      "refs": [
+        1,
+        2,
+        18
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Airbnb 参加冬季批次，创始人直接拜访房东改善房源图片，成为 YC 后来常讲的用户研究案例。",
+      "refs": [
+        19,
+        20
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "发布 SAFE，投资人先出资，在后续融资等约定事件发生时再确定取得的股份。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "山姆·奥特曼接任总裁，把工作延伸到更多行业和投资阶段。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2022.01.11",
+      "text": "标准投资额提高到 50 万美元。12.5 万美元对应 7% 股份，另 37.5 万美元通过无估值上限、含最惠条款的 SAFE 投资。",
+      "refs": [
+        21,
+        22
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "陈嘉兴接任总裁兼 CEO，推动创业者重新集中到旧金山。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2025.03.20",
+      "text": "迈克尔·塞贝尔转任荣誉合伙人。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "公布冬、春、夏、秋四个批次的 Demo Day 日程，分别安排在 3 月、6 月、9 月和 12 月。",
+      "refs": [
+        23
+      ]
+    }
+  ]
+}

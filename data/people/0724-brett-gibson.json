@@ -1,0 +1,131 @@
+{
+  "slug": "brett-gibson",
+  "name": "Brett Gibson",
+  "zh": "布雷特·吉布森",
+  "role": "以软件工程与创业背景进入投资，出任管理合伙人并负责投资策略。",
+  "org": "Initialized Capital",
+  "orgZh": "初始资本",
+  "field": "风险投资",
+  "hub": "旧金山",
+  "summary": "吉布森做过两个博客发布工具。开发者要让一个人能在几分钟内发出第一篇文章，也要让老用户相信多年积累的内容仍能访问。他把连续创业和软件工程经验带到 Initialized 的种子投资中。",
+  "oids": [
+    72,
+    73
+  ],
+  "other": [
+    "Posterous"
+  ],
+  "sources": [
+    {
+      "title": "Welcome Alda and Brett. – View from Initialized",
+      "url": "https://blog.initialized.com/2017/06/welcome-alda-and-brett-the-initialized-team-is-leveling-up/"
+    },
+    {
+      "title": "Initialized · 新任管理合伙人与职责交接",
+      "url": "https://initialized.com/article/3853"
+    },
+    {
+      "title": "Lessons from Coinbase, My $2 Billion Success – View from Initialized",
+      "url": "https://blog.initialized.com/2021/04/lessons-from-coinbase-my-2-billion-success/"
+    },
+    {
+      "title": "About — Initialized",
+      "url": "https://initialized.com/about"
+    },
+    {
+      "title": "Alexis Ohanian is leaving Initialized Capital | TechCrunch",
+      "url": "https://techcrunch.com/2020/06/26/alexis-ohanian-reddit-co-founder-is-leaving-initialized-capital/"
+    },
+    {
+      "title": "Garry Tan is the next president and CEO of Y Combinator",
+      "url": "https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/"
+    },
+    {
+      "title": "Initializing Fund IV – View from Initialized",
+      "url": "https://blog.initialized.com/2018/10/initializing-fund-iv-were-proud-to-announce-that-were/"
+    },
+    {
+      "title": "Announcing Initialized Fund VI — Initialized",
+      "url": "https://initialized.com/article/announcing-initialized-fund-vi"
+    },
+    {
+      "title": "The AI World Requires New Materials — Initialized",
+      "url": "https://initialized.com/article/the-ai-world-requires-new-materials"
+    },
+    {
+      "title": "About Me - garry's posthaven",
+      "url": "https://blog.garrytan.com/about-me"
+    },
+    {
+      "title": "Posterous: Dead simple blogs by email",
+      "url": "https://www.ycombinator.com/companies/posterous"
+    },
+    {
+      "title": "Posterous Will Shut Down On April 30th, Co-Founder Garry Tan Launches Posthaven To Save Your…",
+      "url": "https://techcrunch.com/2013/02/15/posterous-will-shut-down-on-april-30th-co-founder-garry-tan-launches-posthaven-to-save-your-sites/"
+    },
+    {
+      "title": "Twitter Acquires Simplified Blogging Platform Posterous | BetaKit",
+      "url": "https://betakit.com/twitter-acquires-simplified-blogging-platform-posterous/"
+    },
+    {
+      "title": "Redpoint Invests $4.4 Million In Fast Growing Posterous | TechCrunch",
+      "url": "https://techcrunch.com/2010/03/05/redpoint-invests-4-4-million-in-fast-growing-posterous/"
+    },
+    {
+      "title": "Posterous Launches Posterous Groups, A Simple Discussion Tool, And Android App | TechCrunch",
+      "url": "https://techcrunch.com/2010/12/15/posterous/"
+    },
+    {
+      "title": "Posterous 2.0 Is A Group Sharing App With A Website Attached | TechCrunch",
+      "url": "https://techcrunch.com/2011/03/02/posterous-2-0/"
+    },
+    {
+      "title": "Posterous Finds A Home In The Arms Of Twitter | TechCrunch",
+      "url": "https://techcrunch.com/2012/03/12/posterous-finds-a-home-in-the-arms-of-twitter/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "参与创办博客发布服务 Posterous。"
+    ],
+    [
+      "2012",
+      "Posterous 被 Twitter 收购。"
+    ],
+    [
+      "此后",
+      "参与创办另一项博客服务 Posthaven，随后加入 Initialized。"
+    ],
+    [
+      "2022",
+      "与珍·沃尔夫共同接任管理合伙人。"
+    ]
+  ],
+  "works": [
+    [
+      "发布工具",
+      "参与 Posterous 与 Posthaven 的工程和产品开发。"
+    ],
+    [
+      "种子投资",
+      "以创业与产品开发经历判断早期项目，参与制定投资策略。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 机构公告",
+      "title": "Initialized 的合伙人交接",
+      "desc": "公告列出了新任两位管理合伙人的职责分工。",
+      "url": "https://initialized.com/article/3853",
+      "together": [
+        "jen-wolf"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Initialized 管理合伙人",
+  "direct": 2
+}

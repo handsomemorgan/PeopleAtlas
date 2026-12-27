@@ -1,0 +1,120 @@
+{
+  "id": 262,
+  "name": "Silk Road 2.0",
+  "zh": "丝绸之路二代",
+  "other": [],
+  "hub": "abyss",
+  "city": "英国与美国",
+  "field": "非法交易平台",
+  "state": "查封",
+  "until": "2014",
+  "dead": true,
+  "changed": false,
+  "title": "借旧名重新出现的市场",
+  "story": "初代平台关闭约一个月后，另一批人沿用其名称开设新市场。品牌在短期内聚集起原有需求，也引来多国执法机构的持续调查。这段历史独立于初代创办人的案件。",
+  "refs": [
+    {
+      "title": "U.S. Attorney's Office - U.S. Department of Justice",
+      "url": "https://www.justice.gov/archive/usao/nys/pressreleases/November14/BlakeBenthallArrestPR.php"
+    },
+    {
+      "title": "Western District of Washington | Key Player in ‘Silk Road 2.0’ Sentenced to Eight Years in P…",
+      "url": "https://www.justice.gov/usao-wdwa/pr/key-player-silk-road-20-sentenced-eight-years-prison"
+    },
+    {
+      "title": "Office of Public Affairs | More than 400 .Onion Addresses, Including Dozens of 'Dark Market'…",
+      "url": "https://www.justice.gov/archives/opa/pr/more-400-onion-addresses-including-dozens-dark-market-sites-targeted-part-global-enforcement"
+    },
+    {
+      "title": "University dropout who was the 'guiding mind' behind Silk Road drugs site is jailed for five…",
+      "url": "https://www.itv.com/news/granada/2019-04-12/university-dropout-who-was-the-guiding-mind-behind-silk-road-drugs-site-is-jailed-for-five-years"
+    },
+    {
+      "title": "UK man jailed for being 'guiding mind' behind Silk Road drugs site | Silk Road | The Guardian",
+      "url": "https://www.theguardian.com/technology/2019/apr/12/uk-man-jailed-guiding-mind-behind-silk-road-drugs-site-dark-web"
+    },
+    {
+      "title": "Notorious 'Silk Road' drug dealer ordered to give up almost £500k in ill-gotten gains | ITV…",
+      "url": "https://www.itv.com/news/granada/2021-11-02/notorious-silk-road-drug-dealer-ordered-to-give-up-ill-gotten-gains"
+    },
+    {
+      "title": "Southern District of New York | Operator Of “Silk Road 2.0” Website Charged In Manhattan Fed…",
+      "url": "https://www.justice.gov/usao-sdny/pr/operator-silk-road-20-website-charged-manhattan-federal-court"
+    },
+    {
+      "title": "英国皇家检控署 · 涉案财产在扣押后被盗的独立案件",
+      "url": "https://www.cps.gov.uk/cps/news/ex-nca-officer-jailed-theft-50-bitcoin-now-worth-ps44m-during-investigation-crime-dark-web"
+    }
+  ],
+  "links": [
+    258,
+    259
+  ],
+  "metric": "2013 年 11 月至 2014 年 11 月 · 约一年",
+  "cast": [
+    {
+      "slug": "thomas-white",
+      "kind": "^",
+      "role": "英国法院认定的二代平台重要组织者，2019 年在利物浦获刑。"
+    },
+    {
+      "slug": "brian-farrell",
+      "kind": "-",
+      "role": "参与二代平台管理，因共谋分销受管制物质在美国获刑。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2013.11",
+      "text": "新平台上线。英国法院后来披露了托马斯·怀特在重建过程中的角色。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2014.01",
+      "text": "据英国法庭报道，怀特在消息中宣布退出。二代市场仍由其他人继续经营。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2014.11",
+      "text": "国际执法行动查封平台，美国公布对相关经营者的指控。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "美国联邦法院判处参与管理的布赖恩·法雷尔八年监禁。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2019.04",
+      "text": "利物浦刑事法院判处怀特 64 个月监禁。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2021.11",
+      "text": "英国法院作出针对怀特的犯罪收益追缴令，资产追索延续至判刑之后。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "英国国家打击犯罪局的一名前调查员因盗取从怀特案中扣押的 50 枚比特币等罪获刑五年半。这是扣押之后的另一宗案件。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

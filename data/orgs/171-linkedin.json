@@ -1,0 +1,211 @@
+{
+  "id": 171,
+  "name": "LinkedIn",
+  "zh": "领英",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "职业网络",
+  "state": "并入",
+  "until": "2016",
+  "dead": false,
+  "changed": true,
+  "title": "让简历在人与人之间流动",
+  "story": "个人只在换工作时更新纸质简历，职业网络却让人持续积累同事关系、项目和技能。招聘者愿意付费寻找尚未主动投递的人，销售团队也能沿共同联系人了解客户。微软收购后，职业关系图谱进入企业办公和销售软件的应用场景。",
+  "refs": [
+    {
+      "title": "LinkedIn is the world's largest professi",
+      "url": "https://press.linkedin.com/content/dam/press/docs/linkedin-company-fact-sheet-12-08-16.pdf#page=1"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Reid Hoffman - MIT Initiative on the Digital Economy",
+      "url": "https://ide.mit.edu/people/reid-hoffman/"
+    },
+    {
+      "title": "Ryan Roslansky to become CEO and Jeff Weiner to move into Executive Chairman role on June 1",
+      "url": "https://news.linkedin.com/2020/february/ryan-roslansky-to-become-ceo-june-1"
+    },
+    {
+      "title": "Ryan Roslansky Bio",
+      "url": "https://news.linkedin.com/about-us/ryan-roslansky-bio"
+    },
+    {
+      "title": "Leadership News",
+      "url": "https://news.linkedin.com/2026/leadership-news"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "LinkedIn turns 20: An oral history of an unlikely champion - Fast Company Middle East | The…",
+      "url": "https://fastcompanyme.com/technology/linkedin-turns-20-an-oral-history-of-an-unlikely-champion/"
+    },
+    {
+      "title": "Allen Blue | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue"
+    },
+    {
+      "title": "All Time Speakers -> Jean-Luc Vaillant",
+      "url": "https://jaoo.dk/gotocon-common-content/archives/alltimespeakers/show_speaker.jsp?OID=661"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "领英经济图谱 · 艾伦·布卢在达沃斯谈绿色技能",
+      "url": "https://www.linkedin.com/posts/linkedin-economic-graph_greenskills-greeneconomy-davos2023-activity-7023721179592998912-x77j"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Microsoft Cloud strength highlights second quarter results - Source",
+      "url": "https://news.microsoft.com/source/2017/01/26/microsoft-cloud-strength-highlights-second-quarter-results-2/"
+    },
+    {
+      "title": "领英 · 2027 财年第一季度业务进展",
+      "url": "https://news.linkedin.com/2026/October/q1-business-highlights"
+    }
+  ],
+  "links": [
+    51,
+    79,
+    191,
+    189,
+    192
+  ],
+  "metric": "2016 年公告交易价值约 262 亿美元",
+  "cast": [
+    {
+      "slug": "reid-hoffman",
+      "kind": "^",
+      "role": "联合创始人、早期 CEO，把身份、关系与招聘业务结合，后来转入 Greylock 投资。"
+    },
+    {
+      "slug": "jeff-weiner",
+      "kind": "^",
+      "role": "曾任 CEO，带领平台经历上市、商业化扩张和微软并购。"
+    },
+    {
+      "slug": "ryan-roslansky",
+      "kind": "^",
+      "role": "由产品负责人升任 CEO，推进招聘、学习与微软办公业务合作。"
+    },
+    {
+      "slug": "dan-shapero",
+      "kind": "*",
+      "role": "从销售与运营岗位成长为 CEO，2026 年 4 月接任。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "-",
+      "role": "在早期团队从事商务与公司发展工作，之后进入移动支付行业。"
+    },
+    {
+      "slug": "allen-blue",
+      "kind": "*",
+      "role": "联合创始人，参与职业社交产品设计，曾负责产品管理和经济图谱工作。"
+    },
+    {
+      "slug": "jean-luc-vaillant",
+      "kind": "^",
+      "role": "共同创办领英，出任首席技术官，负责职业网络早期技术架构。"
+    },
+    {
+      "slug": "david-sze",
+      "kind": "?",
+      "role": "在 Greylock 主导对 LinkedIn 的投资，从网络效应评估职业社交平台。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "text": "里德·霍夫曼从 PayPal 和早期社交项目中吸取经验，组织创业团队。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2003.05.05",
+      "text": "产品正式上线，职业身份与熟人连接构成基础。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "引入职位和订阅等付费业务，开始向招聘方及专业用户收费。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "在纽约证券交易所上市，职业网络获得公开市场融资。",
+      "refs": [
+        3,
+        9
+      ]
+    },
+    {
+      "date": "2016.06",
+      "text": "微软宣布以约 262 亿美元收购领英，计划保留品牌和独立的产品团队。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016.12.08",
+      "text": "微软完成收购。此后集团财报开始列示领英对营收和营业利润的贡献。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "瑞安·罗斯兰斯基接替杰夫·韦纳出任 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.01",
+      "text": "联合创始人布卢在达沃斯介绍经济图谱中的绿色技能数据，职业档案和招聘信息也成为观察劳动力变化的样本。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.04.21",
+      "text": "丹·沙佩罗接任 CEO，向同时负责领英和微软办公业务的罗斯兰斯基汇报。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "领英披露会员超过 14 亿，其中每天有超过 1,000 万人使用人工智能职位搜索。注册会员与每日使用者按不同口径统计。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

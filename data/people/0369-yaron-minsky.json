@@ -1,0 +1,158 @@
+{
+  "slug": "yaron-minsky",
+  "name": "Yaron Minsky",
+  "zh": "亚龙·明斯基",
+  "role": "计算机科学家，倡导让交易和技术团队共用 OCaml，并对外分享工程实践。",
+  "org": "Jane Street",
+  "orgZh": "简街资本",
+  "field": "量化交易与做市",
+  "hub": "纽约",
+  "summary": "亚龙·明斯基研究分布式系统出身，在简街从设计量化策略做起，随后组建研究团队。他说服同事把 OCaml 用在核心系统里，让做交易、管理风险和开发工具的人能够共用代码与经验。",
+  "oids": [
+    310
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Principles of Programming Group - Carnegie Mellon Univeristy | Making OCaml Safe for Perform…",
+      "url": "https://www.cs.cmu.edu/~pop/seminar/2023-04-18-Minsky/"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Computer Science Ph.D. Alumni | Department of Computer Science | Cornell Bowers",
+      "url": "https://www.cs.cornell.edu/phd-computer-science/alumni"
+    },
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "2002",
+      "在康奈尔大学取得计算机科学博士学位。"
+    ],
+    [
+      "2000年代初",
+      "加入简街，从事量化交易策略开发。公司博客把入职年记为 2002 年，教材作者简介记为 2003 年。"
+    ],
+    [
+      "2016",
+      "通过《Why OCaml?》介绍团队为何采用这种函数式编程语言。"
+    ],
+    [
+      "2018",
+      "撰文介绍把共享的 OCaml 开发工具延伸到可编程硬件的尝试。"
+    ],
+    [
+      "2022.10",
+      "与阿尼尔·马达瓦佩迪合作的《Real World OCaml》出版第二版。"
+    ]
+  ],
+  "works": [
+    [
+      "共同的工程语言",
+      "行情数据、风控、机器学习和开发工具有各自的性能要求。他的文章解释了统一技术栈如何减少工具和代码库之间的重复劳动。"
+    ],
+    [
+      "研究团队",
+      "由策略开发进入组织建设，建立简街量化研究团队，参与开发界面、交易与风险系统及机器学习基础设施。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 演讲",
+      "title": "Why OCaml?",
+      "desc": "明斯基介绍简街在语言选择、人才培养和实际工程之间的权衡。",
+      "url": "https://blog.janestreet.com/why-ocaml/",
+      "together": []
+    },
+    {
+      "type": "2018 · 文章",
+      "title": "OCaml all the way down",
+      "desc": "从邮件、行情到可编程芯片，讲述团队如何复用同一批开发工具。",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/",
+      "together": []
+    },
+    {
+      "type": "2022 · 著作",
+      "title": "Real World OCaml · 第二版",
+      "desc": "与 Anil Madhavapeddy 合著的实用教材，覆盖编程语言、运行机制和工程实例。",
+      "url": "https://dev.realworldocaml.org/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学数学学士，康奈尔大学计算机科学博士，研究分布式系统。",
+  "focus": "分布式系统、函数式编程与量化研究",
+  "headline": "简街技术负责人之一、《Real World OCaml》合著者",
+  "direct": 5
+}

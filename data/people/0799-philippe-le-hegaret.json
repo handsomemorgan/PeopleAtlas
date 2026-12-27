@@ -1,0 +1,164 @@
+{
+  "slug": "philippe-le-hegaret",
+  "name": "Philippe Le Hegaret",
+  "zh": "菲利普·勒埃加雷",
+  "role": "技术战略副总裁，曾主持文档对象模型工作组，推动跨浏览器测试和新规范孵化。",
+  "org": "W3C",
+  "orgZh": "万维网联盟",
+  "field": "网络技术标准",
+  "hub": "剑桥 · 国际协作",
+  "summary": "勒埃加雷很早就开始为网页标准写检验工具。验证器能找出作者写错的 CSS，但同一份正确文档在不同浏览器上仍可能显示不同。他后来推动跨浏览器测试，让开发者用相同输入和预期结果比较各家实现。",
+  "oids": [
+    349
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "web-platform-tests documentation — web-platform-tests documentation",
+      "url": "https://web-platform-tests.org/"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "编写首版 CSS 验证器。"
+    ],
+    [
+      "1998",
+      "在法国 Bull 公司推动 XML 的使用，研究 XML 和对象结构之间的交互。"
+    ],
+    [
+      "其后",
+      "在 W3C 主持文档对象模型工作组，并推动 XML、网络服务及国际化工作。"
+    ],
+    [
+      "2009",
+      "提议共建浏览器测试项目，后来发展为 web-platform-tests。"
+    ],
+    [
+      "2015",
+      "参与创办网页平台孵化社区组，为新特性的讨论提供早期试验场。"
+    ],
+    [
+      "至2025",
+      "兼任联盟项目主管，负责技术工作的组织与落实。"
+    ],
+    [
+      "现职",
+      "任 W3C 技术战略副总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "CSS验证器",
+      "帮助作者检查样式表的语法和属性。"
+    ],
+    [
+      "跨浏览器测试",
+      "维护可在不同浏览器上运行的共同测试，区分规范、编写错误和具体实现的差异。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2010 · 技术文章",
+      "title": "How Do We Test a Web Browser?",
+      "desc": "用不同浏览器的测试结果说明样本规模和覆盖范围为何影响结论。",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "法国尼斯大学计算机科学硕士。",
+  "focus": "技术标准、互操作测试",
+  "headline": "W3C 技术战略副总裁",
+  "direct": 3
+}

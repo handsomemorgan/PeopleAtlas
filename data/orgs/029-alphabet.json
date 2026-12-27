@@ -1,0 +1,145 @@
+{
+  "id": 29,
+  "name": "Alphabet",
+  "zh": "谷歌母公司",
+  "other": [],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "多元控股",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "给不同风险的业务分开记账",
+  "story": "搜索广告已经有成熟的现金流，无人驾驶和生命科学却需要长时间试验。Alphabet 把核心服务和探索性公司放入同一控股框架，各自设管理团队，投资者也能从分部报告观察这些投入。",
+  "refs": [
+    {
+      "title": "Alphabet Investor Relations - Alphabet management change",
+      "url": "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx"
+    },
+    {
+      "title": "Alphabet Investor Relations - Investors - Founder's Letters - 2015",
+      "url": "https://abc.xyz/investor/founders-letters/2015/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Alphabet · 2023 年报，分部报告与人工智能成本归属",
+      "url": "https://abc.xyz/assets/43/44/675b83d7455885c4615d848d52a4/goog-10-k-2023.pdf#page=87"
+    },
+    {
+      "title": "Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    },
+    {
+      "title": "Alphabet · 2025 年度报告，控股重组与上市股份说明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000344/goog014907-ars.pdf#page=32"
+    },
+    {
+      "title": "Alphabet · 2015 年全年业绩，首次区分 Google 与其他投资",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/blog/GoogleEarningsReleaseFeb16.pdf#page=3"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    }
+  ],
+  "links": [
+    25,
+    26,
+    10,
+    22,
+    359,
+    340
+  ],
+  "metric": "2015 年 10 月 · 控股重组生效",
+  "cast": [
+    {
+      "slug": "sundar-pichai",
+      "kind": "*",
+      "role": "同时领导 Google 与 Alphabet，统筹核心业务、云和前沿研发。"
+    },
+    {
+      "slug": "sergey-brin",
+      "kind": "+",
+      "role": "联合创始人，2019 年卸任集团总裁后继续担任董事。"
+    },
+    {
+      "slug": "larry-page",
+      "kind": "+",
+      "role": "提出控股公司架构，2019 年卸任 CEO 后保留董事身份。"
+    },
+    {
+      "slug": "eric-schmidt",
+      "kind": "^",
+      "role": "曾任 Alphabet 执行董事长，参与从 Google 到控股集团的组织过渡。"
+    },
+    {
+      "slug": "john-hennessy",
+      "kind": "*",
+      "role": "2018 年 1 月起任董事长，在 CEO 之外主持董事会，曾任首席独立董事。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015.08",
+      "text": "佩奇和布林宣布成立 Alphabet，皮查伊接手 Google。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2015.10",
+      "text": "上市股份按安排转成 Alphabet 股份，Google 成为旗下公司。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "首次按 Google 和 Other Bets 等口径披露完整年度业绩。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2018.01",
+      "text": "斯坦福前校长约翰·亨尼斯从首席独立董事转任董事长。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "创始人辞去集团 CEO 和总裁职务，皮查伊兼任集团与 Google 的 CEO。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "组织内两支主要 AI 团队合并，部分基础研究成本的披露口径也作调整。",
+      "refs": [
+        9,
+        4
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "集团披露第三季度总收入 1,276 亿美元。包含 Waymo 的 Other Bets 收入 3.72 亿美元，经营亏损约 20 亿美元，分部报告让投资者看到这些长期投入的成本。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

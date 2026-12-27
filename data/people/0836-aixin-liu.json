@@ -1,0 +1,113 @@
+{
+  "slug": "aixin-liu",
+  "name": "Aixin Liu",
+  "zh": "Aixin Liu",
+  "role": "参与混合专家模型研究，列名 DeepSeek-V3 技术报告的核心贡献者。",
+  "org": "DeepSeek",
+  "orgZh": "深度求索",
+  "field": "人工智能",
+  "hub": "杭州",
+  "summary": "Aixin Liu 参与的两个技术报告关心同一类问题，即模型规模扩大后，怎样控制每次生成所需要的计算量。V2 研究稀疏计算与注意力缓存。V3 延续这条路线，进一步披露大规模训练的工程选择与评测结果。",
+  "oids": [
+    117
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "url": "https://arxiv.org/abs/2405.04434"
+    },
+    {
+      "title": "DeepSeek-V3 Technical Report",
+      "url": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "title": "GitHub - deepseek-ai/DeepSeek-V3 · GitHub",
+      "url": "https://github.com/deepseek-ai/deepseek-v3"
+    },
+    {
+      "title": "起底DeepSeek公司-电子工程专辑",
+      "url": "https://www.eet-china.com/mp/a379311.html"
+    },
+    {
+      "title": "都市快报-这家杭州科技公司创始人 为何成为总理的“座上宾”？",
+      "url": "https://mdaily.hangzhou.com.cn/dskb/2025/01/22/article_detail_2_20250122A021.html"
+    },
+    {
+      "title": "量化巨头幻方创始人梁文锋参加总理座谈会并发言，他还创办了“AI界拼多多”_牛市点线面_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_29988888"
+    },
+    {
+      "title": "GitHub - deepseek-ai/DeepSeek-R1 · GitHub",
+      "url": "https://github.com/deepseek-ai/deepseek-r1"
+    },
+    {
+      "title": "Change Log | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "title": "DeepSeek-V4-Pro GA Release | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news260813/"
+    },
+    {
+      "title": "Cracking the code: How Zhejiang University shapes the “Six Little Dragons”",
+      "url": "https://www.zju.edu.cn/english/2025/0313/c75270a3026836/page.htm"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2501.12948"
+    }
+  ],
+  "timeline": [
+    [
+      "2024.05",
+      "列名 DeepSeek-V2 论文作者，报告混合专家模型与多头潜在注意力。"
+    ],
+    [
+      "2024.12",
+      "列名 DeepSeek-V3 核心贡献者，团队公布模型及技术报告。"
+    ],
+    [
+      "后续版本",
+      "研究团队在同一论文和项目库中更新模型说明与评测。"
+    ]
+  ],
+  "works": [
+    [
+      "混合专家",
+      "V3 团队在约 6,710 亿总参数中，对每个词元激活约 370 亿参数。"
+    ],
+    [
+      "注意力缓存",
+      "V2 团队研究如何压缩推理时保留的历史信息，减少存储负担。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 研究论文",
+      "title": "DeepSeek-V2",
+      "desc": "报告混合专家与多头潜在注意力怎样共同降低推理开销。",
+      "url": "https://arxiv.org/abs/2405.04434",
+      "together": [
+        "daya-guo"
+      ]
+    },
+    {
+      "type": "2024 · 技术报告",
+      "title": "DeepSeek-V3 Technical Report",
+      "desc": "论文列出研究与工程贡献，介绍训练、评测和推理部署。",
+      "url": "https://arxiv.org/abs/2412.19437",
+      "together": [
+        "daya-guo"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "DeepSeek-V2、V3 研究团队成员",
+  "direct": 3
+}

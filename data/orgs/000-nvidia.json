@@ -1,0 +1,274 @@
+{
+  "id": 0,
+  "name": "NVIDIA",
+  "zh": "英伟达",
+  "other": [
+    "辉达",
+    "NVDA"
+  ],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "半导体",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "显卡如何变成计算平台",
+  "story": "卖给玩家的显卡能同时处理大量像素。英伟达后来把这种并行能力开放给普通程序员，还投入多年维护开发工具。深度学习兴起时，研究者已经能写代码、复用软件库。再把芯片之间的通信做快，公司的销售对象也从一块板卡扩大到整座数据中心。",
+  "refs": [
+    {
+      "title": "Our History: Innovations Over the Years | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+    },
+    {
+      "title": "NVIDIA Technologies and GPU Architectures | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/technologies/"
+    },
+    {
+      "title": "NVIDIA Completes Acquisition of Mellanox, Creating Major Force Driving Next-Gen Data Centers…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Blackwell-Platform-Arrives-to-Power-a-New-Era-of-Computing/"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Infrastructure for Scalable AI Reasoning | NVIDIA Vera Rubin Platform",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit |…",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "Rene Haas, Author at Arm Newsroom",
+      "url": "https://newsroom.arm.com/author/rene-haas"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVIDI…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership to Build AI Edge to Cloud Computing Pla…",
+      "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms"
+    },
+    {
+      "title": "NVIDIA DGX Spark Arrives for World’s AI Developers | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers"
+    },
+    {
+      "title": "GeForce Trading Cards: Series 1 Celebrates The Generations Of GeForce",
+      "url": "https://www.nvidia.com/en-us/geforce/news/geforce-trading-cards-series-1-summer-of-rtx-giveaways/"
+    },
+    {
+      "title": "AlexNet 原论文 · ImageNet 大规模图像分类",
+      "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf#page=2"
+    },
+    {
+      "title": "OpenAI and NVIDIA Propel AI Innovation With New Open Models Optimized for the World’s Larges…",
+      "url": "https://blogs.nvidia.com/blog/openai-gpt-oss/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips,…",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/"
+    }
+  ],
+  "links": [
+    1,
+    38,
+    54,
+    212,
+    93,
+    2,
+    8,
+    36,
+    45,
+    52,
+    306,
+    307,
+    240,
+    314,
+    185,
+    163,
+    92,
+    277,
+    117,
+    119,
+    9,
+    83,
+    10,
+    288,
+    293,
+    14,
+    160
+  ],
+  "metric": "截至 2026 年 10 月 25 日的财季，数据中心收入 1,076 亿美元",
+  "cast": [
+    {
+      "slug": "jensen-huang",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，推动 CUDA 长期投入，并将公司从图形芯片带向数据中心系统。"
+    },
+    {
+      "slug": "chris-malachowsky",
+      "kind": "*",
+      "role": "联合创始人、工程师，参与早期芯片架构设计及工程团队建设。"
+    },
+    {
+      "slug": "curtis-priem",
+      "kind": "^",
+      "role": "联合创始人、首任技术负责人，主导早期图形处理器工程，后来离开英伟达。"
+    },
+    {
+      "slug": "ian-buck",
+      "kind": "+",
+      "role": "带领 CUDA 的早期研发，将通用计算编程模型带入消费级 GPU。"
+    },
+    {
+      "slug": "ilya-sutskever",
+      "kind": "?",
+      "role": "作为 AlexNet 论文作者，参与用消费级显卡训练大型卷积网络。"
+    },
+    {
+      "slug": "geoffrey-hinton",
+      "kind": "?",
+      "role": "指导多伦多大学的神经网络研究，和学生共同完成 AlexNet 论文。"
+    },
+    {
+      "slug": "rene-haas",
+      "kind": "-",
+      "role": "在英伟达任副总裁，转任 Arm 战略联盟负责人前积累了芯片业务经验。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1993",
+      "text": "黄仁勋、克里斯·马拉科夫斯基和柯蒂斯·普里姆创办公司，切入 PC 的三维图形市场。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "GeForce 256 将几何变换与光照等操作集中到图形处理器，减轻 CPU 负担。",
+      "refs": [
+        1,
+        17
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "公布 CUDA 架构，开发者可以直接描述通用并行计算任务。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "AlexNet 借助两块 GeForce GTX 580 训练，在 ImageNet 比赛中取得突破。GPU 在深度学习中的价值变得直观。",
+      "refs": [
+        1,
+        18
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "黄仁勋把首台 DGX-1 交给 OpenAI。英伟达开始将芯片、系统软件和高速互连作为一台完整的深度学习计算机交付。",
+      "refs": [
+        16,
+        19
+      ]
+    },
+    {
+      "date": "2020.04.27",
+      "text": "完成对 Mellanox 的收购，获得高速互连能力，减少多台服务器协同时的数据传输瓶颈。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022.02.07",
+      "text": "与软银宣布因监管障碍终止收购 Arm，双方继续原有的技术许可安排。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2024.03.18",
+      "text": "发布 Blackwell，把 GPU、互连和机架放在同一套系统里设计。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2025.02",
+      "text": "公布 2025 财年营收约 1,305 亿美元。数据中心已成为最大收入来源。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.01.05",
+      "text": "在 CES 介绍由六种芯片组成的 Rubin 平台，将 Vera CPU、Rubin GPU 和网络系统一起设计，降低大规模推理的计算和传输成本。",
+      "refs": [
+        6,
+        20
+      ]
+    },
+    {
+      "date": "2026.08.31",
+      "text": "与联发科技拓展合作，在个人电脑和车载平台之外引入更多定制云端计算芯片。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2026.09.02",
+      "text": "与 Hugging Face 签署收购协议，次日公开宣布。黄仁勋承诺继续支持多种硬件和云服务。签约时仍须满足监管等交割条件。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2026.11.17",
+      "text": "发布截至 10 月 25 日的 2027 财年第三季度业绩，总收入 1,158 亿美元，其中数据中心收入 1,076 亿美元。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "与 SpaceX 公布面向轨道计算的 Vera Rubin Galaxy 设计。伊恩·巴克介绍了太空环境下的改造方案，首发计划在 2027 年。",
+      "refs": [
+        7,
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "salil-parekh",
+  "name": "Salil Parekh",
+  "zh": "萨利尔·帕雷克",
+  "role": "曾长期从事国际咨询和软件服务，2018 年起领导 Infosys。",
+  "org": "Infosys",
+  "orgZh": "印孚瑟斯",
+  "field": "软件服务",
+  "hub": "班加罗尔",
+  "summary": "帕雷克先后在安永和凯捷从事企业咨询，负责过美国、英国、欧洲大陆和亚洲市场。2018 年他接手 Infosys，把云迁移、数据和人工智能服务带进传统外包业务，也负责让跨国客户的大型项目落地。",
+  "oids": [
+    229
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Infosys - Chief Executive Officer and Managing Director: Salil Parekh | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/salil-parekh.html"
+    },
+    {
+      "title": "Infosys - World Economic Forum 2025 | Salil Parekh",
+      "url": "https://www.infosys.com/wef/2025/salil-parekh.html"
+    },
+    {
+      "title": "Infosys Board Appoints Ashiss Kumar Dash as CEO Designate",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html"
+    },
+    {
+      "title": "Infosys - Company History & Defining Milestones | About Us",
+      "url": "https://www.infosys.com/about/history.html"
+    },
+    {
+      "title": "Infosys - N.R. Narayana Murthy: Founder | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/narayana-murthy.html"
+    },
+    {
+      "title": "Infosys | Global Leader in IT and Consulting - Our Story",
+      "url": "https://www.infosys.com/about/overview.html"
+    },
+    {
+      "title": "Infosys - Shareholder Structure INR | Shares | Investors",
+      "url": "https://www.infosys.com/investors/shares/share-details.html"
+    },
+    {
+      "title": "Board Leadership Structure",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/form20f/documents/form20f-2026.pdf#page=105"
+    },
+    {
+      "title": "Infosys - Ashiss Kumar Dash - CEO Designate | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/ashiss-kumar-dash.html"
+    },
+    {
+      "title": "Additional information on directors recommended for appointment / reappointment as required…",
+      "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/2025-26/agm-notice.pdf#page=20"
+    },
+    {
+      "title": "Infosys · Topaz 服务发布",
+      "url": "https://www.infosys.com/newsroom/press-releases/2023/enterprises-generative-ai.html"
+    },
+    {
+      "title": "Infosys · 2027 财年第二季度业绩",
+      "url": "https://www.infosys.com/investors/reports-filings/quarterly-results/2026-2027/q2/documents/ifrs-inr-press-release.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "任安永咨询业务合伙人。"
+    ],
+    [
+      "加入Infosys前",
+      "安永咨询业务并入凯捷后，在凯捷任多个区域和业务负责人，进入集团管理委员会。"
+    ],
+    [
+      "2018.01",
+      "出任 Infosys 董事总经理兼 CEO。"
+    ],
+    [
+      "2026.07",
+      "董事会公布接班计划，拟在第二届任期结束后的 2027 年 4 月交棒。"
+    ]
+  ],
+  "works": [
+    [
+      "技术服务转型",
+      "在企业咨询和软件交付的基础上，为客户增加云端应用改造、数据服务与人工智能项目。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 交接公告",
+      "title": "Infosys Board Appoints Ashiss Kumar Dash as CEO Designate",
+      "desc": "查阅现任 CEO 的任期、接班人职责及计划交接日期。",
+      "url": "https://www.infosys.com/newsroom/press-releases/2026/board-appoints-ceo-designate.html",
+      "together": [
+        "ashiss-kumar-dash"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度理工学院孟买分校航空工程学士，康奈尔大学计算机科学和机械工程两个工程硕士学位。",
+  "headline": "Infosys 董事总经理兼 CEO",
+  "direct": 3
+}

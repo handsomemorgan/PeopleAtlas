@@ -1,0 +1,115 @@
+{
+  "slug": "james-morgan",
+  "name": "James Morgan",
+  "zh": "詹姆斯·摩根",
+  "role": "前 CEO，推动聚焦工艺设备、全球服务和日本市场。",
+  "org": "Applied Materials",
+  "orgZh": "应用材料",
+  "field": "半导体设备",
+  "hub": "圣克拉拉",
+  "summary": "摩根接手应用材料时已有工程与风险投资两方面的经历。他把重点放在芯片厂可以长期采购和维护的工艺设备上。扩大日本业务要求供应商在客户工厂附近提供工程服务，还要能把一条生产线的改进带到下一条。",
+  "oids": [
+    30
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Oral History Interview: James Morgan | SEMI",
+      "url": "https://www.semi.org/en/Oral-History-Interview-James-Morgan"
+    },
+    {
+      "title": "James Morgan, who chairs world's leading microchip systems firm, is Hatfield speaker Oct. 2…",
+      "url": "https://news.cornell.edu/stories/2003/09/james-morgan-who-chairs-worlds-leading-microchip-systems-firm-hatfield-speaker-oct-2"
+    },
+    {
+      "title": "James Morgan reaches Emeritus - News",
+      "url": "https://siliconsemiconductor.net/article/71818/James_Morgan_reaches_Emeritus"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "url": "https://www.appliedmaterials.com/us/en/frequently-asked-questions.html"
+    },
+    {
+      "title": "About",
+      "url": "https://www.appliedmaterials.com/content/applied-materials/us/en/about"
+    },
+    {
+      "title": "应用材料 · 公司创立、Precision 5000 系列及产品历程",
+      "url": "https://ir.appliedmaterials.com/static-files/4accbab3-467e-4f41-b6dc-c80dbd739cc9#page=2"
+    },
+    {
+      "title": "Applied Materials Completes Acquisition of Varian Semiconductor Equipment Associates | Appli…",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-completes-acquisition-varian-semiconductor/"
+    },
+    {
+      "title": "Michael McNeilly Obituary (2005) - San Jose, CA - Mercury News",
+      "url": "https://www.legacy.com/us/obituaries/mercurynews/name/michael-mcneilly-obituary?id=26280878"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Organized in 1967, Appli",
+      "url": "https://ir.appliedmaterials.com/static-files/6b384dbf-677e-46d0-9fd0-e3ebf3c160a9#page=2"
+    },
+    {
+      "title": "应用材料 · 合资公司 AKT 及平板显示业务",
+      "url": "https://ir.appliedmaterials.com/static-files/bccb9afb-8253-4b74-85ef-2f8234013390#page=6"
+    },
+    {
+      "title": "Applied Materials Announces Samsung Electronics Will Join the New, Multibillion-Dollar EPIC…",
+      "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/021126-applied-materials-announces-samsung-electronics-will-join-new-epic-center.html"
+    },
+    {
+      "title": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results | Applied Materials",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+    }
+  ],
+  "timeline": [
+    [
+      "1960",
+      "获机械工程学士学位。"
+    ],
+    [
+      "1963",
+      "取得工商管理硕士学位。"
+    ],
+    [
+      "1976",
+      "从风险投资机构 WestVen Management 转到应用材料任总裁。"
+    ],
+    [
+      "1977",
+      "开始担任 CEO。"
+    ],
+    [
+      "1987",
+      "兼任董事长。"
+    ],
+    [
+      "2003",
+      "卸任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "工艺平台",
+      "在他领导期间，公司推出 Precision 5000，把多个工艺腔室接入共同的真空传输平台。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · SEMI",
+      "title": "James Morgan 口述史",
+      "desc": "从投资机构到设备供应商，回看公司经营选择和行业周期。",
+      "url": "https://www.semi.org/en/Oral-History-Interview-James-Morgan",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "康奈尔大学机械工程学士、工商管理硕士。",
+  "headline": "前董事长兼 CEO",
+  "direct": 3
+}

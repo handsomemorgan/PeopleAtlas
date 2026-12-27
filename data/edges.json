@@ -1,0 +1,6090 @@
+[
+  {
+    "a": 350,
+    "b": 82,
+    "tag": "股权投资",
+    "note": "亚马逊披露，1999 年花费 6,000 万美元购入 Kozmo 优先股。Kozmo 在 2001 年停业时，亚马逊账上已无进一步损失敞口。",
+    "refs": [
+      {
+        "title": "亚马逊 · 2001 年一季度业绩及对 Kozmo 的投资说明",
+        "url": "https://press.aboutamazon.com/2001/4/amazon-com-releases-2001-first-quarter-results-net-sales-up-22-strong-sales-in-electronics-and-international-gross-profit-up-43"
+      }
+    ]
+  },
+  {
+    "a": 350,
+    "b": 126,
+    "tag": "归还网点",
+    "note": "2000 年 2 月，星巴克与 Kozmo 签订营销协议，计划在咖啡门店设置归还箱，方便顾客退回在线租用的录像带等物品。",
+    "refs": [
+      {
+        "title": "星巴克 · 季报中的 Kozmo 归还点与联合营销协议",
+        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000829224/73443ac5-2ed8-4f5d-baef-021ff2ab233a.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "a": 350,
+    "b": 265,
+    "tag": "配送对照",
+    "note": "Kozmo 强调小件一小时送到。Webvan 先建自动化仓库，再组织杂货配送。两家都得靠一定区域内的订单密度消化提前投入的成本。",
+    "refs": [
+      {
+        "title": "Kozmo Delivers Last Rites | WIRED",
+        "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+      },
+      {
+        "title": "Kozmo.com Reshuffles Top Management - Los Angeles Times",
+        "url": "https://www.latimes.com/archives/la-xpm-2000-jul-20-fi-55662-story.html"
+      },
+      {
+        "title": "Webvan signs deal with Bechtel",
+        "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+      },
+      {
+        "title": "Webvan · 2000 年第三季度 10-Q，整合费用及经营结果",
+        "url": "https://www.sec.gov/Archives/edgar/data/1092657/000089161800005126/f67248e10-q.txt"
+      }
+    ]
+  },
+  {
+    "a": 350,
+    "b": 351,
+    "tag": "零售对照",
+    "note": "两家早期电商各有一种很难预测的需求。Kozmo 要猜到一个街区下一小时想买什么，eToys 则必须在假日前几个月决定备多少货。",
+    "refs": [
+      {
+        "title": "Kozmo Delivers Last Rites | WIRED",
+        "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+      },
+      {
+        "title": "Kozmo.com Cancels IPO - TheStreet",
+        "url": "https://www.thestreet.com/investing/stocks/kozmocom-cancels-ipo-1046789"
+      },
+      {
+        "title": "EToys warns on revenues",
+        "url": "https://www.theregister.com/on-prem/2000/12/18/etoys-warns-on-revenues/1356410"
+      },
+      {
+        "title": "eToys · 截至 2000 年 3 月 31 日财年的 10-K 年报",
+        "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027125/a10-k.txt"
+      }
+    ]
+  },
+  {
+    "a": 351,
+    "b": 266,
+    "tag": "零售对照",
+    "note": "eToys 靠节日玩具订单，Pets.com 试图让家庭反复购买宠物用品。销售额快速增长仍未能抵消备货、运输和获客的开支。",
+    "refs": [
+      {
+        "title": "eToys · 截至 2000 年 3 月 31 日财年的 10-K 年报",
+        "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027125/a10-k.txt"
+      },
+      {
+        "title": "IPET Holdings（原 Pets.com）· 2000 年 10-K，公司设立、融资和清算",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt"
+      }
+    ]
+  },
+  {
+    "a": 352,
+    "b": 359,
+    "tag": "共同投资人",
+    "note": "巴里·迪勒通过 IAC 支持了网络电视公司 Aereo。Convoy 的融资报道也把他列为个人投资人，两个项目之间没有据此推定的持股关系。",
+    "refs": [
+      {
+        "title": "Aereo Announces $20.5M Series A Financing Led by IAC; New Technology Platform Allows Consume…",
+        "url": "https://www.globenewswire.com/news-release/2012/02/14/1204185/0/en/Aereo-Announces-20-5M-Series-A-Financing-Led-by-IAC-New-Technology-Platform-Allows-Consumers-Access-to-Live-TV-Over-the-Internet.html"
+      },
+      {
+        "title": "The Aereo Timeline | TV Tech",
+        "url": "https://www.tvtechnology.com/news/the-aereo-timeline"
+      },
+      {
+        "title": "Convoy valued at $3.8B after raising $260M to hit the gas on digital freight marketplace – G…",
+        "url": "https://www.geekwire.com/2022/convoy-valued-at-3-8b-after-raising-260m-to-hit-the-gas-on-digital-freight-marketplace/"
+      }
+    ]
+  },
+  {
+    "a": 353,
+    "b": 60,
+    "tag": "团队加入",
+    "note": "2011 年底，Gowalla 的两位创始人及部分同事确认将进入 Facebook，原有位置服务在次年结束。",
+    "refs": [
+      {
+        "title": "Gowalla Founders Joining Facebook | KUT Radio, Austin's NPR Station",
+        "url": "https://www.kut.org/business/2011-12-05/gowalla-founders-joining-facebook"
+      },
+      {
+        "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+        "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+      },
+      {
+        "title": "Well that's that. Gowalla shuts down.",
+        "url": "https://thenextweb.com/news/well-thats-that-gowalla-shuts-down"
+      }
+    ]
+  },
+  {
+    "a": 353,
+    "b": 76,
+    "tag": "人才流动",
+    "note": "联合创始人雷蒙德在 Gowalla、Facebook 之后加入 Airbnb，负责移动应用和工程管理。",
+    "refs": [
+      {
+        "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+        "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+      }
+    ]
+  },
+  {
+    "a": 354,
+    "b": 109,
+    "tag": "订阅对照",
+    "note": "Rdio 在 2010 年进入美国市场，Spotify 次年进入。面对有免费版本的对手，Rdio 又和广播集团合作寻找广告收入。",
+    "refs": [
+      {
+        "title": "Rdio Names Anthony Bay Chief Executive Officer",
+        "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+      },
+      {
+        "title": "Spotify — Spotify: A Visual History",
+        "url": "https://newsroom.spotify.com/spotify-timeline/"
+      },
+      {
+        "title": "Cumulus takes stake in music-streaming service Rdio - Los Angeles Times",
+        "url": "https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-cumulus-rdio-free-service-20130916-story.html"
+      }
+    ]
+  },
+  {
+    "a": 354,
+    "b": 82,
+    "tag": "高管流动",
+    "note": "安东尼·贝曾经主管亚马逊的全球视频业务。2013 年 12 月，Rdio 请他领导在线音乐业务。",
+    "refs": [
+      {
+        "title": "Rdio Names Anthony Bay Chief Executive Officer",
+        "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+      }
+    ]
+  },
+  {
+    "a": 355,
+    "b": 25,
+    "tag": "技术转手",
+    "note": "Fitbit 在 2016 年接收了 Pebble 的部分团队与技术。Google 在 2021 年完成对 Fitbit 的收购，2025 年公开 PebbleOS 源码。",
+    "refs": [
+      {
+        "title": "Fitbit acquires assets from Pebble",
+        "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-acquires-assets-pebble/"
+      },
+      {
+        "title": "Google completes Fitbit acquisition",
+        "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+      },
+      {
+        "title": "See the code that powered the Pebble smartwatches | Google Open Source Blog",
+        "url": "https://opensource.googleblog.com/2025/01/see-code-that-powered-pebble-smartwatches.html?m=1"
+      }
+    ]
+  },
+  {
+    "a": 355,
+    "b": 16,
+    "tag": "创业与辅导",
+    "note": "Pebble 创始人米吉科夫斯基后来担任 YC 合伙人，再次创业时共同开发聚合消息工具 Beeper。",
+    "refs": [
+      {
+        "title": "Beeper: One chat app to rule them all",
+        "url": "https://www.ycombinator.com/companies/beeper"
+      },
+      {
+        "title": "Pebble: Watch that helps you get shit done and limit the mayhem of…",
+        "url": "https://www.ycombinator.com/companies/pebble"
+      }
+    ]
+  },
+  {
+    "a": 355,
+    "b": 270,
+    "tag": "硬件对照",
+    "note": "Pebble 在零售备货后遇到库存压力，Jawbone 则在穿戴设备推出过程中遭遇可靠性和交付问题。两个团队的后续产品都换了经营主体。",
+    "refs": [
+      {
+        "title": "Success and Failure at Pebble",
+        "url": "https://ericmigi.com/blog/success-and-failure-at-pebble/"
+      },
+      {
+        "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+        "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+      },
+      {
+        "title": "Jawbone is being liquidated as its CEO launches a related health startup | TechCrunch",
+        "url": "https://techcrunch.com/2017/07/06/jawbone-is-being-liquidated-as-its-ceo-launches-a-related-health-startup/"
+      }
+    ]
+  },
+  {
+    "a": 356,
+    "b": 164,
+    "tag": "收购与停运",
+    "note": "Twitter 在 Vine 公开发布前买下它，2013 年推出循环短视频服务，2017 年关闭原应用的社交功能。",
+    "refs": [
+      {
+        "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+        "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+      },
+      {
+        "title": "Vine: A new way to share video",
+        "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+      },
+      {
+        "title": "Vine shuts off sharing, launches Vine Camera | TechCrunch",
+        "url": "https://techcrunch.com/2017/01/17/download-vine-camera/"
+      }
+    ]
+  },
+  {
+    "a": 357,
+    "b": 51,
+    "tag": "高管再创业",
+    "note": "加登曾主管 Xbox LIVE，转任 Zynga 游戏工作室总裁后，又与餐饮创业者柯林斯合作，尝试用机器人生产和配送披萨。",
+    "refs": [
+      {
+        "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+        "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+      },
+      {
+        "title": "Changing the Pizza Paradigm, One Pie at a Time | Stanford Graduate School of Business",
+        "url": "https://www.gsb.stanford.edu/insights/changing-pizza-paradigm-one-pie-time"
+      }
+    ]
+  },
+  {
+    "a": 357,
+    "b": 350,
+    "tag": "配送对照",
+    "note": "Kozmo 希望把日用品尽快送达。Zume 尝试连披萨烘烤这一步也放到车上。两种模式都依赖服务半径内持续而密集的订单。",
+    "refs": [
+      {
+        "title": "Kozmo Delivers Last Rites | WIRED",
+        "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+      },
+      {
+        "title": "Hungry startup uses robots to grab slice of pizza",
+        "url": "https://www.houstonchronicle.com/business/article/Hungry-startup-uses-robots-to-grab-slice-of-pizza-9223906.php"
+      },
+      {
+        "title": "Zume Pizza Is Baked in the Van on the Way to Your Front Door | Fortune",
+        "url": "https://fortune.com/2016/09/29/this-robot-made-pizza-is-baked-in-the-van-on-the-way-to-your-front-door/"
+      }
+    ]
+  },
+  {
+    "a": 358,
+    "b": 343,
+    "tag": "发射任务",
+    "note": "2021 年 1 月，维珍轨道的火箭将 NASA 教育计划的 10 颗立方星送入近地轨道。",
+    "refs": [
+      {
+        "title": "ELaNa 20 CubeSats Deployed - NASA",
+        "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+      }
+    ]
+  },
+  {
+    "a": 358,
+    "b": 346,
+    "tag": "设备接手",
+    "note": "维珍轨道进入破产程序后，Rocket Lab 接手原长滩工厂的租约及部分设备，用于自己的发动机和火箭项目。",
+    "refs": [
+      {
+        "title": "维珍轨道 · 2023 年 6 月 8-K 报告中的交易价格及交割日期",
+        "url": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023020874/vorb-20230602.htm"
+      },
+      {
+        "title": "Rocket Lab · 长滩原厂房的用途与设备采购",
+        "url": "https://rocketlabcorp.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/"
+      }
+    ]
+  },
+  {
+    "a": 359,
+    "b": 82,
+    "tag": "离职创业",
+    "note": "两位前亚马逊员工共同创办数字货运平台 Convoy。贝索斯旗下的个人投资机构参与了这家公司的早期融资。",
+    "refs": [
+      {
+        "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+        "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+      },
+      {
+        "title": "Convoy raises $2.5M from Jeff Bezos, Marc Benioff, others for new on-demand trucking startup…",
+        "url": "https://www.geekwire.com/2015/convoy-raises-2-5m-from-jeff-bezos-marc-benioff-others-for-new-on-demand-trucking-startup/"
+      }
+    ]
+  },
+  {
+    "a": 359,
+    "b": 29,
+    "tag": "成长投资",
+    "note": "Alphabet 旗下 CapitalG 在 2018 年领投 Convoy 的 1.85 亿美元融资，合伙人拉维加入其董事会。",
+    "refs": [
+      {
+        "title": "Trucking startup Convoy reaches $1B valuation after huge $185M investment led by Google VC a…",
+        "url": "https://www.geekwire.com/2018/trucking-startup-convoy-reaches-1b-valuation-huge-198m-investment-led-google-vc-arm/"
+      }
+    ]
+  },
+  {
+    "a": 359,
+    "b": 51,
+    "tag": "高管流动",
+    "note": "刘易斯在 Convoy 停运后曾协助 Flexport 接手技术，2025 年转入微软企业 AI 业务，2026 年离职创业。",
+    "refs": [
+      {
+        "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+        "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+      }
+    ]
+  },
+  {
+    "a": 360,
+    "b": 348,
+    "tag": "高管流动",
+    "note": "管理过空客 A320 与 A320neo 项目的勒韦在 2022 年加入 Lilium，接替创始人领导公司。",
+    "refs": [
+      {
+        "title": "biography ASU 2021 Klaus Roewe",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2021-11/Biography-ASU-2021-Klaus-Roewe.pdf#page=1"
+      },
+      {
+        "title": "Lilium · 年报中的首席执行官任职与空客经历",
+        "url": "https://www.bayern.landtag.de/fileadmin/lobbyregister/DEBYLT015C/0001410578-24-000206.pdf#page=77"
+      }
+    ]
+  },
+  {
+    "a": 360,
+    "b": 358,
+    "tag": "资产处置",
+    "note": "维珍轨道出售飞机、生产设备等实体资产。Lilium 的一批核心资产则作为专利组合由另一家公司竞得。两次交易都让技术有机会继续被使用。",
+    "refs": [
+      {
+        "title": "维珍轨道 · 2023 年 6 月 8-K 报告中的交易价格及交割日期",
+        "url": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023020874/vorb-20230602.htm"
+      },
+      {
+        "title": "Archer Aviation - Archer Wins Competitive Bid Process to Acquire Lilium's Patent Portfolio",
+        "url": "https://www.investors.archer.com/news/news-details/2025/Archer-Wins-Competitive-Bid-Process-to-Acquire-Liliums-Patent-Portfolio/default.aspx"
+      },
+      {
+        "title": "Archer · 2025 年第三季度业绩及 Lilium 专利交易完成公告",
+        "url": "https://investors.archer.com/news/news-details/2025/Archer-To-Acquire-Los-Angeles-Airport-As-Strategic-Air-Taxi-Network-Hub-and-AI-Testbed/default.aspx"
+      }
+    ]
+  },
+  {
+    "a": 22,
+    "b": 340,
+    "tag": "研发合作",
+    "note": "2026 年 1 月波士顿动力公布工业版 Atlas，同时宣布与 Google DeepMind 合作，将基础模型用于人形机器人。",
+    "refs": [
+      {
+        "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+        "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+      }
+    ]
+  },
+  {
+    "a": 219,
+    "b": 218,
+    "tag": "合资创立",
+    "note": "1984 年，飞利浦把光刻项目带入与 ASM 的合资公司，后者成为 ASML。",
+    "refs": [
+      {
+        "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+        "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+      }
+    ]
+  },
+  {
+    "a": 222,
+    "b": 218,
+    "tag": "合资创立",
+    "note": "ASM International 与飞利浦合办 ASM Lithography，ASML 后来独立发展。",
+    "refs": [
+      {
+        "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+        "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+      }
+    ]
+  },
+  {
+    "a": 219,
+    "b": 222,
+    "tag": "共同出资",
+    "note": "双方于 1984 年签订合资安排，起点是飞利浦的光刻技术和 ASM 的设备经验。",
+    "refs": [
+      {
+        "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+        "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+      }
+    ]
+  },
+  {
+    "a": 219,
+    "b": 223,
+    "tag": "光学供应",
+    "note": "早在 1983 年，蔡司就向飞利浦的光刻项目交付投影和照明光学设备。",
+    "refs": [
+      {
+        "title": "Lithography optics - How it all began | ZEISS",
+        "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/lithography-optics.html"
+      },
+      {
+        "title": "History of ZEISS subsidiaries | ZEISS",
+        "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/history-of-zeiss-subsidiaries.html"
+      }
+    ]
+  },
+  {
+    "a": 223,
+    "b": 218,
+    "tag": "供应与持股",
+    "note": "蔡司为 ASML 提供光学系统。2017 年 ASML 取得蔡司半导体光学控股公司 24.9% 的股权。",
+    "refs": [
+      {
+        "title": "2024 Annual Report based on US GAAP",
+        "url": "https://ourbrand.asml.com/m/79d325b168e0fd7e/original/2024-Annual-Report-based-on-US-GAAP.pdf#page=348"
+      }
+    ]
+  },
+  {
+    "a": 221,
+    "b": 218,
+    "tag": "联合实验室",
+    "note": "2024 年，双方在荷兰开放高数值孔径 EUV 实验室，供芯片厂商在量产前验证工艺。",
+    "refs": [
+      {
+        "title": "ASML and imec open joint High NA EUV Lithography Lab | imec",
+        "url": "https://www.imec-int.com/en/press/asml-and-imec-open-joint-high-na-euv-lithography-lab-offering-early-development-platform"
+      }
+    ]
+  },
+  {
+    "a": 218,
+    "b": 54,
+    "tag": "客户与共研",
+    "note": "英特尔参与 ASML 的客户联合投资计划，后在俄勒冈州安装首批高数值孔径 EUV 光刻机。",
+    "refs": [
+      {
+        "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+        "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+      },
+      {
+        "title": "With High NA EUV, Intel Foundry Opens New Frontier in Chipmaking",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry-opens-new-frontier-chipmaking.html"
+      }
+    ]
+  },
+  {
+    "a": 218,
+    "b": 38,
+    "tag": "客户与共研",
+    "note": "2012 年，台积电加入 ASML 的客户联合投资计划，与英特尔、三星一道支持新一代光刻研发。",
+    "refs": [
+      {
+        "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+        "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+      }
+    ]
+  },
+  {
+    "a": 218,
+    "b": 239,
+    "tag": "客户与共研",
+    "note": "三星在 2012 年加入客户联合投资计划，为 ASML 的下一代光刻技术出资。",
+    "refs": [
+      {
+        "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+        "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+      }
+    ]
+  },
+  {
+    "a": 218,
+    "b": 293,
+    "tag": "战略投资",
+    "note": "2025 年，ASML 出资 13 亿欧元领投 Mistral AI 的 C 轮融资，并约定在工程和研究中应用模型。",
+    "refs": [
+      {
+        "title": "ASML, Mistral AI enter strategic partnership | Tue, 09/09/2025 - 07:00",
+        "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership"
+      }
+    ]
+  },
+  {
+    "a": 219,
+    "b": 220,
+    "tag": "业务分拆",
+    "note": "2006 年，飞利浦将半导体业务分离，引入私募股权财团，企业以恩智浦之名独立。",
+    "refs": [
+      {
+        "title": "NXP History",
+        "url": "https://www.nxp.com/company/about-nxp/history%3ANXP-HISTORY"
+      }
+    ]
+  },
+  {
+    "a": 220,
+    "b": 18,
+    "tag": "合并",
+    "note": "2015 年底，恩智浦与飞思卡尔完成合并，整合汽车电子、微控制器和连接技术。",
+    "refs": [
+      {
+        "title": "NXP and Freescale Announce Completion of Merger",
+        "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-FREESCALE-MERGE"
+      }
+    ]
+  },
+  {
+    "a": 219,
+    "b": 38,
+    "tag": "创始股东",
+    "note": "台积电在 1987 年成立，飞利浦是最初合资方之一。此处记录的是创立时的关系。",
+    "refs": [
+      {
+        "title": "TSMC — FORM 20-F",
+        "url": "https://investor.tsmc.com/sites/ir/sec-filings/20F-2003.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "a": 40,
+    "b": 38,
+    "tag": "技术转移",
+    "note": "1987 年，新成立的台积电从工研院接收厂房、设备、技术和 98 名人员。",
+    "refs": [
+      {
+        "title": "Developing Semiconductors From Scratch: Taiwan’s Semiconductor Industry Hall of Fame - 50 Ye…",
+        "url": "https://50th.itri.org.tw/en/history/semiconductors/2/"
+      }
+    ]
+  },
+  {
+    "a": 40,
+    "b": 219,
+    "tag": "联合建厂",
+    "note": "工研院的六英寸实验工厂于 1986 年启用，此后与飞利浦展开合作。次年，工研院将厂房、技术和人员移转给台积电。",
+    "refs": [
+      {
+        "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+        "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+      }
+    ]
+  },
+  {
+    "a": 19,
+    "b": 40,
+    "tag": "人才流动",
+    "note": "曾在德州仪器管理半导体生产的张忠谋，于 1985 年出任工研院院长。",
+    "refs": [
+      {
+        "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+        "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+      }
+    ]
+  },
+  {
+    "a": 19,
+    "b": 38,
+    "tag": "人才流动",
+    "note": "张忠谋把在德州仪器积累的工厂经营经验带到新竹，随后创办专营代工的台积电。",
+    "refs": [
+      {
+        "title": "Morris Chang | Stanford University School of Engineering",
+        "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/morris-chang"
+      },
+      {
+        "title": "Oral History Interview: Morris Chang | SEMI",
+        "url": "https://www.semi.org/en/Oral-History-Interview-Morris-Chang"
+      },
+      {
+        "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+        "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+      }
+    ]
+  },
+  {
+    "a": 19,
+    "b": 136,
+    "tag": "收购",
+    "note": "2011 年，德州仪器以约 65 亿美元收购国家半导体，补充模拟芯片产品组合。",
+    "refs": [
+      {
+        "title": "TI to acquire National Semiconductor | TI.com",
+        "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-04-04-ti-to-acquire-national-semiconductor"
+      }
+    ]
+  },
+  {
+    "a": 19,
+    "b": 47,
+    "tag": "团队创业",
+    "note": "1982 年，罗德·卡尼恩、吉姆·哈里斯与比尔·默托离开德州仪器后创办康柏。",
+    "refs": [
+      {
+        "title": "计算机历史博物馆 · 康柏和 DEC 发展时间线",
+        "url": "https://archive.computerhistory.org/resources/text/DEC/dec.digital_%28DEC%29_timeline_1957-1997.102630354/compaq-d.htm"
+      },
+      {
+        "title": "From Its Beginnings on a Napkin, Compaq Did Nothing but Succeed - Los Angeles Times",
+        "url": "https://www.latimes.com/archives/la-xpm-1988-08-05-fi-8300-story.html"
+      }
+    ]
+  },
+  {
+    "a": 19,
+    "b": 18,
+    "tag": "高管流动",
+    "note": "格雷格·洛离开德州仪器模拟业务部门，2012 年出任飞思卡尔 CEO。",
+    "refs": [
+      {
+        "title": "Exhibit",
+        "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541917000096/ex9918k092517.htm"
+      }
+    ]
+  },
+  {
+    "a": 54,
+    "b": 47,
+    "tag": "产品采用",
+    "note": "1986 年，康柏率先在 Deskpro 386 中采用英特尔 80386，抢在 IBM 之前推出兼容机。",
+    "refs": [
+      {
+        "title": "The Rise and Fall of Compaq: A Texas Tech Pioneer",
+        "url": "https://www.tshaonline.org/handbook/entries/compaq-computer-corporation"
+      },
+      {
+        "title": "Compaq: Gone But Not Forgotten - TechSpot",
+        "url": "https://www.techspot.com/article/2112-compaq/"
+      }
+    ]
+  },
+  {
+    "a": 54,
+    "b": 46,
+    "tag": "架构迁移",
+    "note": "苹果曾在 Mac 使用英特尔处理器，2020 年宣布将产品线转到自研芯片。",
+    "refs": [
+      {
+        "title": "Apple announces Mac transition to Apple silicon - Apple",
+        "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 46,
+    "tag": "芯片制造",
+    "note": "苹果的芯片供应网络包括台积电，双方还披露了在美国亚利桑那州的制造合作。",
+    "refs": [
+      {
+        "title": "Apple increases U.S. commitment to $600 billion, announces ambitious program - Apple",
+        "url": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 0,
+    "tag": "芯片制造",
+    "note": "英伟达设计的 Blackwell GPU 使用台积电定制 4NP 工艺制造。",
+    "refs": [
+      {
+        "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing | NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing/"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 1,
+    "tag": "芯片制造",
+    "note": "AMD 与台积电在亚利桑那工厂完成第五代 EPYC 服务器处理器的生产验证。",
+    "refs": [
+      {
+        "title": "AMD TSCMC Infographic",
+        "url": "https://newsroom.amd.com/documents/2026/12/8f222065-23e1-4aac-af52-1a485561bff6.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 240,
+    "tag": "联合开发",
+    "note": "2024 年，SK 海力士宣布与台积电合作，围绕 HBM4 底层逻辑芯片和先进封装开展开发。",
+    "refs": [
+      {
+        "title": "SK hynix Partners with TSMC to Strengthen HBM Technological Leadership | SK hynix Newsroom",
+        "url": "https://news.skhynix.com/en/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership/"
+      }
+    ]
+  },
+  {
+    "a": 240,
+    "b": 0,
+    "tag": "存储供应",
+    "note": "SK 海力士的 HBM3 通过验证后用于英伟达 H100，给加速器提供高带宽内存。",
+    "refs": [
+      {
+        "title": "[Exploring the AI Ecosystem] How SK hynix’s Industry-Leading Memory Fuels AI Innovation | SK…",
+        "url": "https://news.skhynix.com/en/exploring-the-ai-ecosystem-how-sk-hynixs-industry-leading-memory-fuels-ai-innovation/"
+      }
+    ]
+  },
+  {
+    "a": 306,
+    "b": 0,
+    "tag": "芯片协作",
+    "note": "联发科与英伟达合作开发车用计算方案，后来又共同设计紧凑型 AI 系统所用的 GB10。",
+    "refs": [
+      {
+        "title": "MediaTek | Partners with NVIDIA for Auto Solutions",
+        "url": "https://www.mediatek.com/press-room/mediatek-partners-with-nvidia-to-provide-full-scale-product-roadmap-to-the-automotive-industry"
+      }
+    ]
+  },
+  {
+    "a": 306,
+    "b": 36,
+    "tag": "技术授权",
+    "note": "联发科的天玑系列采用 Arm 的 CPU 与图形处理技术，双方长期合作开发移动芯片。",
+    "refs": [
+      {
+        "title": "CORRECTED TRANSCRIPT Arm Holdings Plc(ARM-US) Q3 2025 Earnings Call 5-February-2025 500 PM E…",
+        "url": "https://investors.arm.com/static-files/f1190d81-408d-4276-a30c-b27c1ce5a30a#page=4"
+      }
+    ]
+  },
+  {
+    "a": 307,
+    "b": 0,
+    "tag": "系统制造",
+    "note": "富士康与英伟达合作把计算平台装配为 AI 服务器和大型计算系统。",
+    "refs": [
+      {
+        "title": "NVIDIA Partners With Foxconn to Build Factories and Systems for the AI Industrial Revolution…",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-partners-with-foxconn-to-build-factories-and-systemsfor-the-ai-industrial-revolution/"
+      }
+    ]
+  },
+  {
+    "a": 36,
+    "b": 0,
+    "tag": "收购未果",
+    "note": "英伟达与软银在 2022 年宣布终止 Arm 收购交易，原有许可合作继续。",
+    "refs": [
+      {
+        "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+      }
+    ]
+  },
+  {
+    "a": 36,
+    "b": 34,
+    "tag": "控股收购",
+    "note": "软银于 2016 年将 Arm 私有化，后来在出售方案终止后推动 Arm 重返公开市场。",
+    "refs": [
+      {
+        "title": "Armは第2の成長期へ。半導体業界史上最大の上場を目指す－ソフトバンクグループ株式会社 2022年3月期 第3四半期 決算説明会レポート - ITをもっと身近に。ソフトバンクニュース",
+        "url": "https://www.softbank.jp/sbnews/entry/20220208_01"
+      }
+    ]
+  },
+  {
+    "a": 36,
+    "b": 46,
+    "tag": "合资创立",
+    "note": "苹果与 Acorn、VLSI Technology 在 1990 年共同组建 Arm，早期目标包括低功耗移动处理器。",
+    "refs": [
+      {
+        "title": "The official history of Arm - Arm Newsroom",
+        "url": "https://newsroom.arm.com/blog/arm-official-history"
+      }
+    ]
+  },
+  {
+    "a": 36,
+    "b": 54,
+    "tag": "架构对照",
+    "note": "英特尔长期出售自己设计的处理器，Arm 的传统业务则是把指令集和处理器设计授权给不同厂商。",
+    "refs": [
+      {
+        "title": "Form 20-F for ARM Holdings PLC UK filed 05/26/2026",
+        "url": "https://investors.arm.com/static-files/0b97f8e1-ac58-4b25-84d8-9df66807ab19#page=58"
+      },
+      {
+        "title": "Explore Intel’s history",
+        "url": "https://timeline.intel.com/"
+      },
+      {
+        "title": "Intel Unveils World's Best Processor",
+        "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+      }
+    ]
+  },
+  {
+    "a": 59,
+    "b": 135,
+    "tag": "团队源流",
+    "note": "贝尔实验室的肖克利后来在加州开办半导体实验室。1957 年，八名成员离职，筹建仙童。",
+    "refs": [
+      {
+        "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+        "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+      }
+    ]
+  },
+  {
+    "a": 59,
+    "b": 225,
+    "tag": "并购归属",
+    "note": "2016 年诺基亚收购阿尔卡特朗讯，贝尔实验室进入诺基亚的研究体系。",
+    "refs": [
+      {
+        "title": "诺基亚 2021 年报 · 贝尔实验室沿革",
+        "url": "https://www.nokia.com/sites/default/files/2022-03/Nokia_Annual_Report_2021.pdf#page=25"
+      },
+      {
+        "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+        "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 54,
+    "tag": "创业分支",
+    "note": "1968 年，罗伯特·诺伊斯和戈登·摩尔离开仙童，创办英特尔。",
+    "refs": [
+      {
+        "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+        "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 1,
+    "tag": "创业分支",
+    "note": "1969 年，杰里·桑德斯与七位仙童旧同事创办 AMD。",
+    "refs": [
+      {
+        "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+        "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 2,
+    "tag": "创业分支",
+    "note": "曾掌管仙童的威尔弗雷德·科里根在 1981 年与团队创立 LSI Logic。",
+    "refs": [
+      {
+        "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+        "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 136,
+    "tag": "人才与收购",
+    "note": "查理·斯波克等人 1967 年从仙童转入国家半导体。二十年后，后者收购了仙童。",
+    "refs": [
+      {
+        "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+        "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+      },
+      {
+        "title": "Companies | The Silicon Engine | Computer History Museum",
+        "url": "https://www.computerhistory.org/siliconengine/companies/"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 53,
+    "tag": "工程转投资",
+    "note": "仙童八位创始人之一尤金·克莱纳与汤姆·珀金斯共同创办凯鹏华盈。",
+    "refs": [
+      {
+        "title": "People | The Silicon Engine | Computer History Museum",
+        "url": "https://www.computerhistory.org/siliconengine/people/"
+      },
+      {
+        "title": "Eugene Kleiner | The Independent | The Independent",
+        "url": "https://www.independent.co.uk/news/obituaries/eugene-kleiner-37690.html"
+      }
+    ]
+  },
+  {
+    "a": 136,
+    "b": 68,
+    "tag": "工程转投资",
+    "note": "唐·瓦伦丁先后任职仙童和国家半导体，后来把积累的客户和工程师网络带入红杉。",
+    "refs": [
+      {
+        "title": "Remembering Don Valentine | Sequoia Capital",
+        "url": "https://sequoiacap.com/article/remembering-don-valentine"
+      },
+      {
+        "title": "Donald T. Valentine - CHM",
+        "url": "https://computerhistory.org/profile/donald-t-valentine/"
+      }
+    ]
+  },
+  {
+    "a": 135,
+    "b": 68,
+    "tag": "人才流动",
+    "note": "唐·瓦伦丁在仙童从事产品销售和市场工作，后来创办红杉资本。",
+    "refs": [
+      {
+        "title": "Remembering Don Valentine | Sequoia Capital",
+        "url": "https://sequoiacap.com/article/remembering-don-valentine"
+      }
+    ]
+  },
+  {
+    "a": 2,
+    "b": 0,
+    "tag": "高管创业",
+    "note": "黄仁勋离开 LSI Logic 后，1993 年与两位工程师共同创办英伟达。",
+    "refs": [
+      {
+        "title": "英伟达 2025 年报 · 黄仁勋在 LSI Logic 和 AMD 的任职记录",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000098/finalforfiling-2025xannual.pdf#page=118"
+      },
+      {
+        "title": "Our History: Innovations Over the Years | NVIDIA",
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      }
+    ]
+  },
+  {
+    "a": 1,
+    "b": 0,
+    "tag": "人才与竞争",
+    "note": "黄仁勋曾在 AMD 做芯片设计。AMD 后来收购 ATI，双方在图形处理器和数据中心加速器市场竞争。",
+    "refs": [
+      {
+        "title": "英伟达 2025 年报 · 黄仁勋在 LSI Logic 和 AMD 的任职记录",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000098/finalforfiling-2025xannual.pdf#page=118"
+      },
+      {
+        "title": "AMD · 完成收购 ATI 的公告",
+        "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-06-217735/dex991.htm"
+      },
+      {
+        "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+      }
+    ]
+  },
+  {
+    "a": 52,
+    "b": 0,
+    "tag": "工程师创业",
+    "note": "克里斯·马拉科夫斯基和柯蒂斯·普里姆都曾在 Sun 工作，两人后来与黄仁勋共同创办英伟达。",
+    "refs": [
+      {
+        "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+      },
+      {
+        "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+        "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+      }
+    ]
+  },
+  {
+    "a": 45,
+    "b": 0,
+    "tag": "人才流动",
+    "note": "英伟达联合创始人马拉科夫斯基曾在惠普担任技术管理职务。",
+    "refs": [
+      {
+        "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 0,
+    "tag": "技术转化",
+    "note": "伊恩·巴克在斯坦福研究 Brook，2004 年加入英伟达，继续开发通用 GPU 计算软件。",
+    "refs": [
+      {
+        "title": "Ian Buck Author Page | NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/author/ian-buck/"
+      },
+      {
+        "title": "Brook for GPUs: Stream Computing on Graphics Hardware",
+        "url": "https://graphics.stanford.edu/papers/brookgpu/"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 45,
+    "tag": "师生创业",
+    "note": "斯坦福的弗雷德里克·特曼鼓励学生在湾区创业，休利特和帕卡德创立了惠普。",
+    "refs": [
+      {
+        "title": "Our History | Stanford University",
+        "url": "https://www.stanford.edu/about/history"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 52,
+    "tag": "校园创业",
+    "note": "SUN 工作站源自 Stanford University Network 项目，安迪·贝托尔斯海姆参与设计和后来的商业化。",
+    "refs": [
+      {
+        "title": "1982 | Timeline of Computer History | Computer History Museum",
+        "url": "https://www.computerhistory.org/timeline/1982/"
+      }
+    ]
+  },
+  {
+    "a": 47,
+    "b": 88,
+    "tag": "收购",
+    "note": "1998 年，康柏收购 DEC，向企业服务器和服务扩张。",
+    "refs": [
+      {
+        "title": "美联社 · DEC 被康柏收购始末",
+        "url": "https://archive.computerhistory.org/resources/access/text/2018/08/102740409-05-01-acc.pdf#page=76"
+      },
+      {
+        "title": "The Rise and Fall of Compaq: A Texas Tech Pioneer",
+        "url": "https://www.tshaonline.org/handbook/entries/compaq-computer-corporation"
+      }
+    ]
+  },
+  {
+    "a": 47,
+    "b": 45,
+    "tag": "收购",
+    "note": "2002 年，惠普完成康柏合并。两家的个人电脑业务和渠道由此整合。",
+    "refs": [
+      {
+        "title": "HP History : 2000s",
+        "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+      }
+    ]
+  },
+  {
+    "a": 45,
+    "b": 44,
+    "tag": "收购",
+    "note": "惠普在 2007 年收购 Opsware，将服务器和网络自动化纳入企业管理软件。",
+    "refs": [
+      {
+        "title": "HP Closes Opsware Acquisition | WebWire",
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+      }
+    ]
+  },
+  {
+    "a": 52,
+    "b": 277,
+    "tag": "收购",
+    "note": "2010 年，甲骨文完成收购 Sun，Java、Solaris、服务器与存储业务一起易主。",
+    "refs": [
+      {
+        "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+        "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 52,
+    "b": 25,
+    "tag": "天使投资",
+    "note": "Sun 联合创始人安迪·贝托尔斯海姆为谷歌创业团队开出早期支票。",
+    "refs": [
+      {
+        "title": "How we started and where we are today - Google - About Google",
+        "url": "https://about.google/company-info/our-story/?hl=en-US"
+      }
+    ]
+  },
+  {
+    "a": 46,
+    "b": 200,
+    "tag": "收购与回归",
+    "note": "苹果买下 NeXT，乔布斯回到苹果，NeXT 的软件架构成为 Mac OS X 的技术基础。",
+    "refs": [
+      {
+        "title": "Apple Timeline - CHM",
+        "url": "https://computerhistory.org/apple-timeline/"
+      },
+      {
+        "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+        "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 200,
+    "b": 344,
+    "tag": "技术采用",
+    "note": "伯纳斯-李 1990 年在 CERN 的一台 NeXT 工作站上写出早期万维网浏览器和服务器。",
+    "refs": [
+      {
+        "title": "A short history of the Web – Home | CERN",
+        "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+      }
+    ]
+  },
+  {
+    "a": 46,
+    "b": 201,
+    "tag": "共同人物",
+    "note": "乔布斯离开苹果后收购卢卡斯影业的计算机图形团队，后来同时领导苹果与皮克斯。",
+    "refs": [
+      {
+        "title": "Our Story — Pixar Animation Studios",
+        "url": "https://www.pixar.com/our-story"
+      },
+      {
+        "title": "SEC · 乔布斯在 NeXT 的任职与出售时间",
+        "url": "https://www.sec.gov/Archives/edgar/data/1002114/000089161800004784/f65463dedef14a.txt"
+      }
+    ]
+  },
+  {
+    "a": 46,
+    "b": 100,
+    "tag": "设计交接",
+    "note": "2019 年，乔纳森·艾夫宣布离开苹果成立独立设计公司，苹果宣布将成为其客户。",
+    "refs": [
+      {
+        "title": "Jony Ive to form independent design company with Apple as client - Apple (AU)",
+        "url": "https://www.apple.com/au/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/"
+      }
+    ]
+  },
+  {
+    "a": 46,
+    "b": 287,
+    "tag": "硬件团队",
+    "note": "Midjourney 创办人大卫·霍尔兹聘请老同事艾哈迈德·阿巴斯筹建硬件团队。阿巴斯曾在苹果负责 Vision Pro 硬件。",
+    "refs": [
+      {
+        "title": "AI company Midjourney teases hardware product in a new form factor - Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/"
+      }
+    ]
+  },
+  {
+    "a": 100,
+    "b": 101,
+    "tag": "设计协作",
+    "note": "艾夫与合作者另组 io 推进新设备，LoveFrom 继续负责设计工作。",
+    "refs": [
+      {
+        "title": "A letter from Sam & Jony | OpenAI",
+        "url": "https://openai.com/sam-and-jony/"
+      }
+    ]
+  },
+  {
+    "a": 101,
+    "b": 14,
+    "tag": "团队并入",
+    "note": "2025 年，io 团队加入 OpenAI。艾夫与 LoveFrom 保持独立，承担设计工作。",
+    "refs": [
+      {
+        "title": "A letter from Sam & Jony | OpenAI",
+        "url": "https://openai.com/sam-and-jony/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 100,
+    "tag": "产品设计",
+    "note": "山姆·奥特曼与乔纳森·艾夫宣布扩大合作，LoveFrom 负责跨产品的设计方向。",
+    "refs": [
+      {
+        "title": "A letter from Sam & Jony | OpenAI",
+        "url": "https://openai.com/sam-and-jony/"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 4,
+    "tag": "合并",
+    "note": "2004 年，摩根大通完成对第一银行的合并，杰米·戴蒙出任新集团总裁兼首席运营官。",
+    "refs": [
+      {
+        "title": "JPMorgan Chase, Bank One complete merger | JPMorgan Chase & Co.",
+        "url": "https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorgan-chase-bank-one-complete-merger"
+      },
+      {
+        "title": "Jamie Dimon | JPMorganChase",
+        "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 91,
+    "tag": "法律顾问",
+    "note": "1901 年，律所合伙人斯泰森帮助银行家摩根筹建铁路控股企业 Northern Securities。",
+    "refs": [
+      {
+        "title": "Davis Polk & Wardwell | Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/davis-polk-wardwell"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 315,
+    "tag": "制度沿革",
+    "note": "1907 年危机中的救助依靠摩根等私人银行家。危机推动美国重新讨论建立中央银行。",
+    "refs": [
+      {
+        "title": "The Panic of 1907",
+        "url": "https://www.federalreservehistory.org/essays/panic-of-1907/"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 197,
+    "tag": "危机收购",
+    "note": "2008 年，摩根大通收购贝尔斯登，部分难以出售的资产交给 Maiden Lane 处置。",
+    "refs": [
+      {
+        "title": "Report Pursuant to Section 129 of the Emergency Economic Stabilization Act of 2008: Loan To…",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/129bearstearnsacquisitionloan.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 197,
+    "b": 315,
+    "tag": "流动性支持",
+    "note": "2008 年 3 月，纽约联储通过摩根大通为贝尔斯登提供临时融资。之后，另设公司接收部分资产。",
+    "refs": [
+      {
+        "title": "Report Pursuant to Section 129 of the Emergency Economic Stabilization Act of 2008: Loan To…",
+        "url": "https://www.federalreserve.gov/monetarypolicy/files/129bearstearnsacquisitionloan.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 323,
+    "tag": "资产承接",
+    "note": "2008 年 9 月，摩根大通从接管人手中取得华盛顿互惠银行的存款和多数银行资产。",
+    "refs": [
+      {
+        "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+        "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 197,
+    "b": 217,
+    "tag": "危机对照",
+    "note": "同在 2008 年，贝尔斯登找到整体买方。雷曼的控股公司则申请破产，各地业务分开出售。",
+    "refs": [
+      {
+        "title": "摩根大通 · 对贝尔斯登的并购会计附注",
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009AR-Consolidated-Financial-Statements-Notes.pdf#page=10"
+      },
+      {
+        "title": "Lehman Brothers declares bankruptcy | September 15, 2008 | HISTORY",
+        "url": "https://www.history.com/this-day-in-history/September-15/lehman-brothers-collapses"
+      },
+      {
+        "title": "Lehman Brothers Timeline | Baker Library",
+        "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/timeline"
+      },
+      {
+        "title": "巴克莱 · 2008 年年度报告及雷曼业务收购",
+        "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/annualreports/ar2008/2008-barclays-bank-plc-annual-report.pdf#page=34"
+      }
+    ]
+  },
+  {
+    "a": 217,
+    "b": 213,
+    "tag": "业务承接",
+    "note": "雷曼在 2008 年申请破产后，巴克莱接手其部分北美投资银行与资本市场业务。",
+    "refs": [
+      {
+        "title": "巴克莱 · 2008 年年度报告及雷曼业务收购",
+        "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/annualreports/ar2008/2008-barclays-bank-plc-annual-report.pdf#page=34"
+      },
+      {
+        "title": "Barclays",
+        "url": "https://en.wikipedia.org/wiki/Barclays"
+      }
+    ]
+  },
+  {
+    "a": 217,
+    "b": 124,
+    "tag": "共同承销",
+    "note": "1906 年，雷曼兄弟与高盛共同参与西尔斯股票发行的承销工作。",
+    "refs": [
+      {
+        "title": "Henry Goldman Leaves the Firm | Goldman Sachs",
+        "url": "https://www.goldmansachs.com/our-firm/history/moments/1917-henry-goldman-leaves"
+      },
+      {
+        "title": "哈佛商学院贝克图书馆 · 雷曼投行业务的起源",
+        "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/investment-banking-securities-underwriting"
+      }
+    ]
+  },
+  {
+    "a": 217,
+    "b": 5,
+    "tag": "收购与分拆",
+    "note": "美国运通旗下希尔森在 1984 年收购雷曼。十年后，雷曼拆分并重返公开市场。",
+    "refs": [
+      {
+        "title": "Lehman Brothers Timeline | Baker Library",
+        "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/timeline"
+      },
+      {
+        "title": "American Express to Spin Off Lehman Bros. : Finance: The investment banking unit will become…",
+        "url": "https://www.latimes.com/archives/la-xpm-1994-01-25-fi-15121-story.html"
+      }
+    ]
+  },
+  {
+    "a": 217,
+    "b": 216,
+    "tag": "高管创业",
+    "note": "彼得·彼得森与苏世民都曾任职雷曼，两人在 1985 年共同创立黑石。",
+    "refs": [
+      {
+        "title": "My Personal History Chapter 13 - Blackstone",
+        "url": "https://www.blackstone.com/insights/article/my-personal-history-chapter-13/"
+      },
+      {
+        "title": "About Peter G. Peterson",
+        "url": "https://www.pgpf.org/about/our-founder/"
+      }
+    ]
+  },
+  {
+    "a": 216,
+    "b": 20,
+    "tag": "团队分立",
+    "note": "黑石在 1988 年支持拉里·芬克等人建立固定收益管理团队，贝莱德后来与黑石分开。",
+    "refs": [
+      {
+        "title": "PowerPoint Presentation",
+        "url": "https://www.blackrock.com/us/individual/literature/whitepaper/eng-blackrock-worldwide-leader-in-asset-and-risk-management.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "a": 21,
+    "b": 20,
+    "tag": "团队创业",
+    "note": "芬克与卡皮托曾在第一波士顿从事抵押债券业务，此后成为贝莱德创始团队成员。",
+    "refs": [
+      {
+        "title": "BlackRock Is Remaking the Capital Markets | Institutional Investor",
+        "url": "https://www.institutionalinvestor.com/article/2bszq4knp0u5ik9o5i58g/portfolio/blackrock-is-remaking-the-capital-markets"
+      },
+      {
+        "title": "Who We Are - Careers at BlackRock",
+        "url": "https://careers.blackrock.com/who-we-are"
+      }
+    ]
+  },
+  {
+    "a": 21,
+    "b": 321,
+    "tag": "合作与并入",
+    "note": "1978 年起，双方深化投行业务合作。第一波士顿在高杠杆交易承压后逐渐并入瑞信。",
+    "refs": [
+      {
+        "title": "美国参议院常设调查小组 · 瑞信与第一波士顿持股沿革",
+        "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20OFFSHORE%20TAX%20EVASION%20%28Feb%2026%202014%29.pdf#page=49"
+      },
+      {
+        "title": "Credit Suisse’s Future Hinges on Overcoming a Fraught Past",
+        "url": "https://www.ndtvprofit.com/personal-finance/credit-suisse-s-future-hinges-on-overcoming-a-fraught-past-10082405"
+      }
+    ]
+  },
+  {
+    "a": 321,
+    "b": 179,
+    "tag": "危机收购",
+    "note": "2023 年 6 月，瑞银完成对瑞信集团的收购。两家主要银行法人在次年完成合并。",
+    "refs": [
+      {
+        "title": "UBS completes Credit Suisse acquisition | UBS Global",
+        "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+      }
+    ]
+  },
+  {
+    "a": 20,
+    "b": 213,
+    "tag": "业务收购",
+    "note": "2009 年，贝莱德收购巴克莱全球投资者公司，接手包括 iShares 在内的指数业务。",
+    "refs": [
+      {
+        "title": "PowerPoint Presentation",
+        "url": "https://www.blackrock.com/us/individual/literature/whitepaper/eng-blackrock-worldwide-leader-in-asset-and-risk-management.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "a": 20,
+    "b": 182,
+    "tag": "业务整合",
+    "note": "2006 年，贝莱德与美林投资管理业务合并，旗下的股票与债券投资团队扩大。",
+    "refs": [
+      {
+        "title": "BlackRock, Inc. (Notice)",
+        "url": "https://www.sec.gov/files/rules/ia/2010/ia-2971.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "a": 77,
+    "b": 182,
+    "tag": "危机收购",
+    "note": "美国银行于 2008 年 9 月宣布收购美林，2009 年初完成交易。",
+    "refs": [
+      {
+        "title": "8-K",
+        "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950123-09-000010/0000950123-09-000010.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "a": 5,
+    "b": 319,
+    "tag": "共同创办人",
+    "note": "韦尔斯和法戈参与组建运通后，于 1852 年另设公司经营面向美国西部的金融和递送服务。",
+    "refs": [
+      {
+        "title": "A partnership born to solve challenges - Wells Fargo History",
+        "url": "https://history.wf.com/the-surprising-start-of-wells-fargo-co/"
+      }
+    ]
+  },
+  {
+    "a": 5,
+    "b": 6,
+    "tag": "高管流动",
+    "note": "韦尔曾任美国运通总裁。离开后他从 Commercial Credit 重新开始，组建旅行者集团。",
+    "refs": [
+      {
+        "title": "Sanford I. Weill and Dr. Joseph J. Fins Elected to American Academy of Arts and Sciences | N…",
+        "url": "https://news.weill.cornell.edu/news/2012/04/sanford-i-weill-and-dr-joseph-j-fins-elected-to-american-academy-of-arts-and-sciences"
+      }
+    ]
+  },
+  {
+    "a": 5,
+    "b": 17,
+    "tag": "高管流动",
+    "note": "郭士纳曾担任美国运通总裁，后来在 1993 年接手困境中的 IBM。",
+    "refs": [
+      {
+        "title": "IBM Newsroom - Former CEOs",
+        "url": "https://newsroom.ibm.com/former-CEOs?item=30048"
+      }
+    ]
+  },
+  {
+    "a": 6,
+    "b": 27,
+    "tag": "集团合并",
+    "note": "1998 年，桑迪·韦尔与约翰·里德谈定旅行者与 Citicorp 的合并，花旗集团诞生。",
+    "refs": [
+      {
+        "title": "Momentous encounter leads to merger",
+        "url": "https://www.citigroup.com/global/about-us/heritage/1998/momentous-encounter-leads-to-merger"
+      }
+    ]
+  },
+  {
+    "a": 6,
+    "b": 4,
+    "tag": "高管流动",
+    "note": "杰米·戴蒙曾在旅行者集团推动财务和业务整合，离开合并后的花旗，2000 年接手第一银行。",
+    "refs": [
+      {
+        "title": "Jamie Dimon | JPMorganChase",
+        "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+      },
+      {
+        "title": "Bank One Hires Dimon as CEO - The Washington Post",
+        "url": "https://www.washingtonpost.com/archive/business/2000/03/28/bank-one-hires-dimon-as-ceo/722f573a-e63b-4927-9243-101242610e7e/"
+      }
+    ]
+  },
+  {
+    "a": 27,
+    "b": 33,
+    "tag": "历史部门",
+    "note": "霍华德·马克斯在花旗的投资管理团队从事股票研究，1978 年转入债券部门，开始管理高收益债券基金。",
+    "refs": [
+      {
+        "title": "Howard Marks",
+        "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+      },
+      {
+        "title": "橡树资本 · 霍华德·马克斯回顾 1978 年转入高收益债投资",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/you-bet.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "a": 33,
+    "b": 32,
+    "tag": "团队流动",
+    "note": "马克斯从花旗的债券投资岗位转到 TCW，1985 年起在新平台发展可转债与高收益债投资。",
+    "refs": [
+      {
+        "title": "Howard Marks",
+        "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+      },
+      {
+        "title": "Commemorating 25 Years of Mastering the Market Cycle",
+        "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+      }
+    ]
+  },
+  {
+    "a": 32,
+    "b": 31,
+    "tag": "团队分立",
+    "note": "1995 年，霍华德·马克斯、布鲁斯·卡什等人离开 TCW，组建橡树资本。",
+    "refs": [
+      {
+        "title": "Commemorating 25 Years of Mastering the Market Cycle",
+        "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+      },
+      {
+        "title": "About",
+        "url": "https://www.oaktreecapital.com/about"
+      }
+    ]
+  },
+  {
+    "a": 198,
+    "b": 188,
+    "tag": "团队创业",
+    "note": "德崇证券退出后，莱昂·布莱克、约书亚·哈里斯、马克·罗文等人共同创办 Apollo。",
+    "refs": [
+      {
+        "title": "(B) Joshua Harris",
+        "url": "https://iid.iowa.gov/sites/default/files/hearings/venerable_form_a_-_public_copy_-_part_1.pdf#page=23"
+      }
+    ]
+  },
+  {
+    "a": 198,
+    "b": 128,
+    "tag": "过桥融资",
+    "note": "1988 年 KKR 赢得 RJR Nabisco 竞购。德崇承诺为这笔杠杆收购提供最高 35 亿美元的临时融资，给买方争取安排长期资金的时间。",
+    "refs": [
+      {
+        "title": "KKR Will Get $234.4 Million if Buyout Falls Through : Drexel to Lend $3.5 Billion for RJR De…",
+        "url": "https://www.latimes.com/archives/la-xpm-1988-12-03-fi-822-story.html"
+      },
+      {
+        "title": "$24.5-Billion Bid Wins RJR Nabisco : Record Offer From Buyout Specialist Ends Nation's Bigge…",
+        "url": "https://www.latimes.com/archives/la-xpm-1988-12-01-mn-930-story.html"
+      }
+    ]
+  },
+  {
+    "a": 98,
+    "b": 97,
+    "tag": "学术转业",
+    "note": "詹姆斯·西蒙斯离开石溪大学的数学研究与管理岗位，组建量化基金的前身。",
+    "refs": [
+      {
+        "title": "Simons Foundation Co-Founder, Mathematician and Investor Jim Simons Dies at 86 – Simons Foun…",
+        "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+      },
+      {
+        "title": "《征服市场的人》· 文艺复兴关键年表",
+        "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241309735/9780241309735-sample.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "a": 97,
+    "b": 99,
+    "tag": "公益项目",
+    "note": "文艺复兴科技创办人詹姆斯·西蒙斯与玛丽莲共同创办基金会，长期资助数学和基础科学研究。",
+    "refs": [
+      {
+        "title": "Our History – Simons Foundation",
+        "url": "https://www.simonsfoundation.org/about/our-history/"
+      },
+      {
+        "title": "Simons Foundation Co-Founder, Mathematician and Investor Jim Simons Dies at 86 – Simons Foun…",
+        "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+      }
+    ]
+  },
+  {
+    "a": 98,
+    "b": 99,
+    "tag": "研究资助",
+    "note": "2023 年，西蒙斯基金会宣布向石溪大学捐赠 5 亿美元作为永久基金。詹姆斯·西蒙斯曾在这里担任数学系主任。",
+    "refs": [
+      {
+        "title": "Simons Foundation Announces Historic $500 Million Gift to Stony Brook University Endowment -…",
+        "url": "https://www.simonsfoundation.org/news/simons-foundation-announces-historic-500-million-gift-to-stony-brook-university-endowment/"
+      },
+      {
+        "title": "Simons Foundation Co-Founder, Mathematician and Investor Jim Simons Dies at 86 – Simons Foun…",
+        "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+      }
+    ]
+  },
+  {
+    "a": 12,
+    "b": 13,
+    "tag": "取得控制权",
+    "note": "1965 年，巴菲特管理的合伙企业取得伯克希尔的控制权。纺织厂后来成为多元控股公司。",
+    "refs": [
+      {
+        "title": "Chairman's Letter - 1985",
+        "url": "https://berkshirehathaway.com/letters/1985.html"
+      }
+    ]
+  },
+  {
+    "a": 12,
+    "b": 80,
+    "tag": "能源投资",
+    "note": "2000 年，伯克希尔与合作者收购 MidAmerican Energy Holdings，后来继续增持能源平台。",
+    "refs": [
+      {
+        "title": "伯克希尔哈撒韦 · 2000 年一季度财务报告",
+        "url": "https://www.berkshirehathaway.com/qtrly/1stqtr00.pdf#page=4"
+      },
+      {
+        "title": "伯克希尔哈撒韦 · 收购中美能源控股",
+        "url": "https://www.berkshirehathaway.com/news/oct2599.html"
+      },
+      {
+        "title": "Notes to Consolidated Financial Statements",
+        "url": "https://berkshirehathaway.com/qtrly/3rdqtr24.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "a": 80,
+    "b": 81,
+    "tag": "母子公司",
+    "note": "MidAmerican Energy 是经营地方电力和天然气业务的子公司。其控股平台在 2014 年更名为伯克希尔能源。",
+    "refs": [
+      {
+        "title": "中美能源控股 · 2014 年 4 月公司章程更名修订",
+        "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131614000022/bhec33114ex31.htm"
+      },
+      {
+        "title": "中美能源 · 2014 年一季度财报中的公司架构及名称",
+        "url": "https://www.sec.gov/Archives/edgar/data/928576/000092857614000014/llcmec33114form10-q.htm"
+      },
+      {
+        "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+        "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+      }
+    ]
+  },
+  {
+    "a": 12,
+    "b": 124,
+    "tag": "危机融资",
+    "note": "2008 年，伯克希尔向高盛投资 50 亿美元优先股，同时取得购买普通股的认股权证。",
+    "refs": [
+      {
+        "title": "FORM 10-Q",
+        "url": "https://www.berkshirehathaway.com/qtrly/3rdqtr08.pdf#page=26"
+      }
+    ]
+  },
+  {
+    "a": 322,
+    "b": 315,
+    "tag": "协调处置",
+    "note": "1998 年，纽约联储召集金融机构讨论 LTCM 的风险处置。接手基金权益的资金来自私人机构。",
+    "refs": [
+      {
+        "title": "Report from the President - 1998 Annual Report - Annual and Quarterly - Publications – Feder…",
+        "url": "https://www.newyorkfed.org/medialibrary/media/aboutthefed/annual/annual98/report.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "a": 320,
+    "b": 315,
+    "tag": "监管复盘",
+    "note": "2023 年，联储对硅谷银行的风险管理、监管响应和失败原因作出复盘。",
+    "refs": [
+      {
+        "title": "OIG: Material Loss Review of Silicon Valley Bank - Board Report 2023-SR-B-013",
+        "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm"
+      }
+    ]
+  },
+  {
+    "a": 320,
+    "b": 321,
+    "tag": "同期对照",
+    "note": "2023 年 3 月，美国监管机构接管硅谷银行，瑞士当局协调瑞银收购瑞信。两次处置相隔不到两周，交易结构和存款处理方式不同。",
+    "refs": [
+      {
+        "title": "OIG: Material Loss Review of Silicon Valley Bank - Board Report 2023-SR-B-013",
+        "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm"
+      },
+      {
+        "title": "FINMA approves merger of UBS and Credit Suisse | FINMA",
+        "url": "https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/"
+      },
+      {
+        "title": "UBS completes Credit Suisse acquisition | UBS Global",
+        "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+      }
+    ]
+  },
+  {
+    "a": 320,
+    "b": 323,
+    "tag": "处置对照",
+    "note": "两家银行都由美国联邦存款保险公司接管，银行资产和存款被转给不同的收购方。",
+    "refs": [
+      {
+        "title": "SILICON VALLEY BRIDGE BANK, N.A.",
+        "url": "https://www.fdic.gov/bank-failures/frequently-asked-questions-silicon-valley-bank-santa-clara-ca-0#page=1"
+      },
+      {
+        "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+        "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 49,
+    "b": 50,
+    "tag": "创办人相同",
+    "note": "肯·格里芬创立两家公司，Citadel 管理基金，Citadel Securities 经营做市业务，两家公司独立运作。",
+    "refs": [
+      {
+        "title": "Citadel创始人履历",
+        "url": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+      },
+      {
+        "title": "Citadel证券·电子交易发展",
+        "url": "https://www.citadelsecurities.com/news-and-insights/jim-esposito/from-the-desk-of-jim-esposito/"
+      },
+      {
+        "title": "Citadel Securities to Become #1 Designated Market Maker on NYSE - Citadel Securities",
+        "url": "https://www.citadelsecurities.com/news-and-insights/citadel-securities-become-1-designated-market-maker-nyse/"
+      }
+    ]
+  },
+  {
+    "a": 309,
+    "b": 50,
+    "tag": "订单执行",
+    "note": "Robinhood 向包括 Citadel Securities 在内的做市机构发送客户订单，订单流支付受到监管关注。",
+    "refs": [
+      {
+        "title": "Robinhood Financial, LLC",
+        "url": "https://www.sec.gov/files/litigation/admin/2021/34-92591.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 109,
+    "b": 313,
+    "tag": "直接上市",
+    "note": "Spotify 在 2018 年通过纽交所直接上市，为现有股东提供公开交易场所。",
+    "refs": [
+      {
+        "title": "Choose Your Path to Public",
+        "url": "https://www.nyse.com/direct-listings"
+      },
+      {
+        "title": "Spotify — Spotify: A Visual History",
+        "url": "https://newsroom.spotify.com/spotify-timeline/"
+      }
+    ]
+  },
+  {
+    "a": 284,
+    "b": 313,
+    "tag": "首次公开发行",
+    "note": "2025 年，Figma 在纽约证券交易所以 FIG 为代码挂牌。",
+    "refs": [
+      {
+        "title": "fig-20251231",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+      },
+      {
+        "title": "NYSE | Your next chapter happens here",
+        "url": "https://www.nyse.com/listings/why-nyse"
+      }
+    ]
+  },
+  {
+    "a": 237,
+    "b": 314,
+    "tag": "首次公开发行",
+    "note": "Freshworks 在 2021 年 9 月以 FRSH 为代码在纳斯达克挂牌。",
+    "refs": [
+      {
+        "title": "Freshworks Announces Closing of Initial Public Offering and Full Exercise of Underwriters’ O…",
+        "url": "https://www.freshworks.com/press-releases/freshworks-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+      }
+    ]
+  },
+  {
+    "a": 34,
+    "b": 35,
+    "tag": "基金管理",
+    "note": "软银集团组织愿景基金，汇集外部机构和集团资金开展大规模科技投资。",
+    "refs": [
+      {
+        "title": "SoftBank Vision Fund Announces First Major Close",
+        "url": "https://www.softbank.jp/corp/d/group_news/press_20170520_01_en.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 34,
+    "b": 324,
+    "tag": "融资支持",
+    "note": "2019 年 WeWork 首轮上市计划撤回后，软银与公司达成资金支持及股权安排。",
+    "refs": [
+      {
+        "title": "we-20230329",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813756/000181375623000021/we-20230329.htm"
+      }
+    ]
+  },
+  {
+    "a": 34,
+    "b": 63,
+    "tag": "早期股东",
+    "note": "孙正义领导的软银早年投资阿里巴巴。后来集团分阶段调整和出售这一持股。",
+    "refs": [
+      {
+        "title": "baba6k.pdf",
+        "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465921096324/a21-17183_36k.pdf#page=156"
+      }
+    ]
+  },
+  {
+    "a": 310,
+    "b": 253,
+    "tag": "早期履历",
+    "note": "FTX 创办人班克曼-弗里德早年曾任职简街。此处仅记录其职业经历，未把原雇主列为涉案机构。",
+    "refs": [
+      {
+        "title": "Sam Bankman-Fried and FTX",
+        "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "a": 253,
+    "b": 254,
+    "tag": "追偿对照",
+    "note": "两起案件中，法院对相关负责人作出有罪判决后，受损客户的索赔与分配仍持续进行。",
+    "refs": [
+      {
+        "title": "Southern District of New York | Samuel Bankman-Fried Sentenced To 25 Years In Prison",
+        "url": "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison"
+      },
+      {
+        "title": "Office of Public Affairs | Justice Department’s 10th Distribution Brings Total Provided to O…",
+        "url": "https://www.justice.gov/archives/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery"
+      }
+    ]
+  },
+  {
+    "a": 251,
+    "b": 252,
+    "tag": "财报对照",
+    "note": "安然案关注关联实体与收益确认，世通案则涉及将日常线路成本不当地记入资本开支。",
+    "refs": [
+      {
+        "title": "Testimony: Recent Events Relating to Enron Corporation",
+        "url": "https://www.sec.gov/newsroom/speeches-statements/121201tsrkh-testimony-recent-events-relating-enron-corporation"
+      },
+      {
+        "title": "Complaint No. 3: SEC v. Andrew S. Fastow",
+        "url": "https://www.sec.gov/litigation/complaints/comp3lr17270.htm"
+      },
+      {
+        "title": "WorldCom: Revised Statement Pursuant to Section 21(a)(1) ...",
+        "url": "https://www.sec.gov/news/extra/wcresponserev.htm"
+      }
+    ]
+  },
+  {
+    "a": 250,
+    "b": 255,
+    "tag": "证据对照",
+    "note": "Theranos 的争议落在检测实际能力，Wirecard 的核心问题之一是账上现金能否获得独立证实。",
+    "refs": [
+      {
+        "title": "Northern District of California | Elizabeth Holmes Sentenced To More Than 11 Years For Defra…",
+        "url": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+      },
+      {
+        "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+        "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+      },
+      {
+        "title": "29 April 2020 BaFin launches a market manipulation probe against Wirecard’s communication to…",
+        "url": "https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf#page=41"
+      },
+      {
+        "title": "The rise and fall of Wirecard By Reuters",
+        "url": "https://uk.investing.com/news/stock-market-news/the-rise-and-fall-of-wirecard-2175168"
+      }
+    ]
+  },
+  {
+    "a": 254,
+    "b": 257,
+    "tag": "案件对照",
+    "note": "麦道夫案的交易记录与斯坦福国际银行案的高息存单，都需要独立核实底层资产。",
+    "refs": [
+      {
+        "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+        "url": "https://www.sec.gov/files/oig-509.pdf#page=21"
+      },
+      {
+        "title": "美国司法部得州南区 · 斯坦福银行迁址与赎回危机",
+        "url": "https://www.justice.gov/archive/usao/txs/1News/Releases/2012%20June/120614%20Stanford.html"
+      }
+    ]
+  },
+  {
+    "a": 258,
+    "b": 262,
+    "tag": "后继平台",
+    "note": "初代平台在 2013 年被查封后，另一批参与者建立了 2.0 版本。新平台于次年关闭。",
+    "refs": [
+      {
+        "title": "Southern District of New York | Operator Of “Silk Road 2.0” Website Charged In Manhattan Fed…",
+        "url": "https://www.justice.gov/usao-sdny/pr/operator-silk-road-20-website-charged-manhattan-federal-court"
+      }
+    ]
+  },
+  {
+    "a": 259,
+    "b": 264,
+    "tag": "联合执法",
+    "note": "2017 年 AlphaBay 关闭后，部分用户转去已被荷兰警方接管的 Hansa。两地行动随后一并公布。",
+    "refs": [
+      {
+        "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+        "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+      }
+    ]
+  },
+  {
+    "a": 258,
+    "b": 259,
+    "tag": "时间对照",
+    "note": "两起案件先后涉及不同暗网市场。初代 Silk Road 已有陪审团裁决，AlphaBay 主要被告在开庭前死亡。",
+    "refs": [
+      {
+        "title": "Southern District of New York | Ross Ulbricht, The Creator And Owner Of The “Silk Road” Webs…",
+        "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-creator-and-owner-silk-road-website-found-guilty-manhattan-federal-court"
+      },
+      {
+        "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+        "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+      },
+      {
+        "title": "Eastern District of California | Colorado Man Sentenced to 11 Years in Prison for Moderating…",
+        "url": "https://www.justice.gov/usao-edca/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+      }
+    ]
+  },
+  {
+    "a": 260,
+    "b": 259,
+    "tag": "跨境执法",
+    "note": "两起行动分别于 2022 年和 2017 年进行，涉及跨国调查、基础设施查封和各自独立的司法程序。",
+    "refs": [
+      {
+        "title": "德国联邦刑警局 · 查封 Hydra 市场",
+        "url": "https://bka.de/DE/Presse/Listenseite_Pressemitteilungen/2022/Presse2022/220405_PM_IllegalerDarknetMarktplatz.html"
+      },
+      {
+        "title": "Office of Public Affairs | Justice Department Investigation Leads to Shutdown of Largest Onl…",
+        "url": "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace"
+      },
+      {
+        "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+        "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+      }
+    ]
+  },
+  {
+    "a": 261,
+    "b": 263,
+    "tag": "司法对照",
+    "note": "Liberty Reserve 的经营者被判刑，BTC-e 案中温尼克认罪后又发生换囚与撤案申请，程序不同。",
+    "refs": [
+      {
+        "title": "Office of Public Affairs | Liberty Reserve Founder Sentenced to 20 Years For Laundering Hund…",
+        "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-sentenced-20-years-laundering-hundreds-millions-dollars"
+      },
+      {
+        "title": "Office of Public Affairs | BTC-e Operator Pleads Guilty to Money Laundering Conspiracy",
+        "url": "https://www.justice.gov/archives/opa/pr/btc-e-operator-pleads-guilty-money-laundering-conspiracy"
+      },
+      {
+        "title": "Case 3:22-cr-00256-SI",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_22-cr-00256/pdf/USCOURTS-cand-3_22-cr-00256-4.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 321,
+    "b": 291,
+    "tag": "人才流动",
+    "note": "两位创始人在创立 Revolut 之前都曾任职瑞信。斯托龙斯基交易股票衍生品，亚岑科负责软件工程。",
+    "refs": [
+      {
+        "title": "RGHL_Annual Report 31 Dec 2025",
+        "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+      },
+      {
+        "title": "Vlad Yatsenko - Balderton Capital",
+        "url": "https://www.balderton.com/team/vlad-yatsenko/"
+      }
+    ]
+  },
+  {
+    "a": 217,
+    "b": 291,
+    "tag": "人才流动",
+    "note": "斯托龙斯基曾在雷曼兄弟从事衍生品交易，后来把关注点从机构交易转向旅行者的换汇成本。",
+    "refs": [
+      {
+        "title": "RGHL_Annual Report 31 Dec 2025",
+        "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+      }
+    ]
+  },
+  {
+    "a": 213,
+    "b": 289,
+    "tag": "人才流动",
+    "note": "刘月婷在香港的巴克莱和上海的中金工作后回到澳大利亚，以投资人和联合创始人的身份加入 Airwallex。",
+    "refs": [
+      {
+        "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+        "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+      }
+    ]
+  },
+  {
+    "a": 35,
+    "b": 324,
+    "tag": "风险投资",
+    "note": "2017 年，软银与愿景基金向 WeWork 提供大额投资。两年后，WeWork 撤回了首次上市计划。",
+    "refs": [
+      {
+        "title": "we-20221231",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813756/000181375623000016/we-20221231.htm"
+      }
+    ]
+  },
+  {
+    "a": 37,
+    "b": 75,
+    "tag": "客户到合伙人",
+    "note": "鲍勃·普林斯在塔尔萨第一国民银行负责资金管理期间与桥水合作研究投资策略，1986 年加入桥水。",
+    "refs": [
+      {
+        "title": "Bob Prince — Bridgewater Associates",
+        "url": "https://www.bridgewater.com/people/bob-prince"
+      },
+      {
+        "title": "桥水·全天候策略的起源",
+        "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+      }
+    ]
+  },
+  {
+    "a": 27,
+    "b": 188,
+    "tag": "私人信贷",
+    "note": "2024 年 9 月，花旗与阿波罗宣布规模为 250 亿美元的私人信贷与直接贷款计划，将银行的企业客户与长期资金连接起来。",
+    "refs": [
+      {
+        "title": "Apollo History",
+        "url": "https://www.apollo.com/aboutus/apollo-history"
+      }
+    ]
+  },
+  {
+    "a": 124,
+    "b": 3,
+    "tag": "危机对照",
+    "note": "2008 年，高盛以引入外部资本等方式补充资金，摩根大通则接手贝尔斯登和华盛顿互惠的部分业务。",
+    "refs": [
+      {
+        "title": "Berkshire Hathaway to Invest $5 Billion in Goldman Sachs | Goldman Sachs",
+        "url": "https://www.goldmansachs.com/pressroom/press-releases/2008/berkshire-hathaway-invest"
+      },
+      {
+        "title": "摩根大通 · 2008 年报及两次危机收购",
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=90"
+      }
+    ]
+  },
+  {
+    "a": 177,
+    "b": 248,
+    "tag": "合资研发",
+    "note": "比亚迪与丰田在 2020 年宣布组建研发合资公司，开发纯电动车型及相关部件。",
+    "refs": [
+      {
+        "title": "BYD, Toyota Launch BYD TOYOTA EV TECHNOLOGY Joint Venture to Conduct Battery Electric Vehicl…",
+        "url": "https://global.toyota/en/newsroom/corporate/32126024.html"
+      }
+    ]
+  },
+  {
+    "a": 113,
+    "b": 298,
+    "tag": "电池供应",
+    "note": "宁德时代在年报列出与特斯拉签订的动力电池供货协议。",
+    "refs": [
+      {
+        "title": "宁德时代新能源科技股份有限公司2021年年度报告",
+        "url": "https://www.catl.com/uploads/1/file/public/202204/20220426184645_v8k07d2sih.pdf#page=20"
+      }
+    ]
+  },
+  {
+    "a": 113,
+    "b": 275,
+    "tag": "离职创业",
+    "note": "曾负责特斯拉供应链的彼得·卡尔松回到欧洲创办 Northvolt，希望当地电池工厂直接服务汽车厂。",
+    "refs": [
+      {
+        "title": "Northvolt's co-founder, CEO of North American division, Cerruti steps down By Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/northvolts-north-american-division-ceo-to-step-down-3841235"
+      },
+      {
+        "title": "European Commission - Brussels Economic Forum 2024 - Peter Carlsson",
+        "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2024/speakers/carlsson.html"
+      }
+    ]
+  },
+  {
+    "a": 113,
+    "b": 177,
+    "tag": "产业对照",
+    "note": "特斯拉从电动跑车进入规模化乘用车市场，比亚迪先做电池，再通过收购取得整车制造能力。",
+    "refs": [
+      {
+        "title": "Tesla Q3 2017 Vehicle Deliveries and Production | Tesla Investor Relations",
+        "url": "https://ir.tesla.com/press-release/tesla-q3-2017-vehicle-deliveries-and-production"
+      },
+      {
+        "title": "Tesla Motors Begins Regular Production of 2008 Tesla Roadster | Tesla Investor Relations",
+        "url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster"
+      },
+      {
+        "title": "Hello! We are BYD!",
+        "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+      }
+    ]
+  },
+  {
+    "a": 298,
+    "b": 177,
+    "tag": "产业对照",
+    "note": "两家企业都有大规模动力电池业务。宁德时代面向多家车厂供应，比亚迪同时经营电芯与整车业务。",
+    "refs": [
+      {
+        "title": "宁德时代新能源科技股份有限公司 | 关于宁德时代 | 可持续发展治理 | 经营 | 治理 | 环境 | 社会 | 2025 年度环境、社会与公司治理（ESG）报告",
+        "url": "https://www.catl.com/uploads/1/file/public/202603/20260330171631_cqyx18b3kp.pdf#page=28"
+      },
+      {
+        "title": "宁德时代新能源科技股份有限公司 2025 年年度报告全文",
+        "url": "https://www.catl.com/uploads/1/file/public/202603/20260310105829_c5p2l3q9ll.pdf#page=47"
+      },
+      {
+        "title": "Hello! We are BYD!",
+        "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+      }
+    ]
+  },
+  {
+    "a": 177,
+    "b": 178,
+    "tag": "研究转业",
+    "note": "王传福曾在北京有色金属研究总院及所属单位研究电池，1995 年在深圳创办比亚迪。",
+    "refs": [
+      {
+        "title": "比亚迪股份有限公司 2025 年年度报告全文",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF?n=%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=60"
+      },
+      {
+        "title": "Hello! We are BYD!",
+        "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+      }
+    ]
+  },
+  {
+    "a": 177,
+    "b": 89,
+    "tag": "上市融资",
+    "note": "2002 年，比亚迪在香港上市，次年通过收购进入汽车行业。",
+    "refs": [
+      {
+        "title": "比亚迪股份有限公司 2025 年年度报告全文",
+        "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF?n=%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=60"
+      },
+      {
+        "title": "Hello! We are BYD!",
+        "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+      }
+    ]
+  },
+  {
+    "a": 89,
+    "b": 304,
+    "tag": "上市融资",
+    "note": "商汤在 2021 年 12 月登陆香港交易所，融资用于人工智能研发与商业化。",
+    "refs": [
+      {
+        "title": "SenseTime Successfully Listed on the Main Board of the Stock Exchange of Hong Kong",
+        "url": "https://sensetime.com/en/news/41164554"
+      }
+    ]
+  },
+  {
+    "a": 89,
+    "b": 91,
+    "tag": "人员流动",
+    "note": "陈翊庭曾在达维律师事务所服务资本市场客户，后来参与香港交易所上市监管与管理。",
+    "refs": [
+      {
+        "title": "Change in Senior Executive",
+        "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2019/191011_changese_e.pdf#page=1"
+      },
+      {
+        "title": "Bonnie Y CHAN",
+        "url": "https://www.hkexgroup.com/about-hkex/organisation/management/chairman-of-the-management-committee/bonnie-y-chan?sc_lang=en"
+      }
+    ]
+  },
+  {
+    "a": 89,
+    "b": 147,
+    "tag": "监管协作",
+    "note": "在香港，证监会与交易所分别承担证券监管和市场运营、上市监管等不同职责。",
+    "refs": [
+      {
+        "title": "Our role | Securities & Futures Commission of Hong Kong",
+        "url": "https://www.sfc.hk/en/About-the-SFC/Our-role"
+      },
+      {
+        "title": "About HKEX",
+        "url": "https://www.hkex.com.hk/Global/Exchange/FAQ/Getting-Started/About-HKEX?sc_lang=en"
+      },
+      {
+        "title": "香港证监会 · 2026 年 7 月至 9 月季报",
+        "url": "https://www.sfc.hk/-/media/EN/files/COM/QR-Reports/202607-09/E-SFC-QR7-9.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "a": 209,
+    "b": 94,
+    "tag": "金融体系",
+    "note": "香港金管局从事货币及银行监管，汇丰是香港商业银行和港币发钞银行之一。",
+    "refs": [
+      {
+        "title": "香港金融管理局 - 常见问题",
+        "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/frequently-asked-questions/banking/q/1/"
+      },
+      {
+        "title": "Hong Kong Monetary Authority - FAQs",
+        "url": "https://www.hkma.gov.hk/eng/smart-consumers/frequently-asked-questions/banking/q/1/"
+      }
+    ]
+  },
+  {
+    "a": 209,
+    "b": 147,
+    "tag": "职能对照",
+    "note": "金管局负责货币稳定与银行监管，证监会监督证券、期货市场及持牌中介。",
+    "refs": [
+      {
+        "title": "香港金融管理局 - 常见问题",
+        "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/frequently-asked-questions/banking/q/1/"
+      },
+      {
+        "title": "Our role | Securities & Futures Commission of Hong Kong",
+        "url": "https://www.sfc.hk/en/About-the-SFC/Our-role"
+      }
+    ]
+  },
+  {
+    "a": 143,
+    "b": 144,
+    "tag": "离职创业",
+    "note": "三木谷浩史从日本兴业银行离职，先做咨询业务，后来创立电商平台。",
+    "refs": [
+      {
+        "title": "三木谷浩史访谈 · 银行工作与创业",
+        "url": "https://www.jef.or.jp/journal/pdf/business%20profiles%20I_0407.pdf#page=1"
+      },
+      {
+        "title": "乐天集团 · 2026 年 3 月提交的年度证券报告",
+        "url": "https://corp.rakuten.co.jp/investors/assets/doc/documents/dai29_yuho.pdf#page=101"
+      }
+    ]
+  },
+  {
+    "a": 144,
+    "b": 142,
+    "tag": "持股与转让",
+    "note": "Crimson Group 在 2015 年将神户胜利船运营公司的股份转给乐天。到 2025 年底，它仍是乐天股东，持股比例为 10.43%。",
+    "refs": [
+      {
+        "title": "ヴィッセル神戸 クラブ情報 : クラブ概要",
+        "url": "https://www.vissel-kobe.co.jp/club/"
+      },
+      {
+        "title": "State of Stock and Shareholders | Rakuten, Inc.",
+        "url": "https://global.rakuten.com/corp/investors/stock/overview.html"
+      }
+    ]
+  },
+  {
+    "a": 247,
+    "b": 219,
+    "tag": "共同标准",
+    "note": "索尼与飞利浦共同开发激光唱盘系统，合作制定的标准让不同厂商的播放器和唱片可以配合使用。",
+    "refs": [
+      {
+        "title": "ANNUAL REPORT 1982",
+        "url": "https://www.sony.com/en/SonyInfo/IR/library/ar/8ido18000005fmhn-att/1982-E.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "a": 86,
+    "b": 87,
+    "tag": "早期履历",
+    "note": "任正非公开简历记载曾赴南海石油深圳后勤基地工作，后创办华为。这里仅关联前身项目。",
+    "refs": [
+      {
+        "title": "任正非先生 - 华为管理层信息",
+        "url": "https://www.huawei.com/cn/executives/board-of-directors/ren-zhengfei"
+      },
+      {
+        "title": "招商蛇口 · 南油集团历史沿革及股权结构",
+        "url": "https://static.cninfo.com.cn/finalpage/2023-02-18/1215890819.PDF#page=123"
+      }
+    ]
+  },
+  {
+    "a": 150,
+    "b": 148,
+    "tag": "高管创业",
+    "note": "曾任金山软件 CEO 的雷军于 2010 年与团队创办小米，把软件社区和手机产品结合。",
+    "refs": [
+      {
+        "title": "Mi Global Home",
+        "url": "https://www.mi.com/global/ir/"
+      },
+      {
+        "title": "About - Founder | Xiaomi Global",
+        "url": "https://www.mi.com/global/about/founder/"
+      }
+    ]
+  },
+  {
+    "a": 150,
+    "b": 151,
+    "tag": "创业项目",
+    "note": "雷军在金山时期参与创办卓越网，网站从信息服务和软件下载转向网上零售。",
+    "refs": [
+      {
+        "title": "一条横跨20年的轨迹 从卓越网到亚马逊中国退出传言|金山|亚马逊|卓越网_新浪科技_新浪网",
+        "url": "https://tech.sina.com.cn/i/2019-02-22/doc-ihrfqzka8260590.shtml"
+      },
+      {
+        "title": "中国 B2C 电商的第一场仗 | 极客公园",
+        "url": "https://www.geekpark.net/news/246556"
+      }
+    ]
+  },
+  {
+    "a": 148,
+    "b": 152,
+    "tag": "共同创办人",
+    "note": "雷军与团队创办小米后，又和许达来共同发起顺为资本，布局移动互联网等领域。",
+    "refs": [
+      {
+        "title": "顺为资本迎来今年第 4 起 IPO：祝贺小米成功上市！ – 顺为资本",
+        "url": "https://shunwei.com/news/100"
+      },
+      {
+        "title": "许达来入选《财富》2019中国最具影响力投资人TOP30榜单 – 顺为资本",
+        "url": "https://shunwei.com/news/684"
+      },
+      {
+        "title": "Mi Global Home",
+        "url": "https://www.mi.com/global/ir/"
+      }
+    ]
+  },
+  {
+    "a": 56,
+    "b": 57,
+    "tag": "团队创业",
+    "note": "张一鸣在酷讯从事搜索研发，后来把垂直搜索与信息聚合用于房产网站九九房。",
+    "refs": [
+      {
+        "title": "中国文艺网_今日头条：一个内容APP何以估值5亿美元？",
+        "url": "https://www.cflac.org.cn/wywzt/2014/jinritoutiao/beijing/201407/t20140708_262017.html"
+      },
+      {
+        "title": "懂房帝张一鸣|张一鸣|房地产|久久房_新浪科技_新浪网",
+        "url": "https://tech.sina.com.cn/i/2018-10-15/doc-ifxeuwws4437207.shtml"
+      }
+    ]
+  },
+  {
+    "a": 57,
+    "b": 55,
+    "tag": "连续创业",
+    "note": "张一鸣与梁汝波在九九房探索移动端垂直产品，2012 年共同创办字节跳动。",
+    "refs": [
+      {
+        "title": "中国文艺网_今日头条：一个内容APP何以估值5亿美元？",
+        "url": "https://www.cflac.org.cn/wywzt/2014/jinritoutiao/beijing/201407/t20140708_262017.html"
+      },
+      {
+        "title": "关于我们 - 字节跳动",
+        "url": "https://www.bytedance.com/about?locale=zh"
+      },
+      {
+        "title": "About Us - ByteDance",
+        "url": "https://www.bytedance.com/about/"
+      }
+    ]
+  },
+  {
+    "a": 56,
+    "b": 55,
+    "tag": "创业经历",
+    "note": "张一鸣在酷讯从事搜索工程，转到九九房后与梁汝波搭档，随后共同创立字节跳动。",
+    "refs": [
+      {
+        "title": "张一鸣将规划新十年，老同学兼字节跳动联创梁汝波接任CEO",
+        "url": "https://www.yicai.com/news/101056345.html"
+      }
+    ]
+  },
+  {
+    "a": 64,
+    "b": 63,
+    "tag": "连续创业",
+    "note": "马云在中国黄页为企业制作网上资料，后来在阿里巴巴组织跨境商家与采购者的交易平台。",
+    "refs": [
+      {
+        "title": "中国黄页“新兵入伍”浙大网新酝酿香港上市-浙大网新",
+        "url": "https://www.insigma.com.cn/mobile/index.php/news/detail/1826.html"
+      },
+      {
+        "title": "马云那些事--24小时滚动新闻-中国共产党新闻网",
+        "url": "https://cpc.people.com.cn/n/2015/0207/c87228-26524020.html"
+      },
+      {
+        "title": "Alibaba Group Announces Chairman and CEO Succession Plan-Alibaba Group",
+        "url": "https://home.alibabagroup.com/en-US/document-1607836456397570048"
+      }
+    ]
+  },
+  {
+    "a": 63,
+    "b": 65,
+    "tag": "创办人公益",
+    "note": "马云在阿里巴巴之外发起个人公益基金会，长期关注教育等议题。",
+    "refs": [
+      {
+        "title": "About - Jack Ma Foundation",
+        "url": "https://www.jackmafoundation.org.cn/about/"
+      },
+      {
+        "title": "Our Work - Jack Ma Foundation",
+        "url": "https://www.jackmafoundation.org.cn/our-work/"
+      }
+    ]
+  },
+  {
+    "a": 183,
+    "b": 184,
+    "tag": "离职创业",
+    "note": "马化腾参与创办腾讯前，曾在润迅从事通信软件开发。",
+    "refs": [
+      {
+        "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+        "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+      },
+      {
+        "title": "马化腾：QQ之父-深大关工委",
+        "url": "https://ggw.szu.edu.cn/info/1016/2161.htm"
+      }
+    ]
+  },
+  {
+    "a": 299,
+    "b": 328,
+    "tag": "跨市场对照",
+    "note": "美团从中国的本地团购发展配送网络，巴西 iFood 从帮餐厅接单开始，逐步自建履约服务。",
+    "refs": [
+      {
+        "title": "歷史、重組及企業架構",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0907/ltn20180907012_c.pdf#page=162"
+      },
+      {
+        "title": "美团外卖 2018 社会影响力报告",
+        "url": "https://s3plus.meituan.net/v1/mss_e602b0ee72a245fd9997b7276211d882/waimai-pc/%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%962018%E7%A4%BE%E4%BC%9A%E5%BD%B1%E5%93%8D%E5%8A%9B%E6%8A%A5%E5%91%8A.pdf#page=6"
+      },
+      {
+        "title": "A history in the making",
+        "url": "https://institucional.ifood.com.br/wp-content/uploads/2024/09/iFood-Sustainability-Report-EN-FY23-Apr_22-to-Mar_23-1.pdf#page=11"
+      },
+      {
+        "title": "O iFood | Nossa História",
+        "url": "https://institucional.ifood.com.br/wp-content/uploads/2024/02/iFood_FY23_Final-2.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "a": 299,
+    "b": 330,
+    "tag": "跨市场对照",
+    "note": "美团和 Rappi 都将配送范围扩展到餐饮以外的本地零售，分别从中国和哥伦比亚起步。",
+    "refs": [
+      {
+        "title": "即时零售品牌“美团闪购”正式发布，宣布将服务10亿消费者“30分钟万物到家”需求",
+        "url": "https://www.meituan.com/news/NN25041508500227X"
+      },
+      {
+        "title": "Rappi: On-demand delivery and financial services for Latin America.",
+        "url": "https://www.ycombinator.com/companies/rappi"
+      }
+    ]
+  },
+  {
+    "a": 301,
+    "b": 265,
+    "tag": "履约对照",
+    "note": "京东 2007 年开始建设自有物流，Webvan 提前投入自动化大仓。扩建时机与订单密度决定设施能否被充分利用。",
+    "refs": [
+      {
+        "title": "京东集团 · 2022 财年 20-F，仓配基础设施",
+        "url": "https://www.sec.gov/Archives/edgar/data/1549802/000119312523107486/d416083d20f.htm"
+      },
+      {
+        "title": "Webvan signs deal with Bechtel",
+        "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+      }
+    ]
+  },
+  {
+    "a": 231,
+    "b": 82,
+    "tag": "人员流动",
+    "note": "Flipkart 两位创办人都曾在亚马逊工作，从印度网上书店起步，随后发展本地电商平台。",
+    "refs": [
+      {
+        "title": "Flipkart Journey: Bookseller to Bestseller: A timeline of Flipkart’s growth - Times of India",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/bookseller-to-bestseller-a-timeline-of-flipkarts-growth/articleshow/64108494.cms"
+      },
+      {
+        "title": "Billion Dollar Unicorns",
+        "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+      }
+    ]
+  },
+  {
+    "a": 231,
+    "b": 326,
+    "tag": "跨市场对照",
+    "note": "印度的 Flipkart 与拉美的 Mercado Libre 都需要在电商交易之外解决本地支付和末端配送。",
+    "refs": [
+      {
+        "title": "Flipkart Journey: Bookseller to Bestseller: A timeline of Flipkart’s growth - Times of India",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/bookseller-to-bestseller-a-timeline-of-flipkarts-growth/articleshow/64108494.cms"
+      },
+      {
+        "title": "Flipkart completes full separation of PhonePe",
+        "url": "https://www.phonepe.com/press/flipkart-completes-full-separation-of-phonepe/"
+      },
+      {
+        "title": "2025 Global Emerging Markets Presentation",
+        "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwLzZjNDhkYTZmLWYzYTAtNDM2OC1iNTEzLTRjYWE1NDhiYjAwMS8yMDI1X0dsb2JhbF9FbWVyZ2luZ19NYXJrZXRzX1ByZXNlbnRhdGlvbi5wZGY#page=7"
+      }
+    ]
+  },
+  {
+    "a": 235,
+    "b": 229,
+    "tag": "行业对照",
+    "note": "塔塔咨询从集团内部的数据处理服务走向海外，Infosys 则由七位工程师创业，以跨国软件交付扩张。",
+    "refs": [
+      {
+        "title": "Who We Are: Building greater futures through innovation and collective knowledge.",
+        "url": "https://www.tcs.com/who-we-are"
+      },
+      {
+        "title": "TCS · 早期跨国交付与银行软件项目回顾",
+        "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2008-09/ar/TCS%20Annual%20Report%202008-09.pdf#page=10"
+      },
+      {
+        "title": "Infosys - Company History & Defining Milestones | About Us",
+        "url": "https://www.infosys.com/about/history.html"
+      },
+      {
+        "title": "Infosys | Global Leader in IT and Consulting - Our Story",
+        "url": "https://www.infosys.com/about/overview.html"
+      }
+    ]
+  },
+  {
+    "a": 230,
+    "b": 235,
+    "tag": "转型对照",
+    "note": "Wipro 来自植物油业务，塔塔咨询起步于集团计算部门，后来都发展面向海外客户的技术服务。",
+    "refs": [
+      {
+        "title": "Item 4. Information on the Company",
+        "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/20-f-fy25-26.pdf#page=33"
+      },
+      {
+        "title": "Wipro Group Companies",
+        "url": "https://www.wipro.com/about-us/wipro-group-companies/"
+      },
+      {
+        "title": "Who We Are: Building greater futures through innovation and collective knowledge.",
+        "url": "https://www.tcs.com/who-we-are"
+      },
+      {
+        "title": "TCS · 早期跨国交付与银行软件项目回顾",
+        "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2008-09/ar/TCS%20Annual%20Report%202008-09.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "a": 229,
+    "b": 238,
+    "tag": "产品对照",
+    "note": "Infosys 早期以客户项目和跨国交付为主，Zoho 以自有网络工具和在线软件服务企业。",
+    "refs": [
+      {
+        "title": "Infosys - Company History & Defining Milestones | About Us",
+        "url": "https://www.infosys.com/about/history.html"
+      },
+      {
+        "title": "25 years of Zoho - Zoho Blog",
+        "url": "https://www.zoho.com/blog/general/25-years-of-zoho.html"
+      },
+      {
+        "title": "Zoho Turns Two - Zoho Blog",
+        "url": "https://www.zoho.com/blog/general/zoho-turns-two.html"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 233,
+    "tag": "早期孵化",
+    "note": "印度支付公司 Razorpay 在 2015 年的 YC 展示日推出面向本地商户的线上支付服务。",
+    "refs": [
+      {
+        "title": "Funding Announcement 💰 - Razorpay Business",
+        "url": "https://razorpay.com/blog/series-a-funding-2/"
+      },
+      {
+        "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+        "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+      }
+    ]
+  },
+  {
+    "a": 229,
+    "b": 314,
+    "tag": "上市融资",
+    "note": "1999 年，Infosys 发行美国存托股份并在纳斯达克挂牌，扩大海外资本市场覆盖。",
+    "refs": [
+      {
+        "title": "Infosys - Shareholder Structure INR | Shares | Investors",
+        "url": "https://www.infosys.com/investors/shares/share-details.html"
+      },
+      {
+        "title": "Infosys - Company History & Defining Milestones | About Us",
+        "url": "https://www.infosys.com/about/history.html"
+      }
+    ]
+  },
+  {
+    "a": 314,
+    "b": 326,
+    "tag": "上市融资",
+    "note": "2007 年，Mercado Libre 以 MELI 为交易代码在纳斯达克上市。",
+    "refs": [
+      {
+        "title": "2025 Global Emerging Markets Presentation",
+        "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwLzZjNDhkYTZmLWYzYTAtNDM2OC1iNTEzLTRjYWE1NDhiYjAwMS8yMDI1X0dsb2JhbF9FbWVyZ2luZ19NYXJrZXRzX1ByZXNlbnRhdGlvbi5wZGY#page=7"
+      },
+      {
+        "title": "Mercado Libre · 2026 年第三季度股东信",
+        "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwL2U4NTk0MzRjLTVkZDQtNGVhMi05ODljLWFkMjdhYjU4ZjRhYi9MZXR0ZXJfdG9fU2hhcmVob2xkZXJzLnBkZg#page=1"
+      }
+    ]
+  },
+  {
+    "a": 313,
+    "b": 325,
+    "tag": "上市融资",
+    "note": "2021 年 12 月，数字银行 Nubank 的母公司 Nu Holdings 在纽交所挂牌。",
+    "refs": [
+      {
+        "title": "Nubank celebra dos años de su OPI con un crecimiento destacado y expandiéndose hacia nuevos…",
+        "url": "https://international.nubank.com.br/es/compania/nubank-celebra-dos-anos-de-su-opi-con-un-crecimiento-destacado-y-expandiendose-hacia-nuevos-mercados/"
+      },
+      {
+        "title": "Nu Holdings Ltd. Reports Third Quarter 2026 Financial Results",
+        "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-third-quarter-2026-financial-results"
+      }
+    ]
+  },
+  {
+    "a": 313,
+    "b": 329,
+    "tag": "上市融资",
+    "note": "来自布宜诺斯艾利斯的软件服务公司 Globant 在 2014 年挂牌，交易代码为 GLOB。",
+    "refs": [
+      {
+        "title": "Globant Investor Relations - FAQs",
+        "url": "https://investors.globant.com/faq"
+      },
+      {
+        "title": "Globant Shakes the Creative and Tech Industries by acquiring GUT, Cannes Lions 2023's Indepe…",
+        "url": "https://investors.globant.com/2023-11-28-Globant-Shakes-the-Creative-and-Tech-Industries-by-acquiring-GUT%2C-Cannes-Lions-2023s-Independent-Network-of-the-Year"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 325,
+    "tag": "早期投资",
+    "note": "2013 年，红杉与当地的 Kaszek 共同领投巴西数字银行 Nubank 的种子轮。",
+    "refs": [
+      {
+        "title": "The Latin American Startup Opportunity | Sequoia Capital",
+        "url": "https://sequoiacap.com/article/the-latin-american-startup-opportunity"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 326,
+    "tag": "战略投资",
+    "note": "Mercado Libre 披露，2019 年完成向 PayPal 配售价值 7.5 亿美元的普通股。",
+    "refs": [
+      {
+        "title": "meli-20191231x10k",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099590/000156276220000055/meli-20191231x10k.htm"
+      }
+    ]
+  },
+  {
+    "a": 326,
+    "b": 325,
+    "tag": "金融对照",
+    "note": "Mercado Pago 先解决集市里的买卖双方结算，Nubank 从巴西的信用卡与账户服务切入数字金融。",
+    "refs": [
+      {
+        "title": "Mercado Pago avanza para ser banco digital en Argentina",
+        "url": "https://news.mercadolibre.com/en/node/887"
+      },
+      {
+        "title": "Nu México inaugura nuevas oficinas en la Ciudad de México con visita de su cofundadora, Cris…",
+        "url": "https://international.nubank.com.br/es/compania/nu-mexico-inaugura-nuevas-oficinas-en-la-ciudad-de-mexico-con-visita-de-su-cofundadora-cristina-junqueira/"
+      }
+    ]
+  },
+  {
+    "a": 325,
+    "b": 332,
+    "tag": "业务对照",
+    "note": "伊塔乌通过多家银行整合形成网点网络，Nubank 先从手机管理信用卡切入巴西零售金融。",
+    "refs": [
+      {
+        "title": "Sobre o Itaú Unibanco",
+        "url": "https://www.itau.com.br/download-file/v2/d/7e52c211-7192-4231-abba-b349721b6a07/2d8afa8c-c7e0-4f53-b9a6-46140583720d#page=13"
+      },
+      {
+        "title": "Nu México inaugura nuevas oficinas en la Ciudad de México con visita de su cofundadora, Cris…",
+        "url": "https://international.nubank.com.br/es/compania/nu-mexico-inaugura-nuevas-oficinas-en-la-ciudad-de-mexico-con-visita-de-su-cofundadora-cristina-junqueira/"
+      }
+    ]
+  },
+  {
+    "a": 331,
+    "b": 325,
+    "tag": "业务对照",
+    "note": "StoneCo 从商户收单进入金融服务，Nubank 先解决个人用户的信用卡与账户体验。",
+    "refs": [
+      {
+        "title": "StoneCo · 2018 年招股书",
+        "url": "https://www.sec.gov/Archives/edgar/data/1745431/000119312518309043/d580263d424b4.htm"
+      },
+      {
+        "title": "Nu México inaugura nuevas oficinas en la Ciudad de México con visita de su cofundadora, Cris…",
+        "url": "https://international.nubank.com.br/es/compania/nu-mexico-inaugura-nuevas-oficinas-en-la-ciudad-de-mexico-con-visita-de-su-cofundadora-cristina-junqueira/"
+      }
+    ]
+  },
+  {
+    "a": 34,
+    "b": 330,
+    "tag": "风险投资",
+    "note": "2019 年，软银方面向哥伦比亚平台 Rappi 投资 10 亿美元，用于扩展拉丁美洲业务。",
+    "refs": [
+      {
+        "title": "SoftBank makes a huge bet on Latin America | TechCrunch",
+        "url": "https://techcrunch.com/2019/04/30/softbank-makes-a-huge-bet-on-latin-america/"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 330,
+    "tag": "早期孵化",
+    "note": "Rappi 2016 年进入 YC，开始在波哥大以外复制本地配送模式。",
+    "refs": [
+      {
+        "title": "Jobs at Rappi",
+        "url": "https://www.ycombinator.com/companies/rappi/jobs"
+      },
+      {
+        "title": "Rappi: On-demand delivery and financial services for Latin America.",
+        "url": "https://www.ycombinator.com/companies/rappi"
+      }
+    ]
+  },
+  {
+    "a": 330,
+    "b": 328,
+    "tag": "区域竞争",
+    "note": "Rappi 从哥伦比亚走向多国和多品类，iFood 则将主要精力放在巴西餐饮订单和履约。",
+    "refs": [
+      {
+        "title": "A history in the making",
+        "url": "https://institucional.ifood.com.br/wp-content/uploads/2024/09/iFood-Sustainability-Report-EN-FY23-Apr_22-to-Mar_23-1.pdf#page=11"
+      },
+      {
+        "title": "Rappi: On-demand delivery and financial services for Latin America.",
+        "url": "https://www.ycombinator.com/companies/rappi"
+      }
+    ]
+  },
+  {
+    "a": 206,
+    "b": 207,
+    "tag": "品牌变更",
+    "note": "从吉隆坡叫车服务 MyTeksi 开始，团队扩展到更多城市，后来统一使用 Grab 品牌。",
+    "refs": [
+      {
+        "title": "Grab | National Library of Singapore Reference Guides",
+        "url": "https://reference.nlb.gov.sg/launch/stories/grab/"
+      },
+      {
+        "title": "GrabTaxi Rebrands To Grab To Reflect Market Dominance in Southeast Asia",
+        "url": "https://www.grab.com/sg/press/business/grabtaxi-rebrands-to-grab-to-reflect-market-dominance-in-southeast-asia/"
+      },
+      {
+        "title": "MyTeksi Celebrates Taxi Drivers | Grab MY",
+        "url": "https://www.grab.com/my/blog/myteksi-celebrates-taxi-drivers-2/"
+      }
+    ]
+  },
+  {
+    "a": 236,
+    "b": 343,
+    "tag": "联合研制",
+    "note": "2025 年 7 月，NASA 与印度空间研究组织联合研制的 NISAR 雷达卫星从达万航天中心升空，监测地表和冰层的位移。",
+    "refs": [
+      {
+        "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+      }
+    ]
+  },
+  {
+    "a": 343,
+    "b": 160,
+    "tag": "发射服务",
+    "note": "SpaceX 先后为 NASA 向国际空间站运送货物和宇航员，龙飞船在 2020 年完成首次载人飞行。",
+    "refs": [
+      {
+        "title": "Commercial Crew Program Press Kit - NASA",
+        "url": "https://www.nasa.gov/commercial-crew-program-press-kit/"
+      }
+    ]
+  },
+  {
+    "a": 343,
+    "b": 175,
+    "tag": "发射服务",
+    "note": "2025 年，蓝色起源的新格伦号将 NASA 的两颗 ESCAPADE 火星探测器送入太空。",
+    "refs": [
+      {
+        "title": "NASA, Blue Origin Launch Two Spacecraft to Study Mars, Solar Wind - NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-blue-origin-launch-two-spacecraft-to-study-mars-solar-wind/"
+      }
+    ]
+  },
+  {
+    "a": 343,
+    "b": 346,
+    "tag": "月球任务",
+    "note": "2022 年，Rocket Lab 的电子号火箭和光子平台参与 NASA 的 CAPSTONE 月球任务。",
+    "refs": [
+      {
+        "title": "What is CAPSTONE? - NASA",
+        "url": "https://www.nasa.gov/smallspacecraft/capstone/"
+      }
+    ]
+  },
+  {
+    "a": 343,
+    "b": 347,
+    "tag": "载人航天",
+    "note": "欧洲空间局为 NASA 猎户座飞船提供欧洲服务舱，承担推进、供电等任务。",
+    "refs": [
+      {
+        "title": "Orion spacecraft",
+        "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/orion-spacecraft"
+      }
+    ]
+  },
+  {
+    "a": 347,
+    "b": 348,
+    "tag": "工业承包",
+    "note": "空客担任猎户座欧洲服务舱的主承包商，负责在德国不来梅组装舱段。",
+    "refs": [
+      {
+        "title": "Artemis II rocket in space",
+        "url": "https://www.esa.int/media/artemis-ii-rocket-in-space"
+      }
+    ]
+  },
+  {
+    "a": 348,
+    "b": 327,
+    "tag": "航空对照",
+    "note": "空客从欧洲跨国联合研制大客机起步，巴西航空工业公司先将本地支线飞机项目投入生产。",
+    "refs": [
+      {
+        "title": "1970 - 1991",
+        "url": "https://www.airbus.com/sites/default/files/2021-09/en-Book-80-years%20%284%29.pdf#page=30"
+      },
+      {
+        "title": "Embraer celebrates 55 years with focus on growth and confidence in the future",
+        "url": "https://embraer.com/media-center/en/?detail=13420&mediatype=NEWS"
+      }
+    ]
+  },
+  {
+    "a": 341,
+    "b": 340,
+    "tag": "实验室创业",
+    "note": "马克·雷伯特 1992 年从腿部实验室的研究出发，创办波士顿动力。",
+    "refs": [
+      {
+        "title": "Marc Raibert | The Center for Brains, Minds & Machines",
+        "url": "https://cbmm.mit.edu/about/people/raibert.html"
+      }
+    ]
+  },
+  {
+    "a": 340,
+    "b": 34,
+    "tag": "并购与转让",
+    "note": "软银 2017 年宣布从 Alphabet 收购波士顿动力，后将控股权转让给现代汽车集团。",
+    "refs": [
+      {
+        "title": "SOFTBANK ANNOUNCES AGREEMENT TO ACQUIRE BOSTON DYNAMICS | SoftBank Group Corp.",
+        "url": "https://group.softbank/en/news/press/20170609_0"
+      },
+      {
+        "title": "Hyundai Motor Group Completes Acquisition of Boston Dynamics from SoftBank | SoftBank Group…",
+        "url": "https://group.softbank/en/news/press/20210621"
+      }
+    ]
+  },
+  {
+    "a": 340,
+    "b": 29,
+    "tag": "并购转让",
+    "note": "Alphabet 与软银在 2017 年宣布波士顿动力的出售协议。",
+    "refs": [
+      {
+        "title": "SOFTBANK ANNOUNCES AGREEMENT TO ACQUIRE BOSTON DYNAMICS | SoftBank Group Corp.",
+        "url": "https://group.softbank/en/news/press/20170609_0"
+      }
+    ]
+  },
+  {
+    "a": 340,
+    "b": 243,
+    "tag": "控股收购",
+    "note": "2021 年，现代汽车集团完成从软银收购波士顿动力控股权的交易。",
+    "refs": [
+      {
+        "title": "Hyundai Motor Group Completes Acquisition of Boston Dynamics from SoftBank",
+        "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-completes-acquisition-of-boston-dynamics-from-softbank-0000000516"
+      }
+    ]
+  },
+  {
+    "a": 56,
+    "b": 299,
+    "tag": "收购",
+    "note": "美团在 2015 年收购酷讯，强化旅游、机票和酒店搜索业务。",
+    "refs": [
+      {
+        "title": "汉坤代表美团就其收购酷讯旅游网境外及境内全部权益等交易提供法律服务",
+        "url": "https://www.hankunlaw.com/portal/article/index/cid/7/id/5593"
+      },
+      {
+        "title": "《财经》独家|美团确定以数千万美元全资收购酷讯 | 《财经》客户端",
+        "url": "https://www.mycaijing.com/article/detail/199557"
+      }
+    ]
+  },
+  {
+    "a": 3,
+    "b": 302,
+    "tag": "人才流动",
+    "note": "顾宏地在摩根大通领导过亚太区投行业务，2018 年加入小鹏，参与融资、全球战略和国际合作。",
+    "refs": [
+      {
+        "title": "摩根大通亚太投行主席加盟造车新势力，小鹏汽车引入融资高手_汽车圈_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_2014000"
+      },
+      {
+        "title": "Senior Management | XPeng Inc.",
+        "url": "https://ir.xiaopeng.com/governance/senior-management"
+      }
+    ]
+  },
+  {
+    "a": 63,
+    "b": 302,
+    "tag": "创业经历",
+    "note": "何小鹏创办的 UC 被阿里巴巴收购。他在阿里负责过移动业务，2017 年 8 月转入小鹏汽车。",
+    "refs": [
+      {
+        "title": "何小鹏先生 | Board Member,Management | XPeng Inc.",
+        "url": "https://ir.xiaopeng.com/zh-hans/board-member-management/hexiaopengxiansheng"
+      }
+    ]
+  },
+  {
+    "a": 155,
+    "b": 301,
+    "tag": "董事交集",
+    "note": "2024 年 1 月，京东 CEO 许冉出任百度独立董事。此处记录董事履历，不涉及两家公司的股权归属。",
+    "refs": [
+      {
+        "title": "Sandy Xu | Board Member | Baidu Inc",
+        "url": "https://ir.baidu.com/board-member/sandy-xu"
+      },
+      {
+        "title": "许冉 | Board Member | JD.Com, Inc.",
+        "url": "https://ir.jd.com/zh-hans/node/10591"
+      }
+    ]
+  },
+  {
+    "a": 361,
+    "b": 113,
+    "tag": "交付口径",
+    "note": "比较电动车的量产进程，先区分生产、批发和交给终端客户。Nikola 报告向经销商交付的重卡，特斯拉也在产量之外单列交付。",
+    "refs": [
+      {
+        "title": "Nikola · 2023 年氢燃料电池重卡产量与批发交付量",
+        "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128924000002/pressreleaseofnikolacorpor.htm"
+      },
+      {
+        "title": "Tesla Q4 2019 Vehicle Production & Deliveries | Tesla Investor Relations",
+        "url": "https://ir.tesla.com/press-release/tesla-q4-2019-vehicle-production-deliveries"
+      }
+    ]
+  },
+  {
+    "a": 361,
+    "b": 269,
+    "tag": "能源网络",
+    "note": "一家计划在销售重型卡车的同时铺设加氢设施，另一家把换电站与乘用车绑定。两种模式都需要协调车辆订单、场地和基础设施的投入。",
+    "refs": [
+      {
+        "title": "美国 SEC · Nikola 创立、公司转换与高管离职时间",
+        "url": "https://www.sec.gov/files/litigation/admin/2021/33-11018.pdf#page=3"
+      },
+      {
+        "title": "Why did Israel's promising electric car maker fail? - Jewish Telegraphic Agency",
+        "url": "https://www.jta.org/2013/06/03/israel/why-did-israels-promising-electric-car-maker-fail"
+      }
+    ]
+  },
+  {
+    "a": 361,
+    "b": 250,
+    "tag": "披露案件",
+    "note": "两个案件都涉及向投资者描述产品能力。审判涉及的公司、具体行为和个人判决各自独立，米尔顿后来另获总统赦免。",
+    "refs": [
+      {
+        "title": "Southern District of New York | Trevor Milton Sentenced To Four Years In Prison For Securiti…",
+        "url": "https://www.justice.gov/usao-sdny/pr/trevor-milton-sentenced-four-years-prison-securities-fraud-scheme"
+      },
+      {
+        "title": "美国司法部 · 2025 年 3 月 27 日特雷弗·米尔顿赦免令",
+        "url": "https://www.justice.gov/pardon/media/1395001/dl#page=1"
+      },
+      {
+        "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+        "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+      }
+    ]
+  },
+  {
+    "a": 362,
+    "b": 126,
+    "tag": "经营对照",
+    "note": "星巴克曾借咖啡馆拓展顾客停留的空间。瑞幸早期从手机点单取餐切入，后来同时经营自营和联营门店。",
+    "refs": [
+      {
+        "title": "Starbucks Company Timeline",
+        "url": "https://stories.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+      },
+      {
+        "title": "Our Founders - About Starbucks",
+        "url": "https://about.starbucks.com/history/our-founders/"
+      },
+      {
+        "title": "财新商务频道 · 瑞幸早期内测与门店试营业记录",
+        "url": "https://promote.caixin.com/2019-05-20/101417584.html"
+      },
+      {
+        "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+      }
+    ]
+  },
+  {
+    "a": 362,
+    "b": 314,
+    "tag": "上市与停牌",
+    "note": "瑞幸在 2019 年 5 月于纳斯达克上市，存托股在 2020 年 6 月底停止交易。交易场所发生了变化，门店经营仍在继续。",
+    "refs": [
+      {
+        "title": "Luckin Coffee Inc. Announces Pricing of Initial Public Offering | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-inc-announces-pricing-initial-public-offering/"
+      },
+      {
+        "title": "瑞幸咖啡 · 2025 财年 20-F 年报中的调查、退市及管理层记录",
+        "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm"
+      },
+      {
+        "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+      }
+    ]
+  },
+  {
+    "a": 362,
+    "b": 252,
+    "tag": "会计对照",
+    "note": "瑞幸特别委员会核算了虚增的交易金额。世通把当期应确认的一部分费用计入资产。两案分别说明收入和成本怎样改变报表。",
+    "refs": [
+      {
+        "title": "瑞幸咖啡 · 2020 年 7 月特别委员会调查结果",
+        "url": "https://investor.luckincoffee.com/static-files/2216af79-25a8-4bbd-bb8b-6f27731d30b1#page=4"
+      },
+      {
+        "title": "WorldCom",
+        "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+      }
+    ]
+  },
+  {
+    "a": 362,
+    "b": 365,
+    "tag": "重组对照",
+    "note": "瑞幸和 Satyam 在调查后继续提供服务。前者重组境外债务，后者引入新股东并与收购方合并。",
+    "refs": [
+      {
+        "title": "Luckin Coffee Successfully Emerges from All Bankruptcy Proceedings | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-successfully-emerges-all-bankruptcy-proceedings/"
+      },
+      {
+        "title": "Tech Mahindra · 收购萨蒂扬时的股份配发",
+        "url": "https://insights.techmahindra.com/investors/2009.pdf#page=8"
+      },
+      {
+        "title": "Tech Mahindra · 2013–14 年报中的合并生效和股份上市日期",
+        "url": "https://insights.techmahindra.com/investors/Annual-Report-FY13-14.pdf#page=24"
+      }
+    ]
+  },
+  {
+    "a": 363,
+    "b": 321,
+    "tag": "交易对手",
+    "note": "Archegos 无法补足担保后，瑞信估计自身损失约 55 亿美元。瑞信的调查把问题追溯至风险限额、例外审批和抵押品管理。",
+    "refs": [
+      {
+        "title": "瑞信董事会特别委员会 · 2021 年 7 月 Archegos 业务调查",
+        "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.635508752.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDcyOS02ay1tci1hcmNoZWdvc3JlcG9ydC5wZGY%3D/20210729-6k-mr-archegosreport.pdf#page=36"
+      },
+      {
+        "title": "瑞信专项调查报告 · 融资、保证金与风险管理复盘",
+        "url": "https://www.sec.gov/comments/s7-32-10/s73210-20113776-265983.pdf#page=62"
+      }
+    ]
+  },
+  {
+    "a": 363,
+    "b": 322,
+    "tag": "杠杆对照",
+    "note": "两段历史都涉及保证金与交易对手同时收紧信用。LTCM 主要面对多个价差交易恶化，Archegos 则集中在少数股票。",
+    "refs": [
+      {
+        "title": "SEC Charges Archegos and its Founder with Massive Market Manipulation Scheme",
+        "url": "https://www.sec.gov/newsroom/press-releases/2022-70"
+      },
+      {
+        "title": "Near Failure of Long-Term Capital Management",
+        "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+      }
+    ]
+  },
+  {
+    "a": 364,
+    "b": 362,
+    "tag": "重组对照",
+    "note": "乳企要每天收奶，咖啡连锁要持续接单。两家企业在核对旧账时都保留了面向顾客的经营活动。",
+    "refs": [
+      {
+        "title": "Agreement signed on industrial relations as Parmalat restructures",
+        "url": "https://www.eurofound.europa.eu/en/publications/all/agreement-signed-industrial-relations-parmalat-restructures"
+      },
+      {
+        "title": "Luckin Coffee Successfully Emerges from All Bankruptcy Proceedings | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-successfully-emerges-all-bankruptcy-proceedings/"
+      },
+      {
+        "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+        "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+      }
+    ]
+  },
+  {
+    "a": 364,
+    "b": 255,
+    "tag": "核账对照",
+    "note": "帕玛拉特的子公司声称持有存款和证券，Wirecard 涉及受托账户余额。两起事件都要向报表以外的机构核对资金是否存在。",
+    "refs": [
+      {
+        "title": "Parmalat Finanziaria S.p.A.",
+        "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+      },
+      {
+        "title": "Prosecutors in Wirecard trial seek 13-year sentence for ex-CEO | AFP.com",
+        "url": "https://www.afp.com/es/node/3857272"
+      }
+    ]
+  },
+  {
+    "a": 365,
+    "b": 229,
+    "tag": "行业对照",
+    "note": "两家印度软件服务企业都在上世纪九十年代拓展跨国项目。Satyam 遭遇财务危机后，能否继续向客户交付软件直接关系业务存续。",
+    "refs": [
+      {
+        "title": "Avid reader, Raju rewrites Satyam books - The Economic Times",
+        "url": "https://economictimes.indiatimes.com/articleshow/3949583.cms"
+      },
+      {
+        "title": "Tech Mahindra · 古尔纳尼与纳亚尔的任职记录",
+        "url": "https://insights.techmahindra.com/investors/mahindra-satyam-annual-report-2008-09-and-2009-10.pdf#page=12"
+      },
+      {
+        "title": "Infosys - Company History & Defining Milestones | About Us",
+        "url": "https://www.infosys.com/about/history.html"
+      }
+    ]
+  },
+  {
+    "a": 365,
+    "b": 235,
+    "tag": "行业对照",
+    "note": "两家公司都有跨地域的工程师团队，服务依赖持续履约。Satyam 的服务后来由合并后的公司承接。",
+    "refs": [
+      {
+        "title": "Tech Mahindra · 2013–14 年报中的合并生效和股份上市日期",
+        "url": "https://insights.techmahindra.com/investors/Annual-Report-FY13-14.pdf#page=24"
+      },
+      {
+        "title": "Who We Are: Building greater futures through innovation and collective knowledge.",
+        "url": "https://www.tcs.com/who-we-are"
+      }
+    ]
+  },
+  {
+    "a": 365,
+    "b": 252,
+    "tag": "会计对照",
+    "note": "Satyam 案的美国监管文件涉及虚假发票和银行对账单。世通案争议聚焦线路费用资本化。两者的核验要找不同的原始凭证。",
+    "refs": [
+      {
+        "title": "SEC Charges Satyam Computer Services With Financial Fraud",
+        "url": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
+      },
+      {
+        "title": "WorldCom",
+        "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+      }
+    ]
+  },
+  {
+    "a": 366,
+    "b": 352,
+    "tag": "版权对照",
+    "note": "Aereo 围绕电视转播权进入美国最高法院，Megaupload 则涉及文件托管和跨国刑事程序，两案的法律争点与责任主体不同。",
+    "refs": [
+      {
+        "title": "Aereo TV broadcast-streaming service launching today... in NYC",
+        "url": "https://www.engadget.com/2012-03-14-aereo-tv-broadcast-streaming-service-nyc-launch.html"
+      },
+      {
+        "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+        "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+      },
+      {
+        "title": "Police acknowledge sentencing in MegaUpload case | New Zealand Police",
+        "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case"
+      }
+    ]
+  },
+  {
+    "a": 366,
+    "b": 258,
+    "tag": "程序对照",
+    "note": "两个网站都在多方执法行动中停止运行。各案的指控、个人裁判和网站下线分别发生，不能由关停日期推断个人的判决结果。",
+    "refs": [
+      {
+        "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+        "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+      },
+      {
+        "title": "新西兰最高法院 · SC 81/2026 民事上诉许可申请",
+        "url": "https://www.courtsofnz.govt.nz/cases/kim-dotcom-v-minister-of-justice-and-commissioner-of-police"
+      },
+      {
+        "title": "Southern District of New York | Ross Ulbricht, A/K/A “Dread Pirate Roberts,” Sentenced In Ma…",
+        "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison"
+      }
+    ]
+  },
+  {
+    "a": 367,
+    "b": 366,
+    "tag": "平台治理",
+    "note": "一个平台刊登分类广告，另一家提供文件寄存。两案都要分别梳理管理者、技术负责人和网站本身在案件中承担的责任。",
+    "refs": [
+      {
+        "title": "Office of Public Affairs | Three Owners of Notorious Prostitution Website Backpage Sentenced",
+        "url": "https://www.justice.gov/archives/opa/pr/three-owners-notorious-prostitution-website-backpagecom-sentenced"
+      },
+      {
+        "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+        "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+      },
+      {
+        "title": "Police acknowledge sentencing in MegaUpload case | New Zealand Police",
+        "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case"
+      }
+    ]
+  },
+  {
+    "a": 367,
+    "b": 261,
+    "tag": "资产处置",
+    "note": "Backpage 的没收和解与受害者补偿有各自程序。Liberty Reserve 也有专门的司法处置记录。两案没有据此认定彼此有交易。",
+    "refs": [
+      {
+        "title": "Central District of California | Justice Department Agrees to $215 Million Settlement Agreem…",
+        "url": "https://www.justice.gov/usao-cdca/pr/justice-department-agrees-215-million-settlement-agreement-related-assets-internet"
+      },
+      {
+        "title": "美国司法部 · 受害者补偿程序启动公告",
+        "url": "https://www.justice.gov/opa/pr/us-department-justice-announces-compensation-process-victims-trafficked-through-backpagecom"
+      },
+      {
+        "title": "Office of Public Affairs | Liberty Reserve Founder Sentenced to 20 Years For Laundering Hund…",
+        "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-sentenced-20-years-laundering-hundreds-millions-dollars"
+      }
+    ]
+  },
+  {
+    "a": 368,
+    "b": 261,
+    "tag": "许可案件",
+    "note": "两份美国司法部公告分别列出数字货币企业和负责人的认罪事项，需逐项区分洗钱及无证资金转移罪名。",
+    "refs": [
+      {
+        "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+        "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+      },
+      {
+        "title": "Southern District of New York | Liberty Reserve Founder Arthur Budovsky Sentenced In Manhatt…",
+        "url": "https://www.justice.gov/usao-sdny/pr/liberty-reserve-founder-arthur-budovsky-sentenced-manhattan-federal-court-20-years"
+      }
+    ]
+  },
+  {
+    "a": 368,
+    "b": 263,
+    "tag": "司法对照",
+    "note": "两种数字资产服务都涉及经营者的法律义务。核对案件时要分清对企业的追诉、个人认罪和账户资产的处置。",
+    "refs": [
+      {
+        "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+        "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+      },
+      {
+        "title": "美国马里兰州联邦检察官办公室 · 2014 年资产没收与返还",
+        "url": "https://www.justice.gov/archive/usao/md/news/2014/Over56.6MillionForfeitedInE-GoldAccountsInvolvedInCriminalOffenses.html"
+      },
+      {
+        "title": "Office of Public Affairs | BTC-e Operator Pleads Guilty to Money Laundering Conspiracy",
+        "url": "https://www.justice.gov/archives/opa/pr/btc-e-operator-pleads-guilty-money-laundering-conspiracy"
+      }
+    ]
+  },
+  {
+    "a": 368,
+    "b": 369,
+    "tag": "支付许可",
+    "note": "e-gold 曾提供由黄金支持的网络账户。Diem 计划另行组织结算体系。前者经营后面临刑事程序，后者在推出前出售技术。",
+    "refs": [
+      {
+        "title": "Bullion and Bandits: The Improbable Rise and Fall of E-Gold | WIRED",
+        "url": "https://www.wired.com/2009/06/e-gold/"
+      },
+      {
+        "title": "美国司法部 · 2008 年公司及董事各自认罪的内容",
+        "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/egoldPlea.pdf#page=1"
+      },
+      {
+        "title": "Statement by Diem CEO Stuart Levey on the Sale of the Diem Group’s Assets to Silvergate | Di…",
+        "url": "https://www.diem.com/en-us/updates/stuart-levey-statement-diem-asset-sale/"
+      }
+    ]
+  },
+  {
+    "a": 369,
+    "b": 60,
+    "tag": "钱包团队",
+    "note": "Facebook 开发 Calibra，后来将钱包改名为 Novi。负责建设支付网络的协会另行更名为 Diem。",
+    "refs": [
+      {
+        "title": "Welcome to Novi",
+        "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+      },
+      {
+        "title": "Coming in 2020: Calibra",
+        "url": "https://about.fb.com/news/2019/06/coming-in-2020-calibra/amp/"
+      },
+      {
+        "title": "Libra Association charter press release | Diem Association",
+        "url": "https://www.diem.com/en-us/updates/charter-press-release/"
+      }
+    ]
+  },
+  {
+    "a": 369,
+    "b": 308,
+    "tag": "监管路径",
+    "note": "Diem 在商用前改变许可申请和合作银行安排。币安已经营多年，后来在美国达成刑事案件解决协议。比较的是项目面对监管要求的时间点。",
+    "refs": [
+      {
+        "title": "瑞士金融市场监管局 · 2021 年 5 月 12 日支付系统申请撤回",
+        "url": "https://www.finma.ch/en/news/2021/05/20210512-mm-diem/"
+      },
+      {
+        "title": "Statement by Diem CEO Stuart Levey on the Sale of the Diem Group’s Assets to Silvergate | Di…",
+        "url": "https://www.diem.com/en-us/updates/stuart-levey-statement-diem-asset-sale/"
+      },
+      {
+        "title": "Office of Public Affairs | Binance and CEO Plead Guilty to Federal Charges in $4B Resolution",
+        "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+      }
+    ]
+  },
+  {
+    "a": 347,
+    "b": 82,
+    "tag": "卫星发射",
+    "note": "2026 年 2 月，欧洲空间局研制、阿丽亚娜空间公司运营的阿丽亚娜 6 型首次采用四枚助推器，将 32 颗亚马逊 Leo 卫星送入轨道。",
+    "refs": [
+      {
+        "title": "More power: first Ariane 6 with four boosters lifts off",
+        "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/ariane/more-power-first-ariane-6-with-four-boosters-lifts-off"
+      }
+    ]
+  },
+  {
+    "a": 1,
+    "b": 8,
+    "tag": "收购",
+    "note": "2026 年 11 月，AMD 完成 World Labs 收购，李飞飞担任 AMD 执行副总裁兼首席科学家。",
+    "refs": [
+      {
+        "title": "AMD Completes Acquisition of World Labs :: Advanced Micro Devices, Inc. (AMD)",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 8,
+    "tag": "师生创业",
+    "note": "李飞飞与她在斯坦福指导过的贾斯廷·约翰逊等人，共同创办研究空间智能的 World Labs。",
+    "refs": [
+      {
+        "title": "From Recognition to Reasoning",
+        "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 11,
+    "tag": "校内机构",
+    "note": "2019 年，多位斯坦福学者共同创建 HAI，2026 年学校整合人工智能与数据科学项目。",
+    "refs": [
+      {
+        "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+        "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+      }
+    ]
+  },
+  {
+    "a": 11,
+    "b": 8,
+    "tag": "共同人物",
+    "note": "李飞飞既参与创建校内研究院 HAI，也与创业团队在 World Labs 研究空间智能。",
+    "refs": [
+      {
+        "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+        "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+      },
+      {
+        "title": "About | World Labs",
+        "url": "https://worldlabs.ai/about"
+      },
+      {
+        "title": "Fei-Fei Li's Profile | Stanford Profiles",
+        "url": "https://profiles.stanford.edu/fei-fei-li"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 8,
+    "tag": "人才流动",
+    "note": "李飞飞曾在谷歌云负责 AI 工作。本·米尔登霍尔曾任谷歌研究科学家，2024 年参与创办 World Labs。",
+    "refs": [
+      {
+        "title": "Fei-Fei Li's Profile | Stanford Profiles",
+        "url": "https://profiles.stanford.edu/fei-fei-li"
+      },
+      {
+        "title": "Ben Mildenhall",
+        "url": "https://bmild.github.io/data/cv.pdf#page=1"
+      },
+      {
+        "title": "About | World Labs",
+        "url": "https://worldlabs.ai/about"
+      }
+    ]
+  },
+  {
+    "a": 60,
+    "b": 8,
+    "tag": "人才流动",
+    "note": "拉斯纳曾在 Meta Reality Labs 领导研究团队，约翰逊曾访问 FAIR，两人后来成为 World Labs 联合创始人。",
+    "refs": [
+      {
+        "title": "Christoph Lassner",
+        "url": "https://christophlassner.de/"
+      },
+      {
+        "title": "From Recognition to Reasoning",
+        "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+      },
+      {
+        "title": "About | World Labs",
+        "url": "https://worldlabs.ai/about"
+      }
+    ]
+  },
+  {
+    "a": 212,
+    "b": 0,
+    "tag": "计算平台",
+    "note": "多伦多大学团队使用两块英伟达 GTX 580 训练 AlexNet，2012 年在图像识别比赛中取得突破。",
+    "refs": [
+      {
+        "title": "NVIDIA and IBM Cloud Support ImageNet Large Scale Visual Recognition Challenge | NVIDIA Tech…",
+        "url": "https://developer.nvidia.com/blog/nvidia-ibm-cloud-support-imagenet-large-scale-visual-recognition-challenge/"
+      }
+    ]
+  },
+  {
+    "a": 212,
+    "b": 93,
+    "tag": "研究创业",
+    "note": "辛顿、克里热夫斯基和苏茨克维将图像识别研究积累的技术带进 DNNresearch。",
+    "refs": [
+      {
+        "title": "Google acquires U of T neural networks company | University of Toronto",
+        "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+      },
+      {
+        "title": "Contributions to Industry",
+        "url": "https://www.cs.toronto.edu/~hinton/fullcv14.pdf#page=39"
+      }
+    ]
+  },
+  {
+    "a": 93,
+    "b": 25,
+    "tag": "团队并入",
+    "note": "2013 年，谷歌收购 DNNresearch。多伦多大学的神经网络研究随团队进入谷歌。",
+    "refs": [
+      {
+        "title": "Who We Are — Schwartz Reisman Institute",
+        "url": "https://srinstitute.utoronto.ca/who-we-are/"
+      }
+    ]
+  },
+  {
+    "a": 93,
+    "b": 14,
+    "tag": "人才流动",
+    "note": "DNNresearch 联合创始人伊利亚·苏茨克维在谷歌收购团队后加入谷歌，2015 年出任 OpenAI 创始研究总监。",
+    "refs": [
+      {
+        "title": "Google acquires U of T neural networks company | University of Toronto",
+        "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+      },
+      {
+        "title": "多伦多大学｜伊利亚·苏茨克维获荣誉学位",
+        "url": "https://www.utoronto.ca/news/ilya-sutskever-leader-ai-and-its-responsible-development-receives-u-t-honorary-degree"
+      },
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 92,
+    "tag": "离职创业",
+    "note": "苏茨克维离开 OpenAI 后于 2024 年共同创办 Safe Superintelligence，专注于安全超级智能。",
+    "refs": [
+      {
+        "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+        "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+      },
+      {
+        "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+        "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+      },
+      {
+        "title": "Safe Superintelligence Inc.",
+        "url": "https://ssi.inc/updates"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 185,
+    "tag": "离职创业",
+    "note": "米拉·穆拉蒂离开 OpenAI 后组建 Thinking Machines Lab，约翰·舒尔曼等人也加入这家新公司。",
+    "refs": [
+      {
+        "title": "Thinking Machines Lab is ex-OpenAI CTO Mira Murati's new startup | TechCrunch",
+        "url": "https://techcrunch.com/2025/02/18/thinking-machines-lab-is-ex-openai-cto-mira-muratis-new-startup/"
+      },
+      {
+        "title": "Report: OpenAI's ex-CTO, Mira Murati, has recruited OpenAI co-founder John Schulman | TechCrunch",
+        "url": "https://techcrunch.com/2025/02/06/report-openais-ex-cto-mira-murati-has-recruited-openai-co-founder-john-schulman/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 112,
+    "tag": "团队分流",
+    "note": "达里奥·阿莫代伊与丹妮拉·阿莫代伊等离开 OpenAI，2021 年共同创办 Anthropic。",
+    "refs": [
+      {
+        "title": "Anthropic Investor Relations",
+        "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+      },
+      {
+        "title": "Anthropic raises $124 million Series A \\ Anthropic",
+        "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 51,
+    "tag": "投资与算力",
+    "note": "2019 年，微软宣布向 OpenAI 投资 10 亿美元，双方在 Azure 上共同开发计算平台。",
+    "refs": [
+      {
+        "title": "Microsoft invests in and partners with OpenAI to support us building beneficial AGI | OpenAI",
+        "url": "https://openai.com/index/microsoft-invests-in-and-partners-with-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 16,
+    "tag": "管理经历",
+    "note": "山姆·奥特曼在担任 YC 总裁的时期参与成立 OpenAI，随后把主要精力转到模型研发机构。",
+    "refs": [
+      {
+        "title": "Sam Altman for President | Y Combinator",
+        "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+      },
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 15,
+    "tag": "创业经历",
+    "note": "奥特曼的第一家公司 Loopt 出售后，他经由创业投资转入 OpenAI 的筹建。",
+    "refs": [
+      {
+        "title": "2014 Proxy Statement",
+        "url": "https://ir.greendot.com/static-files/13372ec9-e13a-46f2-9d5f-d5f5aa2cc8c6#page=16"
+      },
+      {
+        "title": "Sam Altman for President | Y Combinator",
+        "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+      },
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 71,
+    "tag": "技术管理",
+    "note": "格雷格·布罗克曼从 Stripe 首席技术官转为 OpenAI 最初的首席技术官。",
+    "refs": [
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 286,
+    "tag": "早期融资",
+    "note": "Cursor 在 2023 年获得 OpenAI Startup Fund 的早期资金支持。此处区分基金投资与产品归属。",
+    "refs": [
+      {
+        "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+        "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 163,
+    "tag": "共同人物",
+    "note": "埃隆·马斯克曾任 OpenAI 创始联席主席，退出后于 2023 年另组 xAI。",
+    "refs": [
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      },
+      {
+        "title": "OpenAI LP | OpenAI",
+        "url": "https://openai.com/index/openai-lp/"
+      },
+      {
+        "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+        "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 25,
+    "tag": "团队流动",
+    "note": "苏茨克维等研究者曾在谷歌从事深度学习工作，之后参与创办 OpenAI。",
+    "refs": [
+      {
+        "title": "多伦多大学｜伊利亚·苏茨克维获荣誉学位",
+        "url": "https://www.utoronto.ca/news/ilya-sutskever-leader-ai-and-its-responsible-development-receives-u-t-honorary-degree"
+      },
+      {
+        "title": "Google acquires U of T neural networks company | University of Toronto",
+        "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+      },
+      {
+        "title": "Introducing OpenAI | OpenAI",
+        "url": "https://openai.com/index/introducing-openai/"
+      }
+    ]
+  },
+  {
+    "a": 14,
+    "b": 114,
+    "tag": "离职创业",
+    "note": "安德烈·卡帕西离开 OpenAI 后，2024 年在 Eureka Labs 发起以模型训练为主题的教学项目。",
+    "refs": [
+      {
+        "title": "After Tesla and OpenAI, Andrej Karpathy’s startup aims to apply AI assistants to education |…",
+        "url": "https://techcrunch.com/2024/07/16/after-tesla-and-openai-andrej-karpathys-startup-aims-to-apply-ai-assistants-to-education/"
+      },
+      {
+        "title": "Eureka Labs",
+        "url": "https://eurekalabs.ai/"
+      },
+      {
+        "title": "LLM101n/README.md at master · karpathy/LLM101n · GitHub",
+        "url": "https://github.com/karpathy/LLM101n/blob/master/README.md"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 114,
+    "tag": "人才流动",
+    "note": "Eureka Labs 创办人卡帕西在 2026 年宣布加入 Anthropic，从事预训练研究。",
+    "refs": [
+      {
+        "title": "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team | TechCrunch",
+        "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 185,
+    "tag": "人员流动",
+    "note": "约翰·舒尔曼离开 OpenAI 后曾短期任职 Anthropic，后来转入 Thinking Machines Lab。",
+    "refs": [
+      {
+        "title": "OpenAI co-founder Schulman leaves for Anthropic, Brockman takes extended leave | TechCrunch",
+        "url": "https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic/"
+      },
+      {
+        "title": "Report: OpenAI's ex-CTO, Mira Murati, has recruited OpenAI co-founder John Schulman | TechCrunch",
+        "url": "https://techcrunch.com/2025/02/06/report-openais-ex-cto-mira-murati-has-recruited-openai-co-founder-john-schulman/"
+      },
+      {
+        "title": "Thinking Machines Lab is ex-OpenAI CTO Mira Murati's new startup | TechCrunch",
+        "url": "https://techcrunch.com/2025/02/18/thinking-machines-lab-is-ex-openai-cto-mira-muratis-new-startup/"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 83,
+    "tag": "云服务合作",
+    "note": "Anthropic 选择 AWS 作为重要训练及云合作方，采用 Trainium 等自研芯片。",
+    "refs": [
+      {
+        "title": "Powering AI development with AWS \\ Anthropic",
+        "url": "https://www.anthropic.com/news/anthropic-amazon-trainium"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 10,
+    "tag": "云服务合作",
+    "note": "Anthropic 与 Google Cloud 扩大 TPU 计算资源合作，用于训练和运行模型。",
+    "refs": [
+      {
+        "title": "Expanding our use of Google Cloud TPUs \\ Anthropic",
+        "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 25,
+    "tag": "算力合作",
+    "note": "谷歌通过云业务向 Anthropic 提供 TPU 等计算资源，与自身 Gemini 产品并行发展。",
+    "refs": [
+      {
+        "title": "Expanding our use of Google Cloud TPUs \\ Anthropic",
+        "url": "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services"
+      }
+    ]
+  },
+  {
+    "a": 112,
+    "b": 71,
+    "tag": "人员流动",
+    "note": "丹妮拉·阿莫代伊曾在 Stripe 工作，后来与伙伴共同创办 Anthropic。",
+    "refs": [
+      {
+        "title": "Anthropic Investor Relations",
+        "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+      }
+    ]
+  },
+  {
+    "a": 92,
+    "b": 0,
+    "tag": "算力合作",
+    "note": "2026 年，SSI 与英伟达宣布战略合作，公布了扩充算力的计划。目标规模仍有待实现。",
+    "refs": [
+      {
+        "title": "Safe Superintelligence Inc.",
+        "url": "https://ssi.inc/updates"
+      },
+      {
+        "title": "Ilya Sutskever’s Safe Superintelligence Inc. and NVIDIA Announce Long-Term Strategic Partner…",
+        "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
+      }
+    ]
+  },
+  {
+    "a": 185,
+    "b": 0,
+    "tag": "算力合作",
+    "note": "2026 年 3 月，双方宣布多年合作，计划部署至少 1 吉瓦 Vera Rubin 系统。这里列的是协议目标。",
+    "refs": [
+      {
+        "title": "Thinking Machines Lab and NVIDIA Announce Long-Term Gigawatt-Scale Strategic Partnership - T…",
+        "url": "https://thinkingmachines.ai/news/nvidia-partnership/"
+      },
+      {
+        "title": "NVIDIA and Thinking Machines Lab Announce Long-Term Gigawatt-Scale Strategic Partnership | N…",
+        "url": "https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/"
+      }
+    ]
+  },
+  {
+    "a": 163,
+    "b": 0,
+    "tag": "计算平台",
+    "note": "孟菲斯的 Colossus 项目使用英伟达 Hopper GPU 与高速网络建设训练集群。",
+    "refs": [
+      {
+        "title": "NVIDIA Corporation - NVIDIA Ethernet Networking Accelerates World’s Largest AI Supercomputer…",
+        "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Ethernet-Networking-Accelerates-Worlds-Largest-AI-Supercomputer-Built-by-xAI/"
+      }
+    ]
+  },
+  {
+    "a": 164,
+    "b": 163,
+    "tag": "集团整合",
+    "note": "2025 年 3 月，xAI 宣布以换股方式收购原 Twitter 所在的 X 公司。",
+    "refs": [
+      {
+        "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+        "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+      },
+      {
+        "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+      }
+    ]
+  },
+  {
+    "a": 163,
+    "b": 160,
+    "tag": "集团整合",
+    "note": "2026 年 2 月，SpaceX 宣布收购 xAI，把模型和卫星网络业务放到同一集团。",
+    "refs": [
+      {
+        "title": "SpaceX - Updates",
+        "url": "https://new.spacex.com/updates"
+      },
+      {
+        "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+      }
+    ]
+  },
+  {
+    "a": 160,
+    "b": 286,
+    "tag": "收购",
+    "note": "2026 年 8 月，SpaceX 完成对 Cursor 母公司 Anysphere 的收购。",
+    "refs": [
+      {
+        "title": "SpaceX · 2026 年 8 月 14 日与 Anysphere 合并",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+      }
+    ]
+  },
+  {
+    "a": 163,
+    "b": 286,
+    "tag": "同一集团",
+    "note": "xAI 与 Cursor 的母公司在 2026 年先后进入 SpaceX 体系，两项交易分别完成。",
+    "refs": [
+      {
+        "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+      },
+      {
+        "title": "SpaceX · 2026 年 8 月 14 日与 Anysphere 合并",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+      }
+    ]
+  },
+  {
+    "a": 341,
+    "b": 286,
+    "tag": "校园创业",
+    "note": "四位麻省理工学院同学创办 Anysphere，随后推出编程编辑器 Cursor。",
+    "refs": [
+      {
+        "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+        "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+      },
+      {
+        "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+        "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 277,
+    "tag": "云端算力",
+    "note": "甲骨文云是英伟达公布的首批 Vera Rubin 云端部署伙伴之一。",
+    "refs": [
+      {
+        "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Sup…",
+        "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 83,
+    "tag": "云端算力",
+    "note": "AWS 与英伟达合作提供 GPU 算力，同时也发展自己的 Trainium 等芯片。",
+    "refs": [
+      {
+        "title": "NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips, One Incredible AI Sup…",
+        "url": "https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 10,
+    "tag": "云端算力",
+    "note": "谷歌云部署英伟达的 GPU 实例，并同时为客户提供自己的 TPU。",
+    "refs": [
+      {
+        "title": "Ian Buck Author Page | NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/author/ian-buck/"
+      }
+    ]
+  },
+  {
+    "a": 10,
+    "b": 277,
+    "tag": "高管流动",
+    "note": "托马斯·库里安离开甲骨文产品开发岗位，2019 年初从格林手中接过谷歌云。",
+    "refs": [
+      {
+        "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+      }
+    ]
+  },
+  {
+    "a": 10,
+    "b": 25,
+    "tag": "内部业务",
+    "note": "谷歌的基础设施与软件能力通过 Google Cloud 面向外部企业客户提供。",
+    "refs": [
+      {
+        "title": "Leadership",
+        "url": "https://www.googlecloudpresscorner.com/thomas-kurian"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 29,
+    "tag": "集团改组",
+    "note": "2015 年 Alphabet 成为新的上市母公司，Google 保留搜索、广告和主要互联网业务。",
+    "refs": [
+      {
+        "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+        "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+      },
+      {
+        "title": "Alphabet · 2025 年度报告，控股重组与上市股份说明",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000344/goog014907-ars.pdf#page=32"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 25,
+    "tag": "校园创业",
+    "note": "佩奇与布林在斯坦福研究网页链接和排序问题，搜索原型成为 Google 的起点。",
+    "refs": [
+      {
+        "title": "How we started and where we are today - Google - About Google",
+        "url": "https://about.google/company-info/our-story/?hl=en-US"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 68,
+    "tag": "早期投资",
+    "note": "1999 年，红杉与凯鹏华盈共同投资 Google，迈克尔·莫里茨加入董事会。",
+    "refs": [
+      {
+        "title": "Google | Sequoia Capital",
+        "url": "https://sequoiacap.com/companies/google"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 53,
+    "tag": "早期投资",
+    "note": "凯鹏华盈与红杉在 1999 年共同投资 Google，约翰·杜尔进入董事会。",
+    "refs": [
+      {
+        "title": "Google: Organizing the World’s Information and Making It Searchable | Kleiner Perkins",
+        "url": "https://www.kleinerperkins.com/perspectives/google/"
+      },
+      {
+        "title": "John Doerr | Kleiner Perkins",
+        "url": "https://www.kleinerperkins.com/people/john-doerr/"
+      },
+      {
+        "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+        "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 105,
+    "tag": "收购",
+    "note": "2006 年，谷歌以价值约 16.5 亿美元的股票收购 YouTube，在搜索之外拓展视频平台。",
+    "refs": [
+      {
+        "title": "Google To Acquire YouTube for $1.65 Billion in Stock – News announcements – News from Google…",
+        "url": "https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html"
+      },
+      {
+        "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+        "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 22,
+    "tag": "收购与整合",
+    "note": "2014 年谷歌收购 DeepMind。2023 年，它和 Google Brain 合并成 Google DeepMind。",
+    "refs": [
+      {
+        "title": "Announcing Google DeepMind — Google DeepMind",
+        "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+      }
+    ]
+  },
+  {
+    "a": 22,
+    "b": 23,
+    "tag": "创业经历",
+    "note": "德米斯·哈萨比斯曾在 Elixir 模拟游戏人物的行为，2010 年参与创办 DeepMind。",
+    "refs": [
+      {
+        "title": "Eidos takes a stake in the Elixir of games | Business | The Guardian",
+        "url": "https://www.theguardian.com/business/1999/aug/13/9"
+      },
+      {
+        "title": "Elixir Studios",
+        "url": "https://en.wikipedia.org/wiki/Elixir_Studios"
+      },
+      {
+        "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+        "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+      }
+    ]
+  },
+  {
+    "a": 22,
+    "b": 26,
+    "tag": "科学合作",
+    "note": "DeepMind 与 Isomorphic Labs 在 2024 年共同推出 AlphaFold 3，预测不同生物分子之间的相互作用。",
+    "refs": [
+      {
+        "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+        "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+      }
+    ]
+  },
+  {
+    "a": 22,
+    "b": 192,
+    "tag": "离职创业",
+    "note": "穆斯塔法·苏莱曼参与创建 DeepMind，离开谷歌后与同事联合创办 Inflection AI。",
+    "refs": [
+      {
+        "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+        "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+      },
+      {
+        "title": "Full text decision",
+        "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+      },
+      {
+        "title": "Microsoft names DeepMind co-founder and former Google exec as its new CEO of AI – GeekWire",
+        "url": "https://www.geekwire.com/2024/microsoft-names-deepmind-co-founder-and-former-google-exec-as-its-new-ceo-of-ai/"
+      }
+    ]
+  },
+  {
+    "a": 192,
+    "b": 208,
+    "tag": "聘用与授权",
+    "note": "2024 年，苏莱曼和多名工程师加入微软旗下的 Microsoft AI，微软另取得技术许可。",
+    "refs": [
+      {
+        "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+        "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+      },
+      {
+        "title": "Full text decision",
+        "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "a": 192,
+    "b": 51,
+    "tag": "聘用与授权",
+    "note": "微软聘用 Inflection 多名员工并取得技术许可，没有整体收购这家公司。",
+    "refs": [
+      {
+        "title": "Summary of phase 1 decision",
+        "url": "https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf#page=1"
+      },
+      {
+        "title": "Full text decision",
+        "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 208,
+    "tag": "内部业务",
+    "note": "微软将部分面向消费者的人工智能产品与团队归到 Microsoft AI，由苏莱曼领导。",
+    "refs": [
+      {
+        "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+        "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 171,
+    "tag": "收购",
+    "note": "2016 年微软宣布约 262 亿美元的收购，领英保留品牌和专业网络产品。",
+    "refs": [
+      {
+        "title": "Microsoft to acquire LinkedIn - Source",
+        "url": "https://news.microsoft.com/source/2016/06/13/microsoft-to-acquire-linkedin"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 108,
+    "tag": "收购",
+    "note": "微软在 2012 年宣布以 12 亿美元收购企业社交网络 Yammer，其产品后来融入 Viva Engage。",
+    "refs": [
+      {
+        "title": "Microsoft to Acquire Yammer - Source",
+        "url": "https://news.microsoft.com/source/2012/06/26/microsoft-to-acquire-yammer/"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 169,
+    "tag": "收购",
+    "note": "1998 年，微软收购 LinkExchange，谢家华等创办人在交易后转向新的项目。",
+    "refs": [
+      {
+        "title": "Microsoft Acquires LinkExchange to Greatly Expand Small-Business Services From MSN - Source",
+        "url": "https://news.microsoft.com/source/1998/11/05/microsoft-acquires-linkexchange-to-greatly-expand-small-business-services-from-msn"
+      },
+      {
+        "title": "LinkExchange Unveils Revenue Avenue - Largest Hub on the Web For Revenue-Generating Affiliat…",
+        "url": "https://news.microsoft.com/source/1998/12/15/linkexchange-unveils-revenue-avenue-largest-hub-on-the-web-for-revenue-generating-affiliate-programs-for-web-site-owners/"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 170,
+    "tag": "收购",
+    "note": "微软 2007 年收购 Tellme Networks，把语音平台和相关工程团队纳入产品线。",
+    "refs": [
+      {
+        "title": "Microsoft to Acquire Tellme Networks - Source",
+        "url": "https://news.microsoft.com/source/2007/03/14/microsoft-to-acquire-tellme-networks/"
+      },
+      {
+        "title": "Microsoft Completes Acquisition of Tellme Networks - Source",
+        "url": "https://news.microsoft.com/source/2007/05/03/microsoft-completes-acquisition-of-tellme-networks/"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 52,
+    "tag": "人员流动",
+    "note": "萨提亚·纳德拉加入微软之前曾在 Sun 工作，随后转向企业软件与云计算。",
+    "refs": [
+      {
+        "title": "Satya Nadella - Source",
+        "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 17,
+    "tag": "平台合作",
+    "note": "IBM PC 早期采用微软提供的操作系统，兼容机扩张又让软件平台触达更多硬件厂商。",
+    "refs": [
+      {
+        "title": "The IBM PC",
+        "url": "https://www.ibm.com/history/personal-computer"
+      },
+      {
+        "title": "The History of Microsoft - 1981 | Microsoft Learn",
+        "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+      }
+    ]
+  },
+  {
+    "a": 51,
+    "b": 139,
+    "tag": "创办人公益",
+    "note": "比尔·盖茨从微软的日常经营转向公益工作，参与发起并支持盖茨基金会。",
+    "refs": [
+      {
+        "title": "Bill Gates: Chair & Board Member of the Gates Foundation",
+        "url": "https://www.gatesfoundation.org/about/leadership/bill-gates"
+      },
+      {
+        "title": "Bill Gates: Biography, Microsoft Cofounder, Gates Foundation",
+        "url": "https://www.biography.com/business-leaders/bill-gates"
+      },
+      {
+        "title": "FAQs & Answers About the Gates Foundation",
+        "url": "https://www.gatesfoundation.org/about/foundation-faq"
+      }
+    ]
+  },
+  {
+    "a": 139,
+    "b": 122,
+    "tag": "研究资助",
+    "note": "2025 年，盖茨基金会资助 LawZero 开发 AI 安全评估基准和算法。",
+    "refs": [
+      {
+        "title": "LawZero Receives Grant to Develop Safe-by-Design AI Systems That Can Improve Scientific Disc…",
+        "url": "https://lawzero.org/en/news/lawzero-receives-grant-develop-safe-design-ai-systems-can-improve-scientific-discovery"
+      },
+      {
+        "title": "LawZero receives a commitment of up to $300M in joint funding from Canada and Germany | LawZero",
+        "url": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany"
+      }
+    ]
+  },
+  {
+    "a": 120,
+    "b": 122,
+    "tag": "项目孵化",
+    "note": "本吉奥从 Mila 的学术研究出发发起 LawZero，多位研究与运营人员也从 Mila 转入。",
+    "refs": [
+      {
+        "title": "Joumana Ghosn | LawZero",
+        "url": "https://lawzero.org/en/team/joumana-ghosn"
+      },
+      {
+        "title": "Catherine Saine | LawZero",
+        "url": "https://lawzero.org/en/team/catherine-saine"
+      }
+    ]
+  },
+  {
+    "a": 120,
+    "b": 121,
+    "tag": "大学源流",
+    "note": "本吉奥 1993 年在蒙特利尔大学建立研究组，日后发展为 Mila。",
+    "refs": [
+      {
+        "title": "About Mila | Mila",
+        "url": "https://mila.quebec/en/about/about-mila"
+      },
+      {
+        "title": "Yoshua Bengio nommé au Conseil consultatif scientifique du secrétaire général de l’ONU - Ude…",
+        "url": "https://nouvelles.umontreal.ca/article/2023/08/03/yoshua-bengio-nomme-au-conseil-consultatif-scientifique-du-secretaire-general-de-l-onu"
+      }
+    ]
+  },
+  {
+    "a": 335,
+    "b": 212,
+    "tag": "学术联系",
+    "note": "多伦多大学研究者辛顿等参与建立 Vector Institute，在加拿大推进机器学习研究和人才培养。",
+    "refs": [
+      {
+        "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+        "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+      },
+      {
+        "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+        "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+      }
+    ]
+  },
+  {
+    "a": 60,
+    "b": 62,
+    "tag": "离职创业",
+    "note": "杨立昆离开 Meta 后创办 AMI Labs，继续探索世界模型和机器推理方向。",
+    "refs": [
+      {
+        "title": "AMI Labs",
+        "url": "https://cdn-website.partechpartners.com/companies/ami-labs"
+      },
+      {
+        "title": "Yann LeCun's AMI Labs raises $1.03B to build world models | TechCrunch",
+        "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+      }
+    ]
+  },
+  {
+    "a": 186,
+    "b": 287,
+    "tag": "创业经历",
+    "note": "戴维·霍尔茨在 Leap Motion 研究手势交互，后来创办 Midjourney。",
+    "refs": [
+      {
+        "title": "From ISEF finalist to Midjourney founder: David Holz reflects on creativity, entrepreneurshi…",
+        "url": "https://www.societyforscience.org/blog/from-isef-to-midjourney-founder-david-holz/"
+      },
+      {
+        "title": "David Holz",
+        "url": "https://www.societyforscience.org/people/david-holz/"
+      }
+    ]
+  },
+  {
+    "a": 117,
+    "b": 119,
+    "tag": "团队孵化",
+    "note": "幻方量化积累机器学习研究和算力设施，2023 年梁文锋组建 DeepSeek 团队。",
+    "refs": [
+      {
+        "title": "起底DeepSeek公司-电子工程专辑",
+        "url": "https://www.eet-china.com/mp/a379311.html"
+      },
+      {
+        "title": "量化巨头幻方创始人梁文锋参加总理座谈会并发言，他还创办了“AI界拼多多”_牛市点线面_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_29988888"
+      }
+    ]
+  },
+  {
+    "a": 86,
+    "b": 119,
+    "tag": "人才流动",
+    "note": "幻方的创始合伙人徐进曾在华为上海研究所工作，后来转向量化策略开发。",
+    "refs": [
+      {
+        "title": "1.38亿“热搜捐赠”，牵出幻方背后量化私募“螺旋式”发展秘密 - 21世纪经济报道",
+        "url": "https://m.21jingji.com/article/20230110/herald/9b2da7d6471d6282fe1d52dcb5fc6e2a_zaker.html"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 288,
+    "tag": "拟收购",
+    "note": "2026 年 9 月签约。交易包括约 119 亿美元股东对价及另计的员工留任计划，预计 2027 年上半年交割，仍需监管批准。",
+    "refs": [
+      {
+        "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+      },
+      {
+        "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+        "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+      }
+    ]
+  },
+  {
+    "a": 22,
+    "b": 293,
+    "tag": "研究团队",
+    "note": "芒什曾在 DeepMind 巴黎团队研究语言模型与计算资源分配，2023 年离开，与两名来自 Meta 的研究人员创办 Mistral AI。",
+    "refs": [
+      {
+        "title": "Slush",
+        "url": "https://slush.org/past-speakers/arthur-mensch"
+      },
+      {
+        "title": "Training Compute-Optimal Large Language Models",
+        "url": "https://arxiv.org/abs/2203.15556"
+      }
+    ]
+  },
+  {
+    "a": 60,
+    "b": 293,
+    "tag": "研究团队",
+    "note": "首代 LLaMA 的论文作者朗普勒与拉克鲁瓦离开 Meta 后共同创办 Mistral AI，在 Mistral 7B 研究中继续合作。",
+    "refs": [
+      {
+        "title": "LLaMA: Open and Efficient Foundation Language Models",
+        "url": "https://arxiv.org/abs/2302.13971"
+      },
+      {
+        "title": "Mistral 7B",
+        "url": "https://arxiv.org/abs/2310.06825"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 293,
+    "tag": "联合研发",
+    "note": "2026 年 12 月，Mistral 发布与英伟达和 Nemotron Coalition 合作开发的 Mistral 5 Nano、Flash 预览。",
+    "refs": [
+      {
+        "title": "Mistral 5. Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/"
+      }
+    ]
+  },
+  {
+    "a": 239,
+    "b": 293,
+    "tag": "战略投资",
+    "note": "2026 年 9 月，三星电子领投 Mistral AI 的 D 轮。30 亿欧元是整轮规模，三星的单独出资未在该公告中列明。",
+    "refs": [
+      {
+        "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+        "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+      },
+      {
+        "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+        "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 294,
+    "tag": "人才流动",
+    "note": "在谷歌纽约团队做过博士后研究的弗拉林，后来创立 Linguee 并参与 DeepL 神经网络研究。",
+    "refs": [
+      {
+        "title": "Gereon Frahling (Official Website)",
+        "url": "https://www.frahling.de/index-en.php"
+      }
+    ]
+  },
+  {
+    "a": 349,
+    "b": 344,
+    "tag": "技术起源",
+    "note": "伯纳斯-李在 CERN 写出万维网原型，创立 W3C 时继续与 CERN 合作。样式表方案也在 CERN 萌芽。",
+    "refs": [
+      {
+        "title": "History | About us | W3C",
+        "url": "https://www.w3.org/about/history/"
+      },
+      {
+        "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+        "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+      }
+    ]
+  },
+  {
+    "a": 341,
+    "b": 349,
+    "tag": "成立与托管",
+    "note": "1994 年，W3C 在麻省理工学院计算机科学实验室成立。联盟后来由四家机构共同托管，2023 年开始独立运营。",
+    "refs": [
+      {
+        "title": "History | About us | W3C",
+        "url": "https://www.w3.org/about/history/"
+      },
+      {
+        "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+        "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+      }
+    ]
+  },
+  {
+    "a": 349,
+    "b": 51,
+    "tag": "标准实现",
+    "note": "1996 年 8 月发布的 Internet Explorer 3 在 CSS 首版成为推荐标准前就已实现部分字体、颜色和背景样式。",
+    "refs": [
+      {
+        "title": "A brief history of CSS until 2016",
+        "url": "https://www.w3.org/Style/CSS20/history.html"
+      }
+    ]
+  },
+  {
+    "a": 349,
+    "b": 42,
+    "tag": "标准实现",
+    "note": "网景在 Navigator 4 增加对 CSS 的支持。各浏览器对同一属性的处理并不一致，网页作者要反复测试。",
+    "refs": [
+      {
+        "title": "A brief history of CSS until 2016",
+        "url": "https://www.w3.org/Style/CSS20/history.html"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 14,
+    "tag": "战略投资",
+    "note": "2026 年 2 月，OpenAI 在新一轮投资安排中列出英伟达的 300 亿美元投资，双方也谈及下一代推理算力。",
+    "refs": [
+      {
+        "title": "Scaling AI for everyone | OpenAI",
+        "url": "https://openai.com/index/scaling-ai-for-everyone/"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 14,
+    "tag": "投资与云合作",
+    "note": "2026 年 2 月，OpenAI 披露亚马逊的 500 亿美元投资安排和双方的多年战略合作计划。",
+    "refs": [
+      {
+        "title": "Scaling AI for everyone | OpenAI",
+        "url": "https://openai.com/index/scaling-ai-for-everyone/"
+      }
+    ]
+  },
+  {
+    "a": 277,
+    "b": 14,
+    "tag": "计算基础设施",
+    "note": "甲骨文是 2025 年首次发布的 Stargate 计划的初始股权出资方之一，OpenAI 负责项目运营。",
+    "refs": [
+      {
+        "title": "Announcing The Stargate Project | OpenAI",
+        "url": "https://openai.com/index/announcing-the-stargate-project/"
+      }
+    ]
+  },
+  {
+    "a": 34,
+    "b": 14,
+    "tag": "项目出资",
+    "note": "2025 年 Stargate 项目发布时，软银和 OpenAI 被列为牵头伙伴，分别承担财务和运营责任。",
+    "refs": [
+      {
+        "title": "Announcing The Stargate Project | OpenAI",
+        "url": "https://openai.com/index/announcing-the-stargate-project/"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 305,
+    "tag": "诉讼和解",
+    "note": "2009 年双方达成和解，协议涉及额外现金支付及终止先前的专利交叉许可安排。",
+    "refs": [
+      {
+        "title": "TSMC Announces Settlement of SMIC Trade Secret Litigation",
+        "url": "https://pr.tsmc.com/english/news/1586"
+      }
+    ]
+  },
+  {
+    "a": 38,
+    "b": 307,
+    "tag": "云服务计划",
+    "note": "2025 年公布的台湾超级计算机项目中，鸿海子公司提供 AI 基础设施，台积电计划将其用于研发。",
+    "refs": [
+      {
+        "title": "Foxconn Builds AI Factory in Partnership With Taiwan and NVIDIA | NVIDIA Newsroom",
+        "url": "https://nvidianews.nvidia.com/news/foxconn-ai-factory-tsmc-taiwan-nvidia"
+      }
+    ]
+  },
+  {
+    "a": 0,
+    "b": 160,
+    "tag": "太空计算",
+    "note": "2026 年 12 月，两家公司公布为太空环境设计的计算平台，计划把计算能力部署到卫星上。",
+    "refs": [
+      {
+        "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVIDI…",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+    ]
+  },
+  {
+    "a": 182,
+    "b": 312,
+    "tag": "首批客户",
+    "note": "1982 年，美林成为彭博的第一家客户，安装 22 台终端。",
+    "refs": [
+      {
+        "title": "彭博 · 创业与国际化大事记（第 27 页）",
+        "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0418_Web-Content-PDF-Combined.pdf#page=27"
+      }
+    ]
+  },
+  {
+    "a": 130,
+    "b": 162,
+    "tag": "公司合并",
+    "note": "2000 年 3 月，正在争夺在线支付用户的 Confinity 和 X.com 合并。支付产品随后成为经营重点。",
+    "refs": [
+      {
+        "title": "PayPal",
+        "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+      },
+      {
+        "title": "The Money Shot | WIRED",
+        "url": "https://www.wired.com/2001/09/paypal/"
+      }
+    ]
+  },
+  {
+    "a": 130,
+    "b": 79,
+    "tag": "产品源流",
+    "note": "PayPal 最初是 Confinity 的转账产品，经过合并，2001 年成为公司名称。",
+    "refs": [
+      {
+        "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+        "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+      },
+      {
+        "title": "PayPal",
+        "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+      }
+    ]
+  },
+  {
+    "a": 162,
+    "b": 79,
+    "tag": "公司更名",
+    "note": "合并后的 X.com 在 2001 年采用 PayPal 名称，放弃原先同时经营多种金融产品的目标。",
+    "refs": [
+      {
+        "title": "PayPal",
+        "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+      },
+      {
+        "title": "X.com (bank)",
+        "url": "https://en.wikipedia.org/wiki/X.com_%28bank%29"
+      }
+    ]
+  },
+  {
+    "a": 161,
+    "b": 162,
+    "tag": "连续创业",
+    "note": "出售 Zip2 后，埃隆·马斯克投入网络金融创业，创办 X.com。",
+    "refs": [
+      {
+        "title": "Starting Zip2 — The Book of Elon Musk",
+        "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/starting-zip2"
+      },
+      {
+        "title": "X.com (bank)",
+        "url": "https://en.wikipedia.org/wiki/X.com_%28bank%29"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 105,
+    "tag": "团队创业",
+    "note": "查德·赫尔利、陈士骏和贾韦德·卡里姆都曾在 PayPal 工作，后来共同创办 YouTube。",
+    "refs": [
+      {
+        "title": "Jawed Karim | The Grainger College of Engineering | Illinois",
+        "url": "https://grainger.illinois.edu/alumni/hall-of-fame/Jawed-Karim"
+      },
+      {
+        "title": "联合创始人职业履历",
+        "url": "https://www.encyclopedia.com/journals/culture-magazines/chen-steve-and-hurley-chad"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 78,
+    "tag": "团队创业",
+    "note": "杰里米·斯托普尔曼与拉塞尔·西蒙斯在 PayPal 共事，后来共同创立本地点评产品 Yelp。列夫琴提供早期支持。",
+    "refs": [
+      {
+        "title": "Russ Simmons | Siebel School of Computing and Data Science | Illinois",
+        "url": "https://siebelschool.illinois.edu/about/awards/alumni-awards/alumni-awards-past-recipients/russ-simmons"
+      },
+      {
+        "title": "Yelp - Company - Fast Facts",
+        "url": "https://www.yelp-press.com/company/fast-facts/default.aspx"
+      },
+      {
+        "title": "伊利诺伊大学·Yelp创始团队",
+        "url": "https://ece.illinois.edu/news/2453"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 171,
+    "tag": "高管创业",
+    "note": "里德·霍夫曼在 PayPal 负责商务拓展，之后把社交网络产品的重心放到职业关系上。",
+    "refs": [
+      {
+        "title": "PayPal",
+        "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+      },
+      {
+        "title": "LinkedIn Secures $10 Million in Series B Funding Led by Greylock",
+        "url": "https://news.linkedin.com/2004/10/linkedin-secures-10-million-in-series-b-funding-led-by-greylock"
+      },
+      {
+        "title": "Reid Hoffman | Greylock",
+        "url": "https://greylock.com/team/reid-hoffman/"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 191,
+    "tag": "人才流动",
+    "note": "霍夫曼在 2000 年离开 SocialNet，转为全职参与 PayPal。",
+    "refs": [
+      {
+        "title": "Reid Hoffman | Academy of Achievement",
+        "url": "https://achievement.org/achiever/reid-hoffman/"
+      },
+      {
+        "title": "Masters of Scale: In a crisis, steer toward the emerging opportunities: Reid’s 2020 Commence…",
+        "url": "https://mastersofscale.com/commencement-2020/"
+      }
+    ]
+  },
+  {
+    "a": 191,
+    "b": 171,
+    "tag": "旧部重聚",
+    "note": "霍夫曼、布卢与瓦扬都参与过 SocialNet，随后在 LinkedIn 再次共事。职业履历替代了宽泛的兴趣匹配。",
+    "refs": [
+      {
+        "title": "LinkedIn turns 20: An oral history of an unlikely champion - Fast Company Middle East | The…",
+        "url": "https://fastcompanyme.com/technology/linkedin-turns-20-an-oral-history-of-an-unlikely-champion/"
+      },
+      {
+        "title": "All Time Speakers -> Jean-Luc Vaillant",
+        "url": "https://jaoo.dk/gotocon-common-content/archives/alltimespeakers/show_speaker.jsp?OID=661"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 108,
+    "tag": "高管创业",
+    "note": "前 PayPal 运营负责人戴维·萨克斯共同创办企业社交软件 Yammer。",
+    "refs": [
+      {
+        "title": "David Sacks, Partner | Craft Ventures",
+        "url": "https://www.craftventures.com/team/david-sacks"
+      },
+      {
+        "title": "Microsoft to Acquire Yammer - Source",
+        "url": "https://news.microsoft.com/source/2012/06/26/microsoft-to-acquire-yammer"
+      }
+    ]
+  },
+  {
+    "a": 108,
+    "b": 107,
+    "tag": "创业转投资",
+    "note": "Yammer 出售给微软后，戴维·萨克斯后来参与创立 Craft Ventures，投资企业软件。",
+    "refs": [
+      {
+        "title": "David Sacks, Partner | Craft Ventures",
+        "url": "https://www.craftventures.com/team/david-sacks"
+      },
+      {
+        "title": "微软 · 2013 财年报告，企业合并附注",
+        "url": "https://www.microsoft.com/investor/reports/ar13/financial-review/notes/business-combinations/index.html"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 107,
+    "tag": "创业转投资",
+    "note": "从 PayPal 运营管理到 Yammer 创业，戴维·萨克斯后来参与发起 Craft Ventures。",
+    "refs": [
+      {
+        "title": "David Sacks, Partner | Craft Ventures",
+        "url": "https://www.craftventures.com/team/david-sacks"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 129,
+    "tag": "创业转投资",
+    "note": "彼得·蒂尔等人在 PayPal 经历并购与上市后，2005 年组建 Founders Fund。",
+    "refs": [
+      {
+        "title": "Peter Thiel - Founders Fund",
+        "url": "https://foundersfund.com/team/peter-thiel/"
+      },
+      {
+        "title": "A new rival to venture capitalists - Los Angeles Times",
+        "url": "https://www.latimes.com/archives/la-xpm-2007-dec-18-fi-founders18-story.html"
+      },
+      {
+        "title": "Nosek, Luke | Electrical & Computer Engineering | Illinois",
+        "url": "https://ece.illinois.edu/alumni/awards/yaaa/11-nosek"
+      }
+    ]
+  },
+  {
+    "a": 129,
+    "b": 160,
+    "tag": "风险投资",
+    "note": "2008 年，Founders Fund 在 SpaceX 早期火箭面临多次发射挫折时投资这家公司。",
+    "refs": [
+      {
+        "title": "Portfolio - Founders Fund",
+        "url": "https://foundersfund.com/portfolio/"
+      },
+      {
+        "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX’s IPO | Fo…",
+        "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 160,
+    "tag": "跨业创业",
+    "note": "埃隆·马斯克参与 X.com 与 PayPal 的合并，2002 年创办航天公司 SpaceX。",
+    "refs": [
+      {
+        "title": "Starting Zip2 — The Book of Elon Musk",
+        "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/starting-zip2"
+      },
+      {
+        "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX’s IPO | Fo…",
+        "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 204,
+    "tag": "连续创业",
+    "note": "PayPal 联合创始人马克斯·列夫琴在 2005 年创办照片分享公司 Slide。",
+    "refs": [
+      {
+        "title": "PayPal Founder Debuts Photo Slideshow App - BetaNews",
+        "url": "https://betanews.com/article/paypal-founder-debuts-photo-slideshow-app/"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 205,
+    "tag": "连续创业",
+    "note": "列夫琴在数字支付领域创业后，又在 HVF 探索金融、健康数据等应用。",
+    "refs": [
+      {
+        "title": "High Leverage Individual Max Levchin To Speak At TechCrunch Disrupt SF | TechCrunch",
+        "url": "https://techcrunch.com/2013/08/20/high-leverage-individual-max-levchin-to-speak-at-techcrunch-disrupt-sf/"
+      },
+      {
+        "title": "Affirm · HVF 与分拆历史",
+        "url": "https://investors.affirm.com/static-files/18f681c6-6818-4f7b-8aed-a83737a62a37#page=161"
+      }
+    ]
+  },
+  {
+    "a": 79,
+    "b": 203,
+    "tag": "连续创业",
+    "note": "马克斯·列夫琴从网络支付转向消费信贷，共同创办分期支付平台 Affirm。",
+    "refs": [
+      {
+        "title": "Max Levchin | Board Member,Management | Affirm Holdings, Inc.",
+        "url": "https://investors.affirm.com/management/max-levchin"
+      }
+    ]
+  },
+  {
+    "a": 205,
+    "b": 203,
+    "tag": "项目孵化",
+    "note": "列夫琴在 HVF 组织产品实验，Affirm 从中发展为独立的消费金融公司。",
+    "refs": [
+      {
+        "title": "Affirm · HVF 与分拆历史",
+        "url": "https://investors.affirm.com/static-files/18f681c6-6818-4f7b-8aed-a83737a62a37#page=161"
+      },
+      {
+        "title": "High Leverage Individual Max Levchin To Speak At TechCrunch Disrupt SF | TechCrunch",
+        "url": "https://techcrunch.com/2013/08/20/high-leverage-individual-max-levchin-to-speak-at-techcrunch-disrupt-sf/"
+      }
+    ]
+  },
+  {
+    "a": 204,
+    "b": 205,
+    "tag": "旧部重聚",
+    "note": "Slide 的迈克尔·黄与列夫琴再次合作，负责 HVF 孵化的健康应用 Glow。",
+    "refs": [
+      {
+        "title": "Backed With $6M, Max Levchin's Glow App For Tracking Female Fertility Debuts On The App Stor…",
+        "url": "https://techcrunch.com/2013/08/08/glow-fertility-app/"
+      },
+      {
+        "title": "High Leverage Individual Max Levchin To Speak At TechCrunch Disrupt SF | TechCrunch",
+        "url": "https://techcrunch.com/2013/08/20/high-leverage-individual-max-levchin-to-speak-at-techcrunch-disrupt-sf/"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 204,
+    "tag": "收购与关闭",
+    "note": "谷歌 2010 年收购 Slide，次年结束该部门并逐步关闭应用。",
+    "refs": [
+      {
+        "title": "Official Google Blog: Google and Slide: building a more social web",
+        "url": "https://googleblog.blogspot.com/2010/08/google-and-slide-building-more-social.html"
+      },
+      {
+        "title": "Google shutting down Slide",
+        "url": "https://phys.org/news/2011-08-google.html"
+      },
+      {
+        "title": "Google shuts down Slide, Max Levchin departs - Los Angeles Times",
+        "url": "https://www.latimes.com/archives/blogs/technology-blog/story/2011-08-26/google-shuts-down-slide-max-levchin-departs"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 137,
+    "tag": "高管流动",
+    "note": "埃里克·施密特离开 Novell 后加入 Google，帮助两位创始人管理迅速扩张的公司。",
+    "refs": [
+      {
+        "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+        "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+      },
+      {
+        "title": "Eric Schmidt - AI2050",
+        "url": "https://ai2050.schmidtsciences.org/leadership/eric-schmidt/"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 105,
+    "tag": "早期投资",
+    "note": "2005 年，红杉为 YouTube 提供首笔 350 万美元融资，支持扩充带宽和处理用户上传。",
+    "refs": [
+      {
+        "title": "YOUTUBE RECEIVES $3.5M IN FUNDING FROM SEQUOIA CAPITAL - YouTube Insider",
+        "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/?m=0"
+      },
+      {
+        "title": "YouTube首轮融资公告",
+        "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 79,
+    "tag": "共同人物",
+    "note": "鲁洛夫·博塔曾任 PayPal 财务负责人，后来成为红杉合伙人，并参与 YouTube 的早期投资。",
+    "refs": [
+      {
+        "title": "Roelof Botha | Stanford Technology Ventures Program",
+        "url": "https://stvp.stanford.edu/people/roelof-botha"
+      },
+      {
+        "title": "Roelof Botha | Board Member | Ethos",
+        "url": "https://ethos.gcs-web.com/board-member/roelof-botha"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 92,
+    "tag": "风险投资",
+    "note": "2024 年，SSI 公布 10 亿美元融资，红杉是投资机构之一。",
+    "refs": [
+      {
+        "title": "Safe Superintelligence Inc.",
+        "url": "https://ssi.inc/updates"
+      },
+      {
+        "title": "AI startup Safe Superintelligence to use Google's TPU chips for research - DCD",
+        "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 70,
+    "tag": "共同发起人",
+    "note": "红杉的莫里茨和莱昂内等参与发起 Heritage，面向长期资本配置，另有管理团队。",
+    "refs": [
+      {
+        "title": "Michael Moritz moves on, book-ending a long chapter at Sequoia Capital | TechCrunch",
+        "url": "https://techcrunch.com/2023/07/19/michael-moritz-moves-on-bookmarking-a-long-chapter-at-sequoia-capital/"
+      },
+      {
+        "title": "BAM - 2022 Management Information Circular",
+        "url": "https://bam.brookfield.com/sites/brookfield-bam-v2/files/brookfield-bam-v2/report-fillings/investor-downloads/shareholder-meeting-materials/bam-management-information-circular-may-9-2023.pdf#page=22"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 69,
+    "tag": "职业转折",
+    "note": "迈克尔·莫里茨曾任《时代》记者，报道科技企业，后来转入红杉从事风险投资。",
+    "refs": [
+      {
+        "title": "The 2007 TIME 100 - TIME",
+        "url": "https://time.com/collections/the-2007-time-100/7376151/michael-moritz/"
+      },
+      {
+        "title": "Michael Moritz | Stanford Technology Ventures Program",
+        "url": "https://stvp.stanford.edu/people/michael-moritz"
+      },
+      {
+        "title": "Michael Moritz moves on, book-ending a long chapter at Sequoia Capital | TechCrunch",
+        "url": "https://techcrunch.com/2023/07/19/michael-moritz-moves-on-bookmarking-a-long-chapter-at-sequoia-capital/"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 169,
+    "tag": "风险投资",
+    "note": "1997 年，红杉投资谢家华等人创办的横幅广告交换网络。",
+    "refs": [
+      {
+        "title": "LinkExchange | Sequoia Capital",
+        "url": "https://sequoiacap.com/companies/linkexchange"
+      },
+      {
+        "title": "Sequoia · Zappos 与 LinkExchange 的创业往事",
+        "url": "https://articles.sequoiacap.com/zappos-story"
+      }
+    ]
+  },
+  {
+    "a": 169,
+    "b": 168,
+    "tag": "连续创业",
+    "note": "出售 LinkExchange 后，谢家华先投资 Zappos，随后参与经营这家鞋类零售商。",
+    "refs": [
+      {
+        "title": "Sequoia · Zappos 与 LinkExchange 的创业往事",
+        "url": "https://articles.sequoiacap.com/zappos-story"
+      },
+      {
+        "title": "Zappos Finds the Perfect Fit",
+        "url": "https://www.harbert.auburn.edu/binaries/documents/center-for-ethical-organizational-cultures/cases/zappos.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "a": 168,
+    "b": 82,
+    "tag": "收购",
+    "note": "2009 年，亚马逊完成 Zappos 收购，保留品牌和独立团队。",
+    "refs": [
+      {
+        "title": "Amazon.com-to-Acquire-Zappos.com - US Press Center",
+        "url": "https://press.aboutamazon.com/2009/7/amazon-com-to-acquire-zappos-com"
+      },
+      {
+        "title": "Amazon.com-Acquires-Zappos.com - US Press Center",
+        "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 83,
+    "tag": "内部业务",
+    "note": "亚马逊在电商业务之外将存储与计算能力做成按需服务，形成 AWS。",
+    "refs": [
+      {
+        "title": "Our Origins",
+        "url": "https://aws.amazon.com/about-aws/our-origins/"
+      },
+      {
+        "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+        "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 151,
+    "tag": "收购",
+    "note": "亚马逊在 2004 年收购卓越网，借助原有采购和配送网络进入中国在线零售。",
+    "refs": [
+      {
+        "title": "亚马逊向SEC提交文件 称完成对卓越收购_互联网_科技时代_新浪网",
+        "url": "https://tech.sina.com.cn/i/w/2004-09-09/0807421445.shtml"
+      },
+      {
+        "title": "亚马逊7500万美元收购卓越网_手机新浪网",
+        "url": "https://finance.sina.cn/sa/2004-08-20/detail-ikkntiak8283886.d.html"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 266,
+    "tag": "早期投资",
+    "note": "亚马逊 1999 年宣布投资 Pets.com。流量与资本支持没有消除宠物用品的运费压力。",
+    "refs": [
+      {
+        "title": "Amazon.com-Announces-Investment-in-Pets.com - US Press Center",
+        "url": "https://press.aboutamazon.com/1999/3/amazon-com-announces-investment-in-pets-com"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 175,
+    "tag": "共同创办人",
+    "note": "杰夫·贝索斯创立亚马逊后另行创办蓝色起源，两项业务分别经营。",
+    "refs": [
+      {
+        "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+        "url": "https://www.biography.com/business-leaders/jeff-bezos"
+      },
+      {
+        "title": "Blue Origin: Quiet plans for spaceships | Space",
+        "url": "https://www.space.com/19584-blue-origin-quiet-plans-for-spaceships.html"
+      }
+    ]
+  },
+  {
+    "a": 82,
+    "b": 174,
+    "tag": "离职创业",
+    "note": "杰夫·贝索斯离开 D. E. Shaw 投资公司，1994 年转向在线零售创业。",
+    "refs": [
+      {
+        "title": "Bezos, Jeff 1964– | Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/bezos-jeff-1964"
+      },
+      {
+        "title": "Amazon.com, Inc. - FAQs",
+        "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+      }
+    ]
+  },
+  {
+    "a": 145,
+    "b": 174,
+    "tag": "共同创办人",
+    "note": "戴维·肖先创办量化投资公司，后另设研究机构，将计算能力用于分子研究。",
+    "refs": [
+      {
+        "title": "Who We Are – The D. E. Shaw Group",
+        "url": "https://www.deshaw.com/who-we-are"
+      },
+      {
+        "title": "D. E. Shaw Research: Core Technologies",
+        "url": "https://www.deshawresearch.com/technology.html"
+      }
+    ]
+  },
+  {
+    "a": 189,
+    "b": 171,
+    "tag": "投资与任职",
+    "note": "格雷洛克合伙人施大卫参与领英融资。领英创办人霍夫曼后来也成为格雷洛克合伙人。",
+    "refs": [
+      {
+        "title": "David Sze | Greylock",
+        "url": "https://greylock.com/team/david-sze/"
+      },
+      {
+        "title": "LinkedIn Secures $10 Million in Series B Funding Led by Greylock",
+        "url": "https://news.linkedin.com/2004/10/linkedin-secures-10-million-in-series-b-funding-led-by-greylock"
+      },
+      {
+        "title": "Reid Hoffman | Greylock",
+        "url": "https://greylock.com/team/reid-hoffman/"
+      }
+    ]
+  },
+  {
+    "a": 189,
+    "b": 60,
+    "tag": "早期投资",
+    "note": "格雷洛克的施大卫参与 Facebook 早期融资，后者后来以 Meta 为公司名。",
+    "refs": [
+      {
+        "title": "David Sze | Greylock",
+        "url": "https://greylock.com/team/david-sze/"
+      },
+      {
+        "title": "A $1 Billion Commitment to Day One | Greylock",
+        "url": "https://greylock.com/blog/announcing-greylock-17/"
+      },
+      {
+        "title": "Introducing Home and Feeds on Facebook",
+        "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+      }
+    ]
+  },
+  {
+    "a": 189,
+    "b": 156,
+    "tag": "基金出资",
+    "note": "AI Fund 在 2018 年披露首期资金，Greylock 是出资方之一。",
+    "refs": [
+      {
+        "title": "Announcing the AI Fund: Building transformative AI companies | by Andrew Ng | Medium",
+        "url": "https://medium.com/%40andrewng/announcing-the-ai-fund-building-transformative-ai-companies-55c008663072"
+      },
+      {
+        "title": "Andrew Ng officially launches his $175M AI Fund | TechCrunch",
+        "url": "https://techcrunch.com/2018/01/30/andrew-ng-officially-launches-his-175m-ai-fund/"
+      }
+    ]
+  },
+  {
+    "a": 68,
+    "b": 156,
+    "tag": "基金出资",
+    "note": "红杉是吴恩达 2018 年公布的 AI Fund 首期资金提供方之一。",
+    "refs": [
+      {
+        "title": "Announcing the AI Fund: Building transformative AI companies | by Andrew Ng | Medium",
+        "url": "https://medium.com/%40andrewng/announcing-the-ai-fund-building-transformative-ai-companies-55c008663072"
+      },
+      {
+        "title": "Andrew Ng officially launches his $175M AI Fund | TechCrunch",
+        "url": "https://techcrunch.com/2018/01/30/andrew-ng-officially-launches-his-175m-ai-fund/"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 15,
+    "tag": "首批孵化",
+    "note": "2005 年的首批 YC 暑期项目包括 Loopt，奥特曼后来回到 YC，担任总裁。",
+    "refs": [
+      {
+        "title": "Loopt:",
+        "url": "https://www.ycombinator.com/companies/loopt"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 76,
+    "tag": "早期孵化",
+    "note": "Airbnb 参加 YC 2009 年冬季批次，创始人走访纽约房东，改进展示与预订流程。",
+    "refs": [
+      {
+        "title": "The Airbnbs | Y Combinator",
+        "url": "https://www.ycombinator.com/blog/the-airbnbs"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 133,
+    "tag": "早期孵化",
+    "note": "科里森兄弟参与的拍卖管理工具 Auctomatic 进入 2007 年的 YC 项目。",
+    "refs": [
+      {
+        "title": "Auctomatic:",
+        "url": "https://www.ycombinator.com/companies/auctomatic"
+      },
+      {
+        "title": "Auctomatic launches better tools for eBay powersellers | VentureBeat",
+        "url": "https://venturebeat.com/business/auctomatic-launches-better-tools-for-ebay-powersellers"
+      }
+    ]
+  },
+  {
+    "a": 133,
+    "b": 71,
+    "tag": "再创业",
+    "note": "科里森兄弟先参与开发网店管理软件，后来把重点移向为开发者简化在线支付。",
+    "refs": [
+      {
+        "title": "Auctomatic:",
+        "url": "https://www.ycombinator.com/companies/auctomatic"
+      },
+      {
+        "title": "The Story Behind Payment Disruptor Stripe.com And Its Founder Patrick Collison | TechCrunch",
+        "url": "https://techcrunch.com/2012/05/20/the-story-behind-payment-disruptor-stripe-com-and-its-founder-patrick-collison/"
+      },
+      {
+        "title": "Stripe's 22-Year-Old Irish-Born Founder Is Just Getting Started",
+        "url": "https://www.inc.com/matthew-wong/stripe-john-collison-irish-entrepreneur-tipperary-to-silicon-valley.html"
+      }
+    ]
+  },
+  {
+    "a": 71,
+    "b": 134,
+    "tag": "创办人公益",
+    "note": "帕特里克·科里森共同发起 Arc Institute，在支付公司以外支持长期科研。",
+    "refs": [
+      {
+        "title": "Introducing Arc Institute | Arc Institute",
+        "url": "https://arcinstitute.org/news/introducing-arc-institute"
+      },
+      {
+        "title": "The Story Behind Payment Disruptor Stripe.com And Its Founder Patrick Collison | TechCrunch",
+        "url": "https://techcrunch.com/2012/05/20/the-story-behind-payment-disruptor-stripe-com-and-its-founder-patrick-collison/"
+      }
+    ]
+  },
+  {
+    "a": 134,
+    "b": 9,
+    "tag": "学术合作",
+    "note": "Arc Institute 创办时与斯坦福、加州大学伯克利分校和旧金山分校建立合作。",
+    "refs": [
+      {
+        "title": "Introducing Arc Institute | Arc Institute",
+        "url": "https://arcinstitute.org/news/introducing-arc-institute"
+      },
+      {
+        "title": "Arc Institute Announces New Cohort of Investigators to Accelerate Biomedical Research | Arc…",
+        "url": "https://arcinstitute.org/news/faculty-announcement-2024"
+      }
+    ]
+  },
+  {
+    "a": 16,
+    "b": 215,
+    "tag": "创办团队",
+    "note": "格雷厄姆、莫里斯与布莱克韦尔都参与过 Viaweb，后来与利文斯顿共同建立 YC。",
+    "refs": [
+      {
+        "title": "People | Y Combinator",
+        "url": "https://www.ycombinator.com/people.html"
+      },
+      {
+        "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+        "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+      }
+    ]
+  },
+  {
+    "a": 104,
+    "b": 215,
+    "tag": "收购",
+    "note": "雅虎于 1998 年收购 Viaweb，其浏览器开店工具成为 Yahoo Store。",
+    "refs": [
+      {
+        "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+        "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+      },
+      {
+        "title": "Yahoo Buys Portal-Puzzle Piece | WIRED",
+        "url": "https://www.wired.com/1998/06/yahoo-buys-portal-puzzle-piece/"
+      }
+    ]
+  },
+  {
+    "a": 104,
+    "b": 188,
+    "tag": "并购",
+    "note": "2021 年，阿波罗旗下基金完成 Verizon Media 收购，业务恢复使用 Yahoo 品牌。",
+    "refs": [
+      {
+        "title": "Apollo Funds Complete Acquisition of Yahoo | Yahoo Inc.",
+        "url": "https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo"
+      },
+      {
+        "title": "Yahoo",
+        "url": "https://en.wikipedia.org/wiki/Yahoo"
+      }
+    ]
+  },
+  {
+    "a": 164,
+    "b": 73,
+    "tag": "团队收购",
+    "note": "Twitter 于 2012 年收购 Posterous，团队转入 Twitter，原博客服务次年关闭。",
+    "refs": [
+      {
+        "title": "Twitter Acquires Simplified Blogging Platform Posterous | BetaKit",
+        "url": "https://betakit.com/twitter-acquires-simplified-blogging-platform-posterous/"
+      },
+      {
+        "title": "Posterous Finds A Home In The Arms Of Twitter | TechCrunch",
+        "url": "https://techcrunch.com/2012/03/12/posterous-finds-a-home-in-the-arms-of-twitter/"
+      },
+      {
+        "title": "Posterous Will Shut Down On April 30th, Co-Founder Garry Tan Launches Posthaven To Save Your…",
+        "url": "https://techcrunch.com/2013/02/15/posterous-will-shut-down-on-april-30th-co-founder-garry-tan-launches-posthaven-to-save-your-sites/"
+      }
+    ]
+  },
+  {
+    "a": 164,
+    "b": 187,
+    "tag": "共同创办人",
+    "note": "杰克·多尔西参与创办 Twitter，也与吉姆·麦凯尔维共同发起后来的 Block。",
+    "refs": [
+      {
+        "title": "Square · 2015 年首次公开发行招股书",
+        "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312515382249/d937622d424b41.pdf#page=27"
+      },
+      {
+        "title": "Jack Dorsey, Block Chairman and Co-Founder: news and profile | The Block",
+        "url": "https://www.theblock.co/people/jack-dorsey"
+      },
+      {
+        "title": "Block, Inc. (Proxy)",
+        "url": "https://s29.q4cdn.com/628966176/files/doc_financials/2026/ar/Block-Inc-Proxy-Final.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "a": 42,
+    "b": 43,
+    "tag": "团队创业",
+    "note": "安德森与霍洛维茨在网景共事后，于 1999 年参与创立互联网基础设施公司 Loudcloud。",
+    "refs": [
+      {
+        "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+        "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+      },
+      {
+        "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+        "url": "https://a16z.com/author/ben-horowitz/"
+      }
+    ]
+  },
+  {
+    "a": 43,
+    "b": 44,
+    "tag": "业务转型",
+    "note": "2002 年 8 月，Loudcloud 先更名为 Opsware，次日将托管业务交割给 EDS。买方同时签约成为软件客户。",
+    "refs": [
+      {
+        "title": "Opsware · 公司更名和出售托管业务的登记文件",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100813/000101287002004020/ds3a.htm"
+      },
+      {
+        "title": "Loudcloud · 托管部门出售后的净款估算",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100813/000102140802014587/d10ka.htm"
+      }
+    ]
+  },
+  {
+    "a": 44,
+    "b": 41,
+    "tag": "创业转投资",
+    "note": "Opsware 出售给惠普后，安德森与霍洛维茨共同创办风险投资机构 a16z。",
+    "refs": [
+      {
+        "title": "HP Closes Opsware Acquisition | WebWire",
+        "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+      },
+      {
+        "title": "About | Andreessen Horowitz",
+        "url": "https://a16z.com/about/"
+      },
+      {
+        "title": "New Funds, New Era | Andreessen Horowitz",
+        "url": "https://a16z.com/new-funds-new-era/"
+      },
+      {
+        "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+        "url": "https://a16z.com/author/ben-horowitz/"
+      }
+    ]
+  },
+  {
+    "a": 42,
+    "b": 41,
+    "tag": "共同人物",
+    "note": "网景联合创办人安德森和曾在网景工作的霍洛维茨，又共同经历了 Loudcloud 和创投机构 a16z 的创业。",
+    "refs": [
+      {
+        "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+        "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+      },
+      {
+        "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+        "url": "https://a16z.com/author/ben-horowitz/"
+      },
+      {
+        "title": "About | Andreessen Horowitz",
+        "url": "https://a16z.com/about/"
+      }
+    ]
+  },
+  {
+    "a": 41,
+    "b": 92,
+    "tag": "风险投资",
+    "note": "a16z 参与了 SSI 在 2024 年公布的首轮大规模融资。",
+    "refs": [
+      {
+        "title": "Safe Superintelligence Inc.",
+        "url": "https://ssi.inc/updates"
+      },
+      {
+        "title": "AI startup Safe Superintelligence to use Google's TPU chips for research - DCD",
+        "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+      }
+    ]
+  },
+  {
+    "a": 95,
+    "b": 129,
+    "tag": "合伙人流动",
+    "note": "基思·拉博伊斯从科斯拉创投转到 Founders Fund，2024 年回到科斯拉创投。",
+    "refs": [
+      {
+        "title": "Why Keith Rabois just left Founders Fund for Khosla Ventures | TechCrunch",
+        "url": "https://techcrunch.com/2024/01/09/keith-rabois-dishes-on-his-surprising-return-to-khosla-ventures-after-leaving-the-firm-in-2019-for-founders-fund/"
+      },
+      {
+        "title": "Scoop: Keith Rabois leaving Khosla Ventures for Founders Fund",
+        "url": "https://www.axios.com/2019/02/20/keith-rabois-leaving-khosla-ventures-founders-fund-peter-thiel"
+      }
+    ]
+  },
+  {
+    "a": 192,
+    "b": 189,
+    "tag": "共同人物",
+    "note": "格雷洛克合伙人里德·霍夫曼与苏莱曼等联合创立 Inflection AI。",
+    "refs": [
+      {
+        "title": "Full text decision",
+        "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+      },
+      {
+        "title": "Reid Hoffman | Greylock",
+        "url": "https://greylock.com/team/reid-hoffman/"
+      }
+    ]
+  },
+  {
+    "a": 155,
+    "b": 154,
+    "tag": "共同人物",
+    "note": "Coursera 联合创始人吴恩达后来曾任百度首席科学家，组织深度学习研究。",
+    "refs": [
+      {
+        "title": "Baidu Opens Silicon Valley Lab, Appoints Andrew Ng as Head of Baidu Research | Baidu Inc",
+        "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-opens-silicon-valley-lab-appoints-andrew-ng-head-baidu/"
+      },
+      {
+        "title": "Coursera’s Mission, Vision, and Commitment to Our Community | Coursera",
+        "url": "https://about.coursera.org/About/"
+      }
+    ]
+  },
+  {
+    "a": 155,
+    "b": 153,
+    "tag": "离职创业",
+    "note": "吴恩达在 2017 年离开百度，同年推出面向机器学习实践的 DeepLearning.AI。",
+    "refs": [
+      {
+        "title": "Andrew Ng announces Deeplearning.ai, his new venture after leaving Baidu | TechCrunch",
+        "url": "https://techcrunch.com/2017/06/23/deeplearning/"
+      },
+      {
+        "title": "Andrew Ng: Announcing My New Deep Learning Specialization on Coursera - Coursera Blog",
+        "url": "https://blog.coursera.org/andrew-ng-announcing-new-deep-learning-specialization-coursera/"
+      }
+    ]
+  },
+  {
+    "a": 9,
+    "b": 154,
+    "tag": "校园创业",
+    "note": "吴恩达与达芙妮·科勒把斯坦福的在线教学实验发展为独立的课程平台。",
+    "refs": [
+      {
+        "title": "Coursera’s Mission, Vision, and Commitment to Our Community | Coursera",
+        "url": "https://about.coursera.org/About/"
+      },
+      {
+        "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+        "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+      }
+    ]
+  },
+  {
+    "a": 153,
+    "b": 156,
+    "tag": "共同创办人",
+    "note": "吴恩达分别经营技术课程项目和创业基金，以教学与投资两种方式发展 AI 应用。",
+    "refs": [
+      {
+        "title": "Andrew Ng: Announcing My New Deep Learning Specialization on Coursera - Coursera Blog",
+        "url": "https://blog.coursera.org/andrew-ng-announcing-new-deep-learning-specialization-coursera/"
+      },
+      {
+        "title": "Announcing the AI Fund: Building transformative AI companies | by Andrew Ng | Medium",
+        "url": "https://medium.com/%40andrewng/announcing-the-ai-fund-building-transformative-ai-companies-55c008663072"
+      }
+    ]
+  },
+  {
+    "a": 277,
+    "b": 278,
+    "tag": "高管创业",
+    "note": "马克·贝尼奥夫在甲骨文工作多年，1999 年起转向通过互联网交付客户管理软件。",
+    "refs": [
+      {
+        "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+        "url": "https://www.salesforce.com/company/our-story/"
+      }
+    ]
+  },
+  {
+    "a": 277,
+    "b": 283,
+    "tag": "工程师创业",
+    "note": "蒂埃里·克鲁阿内斯等人从数据库行业走出，共同创办面向云端的数据仓库公司 Snowflake。",
+    "refs": [
+      {
+        "title": "Thierry Cruanes",
+        "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+      },
+      {
+        "title": "Continuously Improving Developer Productivity at Snowflake",
+        "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+      }
+    ]
+  },
+  {
+    "a": 279,
+    "b": 284,
+    "tag": "收购未果",
+    "note": "2022 年 Adobe 拟收购 Figma，双方在次年因监管审批障碍终止协议，Figma 继续独立发展。",
+    "refs": [
+      {
+        "title": "Adobe to Acquire Figma",
+        "url": "https://news.adobe.com/news/news-details/2022/adobe-to-acquire-figma"
+      },
+      {
+        "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+        "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+      }
+    ]
+  },
+  {
+    "a": 238,
+    "b": 237,
+    "tag": "离职创业",
+    "note": "吉里什·马特鲁布塔姆曾在 Zoho 工作，离职后在金奈共同创立 Freshdesk，后更名 Freshworks。",
+    "refs": [
+      {
+        "title": "The Freshdesk Story: Where and How it All Started | The Works | Freshworks",
+        "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/"
+      }
+    ]
+  },
+  {
+    "a": 109,
+    "b": 110,
+    "tag": "连续创业",
+    "note": "丹尼尔·埃克出售广告技术公司 Advertigo 后，与收购方的马丁·洛伦特松一起创办 Spotify。",
+    "refs": [
+      {
+        "title": "Daniel Ek, Spotify - Music Business Worldwide",
+        "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+      }
+    ]
+  },
+  {
+    "a": 66,
+    "b": 67,
+    "tag": "产品源流",
+    "note": "珀金斯与奥布雷希特从学校年鉴排版开始试验在线协作设计，后来与亚当斯共同创办 Canva。",
+    "refs": [
+      {
+        "title": "21 Questions from Aussie Startups: Highs, lows & lessons learned during Canva’s journey so f…",
+        "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-1/"
+      },
+      {
+        "title": "800K Users in One Year With SaaS Product-Led Growth",
+        "url": "https://saasclub.io/podcast/melanie-perkins-canva/"
+      }
+    ]
+  },
+  {
+    "a": 166,
+    "b": 274,
+    "tag": "竞争与转型",
+    "note": "百视达上线邮寄租碟与 Netflix 竞争。Netflix 进一步转向流媒体，百视达长期承受门店与债务压力。",
+    "refs": [
+      {
+        "title": "First Blockbuster store opens | October 19, 1985 | HISTORY",
+        "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+      },
+      {
+        "title": "Blockbuster 向美国证交会提交的在线租赁业务报道",
+        "url": "https://www.sec.gov/Archives/edgar/data/905895/000119312505049476/d425.htm"
+      },
+      {
+        "title": "About Netflix",
+        "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+      }
+    ]
+  },
+  {
+    "a": 166,
+    "b": 267,
+    "tag": "商业对照",
+    "note": "两家平台都尝试订阅视频，Netflix 扩大了设备与内容供给，Quibi 早期把使用场景集中在手机短视频。",
+    "refs": [
+      {
+        "title": "About Netflix",
+        "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+      },
+      {
+        "title": "The short, strange life of Quibi | TechCrunch",
+        "url": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi/"
+      },
+      {
+        "title": "Quibi Bets On a Future of Quick Clips and Tiny Screens | WIRED",
+        "url": "https://www.wired.com/story/hollywood-bets-on-a-future-of-quick-clips-and-tiny-screens/"
+      }
+    ]
+  },
+  {
+    "a": 265,
+    "b": 266,
+    "tag": "成本对照",
+    "note": "Webvan 先建大型自动化仓库，Pets.com 承担重货运费。在订单密度和毛利不足时，两种成本都难摊薄。",
+    "refs": [
+      {
+        "title": "Webvan signs deal with Bechtel",
+        "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+      },
+      {
+        "title": "IPET Holdings（原 Pets.com）· 2000 年 10-K，公司设立、融资和清算",
+        "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt"
+      },
+      {
+        "title": "Julie Wainwright talks of Pets.com, Internet's evolution",
+        "url": "https://www.houstonchronicle.com/tech/article/Julie-Wainwright-talks-of-Pets-com-Internet-s-5565736.php"
+      }
+    ]
+  },
+  {
+    "a": 272,
+    "b": 265,
+    "tag": "扩张对照",
+    "note": "Boo.com 同时开发跨国零售网站与多市场服务，Webvan 提前订购自动化仓库。两家都在验证需求前投入大量固定支出。",
+    "refs": [
+      {
+        "title": "Boo hoo : a dot-com story from concept to catastrophe | WorldCat.org",
+        "url": "https://search.worldcat.org/title/Boo-hoo-%3A-a-dot-com-story-from-concept-to-catastrophe/oclc/654682173"
+      },
+      {
+        "title": "Webvan signs deal with Bechtel",
+        "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+      },
+      {
+        "title": "Boo.com's spectactular bankruptcy | Internetmuseum",
+        "url": "https://internetmuseum.se/tidslinjen/boo-coms-spectactular-bankruptcy/"
+      }
+    ]
+  },
+  {
+    "a": 268,
+    "b": 270,
+    "tag": "硬件对照",
+    "note": "Juicero 的机器依赖专用耗材，Jawbone 手环早期故障引发退款。售出设备后的履约与服务都影响现金流。",
+    "refs": [
+      {
+        "title": "Juicero Cuts Staff, Evans Steps Back - BevNET.com",
+        "url": "https://www.bevnet.com/news/2017/juicero-cuts-staff-evans-steps-back/"
+      },
+      {
+        "title": "Jawbone announces Up refund program | Macworld",
+        "url": "https://www.macworld.com/article/215645/jawbone_announces_up_refund_program.html"
+      }
+    ]
+  },
+  {
+    "a": 155,
+    "b": 299,
+    "tag": "人才流动",
+    "note": "穆荣均在百度做过软件工程和项目管理。他后来和王兴共同创办饭否，再一起创业做美团。",
+    "refs": [
+      {
+        "title": "DIRECTORS AND SENIOR MANAGEMENT",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0417/2020041700013.pdf#page=43"
+      }
+    ]
+  },
+  {
+    "a": 25,
+    "b": 300,
+    "tag": "人才流动",
+    "note": "黄峥曾在谷歌总部工作并参与组建中国团队。早期研究伙伴陈磊也曾在谷歌实习，两人后来参与创办拼多多。",
+    "refs": [
+      {
+        "title": "ELECTION OF DIRECTORS",
+        "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+      },
+      {
+        "title": "拼多多 · 首次公开发行与上市时间",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+      },
+      {
+        "title": "Cost-Based Labeling of Groups of Mass Spectra · SIGMOD 2004",
+        "url": "https://doi.org/10.1145/1007568.1007589"
+      }
+    ]
+  }
+]

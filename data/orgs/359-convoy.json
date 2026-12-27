@@ -1,0 +1,148 @@
+{
+  "id": 359,
+  "name": "Convoy",
+  "zh": "数字货运平台 Convoy",
+  "other": [],
+  "hub": "ashes",
+  "city": "西雅图",
+  "field": "公路物流",
+  "state": "停业",
+  "until": "2023",
+  "dead": true,
+  "changed": false,
+  "title": "卡车的空驶里程减少了，平台还能赚多少",
+  "story": "卡车卸货后常要空车开回去。Convoy 想把下一票货在司机到站之前就匹配好，让货主更快拿到报价。货运市场下行时，货主把一部分订单交回自营车队，留给经纪平台的业务缩水。管理层称，融资收紧又让公司没能等到买家。原经纪业务停了，货物匹配软件却经历了两次转手。",
+  "refs": [
+    {
+      "title": "Convoy raises $2.5M from Jeff Bezos, Marc Benioff, others for new on-demand trucking startup…",
+      "url": "https://www.geekwire.com/2015/convoy-raises-2-5m-from-jeff-bezos-marc-benioff-others-for-new-on-demand-trucking-startup/"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Trucking startup Convoy reaches $1B valuation after huge $185M investment led by Google VC a…",
+      "url": "https://www.geekwire.com/2018/trucking-startup-convoy-reaches-1b-valuation-huge-198m-investment-led-google-vc-arm/"
+    },
+    {
+      "title": "Convoy valued at $3.8B after raising $260M to hit the gas on digital freight marketplace – G…",
+      "url": "https://www.geekwire.com/2022/convoy-valued-at-3-8b-after-raising-260m-to-hit-the-gas-on-digital-freight-marketplace/"
+    },
+    {
+      "title": "Convoy collapse: Read CEO's memo detailing sudden shutdown of Seattle trucking startup – Gee…",
+      "url": "https://www.geekwire.com/2023/convoy-collapse-read-ceos-memo-detailing-sudden-shutdown-of-seattle-trucking-startup/"
+    },
+    {
+      "title": "Convoy Shuts Down After Failing to Find Buyer - TT",
+      "url": "https://www.ttnews.com/articles/convoy-stops-orders-cuts-jobs"
+    },
+    {
+      "title": "Update on Flexport’s Trucking Business | Flexport",
+      "url": "https://www.flexport.com/blog/update-on-flexports-trucking-business/"
+    },
+    {
+      "title": "Why We Bought, Built, and Sold the Convoy Platform | Flexport",
+      "url": "https://www.flexport.com/blog/why-we-bought-built-and-sold-the-convoy-platform/"
+    },
+    {
+      "title": "History - DAT",
+      "url": "https://www.dat.com/company/history"
+    },
+    {
+      "title": "Convoy co-founder Grant Goodale to step down from trucking marketplace startup after 8 years…",
+      "url": "https://www.geekwire.com/2023/convoy-co-founder-grant-goodale-to-step-down-from-trucking-marketplace-startup-by-end-of-month/"
+    }
+  ],
+  "links": [
+    82,
+    29,
+    350,
+    352,
+    51
+  ],
+  "metric": "2022 年 4 月 · 1.6 亿美元股权融资，另有 1 亿美元风险债务",
+  "cast": [
+    {
+      "slug": "dan-lewis",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，推动货运经纪数字化，并在停业时向员工说明出售谈判和融资困境。"
+    },
+    {
+      "slug": "grant-goodale",
+      "kind": "^",
+      "role": "联合创始人，负责早期技术团队与货运匹配产品建设。"
+    },
+    {
+      "slug": "barry-diller",
+      "kind": "?",
+      "role": "早期个人投资人之一，同时也是在线电视项目 Aereo 的支持者。"
+    },
+    {
+      "slug": "jeff-bezos",
+      "kind": "?",
+      "role": "通过个人投资机构 Bezos Expeditions 参与早期投资。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015.04",
+      "text": "曾在亚马逊工作的丹·刘易斯和格兰特·古德尔创办公司，试图用手机和实时数据降低货主与承运人匹配的成本。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2015.10",
+      "text": "宣布融资 250 万美元。投资者包括贝索斯旗下的 Bezos Expeditions。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018.09",
+      "text": "由 Alphabet 旗下 CapitalG 领投的 1.85 亿美元融资使估值达到 10 亿美元。CapitalG 的戴维·拉维加入董事会。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "宣布筹集 2.6 亿美元，其中 1.6 亿为股权融资，另有 1 亿美元风险债务。两种资金对未来现金流的要求不同。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.10",
+      "text": "停止原有运营。刘易斯在内部信中把停业归因于货运市场下行、资本收紧，以及未能及时找到收购方。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2023.11.01",
+      "text": "Flexport 公布接手平台技术与部分团队的安排，决定沿用技术，重新设计货运业务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2024.02",
+      "text": "Flexport 重新推出 Convoy 数字货运平台。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025.07.28",
+      "text": "Flexport 宣布向 DAT Freight & Analytics 出售平台。DAT 在公司史中记录了这次收购。",
+      "refs": [
+        8,
+        9
+      ]
+    }
+  ]
+}

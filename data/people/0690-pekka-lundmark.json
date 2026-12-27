@@ -1,0 +1,122 @@
+{
+  "slug": "pekka-lundmark",
+  "name": "Pekka Lundmark",
+  "zh": "佩卡·伦德马克",
+  "role": "前 CEO，任内推进网络基础设施业务和光通信收购。",
+  "org": "Nokia",
+  "orgZh": "诺基亚",
+  "field": "通信网络",
+  "hub": "埃斯波",
+  "summary": "伦德马克在诺基亚经历过两段相隔二十年的职业生涯。第一次在移动通信扩张期负责网络战略，第二次回归时，公司已出售手机业务。他接手的是一家依靠无线、固定与光传输设备服务运营商的企业。",
+  "oids": [
+    225
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Pekka Lundmark appointed President and CEO of Nokia; Rajeev Suri to step down after more tha…",
+      "url": "https://www.nokia.com/newsroom/pekka-lundmark-appointed-president-and-ceo-of-nokia-rajeev-suri-to-step-down-after-more-than-a-decade-as-president-and-ceo-of-nokia-and-nokia-siemens-networks/"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Biographical details of the current members of the Nokia Group Leadership Team",
+      "url": "https://www.nokia.com/sites/default/files/2026-02/corporate-governance-statement-2023.pdf#page=18"
+    },
+    {
+      "title": "SE CV Executive v2 (English, tabular)",
+      "url": "https://assets.siemens-energy.com/dam/26b3d021-dca4-47a1-8fc9-b4eb009e3e16/lundmark-pekka-cv-en-pdf_Original%20file.pdf#page=1"
+    },
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_form_20-f_2014_1.pdf#page=128"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf#page=21"
+    },
+    {
+      "title": "Nokia Annual Report on Form 20-F 2022",
+      "url": "https://www.nokia.com/system/files/2023-03/nokia-form-20-f-2022.pdf#page=16"
+    },
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_annual_accounts_2015.pdf#page=107"
+    },
+    {
+      "title": "Nokia completes acquisition of Infinera to create innovation powerhouse in optical networks,…",
+      "url": "https://www.nokia.com/newsroom/nokia-completes-acquisition-of-infinera-to-create-innovation-powerhouse-in-optical-networks-with-the-scale-to-power-the-data-center-revolution/"
+    },
+    {
+      "title": "Nokia in 2024",
+      "url": "https://www.nokia.com/system/files/2025-04/nokia-annual-report-2024_1.pdf#page=283"
+    },
+    {
+      "title": "Apple’s Peter Oppenheimer to Retire at the End of September - Apple",
+      "url": "https://www.apple.com/newsroom/2014/03/04Apples-Peter-Oppenheimer-to-Retire-at-the-End-of-September/"
+    },
+    {
+      "title": "诺基亚 · 2006 年报中的公司沿革",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/06-form20-f-08-pdf.pdf#page=29"
+    },
+    {
+      "title": "诺基亚 · 2026 年第三季度财报",
+      "url": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/"
+    }
+  ],
+  "timeline": [
+    [
+      "1990–2000",
+      "在诺基亚担任多个职务，包括网络业务战略与业务发展副总裁。"
+    ],
+    [
+      "2002–2004",
+      "任 Hackman 总裁兼 CEO。"
+    ],
+    [
+      "2005–2015",
+      "领导起重设备制造商 Konecranes。"
+    ],
+    [
+      "2015–2020",
+      "执掌能源企业 Fortum。"
+    ],
+    [
+      "2020–2025",
+      "回到诺基亚任 CEO，2025 年 3 月末交接。"
+    ],
+    [
+      "2026.10",
+      "进入西门子能源监事会。"
+    ]
+  ],
+  "works": [
+    [
+      "通信基础设施",
+      "把设备制造、能源和工业客户方面的经验带回诺基亚，任内拓展光网络业务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 任命档案",
+      "title": "Pekka Lundmark appointed President and CEO of Nokia",
+      "desc": "附有早期诺基亚、工业设备与能源行业的分段任职履历。",
+      "url": "https://www.nokia.com/newsroom/pekka-lundmark-appointed-president-and-ceo-of-nokia-rajeev-suri-to-step-down-after-more-than-a-decade-as-president-and-ceo-of-nokia-and-nokia-siemens-networks/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1988 年在赫尔辛基工业大学技术物理系获理学硕士学位。",
+  "headline": "诺基亚前 CEO、西门子能源监事",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:High-level_Conference_on_Energy_%27Europe%E2%80%99s_Future_Electricity_Market%27_Pekka_Lundmark_(36489617004).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "EU2017EE Estonian Presidency"
+  },
+  "pic": "portraits/pekka-lundmark.jpg"
+}

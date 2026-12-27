@@ -1,0 +1,90 @@
+{
+  "slug": "mike-fehr",
+  "name": "Mike Fehr",
+  "zh": "迈克·费尔",
+  "role": "现列为发电及开发高级副总裁，负责可再生能源和火力发电机组的运营。",
+  "org": "MidAmerican Energy",
+  "orgZh": "中美能源公司",
+  "field": "公用事业",
+  "hub": "得梅因",
+  "summary": "费尔负责的电力系统既有风电等可再生能源，也有火力发电机组。全年风光发电量达到某一用电目标后，调度人员仍要让每个时段的发电和用电保持平衡。他在美国能源部访谈中解释过两种统计口径的区别。",
+  "oids": [
+    81
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "MidAmerican Energy Leadership Team",
+      "url": "https://www.midamericanenergy.com/media/pdf/ourleadershipexecutivebios.pdf#page=2"
+    },
+    {
+      "title": "Mike Fehr interview",
+      "url": "https://www.energy.gov/sites/default/files/2023-12/29-10-2021_224_iowas-wind-power-boom-transcript.pdf#page=1"
+    },
+    {
+      "title": "中美能源 · 设立与重组记录",
+      "url": "https://www.brkenergy.com/assets/upload/financial-filing/BHE%2012.31.17%20Form%2010-K_FINAL.pdf#page=21"
+    },
+    {
+      "title": "About our company",
+      "url": "https://www.midamericanenergy.com/aboutourcompany"
+    },
+    {
+      "title": "MidAmerican served Iowa customers’ electricity demand with 100% renewable energy in 2022",
+      "url": "https://www.midamericanenergy.com/newsroom/2023-wind-generation-100-pct-in-2022"
+    },
+    {
+      "title": "GreenAdvantage",
+      "url": "https://www.midamericanenergy.com/green-advantage"
+    },
+    {
+      "title": "MidAmerican Energy Company : Berkshire Hathaway Energy",
+      "url": "https://www.brkenergy.com/our-businesses/midamerican-energy-company"
+    },
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+    },
+    {
+      "title": "MidAmerican outlines long-term plan to meet growing electricity demand and maintain affordab…",
+      "url": "https://www.midamericanenergy.com/newsroom/2026-res-report"
+    }
+  ],
+  "timeline": [
+    [
+      "能源部访谈",
+      "接受访问时任可再生能源发电与合规业务高级副总裁。"
+    ],
+    [
+      "公司履历",
+      "公司领导团队页面列其为发电及开发高级副总裁，管理可再生能源与火力发电资产。"
+    ]
+  ],
+  "works": [
+    [
+      "发电资产运营",
+      "安排多类机组的运行与长期管理计划。"
+    ],
+    [
+      "风电发展",
+      "参与推进爱荷华州风电项目，解释年度可再生能源目标与实时供电之间的关系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · 美国能源部",
+      "title": "Mike Fehr 访谈",
+      "desc": "讨论风电场扩建、机组运行和年度用电统计。",
+      "url": "https://www.energy.gov/sites/default/files/2023-12/29-10-2021_224_iowas-wind-power-boom-transcript.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "发电及开发高级副总裁",
+  "direct": 2
+}

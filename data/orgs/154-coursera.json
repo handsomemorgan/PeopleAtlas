@@ -1,0 +1,146 @@
+{
+  "id": 154,
+  "name": "Coursera",
+  "zh": "在线学习平台",
+  "other": [],
+  "hub": "orbit",
+  "city": "山景城",
+  "field": "数字教育",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把大学课程和职业技能课放在同一平台",
+  "story": "早期公开课让全球学习者能直接听到大学教师授课。平台后来把收费环节移到证书、在线学位和企业培训。与 Udemy 合并后，大学与企业设计的长期课程、独立讲师快速更新的技能短课，开始共同服务个人学习和企业采购。",
+  "refs": [
+    {
+      "title": "Coursera’s Mission, Vision, and Commitment to Our Community | Coursera",
+      "url": "https://about.coursera.org/About/"
+    },
+    {
+      "title": "Press coverage, announcements, insights, and news | Coursera",
+      "url": "https://www.coursera.org/about/press"
+    },
+    {
+      "title": "Coursera, Inc. - Coursera Completes Combination with Udemy to Build the World’s Most Compreh…",
+      "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/default.aspx"
+    },
+    {
+      "title": "How the Coursera and Udemy combination will impact Coursera learners - Coursera Blog",
+      "url": "https://blog.coursera.org/how-the-coursera-and-udemy-combination-will-impact-coursera-learners/"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Daphne Koller: Announcing the first MBA on Coursera from the University of Illinois - Course…",
+      "url": "https://blog.coursera.org/daphne-koller-announcing-the-first-mba-on/"
+    },
+    {
+      "title": "Coursera for Campus: A New Way to Help Universities Everywhere Deliver Job-Relevant Learning…",
+      "url": "https://blog.coursera.org/coursera-for-campus-a-new-way-to-help-universities-everywhere-deliver-job-relevant-learning/"
+    },
+    {
+      "title": "Coursera, Inc. - Coursera Announces Pricing of Initial Public Offering",
+      "url": "https://investor.coursera.com/news/news-details/2021/Coursera-Announces-Pricing-of-Initial-Public-Offering/default.aspx"
+    },
+    {
+      "title": "Coursera, Inc. - Coursera Completes Combination with Udemy to Build the World’s Most Compreh…",
+      "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Completes-Combination-with-Udemy-to-Build-the-Worlds-Most-Comprehensive-Skills-Platform/"
+    },
+    {
+      "title": "Coursera, Inc. - Coursera Reports Third Quarter 2026 Financial Results",
+      "url": "https://investor.coursera.com/news/news-details/2026/Coursera-Reports-Third-Quarter-2026-Financial-Results/"
+    }
+  ],
+  "links": [
+    153,
+    9,
+    156,
+    155
+  ],
+  "metric": "2026 年合并公告口径 · 约 2.9 亿名学习者",
+  "cast": [
+    {
+      "slug": "andrew-ng",
+      "kind": "*",
+      "role": "联合创始人，参与早期在线教学技术和面向全球学习者的课程设计。"
+    },
+    {
+      "slug": "daphne-koller",
+      "kind": "^",
+      "role": "联合创始人、前总裁，把斯坦福的在线课程实验推广至多所大学。"
+    },
+    {
+      "slug": "greg-hart",
+      "kind": "*",
+      "role": "2025 年接任 CEO，推进平台与 Udemy 的业务整合。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "斯坦福教师达芙妮·科勒和吴恩达创立 Coursera，组织大学上线课程。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2015.05",
+      "text": "与伊利诺伊大学公布在线 MBA 项目，课程平台开始承接完整的研究生学位路径。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2019.10",
+      "text": "推出 Coursera for Campus，让大学可以把平台上的职业技能课程引入校内教学。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2021.03",
+      "text": "转为公益目的公司并在纽约证券交易所上市，把扩大教育可及性写入公司目标。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2025.12.17",
+      "text": "宣布拟与 Udemy 合并，希望在大学课程之外吸收独立讲师网络。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.04.09",
+      "text": "双方股东批准合并。两家公司的课程和企业客户将在交割后进入同一集团。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.05.11",
+      "text": "公司宣布完成合并。双方平台累计覆盖超过 2.9 亿名学习者和约 1.8 万家企业客户，其中包含免费学习者。",
+      "refs": [
+        3,
+        10
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "合并后首个完整季度收入为 3.767 亿美元。上年同期的比较基数仅含原 Coursera 业务。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

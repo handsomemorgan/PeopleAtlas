@@ -1,0 +1,451 @@
+{
+  "id": 341,
+  "name": "MIT",
+  "zh": "麻省理工学院",
+  "other": [],
+  "hub": "orbit",
+  "city": "剑桥 · 马萨诸塞州",
+  "field": "大学与工程研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把实验室的问题带到工厂和企业",
+  "story": "麻省理工学院创办时就强调将科学原理和实际工程放进同一套教育体系。二战期间，辐射实验室展示了集中跨学科团队攻关的能力。战后，实验室又成为创业的起点，机器人和生物医药领域都能看到教师把研究能力带入企业的案例。",
+  "refs": [
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "links": [
+    340,
+    338,
+    286,
+    342,
+    213,
+    344,
+    88,
+    349,
+    215,
+    145
+  ],
+  "metric": "2025 年启动生成式 AI 影响联盟和 QMIT",
+  "cast": [
+    {
+      "slug": "sally-kornbluth",
+      "kind": "*",
+      "role": "受过细胞生物学训练，曾任杜克大学教务长，2023 年接掌麻省理工学院。"
+    },
+    {
+      "slug": "william-barton-rogers",
+      "kind": "!",
+      "role": "创校者，主张以实验、科学与实用工程结合的模式办学。"
+    },
+    {
+      "slug": "robert-langer",
+      "kind": "+",
+      "role": "化学工程教授，长期从事材料与医学交叉研究，参与创办 Moderna。"
+    },
+    {
+      "slug": "marc-raibert",
+      "kind": "-",
+      "role": "主持腿足机器人研究，带领实验室成员走向企业研发。"
+    },
+    {
+      "slug": "michael-truell",
+      "kind": "?",
+      "role": "与三位同学共同创办开发 Cursor 的 Anysphere。"
+    },
+    {
+      "slug": "c-s-venkatakrishnan",
+      "kind": "?",
+      "role": "在校完成本科、硕士与博士阶段的学习，后转入银行风险和市场业务。"
+    },
+    {
+      "slug": "claude-shannon",
+      "kind": "%",
+      "role": "在校期间研究继电器电路与布尔代数，后来回校任教。"
+    },
+    {
+      "slug": "ken-olsen",
+      "kind": "%",
+      "role": "在林肯实验室参与计算机研制，随后创办 DEC。"
+    },
+    {
+      "slug": "harlan-anderson",
+      "kind": "%",
+      "role": "1951 年加入数字计算机实验室，与肯·奥尔森一起走向小型计算机创业。"
+    },
+    {
+      "slug": "robert-tappan-morris",
+      "kind": "+",
+      "role": "任电气工程与计算机科学教授、CSAIL 研究成员，研究分布式系统与网络。"
+    },
+    {
+      "slug": "sam-bankman-fried",
+      "kind": "?",
+      "role": "本科期间学习数学与物理，2014 年毕业后进入量化交易行业。"
+    },
+    {
+      "slug": "gary-wang",
+      "kind": "?",
+      "role": "在校期间与班克曼-弗里德重逢，毕业后进入软件行业。"
+    },
+    {
+      "slug": "louis-borders",
+      "kind": "?",
+      "role": "曾修读数学研究生课程，后来将库存管理软件用于连锁书店。"
+    },
+    {
+      "slug": "anil-chakravarthy",
+      "kind": "?",
+      "role": "取得理学硕士和博士学位，后来负责企业数据与数字体验产品。"
+    },
+    {
+      "slug": "matei-zaharia",
+      "kind": "-",
+      "role": "2015 年发表 Spark SQL 论文时，同时列名麻省理工学院计算机科学与人工智能实验室和 Databricks。"
+    },
+    {
+      "slug": "sualeh-asif",
+      "kind": "?",
+      "role": "在校学习机器学习与性能工程，后与同学创办 Cursor。"
+    },
+    {
+      "slug": "aman-sanger",
+      "kind": "?",
+      "role": "就读期间结识未来的联合创始人，参与创办 Anysphere。"
+    },
+    {
+      "slug": "arvid-lunnemark",
+      "kind": "?",
+      "role": "在校结识三名 Cursor 联合创始人，此后投身编程工具创业。"
+    },
+    {
+      "slug": "li-zexiang",
+      "kind": "-",
+      "role": "在麻省理工学院人工智能实验室从事研究，之后在美国和香港开展机器人研究与教学。"
+    },
+    {
+      "slug": "tang-xiaoou",
+      "kind": "?",
+      "role": "1996 年在麻省理工取得博士学位，后来创立香港中文大学多媒体实验室。"
+    },
+    {
+      "slug": "wang-xiaogang",
+      "kind": "?",
+      "role": "在汤晓鸥推荐下攻读博士学位，2009 年毕业后回到香港中文大学任教。"
+    },
+    {
+      "slug": "lin-dahua",
+      "kind": "?",
+      "role": "2012 年在电子工程与计算机科学系取得博士学位，后来发起 OpenMMLab。"
+    },
+    {
+      "slug": "jonathan-levin",
+      "kind": "?",
+      "role": "1999 年在麻省理工学院取得经济学博士学位，后来出任斯坦福大学校长。"
+    },
+    {
+      "slug": "david-siegel",
+      "kind": "+",
+      "role": "曾在人工智能实验室研究机械手，获聘为 2026 至 2027 学年创新研究员，关注科学发现工具。"
+    },
+    {
+      "slug": "myron-scholes",
+      "kind": "-",
+      "role": "1968 年到斯隆管理学院任教，在这里与费希尔·布莱克结识并开展期权研究。"
+    },
+    {
+      "slug": "robert-c-merton",
+      "kind": "*",
+      "role": "取得经济学博士学位后任教，后赴哈佛再回到斯隆管理学院，研究退休收入、系统性风险与金融创新。"
+    },
+    {
+      "slug": "noubar-afeyan",
+      "kind": "-",
+      "role": "在麻省理工学院完成生化工程博士学业，并曾在该校授课，后来创办 Flagship Pioneering。"
+    },
+    {
+      "slug": "robert-playter",
+      "kind": "?",
+      "role": "在航空航天系研究体操运动中的被动动力学，1994 年取得博士学位。"
+    },
+    {
+      "slug": "tim-berners-lee",
+      "kind": "?",
+      "role": "1994 年在计算机科学实验室成立万维网联盟，后来在校内研究个人数据控制和去中心化网络。"
+    },
+    {
+      "slug": "dominique-hazael-massieux",
+      "kind": "?",
+      "role": "通过设在麻省理工学院的交流项目加入 W3C，先从网站和协作系统做起。"
+    },
+    {
+      "slug": "hakon-wium-lie",
+      "kind": "?",
+      "role": "1991 年获媒体实验室硕士学位，此后把排版和电子出版经验用于 CSS 设计。"
+    },
+    {
+      "slug": "jeff-jaffe",
+      "kind": "?",
+      "role": "1979 年获计算机科学博士学位，此后进入 IBM 沃森研究中心。"
+    },
+    {
+      "slug": "yong-kang",
+      "kind": "?",
+      "role": "取得斯隆管理学院工商管理硕士学位。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1861",
+      "text": "在地质学家威廉·巴顿·罗杰斯推动下取得办学特许。",
+      "refs": [
+        34,
+        1
+      ]
+    },
+    {
+      "date": "1865",
+      "text": "在波士顿正式开课，强调实验和工程训练。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1916",
+      "text": "从波士顿迁入查尔斯河对岸的剑桥校区。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1940",
+      "text": "秋季成立辐射实验室，组织微波雷达研究，汇集科学家和工程师。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1951",
+      "text": "林肯实验室成立，计算、通信和电子工程开始以跨学科的大型项目形式协作。",
+      "refs": [
+        36
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "雷伯特从腿部实验室创业，成立波士顿动力。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "宣布开放式课程计划 OpenCourseWare，将课程材料免费提供给校外学习者。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "罗伯特·兰格参与创办 Moderna，大学研究与产业资本在生物医药领域交汇。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "萨莉·科恩布卢斯就任第 18 任校长。",
+      "refs": [
+        7,
+        35
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "校方发起人文与社会科学跨学科计划 MITHIC，鼓励不同院系共同研究技术与社会问题。",
+      "refs": [
+        35
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "先后发起生成式人工智能影响联盟、新制造计划，12 月成立量子研究合作项目 QMIT。",
+      "refs": [
+        35
+      ]
+    }
+  ]
+}

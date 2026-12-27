@@ -1,0 +1,117 @@
+{
+  "slug": "ho-ching",
+  "name": "Ho Ching",
+  "zh": "何晶",
+  "role": "前 CEO，推动海外直接投资和年度组合披露。",
+  "org": "Temasek",
+  "orgZh": "淡马锡",
+  "field": "长期投资",
+  "hub": "新加坡",
+  "summary": "何晶从工程岗位进入国有企业管理，先领导新加坡科技集团，随后执掌淡马锡。随着海外投资增加，投资组合的地区分布和风险也发生变化。她任内推动通过年度回顾向公众解释资金投向和投资表现。",
+  "oids": [
+    84
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ho Ching - Singapore Women's Hall Of Fame",
+      "url": "https://www.scwo.org.sg/profiles/ho-ching"
+    },
+    {
+      "title": "Leadership Transition at Temasek Holdings: Dilhan Pillay Sandrasegara to be appointed Execut…",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2021/leadership-transition-at-temasek-holdings"
+    },
+    {
+      "title": "淡马锡控股领导层变动 - Temasek",
+      "url": "https://www.temasek.com.sg/zh/news-and-resources/news-room/news/2021/leadership-transition-at-temasek-holdings"
+    },
+    {
+      "title": "History of Temasek - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/history-of-temasek"
+    },
+    {
+      "title": "Commemorating 50 Years - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/history-of-temasek/t50"
+    },
+    {
+      "title": "Our Leadership - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+      "title": "The Temaesk Charter",
+      "url": "https://www.temasek.com.sg/content/dam/temasek-corporate/news-and-views/news/files/Charter_2002_-_Background_and_Context.pdf#page=1"
+    },
+    {
+      "title": "淡马锡中文领导团队介绍",
+      "url": "https://www.temasek.com.sg/zh/about-us/our-leadership"
+    },
+    {
+      "title": "Speech by Mr Lim Boon Heng, Chairman of Temasek, at Temasek’s Community Day Event - Temasek",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/speeches/2024/speech-mr-lim-boon-heng-chairman-community-day"
+    },
+    {
+      "title": "Our Portfolio - Temasek",
+      "url": "https://www.temasek.com.sg/en/our-investments/our-portfolio"
+    },
+    {
+      "title": "Corporate Governance - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/corporate-governance"
+    }
+  ],
+  "timeline": [
+    [
+      "1976",
+      "在新加坡国防部以工程师身份开始工作。"
+    ],
+    [
+      "1980年代后期",
+      "加入新加坡科技集团。"
+    ],
+    [
+      "1997",
+      "出任集团总裁兼 CEO。"
+    ],
+    [
+      "2002",
+      "进入淡马锡管理层。"
+    ],
+    [
+      "2004",
+      "淡马锡发布首份年度回顾。"
+    ],
+    [
+      "2021.10",
+      "交棒给狄澜。"
+    ]
+  ],
+  "works": [
+    [
+      "产业重组",
+      "参与新加坡科技工程的整合与上市。"
+    ],
+    [
+      "全球持股",
+      "扩大淡马锡直接参与海外企业投资的范围，推动组合披露。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 中文公告",
+      "title": "淡马锡控股领导层变动",
+      "desc": "淡马锡披露继任安排，董事会回顾何晶任内的主要变化。",
+      "url": "https://www.temasek.com.sg/zh/news-and-resources/news-room/news/2021/leadership-transition-at-temasek-holdings",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "淡马锡前执行董事兼 CEO",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Lee_Hsien_Loong_and_Ho_Ching.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Dave1185 at en.wikipedia"
+  },
+  "pic": "portraits/ho-ching.jpg"
+}

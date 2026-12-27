@@ -1,0 +1,143 @@
+{
+  "slug": "rob-granieri",
+  "name": "Rob Granieri",
+  "zh": "罗布·格拉涅里",
+  "role": "创始交易员之一，长期参与交易团队、人才培养和公司的合伙人文化。",
+  "org": "Jane Street",
+  "orgZh": "简街资本",
+  "field": "量化交易与做市",
+  "hub": "纽约",
+  "summary": "罗布·格拉涅里大学毕业后在费城挨栋楼递简历，进了做市商 Susquehanna。几年后，他和交易台上的同事筹建简街。随着指数基金和电子交易兴起，团队从纽约一间小办公室扩展到数百个交易场所。",
+  "oids": [
+    310
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "FINRA · Robert A. Granieri 从业登记",
+      "url": "https://files.brokercheck.finra.org/individual/individual_2363949.pdf#page=25"
+    },
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "1992",
+      "毕业于宾夕法尼亚大学，随后进入 Susquehanna。"
+    ],
+    [
+      "1999",
+      "与迈克尔·詹金斯、蒂姆·雷诺兹等人筹备创业。Jane Street Trading 的历史备案把他的董事总经理职务起点列为十二月。"
+    ],
+    [
+      "2000",
+      "简街在纽约成立。"
+    ],
+    [
+      "2003.12",
+      "美国金融业监管局的从业者报告记录了他在 Jane Street Capital 的注册。"
+    ],
+    [
+      "2010.01",
+      "Jane Street Markets 的历史登记列其为集团运营委员会成员。"
+    ],
+    [
+      "2024",
+      "《观察家》回顾简街四名创始人时，报道他仍在公司工作。"
+    ]
+  ],
+  "works": [
+    [
+      "做市",
+      "从交易员转向共同管理交易公司。做市团队要同时报出愿意买入和卖出的价格，并应对市场波动、不同市场交易时间以及所持证券价格变化带来的风险。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物特写",
+      "title": "从费城交易台到简街",
+      "desc": "《海峡时报》刊发的特写追溯格拉涅里的第一份交易工作和简街创业经过。",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records",
+      "together": [
+        "tim-reynolds",
+        "michael-jenkins"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1992 年毕业于宾夕法尼亚大学。",
+  "focus": "市场微观结构与电子做市",
+  "headline": "简街联合创始人",
+  "direct": 6
+}

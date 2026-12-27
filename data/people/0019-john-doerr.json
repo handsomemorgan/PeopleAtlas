@@ -1,0 +1,87 @@
+{
+  "name": "John Doerr",
+  "zh": "约翰·杜尔",
+  "hub": "硅谷",
+  "org": "Kleiner Perkins",
+  "orgZh": "凯鹏华盈",
+  "role": "董事长、风险投资人",
+  "field": "风险投资",
+  "summary": "在英特尔跟随安迪·格鲁夫学习目标管理，后来作为投资者把这套方法介绍给 Google 的创始团队。",
+  "education": "莱斯大学电气工程学士和硕士，哈佛商学院 MBA。",
+  "focus": "早年从事半导体销售，后加入 Kleiner Perkins。参与投资 Amazon、Google 等企业后，他逐渐把精力扩展到清洁能源和气候科技，并与家人支持成立斯坦福可持续发展学院。",
+  "timeline": [
+    [
+      "1974",
+      "加入英特尔。"
+    ],
+    [
+      "1980",
+      "加入 Kleiner Perkins。"
+    ],
+    [
+      "1999",
+      "参与 Google 融资并进入董事会。"
+    ],
+    [
+      "2018",
+      "出版 Measure What Matters。"
+    ],
+    [
+      "2022",
+      "斯坦福宣布成立可持续发展学院。"
+    ]
+  ],
+  "works": [
+    [
+      "《这就是 OKR》",
+      "用组织案例说明如何把需要完成的目标转化为可衡量的结果。"
+    ],
+    [
+      "Speed & Scale",
+      "从电力、交通、食品与工业等角度拆解气候行动。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "John Doerr - Aspen Institute",
+      "url": "https://www.aspeninstitute.org/people/john-doerr/"
+    },
+    {
+      "title": "维基百科 · 约翰·杜尔生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/John_Doerr"
+    }
+  ],
+  "other": [
+    "Intel",
+    "Google"
+  ],
+  "slug": "john-doerr",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:John_Doerr.jpg",
+    "license": "CC BY 2.0",
+    "by": "Pierre Omidyar",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/john-doerr.webp",
+  "reading": [
+    {
+      "type": "2018 · 著作",
+      "title": "Measure What Matters",
+      "desc": "通过企业实践解释目标与关键结果的制定和复盘。附出版时的机构介绍。",
+      "url": "https://www.kleinerperkins.com/perspectives/john-doerr-s-measure-what-matters-is-available-for-pre-order/",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    53,
+    54,
+    25,
+    82
+  ],
+  "photo": null
+}

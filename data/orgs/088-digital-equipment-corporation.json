@@ -1,0 +1,134 @@
+{
+  "id": 88,
+  "name": "Digital Equipment Corporation",
+  "zh": "数字设备公司",
+  "other": [],
+  "hub": "valley",
+  "city": "梅纳德",
+  "field": "计算设备",
+  "state": "并入",
+  "until": "1998",
+  "dead": false,
+  "changed": true,
+  "title": "小型机曾怎样取代机房里的巨无霸",
+  "story": "DEC 将交互式计算带给预算有限的研究室和工程部门。PDP 与 VAX 的用户会为机器编写软件，这让硬件和操作系统一起扩张。个人电脑和通用服务器后来也能处理这些工作，原本依靠专用系统维持的利润与服务网络难以支撑。",
+  "refs": [
+    {
+      "title": "Digital Equipment Corporation (DEC) | Selling the Computer Revolution | Computer History Museum",
+      "url": "https://www.computerhistory.org/brochures/d-f/digital-equipment-corporation-dec/"
+    },
+    {
+      "title": "Guide to the Digital Equipment Corporation records, 1947-2002",
+      "url": "https://archive.computerhistory.org/resources/access/text/finding-aids/102733963-DEC/102733963-DEC.pdf#page=2"
+    },
+    {
+      "title": "Digital Equipment Corporation (DEC) | Computer Science | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/computer-science/digital-equipment-corporation-dec"
+    },
+    {
+      "title": "DEC Digital: From the Beginning promotional video | PDP-1 Restoration Project | Computer His…",
+      "url": "https://www.computerhistory.org/pdp-1/8f574276ac253fc12e1a8a7675900d5a/"
+    },
+    {
+      "title": "Jeff Dean",
+      "url": "https://blog.google/authors/jeff-dean/"
+    },
+    {
+      "title": "Compaq: Gone But Not Forgotten - TechSpot",
+      "url": "https://www.techspot.com/article/2112-compaq/"
+    },
+    {
+      "title": "Computer History Museum",
+      "url": "https://www.computerhistory.org/revolution/digital-logic/12/286/1599"
+    },
+    {
+      "title": "美联社 · DEC 被康柏收购始末",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/08/102740409-05-01-acc.pdf#page=76"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    }
+  ],
+  "links": [
+    47,
+    45,
+    52,
+    341
+  ],
+  "metric": "1965 年 · PDP-8 进入小型机市场",
+  "cast": [
+    {
+      "slug": "ken-olsen",
+      "kind": "!",
+      "role": "联合创始人、长期负责人，推动将实验室计算设备做成商业化小型机。"
+    },
+    {
+      "slug": "harlan-anderson",
+      "kind": "!",
+      "role": "联合创始人，参与建立最初的工程、销售和融资安排。"
+    },
+    {
+      "slug": "jeff-dean",
+      "kind": "-",
+      "role": "在西部研究实验室从事编译器和程序性能优化，后来加入 Google。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1957",
+      "text": "肯·奥尔森和哈伦·安德森在马萨诸塞州创办 DEC，先卖逻辑模块。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "PDP-1 交付，为交互计算提供较小型的设备。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1965",
+      "text": "PDP-8 以更低的价格进入大学、实验室和工业现场。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "推出 VAX-11/780，转向 32 位系统。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "创始人奥尔森离任。同年推出 64 位 Alpha 精简指令集处理器，希望从 32 位 VAX 过渡到下一代计算平台。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "康柏以约 96 亿美元收购 DEC，取得其服务器、存储和服务团队。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2002.05.03",
+      "text": "惠普完成与康柏的合并。DEC 留在康柏的业务再次更换母公司。",
+      "refs": [
+        9,
+        8
+      ]
+    }
+  ]
+}

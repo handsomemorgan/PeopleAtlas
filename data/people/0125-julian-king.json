@@ -1,0 +1,98 @@
+{
+  "slug": "julian-king",
+  "name": "Julian King",
+  "zh": "朱利安·金",
+  "role": "时任欧盟安全联盟委员，就这次联合执法的跨境协调发表公开说明。",
+  "org": "Hansa Market",
+  "orgZh": "汉萨市场",
+  "field": "非法交易平台",
+  "hub": "荷兰与德国",
+  "summary": "朱利安·金长期在英国外交部门工作，曾出任驻爱尔兰和法国大使。担任欧盟安全联盟委员时，他就 Hansa 与 AlphaBay 的联合查封说明欧洲机构如何与成员国协作。他的职责是安全政策和跨国协调。",
+  "oids": [
+    264
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sir Julian King GCMG KCVO | Royal United Services Institute",
+      "url": "https://www.rusi.org/people/king-gcmg-kcvo"
+    },
+    {
+      "title": "OII | Sir Julian King",
+      "url": "https://www.oii.ox.ac.uk/people/profiles/julian-king/"
+    },
+    {
+      "title": "Change of Her Majesty’s Ambassador to France: Julian King - GOV.UK",
+      "url": "https://www.gov.uk/government/news/change-of-her-majestys-ambassador-to-france"
+    },
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "OII | Four new members appointed to OII Advisory Board",
+      "url": "https://www.oii.ox.ac.uk/four-new-members-appointed-to-oii-advisory-board/"
+    },
+    {
+      "title": "Ondergrondse Hansa Market overgenomen en neergehaald | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2017/07/20/ondergrondse-hansa-market-overgenomen-en-neergehaald"
+    },
+    {
+      "title": "Tot 20 maanden cel voor verkopers drugs via darkweb | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2019/01/15/tot-20-maanden-cel-voor-verkopers-drugs-via-darkweb"
+    },
+    {
+      "title": "How Dutch Police Took Over Hansa, a Top Dark Web Market | WIRED",
+      "url": "https://www.wired.com/story/hansa-dutch-police-sting-operation/"
+    },
+    {
+      "title": "Straffen tot 5 jaar voor drugshandel via Darkweb | Rechtspraak",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-rotterdam/nieuws/2019/07/straffen-tot-5-jaar-voor-drugshandel-via-darkweb"
+    }
+  ],
+  "timeline": [
+    [
+      "1985",
+      "加入英国外交部门。"
+    ],
+    [
+      "2009",
+      "出任英国驻爱尔兰大使。"
+    ],
+    [
+      "2016",
+      "出任驻法国大使，同年转任欧盟安全联盟委员。"
+    ],
+    [
+      "2017.07",
+      "就两起跨国市场查封行动发表公开说明。"
+    ],
+    [
+      "2019",
+      "结束欧盟委员任期。"
+    ],
+    [
+      "2023",
+      "加入牛津互联网研究所顾问委员会。"
+    ]
+  ],
+  "works": [
+    [
+      "公共政策",
+      "在跨境案件中协调欧盟机构、成员国和外部伙伴的工作，推动不同司法辖区分享执法信息。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究机构 · 牛津大学",
+      "title": "牛津互联网研究所顾问委员会人事公告",
+      "desc": "研究所介绍新成员在科技、公共安全与政策方面的经历。",
+      "url": "https://www.oii.ox.ac.uk/four-new-members-appointed-to-oii-advisory-board/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "欧盟前安全联盟委员、英国外交官",
+  "direct": 5
+}

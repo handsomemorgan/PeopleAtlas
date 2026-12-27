@@ -1,0 +1,201 @@
+{
+  "id": 183,
+  "name": "Tencent",
+  "zh": "腾讯",
+  "other": [],
+  "hub": "asia",
+  "city": "深圳",
+  "field": "社交与数字服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从电脑上的好友名单到手机里的服务入口",
+  "story": "QQ 先把熟人关系留在桌面客户端，会员、虚拟物品和游戏把活跃度转成收入。移动互联网到来时，腾讯另组团队做微信。手机通讯录、公众号、支付和小程序又把人与商户放在同一个入口，业务从聊天向交易和企业服务延伸。",
+  "refs": [
+    {
+      "title": "For Immediate Release",
+      "url": "https://static.www.tencent.com/storage/uploads/2019/11/09/d15b2ee26035f58c4d780e54a12e9100.pdf#page=1"
+    },
+    {
+      "title": "腾讯是一家世界领先的互联网科技公司，始终坚持“用户为本，科技向善”的使命愿景。自 199",
+      "url": "https://static.www.tencent.com/attachments/ssv/2025/tencent-ssv-report-2024.pdf#page=2"
+    },
+    {
+      "title": "MA Huateng (Pony Ma) - Tencent",
+      "url": "https://www.tencent.com/team/ma-huateng-pony-ma/"
+    },
+    {
+      "title": "A Letter from Pony Ma: Tencent is an Enabler - Tencent",
+      "url": "https://www.tencent.com/pony-ma-tencent-is-an-enabler-and-connector-for-tech-for-good/"
+    },
+    {
+      "title": "Pony Ma: Consumer, Business and Society - The CBS Trinity - Tencent",
+      "url": "https://www.tencent.com/zh-cn/pony-ma-consumer-business-and-society-the-cbs-trinity/"
+    },
+    {
+      "title": "ZHANG Xiaolong (Allen Zhang) - Tencent",
+      "url": "https://www.tencent.com/team/zhang-xiaolong-allen-zhang/"
+    },
+    {
+      "title": "张小龙首次全面阐述小程序，定档1月9日上线（内附视频+全文）-腾讯云开发者社区-腾讯云",
+      "url": "https://developer.cloud.tencent.com/article/1049748"
+    },
+    {
+      "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+      "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+    },
+    {
+      "title": "LAU Chi Ping (Martin Lau) - Tencent",
+      "url": "https://www.tencent.com/zh-cn/team/lau-chi-ping-martin-lau/"
+    },
+    {
+      "title": "Our people - Tencent",
+      "url": "https://www.tencent.com/newsroom/media-resources/our-people/"
+    },
+    {
+      "title": "管理团队 - Tencent",
+      "url": "https://www.tencent.com/zh-cn/newsroom/media-resources/our-people/"
+    },
+    {
+      "title": "腾讯：自己与自己的战争 | 南方周末",
+      "url": "https://www.infzm.com/contents/75474"
+    },
+    {
+      "title": "腾讯 · OICQ 的诞生与 QQ 的演进",
+      "url": "https://static.www.tencent.com/uploads/2019/12/18/bc6ee143861486379b1d78bf1393d3bc.pdf#page=14"
+    },
+    {
+      "title": "Weixin Pay - Tencent",
+      "url": "https://www.tencent.com/products/weixin-pay/"
+    },
+    {
+      "title": "腾讯 · 小程序上线日期与应用场景",
+      "url": "https://static.www.tencent.com/uploads/2019/12/18/775498e42e71f866396d99edfb77cbd9.pdf#page=10"
+    },
+    {
+      "title": "腾讯 · 2018 年组织架构调整公告",
+      "url": "https://static.www.tencent.com/storage/uploads/2019/11/09/06f37108e5174fd8b3fcc88a2041fe0b.pdf#page=1"
+    },
+    {
+      "title": "腾讯 · 2026 年第三季度业绩",
+      "url": "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=1"
+    }
+  ],
+  "links": [
+    184,
+    63,
+    55,
+    299,
+    242,
+    303,
+    304,
+    241,
+    246,
+    86
+  ],
+  "metric": "2017 年 1 月 9 日 · 微信小程序上线",
+  "cast": [
+    {
+      "slug": "pony-ma",
+      "kind": "*",
+      "role": "联合创始人、董事会主席兼 CEO，负责腾讯整体战略，推动从即时通信走向社交、游戏与产业服务。"
+    },
+    {
+      "slug": "tony-zhang",
+      "kind": "^",
+      "role": "联合创始人、前技术负责人，长期带领 QQ 后台和通信系统的技术建设。"
+    },
+    {
+      "slug": "allen-zhang",
+      "kind": "*",
+      "role": "从 Foxmail、QQ 邮箱到微信，领导移动产品和小程序体系建设。"
+    },
+    {
+      "slug": "martin-lau",
+      "kind": "*",
+      "role": "2005 年起负责战略投资与并购，随后出任总裁，参与集团经营与投资组合管理。"
+    },
+    {
+      "slug": "daniel-xu",
+      "kind": "+",
+      "role": "联合创始人、首席信息官，参与公司信息系统与早期业务建设。"
+    },
+    {
+      "slug": "charles-chen-yidan",
+      "kind": "^",
+      "role": "联合创始人、前首席行政官，推动腾讯公益慈善基金会设立。"
+    },
+    {
+      "slug": "zeng-liqing",
+      "kind": "^",
+      "role": "联合创始人、前首席运营官，负责早期市场和运营，离开后从事投资。"
+    },
+    {
+      "slug": "james-mitchell",
+      "kind": "+",
+      "role": "首席战略官，参与战略规划和投资管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "马化腾、张志东等人在深圳创立腾讯，早期提供通信相关软件服务。",
+      "refs": [
+        2,
+        12
+      ]
+    },
+    {
+      "date": "1999.02",
+      "text": "发布 OICQ 测试版。用户在不同电脑上登录仍能找到好友，产品后来改名为 QQ。",
+      "refs": [
+        8,
+        13
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "在香港挂牌，即时通信及移动增值服务形成主要业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "张小龙团队推出微信，针对智能手机重做消息和联系人体验。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "微信团队与财付通联合推出微信支付，商户可以在社交应用内完成收款。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2017.01.09",
+      "text": "微信小程序正式发布，用户可直接在会话和扫码场景进入轻量服务。",
+      "refs": [
+        7,
+        15
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "组织架构调整，组建云与智慧产业事业群，向企业数字化延伸。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "三季度收入约 2,073 亿元，同比增长 8%。腾讯将云业务增速的提高归因于 WorkBuddy 以及为模型服务和 GPU 租赁增加的算力。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "james-marwick",
+  "name": "James Marwick",
+  "zh": "詹姆斯·马威克",
+  "role": "纽约业务联合创始人，把英国会计专业经验带到美国，姓氏留下字母 M。",
+  "org": "KPMG",
+  "orgZh": "毕马威",
+  "field": "审计与咨询",
+  "hub": "伦敦 · 阿姆斯特丹",
+  "summary": "马威克在取得特许会计师资格后看到了北美市场的机会。他在美国寻找合伙人，与同为苏格兰移民的罗杰·米切尔开设纽约事务所，又去其他城市拓展业务。后来的 Peat Marwick 保留了他的姓氏。",
+  "oids": [
+    146
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/tr/en/about/our-history1.html"
+    },
+    {
+      "title": "Who were K P M and G?",
+      "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/History-Who-were-K-P-M-G.pdf#page=1"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/lv/en/about/governance/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/am/en/about/our-history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/sg/en/about/overview/history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/mk/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/id/en/about/our-history.html"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "Markus Braun - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Markus%2520Braun/00/31560"
+    },
+    {
+      "title": "KPMG and Microsoft enter landmark agreement",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2023/07/kpmg-and-microsoft-enter-landmark-agreement.html"
+    },
+    {
+      "title": "KPMG delivers 4.3% rise in global revenues to US$42.1 billion",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1894",
+      "到美国寻求会计业务合作机会。"
+    ],
+    [
+      "1897",
+      "与米切尔在纽约开办 Marwick, Mitchell & Company。"
+    ],
+    [
+      "此后",
+      "走访美国其他城市，发展银行及跨地区客户。"
+    ],
+    [
+      "1911",
+      "合伙人米切尔与英国的皮特建立联系，推动两地事务所合作。"
+    ]
+  ],
+  "works": [
+    [
+      "北美会计业务",
+      "把银行客户关系和跨地区审计结合起来。"
+    ],
+    [
+      "事务所网络",
+      "借助不同城市的团队为跨地区企业提供服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "毕马威 · 机构档案",
+      "title": "Who were K, P, M and G?",
+      "desc": "追溯四位早期会计师如何组成不同国家和地区的事务所网络。",
+      "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/History-Who-were-K-P-M-G.pdf#page=1",
+      "together": [
+        "william-barclay-peat",
+        "piet-klynveld",
+        "reinhard-goerdeler"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Marwick, Mitchell & Company 联合创始人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:James_Marwick_(1862-1936).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/james-marwick.jpg"
+}

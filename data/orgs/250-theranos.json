@@ -1,0 +1,152 @@
+{
+  "id": 250,
+  "name": "Theranos",
+  "zh": "塞拉诺斯",
+  "other": [],
+  "hub": "veil",
+  "city": "帕洛阿尔托",
+  "field": "医疗检测",
+  "state": "解散",
+  "until": "2018",
+  "dead": true,
+  "changed": false,
+  "title": "进入药店的血检承诺",
+  "story": "Theranos 想让人们在附近药店就能完成原本要去实验室做的检查。零售网络让产品迅速接触患者，外部却很难独立复核仪器究竟能做哪些检测。调查把一台机器的技术指标、临床结果和给投资者的说法摆在了一起。",
+  "refs": [
+    {
+      "title": "Events leading up to the trial of Theranos founder Elizabeth Holmes By Reuters",
+      "url": "https://www.investing.com/news/economy/events-leading-up-to-the-trial-of-theranos-founder-elizabeth-holmes-2610770"
+    },
+    {
+      "title": "Northern District of California | Elizabeth Holmes Sentenced To More Than 11 Years For Defra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+    },
+    {
+      "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+    },
+    {
+      "title": "USA v. HOLMES 9",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/22/23-1166.pdf#page=9"
+    },
+    {
+      "title": "Who Were the Victims of Elizabeth Holmes' Theranos? | A&E",
+      "url": "https://www.aetv.com/articles/elizabeth-holmes-theranos-victims"
+    },
+    {
+      "title": "Transcript: John Carreyrou on Theranos - The Big Picture",
+      "url": "https://ritholtz.com/2018/07/transcript-john-carreyrou-theranos/"
+    },
+    {
+      "title": "美国最高法院 · Balwani v. United States 案卷 25-1330",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F25-1330.html"
+    },
+    {
+      "title": "霍姆斯辩护律师提交的联邦判后救济动议（2026 年 12 月）",
+      "url": "https://www.kasowitz.com/media/ypepfniw/20261217-elizabeth-holmes-section-2255-motion.pdf#page=8"
+    },
+    {
+      "title": "Elizabeth Holmes and Theranos, Inc.",
+      "url": "https://www.sec.gov/files/litigation/complaints/2018/comp-pr2018-41-theranos-holmes.pdf#page=9"
+    },
+    {
+      "title": "Embattled blood-testing firm Theranos to dissolve: WSJ By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/embattled-bloodtesting-firm-theranos-to-dissolve-wsj-1597880"
+    }
+  ],
+  "links": [
+    234,
+    338,
+    361,
+    255
+  ],
+  "metric": "2022 年判决 · 霍姆斯被判 135 个月监禁",
+  "cast": [
+    {
+      "slug": "elizabeth-holmes",
+      "kind": "^",
+      "role": "创始人兼前 CEO，向投资者推介血检平台。判决中对投资者与患者的指控结果不同。"
+    },
+    {
+      "slug": "ramesh-balwani",
+      "kind": "^",
+      "role": "前总裁兼首席运营官，管理日常运营和实验室业务，2022 年获刑。"
+    },
+    {
+      "slug": "john-carreyrou",
+      "kind": "?",
+      "role": "《华尔街日报》调查记者，采访前员工并追问机器的实际检测能力。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2003",
+      "text": "伊丽莎白·霍姆斯离开斯坦福后创办公司，希望用极少量的血样完成多种化验。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "与 Walgreens 合作在药店提供抽血服务，直接接触消费者。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "《华尔街日报》调查显示，许多检测仍依赖传统仪器。公司公开宣传的能力受到质疑。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "监管检查发现严重质量问题，Walgreens 终止合作，零售扩张失去支点。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "公司启动解散程序。检方分别追究创始人和前总裁的责任。",
+      "refs": [
+        10,
+        4
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "陪审团认定霍姆斯在涉及投资者的四项罪名上有罪。巴尔瓦尼在另案中被判有罪，涉及投资者与患者。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "美国第九巡回上诉法院维持两人的定罪和量刑。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "最高法院拒绝受理巴尔瓦尼的复审申请。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "霍姆斯的辩护团队向联邦地区法院提交动议，要求撤销判决。此处记录的是辩方诉求。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

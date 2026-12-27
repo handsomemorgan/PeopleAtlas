@@ -1,0 +1,115 @@
+{
+  "id": 65,
+  "name": "Jack Ma Foundation",
+  "zh": "马云公益基金会",
+  "other": [],
+  "hub": "asia",
+  "city": "杭州",
+  "field": "公益基金",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一项教师奖励如何扩展到整所学校",
+  "story": "基金会早期从乡村教师的成长和留任入手，将一次性评选与多年的培训、资助结合。后来，校长的管理方式、学生的住宿条件也被纳入项目。另两条项目线分别关注非洲本土创业者和女性运动员的长期发展。",
+  "refs": [
+    {
+      "title": "基金会介绍-机构介绍 - 马云公益基金会",
+      "url": "https://www.mayun.xin/about-us-intro"
+    },
+    {
+      "title": "PART 2 公益实践",
+      "url": "https://img1.mayun.xin/wp-content/uploads-zh/2021/08/1629103853-%E9%A9%AC%E4%BA%91%E5%85%AC%E7%9B%8A%E5%9F%BA%E9%87%91%E4%BC%9A%E4%BA%94%E5%B9%B4%E6%8A%A5%E5%91%8A-%E5%8F%8C%E9%A1%B5%E7%89%88.pdf#page=6"
+    },
+    {
+      "title": "About - Jack Ma Foundation",
+      "url": "https://www.jackmafoundation.org.cn/about/"
+    },
+    {
+      "title": "Our Work - Jack Ma Foundation",
+      "url": "https://www.jackmafoundation.org.cn/our-work/"
+    },
+    {
+      "title": "2026“乡村教师计划”报名启动 - 马云公益基金会",
+      "url": "https://www.mayun.xin/news/%E5%8D%83%E9%87%8C%E4%B8%87%E9%87%8C%EF%BC%8C2026%E4%B9%A1%E6%9D%91%E6%95%99%E5%B8%88%E8%AE%A1%E5%88%92%E7%AD%89%E4%BD%A0"
+    },
+    {
+      "title": "马老师与乡村老师的第11年“腊八之约” - 马云公益基金会",
+      "url": "https://www.mayun.xin/news/%E9%A9%AC%E8%80%81%E5%B8%88%E4%B8%8E%E4%B9%A1%E6%9D%91%E8%80%81%E5%B8%88%E7%9A%84%E7%AC%AC11%E5%B9%B4%E8%85%8A%E5%85%AB%E4%B9%8B%E7%BA%A6"
+    }
+  ],
+  "links": [
+    63,
+    139,
+    64
+  ],
+  "metric": "2015 年首期方案 · 每年 100 位乡村教师",
+  "cast": [
+    {
+      "slug": "jack-ma",
+      "kind": "*",
+      "role": "发起人和捐赠人，推动乡村教育、企业家培养和女性领导力项目。"
+    },
+    {
+      "slug": "joe-tsai",
+      "kind": "?",
+      "role": "其公益基金会作为中国女足支持计划的共同发起方参与合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014.12",
+      "text": "马云发起并捐赠成立基金会。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2015.09.16",
+      "text": "发起乡村教师计划，初期方案每年寻找 100 名教师，并给予三年支持。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "启动乡村校长计划，支持校长发展课程与学校管理能力。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "发起非洲创业者大赛，通过资金和交流网络支持当地企业家。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "与蚂蚁公益基金会、蔡崇信公益基金会共同启动支持中国女足的十年计划。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2026.01.26",
+      "text": "在第十一次腊八交流中迎来 100 名新入选教师。基金会披露，项目累计已支持 1,101 位乡村教师。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "新一轮乡村教师计划开放申请，提供 10 万元专项资助和教学交流机会，面向持续在一线任教的乡村教师。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

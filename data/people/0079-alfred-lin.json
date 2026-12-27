@@ -1,0 +1,75 @@
+{
+  "name": "Alfred Lin",
+  "zh": "林君睿",
+  "hub": "硅谷",
+  "org": "Sequoia Capital",
+  "orgZh": "红杉资本",
+  "role": "联合负责人",
+  "field": "风险投资",
+  "summary": "从谢家华的创业伙伴转为红杉投资人，参与支持 Airbnb、DoorDash 等平台。",
+  "education": "1994 年毕业于哈佛学院，后离开斯坦福大学博士项目投身创业。",
+  "focus": "曾加入 LinkExchange 及 Tellme Networks，后在 Zappos 历任首席财务官、首席运营官及董事长。他把经营消费品牌积累的组织经验带入早期投资。2025 年红杉宣布由他与帕特·格雷迪共同接棒博塔。",
+  "timeline": [
+    [
+      "2005",
+      "加入 Zappos。"
+    ],
+    [
+      "2017",
+      "开始共同领导红杉早期投资。"
+    ],
+    [
+      "2025",
+      "获任红杉联合负责人。"
+    ]
+  ],
+  "works": [
+    [
+      "Zappos",
+      "在企业成长阶段兼顾财务、运营与文化建设。"
+    ],
+    [
+      "Airbnb 与 DoorDash",
+      "作为红杉合伙人支持两家公司成长。"
+    ]
+  ],
+  "other": [
+    "Zappos",
+    "LinkExchange",
+    "Tellme Networks"
+  ],
+  "sources": [
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "哈佛创新实验室对谈",
+      "url": "https://innovationlabs.harvard.edu/articles/alfred-lin"
+    },
+    {
+      "title": "Axios领导层变动",
+      "url": "https://www.axios.com/2025/11/04/sequoia-capital-roelof-botha-pat-grady-alfred-lin"
+    },
+    {
+      "title": "TechCrunch2026年组织调整",
+      "url": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
+    }
+  ],
+  "photo": null,
+  "slug": "alfred-lin",
+  "credit": {
+    "url": "https://framerusercontent.com/images/qN8j54q8Vi2GA6Fqt0OG8fQSJw.webp?width=880&height=880",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    68,
+    168,
+    169,
+    170,
+    76
+  ]
+}

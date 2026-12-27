@@ -1,0 +1,101 @@
+{
+  "slug": "ted-dabney",
+  "name": "Ted Dabney",
+  "zh": "泰德·达布尼",
+  "role": "联合创始人，开发早期视频电路与投币街机硬件。",
+  "org": "Atari",
+  "orgZh": "雅达利",
+  "field": "电子游戏",
+  "hub": "森尼韦尔",
+  "summary": "达布尼从电子电路和录像设备做起，在 Ampex 认识布什内尔。二人希望用专门的显示电路让屏幕上的物体移动，省去安装通用计算机的成本。这套思路帮助他们从原型走到早期商业街机。",
+  "oids": [
+    202
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ted Dabney | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/ted-dabney/"
+    },
+    {
+      "title": "Ted Dabney, Co-Founder Of Atari And Video Game Pioneer, Dies At 81 | KPBS Public Media",
+      "url": "https://www.kpbs.org/news/2018/06/01/ted-dabney-co-founder-of-atari-and-video-game"
+    },
+    {
+      "title": "AC1498_Transcript_TedDabney",
+      "url": "https://www.si.edu/media/NMAH/NMAH-AC1498_Transcript_TedDabney.pdf#page=9"
+    },
+    {
+      "title": "Tech luminaries we lost in 2018 – Computerworld",
+      "url": "https://www.computerworld.com/article/1615973/tech-luminaries-we-lost-in-2018.html"
+    },
+    {
+      "title": "History – Atari®",
+      "url": "https://atari.com/pages/history"
+    },
+    {
+      "title": "finding aid template",
+      "url": "https://museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Atari-design-concept-sketches_053018.pdf#page=2"
+    },
+    {
+      "title": "URD 2025 03 - VEN",
+      "url": "https://atari-investisseurs.fr/wp-content/uploads/2025/07/ATARI-URD-FY2024-25_DEF.pdf#page=8"
+    },
+    {
+      "title": "Atari sold to Warner Communications – Atari®",
+      "url": "https://atari.com/pages/atari-sold-to-warner-communications"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "雅达利 · 品牌收购与授权沿革",
+      "url": "https://atari.com/pages/copy-of-atari-corporation-releases-the-7800-prosystem-more"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在美国海军陆战队接受电子技术训练。"
+    ],
+    [
+      "1961",
+      "加入 Ampex，参与电子和视频设备工作。"
+    ],
+    [
+      "1971",
+      "与布什内尔合作的 Computer Space 投向街机市场。"
+    ],
+    [
+      "1972",
+      "共同创办雅达利，参与早期硬件业务。"
+    ],
+    [
+      "2018",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "视频电路",
+      "参与实现屏幕目标的位置控制和移动，让投币柜机能够承载交互式游戏。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 史密森学会",
+      "title": "Ted Dabney 访谈记录",
+      "desc": "从硬件工程师的角度讲述他与布什内尔认识、试验电路并共同创业的过程。",
+      "url": "https://www.si.edu/media/NMAH/NMAH-AC1498_Transcript_TedDabney.pdf#page=9",
+      "together": [
+        "nolan-bushnell"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "雅达利联合创始人、电子工程师",
+  "direct": 4,
+  "deceased": true
+}

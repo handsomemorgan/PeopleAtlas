@@ -1,0 +1,139 @@
+{
+  "slug": "reynold-xin",
+  "name": "Reynold Xin",
+  "zh": "辛湜",
+  "role": "联合创始人、首席架构师，长期参与 Spark 和分布式数据处理引擎的设计。",
+  "org": "Databricks",
+  "orgZh": "Databricks 数据平台",
+  "field": "数据与人工智能",
+  "hub": "旧金山",
+  "summary": "辛湜在伯克利研究大规模数据处理。参与创办 Databricks 后，他推动 Spark 的表格数据接口与执行引擎演进，让分析人员可以用列名、筛选条件和 SQL 表达任务，再由系统安排如何处理分散在集群中的数据。",
+  "oids": [
+    282
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Speaker - Reynold Xin - Engineering Science",
+      "url": "https://engsci.utoronto.ca/experience/esec/esec-2021-home/speakers/speaker-reynold-xin/"
+    },
+    {
+      "title": "Apache Spark 2.0: Faster, Easier, and Smarter",
+      "url": "https://pages.databricks.com/Apache-Spark-2.0.html"
+    },
+    {
+      "title": "{GraphX}: Graph Processing in a Distributed Dataflow Framework",
+      "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/gonzalez"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "Reynold Xin | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/reynold-xin"
+    },
+    {
+      "title": "Who invented the lakehouse? | Databricks",
+      "url": "https://answers.databricks.com/who-invented-the-lakehouse"
+    },
+    {
+      "title": "Databricks Unveils Apache Spark-Based Cloud Platform; Announces Series B Funding | Databrick…",
+      "url": "https://www.databricks.com/blog/2014/06/30/databricks-unveils-spark-based-cloud-platform.html"
+    },
+    {
+      "title": "What open-source projects did Databricks create? (Spark, Delta Lake, MLflow, Unity Catalog O…",
+      "url": "https://answers.databricks.com/open-source-projects-databricks-create-spark-delta-lake"
+    },
+    {
+      "title": "Databricks Founders - Company Overview | Databricks",
+      "url": "https://www.databricks.com/company/founders"
+    },
+    {
+      "title": "Matei Zaharia | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/matei-zaharia"
+    },
+    {
+      "title": "Databricks Open Sources Delta Lake for Data Lake Reliability",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-open-sources-delta-lake-for-data-lake-reliability"
+    },
+    {
+      "title": "Databricks Completes Acquisition of MosaicML - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    },
+    {
+      "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+      "title": "Matei Zaharia | Bakar Computational Biomedicine Initiative",
+      "url": "https://bcbi.berkeley.edu/people/matei-zaharia"
+    },
+    {
+      "title": "Matei Zaharia awarded ACM Prize in Computing for contributions to data systems, enabling AI…",
+      "url": "https://cdss.berkeley.edu/news/matei-zaharia-awarded-acm-prize-computing-contributions-data-systems-enabling-ai"
+    }
+  ],
+  "timeline": [
+    [
+      "2013",
+      "参与创办 Databricks。"
+    ],
+    [
+      "2014",
+      "参与发表 GraphX 论文，并带队参加 Daytona GraySort 大规模排序测试。"
+    ],
+    [
+      "2015",
+      "与团队发表 Spark SQL 论文。"
+    ],
+    [
+      "2016",
+      "参与推动 Spark 2.0，整合高级数据接口。"
+    ],
+    [
+      "2020",
+      "共同发表 Delta Lake 论文。"
+    ]
+  ],
+  "works": [
+    [
+      "GraphX",
+      "把图的顶点和边表示成可以分区、连接的数据集合，使图算法与常规数据清理可以在同一套系统里进行。"
+    ],
+    [
+      "执行引擎",
+      "参与 DataFrames 和 Tungsten 等项目，分别改进数据表达方式和计算效率。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · OSDI",
+      "title": "GraphX · 在通用数据流系统中进行图计算",
+      "desc": "在同一系统里组织图处理和关系运算，减少两种引擎之间的搬运。",
+      "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/gonzalez",
+      "together": [
+        "ion-stoica"
+      ]
+    },
+    {
+      "type": "2015 · SIGMOD",
+      "title": "Spark SQL · Relational Data Processing in Spark",
+      "desc": "介绍 DataFrame、查询计划以及开发者如何在程序中混用 SQL 和数据转换。",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1",
+      "together": [
+        "ali-ghodsi",
+        "matei-zaharia"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "多伦多大学工程科学学士，加州大学伯克利分校计算机科学博士。",
+  "headline": "Databricks 联合创始人、首席架构师",
+  "direct": 6
+}

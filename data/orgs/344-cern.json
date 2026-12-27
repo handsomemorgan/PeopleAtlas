@@ -1,0 +1,229 @@
+{
+  "id": 344,
+  "name": "CERN",
+  "zh": "欧洲核子研究中心",
+  "other": [],
+  "hub": "orbit",
+  "city": "日内瓦 · 法瑞边境",
+  "field": "粒子物理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一座跨国实验室留下了两种基础设施",
+  "story": "建造高能加速器需要长期投资，探测器和数据分析也依赖全球团队。CERN 用跨国合作承担这些成本。另一件改变世界的产品来自日常困难，研究人员使用不同计算机，散落在各地的文档很难互相引用。万维网的最初目标正是让这些信息可以相连。",
+  "refs": [
+    {
+      "title": "About – Home | CERN",
+      "url": "https://home.cern/about/"
+    },
+    {
+      "title": "The birth of the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web"
+    },
+    {
+      "title": "World Wide Web at 35 – Home | CERN",
+      "url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "title": "Licensing the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    },
+    {
+      "title": "CERN experiments observe particle consistent with long-sought Higgs boson – Home | CERN",
+      "url": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/"
+    },
+    {
+      "title": "Fabiola Gianotti – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/fabiola-gianotti/"
+    },
+    {
+      "title": "Mark Thomson – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/mark-thomson/"
+    },
+    {
+      "title": "All CERN accelerators now on the road to HiLumi – Home | CERN",
+      "url": "https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/"
+    },
+    {
+      "title": "The Z boson – Home | CERN",
+      "url": "https://home.cern/science/physics/z-boson/"
+    },
+    {
+      "title": "Information Management: A Proposal",
+      "url": "https://www.w3.org/History/1989/proposal-msw.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "CERN releases analysis of LHC incident – Home | CERN",
+      "url": "https://home.cern/cern-releases-analysis-of-lhc-incident/"
+    },
+    {
+      "title": "Large Hadron Collider – Home | CERN",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+    },
+    {
+      "title": "Second anniversary of the Higgs boson discovery! – ATLAS Experiment at CERN",
+      "url": "https://atlas.cern/updates/news/second-anniversary-higgs-boson-discovery/"
+    },
+    {
+      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+    },
+    {
+      "title": "Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/science/long-shutdown-3"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "CERN celebrates 40th Anniversary – Home | CERN",
+      "url": "https://home.cern/cern-celebrates-40th-anniversary/"
+    }
+  ],
+  "links": [
+    200,
+    42,
+    341,
+    347,
+    349
+  ],
+  "metric": "1993 年 4 月 30 日开放万维网软件",
+  "cast": [
+    {
+      "slug": "mark-thomson",
+      "kind": "*",
+      "role": "实验粒子物理学家，2026 年接掌 CERN，负责研究设施和高亮度升级计划。"
+    },
+    {
+      "slug": "tim-berners-lee",
+      "kind": "^",
+      "role": "为协作研究设计万维网，编写早期浏览器和服务器，让不同设备能访问互相链接的文档。"
+    },
+    {
+      "slug": "fabiola-gianotti",
+      "kind": "^",
+      "role": "曾任 ATLAS 实验发言人，参与公布希格斯粒子发现，后于 2016 至 2025 年担任 CERN 总干事。"
+    },
+    {
+      "slug": "hakon-wium-lie",
+      "kind": "-",
+      "role": "1994 年在 CERN 提出层叠样式表，为早期电子出版提供编排页面的机制。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1954.09.29",
+      "text": "创建公约获得足够的国家批准后生效，CERN 正式成立，组织欧洲国家共同开展基础物理研究。",
+      "refs": [
+        1,
+        19
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "加尔加梅勒气泡室的中微子实验发现弱中性流的证据，支持电弱统一理论。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "研究人员把超级质子同步加速器改作质子与反质子对撞机，直接观测到 W 和 Z 玻色子。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "蒂姆·伯纳斯-李提交信息管理方案，后来发展成万维网。",
+      "refs": [
+        10,
+        2
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "在 NeXT 工作站上实现早期浏览器与服务器。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "4 月 30 日，CERN 将万维网软件开放到公有领域，降低其他人部署和扩展它的门槛。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1994.10.10",
+      "text": "霍肯·维姆·利在 CERN 提出层叠样式表，试图解决早期网页缺少统一排版规则的问题。",
+      "refs": [
+        17,
+        18
+      ]
+    },
+    {
+      "date": "1994.10",
+      "text": "伯纳斯-李在麻省理工学院创立 W3C，与 CERN 等机构协作制定万维网标准。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2008.09",
+      "text": "大型强子对撞机首次通束。九天后磁体间的电气连接故障引发氦泄漏，部分设施受损。",
+      "refs": [
+        12,
+        13
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "修复后的加速器重启，首次实现粒子束碰撞。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2012.07.04",
+      "text": "ATLAS 与 CMS 两个实验分别报告发现与希格斯玻色子一致的新粒子。",
+      "refs": [
+        5,
+        14
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "吉亚诺蒂出任总干事，成为首位领导 CERN 的女性，五年后获续任。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "马克·汤姆森接任总干事。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.06.29",
+      "text": "大型强子对撞机结束第三轮运行。第三次长期停机开始，团队将改造加速器和探测器以提高单位时间内的碰撞数量。",
+      "refs": [
+        15,
+        16
+      ]
+    }
+  ]
+}

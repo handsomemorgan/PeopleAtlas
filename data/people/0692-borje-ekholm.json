@@ -1,0 +1,128 @@
+{
+  "slug": "borje-ekholm",
+  "name": "Börje Ekholm",
+  "zh": "鲍毅康",
+  "role": "2017 至 2026 年任总裁兼 CEO，2026 年 9 月末交接，随后出任执行顾问。",
+  "org": "Ericsson",
+  "orgZh": "爱立信",
+  "field": "通信设备",
+  "hub": "斯德哥尔摩",
+  "summary": "鲍毅康长期管理瑞典工业企业投资，进入爱立信经营层前已是董事。担任 CEO 期间，他重新把无线网络和运营商客户放在业务中心，经历了从 5G 建网投入到运营商调整采购节奏的周期。",
+  "oids": [
+    226
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "CORPORATE GOVERNANCE – Corporate Governance Report",
+      "url": "https://www.ericsson.com/4ac614/assets/local/investors/documents/2016/ericsson-annual-report-2016-en.pdf#page=156"
+    },
+    {
+      "title": "E. Börje Ekholm | Nasdaq",
+      "url": "https://www.nasdaq.com/about/our-people/e-borje-ekholm"
+    },
+    {
+      "title": "爱立信任命裴纳闻出任总裁兼首席执行官 鲍毅康卸任",
+      "url": "https://www.ericsson.com/zh-cn/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down"
+    },
+    {
+      "title": "The business – CEO comment",
+      "url": "https://www.ericsson.com/4ac651/assets/local/investors/documents/2018/ericsson-annual-report-2018-en.pdf#page=4"
+    },
+    {
+      "title": "The Ericsson story - Telecom history from 1876 until today",
+      "url": "https://www.ericsson.com/en/about-us/history"
+    },
+    {
+      "title": "2001 - Sony Ericsson is created - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2001-sony-ericsson-is-created"
+    },
+    {
+      "title": "Shaping history - Humble beginnings - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history"
+    },
+    {
+      "title": "Ownership over the years - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/ericsson-as-business/ownership-over-the-years"
+    },
+    {
+      "title": "Innovation story - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history/innovation-story"
+    },
+    {
+      "title": "134 Corporate governance – Corporate governance report Ericsson | Annual Report 2017",
+      "url": "https://www.ericsson.com/4ac637/assets/local/investors/documents/2017/ericsson-annual-report-2017-en.pdf#page=136"
+    },
+    {
+      "title": "Per Narvinger - Executive Team - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/corporate-governance/management/per-narvinger"
+    },
+    {
+      "title": "Ericsson reports third quarter results 2026",
+      "url": "https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "爱立信 · AXE 交换系统的开发历程",
+      "url": "https://www.ericsson.com/en/about-us/history/products/the-switches/development-of-the-axe-system"
+    },
+    {
+      "title": "索尼 · 收购索尼爱立信剩余股权",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201202/12-025E/"
+    }
+  ],
+  "timeline": [
+    [
+      "2005–2015",
+      "任瑞典投资公司 Investor AB 首席执行官。"
+    ],
+    [
+      "2015–2017",
+      "领导该公司旗下的 Patricia Industries。"
+    ],
+    [
+      "2017.01",
+      "接任爱立信总裁兼 CEO。"
+    ],
+    [
+      "2026.09",
+      "卸任总裁兼 CEO，随后离开董事会。"
+    ],
+    [
+      "2026.10",
+      "转任继任者的执行顾问，公告约定顾问期至 2027 年 6 月中旬。"
+    ]
+  ],
+  "works": [
+    [
+      "移动网络",
+      "在任内推进 5G 无线接入设备的研发与商用，调整业务资源分配。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 管理层交接",
+      "title": "爱立信任命裴纳闻出任总裁兼首席执行官，鲍毅康卸任",
+      "desc": "公告分别说明总裁、董事和执行顾问三种身份的截止日期。",
+      "url": "https://www.ericsson.com/zh-cn/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down",
+      "together": [
+        "per-narvinger"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "瑞典皇家理工学院电气工程理学硕士。",
+  "headline": "爱立信前 CEO、执行顾问",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:B%C3%B6rje1901.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Ulkl"
+  },
+  "pic": "portraits/borje-ekholm.jpg"
+}

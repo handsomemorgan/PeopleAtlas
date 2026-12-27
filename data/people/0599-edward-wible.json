@@ -1,0 +1,143 @@
+{
+  "slug": "edward-wible",
+  "name": "Edward Wible",
+  "zh": "爱德华·威布尔",
+  "role": "联合创始人、首任技术负责人，设计早期银行与信用卡系统的技术基础。",
+  "org": "Nubank",
+  "orgZh": "Nu 数字银行",
+  "field": "数字金融",
+  "hub": "圣保罗",
+  "summary": "威布尔学的是计算机，做过咨询和科技投资。移居巴西后，他参与建立 Nubank 的第一套信用卡和银行系统。公司扩大后，他把 CTO 的管理职务交给继任者，转而负责工程师共用的技术平台。",
+  "oids": [
+    325
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Edward Wible | QCon San Francisco 2017",
+      "url": "https://qconsf.com/sf2017/sf2017/speakers/edward-wible.html"
+    },
+    {
+      "title": "Architecting a Modern Financial Institution | QCon San Francisco 2017",
+      "url": "https://qconsf.com/sf2017/sf2017/presentation/architecting-modern-financial-institution.html"
+    },
+    {
+      "title": "Nubank’s Engineering Principles, by Edward Wible - Building Nubank",
+      "url": "https://building.nu.com/nubanks-engineering-principles-interview-with-ed-wible/"
+    },
+    {
+      "title": "Matt Swann is Nubank's new CTO - Building Nubank",
+      "url": "https://building.nu.com/matt-swann-is-nubanks-new-cto/"
+    },
+    {
+      "title": "Nubank busca CTO | Baguete",
+      "url": "https://www.baguete.com.br/noticias/nubank-busca-cto"
+    },
+    {
+      "title": "Nubank | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/nubank"
+    },
+    {
+      "title": "Un viaje de 10 años - Por David Vélez - Nu International",
+      "url": "https://international.nubank.com.br/es/compania/un-viaje-de-10-anos-por-david-velez/"
+    },
+    {
+      "title": "Cristina Junqueira es reconocida en la lista CNBC Changemakers",
+      "url": "https://international.nubank.com.br/es/compania/cristina-junqueira-co-fundadora-de-nu-reconocida-en-la-lista-cnbc-changemakers-de-mujeres-que-transforman-los-negocios-en-2026/"
+    },
+    {
+      "title": "Jag Duggal: Is the Future of Fintech in the South? - Nu International",
+      "url": "https://international.nubank.com.br/company/jag-duggal-is-the-future-of-fintech-in-the-south/"
+    },
+    {
+      "title": "Nu México inaugura nuevas oficinas en la Ciudad de México con visita de su cofundadora, Cris…",
+      "url": "https://international.nubank.com.br/es/compania/nu-mexico-inaugura-nuevas-oficinas-en-la-ciudad-de-mexico-con-visita-de-su-cofundadora-cristina-junqueira/"
+    },
+    {
+      "title": "Nubank celebra dos años de su OPI con un crecimiento destacado y expandiéndose hacia nuevos…",
+      "url": "https://international.nubank.com.br/es/compania/nubank-celebra-dos-anos-de-su-opi-con-un-crecimiento-destacado-y-expandiendose-hacia-nuevos-mercados/"
+    },
+    {
+      "title": "Nu México supera los 13 millones de clientes",
+      "url": "https://international.nubank.com.br/es/compania/nu-mexico-supera-los-13-millones-de-clientes-e-impulsa-la-inclusion-financiera-mas-alla-de-las-grandes-ciudades/"
+    },
+    {
+      "title": "DOUG LEONE",
+      "url": "https://www.niaf.org/wp-content/uploads/2025/06/Doug-Leone-Bio.pdf#page=1"
+    },
+    {
+      "title": "美国货币监理署 · Nubank 初步有条件批准函",
+      "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/ca1362.pdf#page=1"
+    },
+    {
+      "title": "Nu US is here: everyday banking with no fees, all in one app | Nu US Blog",
+      "url": "https://nu.com/us/en/blog/news/nu-launches-in-the-us"
+    },
+    {
+      "title": "What is Nu (Nubank)? Nu US, the Nu Account and Nu Credit Card",
+      "url": "https://nu.com/us/en/blog/news/who-is-nu"
+    },
+    {
+      "title": "Nu Holdings Ltd. Reports Third Quarter 2026 Financial Results",
+      "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Fintech all-star Nubank raises a $750M mega round | TechCrunch",
+      "url": "https://techcrunch.com/2021/06/08/fintech-all-star-nubank-raises-a-750m-mega-round/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在波士顿咨询公司开始职业生涯，后来关注美国科技企业投资。"
+    ],
+    [
+      "2013",
+      "赴巴西联合创办 Nubank，担任首任技术负责人。"
+    ],
+    [
+      "2017",
+      "在旧金山 QCon 介绍从头搭建金融机构技术架构的经验。"
+    ],
+    [
+      "2021",
+      "马特·斯旺接任 CTO，威布尔转向技术平台建设。"
+    ],
+    [
+      "2022",
+      "在工程团队访谈中回顾内部技术原则的形成。"
+    ]
+  ],
+  "works": [
+    [
+      "核心系统",
+      "在发卡、账务与客户服务都需要互通的情况下，从最早的信用卡产品开始建设共用系统。"
+    ],
+    [
+      "工程组织",
+      "在团队扩大后，推动记录开发原则。让新员工了解过去的技术选择，也能判断在新场景下是否应该改变。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2017 · 技术演讲",
+      "title": "Architecting a Modern Financial Institution",
+      "desc": "在旧金山 QCon 的分享，从新建金融机构的角度讨论架构选择。",
+      "url": "https://qconsf.com/sf2017/sf2017/presentation/architecting-modern-financial-institution.html",
+      "together": []
+    },
+    {
+      "type": "工程访谈",
+      "title": "Nubank’s Engineering Principles",
+      "desc": "威布尔讨论工程规范怎样从日常开发中逐渐形成，以及团队为什么要把它们记录下来。",
+      "url": "https://building.nu.com/nubanks-engineering-principles-interview-with-ed-wible/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学计算机科学专业，欧洲工商管理学院 MBA。",
+  "focus": "金融软件、工程组织",
+  "headline": "Nubank 联合创始人、首任 CTO",
+  "direct": 6
+}

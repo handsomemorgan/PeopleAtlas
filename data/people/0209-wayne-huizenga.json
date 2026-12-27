@@ -1,0 +1,131 @@
+{
+  "slug": "wayne-huizenga",
+  "name": "Wayne Huizenga",
+  "zh": "韦恩·休伊曾加",
+  "role": "接手后的扩张者，通过并购和加盟把门店复制到全美。",
+  "org": "Blockbuster",
+  "orgZh": "百视达",
+  "field": "影视媒体",
+  "hub": "达拉斯",
+  "summary": "韦恩·休伊曾加从垃圾清运生意起家，在废物处理、录像带租赁和汽车零售三个行业反复使用收购和连锁经营。他接手百视达时门店还很少，随后通过收购区域同行和开新店把品牌扩展到海外。",
+  "oids": [
+    274
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "H. Wayne Huizenga, Florida billionaire and sports franchise owner, dies at 80 - The Washingt…",
+      "url": "https://www.washingtonpost.com/local/obituaries/h-wayne-huizenga-florida-billionaire-and-sports-franchise-owner-dies-at-80/2018/03/23/813dfafc-2eae-11e8-8ad6-fbc50284fce8_story.html"
+    },
+    {
+      "title": "Academy of Achievement H Wayne Huizenga | SMEI",
+      "url": "https://smei.org/mission/aboutacademy/honoreesacademy/wayne_huizenga/"
+    },
+    {
+      "title": "First Blockbuster store opens | October 19, 1985 | HISTORY",
+      "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+    },
+    {
+      "title": "H. Wayne Huizenga, who built his fortune from trash and founded Blockbuster, dies at 80 - Lo…",
+      "url": "https://www.latimes.com/business/la-fi-wayne-huizenga-obituary-20180323-story.html"
+    },
+    {
+      "title": "Last Blockbuster Video Store in the U.S.",
+      "url": "https://www.oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/pdf/#page=1"
+    },
+    {
+      "title": "Who really killed Blockbuster?",
+      "url": "https://www.retaildive.com/news/who-really-killed-blockbuster/564314/"
+    },
+    {
+      "title": "Blockbuster to End Domestic Retail, DVD By Mail Services",
+      "url": "https://newsroom.notified.com/dish-tv/posts/pressreleases/blockbuster-to-end-domestic-retail-dvd-by-mai"
+    },
+    {
+      "title": "A timeline of Blockbuster's ride from megahit to flop",
+      "url": "https://www.retaildive.com/news/a-timeline-of-blockbusters-ride-from-megahit-to-flop/564305/"
+    },
+    {
+      "title": "Blockbuster CEO to leave in &#0039;07",
+      "url": "https://www.inquirer.com/philly/business/20070321_Blockbuster_CEO_to_leave_in_07.html"
+    },
+    {
+      "title": "How I Did It: Blockbuster’s Former CEO on Sparring with an Activist Shareholder",
+      "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder"
+    },
+    {
+      "title": "Blockbuster 向美国证交会提交的在线租赁业务报道",
+      "url": "https://www.sec.gov/Archives/edgar/data/905895/000119312505049476/d425.htm"
+    },
+    {
+      "title": "Blockbuster adds to online rental program - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2006-nov-02-fi-briefs2x.6-story.html"
+    },
+    {
+      "title": "DISH Network Completes Acquisition of Blockbuster Assets",
+      "url": "https://www.prnewswire.com/news-releases/dish-network-completes-acquisition-of-blockbuster-assets-120735549.html"
+    },
+    {
+      "title": "Experience: I manage the last Blockbuster in the world | Life and style | The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2019/may/17/i-manager-the-last-blockbuster-store-in-the-world"
+    }
+  ],
+  "timeline": [
+    [
+      "1962",
+      "借款买下清运业务，亲自开车及招揽客户。"
+    ],
+    [
+      "1971",
+      "参与创建的 Waste Management 上市。"
+    ],
+    [
+      "1984",
+      "退出该公司日常管理。"
+    ],
+    [
+      "1987",
+      "与合伙人投资百视达，随后取得控制权。"
+    ],
+    [
+      "1994",
+      "将百视达出售给维亚康姆。"
+    ],
+    [
+      "1996",
+      "组建汽车零售企业 AutoNation。"
+    ],
+    [
+      "2018.03",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "连锁经营",
+      "通过收购快速得到门店、客户和区域网络，再把采购、品牌管理和账务集中处理。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 人物回顾",
+      "title": "从清运服务到百视达的连锁扩张",
+      "desc": "《华盛顿邮报》回顾休伊曾加如何在不同行业组织并购。",
+      "url": "https://www.washingtonpost.com/local/obituaries/h-wayne-huizenga-florida-billionaire-and-sports-franchise-owner-dies-at-80/2018/03/23/813dfafc-2eae-11e8-8ad6-fbc50284fce8_story.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读密歇根州加尔文学院。",
+  "headline": "Waste Management 联合创始人、百视达前董事长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Wayne_Huizenga.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Roy Erickson"
+  },
+  "pic": "portraits/wayne-huizenga.jpg"
+}

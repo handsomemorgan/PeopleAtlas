@@ -1,0 +1,153 @@
+{
+  "id": 328,
+  "name": "iFood",
+  "zh": "iFood 巴西外卖",
+  "other": [],
+  "hub": "south",
+  "city": "奥萨斯库",
+  "field": "即时配送",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "餐馆名录怎样变成城市配送网络",
+  "story": "最初，平台帮餐馆接单，由餐馆自己把饭送出去。开始管理物流后，平台可以接入没有配送人员的小店，却也要解决天气、距离和午晚高峰造成的运力波动。疫情期间，配送网络进一步延伸到超市采购。",
+  "refs": [
+    {
+      "title": "O iFood | Nossa História",
+      "url": "https://institucional.ifood.com.br/wp-content/uploads/2024/02/iFood_FY23_Final-2.pdf#page=7"
+    },
+    {
+      "title": "A history in the making",
+      "url": "https://institucional.ifood.com.br/wp-content/uploads/2024/09/iFood-Sustainability-Report-EN-FY23-Apr_22-to-Mar_23-1.pdf#page=11"
+    },
+    {
+      "title": "Annual report",
+      "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/menu-footer-pdf/prosus-annual-report-2023.pdf#page=96"
+    },
+    {
+      "title": "GOVERNANCE | STRUCTURE AND INSTITUTIONAL MOVEMENTS",
+      "url": "https://institucional.ifood.com.br/wp-content/uploads/2025/09/iFood_RS23-25_ENG_VF-1.pdf#page=96"
+    },
+    {
+      "title": "Fabricio Bloisi appointed CEO, Prosus and Naspers – Prosus",
+      "url": "https://www.prosus.com/news-insights/2024/prosus-ceo-sens-regulatory-updates"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "iFood · 董事会和管理层的职责变动",
+      "url": "https://institucional.ifood.com.br/wp-content/uploads/2025/08/iFood_RS23-25_POR_VF.pdf#page=96"
+    },
+    {
+      "title": "iFood · 历年订单及活跃用户报告",
+      "url": "https://institucional.ifood.com.br/wp-content/uploads/2025/09/iFood_RS23-25_ENG_VF-1.pdf#page=7"
+    },
+    {
+      "title": "Strong ecosystem execution, alongside investment in food; adjusted EPS up 12%",
+      "url": "https://www.prosus.com/~/media/Files/P/prosus-corp-v2/results-reports-and-events-archive/latest-results/hy2027/hy2027-media-release.pdf#page=2"
+    }
+  ],
+  "links": [
+    330,
+    299,
+    206,
+    326,
+    265
+  ],
+  "metric": "2026 年 11 月披露 · 半年交易总额按当地货币同比增长 25%，剔除并购",
+  "cast": [
+    {
+      "slug": "diego-barreto",
+      "kind": "*",
+      "role": "曾参与 iFood 的财务和战略工作，2024 年开始主持平台经营，兼管 Prosus 的拉美业务。"
+    },
+    {
+      "slug": "fabricio-bloisi",
+      "kind": "^",
+      "role": "创办 Movile 并投资 iFood，曾担任 iFood CEO，后来领导母集团 Prosus。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "iFood 在巴西成立，从餐饮订单撮合起步。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "发布网站和手机应用。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "技术集团 Movile 投资，带来继续扩张的资本。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "与 Restaurante Web 合并，扩大商户和服务区域。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "巴雷托负责财务与战略，参与自建物流和拓展业务品类。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "收购 Hekima，加大对人工智能和数据分析的投入。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "疫情推动杂货采购需求，iFood Mercado 从小规模试点扩展到更多城市。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "Prosus 旗下公司就收购 Just Eat 持有的剩余约三分之一股份达成协议。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "法布里西奥·布洛伊西转任 Prosus 集团负责人，迭戈·巴雷托接管 iFood。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "公司披露每月订单超过 1.2 亿，约有 5,500 万活跃用户。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "Prosus 报告称，剔除并购并按当地货币计，iFood 半年交易总额同比增长 25%。支付、杂货和药房业务都在扩张。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "james-wilson",
+  "name": "James Wilson",
+  "zh": "詹姆斯·威尔逊",
+  "role": "参与创建特许银行，支持其沿亚洲商路发展。",
+  "org": "Standard Chartered",
+  "orgZh": "渣打集团",
+  "field": "商业银行",
+  "hub": "伦敦",
+  "summary": "詹姆斯·威尔逊从制造业进入经济写作与公共财政。他发起《经济学人》讨论贸易政策，又参与创办获得皇家特许的银行。银行沿英国殖民贸易网络开设分支，处理英国与亚洲港口之间的融资和结算。",
+  "oids": [
+    157
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Wilson, James - Cast in Stone",
+      "url": "https://castinstone.exeter.ac.uk/database/s/en/item/3438"
+    },
+    {
+      "title": "Wilson, James: (1805–1860), economist and politician",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/583075468"
+    },
+    {
+      "title": "James Wilson, the British economist who presented India’s first ‘budget’ | Research News - T…",
+      "url": "https://indianexpress.com/article/research/james-wilson-the-british-economist-who-presented-indias-first-budget-7169970/"
+    },
+    {
+      "title": "Our history | Standard Chartered",
+      "url": "https://www.sc.com/en/about/our-history"
+    },
+    {
+      "title": "Standard Chartered Investor Overview Dec'25",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-investor-overview-december-2025.pdf#page=2"
+    },
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "渣打股东大会董事重选资料",
+      "url": "https://www.sc.com/global/av/hk-e-agm-notice-announcement.pdf#page=8"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的 Grindlays 收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=99"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的韩国第一银行收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=95"
+    },
+    {
+      "title": "We've announced a comprehensive package of changes to our Board | Standard Chartered",
+      "url": "https://www.sc.com/en/press-release/weve-announced-a-comprehensive-package-of-changes-to-our-board/"
+    },
+    {
+      "title": "Third quarter 2026 results | Standard Chartered",
+      "url": "https://www.sc.com/EN/press-release/q3-2026-financial-results/"
+    },
+    {
+      "title": "Annual integrated report 2010",
+      "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/2010%20SBG%20annual%20integrated%20report.pdf#page=26"
+    }
+  ],
+  "timeline": [
+    [
+      "1805",
+      "出生于苏格兰。"
+    ],
+    [
+      "1824",
+      "到伦敦经营制帽业。"
+    ],
+    [
+      "1843",
+      "创办《经济学人》。"
+    ],
+    [
+      "1853",
+      "参与创办印度、新金山和中国汇理银行。"
+    ],
+    [
+      "1860",
+      "参与英属印度预算制度建设，同年去世。"
+    ]
+  ],
+  "works": [
+    [
+      "经济出版",
+      "创办讨论英国贸易与经济政策的周报。"
+    ],
+    [
+      "跨境银行",
+      "参与筹建服务英国与亚洲贸易的特许银行。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "经济史回顾",
+      "title": "从《经济学人》到英属印度预算",
+      "desc": "回顾威尔逊在经济出版、商业银行和财政政策之间的职业转换。",
+      "url": "https://indianexpress.com/article/research/james-wilson-the-british-economist-who-presented-indias-first-budget-7169970/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "《经济学人》创办人、特许银行早期发起人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:James_Wilson_by_Sir_John_Watson-Gordon.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Sir John Watson-Gordon (died 1864)"
+  },
+  "pic": "portraits/james-wilson.jpg"
+}

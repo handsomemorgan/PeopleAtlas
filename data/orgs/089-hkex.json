@@ -1,0 +1,159 @@
+{
+  "id": 89,
+  "name": "HKEX",
+  "zh": "香港交易所",
+  "other": [],
+  "hub": "asia",
+  "city": "香港",
+  "field": "交易基础设施",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把三个市场接到一套结算网络",
+  "story": "香港先统一分散的股票交易场所，再将证券、期货与结算机构整合。港交所自己也是一家上市公司，交易量、清算服务与市场数据都会影响经营。收购伦敦金属交易所拓展商品业务，互联互通则让两地投资者通过本地机构参与对方市场。",
+  "refs": [
+    {
+      "title": "About HKEX",
+      "url": "https://www.hkex.com.hk/Global/Exchange/FAQ/Getting-Started/About-HKEX?sc_lang=en"
+    },
+    {
+      "title": "HKEX Milestones",
+      "url": "https://www.hkexgroup.com/About-HKEX/About-HKEX/HKEX-Milestones?sc_lang=en"
+    },
+    {
+      "title": "The Future Is Happening",
+      "url": "https://www.hkexgroup.com/Media-Centre/Insight/Insight/2022/Nicolas-Aguzin/The-Future-Is-Happening?sc_lang=en"
+    },
+    {
+      "title": "Bonnie Y CHAN",
+      "url": "https://www.hkexgroup.com/about-hkex/organisation/management/chairman-of-the-management-committee/bonnie-y-chan?sc_lang=en"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "香港交易所主席任命公告",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2024/240424chairmanappointment_e.pdf#page=1"
+    },
+    {
+      "title": "Pursuant to Chapter 38 of the Rules Governing the Listing of Securities on The Stock Exchang…",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2015/150305_final_e.pdf#page=21"
+    },
+    {
+      "title": "HKEX in 2026: Year in Review",
+      "url": "https://www.hkexgroup.com/Media-Centre/News-Release/HKEX-Group/2026/261221news?sc_lang=en"
+    }
+  ],
+  "links": [
+    147,
+    209,
+    123,
+    313,
+    90,
+    298,
+    299,
+    302,
+    303,
+    304,
+    305,
+    146,
+    91,
+    94,
+    177
+  ],
+  "metric": "2014 年 · 沪港通开通",
+  "cast": [
+    {
+      "slug": "bonnie-chan",
+      "kind": "*",
+      "role": "先后负责新股、上市与运营工作，2024 年成为集团行政总裁。"
+    },
+    {
+      "slug": "carlson-tong",
+      "kind": "*",
+      "role": "主席，曾主管香港证监会，参与互联互通与上市治理。"
+    },
+    {
+      "slug": "charles-li",
+      "kind": "^",
+      "role": "前行政总裁，推动收购伦敦金属交易所与沪深港通安排。"
+    },
+    {
+      "slug": "eddie-yue",
+      "kind": "?",
+      "role": "作为香港金融管理局负责人参与香港金融基础设施协作，职责与交易所管理层分开。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1986",
+      "text": "四家证券交易所统一到香港联合交易所。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "青岛啤酒上市，成为首家在香港挂牌的 H 股企业。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "联交所、期交所和香港结算合并，港交所同年上市。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "收购伦敦金属交易所，扩展至全球有色金属市场。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "沪港通开通，投资者可通过本地券商买卖对方市场的部分股票。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "深港通上线，内地与香港的股票互联互通机制扩大到深圳市场。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "上市制度改革，增加不同投票权架构、未有收入的生物科技公司等上市渠道。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "陈翊庭就任集团行政总裁，唐家成接任主席。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "港交所回顾当年前 11 个月，迎来 130 宗新上市，首次公开招股合计融资 4,103 亿港元。同期现货市场日均成交额为 2,603 亿港元。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

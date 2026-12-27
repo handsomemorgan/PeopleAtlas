@@ -1,0 +1,118 @@
+{
+  "slug": "david-sokol",
+  "name": "David Sokol",
+  "zh": "戴维·索科尔",
+  "role": "领导早期能源企业合并，并参与 2000 年的收购安排。",
+  "org": "Berkshire Hathaway Energy",
+  "orgZh": "伯克希尔哈撒韦能源",
+  "field": "能源控股",
+  "hub": "得梅因",
+  "summary": "索科尔接手 CalEnergy 时，公司经营一座地热电站。此后他通过并购把业务扩展到地方公用事业。伯克希尔加入后，控股公司获得能长期投入发电和输电项目的资本。",
+  "oids": [
+    80
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Panel of Corporate Executives",
+      "url": "https://www.ivey.uwo.ca/media/2831776/2016valueinvestingconference-program-2016.pdf#page=11"
+    },
+    {
+      "title": "Microsoft Word - ds3-30-11_en.docx",
+      "url": "https://www.berkshirehathaway.com/news/mar3011.pdf#page=1"
+    },
+    {
+      "title": "伯克希尔能源 · 企业沿革及全资化",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000108131617000005/bhe123116form10-k.htm"
+    },
+    {
+      "title": "中美能源控股与 NV Energy · 双方签订合并协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/741508/000119312513239748/d545936dex991.htm"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2000 年一季度财务报告",
+      "url": "https://www.berkshirehathaway.com/qtrly/1stqtr00.pdf#page=4"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 收购中美能源控股",
+      "url": "https://www.berkshirehathaway.com/news/oct2599.html"
+    },
+    {
+      "title": "Notes to Consolidated Financial Statements",
+      "url": "https://berkshirehathaway.com/qtrly/3rdqtr24.pdf#page=10"
+    },
+    {
+      "title": "bhe-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/90144/000108131626000003/bhe-20251231.htm"
+    },
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+    },
+    {
+      "title": "苏格兰电力 · 完成出售 PacifiCorp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045513/000119163806000631/spw200603216k.htm"
+    },
+    {
+      "title": "PacifiCorp : Berkshire Hathaway Energy",
+      "url": "https://www.brkenergy.com/our-businesses/pacificorp.aspx"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2026 年第三季度经营结果",
+      "url": "https://www.berkshirehathaway.com/news/nov0726.pdf#page=2"
+    },
+    {
+      "title": "NV Energy · 2013 年年报及 12 月并购完成记录",
+      "url": "https://www.brkenergy.com/assets/upload/financial-filing/20131231_19_nve_annual.pdf#page=10"
+    },
+    {
+      "title": "中美能源控股 · 2014 年 4 月公司章程更名修订",
+      "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131614000022/bhec33114ex31.htm"
+    },
+    {
+      "title": "中美能源 · 2014 年一季度财报中的公司架构及名称",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000092857614000014/llcmec33114form10-q.htm"
+    },
+    {
+      "title": "MidAmerican Energy parent company changes name - Radio Iowa",
+      "url": "https://www.radioiowa.com/2014/04/30/midamerican-energy-parent-company-changes-name/"
+    }
+  ],
+  "timeline": [
+    [
+      "1991",
+      "出任 CalEnergy 董事长、总裁兼 CEO。"
+    ],
+    [
+      "1999",
+      "公司与 MidAmerican 业务组合形成新的能源控股平台。"
+    ],
+    [
+      "2000",
+      "与伯克希尔等投资人完成控股公司收购。"
+    ],
+    [
+      "2011.03",
+      "离开伯克希尔，转向管理家族投资。"
+    ]
+  ],
+  "works": [
+    [
+      "能源平台",
+      "参与从单一电站向跨地区公用事业集团的整合。"
+    ],
+    [
+      "Teton",
+      "Capital 管理家族控股公司的银行、工业、能源和其他投资。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "能源平台早期负责人",
+  "direct": 2
+}

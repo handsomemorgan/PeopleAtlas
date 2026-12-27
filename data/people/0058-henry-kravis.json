@@ -1,0 +1,63 @@
+{
+  "name": "Henry Kravis",
+  "zh": "亨利·克拉维斯",
+  "hub": "华尔街",
+  "org": "KKR",
+  "orgZh": "KKR集团",
+  "role": "联合创始人、联席执行董事长",
+  "field": "私募股权",
+  "summary": "以大型杠杆收购闻名，长期参与私募股权交易决策及投后董事会治理。",
+  "education": "1967 年获克莱蒙特麦肯纳学院学士学位，1969 年获哥伦比亚商学院工商管理硕士学位。",
+  "focus": "与乔治·罗伯茨、杰罗姆·科尔伯格一道创办 KKR。早期公司集中在美国企业收购，逐步扩大到信贷、基础设施和房地产。交出联席首席执行官职务后他仍参与各地区的私募股权投资委员会。",
+  "timeline": [
+    [
+      "1976",
+      "共同创办 KKR。"
+    ],
+    [
+      "1980年代末",
+      "团队推动对雷诺兹纳贝斯克的杠杆收购。"
+    ],
+    [
+      "2021",
+      "与罗伯茨转任联席执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "RJR Nabisco",
+      "通过债务和股权融资取得大型消费品集团控制权，成为杠杆收购史上的标志性交易。"
+    ],
+    [
+      "地区投资委员会",
+      "在经营权交接后继续评议各地的股权投资。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "KKR创始人履历",
+      "url": "https://www.kkr.com/about/our-people/henry-kravis"
+    },
+    {
+      "title": "财富杂志·KKR两代管理层",
+      "url": "https://media.kkr.com/app/uploads/2024/09/Fortune-KKRs-co-CEOs-want-to-reach-1-trillion-in-assets-by-2030.-It-will-require-the-PE-firm-to-operate-very-differently-than-its-founders-envisioned.pdf#page=1"
+    },
+    {
+      "title": "KKR首席执行官交接公告",
+      "url": "https://media.kkr.com/news-details?news_id=6259d302-dc47-45a9-bc9d-5d3f8fd0ad00&type=1"
+    }
+  ],
+  "photo": null,
+  "slug": "henry-kravis",
+  "credit": {
+    "url": "https://www.kkr.com/content/dam/kkr/bio/headshots/Henry%20R.%20Kravis.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    128
+  ]
+}

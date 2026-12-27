@@ -1,0 +1,116 @@
+{
+  "id": 285,
+  "name": "Notion",
+  "zh": "Notion 工作空间",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山 · 京都",
+  "field": "协作软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "第一次产品失败后，两位创始人搬去京都",
+  "story": "最初的愿望是让没有编程经验的人也能自己搭软件。第一版工具过于复杂，团队又快没钱了。创始人缩小团队重写产品，从一张可以编辑的页面做起，让标题、清单、数据库和嵌入内容都变成可重新排列的块。用户做出的模板又成了教学和传播方式。",
+  "refs": [
+    {
+      "title": "Notion CEO Ivan Zhao: Augmenting Human Intellect | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/notion-spotlight"
+    },
+    {
+      "title": "How Notion pulled itself back from the brink of failure | Figma Blog",
+      "url": "https://www.figma.com/blog/design-on-a-deadline-how-notion-pulled-itself-back-from-the-brink-of-failure/"
+    },
+    {
+      "title": "Notion is now in Japanese! みなさん、こんにちは！",
+      "url": "https://www.notion.com/blog/notion-launching-in-japanese"
+    },
+    {
+      "title": "Notion: The $10 billion startup wants to build your AI everything app",
+      "url": "https://www.forbes.com.au/news/innovation/notion-wants-to-build-your-ai-everything-app/"
+    },
+    {
+      "title": "The Most Innovative Companies No Longer Rely On Product Roadmaps Due To AI",
+      "url": "https://www.forbes.com/sites/josipamajic/2026/04/22/the-most-innovative-companies-no-longer-rely-on-product-roadmaps-due-to-ai/"
+    },
+    {
+      "title": "100 Million of You",
+      "url": "https://www.notion.com/blog/100-million-of-you"
+    },
+    {
+      "title": "February 22, 2023 – Notion 2.21: Notion AI, for everyone",
+      "url": "https://www.notion.com/releases/2023-02-22"
+    },
+    {
+      "title": "Notion、「2022年度グッドデザイン・ベスト100 」を受賞 | Notion Labs Japan合同会社のプレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000088144.html"
+    }
+  ],
+  "links": [
+    290,
+    284,
+    51,
+    278,
+    279
+  ],
+  "metric": "2024 年公布用户数突破 1 亿",
+  "cast": [
+    {
+      "slug": "ivan-zhao",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，把早期的通用编程构想收束为以页面和内容块为核心的工具。"
+    },
+    {
+      "slug": "simon-last",
+      "kind": "*",
+      "role": "联合创始人，参与京都时期的产品重写，此后负责 AI 相关开发。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2013",
+      "text": "赵伊凡和西蒙·拉斯特开始探索通用的可编程工作空间。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "初版受挫，两位创始人搬往生活成本更低的京都重写产品。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "重做后的 Notion 1.0 推向用户，先把页面编辑和任务管理做在一起。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "Notion 2.0 在 Product Hunt 发布，数据库功能和可组合页面开始吸引更广泛用户。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Notion AI 向用户开放，在文档中加入改写、总结与生成辅助。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "9 月发布创始人回顾，宣布用户数已超过一亿。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

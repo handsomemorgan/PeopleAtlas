@@ -1,0 +1,149 @@
+{
+  "id": 288,
+  "name": "Hugging Face",
+  "zh": "Hugging Face 模型社区",
+  "other": [],
+  "hub": "street",
+  "city": "纽约 · 巴黎",
+  "field": "开源机器学习",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从聊天应用转身做模型基础设施",
+  "story": "最初面向青少年的聊天机器人需要识别语言和上下文。团队后来发现，别的开发者也要处理下载模型、加载权重和复现实验的工作。将工具开源，再建立模型、数据集和演示的托管平台，逐渐把研究者与使用模型的企业聚到一起。",
+  "refs": [
+    {
+      "title": "What is Hugging Face? | IBM",
+      "url": "https://www.ibm.com/think/topics/hugging-face"
+    },
+    {
+      "title": "Written Testimony of Clement Delangue",
+      "url": "https://huggingface.co/datasets/huggingface/policy-docs/resolve/refs%2Fpr%2F4/2023_HCSST_CongressionalTestimony.pdf#page=1"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "Introducing The World's Largest Open Multilingual Language Model: BLOOM",
+      "url": "https://huggingface.co/blog/bloom"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "Hugging Face: Open-Sourcing the Future of AI | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/clem-delangue-spotlight"
+    },
+    {
+      "title": "Transformers: State-of-the-Art Natural Language Processing",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "Ex-Tesla Optimus scientist unveils European humanoid robot startup | Electrek",
+      "url": "https://electrek.co/2026/07/07/tesla-optimus-scientist-uma-humanoid-robot/"
+    }
+  ],
+  "links": [
+    60,
+    282,
+    293,
+    113,
+    117,
+    340,
+    336,
+    287,
+    0
+  ],
+  "metric": "2026 年 9 月平台托管模型超过 300 万个",
+  "cast": [
+    {
+      "slug": "clement-delangue",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，推动从聊天应用到开放模型社区的转型。"
+    },
+    {
+      "slug": "thomas-wolf",
+      "kind": "*",
+      "role": "联合创始人兼首席科学家，推动开源模型工具和多机构研究协作。"
+    },
+    {
+      "slug": "julien-chaumond",
+      "kind": "*",
+      "role": "联合创始人兼 CTO，领导模型托管和大文件版本管理基础设施建设。"
+    },
+    {
+      "slug": "remi-cadene",
+      "kind": "-",
+      "role": "曾在特斯拉从事机器学习，2024 年主持 LeRobot 开源工具开发，后来共同创办机器人公司 UMA。"
+    },
+    {
+      "slug": "yucheng-low",
+      "kind": "+",
+      "role": "共同创办 XetHub，随团队加入后将面向大规模机器学习仓库的存储技术带入 Hub。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2016",
+      "text": "三位法国创业者在纽约创办公司，先开发面向年轻人的聊天产品。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "团队用一周时间把谷歌的 BERT 模型移植到 PyTorch，开源后获得研究者响应，决定系统地公开聊天工具背后的技术。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "推出 Hugging Face Hub，开发者可以分享、下载和更新预训练模型。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2022.07.12",
+      "text": "参与 BigScience 研究协作，发布多语言模型 BLOOM，将训练工作与文档、模型权重一同向研究者开放。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "推出 LeRobot 项目，将数据集和工具扩展到机器人学习。同年 XetHub 团队加入，改进大型文件的存储与分发。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "收购 Pollen Robotics，围绕 Reachy 2 将开放硬件、模型和数据集结合起来。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "与英伟达签署收购协议，约 119 亿美元用于购买股份，员工股权留任计划上限另约 10 亿美元。双方预计 2027 年上半年交割，仍需监管批准。",
+      "refs": [
+        8,
+        9
+      ]
+    }
+  ]
+}

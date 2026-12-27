@@ -1,0 +1,179 @@
+{
+  "slug": "ivan-zhang",
+  "name": "Ivan Zhang",
+  "zh": "伊万·张",
+  "role": "联合创始人，参与创建 for.ai 研究社区，负责推进 North 企业产品与公共部门合作。",
+  "org": "Cohere",
+  "orgZh": "Cohere 企业人工智能",
+  "field": "企业人工智能",
+  "hub": "多伦多",
+  "summary": "伊万·张最早和同伴组织了线上研究社区 for.ai，让经验较少的研究者也能参与协作项目。联合创办 Cohere 后，他把精力放在企业软件 North 及公共部门合作上，关注如何让模型访问组织已授权的资料。",
+  "oids": [
+    336,
+    212
+  ],
+  "other": [
+    "University of Toronto"
+  ],
+  "sources": [
+    {
+      "title": "Ivan Zhang – C.D. Howe Institute",
+      "url": "https://cdhowe.org/our-people/ivan-zhang/"
+    },
+    {
+      "title": "Research | Cohere Labs",
+      "url": "https://cohere.com/research"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Introducing North: A secure AI workspace to get more done",
+      "url": "https://cohere.com/blog/north-eap"
+    },
+    {
+      "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "About Our Company | Cohere",
+      "url": "https://cohere.com/about"
+    },
+    {
+      "title": "Announcing Command A | Cohere",
+      "url": "https://docs.cohere.com/v2/changelog/command-a"
+    },
+    {
+      "title": "An Overview of Cohere's Models | Cohere",
+      "url": "https://docs.cohere.com/docs/models"
+    },
+    {
+      "title": "Cohere & Aleph Alpha: Transatlantic Sovereign AI | Cohere",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement"
+    },
+    {
+      "title": "AI startup Cohere raises US$40-million for natural language software: Globe and Mail | Unive…",
+      "url": "https://www.utoronto.ca/news/ai-startup-cohere-raises-us40-million-natural-language-software-globe-and-mail"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Introducing Command A+ | Cohere",
+      "url": "https://cohere.com/blog/command-a-plus"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在多伦多大学学习计算机科学，随后离校创业，参与过广告技术、云计算等软件项目。"
+    ],
+    [
+      "2017",
+      "与戈麦斯等人共同发起 for.ai。"
+    ],
+    [
+      "2019.09",
+      "与戈麦斯、弗罗斯特在多伦多共同创办 Cohere。"
+    ],
+    [
+      "2022.06",
+      "早期研究网络以 Cohere For AI 的名称重启。"
+    ],
+    [
+      "2025",
+      "参与推进企业助手平台 North，将信息检索和任务执行放进同一工作环境。"
+    ],
+    [
+      "2026.12",
+      "Cohere 与德国企业人工智能公司 Aleph Alpha 的合并完成。"
+    ]
+  ],
+  "works": [
+    [
+      "开放研究",
+      "联合发起分布式研究网络，通过远程协作让早期研究者参与项目。"
+    ],
+    [
+      "North",
+      "负责推动企业智能助手产品和面向公共机构的合作，也以天使投资人身份关注人工智能、芯片及数据标注方向。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究社区",
+      "title": "从 for.ai 到 Cohere Labs",
+      "desc": "公司研究部门追溯最初的远程协作、2022 年项目重启及其后的变化。",
+      "url": "https://cohere.com/research",
+      "together": [
+        "aidan-gomez"
+      ]
+    },
+    {
+      "type": "产品说明",
+      "title": "North 的首批企业应用",
+      "desc": "从金融机构等首批用户的需求出发，介绍信息检索、数据访问和工作任务如何连接。",
+      "url": "https://cohere.com/blog/north-eap",
+      "together": [
+        "aidan-gomez",
+        "nick-frosst"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在多伦多大学学习计算机科学，提前离校创业。",
+  "focus": "企业产品、软件工程",
+  "headline": "Cohere 联合创始人、North 产品负责人",
+  "direct": 5
+}

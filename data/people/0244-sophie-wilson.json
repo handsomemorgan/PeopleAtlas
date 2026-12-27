@@ -1,0 +1,124 @@
+{
+  "slug": "sophie-wilson",
+  "name": "Sophie Wilson",
+  "zh": "索菲·威尔逊",
+  "role": "在 Acorn 设计早期 ARM 指令集，奠定软件兼容性的基础。",
+  "org": "Arm",
+  "orgZh": "安谋",
+  "field": "半导体",
+  "hub": "剑桥",
+  "summary": "威尔逊在 Acorn 的早期工作横跨硬件与软件。她设计了微型计算机，参与 BBC Micro 原型开发，后来又为新处理器定义指令集。软件怎样调用硬件，是这三项工作共同的问题。",
+  "oids": [
+    36
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sophie Wilson - CHM",
+      "url": "https://computerhistory.org/profile/sophie-wilson/"
+    },
+    {
+      "title": "Dr Sophie Wilson CBE FREng FRS | Royal Society Fellow",
+      "url": "https://royalsociety.org/people/sophie-wilson-12544/"
+    },
+    {
+      "title": "Dr Sophie Wilson - Department of Computer Science | University of York",
+      "url": "https://www.york.ac.uk/computer-science/about/equality-and-diversity/heroes-of-computer-science/drsophiewilson/"
+    },
+    {
+      "title": "The official history of Arm - Arm Newsroom",
+      "url": "https://newsroom.arm.com/blog/arm-official-history"
+    },
+    {
+      "title": "Form 20-F for ARM Holdings PLC UK filed 05/26/2026",
+      "url": "https://investors.arm.com/static-files/0b97f8e1-ac58-4b25-84d8-9df66807ab19#page=58"
+    },
+    {
+      "title": "Arm expands compute platform to silicon products in historic company first - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-agi-cpu-launch"
+    },
+    {
+      "title": "Arm AGI CPU – Arm®",
+      "url": "https://www.arm.com/products/cloud-datacenter/arm-agi-cpu"
+    },
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "SoftBank Announces Expanded Role for Rene Haas; Continues as Arm CEO | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260421"
+    },
+    {
+      "title": "Arm Appoints Rene Haas as Chief Executive Officer - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-appoints-rene-haas-as-ceo"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "Closing of Arm’s Initial Public Offering and Full Exercise of Underwriters’ Option to Purcha…",
+      "url": "https://group.softbank/en/news/press/20230919"
+    },
+    {
+      "title": "Arm delivers a record second quarter, reaching $1.44 billion in total revenue - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-q2-fye27-results"
+    },
+    {
+      "title": "Steve Furber - CHM",
+      "url": "https://computerhistory.org/profile/steve-furber/"
+    }
+  ],
+  "timeline": [
+    [
+      "1975",
+      "开始在剑桥学习计算机科学。"
+    ],
+    [
+      "早期",
+      "为 Acorn 设计 System 1 微型计算机。"
+    ],
+    [
+      "1980年代",
+      "与弗伯共同开发 BBC Micro，并设计 ARM 的早期指令集。"
+    ],
+    [
+      "1987",
+      "使用自有 ARM 架构的 Archimedes 家用计算机面世。"
+    ]
+  ],
+  "works": [
+    [
+      "BBC微机",
+      "与弗伯在不到一周内完成后来发展为 BBC Micro 的原型。"
+    ],
+    [
+      "ARM指令集",
+      "定义处理器能够执行的基本操作，以及软件如何使用这些操作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物档案 · 计算机历史博物馆",
+      "title": "Sophie Wilson 与 BBC Micro",
+      "desc": "回顾她与弗伯赶制演示原型，以及 ARM 处理器怎样进入 Acorn 的家用计算机。",
+      "url": "https://computerhistory.org/profile/sophie-wilson/",
+      "together": [
+        "steve-furber"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "剑桥大学计算机科学。",
+  "headline": "ARM 架构早期设计者",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sophie_Wilson.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Chris Monk"
+  },
+  "pic": "portraits/sophie-wilson.jpg"
+}

@@ -1,0 +1,144 @@
+{
+  "id": 139,
+  "name": "Gates Foundation",
+  "zh": "盖茨基金会",
+  "other": [],
+  "hub": "pacific",
+  "city": "西雅图",
+  "field": "公益基金",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家准备花完本金的基金会",
+  "story": "基金会把私人财富集中投入疾病防控、母婴健康、农业和教育。基金资产的投资经营与具体项目拨款分工运行。2025 年宣布的限期支出安排把优先级放到未来二十年，意味着团队需要提前考虑受资助机构怎样衔接后续资金。",
+  "refs": [
+    {
+      "title": "Bill & Melinda Gates Foundation Origin Story & Key Milestones",
+      "url": "https://www.gatesfoundation.org/about/our-story"
+    },
+    {
+      "title": "FAQs & Answers About the Gates Foundation",
+      "url": "https://www.gatesfoundation.org/about/foundation-faq"
+    },
+    {
+      "title": "Melinda French Gates: Co-Founder & Former Co-Chair (2000-2024)",
+      "url": "https://www.gatesfoundation.org/about/leadership/melinda-french-gates"
+    },
+    {
+      "title": "Warren Buffett | Leadership | Gates Foundation",
+      "url": "https://www.gatesfoundation.org/about/leadership/warren-buffett"
+    },
+    {
+      "title": "Gates Foundation Will Double Spending Over Next 20 Years to Accelerate Progress on Saving an…",
+      "url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2025/05/25th-anniversary-announcement"
+    },
+    {
+      "title": "Bill Gates: Chair & Board Member of the Gates Foundation",
+      "url": "https://www.gatesfoundation.org/about/leadership/bill-gates"
+    },
+    {
+      "title": "Committing $9B Annual Payout; Strengthening Stewardship of Funds",
+      "url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2026/01/historic-annual-budget-to-accelerate-mission"
+    },
+    {
+      "title": "Gates Foundation Commits US$1 Billion to Help Build and Deliver Equitable AI That Improves H…",
+      "url": "https://www.gatesfoundation.org/about/newsroom/press-releases/2026/09/goalkeepers-report-equitable-ai"
+    }
+  ],
+  "links": [
+    51,
+    12,
+    99,
+    122,
+    140,
+    65,
+    134,
+    138
+  ],
+  "metric": "2025 年宣布 · 计划在 2045 年底前结束运营",
+  "cast": [
+    {
+      "slug": "bill-gates",
+      "kind": "*",
+      "role": "共同创办并任主席，负责长期战略和主要资助方向，提出在 2045 年前完成使命的计划。"
+    },
+    {
+      "slug": "melinda-french-gates",
+      "kind": "^",
+      "role": "联合创始人、前联席主席，推动妇幼健康及女性发展，2024 年离任。"
+    },
+    {
+      "slug": "warren-buffett",
+      "kind": "%",
+      "role": "主要捐赠人，2006 至 2021 年担任受托人。"
+    },
+    {
+      "slug": "mark-suzman",
+      "kind": "+",
+      "role": "首席执行官，负责项目执行、政策合作及基金会治理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2000",
+      "text": "盖茨与梅琳达将相关公益项目整合成立比尔及梅琳达·盖茨基金会。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "巴菲特承诺持续捐出伯克希尔股份，并参与受托人治理。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "盖茨离开微软日常管理岗位，投入更多时间负责公益工作。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "巴菲特辞去受托人职务，捐赠安排与治理职务分别延续和调整。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "梅琳达卸任联席主席。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025.05",
+      "text": "基金会宣布计划在 2045 年底前完成支出并结束运营，估计未来二十年支出约 2,000 亿美元，实际规模取决于资产表现等因素。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "理事会批准年度支出 90 亿美元，完成此前分四年提高年度拨付水平的计划。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "宣布未来两年计划至少投入 10 亿美元，帮助此前难以得到相关服务的人群使用医疗、教育等领域的人工智能工具。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

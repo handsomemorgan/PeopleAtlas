@@ -1,0 +1,139 @@
+{
+  "id": 290,
+  "name": "Atlassian",
+  "zh": "Atlassian 协作软件",
+  "other": [],
+  "hub": "pacific",
+  "city": "悉尼",
+  "field": "开发者工具",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "两位澳洲创始人把企业软件放到网上卖",
+  "story": "传统企业软件销售通常先演示再报价。Atlassian 把试用、价格和购买流程放到网上，让工程团队先自己引入 Jira，再把协作延伸到产品、运营与文档。云服务让升级更容易，迁移历史数据和插件却成为另一项长期工程。",
+  "refs": [
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://www.atlassian.com/company"
+    },
+    {
+      "title": "Atlassian - Resources - Investor FAQs",
+      "url": "https://investors.atlassian.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Attachment A – Atlassian Service Organization's Description of the Boundaries of Its Jira an…",
+      "url": "https://www.atlassian.com/dam/jcr%3A266f49bd-170f-4946-b5d0-790a9b235925/Jira-and-Confluence-Cloud-SOC3_31-Oct-2020.pdf#page=6"
+    },
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://wac-cdn.atlassian.com/company"
+    },
+    {
+      "title": "Trello is being acquired by atlassian - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/atlassian-plus-trello-2"
+    },
+    {
+      "title": "The journey of a lifetime - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/scott-farquhar-ceo-transition"
+    },
+    {
+      "title": "Our Q4 FY24 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q4fy24"
+    },
+    {
+      "title": "Atlassian - Governance - Board of directors",
+      "url": "https://investors.atlassian.com/governance/management-team---board-of-directors/default.aspx"
+    },
+    {
+      "title": "Release Notes 1.0 - Confluence 3.3 - Atlassian Documentation",
+      "url": "https://confluence.atlassian.com/spaces/CONF33/pages/224399852/Release%2BNotes%2B1.0"
+    },
+    {
+      "title": "An important update on our team - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/announcements/atlassian-team-update-march-2026"
+    },
+    {
+      "title": "Our Q1 FY27 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27"
+    },
+    {
+      "title": "Atlassian · 2017 财年第四季度股东信与 Trello 交割",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000018/teamq42017shareholderlet.htm"
+    }
+  ],
+  "links": [
+    285,
+    284,
+    51,
+    314,
+    66,
+    333
+  ],
+  "metric": "2015 年以 TEAM 为代码上市",
+  "cast": [
+    {
+      "slug": "mike-cannon-brookes",
+      "kind": "*",
+      "role": "联合创始人，以线上试用和开发者口碑扩大企业软件销售，2024 年起单独担任 CEO。"
+    },
+    {
+      "slug": "scott-farquhar",
+      "kind": "+",
+      "role": "联合创始人，长期与迈克共同领导公司，卸任联席 CEO 后留在董事会。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "text": "迈克与斯科特在悉尼创办公司，以 Jira 追踪软件开发问题。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "推出 Confluence，团队可以一起撰写说明、决策记录和项目文档。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "在纳斯达克首次公开发行，代码 TEAM。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2017.02",
+      "text": "完成对 Trello 的收购，借助以卡片和看板为核心的协作方式覆盖更多非工程团队。",
+      "refs": [
+        5,
+        12
+      ]
+    },
+    {
+      "date": "2024.08.31",
+      "text": "斯科特·法夸尔卸任联席 CEO，保留董事席位并担任特别顾问，迈克·坎农-布鲁克斯成为唯一的 CEO。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "宣布裁减约 1,600 个岗位，约占员工总数一成。公司提出将资源集中在 AI、企业业务和提高盈利能力上。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026年秋",
+      "text": "团队推出 AMP 协议，尝试让员工和软件代理在共同的工作环境里分配任务、协调进度。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

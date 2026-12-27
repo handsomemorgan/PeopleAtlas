@@ -1,0 +1,143 @@
+{
+  "id": 123,
+  "name": "LSEG",
+  "zh": "伦敦证券交易所集团",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "交易基础设施",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "报价单如何变成一家金融数据公司",
+  "story": "交易所依靠上市和成交获得收入，成交量却会随市场波动。引入清算、指数与数据终端后，金融机构即使没有下单也会持续使用服务。收购路孚特令集团的数据业务显著扩大，同时必须出售部分交易所资产以满足竞争审查。",
+  "refs": [
+    {
+      "title": "History | LSEG",
+      "url": "https://www.lseg.com/en/about-us/history"
+    },
+    {
+      "title": "路孚特收购完成公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2021/lseg-all-share-acquisition-refinitiv-transaction-completion-and-admission-trading"
+    },
+    {
+      "title": "Proposed Divestment of the Borsa Italiana Group to Euronext N.V. for €4.325 billion | LSEG",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2020/proposed-divestment-borsa-italiana-group-euronext-nv-4-325-billion"
+    },
+    {
+      "title": "Refinitiv has now changed to LSEG | Data Analytics",
+      "url": "https://www.lseg.com/en/data-analytics/refinitiv"
+    },
+    {
+      "title": "集团首席执行官任命公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2018/london-stock-exchange-group-appoints-david-schwimmer-chief-executive-officer"
+    },
+    {
+      "title": "LSEG to complete diverstment of Borsa Italiana Group to Euronext 29 Apr 2021",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/mergers-and-acquisitions/borsa-italiana-group/lseg-complete-divestment-borsa-italiana-group-euronext-29apr2021.pdf#page=1"
+    },
+    {
+      "title": "伦敦证券交易所集团 · 2021 年半年报",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/financial-results/interim-report/lseg-interim-report-h1-2021-30jun2021.pdf#page=7"
+    },
+    {
+      "title": "London Stock Exchange Group plc: Q3 2026 Trading Update | LSEG",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2026/london-stock-exchange-group-plc-q3-2026-trading-update"
+    },
+    {
+      "title": "LSEG and Microsoft launch 10-year strategic partnership for next-generation data and analyti…",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2022/lseg-and-microsoft-launch-strategic-partnership"
+    }
+  ],
+  "links": [
+    124,
+    89,
+    313,
+    314,
+    51,
+    312,
+    316,
+    292
+  ],
+  "metric": "2021 年 · 完成对路孚特的换股收购",
+  "cast": [
+    {
+      "slug": "david-schwimmer",
+      "kind": "*",
+      "role": "集团 CEO，主导路孚特收购与整合，将业务重点扩展到数据、分析和清算。"
+    },
+    {
+      "slug": "xavier-rolet",
+      "kind": "^",
+      "role": "前 CEO，任内扩充清算与指数业务，为向综合市场基础设施转型打下基础。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1698",
+      "text": "伦敦咖啡馆开始定期张贴证券与商品报价，交易所把这一年列为早期起点。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1801",
+      "text": "经纪人建立有明确会员和规则的证券交易所。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2007.10",
+      "text": "伦敦证交所与意大利证券交易所合并，形成 LSEG。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013.05",
+      "text": "取得 LCH 多数股权，进一步进入交易后清算。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018.08",
+      "text": "施维默从高盛加入并出任 CEO。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2021.01",
+      "text": "换股收购路孚特，获取金融市场数据、终端和分析业务。交易所开始更依靠经常性订阅收入。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2021.04",
+      "text": "完成出售意大利交易所集团的交易。泛欧交易所接手，LSEG 在半年报中披露收到现金对价约 44 亿欧元。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "与微软宣布长期数据基础设施及分析工具合作。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "三季度按固定汇率计算，剔除代收款的总收入同比增长 8.8%。其中市场业务增长 12.5%，订阅业务增长 6.6%。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

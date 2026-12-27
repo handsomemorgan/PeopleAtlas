@@ -1,0 +1,96 @@
+{
+  "slug": "lynne-benioff",
+  "name": "Lynne Benioff",
+  "zh": "琳恩·贝尼奥夫",
+  "role": "共同购买并持有杂志品牌，支持独立经营。",
+  "org": "Time",
+  "orgZh": "《时代》周刊",
+  "field": "新闻出版",
+  "hub": "纽约",
+  "summary": "琳恩·贝尼奥夫与马克·贝尼奥夫以个人投资方式买下《时代》。这项交易的买家是两人，杂志与 Salesforce 分开经营。她也长期参与旧金山湾区儿童医疗和教育机构的公益项目。",
+  "oids": [
+    69
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "About Us - TIME",
+      "url": "https://time.com/about-time/"
+    },
+    {
+      "title": "Archive: UCSF Children's Hospital receives $100 million gift to build new hospital | UC San…",
+      "url": "https://www.ucsf.edu/news/2010/06/96880/ucsf-childrens-hospital-receives-100-million-gift-build-new-hospital"
+    },
+    {
+      "title": "Marc and Lynne Benioffâ€™s $20 million gift to USC supports research and treatment innovatio…",
+      "url": "https://today.usc.edu/marc-and-lynne-benioffs-20-million-gift-to-usc-supports-research-and-treatment-innovations-to-fight-cancer/"
+    },
+    {
+      "title": "The Story Of An Experiment: TIME'S MILESTONES",
+      "url": "https://time.com/archive/6790755/the-story-of-an-experiment-times-milestones/"
+    },
+    {
+      "title": "The Impact of TIME’s First Cover",
+      "url": "https://time.com/collections/a-century-of-impact/6257019/first-issue-time-magazine/"
+    },
+    {
+      "title": "A History: The Time Of Our Lives - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C987916-6%2C00.html"
+    },
+    {
+      "title": "Meredith Finalizes Sale Of TIME Media Brand To Marc And Lynne Benioff",
+      "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html"
+    },
+    {
+      "title": "Michael Moritz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/michael-moritz"
+    },
+    {
+      "title": "Strategic Content Partnership with TIME | OpenAI",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time/"
+    },
+    {
+      "title": "TIME · 2026 年度人物专题",
+      "url": "https://time.com/poy/"
+    },
+    {
+      "title": "The Paradox at the Heart of AI's Future",
+      "url": "https://time.com/article/2026/12/21/ai-industry-backlash-future/"
+    }
+  ],
+  "timeline": [
+    [
+      "2010",
+      "与马克共同向加州大学旧金山分校儿童医院捐赠 1 亿美元。"
+    ],
+    [
+      "2018",
+      "两人从 Meredith 购入《时代》，支持杂志独立运作。"
+    ]
+  ],
+  "works": [
+    [
+      "《时代》所有权",
+      "与马克共同持有杂志，出资人与日常编辑团队分工。"
+    ],
+    [
+      "儿童医疗",
+      "支持旧金山儿童医院在新址建设医疗设施。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "所有权说明 · TIME",
+      "title": "《时代》的持有与经营",
+      "desc": "杂志披露投资人与其他企业之间的关系，说明独立运营的安排。",
+      "url": "https://time.com/about-time/",
+      "together": [
+        "marc-benioff"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "《时代》共同所有人、公益资助人",
+  "direct": 3
+}

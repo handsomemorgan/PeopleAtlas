@@ -1,0 +1,68 @@
+{
+  "name": "Piyush Gupta",
+  "zh": "高博德",
+  "hub": "新加坡",
+  "org": "DBS",
+  "orgZh": "星展集团",
+  "role": "前首席执行官，2025年卸任",
+  "field": "银行",
+  "summary": "执掌星展逾十五年，把银行数字化从线上渠道建设扩展至经营与组织方式。",
+  "education": "毕业于德里大学圣斯蒂芬学院，后获印度管理学院艾哈迈达巴德分校管理学研究生文凭。",
+  "focus": "此前长期在亚洲从事银行业务。2009 年起领导星展，任内通过数字技术调整客户服务和银行运营，星展多次获国际金融媒体的数字银行奖项。离任后，其领导数字转型的经历仍是商学院研究和交流的案例。",
+  "timeline": [
+    [
+      "2009",
+      "获委任为星展集团首席执行官。"
+    ],
+    [
+      "2021",
+      "获《经济时报》年度全球印度人称号。"
+    ],
+    [
+      "2025",
+      "卸任集团首席执行官，陈淑珊接任。"
+    ]
+  ],
+  "works": [
+    [
+      "星展数字化转型",
+      "改革业务流程和数字服务，推动传统商业银行通过技术开展日常业务。"
+    ],
+    [
+      "可持续发展数字融资",
+      "曾参与联合国秘书长设立的相关工作组。"
+    ]
+  ],
+  "other": [
+    "Citigroup"
+  ],
+  "sources": [
+    {
+      "title": "新加坡管理大学人物介绍",
+      "url": "https://www.smu.edu.sg/about/board-trustees/piyush-gupta"
+    },
+    {
+      "title": "星展历任首席执行官",
+      "url": "https://www.dbs.com/dbs-heritage/ceos.html"
+    },
+    {
+      "title": "星展2009年任命公告",
+      "url": "https://www.dbs.com/newsroom/DBS_appoints_Piyush_Gupta_as_CEO"
+    }
+  ],
+  "photo": null,
+  "slug": "piyush-gupta",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mr_Piyush_Gupta.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "DBS.com",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/piyush-gupta.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    115,
+    27
+  ]
+}

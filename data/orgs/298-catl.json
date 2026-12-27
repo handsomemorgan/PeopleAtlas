@@ -1,0 +1,231 @@
+{
+  "id": 298,
+  "name": "CATL",
+  "zh": "宁德时代",
+  "other": [],
+  "hub": "asia",
+  "city": "宁德",
+  "field": "动力与储能电池",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一块电芯怎样变成整车的续航",
+  "story": "电芯的能量密度只回答了一部分问题。电池包装进车底，还要留出结构件、连接件和散热通道的位置。宁德时代用电芯直接成包的方式减少中间部件，再把温控与结构一起设计。面向多家车企供货，使这种平台能够跨车型摊薄研发投入。",
+  "refs": [
+    {
+      "title": "宁德时代新能源科技股份有限公司 2025 年年度报告全文",
+      "url": "https://www.catl.com/uploads/1/file/public/202603/20260310105829_c5p2l3q9ll.pdf#page=47"
+    },
+    {
+      "title": "宁德时代新能源科技股份有限公司 2025 年年度报告全文",
+      "url": "https://www.catl.com/uploads/1/file/public/202603/20260310105829_c5p2l3q9ll.pdf#page=53"
+    },
+    {
+      "title": "Investor Relation",
+      "url": "https://www.catl.com/en/inverelations/"
+    },
+    {
+      "title": "宁德时代新能源科技股份有限公司 | 关于宁德时代 | 可持续发展治理 | 经营 | 治理 | 环境 | 社会 | 2025 年度环境、社会与公司治理（ESG）报告",
+      "url": "https://www.catl.com/uploads/1/file/public/202603/20260330171631_cqyx18b3kp.pdf#page=7"
+    },
+    {
+      "title": "CATL launches CTP 3.0 battery “Qilin,” achieves the highest integration level in the world",
+      "url": "https://www.catl.com/en/news/958.html"
+    },
+    {
+      "title": "CTP 3.0 Technology Launch",
+      "url": "https://www.catl.com/en/technologybrand/959.html"
+    },
+    {
+      "title": "宁德时代港股上市，以零碳科技推动全球零碳经济",
+      "url": "https://www.catl.com/news/8519.html"
+    },
+    {
+      "title": "零碳科技聚势，“全域增量”领航！宁德时代发布2025年年度报告",
+      "url": "https://www.catl.com/news/9654.html"
+    },
+    {
+      "title": "HISTORY AND CORPORATE STRUCTURE",
+      "url": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174"
+    },
+    {
+      "title": "宁德时代新能源科技股份有限公司 2025 年年度报告全文",
+      "url": "https://www.catl.com/uploads/1/file/public/202603/20260310105829_c5p2l3q9ll.pdf#page=48"
+    },
+    {
+      "title": "又一百万级换电合作！长安汽车与宁德时代签约",
+      "url": "https://www.catl.com/news/10467.html"
+    },
+    {
+      "title": "宁德时代\"极域之约\"超级科技日：以全材料体系重划行业技术标尺",
+      "url": "https://www.catl.com/news/9829.html"
+    },
+    {
+      "title": "The future of the EV supply chain amid US-China tensions | World Economic Forum",
+      "url": "https://www.weforum.org/stories/emerging-technologies/future-ev-supply-chains"
+    },
+    {
+      "title": "共赴智能化新征程！时代智能与地平线签署战略合作协议",
+      "url": "https://www.catl.com/news/9590.html"
+    },
+    {
+      "title": "Chinese scientist wins the European Inventor Award 2023 with a safer lithium-ion battery | e…",
+      "url": "https://www.epo.org/en/news-events/press-centre/press-release/2023/732583"
+    },
+    {
+      "title": "中国工程院",
+      "url": "https://www.cae.cn/cae/sites/main/jump.jsp?columnid1=53&oid=20251204175706708519161"
+    },
+    {
+      "title": "宁德时代引领动力电池新风向 CTP电池包全球首秀花落北汽新能源EU5",
+      "url": "https://www.catl.com/news/4051.html"
+    },
+    {
+      "title": "0227储能画册-中文",
+      "url": "https://www.catl.com/uploads/1/file/public/202303/20230315092622_3o2vn5j9l8.pdf#page=3"
+    },
+    {
+      "title": "宁德时代 · 2024 年年报中的董事履历，第 48 页",
+      "url": "https://www.catl.com/uploads/1/file/public/202503/20250317094543_6ig9e0mwng.pdf#page=48"
+    },
+    {
+      "title": "宁德时代 · 2025 年半年报中的 H 股发行记录",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0730/2025073001560_c.pdf#page=31"
+    }
+  ],
+  "links": [
+    177,
+    113,
+    302,
+    248,
+    89,
+    275,
+    178,
+    148,
+    140
+  ],
+  "metric": "2025 年营收约 4,237 亿元人民币",
+  "cast": [
+    {
+      "slug": "robin-zeng",
+      "kind": "*",
+      "role": "创始人、董事长兼总经理，领导动力电池与储能系统的技术选择和产能扩张。"
+    },
+    {
+      "slug": "pan-jian",
+      "kind": "*",
+      "role": "联席董事长、执行董事，参与战略决策及全球业务布局。"
+    },
+    {
+      "slug": "li-ping",
+      "kind": "+",
+      "role": "副董事长、执行董事，2014 至 2017 年曾任董事长，参与公司管理及业务发展。"
+    },
+    {
+      "slug": "wu-kai",
+      "kind": "+",
+      "role": "首席科学家，带领团队研究动力电池安全与系统集成，2023 年与团队获欧洲发明家奖。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "曾毓群参与创办新能源科技 ATL，团队先在消费电子锂电池领域积累生产经验。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "12 月，曾毓群创办宁德时代，转向新能源汽车动力电池。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2014.10",
+      "text": "李平加入宁德时代，次月接任董事长。潘健于 11 月加入并出任董事。",
+      "refs": [
+        10,
+        2,
+        19
+      ]
+    },
+    {
+      "date": "2017.06",
+      "text": "曾毓群接任董事长，李平转任副董事长。",
+      "refs": [
+        1,
+        10,
+        19
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "在深圳证券交易所创业板上市。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "发布第一代 CTP 电池集成方案，减少传统模组占用的空间。",
+      "refs": [
+        17
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "发布第三代 CTP 麒麟电池，整合结构、热管理和电芯布置。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "吴凯和团队凭电芯安全保护技术获欧洲发明家奖，在高能量密度电芯中引入异常压力触发的保护装置。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "潘健出任联席董事长。",
+      "refs": [
+        2,
+        10
+      ]
+    },
+    {
+      "date": "2025.05.20",
+      "text": "在香港交易所主板挂牌，形成深圳、香港两地上市架构。计入超额配售后，全球发售约 1.56 亿股。",
+      "refs": [
+        7,
+        20
+      ]
+    },
+    {
+      "date": "2025年报",
+      "text": "全年实现营业收入约 4,237 亿元人民币，研发投入约 221 亿元。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "发布第三代神行与麒麟、钠新等产品，分别面向快充、长续航和不同温度条件下的应用。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "与长安汽车签署合作备忘录，提出共同推广百万辆换电乘用车的目标，后续需要车辆和换电设施配套。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

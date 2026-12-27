@@ -1,0 +1,70 @@
+{
+  "name": "Sergio Ermotti",
+  "zh": "塞尔吉奥·埃尔莫蒂",
+  "hub": "苏黎世",
+  "org": "UBS",
+  "orgZh": "瑞银集团",
+  "role": "集团首席执行官",
+  "field": "银行",
+  "summary": "两度担任瑞银首席执行官，第二次履新时的核心任务是完成对瑞信的收购和整合。",
+  "education": "瑞士认证银行专业资格，完成牛津大学高级管理课程。",
+  "focus": "早期在美林及意大利联合信贷银行负责股票、投行等业务。2011 年首次执掌瑞银，任期结束后出任瑞士再保险董事长。瑞银宣布收购瑞信后，董事会安排他回任，负责交易执行和合并后的业务调整。",
+  "timeline": [
+    [
+      "2011",
+      "首次出任瑞银集团首席执行官，任至2020年。"
+    ],
+    [
+      "2021",
+      "出任瑞士再保险董事长。"
+    ],
+    [
+      "2023",
+      "4月重返瑞银，随后完成瑞信收购。"
+    ]
+  ],
+  "works": [
+    [
+      "瑞信收购",
+      "在市场信心受冲击的背景下领导合并执行，接手客户关系、业务和风险整合。"
+    ],
+    [
+      "欧洲银行业务",
+      "曾任联合信贷集团副首席执行官，负责企业与投资银行及私人银行。"
+    ]
+  ],
+  "other": [
+    "Swiss Re",
+    "UniCredit",
+    "Merrill Lynch"
+  ],
+  "sources": [
+    {
+      "title": "瑞银执行委员会履历",
+      "url": "https://www.ubs.com/global/en/our-firm/governance/ubs-ag/executive-board.html"
+    },
+    {
+      "title": "瑞银2023年集团首席执行官任命公告",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230329-change.html"
+    },
+    {
+      "title": "瑞银收购瑞信完成公告",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+    }
+  ],
+  "photo": null,
+  "slug": "sergio-ermotti",
+  "credit": {
+    "url": "https://www.ubs.com/content/experience-fragments/global/en/responsive/group-functions/governance/sergio-ermotti/master/_jcr_content/root/toplevelgrid_2845295/col_1/expandablebox_copy_c/less/innergrid/col_1/textimage_copy/image.580.jpg/1727783964998.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    179,
+    180,
+    181,
+    182
+  ]
+}

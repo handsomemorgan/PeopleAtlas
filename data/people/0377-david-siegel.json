@@ -1,0 +1,306 @@
+{
+  "slug": "david-siegel",
+  "name": "David Siegel",
+  "zh": "戴维·西格尔",
+  "role": "计算机科学家、联合创始人，交出日常管理职责后担任联席董事长。",
+  "org": "Two Sigma",
+  "orgZh": "双西格玛",
+  "field": "量化投资",
+  "hub": "纽约",
+  "summary": "戴维·西格尔对智能机器的兴趣始于电影《2001 太空漫游》。他在麻省理工研究机器人如何与人和物体互动，后来把实验、计算和数据分析的方法带到投资管理领域。近年他又把工程人才和计算资源引回大学实验室。",
+  "oids": [
+    311,
+    341
+  ],
+  "other": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Our Chairman - Siegel Family Endowment",
+      "url": "https://www.siegelendowment.org/about-us/our-chairman/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Two Sigma Announces Leadership Changes - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-announces-leadership-changes/"
+    },
+    {
+      "title": "Hype vs. Reality: David Siegel on Large Language Models - Two Sigma",
+      "url": "https://www.twosigma.com/articles/hype-vs-reality-david-siegel-on-large-language-models/"
+    },
+    {
+      "title": "Two Sigma Appoints Tom Hill as Chairman of Private Investment Business - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-appoints-tom-hill-as-chairman-of-private-investment-business/"
+    },
+    {
+      "title": "SEC Charges Two Sigma for Failing to Address Known Vulnerabilities in its Investment Models",
+      "url": "https://www.sec.gov/newsroom/press-releases/2025-15"
+    },
+    {
+      "title": "Ventures - Two Sigma",
+      "url": "https://www.twosigma.com/ventures/"
+    },
+    {
+      "title": "Venn · 回顾 Two Sigma 的投资组合因子分析方法",
+      "url": "https://www.venn.twosigma.com/hubfs/Revisiting%20the%20Two%20Sigma%20Factor%20Lens.pdf#page=3"
+    },
+    {
+      "title": "Carter Lyons '97 | Lehigh Business",
+      "url": "https://business.lehigh.edu/spotlight/carter-lyons-97"
+    },
+    {
+      "title": "拉扎德 · 2017 年管理层任命",
+      "url": "https://www.lazard.com/media/3budgyrx/lazard-announces-senior-level-appointments-7-26-17.pdf#page=2"
+    },
+    {
+      "title": "John Overdeck - Overdeck Family Foundation",
+      "url": "https://overdeck.org/about/people/john-overdeck/"
+    },
+    {
+      "title": "Two Sigma Ventures Announces the Close of Two Sigma Ventures III, LP, A $288M Venture Capita…",
+      "url": "https://www.prnewswire.com/news-releases/two-sigma-ventures-announces-the-close-of-two-sigma-ventures-iii-lp--a-288m-venture-capital-fund-to-back-data-driven-startups-300991002.html"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1983",
+      "从普林斯顿大学毕业。"
+    ],
+    [
+      "1986",
+      "获麻省理工学院硕士学位。"
+    ],
+    [
+      "1991",
+      "在麻省理工取得博士学位，研究经历包括仿人机械手。"
+    ],
+    [
+      "2001",
+      "与约翰·奥弗德克共同创办 Two Sigma。"
+    ],
+    [
+      "2011",
+      "设立 Siegel Family Endowment，资助研究技术如何影响社会的项目。"
+    ],
+    [
+      "2023",
+      "公开讨论大型语言模型的实际能力和市场预期。"
+    ],
+    [
+      "2024",
+      "创立非营利机构 Open Athena，向高校科研团队提供工程人才和算力。同年卸任 Two Sigma 联席 CEO，留任联席董事长。"
+    ],
+    [
+      "2026",
+      "麻省理工宣布由他担任 2026 至 2027 学年的创新研究员，探索人工智能如何促进科学发现。"
+    ]
+  ],
+  "works": [
+    [
+      "儿童编程",
+      "与米切尔·雷斯尼克等共同发起 Scratch 基金会，支持儿童用积木式程序制作和分享互动作品。"
+    ],
+    [
+      "科研基础设施",
+      "Open Athena 把数据工程、机器学习和算力支持提供给缺乏相应人员的学术实验室。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 演讲",
+      "title": "Hype vs. Reality: David Siegel on Large Language Models",
+      "desc": "讨论生成模型能解决哪些问题，以及人们对其能力的期待可能在哪些地方过高。",
+      "url": "https://www.twosigma.com/articles/hype-vs-reality-david-siegel-on-large-language-models/",
+      "together": []
+    },
+    {
+      "type": "2026 · 高校访谈",
+      "title": "从智能机械手到科学研究工具",
+      "desc": "麻省理工介绍西格尔与计算学院合作的重点，以及从学生到创新研究员的经历。",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学电气工程与计算机科学学士，麻省理工学院硕士和计算机科学博士。",
+  "focus": "计算机科学、量化投资与科研公益",
+  "headline": "Two Sigma 联合创始人兼联席董事长",
+  "direct": 5
+}

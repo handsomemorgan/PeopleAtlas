@@ -1,0 +1,132 @@
+{
+  "slug": "anton-philips",
+  "name": "Anton Philips",
+  "zh": "安东·飞利浦",
+  "role": "早期销售与经营负责人，推动跨国扩张和工业化生产。",
+  "org": "Philips",
+  "orgZh": "飞利浦",
+  "field": "医疗科技",
+  "hub": "埃因霍温 · 阿姆斯特丹",
+  "summary": "安东加入家族工厂时，兄长杰拉德正在改进灯泡工艺。他带着样品去找买家，把销售网络从荷兰和德国鲁尔区拓展到俄国、西班牙和意大利。持续取得的订单给扩建生产线提供了依据。",
+  "oids": [
+    219
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Anton Philips (1874-1951) - Philips",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/anton-philips-1874-1951"
+    },
+    {
+      "title": "Our history - Philips",
+      "url": "https://www.philips.com/about/who-we-are/our-history"
+    },
+    {
+      "title": "Portret Gerard Philips - Philips",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/portret-gerard-philips"
+    },
+    {
+      "title": "Celebrating 135 years of Philips - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/news/135-years-of-philips-an-innovation-diary"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "NXP History",
+      "url": "https://www.nxp.com/company/about-nxp/history%3ANXP-HISTORY"
+    },
+    {
+      "title": "Settlement of Philips Lighting IPO - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/press-release/settlement-of-philips-lighting-ipo"
+    },
+    {
+      "title": "Philips announces CEO succession - News | Philips",
+      "url": "https://www.usa.philips.com/a-w/about/news/archive/standard/news/press/2022/20220816-philips-announces-ceo-succession.html"
+    },
+    {
+      "title": "Explained: Philips Respironics consent decree - Philips",
+      "url": "https://www.philips.com/about/who-we-are/patient-safety-and-quality/explained-philips-respironics-consent-decree"
+    },
+    {
+      "title": "2025 - Philips SEC Form 20-F",
+      "url": "https://www.results.philips.com/app/uploads/2026/04/Philips20F-2025.pdf#page=148"
+    },
+    {
+      "title": "NXP Semiconductors Shareholders Elect Kurt Sievers as Chief Executive Officer",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-ELECT-KURT-CHIEF-EXECUTIVE"
+    },
+    {
+      "title": "飞利浦家族 · 从灯泡厂到跨国企业",
+      "url": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2"
+    },
+    {
+      "title": "飞利浦 · 2018 年报与照明业务分拆",
+      "url": "https://www.philips.com/c-dam/corporate/about-philips/sustainability/downloads/other/philips-full-annual-report-2018.pdf#page=34"
+    },
+    {
+      "title": "美国 FDA · 法院对飞利浦呼吸设备的同意令",
+      "url": "https://www.fda.gov/news-events/press-announcements/federal-court-enters-consent-decree-against-philips-respironics-following-recall-certain-sleep"
+    },
+    {
+      "title": "飞利浦 · 2026 年第三季度业绩",
+      "url": "https://www.philips.com/about/news-and-insights/results-press-release/philips-third-quarter-results-2026"
+    },
+    {
+      "title": "King’s Day 2021 - News | Philips",
+      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/articles/2021/20210429-the-netherlands-royal-family-steps-into-the-future-of-healthcare-during-dutch-kings-day-2021.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1874",
+      "出生。"
+    ],
+    [
+      "1895.01",
+      "应父亲邀请前往埃因霍温，负责销售。"
+    ],
+    [
+      "海外拓展",
+      "开辟多国市场，与负责生产的杰拉德搭档。"
+    ],
+    [
+      "1922",
+      "杰拉德退休，安东独立担任公司负责人。"
+    ],
+    [
+      "1951",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "跨国分销",
+      "以工业客户和海外订单扩大灯泡销路，支持公司从专业制造转向更广的电子产品市场。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "企业史 · 飞利浦",
+      "title": "Anton Philips, 1874–1951",
+      "desc": "从销售旅行、跨国订单到接掌公司，补全飞利浦兄弟的早期分工。",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/anton-philips-1874-1951",
+      "together": [
+        "gerard-philips"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "飞利浦早期经营者、销售负责人",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Anton_philips.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Franz Ziegler"
+  },
+  "pic": "portraits/anton-philips.jpg"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Greg Abel",
+  "zh": "格雷格·阿贝尔",
+  "hub": "奥马哈",
+  "org": "Berkshire Hathaway",
+  "orgZh": "伯克希尔·哈撒韦",
+  "role": "首席执行官",
+  "field": "投资",
+  "summary": "从经营电力和公用事业集团转向统筹保险、铁路、制造业等多种业务的资本分配。",
+  "education": "1984 年获加拿大阿尔伯塔大学商学学士学位。",
+  "focus": "能源行业的经历让他熟悉建设周期长、投入大、受监管的资产。出任集团非保险业务副董事长后，他负责协调分散经营的子公司。2026 年接任集团首席执行官，职责扩大至集团整体经营、现金运用与投资决策。",
+  "timeline": [
+    [
+      "1984",
+      "毕业于阿尔伯塔大学商学院。"
+    ],
+    [
+      "2018",
+      "进入伯克希尔董事会，任负责非保险业务的副董事长。"
+    ],
+    [
+      "2025",
+      "董事会通过接任集团首席执行官的安排。"
+    ],
+    [
+      "2026",
+      "1月1日正式接任，负责集团日常经营和资本配置。"
+    ]
+  ],
+  "works": [
+    [
+      "伯克希尔能源",
+      "曾领导旗下能源企业，在电力基础设施与可再生能源领域安排长期资本投入。"
+    ],
+    [
+      "集团管理层交接",
+      "从管理非保险板块扩展到整个集团，董事长和首席执行官由不同人员承担。"
+    ]
+  ],
+  "other": [
+    "Berkshire Hathaway Energy",
+    "MidAmerican Energy"
+  ],
+  "sources": [
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "阿尔伯塔大学杰出校友资料",
+      "url": "https://www.ualberta.ca/en/newtrail/_migrated-content/autumn2013/features/alumniawards.html"
+    },
+    {
+      "title": "伯克希尔首席执行官交接公告",
+      "url": "https://www.berkshirehathaway.com/news/may0525.pdf#page=1"
+    },
+    {
+      "title": "伯克希尔2025年度报告",
+      "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf#page=81"
+    }
+  ],
+  "photo": null,
+  "slug": "greg-abel",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Greg_Abel.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Tankforwin",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/greg-abel.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    12,
+    80,
+    81
+  ]
+}

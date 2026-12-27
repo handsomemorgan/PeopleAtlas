@@ -1,0 +1,134 @@
+{
+  "id": 254,
+  "name": "Madoff Investment Securities",
+  "zh": "麦道夫投资证券",
+  "other": [],
+  "hub": "veil",
+  "city": "纽约",
+  "field": "资产管理",
+  "state": "清算",
+  "until": "2008",
+  "dead": true,
+  "changed": false,
+  "title": "对账单上的交易没有发生",
+  "story": "这家券商既经营证券业务，又有对外提供投资管理的部门。庞氏骗局发生在投资顾问业务，客户收到的交易记录与真正持有的证券对不上。司法部受害人基金和清算受托人有各自的赔付范围，不能把其中一项比例套给所有投资人。",
+  "refs": [
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/files/oig-509.pdf#page=21"
+    },
+    {
+      "title": "SEC Charges Bernard L. Madoff for Multi-Billion Dollar Ponzi Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2008-293-sec-charges-bernard-l-madoff-multi-billion-dollar-ponzi-scheme"
+    },
+    {
+      "title": "Southern District of New York | Justice Department’s Tenth Distribution Provides Over $4 Bil…",
+      "url": "https://www.justice.gov/usao-sdny/pr/justice-departments-tenth-distribution-provides-over-4-billion-nearly-full-recovery"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department’s 10th Distribution Brings Total Provided to O…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery"
+    },
+    {
+      "title": "Bernie Madoff Case — FBI",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/bernie-madoff"
+    },
+    {
+      "title": "Ponzi schemer Bernie Madoff dies in prison at 82 - OPB",
+      "url": "https://www.opb.org/article/2021/04/14/ponzi-schemer-bernie-madoff-dies-in-prison-at-82/"
+    },
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/about/offices/oig/reports/investigations/2009/oig-509.pdf#page=81"
+    },
+    {
+      "title": "Complaint: Bernard L. Madoff; Bernard L. Madoff Investment Securities LLC",
+      "url": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf#page=5"
+    },
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/about/offices/oig/reports/investigations/2009/oig-509.pdf#page=47"
+    }
+  ],
+  "links": [
+    257,
+    253,
+    256
+  ],
+  "metric": "截至 2024 年 · 受害人基金累计分配逾 40 亿美元",
+  "cast": [
+    {
+      "slug": "bernard-madoff",
+      "kind": "!",
+      "role": "创始人，承认用后续资金支付早期投资者，并提供虚假的投资记录。"
+    },
+    {
+      "slug": "harry-markopolos",
+      "kind": "?",
+      "role": "外部分析人士，长期向监管机构质疑策略所报回报能否由市场交易实现。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1960",
+      "text": "伯纳德·麦道夫成立证券公司，逐步建立交易和做市业务。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "外部分析人士马科波洛斯向证交会提交对所报投资回报的分析，此后数年反复示警。",
+      "refs": [
+        7,
+        9
+      ]
+    },
+    {
+      "date": "2000年代",
+      "text": "监管部门多次收到对投资回报的质疑，未能及时从独立托管和交易记录识别造假。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2008.12",
+      "text": "金融危机中的赎回要求使资金链断裂，麦道夫被捕，公司进入清算。",
+      "refs": [
+        8,
+        5
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "麦道夫承认十一项联邦重罪，被判 150 年监禁。",
+      "refs": [
+        5,
+        4
+      ]
+    },
+    {
+      "date": "2009.08",
+      "text": "美国证交会监察长报告详细梳理监管人员在多次检查中错失的核实机会。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "麦道夫在服刑期间去世，追偿工作延续。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "美国司法部公布受害人基金第十轮分配，该基金历次分配累计超过 40 亿美元。",
+      "refs": [
+        3,
+        4
+      ]
+    }
+  ]
+}

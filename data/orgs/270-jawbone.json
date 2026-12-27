@@ -1,0 +1,144 @@
+{
+  "id": 270,
+  "name": "Jawbone",
+  "zh": "Jawbone",
+  "other": [],
+  "hub": "ashes",
+  "city": "旧金山",
+  "field": "消费硬件",
+  "state": "清算",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "每换一代硬件，就要重新争取用户",
+  "story": "从降噪耳机到手环，Jawbone 的外观设计屡获认可。早期手环发生可靠性问题，退换货和重新生产占用资金。竞争对手不断增加传感器功能，团队还得在下一轮销量到来前继续投入研发和库存。",
+  "refs": [
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Jaw-boned: Wearables biz Jawbone shuts down",
+      "url": "https://www.theregister.com/on-prem/2017/07/07/jaw-boned-wearables-biz-jawbone-shuts-down/1204211"
+    },
+    {
+      "title": "Jawbone is being liquidated as its CEO launches a related health startup | TechCrunch",
+      "url": "https://techcrunch.com/2017/07/06/jawbone-is-being-liquidated-as-its-ceo-launches-a-related-health-startup/"
+    },
+    {
+      "title": "Jawbone (company)",
+      "url": "https://en.wikipedia.org/wiki/Jawbone_%28company%29"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Jawbone Makers Dream Big for Tiny Headset | WIRED",
+      "url": "https://www.wired.com/2009/04/jawbone-makers/"
+    },
+    {
+      "title": "Aliph(TM) Introduces Jawbone ICON(TM), The World's First Truly Intelligent Bluetooth(R) Headset",
+      "url": "https://www.prnewswire.com/news-releases/aliphtm-introduces-jawbone-icontm-the-worlds-first-truly-intelligent-bluetoothr-headset-81960762.html"
+    },
+    {
+      "title": "Jawbone® Introduces JAMBOX™: The World's First Intelligent Wireless Speaker and Speakerphone",
+      "url": "https://www.prnewswire.com/news-releases/jawbone-introduces-jambox-the-worlds-first-intelligent-wireless-speaker-and-speakerphone-106687438.html"
+    },
+    {
+      "title": "Jawbone announces Up refund program | Macworld",
+      "url": "https://www.macworld.com/article/215645/jawbone_announces_up_refund_program.html"
+    },
+    {
+      "title": "Jawbone re-releases Up wristband sleep and fitness tracker | Macworld",
+      "url": "https://www.macworld.com/article/219728/jawbone-re-releases-up-wristband-sleep-and-fitness-tracker.html"
+    },
+    {
+      "title": "Review: Jawbone Up3 | WIRED",
+      "url": "https://www.wired.com/2015/04/review-jawbone-up3/"
+    }
+  ],
+  "links": [
+    268,
+    46,
+    355
+  ],
+  "metric": "2017 年 · 原消费硬件公司清算",
+  "cast": [
+    {
+      "slug": "hosain-rahman",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，带队从语音设备跨入可穿戴市场，清算后转向健康服务。"
+    },
+    {
+      "slug": "alexander-asseily",
+      "kind": "^",
+      "role": "联合创始人，参与初期语音技术与硬件商业化。"
+    },
+    {
+      "slug": "yves-behar",
+      "kind": "-",
+      "role": "2003 至 2017 年担任首席创意官的工业设计师，帮助塑造耳机、音箱和手环的产品外观。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "拉赫曼和阿塞利创立 Aliph，研究在背景噪声中传送清晰语音。",
+      "refs": [
+        6,
+        1
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "推出首款 Jawbone 耳机。设计师贝哈尔把降噪部件和贴合面部的外形放在一起考虑。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "蓝牙耳机把降噪功能带给更多手机用户。无线连接与工业设计成为产品的两项卖点。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2010.11",
+      "text": "推出 JAMBOX，把团队积累的无线音频能力延伸到便携音箱。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2011.12",
+      "text": "记录运动和睡眠的 UP 手环上市不久出现可靠性问题，拉赫曼向用户说明情况并提供退款。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2012.11",
+      "text": "重新推出改良的 UP。重新设计产品的时间也给竞争者留下窗口。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2015.04",
+      "text": "新一代 UP3 经历生产延误，原定的防水能力未能按计划兑现。硬件功能承诺与交付再次出现落差。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "原企业进入清算，拉赫曼另组面向健康服务的团队。",
+      "refs": [
+        1,
+        3
+      ]
+    }
+  ]
+}

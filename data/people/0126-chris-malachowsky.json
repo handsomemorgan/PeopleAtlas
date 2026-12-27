@@ -1,0 +1,279 @@
+{
+  "slug": "chris-malachowsky",
+  "name": "Chris Malachowsky",
+  "zh": "克里斯·马拉科夫斯基",
+  "role": "联合创始人、工程师，参与早期芯片架构设计及工程团队建设。",
+  "org": "NVIDIA",
+  "orgZh": "英伟达",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "造一颗芯片要让电路、硬件验证、制造和软件在同一时间表上工作。马拉科夫斯基曾在惠普和 Sun 担任技术主管，创业后陆续管理英伟达的产品工程和长期技术研究。",
+  "oids": [
+    0,
+    45,
+    52
+  ],
+  "other": [
+    "HP",
+    "Sun Microsystems"
+  ],
+  "sources": [
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Featured Alumni - Herbert Wertheim College of Engineering",
+      "url": "https://www.eng.ufl.edu/about/new-buildings/malachowsky-hall-for-data-science-information-technology/featured-alumni/"
+    },
+    {
+      "title": "Our History: Innovations Over the Years | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+    },
+    {
+      "title": "NVIDIA Technologies and GPU Architectures | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/technologies/"
+    },
+    {
+      "title": "NVIDIA Completes Acquisition of Mellanox, Creating Major Force Driving Next-Gen Data Centers…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Blackwell-Platform-Arrives-to-Power-a-New-Era-of-Computing/"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Infrastructure for Scalable AI Reasoning | NVIDIA Vera Rubin Platform",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit |…",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "Rene Haas, Author at Arm Newsroom",
+      "url": "https://newsroom.arm.com/author/rene-haas"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVIDI…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership to Build AI Edge to Cloud Computing Pla…",
+      "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms"
+    },
+    {
+      "title": "NVIDIA DGX Spark Arrives for World’s AI Developers | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers"
+    },
+    {
+      "title": "GeForce Trading Cards: Series 1 Celebrates The Generations Of GeForce",
+      "url": "https://www.nvidia.com/en-us/geforce/news/geforce-trading-cards-series-1-summer-of-rtx-giveaways/"
+    },
+    {
+      "title": "AlexNet 原论文 · ImageNet 大规模图像分类",
+      "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf#page=2"
+    },
+    {
+      "title": "OpenAI and NVIDIA Propel AI Innovation With New Open Models Optimized for the World’s Larges…",
+      "url": "https://blogs.nvidia.com/blog/openai-gpt-oss/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips,…",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/"
+    },
+    {
+      "title": "HP History and Facts: HP's Garage: Timeline",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/garage/timeline.html"
+    },
+    {
+      "title": "History | HPE",
+      "url": "https://www.hpe.com/us/en/about/history.html?country=international"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "HP Inc. Reports Hewlett-Packard Company Fiscal 2015 Full-Year and Fourth Quarter Results | H…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2015/hp-inc--reports-hewlett-packard-company-fiscal-2015-full-year-an.html"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "HP - HP Introduces Future Boards of Directors for Hewlett Packard Enterprise and HP Inc.",
+      "url": "https://investor.hp.com/news-events/news/news-details/2015/HP-Introduces-Future-Boards-of-Directors-for-Hewlett-Packard-Enterprise-and-HP-Inc/default.aspx"
+    },
+    {
+      "title": "HP - Voting Results: HP 2014 Annual Meeting",
+      "url": "https://investor.hp.com/news-events/news/news-details/2014/Voting-Results-HP-2014-Annual-Meeting/default.aspx"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Thomas Perkins, 84; tech financier funded Google - The Boston Globe",
+      "url": "https://www.bostonglobe.com/metro/obituaries/2016/06/09/thomas-perkins-tech-financier-funded-google/sdroe2rlQwQMAcN6zKkpyJ/story.html"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - Executive Leadership - Executive Leadership",
+      "url": "https://about.pypl.com/who-we-are/executive-leadership/enrique-lores/default.aspx"
+    },
+    {
+      "title": "Palo Alto, CA 94304",
+      "url": "https://www.hp.com/content/dam/sites/garage-press/press/press-releases/2025/executive-bios/HP%20Executive%20Biography%20%20-%20Enrique%20Lores.pdf#page=1"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "HP Virtual Museum: Hewlett-Packard-35 handheld scientific calculator, 1972",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/index.html"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    },
+    {
+      "title": "HP Closes Opsware Acquisition | WebWire",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+    },
+    {
+      "title": "HP Inc Announces HP Leadership Transition | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-announces-hp-leadership-transition.html"
+    },
+    {
+      "title": "HP Inc. Appoints Emma Walmsley as Chief Executive Officer | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-appoints-emma-walmsley-chief-executive-officer.html"
+    },
+    {
+      "title": "HP Inc. Reports Fiscal 2026 Full Year and Fourth Quarter Results; Announces Dividend Increas…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results.html"
+    },
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1980",
+      "在佛罗里达大学完成电气工程本科学习。"
+    ],
+    [
+      "1986",
+      "获圣克拉拉大学硕士学位。"
+    ],
+    [
+      "1993",
+      "与黄仁勋、普里姆创办英伟达，参与定义公司核心技术。"
+    ],
+    [
+      "2009",
+      "参与制作的纪录片《Inheritance》获艾美奖纪录片奖项。"
+    ]
+  ],
+  "works": [
+    [
+      "集成电路设计",
+      "英伟达的履历记录了近 40 项以他为发明人或共同发明人的专利。"
+    ],
+    [
+      "长期研究",
+      "掌管过英伟达研究组织，支持在量产产品之前探索下一代技术。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "佛罗里达大学电气工程学士，圣克拉拉大学计算机科学硕士。",
+  "headline": "联合创始人、技术高管",
+  "direct": 2,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Chris_Malachowsky_(54986972670).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "Maryland GovPics"
+  },
+  "pic": "portraits/chris-malachowsky.jpg"
+}

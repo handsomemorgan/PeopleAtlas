@@ -1,0 +1,126 @@
+{
+  "slug": "chris-dixon",
+  "name": "Chris Dixon",
+  "zh": "克里斯·迪克森",
+  "role": "创办 a16z crypto，后以 a16z Frontier 管理合伙人身份投资长期技术项目。",
+  "org": "Andreessen Horowitz",
+  "orgZh": "安德森·霍洛维茨基金",
+  "field": "风险投资",
+  "hub": "门洛帕克",
+  "summary": "迪克森做过网站安全服务和推荐技术公司，后来既经营种子基金，也在 a16z 投资需要长期研发和市场培育的技术。他的写作关注互联网服务由谁维护、规则由谁决定，以及用户能否拥有网络中的一部分权益。",
+  "oids": [
+    41
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Chris Dixon, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/chris-dixon/"
+    },
+    {
+      "title": "About - cdixon",
+      "url": "https://cdixon.substack.com/about"
+    },
+    {
+      "title": "Chris Dixon: From Quant Trading to Building a16z Crypto | Andreessen Horowitz",
+      "url": "https://a16z.com/podcast/chris-dixon-from-quant-trading-to-building-a16z-crypto/"
+    },
+    {
+      "title": "Future of Crypto, Blockchain & Web3 w/ Chris Dixon | Andreessen Horowitz",
+      "url": "https://a16z.com/podcast/future-of-crypto-blockchain-web3-w-chris-dixon/"
+    },
+    {
+      "title": "About | Andreessen Horowitz",
+      "url": "https://a16z.com/about/"
+    },
+    {
+      "title": "Introducing a16z crypto | Andreessen Horowitz",
+      "url": "https://a16z.com/introducing-a16z-crypto/"
+    },
+    {
+      "title": "Why Has Andreessen Horowitz Raised $2.7B in 3 years? | Andreessen Horowitz",
+      "url": "https://a16z.com/why-has-andreessen-horowitz-raised-2-7b-in-3-years/"
+    },
+    {
+      "title": "$9B to Build the Future | Andreessen Horowitz",
+      "url": "https://a16z.com/9b-to-build-the-future/"
+    },
+    {
+      "title": "Why Are We Here? Why Did We Raise $15B? | Andreessen Horowitz",
+      "url": "https://a16z.com/why-did-we-raise-15b/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "New Funds, New Era | Andreessen Horowitz",
+      "url": "https://a16z.com/new-funds-new-era/"
+    },
+    {
+      "title": "GitHub | Andreessen Horowitz",
+      "url": "https://a16z.com/announcement/github/"
+    },
+    {
+      "title": "Fund 5 - a16z crypto",
+      "url": "https://a16zcrypto.com/posts/article/fund-5"
+    },
+    {
+      "title": "Expanding the a16z Growth Fund and Platform | Andreessen Horowitz",
+      "url": "https://a16z.com/expanding-the-a16z-growth-fund-and-platform/"
+    },
+    {
+      "title": "Andreessen Horowitz's new $2.2 billion crypto fund is chasing stablecoins, DeFi, and the bui…",
+      "url": "https://www.coindesk.com/business/2026/05/05/andreessen-horowitz-raises-usd2-2-billion-in-a-new-fund-saying-crypto-fundamentals-are-at-an-all-time-high"
+    }
+  ],
+  "timeline": [
+    [
+      "2011",
+      "推荐技术公司 Hunch 被 eBay 收购。"
+    ],
+    [
+      "2012",
+      "成为 Andreessen Horowitz 普通合伙人。"
+    ],
+    [
+      "2018",
+      "创立 a16z crypto。"
+    ],
+    [
+      "2024",
+      "出版《Read Write Own》。"
+    ]
+  ],
+  "works": [
+    [
+      "SiteAdvisor",
+      "网站安全评价服务，后由 McAfee 收购。"
+    ],
+    [
+      "Hunch",
+      "根据用户表达的偏好提供推荐。"
+    ],
+    [
+      "a16z",
+      "Frontier 以管理合伙人身份投资需要较长时间建立新市场的技术公司。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 作者对谈",
+      "title": "Read Write Own",
+      "desc": "与安德森、霍洛维茨讨论互联网平台的所有权，以及区块链网络在这套设想里的作用。",
+      "url": "https://a16z.com/podcast/future-of-crypto-blockchain-web3-w-chris-dixon/",
+      "together": [
+        "marc-andreessen",
+        "ben-horowitz"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哥伦比亚大学哲学学士、硕士，哈佛商学院工商管理硕士。",
+  "headline": "a16z Frontier 管理合伙人",
+  "direct": 4
+}

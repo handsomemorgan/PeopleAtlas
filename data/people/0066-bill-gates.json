@@ -1,0 +1,79 @@
+{
+  "name": "Bill Gates",
+  "zh": "比尔·盖茨",
+  "hub": "西雅图",
+  "org": "Microsoft",
+  "orgZh": "微软",
+  "role": "联合创始人、盖茨基金会主席",
+  "field": "软件",
+  "summary": "他从个人电脑软件授权业务走向全球公益事业，先后在操作系统、公共卫生和能源技术上投入长期资源。",
+  "education": "在哈佛大学就读期间离校创业，2007 年获该校荣誉学位。",
+  "focus": "与 Paul Allen 为 Altair 电脑开发 BASIC 解释器后创建微软，推动操作系统与硬件厂商分开经营。2008 年退出微软日常管理后，将更多时间投入基金会的全球健康与教育工作，并参与气候科技投资。",
+  "timeline": [
+    [
+      "1975",
+      "共同创立微软。"
+    ],
+    [
+      "1985",
+      "推出 Windows 1.0。"
+    ],
+    [
+      "2000",
+      "卸任微软 CEO。"
+    ],
+    [
+      "2008",
+      "转向全职公益工作。"
+    ],
+    [
+      "2015",
+      "发起 Breakthrough Energy。"
+    ]
+  ],
+  "works": [
+    [
+      "《未来之路》",
+      "讨论个人电脑和网络普及后，人们可能怎样交流和工作。"
+    ],
+    [
+      "《气候经济与人类未来》",
+      "按电力、制造和交通等行业讨论减排的技术成本。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bill Gates: Chair & Board Member of the Gates Foundation",
+      "url": "https://www.gatesfoundation.org/about/leadership/bill-gates"
+    },
+    {
+      "title": "维基百科 · 比尔·盖茨生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Bill_Gates"
+    },
+    {
+      "title": "Bill Gates: Biography, Microsoft Cofounder, Gates Foundation",
+      "url": "https://www.biography.com/business-leaders/bill-gates"
+    }
+  ],
+  "other": [
+    "Gates Foundation",
+    "Breakthrough Energy"
+  ],
+  "slug": "bill-gates",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/bill-gates.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    51,
+    139,
+    140,
+    342
+  ],
+  "photo": null
+}

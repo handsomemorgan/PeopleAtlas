@@ -1,0 +1,157 @@
+{
+  "slug": "wang-haifeng",
+  "name": "Wang Haifeng",
+  "zh": "王海峰",
+  "role": "技术负责人，长期从事自然语言处理，参与文心系列模型和产品研发。",
+  "org": "Baidu",
+  "orgZh": "百度",
+  "field": "搜索与人工智能",
+  "hub": "北京",
+  "summary": "王海峰从机器翻译和自然语言处理研究走到百度集团技术管理。在搜索公司里，理解文字、识别语音和组织知识原本分属多个团队。担任 CTO 后，他还需要统筹 AI 研究、计算平台与云业务的工程协作。",
+  "oids": [
+    155
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "股份有限公司",
+      "url": "https://static.cninfo.com.cn/finalpage/2021-03-12/1209371009.PDF#page=53"
+    },
+    {
+      "title": "Table of Contents",
+      "url": "https://ir.baidu.com/static-files/8d7ef5bc-1bb0-49fb-ab61-908318e47950#page=118"
+    },
+    {
+      "title": "百度CTO王海峰荣膺第十三届光华工程科技奖",
+      "url": "https://ai.baidu.com/support/news?action=detail&id=2242"
+    },
+    {
+      "title": "Baidu Neural Machine Translation Systems for WMT19",
+      "url": "https://aclanthology.org/W19-5341/"
+    },
+    {
+      "title": "ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation",
+      "url": "https://arxiv.org/abs/2107.02137"
+    },
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Form 20-F for Baidu INC filed 03/17/2026",
+      "url": "https://ir.baidu.com/static-files/f655f8c4-bfaa-41c5-872c-005087bce94f#page=88"
+    },
+    {
+      "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+      "url": "https://arxiv.org/abs/1512.02595"
+    },
+    {
+      "title": "百度正式发布大语言模型“文心一言” 李彦宏：将影响到每一家企业 | 封面天天见|百度|文心|李彦宏_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2023-03-16/doc-imymaccv4488579.shtml"
+    },
+    {
+      "title": "Baidu Announces Fourth Quarter and Fiscal Year 2025 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-fourth-quarter-and-fiscal-year-2025-results"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "许冉 | Board Member | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/10591"
+    },
+    {
+      "title": "梅花创投 Plum Ventures",
+      "url": "https://www.plumventures.cn/"
+    },
+    {
+      "title": "DIRECTORS AND SENIOR MANAGEMENT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0417/2020041700013.pdf#page=43"
+    },
+    {
+      "title": "美團 2025 年度報告 38",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400180_c.pdf#page=39"
+    },
+    {
+      "title": "Baidu.com, Inc. Announces Initial Public Offering | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baiducom-inc-announces-initial-public-offering"
+    },
+    {
+      "title": "Baidu Opens Silicon Valley Lab, Appoints Andrew Ng as Head of Baidu Research | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-opens-silicon-valley-lab-appoints-andrew-ng-head-baidu/"
+    },
+    {
+      "title": "Intelligent Driving System - Baidu Intelligent Driving Solutions and Automotive Intelligent…",
+      "url": "https://www.apollo.auto/en"
+    },
+    {
+      "title": "百度 · Apollo 平台的起源与自动驾驶业务",
+      "url": "https://ir.baidu.com/static-files/dcf894ad-80d3-46df-b52f-76d4d61f7e37#page=8"
+    },
+    {
+      "title": "Baidu Announces Third Quarter 2026 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results/"
+    }
+  ],
+  "timeline": [
+    [
+      "2010",
+      "加入百度。"
+    ],
+    [
+      "2010—2013",
+      "陆续组建自然语言处理、知识图谱、推荐、语音和图像等技术团队。"
+    ],
+    [
+      "2019.05",
+      "出任百度 CTO。"
+    ],
+    [
+      "2019",
+      "与团队发表机器翻译评测系统论文。"
+    ],
+    [
+      "2021",
+      "参与发表 ERNIE 3.0 预训练研究。"
+    ]
+  ],
+  "works": [
+    [
+      "机器翻译",
+      "研究如何利用更多语料和多种模型改善翻译质量。"
+    ],
+    [
+      "文心模型",
+      "在知识增强语言模型团队参与研究和产品建设。"
+    ],
+    [
+      "学术组织",
+      "曾任国际计算语言学协会主席。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2019 · 论文",
+      "title": "Baidu Neural Machine Translation Systems for WMT19",
+      "desc": "百度团队报告在翻译评测中使用的系统和数据处理方法。",
+      "url": "https://aclanthology.org/W19-5341/",
+      "together": []
+    },
+    {
+      "type": "2021 · 论文",
+      "title": "ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training",
+      "desc": "研究将结构化知识和文本预训练结合，用同一框架处理理解和生成任务。",
+      "url": "https://arxiv.org/abs/2107.02137",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "百度首席技术官、自然语言处理研究者",
+  "direct": 5
+}

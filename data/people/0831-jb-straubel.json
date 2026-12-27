@@ -1,0 +1,227 @@
+{
+  "slug": "jb-straubel",
+  "name": "JB Straubel",
+  "zh": "JB·斯特劳贝尔",
+  "role": "联合创始人、前 CTO，负责电池与动力系统。2017 年创办 Redwood，2023 年起担任特斯拉董事。",
+  "org": "Tesla",
+  "orgZh": "特斯拉",
+  "field": "电动汽车",
+  "hub": "奥斯汀",
+  "summary": "斯特劳贝尔在特斯拉领导电池系统和动力总成研发，在 Redwood Materials 则研究退役电池还能做什么。仍有容量的电池可以组合成固定储能系统，其余电池回收后可以重新制成材料。他卸下特斯拉 CTO 职务后，又以董事身份回到公司治理层。",
+  "oids": [
+    113
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "JB Straubel | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/jb-straubel"
+    },
+    {
+      "title": "JB STRAUBEL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf#page=29"
+    },
+    {
+      "title": "Quantum_Combo_2025_rv6_Web_ao.pdf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811414/000095017025058154/qs_ars_2025.pdf#page=22"
+    },
+    {
+      "title": "Corporate Governance | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate"
+    },
+    {
+      "title": "About | Redwood Materials",
+      "url": "https://www.redwoodmaterials.com/about/"
+    },
+    {
+      "title": "Redwood and Crusoe expand compute to 7x scale after 99.2% microgrid uptime",
+      "url": "https://www.redwoodmaterials.com/news/redwood-and-crusoe-expand-compute-to-7x-scale/"
+    },
+    {
+      "title": "Tesla, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+    },
+    {
+      "title": "Key events in the history of Tesla Motors",
+      "url": "https://finance.yahoo.com/news/key-events-history-tesla-motors-224901012.html/"
+    },
+    {
+      "title": "特斯拉 · Model S 初期交付与其他车型计划",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001371.pdf#page=116"
+    },
+    {
+      "title": "Tesla Q4 2019 Vehicle Production & Deliveries | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q4-2019-vehicle-production-deliveries"
+    },
+    {
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Andrej Karpathy",
+      "url": "https://karpathy.ai/"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "At the speed of Wright - Insight Magazine - AUT",
+      "url": "https://insight.aut.ac.nz/2018/At-the-speed-of-Wright"
+    },
+    {
+      "title": "特斯拉 · 丹霍姆获任董事长",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018028241/tsla-8k_20181107-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Information Regarding the Board and Director Nominees",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020040039/tsla-defa14a_20200922-gen_0.pdf#page=16"
+    },
+    {
+      "title": "Tom Zhu | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/tom-zhu"
+    },
+    {
+      "title": "Tesla AI at CVPR 2026: Full Self-Driving & Robotics | Tesla Events",
+      "url": "https://www.tesla.com/en_ca/event/tesla-x-cvpr-2026"
+    },
+    {
+      "title": "Martin Eberhard | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/martin-eberhard"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "European Commission - Brussels Economic Forum 2024 - Peter Carlsson",
+      "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2024/speakers/carlsson.html"
+    },
+    {
+      "title": "Northvolt — Sustainability and Annual report 2023",
+      "url": "https://www.datocms-assets.com/38709/1721213345-sustainability-annual-report-2024.pdf#page=36"
+    },
+    {
+      "title": "Paolo Cerruti - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/paolo-cerruti-northvolt/27969174"
+    },
+    {
+      "title": "特斯拉 · 两位独立董事加入董事会",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018031477/tsla-8k_20181227-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Ian Wright: In the Fast Lane - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ian-wright-in-the-fast-lane"
+    },
+    {
+      "title": "加州能源委员会 · Wrightspeed 数字电驱系统",
+      "url": "https://www.energy.ca.gov/sites/default/files/2022-01/CEC-600-2022-005.pdf#page=11"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "Shanghai plant contributes nearly half of Tesla's global output",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260806/1e889fa44d35465f8fbb61ba72b36da1.html"
+    },
+    {
+      "title": "特斯拉 · 2026 年第三季度产量、交付与储能部署",
+      "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments"
+    },
+    {
+      "title": "Who is Ashok Elluswamy, the Indian-origin engineer lauded by Elon Musk for autopilot success…",
+      "url": "https://indianexpress.com/article/who-is/ashok-elluswamy-tesla-elon-musk-indian-origin-engineer-autopilot-tech-9385612/"
+    },
+    {
+      "title": "卡内基梅隆大学 · 特斯拉自动驾驶技术日议程",
+      "url": "https://www.cs.cmu.edu/afs/cs/project/careers/www/posters/TeslaxCMU-DistLecture-EngBreakout-F24.pdf#page=1"
+    },
+    {
+      "title": "Tesla Cybercab delivery: first buyer gets car in a familiar stunt",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+    },
+    {
+      "title": "Tesla Q3 2017 Vehicle Deliveries and Production | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q3-2017-vehicle-deliveries-and-production"
+    },
+    {
+      "title": "特斯拉 · 2018 年第一季度生产和交付报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018007463/tsla-ex991_6.htm"
+    },
+    {
+      "title": "Tesla Motors Begins Regular Production of 2008 Tesla Roadster | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster"
+    },
+    {
+      "title": "‘Tesla death watch’: How Elon Musk’s EV maker survived its early years despite major glitche…",
+      "url": "https://fortune.com/2024/07/19/tesla-elon-musk-electric-vehicles-automotive-evs/"
+    },
+    {
+      "title": "特斯拉 · 马斯克的董事会及管理职务变动",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925090875/tm252787d3_ars.pdf#page=26"
+    }
+  ],
+  "timeline": [
+    [
+      "2005.05",
+      "出任特斯拉首席技术官。"
+    ],
+    [
+      "2017",
+      "创办 Redwood Materials。"
+    ],
+    [
+      "2019.07",
+      "结束在特斯拉的 CTO 任期。"
+    ],
+    [
+      "2020",
+      "Redwood 开始与松下合作回收电池。"
+    ],
+    [
+      "2023",
+      "加入特斯拉董事会。"
+    ],
+    [
+      "2025.06",
+      "Redwood 与 Crusoe 开展退役电池储能项目。"
+    ]
+  ],
+  "works": [
+    [
+      "动力系统",
+      "组织大规模电池组和电驱动系统的研发。"
+    ],
+    [
+      "材料再利用",
+      "从废旧电池中获取可供新电池制造的正负极材料。"
+    ],
+    [
+      "储能",
+      "把仍可使用的电池组转入固定供电场景。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工程项目 · Redwood Energy",
+      "title": "退役动力电池如何接入固定储能",
+      "desc": "团队回顾与 Crusoe 合作的储能项目及扩容情况。",
+      "url": "https://www.redwoodmaterials.com/news/redwood-and-crusoe-expand-compute-to-7x-scale/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学工程硕士，研究方向为能量转换。",
+  "headline": "Redwood Materials 创始人兼 CEO、特斯拉董事",
+  "direct": 6
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Salim Ramji",
+  "zh": "萨利姆·拉姆吉",
+  "hub": "费城",
+  "org": "Vanguard",
+  "orgZh": "先锋领航",
+  "role": "首席执行官、董事",
+  "field": "资产管理",
+  "summary": "曾领导贝莱德的全球指数业务，2024 年转任先锋领航首席执行官。",
+  "education": "多伦多大学经济学与政治学学士，剑桥大学法律硕士。",
+  "focus": "早年在麦肯锡服务金融机构。加入贝莱德后，从制定公司战略转向财富顾问业务，随后负责 iShares 和指数投资。进入先锋领航后，其职责涵盖个人投资、退休计划和通过金融中介触达的客户业务。",
+  "timeline": [
+    [
+      "2014",
+      "加入贝莱德，任全球公司战略负责人。"
+    ],
+    [
+      "2024.01",
+      "离开贝莱德。"
+    ],
+    [
+      "2024.07",
+      "接替蒂姆·巴克利，担任先锋领航首席执行官兼董事。"
+    ]
+  ],
+  "works": [
+    [
+      "iShares 与指数投资",
+      "曾负责贝莱德的全球 ETF 与指数投资业务。"
+    ],
+    [
+      "财富顾问业务",
+      "组织指数及主动投资团队共同服务顾问，使顾问能在构建组合时比较不同产品。"
+    ]
+  ],
+  "other": [
+    "BlackRock",
+    "McKinsey & Company"
+  ],
+  "sources": [
+    {
+      "title": "先锋领航管理团队",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-management-team.html"
+    },
+    {
+      "title": "先锋领航2024年任命公告",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-announces-appointment-salim-ramji-new-ceo-05142024.html"
+    }
+  ],
+  "photo": null,
+  "slug": "salim-ramji",
+  "credit": {
+    "url": "https://corporate.vanguard.com/content/dam/corp/what-sets-us-apart/images/salim_ramji_bio.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    193,
+    20,
+    28
+  ]
+}

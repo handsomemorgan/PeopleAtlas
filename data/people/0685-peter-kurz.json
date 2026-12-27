@@ -1,0 +1,125 @@
+{
+  "slug": "peter-kurz",
+  "name": "Peter Kürz",
+  "zh": "彼得·屈尔茨",
+  "role": "长期负责 EUV 及高数值孔径光学系统开发和产品化，代表蔡司团队获得德国未来奖。",
+  "org": "Zeiss SMT",
+  "orgZh": "蔡司半导体制造技术",
+  "field": "光刻光学",
+  "hub": "奥伯科亨",
+  "summary": "屈尔茨把实验物理背景带到蔡司的光刻光学团队。极紫外线会被普通透镜材料吸收，设备需要一系列高精度反射镜来投影芯片图案。他先负责整套极紫外光学方案，之后接管进一步提高数值孔径的工程任务。",
+  "oids": [
+    223
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Peter Kürz und Michael Kösters - Stiftung Werner-von-Siemens-Ring",
+      "url": "https://siemens-ring.de/preistraeger/ring24-kuerz-koesters/"
+    },
+    {
+      "title": "Team 1 - 2020 | Deutscher Zukunftspreis",
+      "url": "https://www.deutscher-zukunftspreis.de/de/team-1-2020"
+    },
+    {
+      "title": "Deutscher Zukunftspreis 2020 won by ZEISS SMT EUV team",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/c/2020-deutscher-zukunftspreis-euv-won-by-zeiss-smt.html"
+    },
+    {
+      "title": "PROCEEDINGS OF SPIESPIEDigitalLibrary.org/conference-proceedings-of-spieHigh-NA EUV lithogra…",
+      "url": "https://doi.org/10.1117/12.2543308"
+    },
+    {
+      "title": "ZEISS donates prize money of 50,000 euros to two educational projects",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2025/donation-werner-von-siemens-ring.html"
+    },
+    {
+      "title": "About us as company & team | ZEISS Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html"
+    },
+    {
+      "title": "Lithography optics - How it all began | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/lithography-optics.html"
+    },
+    {
+      "title": "History of ZEISS subsidiaries | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/history-of-zeiss-subsidiaries.html"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "Anniversary 50 Years of Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/anniversary-50-years-smt.html"
+    },
+    {
+      "title": "High-NA-EUV Lithography: the next EUV generation | ZEISS SMT",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/high-na-euv-lithography.html"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "蔡司 · 光学设备研发与服务基地扩张",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/smt-capacity-expansion.html"
+    },
+    {
+      "title": "蔡司 · EUV 掩模检测设备",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/aims-euv-3-0-global-footprint.html"
+    },
+    {
+      "title": "Winfried Kaiser honored with the SPIE Frits Zernike Award for Microlithography",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/winfried-kaiser-honored-with-the-spie-frits-zernike-award-for-microlithography.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1994",
+      "在康斯坦茨大学取得实验物理博士学位，随后到日本 NTT 基础研究实验室工作。"
+    ],
+    [
+      "1996",
+      "加入蔡司。"
+    ],
+    [
+      "1999",
+      "主持半导体技术部门的极紫外光刻项目。"
+    ],
+    [
+      "2017",
+      "负责高数值孔径极紫外光学系统的开发与导入。"
+    ],
+    [
+      "2020",
+      "与通快和弗劳恩霍夫研究团队代表共同获德国未来奖。"
+    ],
+    [
+      "2024",
+      "与迈克尔·克斯特斯获维尔纳·冯·西门子指环奖。"
+    ]
+  ],
+  "works": [
+    [
+      "高数值孔径光学",
+      "通过改进反射镜组的设计、加工和检测，使先进光刻机能够分辨更小的结构。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · SPIE 会议论文",
+      "title": "High-NA EUV lithography optics becomes reality",
+      "desc": "蔡司与阿斯麦工程师共同介绍下一代高数值孔径光刻光学系统的工程设计与进度。",
+      "url": "https://doi.org/10.1117/12.2543308",
+      "together": [
+        "winfried-kaiser"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "慕尼黑大学物理专业，康斯坦茨大学实验物理博士。",
+  "headline": "蔡司极紫外光刻光学负责人",
+  "direct": 5
+}

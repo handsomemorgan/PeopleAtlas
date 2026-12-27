@@ -1,0 +1,103 @@
+{
+  "slug": "milton-shapp",
+  "name": "Milton Shapp",
+  "zh": "米尔顿·沙普",
+  "role": "创办被通用仪器收购的 Jerrold，推动早期有线电视放大设备的商业化。",
+  "org": "General Instrument",
+  "orgZh": "通用仪器",
+  "field": "电子设备",
+  "hub": "芝加哥／纽约",
+  "summary": "沙普观察到，电视信号在山地城镇和大型楼宇里很难稳定接收。Jerrold 的办法是让多户共用一副较好的天线，用放大器补偿沿线损耗。他既向地方运营商提供设备，也与他们一起铺设网络。",
+  "oids": [
+    39
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "PHMC Governor Milton Jerrold Shapp",
+      "url": "https://www.phmc.state.pa.us/portal/communities/governors/1951-2015/milton-shapp.html"
+    },
+    {
+      "title": "Milton J. Shapp | 1998 Cable Hall of Fame Honoree",
+      "url": "https://syndeoinstitute.org/honorees/past-honorees/1998-honorees/milton-j-shapp/"
+    },
+    {
+      "title": "MG-309. MILTON J. SHAPP PAPERS, 1971-1979",
+      "url": "https://www.phmc.state.pa.us/bah/aaGuide/AA-MG-309.html"
+    },
+    {
+      "title": "Milton Jerrold Shapp - National Governors Association",
+      "url": "https://www.nga.org/governor/milton-jerrold-shapp/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Morris Chang: Foundry Father - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/morris-chang-foundry-father"
+    },
+    {
+      "title": "General Instrument",
+      "url": "https://en.wikipedia.org/wiki/General_Instrument"
+    },
+    {
+      "title": "摩托罗拉 · 1999 年报及期后合并事项",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/docs/en-xw/static_files/1999_Motorola_Annual_Report.pdf#page=32"
+    },
+    {
+      "title": "Jerrold Electronics",
+      "url": "https://en.wikipedia.org/wiki/Jerrold_Electronics"
+    },
+    {
+      "title": "General Instrument Corporation ; New York manufacturer in US | Radiomuseum.org",
+      "url": "https://www.radiomuseum.org/dsp_hersteller_detail.cfm"
+    },
+    {
+      "title": "摩托罗拉 · 2000 年报的通用仪器合并及换股记录",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/docs/en-xw/static_files/2000_Motorola_Annual_Report.pdf#page=27"
+    }
+  ],
+  "timeline": [
+    [
+      "二战期间",
+      "在美国陆军通信兵部队服役。"
+    ],
+    [
+      "战后",
+      "创办 Jerrold Electronics，最早只有两名雇员。"
+    ],
+    [
+      "1950—60年代",
+      "向社区天线电视系统供应专用设备。"
+    ],
+    [
+      "1960年代后期",
+      "公司出售，业务进入通用仪器。"
+    ],
+    [
+      "1971—1979",
+      "担任宾夕法尼亚州州长。"
+    ]
+  ],
+  "works": [
+    [
+      "共用天线系统",
+      "为早期有线电视网络提供信号放大与分配设备，配合当地运营者建设网络。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "1933 年获凯斯理工学院电气工程学士学位。",
+  "headline": "Jerrold 创始人、前州长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Milton_Shapp.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "David Hume Kennerly"
+  },
+  "pic": "portraits/milton-shapp.jpg"
+}

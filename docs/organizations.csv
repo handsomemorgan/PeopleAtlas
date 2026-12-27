@@ -1,0 +1,357 @@
+﻿ID,机构,中文名,星系,城市,领域,状态,节点年份,关联人数,年表条数,档案
+0,NVIDIA,英伟达,硅谷,圣克拉拉,半导体,运营,,7,14,https://people.morganouyang.cn/#org/NVIDIA
+1,AMD,超威半导体,硅谷,圣克拉拉,半导体,运营,,5,13,https://people.morganouyang.cn/#org/AMD
+2,LSI Logic,LSI Logic,硅谷,米尔皮塔斯,半导体,并入,2014,2,8,https://people.morganouyang.cn/#org/LSI%20Logic
+3,JPMorgan Chase,摩根大通,华尔街,纽约,综合银行,运营,,14,9,https://people.morganouyang.cn/#org/JPMorgan%20Chase
+4,Bank One,美国第一银行,华尔街,芝加哥,商业银行,并入,2004,2,7,https://people.morganouyang.cn/#org/Bank%20One
+5,American Express,美国运通,华尔街,纽约,支付,运营,,5,12,https://people.morganouyang.cn/#org/American%20Express
+6,Travelers Group,旅行者集团,华尔街,纽约,保险与证券,并入,1998,3,9,https://people.morganouyang.cn/#org/Travelers%20Group
+8,World Labs,世界实验室,硅谷,旧金山湾区,人工智能,并入,2026,4,8,https://people.morganouyang.cn/#org/World%20Labs
+9,Stanford University,斯坦福大学,科学前沿,斯坦福,大学,运营,,47,13,https://people.morganouyang.cn/#org/Stanford%20University
+10,Google Cloud,谷歌云,硅谷,森尼韦尔,云计算,运营,,3,9,https://people.morganouyang.cn/#org/Google%20Cloud
+11,Stanford HAI,斯坦福以人为本人工智能研究院,科学前沿,斯坦福,科研机构,改组,2026,5,9,https://people.morganouyang.cn/#org/Stanford%20HAI
+12,Berkshire Hathaway,伯克希尔·哈撒韦,华尔街,奥马哈,多元控股,运营,,5,8,https://people.morganouyang.cn/#org/Berkshire%20Hathaway
+13,Buffett Partnership,巴菲特合伙企业,华尔街,奥马哈,资产管理,清算,1969,2,8,https://people.morganouyang.cn/#org/Buffett%20Partnership
+14,OpenAI,OpenAI,硅谷,旧金山,人工智能,改组,2025,21,20,https://people.morganouyang.cn/#org/OpenAI
+15,Loopt,移动定位社交 Loopt,硅谷,山景城,互联网,并入,2012,2,7,https://people.morganouyang.cn/#org/Loopt
+16,Y Combinator,YC 创业加速器,硅谷,旧金山,风险投资,运营,,18,8,https://people.morganouyang.cn/#org/Y%20Combinator
+17,IBM,国际商业机器公司,硅谷,阿蒙克,企业软件,运营,,24,10,https://people.morganouyang.cn/#org/IBM
+18,Freescale Semiconductor,飞思卡尔半导体,环太平洋,奥斯汀,半导体,并入,2015,3,7,https://people.morganouyang.cn/#org/Freescale%20Semiconductor
+19,Texas Instruments,德州仪器,环太平洋,达拉斯,半导体,运营,,7,7,https://people.morganouyang.cn/#org/Texas%20Instruments
+20,BlackRock,贝莱德,华尔街,纽约,资产管理,运营,,6,8,https://people.morganouyang.cn/#org/BlackRock
+21,First Boston,第一波士顿,华尔街,纽约,投资银行,并入,1990,3,7,https://people.morganouyang.cn/#org/First%20Boston
+22,Google DeepMind,谷歌深度思维,欧洲走廊,伦敦,人工智能,合并,2023,8,13,https://people.morganouyang.cn/#org/Google%20DeepMind
+23,Elixir Studios,灵药游戏工作室,欧洲走廊,伦敦,游戏,停业,2005,2,6,https://people.morganouyang.cn/#org/Elixir%20Studios
+25,Google,谷歌,硅谷,山景城,互联网,运营,,41,18,https://people.morganouyang.cn/#org/Google
+26,Isomorphic Labs,同构实验室,欧洲走廊,伦敦,人工智能,运营,,2,9,https://people.morganouyang.cn/#org/Isomorphic%20Labs
+27,Citi,花旗集团,华尔街,纽约,综合银行,运营,,9,8,https://people.morganouyang.cn/#org/Citi
+28,McKinsey & Company,麦肯锡,华尔街,芝加哥与纽约,专业服务,运营,,14,8,https://people.morganouyang.cn/#org/McKinsey%20%26%20Company
+29,Alphabet,谷歌母公司,硅谷,山景城,多元控股,运营,,5,7,https://people.morganouyang.cn/#org/Alphabet
+30,Applied Materials,应用材料,硅谷,圣克拉拉,半导体设备,运营,,4,7,https://people.morganouyang.cn/#org/Applied%20Materials
+31,Oaktree Capital Management,橡树资本,环太平洋,洛杉矶,资产管理,并入,2026,2,6,https://people.morganouyang.cn/#org/Oaktree%20Capital%20Management
+32,TCW,信托西部公司,环太平洋,洛杉矶,资产管理,运营,,3,8,https://people.morganouyang.cn/#org/TCW
+33,Citicorp Investment Management,花旗投资管理（历史部门）,华尔街,纽约,资产管理,历史部门,1986,2,6,https://people.morganouyang.cn/#org/Citicorp%20Investment%20Management
+34,SoftBank,软银集团,东亚星群,东京,控股投资,运营,,4,11,https://people.morganouyang.cn/#org/SoftBank
+35,SoftBank Vision Fund,软银愿景基金,欧洲走廊,伦敦,成长投资,运营,,3,8,https://people.morganouyang.cn/#org/SoftBank%20Vision%20Fund
+36,Arm,安谋,欧洲走廊,剑桥,半导体,运营,,4,7,https://people.morganouyang.cn/#org/Arm
+37,Bridgewater Associates,桥水基金,华尔街,韦斯特波特,宏观投资,运营,,5,8,https://people.morganouyang.cn/#org/Bridgewater%20Associates
+38,TSMC,台积电,东亚星群,新竹,晶圆代工,运营,,7,10,https://people.morganouyang.cn/#org/TSMC
+39,General Instrument,通用仪器,硅谷,芝加哥／纽约,电子设备,并入,2000,2,7,https://people.morganouyang.cn/#org/General%20Instrument
+40,ITRI,工业技术研究院,东亚星群,新竹,应用研究,运营,,3,8,https://people.morganouyang.cn/#org/ITRI
+41,Andreessen Horowitz,安德森·霍洛维茨基金,硅谷,门洛帕克,风险投资,运营,,3,7,https://people.morganouyang.cn/#org/Andreessen%20Horowitz
+42,Netscape,网景,硅谷,山景城,互联网,并入,1999,6,8,https://people.morganouyang.cn/#org/Netscape
+43,Loudcloud,劳德云,硅谷,森尼韦尔,云服务,转型,2002,2,6,https://people.morganouyang.cn/#org/Loudcloud
+44,Opsware,运维软件公司 Opsware,硅谷,森尼韦尔,企业软件,并入,2007,2,7,https://people.morganouyang.cn/#org/Opsware
+45,HP,惠普,硅谷,帕洛阿尔托,计算设备,拆分,2015,11,10,https://people.morganouyang.cn/#org/HP
+46,Apple,苹果,硅谷,库比蒂诺,消费硬件,运营,,27,23,https://people.morganouyang.cn/#org/Apple
+47,Compaq,康柏,硅谷,休斯敦,计算设备,并入,2002,3,6,https://people.morganouyang.cn/#org/Compaq
+48,Intelligent Electronics,智能电子公司,硅谷,宾夕法尼亚州,电脑分销,并入,1998,2,8,https://people.morganouyang.cn/#org/Intelligent%20Electronics
+49,Citadel,城堡投资,华尔街,迈阿密,多策略投资,运营,,3,6,https://people.morganouyang.cn/#org/Citadel
+50,Citadel Securities,城堡证券,华尔街,迈阿密,电子做市,运营,,2,8,https://people.morganouyang.cn/#org/Citadel%20Securities
+51,Microsoft,微软,环太平洋,雷德蒙德,软件与云,运营,,24,18,https://people.morganouyang.cn/#org/Microsoft
+52,Sun Microsystems,太阳微系统,硅谷,圣克拉拉,服务器与软件,并入,2010,10,7,https://people.morganouyang.cn/#org/Sun%20Microsystems
+53,Kleiner Perkins,凯鹏华盈,硅谷,门洛帕克,风险投资,运营,,5,8,https://people.morganouyang.cn/#org/Kleiner%20Perkins
+54,Intel,英特尔,硅谷,圣克拉拉,半导体,运营,,14,12,https://people.morganouyang.cn/#org/Intel
+55,ByteDance,字节跳动,东亚星群,北京,内容平台,运营,,3,8,https://people.morganouyang.cn/#org/ByteDance
+56,酷讯,酷讯,东亚星群,北京,垂直搜索,并入,2015,4,7,https://people.morganouyang.cn/#org/%E9%85%B7%E8%AE%AF
+57,九九房,九九房,东亚星群,北京,房产搜索,历史项目,2012,2,5,https://people.morganouyang.cn/#org/%E4%B9%9D%E4%B9%9D%E6%88%BF
+58,New York University,纽约大学,科学前沿,纽约,高等教育,运营,,11,7,https://people.morganouyang.cn/#org/New%20York%20University
+59,Bell Labs,贝尔实验室,科学前沿,新泽西州,基础研究,运营,,10,9,https://people.morganouyang.cn/#org/Bell%20Labs
+60,Meta,脸书母公司,硅谷,门洛帕克,社交网络,更名,2021,14,13,https://people.morganouyang.cn/#org/Meta
+62,AMI Labs,先进机器智能实验室,欧洲走廊,巴黎,人工智能,运营,,2,5,https://people.morganouyang.cn/#org/AMI%20Labs
+63,Alibaba,阿里巴巴,东亚星群,杭州,电子商务,运营,,7,11,https://people.morganouyang.cn/#org/Alibaba
+64,China Pages,中国黄页,东亚星群,杭州,企业上网,更名,2002,2,7,https://people.morganouyang.cn/#org/China%20Pages
+65,Jack Ma Foundation,马云公益基金会,东亚星群,杭州,公益基金,运营,,2,7,https://people.morganouyang.cn/#org/Jack%20Ma%20Foundation
+66,Canva,可画,环太平洋,悉尼,设计软件,运营,,3,8,https://people.morganouyang.cn/#org/Canva
+67,Fusion Books,在线年鉴 Fusion Books,环太平洋,珀斯,设计软件,历史项目,2013,2,6,https://people.morganouyang.cn/#org/Fusion%20Books
+68,Sequoia Capital,红杉资本,硅谷,门洛帕克,风险投资,运营,,7,9,https://people.morganouyang.cn/#org/Sequoia%20Capital
+69,Time,《时代》周刊,华尔街,纽约,新闻出版,运营,,5,7,https://people.morganouyang.cn/#org/Time
+70,Sequoia Heritage,红杉传承基金 · HRTG Partners,华尔街,门洛帕克,财富管理,独立运营,,4,5,https://people.morganouyang.cn/#org/Sequoia%20Heritage
+71,Stripe,斯特莱普,硅谷,旧金山／都柏林,金融科技,运营,,5,9,https://people.morganouyang.cn/#org/Stripe
+72,Initialized Capital,初始资本,硅谷,旧金山,风险投资,运营,,4,8,https://people.morganouyang.cn/#org/Initialized%20Capital
+73,Posterous,邮件博客 Posterous,硅谷,旧金山,内容平台,关停,2013,3,7,https://people.morganouyang.cn/#org/Posterous
+74,Palantir,帕兰提尔,硅谷,丹佛,数据软件,运营,,4,9,https://people.morganouyang.cn/#org/Palantir
+75,First National Bank of Tulsa,塔尔萨第一国民银行,华尔街,塔尔萨,商业银行,更名,1992,2,7,https://people.morganouyang.cn/#org/First%20National%20Bank%20of%20Tulsa
+76,Airbnb,爱彼迎,硅谷,旧金山,旅行平台,运营,,6,9,https://people.morganouyang.cn/#org/Airbnb
+77,Bank of America,美国银行,华尔街,夏洛特,综合银行,运营,,5,7,https://people.morganouyang.cn/#org/Bank%20of%20America
+78,Yelp,耶尔普,硅谷,旧金山,本地生活,运营,,3,9,https://people.morganouyang.cn/#org/Yelp
+79,PayPal,贝宝,硅谷,圣何塞,金融科技,运营,,18,10,https://people.morganouyang.cn/#org/PayPal
+80,Berkshire Hathaway Energy,伯克希尔哈撒韦能源,华尔街,得梅因,能源控股,运营,,4,9,https://people.morganouyang.cn/#org/Berkshire%20Hathaway%20Energy
+81,MidAmerican Energy,中美能源公司,华尔街,得梅因,公用事业,运营,,2,6,https://people.morganouyang.cn/#org/MidAmerican%20Energy
+82,Amazon,亚马逊,环太平洋,西雅图,电子商务,运营,,18,10,https://people.morganouyang.cn/#org/Amazon
+83,AWS,亚马逊云科技,环太平洋,西雅图,云计算,运营,,4,9,https://people.morganouyang.cn/#org/AWS
+84,Temasek,淡马锡,环太平洋,新加坡,长期投资,运营,,2,8,https://people.morganouyang.cn/#org/Temasek
+85,WongPartnership,王律师事务所,环太平洋,新加坡,法律服务,运营,,3,7,https://people.morganouyang.cn/#org/WongPartnership
+86,Huawei,华为,东亚星群,深圳,通信设备,运营,,7,10,https://people.morganouyang.cn/#org/Huawei
+87,深圳南油集团,深圳南油集团,东亚星群,深圳,园区开发,运营,,2,9,https://people.morganouyang.cn/#org/%E6%B7%B1%E5%9C%B3%E5%8D%97%E6%B2%B9%E9%9B%86%E5%9B%A2
+88,Digital Equipment Corporation,数字设备公司,硅谷,梅纳德,计算设备,并入,1998,3,7,https://people.morganouyang.cn/#org/Digital%20Equipment%20Corporation
+89,HKEX,香港交易所,东亚星群,香港,交易基础设施,运营,,4,9,https://people.morganouyang.cn/#org/HKEX
+90,Morgan Stanley,摩根士丹利,华尔街,纽约,投资银行,运营,,13,10,https://people.morganouyang.cn/#org/Morgan%20Stanley
+91,Davis Polk & Wardwell,达维律师事务所,华尔街,纽约,法律服务,运营,,4,7,https://people.morganouyang.cn/#org/Davis%20Polk%20%26%20Wardwell
+92,Safe Superintelligence,安全超级智能实验室,硅谷,帕洛阿尔托／特拉维夫,人工智能,运营,,3,6,https://people.morganouyang.cn/#org/Safe%20Superintelligence
+93,DNNresearch,神经网络研究公司,科学前沿,多伦多,人工智能,并入,2013,3,5,https://people.morganouyang.cn/#org/DNNresearch
+94,HSBC,汇丰控股,欧洲走廊,伦敦／香港,综合银行,运营,,6,8,https://people.morganouyang.cn/#org/HSBC
+95,Khosla Ventures,科斯拉创投,硅谷,门洛帕克,风险投资,运营,,2,7,https://people.morganouyang.cn/#org/Khosla%20Ventures
+96,Daisy Systems,黛西系统,硅谷,山景城,芯片设计工具,破产,1990,3,5,https://people.morganouyang.cn/#org/Daisy%20Systems
+97,Renaissance Technologies,文艺复兴科技,华尔街,东塞托基特,量化投资,运营,,4,9,https://people.morganouyang.cn/#org/Renaissance%20Technologies
+98,Stony Brook University,石溪大学,科学前沿,长岛,高等教育,运营,,4,6,https://people.morganouyang.cn/#org/Stony%20Brook%20University
+99,Simons Foundation,西蒙斯基金会,科学前沿,纽约,科学资助,运营,,3,8,https://people.morganouyang.cn/#org/Simons%20Foundation
+100,LoveFrom,洛夫弗罗姆设计团队,环太平洋,旧金山／伦敦,工业设计,运营,,3,9,https://people.morganouyang.cn/#org/LoveFrom
+101,io,硬件团队 io,环太平洋,旧金山,智能硬件,并入,2025,5,5,https://people.morganouyang.cn/#org/io
+102,Tangerine,橘子设计,欧洲走廊,伦敦,工业设计,运营,,3,8,https://people.morganouyang.cn/#org/Tangerine
+103,Accel,阿克塞尔,硅谷,帕洛阿尔托／伦敦,风险投资,运营,,6,8,https://people.morganouyang.cn/#org/Accel
+104,Yahoo,雅虎,硅谷,森尼韦尔／纽约,互联网,出售,2017,11,9,https://people.morganouyang.cn/#org/Yahoo
+105,YouTube,YouTube 视频平台,硅谷,圣布鲁诺,视频平台,运营,,6,10,https://people.morganouyang.cn/#org/YouTube
+106,YVentures,卡里姆创业投资,硅谷,硅谷,种子投资,运营,,3,6,https://people.morganouyang.cn/#org/YVentures
+107,Craft Ventures,克拉夫特创投,硅谷,旧金山,风险投资,运营,,3,6,https://people.morganouyang.cn/#org/Craft%20Ventures
+108,Yammer,企业社交平台 Yammer,硅谷,旧金山,企业软件,更名,2023,3,6,https://people.morganouyang.cn/#org/Yammer
+109,Spotify,声田,欧洲走廊,斯德哥尔摩,音频平台,运营,,6,10,https://people.morganouyang.cn/#org/Spotify
+110,Advertigo,广告技术公司 Advertigo,欧洲走廊,斯德哥尔摩,广告技术,并入,2006,2,4,https://people.morganouyang.cn/#org/Advertigo
+111,µTorrent,轻量文件传输客户端,欧洲走廊,瑞典,网络软件,出售,2006,2,7,https://people.morganouyang.cn/#org/%C2%B5Torrent
+112,Anthropic,安特罗匹克,硅谷,旧金山,人工智能,运营,,6,10,https://people.morganouyang.cn/#org/Anthropic
+113,Tesla,特斯拉,硅谷,奥斯汀,电动汽车,运营,,15,14,https://people.morganouyang.cn/#org/Tesla
+114,Eureka Labs,尤里卡实验室,硅谷,旧金山,技术教育,历史项目,2026,1,5,https://people.morganouyang.cn/#org/Eureka%20Labs
+115,DBS,星展银行,环太平洋,新加坡,综合银行,运营,,3,9,https://people.morganouyang.cn/#org/DBS
+116,ING Barings,荷兰国际霸菱,欧洲走廊,伦敦／阿姆斯特丹,投资银行,重组,2001,2,7,https://people.morganouyang.cn/#org/ING%20Barings
+117,DeepSeek,深度求索,东亚星群,杭州,人工智能,运营,,3,11,https://people.morganouyang.cn/#org/DeepSeek
+119,幻方量化,幻方量化,东亚星群,宁波／杭州,量化投资,运营,,2,8,https://people.morganouyang.cn/#org/%E5%B9%BB%E6%96%B9%E9%87%8F%E5%8C%96
+120,Mila,魁北克人工智能研究院,科学前沿,蒙特利尔,人工智能,运营,,5,9,https://people.morganouyang.cn/#org/Mila
+121,Université de Montréal,蒙特利尔大学,科学前沿,蒙特利尔,高等教育,运营,,4,8,https://people.morganouyang.cn/#org/Universit%C3%A9%20de%20Montr%C3%A9al
+122,LawZero,零律人工智能研究机构,科学前沿,蒙特利尔,人工智能,运营,,4,8,https://people.morganouyang.cn/#org/LawZero
+123,LSEG,伦敦证券交易所集团,欧洲走廊,伦敦,交易基础设施,运营,,2,9,https://people.morganouyang.cn/#org/LSEG
+124,Goldman Sachs,高盛,华尔街,纽约,投资银行,运营,,12,9,https://people.morganouyang.cn/#org/Goldman%20Sachs
+125,Ariel Investments,艾瑞尔投资,华尔街,芝加哥,资产管理,运营,,2,9,https://people.morganouyang.cn/#org/Ariel%20Investments
+126,Starbucks,星巴克,环太平洋,西雅图,餐饮零售,运营,,4,10,https://people.morganouyang.cn/#org/Starbucks
+127,Adams Harkness,亚当斯·哈克尼斯,华尔街,波士顿,投资银行,并入,2006,2,6,https://people.morganouyang.cn/#org/Adams%20Harkness
+128,KKR,科尔伯格·克拉维斯·罗伯茨,华尔街,纽约,私募股权,运营,,7,9,https://people.morganouyang.cn/#org/KKR
+129,Founders Fund,创始人基金,硅谷,旧金山,风险投资,运营,,5,9,https://people.morganouyang.cn/#org/Founders%20Fund
+130,Confinity,康菲尼迪,硅谷,帕洛阿尔托,金融科技,合并,2000,4,6,https://people.morganouyang.cn/#org/Confinity
+131,Justin.tv,贾斯汀直播,硅谷,旧金山,直播平台,关停,2014,4,8,https://people.morganouyang.cn/#org/Justin.tv
+132,Socialcam,移动视频 Socialcam,硅谷,旧金山,视频平台,关停,2015,3,7,https://people.morganouyang.cn/#org/Socialcam
+133,Auctomatic,网店工具 Auctomatic,硅谷,旧金山,电子商务,并入,2008,4,6,https://people.morganouyang.cn/#org/Auctomatic
+134,Arc Institute,弧光研究所,科学前沿,帕洛阿尔托,科学资助,运营,,3,6,https://people.morganouyang.cn/#org/Arc%20Institute
+135,Fairchild Semiconductor,仙童半导体,硅谷,帕洛阿尔托,半导体,并入,2016,8,10,https://people.morganouyang.cn/#org/Fairchild%20Semiconductor
+136,National Semiconductor,国家半导体,硅谷,圣克拉拉,半导体,并入,2011,3,7,https://people.morganouyang.cn/#org/National%20Semiconductor
+137,Novell,诺威尔,硅谷,普罗沃,企业软件,并入,2011,3,9,https://people.morganouyang.cn/#org/Novell
+138,Schmidt Futures,施密特未来,科学前沿,纽约,科学资助,转型,2024,2,8,https://people.morganouyang.cn/#org/Schmidt%20Futures
+139,Gates Foundation,盖茨基金会,环太平洋,西雅图,公益基金,运营,,4,8,https://people.morganouyang.cn/#org/Gates%20Foundation
+140,Breakthrough Energy,突破能源,科学前沿,美国／欧洲,能源投资,运营,,2,7,https://people.morganouyang.cn/#org/Breakthrough%20Energy
+141,GIC,新加坡政府投资公司,环太平洋,新加坡,主权投资,运营,,3,8,https://people.morganouyang.cn/#org/GIC
+142,Rakuten,乐天集团,东亚星群,东京,电子商务,运营,,2,8,https://people.morganouyang.cn/#org/Rakuten
+143,Industrial Bank of Japan,日本兴业银行,东亚星群,东京,长期信贷,合并,2002,3,8,https://people.morganouyang.cn/#org/Industrial%20Bank%20of%20Japan
+144,Crimson Group,绯红集团,东亚星群,东京,企业咨询与持股,运营,,1,8,https://people.morganouyang.cn/#org/Crimson%20Group
+145,D. E. Shaw Research,肖氏研究所,科学前沿,纽约,计算科学,运营,,2,7,https://people.morganouyang.cn/#org/D.%20E.%20Shaw%20Research
+146,KPMG,毕马威,欧洲走廊,伦敦 · 阿姆斯特丹,审计与咨询,运营,,6,8,https://people.morganouyang.cn/#org/KPMG
+147,Securities and Futures Commission,香港证监会,东亚星群,香港,证券监管,运营,,2,8,https://people.morganouyang.cn/#org/Securities%20and%20Futures%20Commission
+148,Xiaomi,小米集团,东亚星群,北京,消费电子与汽车,运营,,5,7,https://people.morganouyang.cn/#org/Xiaomi
+150,金山软件,金山软件,东亚星群,北京 · 珠海,办公软件与游戏,运营,,3,9,https://people.morganouyang.cn/#org/%E9%87%91%E5%B1%B1%E8%BD%AF%E4%BB%B6
+151,卓越网,Joyo.com,东亚星群,北京,网上零售,并入,2004,3,7,https://people.morganouyang.cn/#org/%E5%8D%93%E8%B6%8A%E7%BD%91
+152,顺为资本,顺为资本,东亚星群,北京,风险投资,运营,,2,9,https://people.morganouyang.cn/#org/%E9%A1%BA%E4%B8%BA%E8%B5%84%E6%9C%AC
+153,DeepLearning.AI,深度学习教育平台,科学前沿,帕洛阿尔托,人工智能教育,运营,,2,9,https://people.morganouyang.cn/#org/DeepLearning.AI
+154,Coursera,在线学习平台,科学前沿,山景城,数字教育,运营,,3,8,https://people.morganouyang.cn/#org/Coursera
+155,Baidu,百度,东亚星群,北京,搜索与人工智能,运营,,8,8,https://people.morganouyang.cn/#org/Baidu
+156,AI Fund,吴恩达人工智能基金,硅谷,帕洛阿尔托,创业孵化,运营,,2,6,https://people.morganouyang.cn/#org/AI%20Fund
+157,Standard Chartered,渣打集团,欧洲走廊,伦敦,商业银行,运营,,3,8,https://people.morganouyang.cn/#org/Standard%20Chartered
+159,Renshaw Bay,伦敦信贷资管合伙企业,欧洲走廊,伦敦,另类资产管理,收缩,2015,2,8,https://people.morganouyang.cn/#org/Renshaw%20Bay
+160,SpaceX,太空探索技术公司,环太平洋,得克萨斯州星舰基地,商业航天,运营,,6,11,https://people.morganouyang.cn/#org/SpaceX
+161,Zip2,城市信息软件,硅谷,帕洛阿尔托,本地信息,并入,1999,3,5,https://people.morganouyang.cn/#org/Zip2
+162,X.com,早期网络金融公司,硅谷,帕洛阿尔托,互联网金融,合并,2000,4,7,https://people.morganouyang.cn/#org/X.com
+163,xAI,马斯克人工智能团队,硅谷,旧金山湾区 · 孟菲斯,人工智能,并入,2026,2,8,https://people.morganouyang.cn/#org/xAI
+164,Twitter,推特 · 现名 X,硅谷,旧金山 · 奥斯汀,社交网络,更名,2023,9,8,https://people.morganouyang.cn/#org/Twitter
+165,Atlas Venture,阿特拉斯创投,科学前沿,剑桥 · 马萨诸塞州,生物技术创投,拆分,2015,3,8,https://people.morganouyang.cn/#org/Atlas%20Venture
+166,Netflix,奈飞,硅谷,洛斯盖图斯,流媒体娱乐,运营,,4,11,https://people.morganouyang.cn/#org/Netflix
+167,Pure Software,软件开发工具商,硅谷,帕洛阿尔托,开发工具,并入,1997,3,6,https://people.morganouyang.cn/#org/Pure%20Software
+168,Zappos,美捷步,环太平洋,拉斯维加斯,鞋服电商,并入,2009,4,8,https://people.morganouyang.cn/#org/Zappos
+169,LinkExchange,链接交换网,硅谷,旧金山,互联网广告,并入,1998,4,7,https://people.morganouyang.cn/#org/LinkExchange
+170,Tellme Networks,语音信息服务,硅谷,山景城,语音技术,并入,2007,3,6,https://people.morganouyang.cn/#org/Tellme%20Networks
+171,LinkedIn,领英,硅谷,森尼韦尔,职业网络,并入,2016,8,10,https://people.morganouyang.cn/#org/LinkedIn
+173,Opendoor,在线房屋交易平台,硅谷,旧金山,房地产科技,运营,,3,7,https://people.morganouyang.cn/#org/Opendoor
+174,D. E. Shaw,德劭集团,华尔街,纽约,量化投资,运营,,4,9,https://people.morganouyang.cn/#org/D.%20E.%20Shaw
+175,Blue Origin,蓝色起源,环太平洋,肯特 · 华盛顿州,商业航天,运营,,3,11,https://people.morganouyang.cn/#org/Blue%20Origin
+176,Project Prometheus,普罗米修斯,硅谷,旧金山,工程人工智能,运营,,2,4,https://people.morganouyang.cn/#org/Project%20Prometheus
+177,BYD,比亚迪,东亚星群,深圳,新能源汽车与电池,运营,,3,9,https://people.morganouyang.cn/#org/BYD
+178,北京有色金属研究总院,中国有研,科学前沿,北京,有色金属研究,改组,2017,2,8,https://people.morganouyang.cn/#org/%E5%8C%97%E4%BA%AC%E6%9C%89%E8%89%B2%E9%87%91%E5%B1%9E%E7%A0%94%E7%A9%B6%E6%80%BB%E9%99%A2
+179,UBS,瑞银集团,欧洲走廊,苏黎世,财富管理与银行,运营,,8,8,https://people.morganouyang.cn/#org/UBS
+180,Swiss Re,瑞士再保险,欧洲走廊,苏黎世,再保险,运营,,3,9,https://people.morganouyang.cn/#org/Swiss%20Re
+181,UniCredit,意大利联合信贷银行,欧洲走廊,米兰,跨境银行,运营,,2,9,https://people.morganouyang.cn/#org/UniCredit
+182,Merrill Lynch,美林证券,华尔街,纽约,证券与财富管理,并入,2009,7,11,https://people.morganouyang.cn/#org/Merrill%20Lynch
+183,Tencent,腾讯,东亚星群,深圳,社交与数字服务,运营,,8,8,https://people.morganouyang.cn/#org/Tencent
+184,China Motion Telecom,润迅通信,东亚星群,深圳,通信基础设施,运营,,4,9,https://people.morganouyang.cn/#org/China%20Motion%20Telecom
+185,Thinking Machines Lab,思维机器实验室,硅谷,旧金山,人工智能研究,运营,,4,9,https://people.morganouyang.cn/#org/Thinking%20Machines%20Lab
+186,Leap Motion,手势追踪技术公司,硅谷,旧金山,空间交互,并入,2019,4,6,https://people.morganouyang.cn/#org/Leap%20Motion
+187,Block,原 Square 集团,硅谷,旧金山湾区,金融科技,更名,2021,4,7,https://people.morganouyang.cn/#org/Block
+188,Apollo Global Management,阿波罗全球管理,华尔街,纽约,另类资产管理,运营,,3,9,https://people.morganouyang.cn/#org/Apollo%20Global%20Management
+189,Greylock,格雷洛克创投,硅谷,门洛帕克,早期投资,运营,,8,6,https://people.morganouyang.cn/#org/Greylock
+190,Fujitsu,富士通,东亚星群,日本川崎,计算与信息服务,运营,,2,9,https://people.morganouyang.cn/#org/Fujitsu
+191,SocialNet,早期社交匹配网站,硅谷,帕洛阿尔托,网络社交,并入,2001,3,6,https://people.morganouyang.cn/#org/SocialNet
+192,Inflection AI,拐点人工智能,硅谷,帕洛阿尔托,对话式人工智能,转型,2024,4,9,https://people.morganouyang.cn/#org/Inflection%20AI
+193,Vanguard,先锋领航,华尔街,宾夕法尼亚州马尔文,资产管理,运营,,3,10,https://people.morganouyang.cn/#org/Vanguard
+194,Breyer Capital,布雷耶资本,华尔街,奥斯汀,创业投资,运营,,2,6,https://people.morganouyang.cn/#org/Breyer%20Capital
+195,Lean In,向前一步,硅谷,帕洛阿尔托,职业发展与公益,运营,,2,6,https://people.morganouyang.cn/#org/Lean%20In
+196,World Bank,世界银行,华尔街,华盛顿特区,国际发展融资,运营,,4,7,https://people.morganouyang.cn/#org/World%20Bank
+197,Bear Stearns,贝尔斯登,余烬遗迹,纽约,投资银行,并入,2008,6,7,https://people.morganouyang.cn/#org/Bear%20Stearns
+198,Drexel Burnham,德崇证券,余烬遗迹,纽约,投资银行,破产,1990,6,6,https://people.morganouyang.cn/#org/Drexel%20Burnham
+199,Irving Trust,欧文信托,华尔街,纽约,商业银行与信托,并入,1989,3,6,https://people.morganouyang.cn/#org/Irving%20Trust
+200,NeXT,NeXT 计算机,硅谷,红木城,操作系统,并入,1997,5,6,https://people.morganouyang.cn/#org/NeXT
+201,Pixar,皮克斯动画工作室,环太平洋,埃默里维尔,数字动画,并入,2006,5,7,https://people.morganouyang.cn/#org/Pixar
+202,Atari,雅达利,硅谷,森尼韦尔,电子游戏,拆分,1984,5,10,https://people.morganouyang.cn/#org/Atari
+203,Affirm,消费分期平台,硅谷,旧金山,金融科技,运营,,3,7,https://people.morganouyang.cn/#org/Affirm
+204,Slide,照片与社交应用开发商,硅谷,旧金山,社交软件,关停,2011,2,6,https://people.morganouyang.cn/#org/Slide
+205,HVF,列夫琴创业实验室,硅谷,旧金山,创业孵化,历史项目,,2,6,https://people.morganouyang.cn/#org/HVF
+206,Grab,Grab 集团,环太平洋,新加坡,出行与配送,运营,,3,7,https://people.morganouyang.cn/#org/Grab
+207,MyTeksi,马来西亚早期叫车服务,环太平洋,吉隆坡,出租车预约,更名,2016,2,6,https://people.morganouyang.cn/#org/MyTeksi
+208,Microsoft AI,微软人工智能部门,环太平洋,雷德蒙德 · 伦敦,人工智能产品,运营,,4,7,https://people.morganouyang.cn/#org/Microsoft%20AI
+209,Hong Kong Monetary Authority,香港金融管理局,东亚星群,香港,货币与银行监管,运营,,3,7,https://people.morganouyang.cn/#org/Hong%20Kong%20Monetary%20Authority
+210,Infoseek,早期搜索引擎,硅谷,森尼韦尔,信息检索,并入,1999,2,7,https://people.morganouyang.cn/#org/Infoseek
+211,Dow Jones,道琼斯公司,华尔街,纽约,财经信息,并入,2007,4,9,https://people.morganouyang.cn/#org/Dow%20Jones
+212,University of Toronto,多伦多大学,科学前沿,多伦多,高等教育与科研,运营,,11,8,https://people.morganouyang.cn/#org/University%20of%20Toronto
+213,Barclays,巴克莱集团,欧洲走廊,伦敦,银行与资本市场,运营,,6,7,https://people.morganouyang.cn/#org/Barclays
+214,William Blair,威廉·布莱尔,华尔街,芝加哥,投资银行与资管,运营,,2,7,https://people.morganouyang.cn/#org/William%20Blair
+215,Viaweb,在线商店软件,硅谷,剑桥 · 马萨诸塞州,企业软件,并入,1998,3,5,https://people.morganouyang.cn/#org/Viaweb
+216,Blackstone,黑石集团,华尔街,纽约,另类资产管理,运营,,5,8,https://people.morganouyang.cn/#org/Blackstone
+217,Lehman Brothers,雷曼兄弟,余烬遗迹,纽约,投资银行,破产,2008,7,11,https://people.morganouyang.cn/#org/Lehman%20Brothers
+218,ASML,阿斯麦,欧洲走廊,费尔德霍芬,光刻设备,运营,,6,10,https://people.morganouyang.cn/#org/ASML
+219,Philips,飞利浦,欧洲走廊,埃因霍温 · 阿姆斯特丹,医疗科技,运营,,6,9,https://people.morganouyang.cn/#org/Philips
+220,NXP,恩智浦半导体,欧洲走廊,埃因霍温,汽车与嵌入式芯片,运营,,6,7,https://people.morganouyang.cn/#org/NXP
+221,imec,比利时微电子研究中心,欧洲走廊,鲁汶,半导体联合研发,运营,,5,7,https://people.morganouyang.cn/#org/imec
+222,ASM International,先域,欧洲走廊,阿尔梅勒,薄膜沉积设备,运营,,5,8,https://people.morganouyang.cn/#org/ASM%20International
+223,Zeiss SMT,蔡司半导体制造技术,欧洲走廊,奥伯科亨,光刻光学,运营,,3,9,https://people.morganouyang.cn/#org/Zeiss%20SMT
+224,Infineon,英飞凌科技,欧洲走廊,诺伊比贝格,功率与汽车芯片,运营,,2,7,https://people.morganouyang.cn/#org/Infineon
+225,Nokia,诺基亚,欧洲走廊,埃斯波,通信网络,运营,,4,10,https://people.morganouyang.cn/#org/Nokia
+226,Ericsson,爱立信,欧洲走廊,斯德哥尔摩,通信设备,运营,,4,9,https://people.morganouyang.cn/#org/Ericsson
+227,SAP,思爱普,欧洲走廊,瓦尔多夫,企业管理软件,运营,,7,9,https://people.morganouyang.cn/#org/SAP
+229,Infosys,印孚瑟斯,班加罗尔,班加罗尔,软件服务,运营,,4,8,https://people.morganouyang.cn/#org/Infosys
+230,Wipro,威普罗,班加罗尔,班加罗尔,技术与咨询服务,运营,,2,9,https://people.morganouyang.cn/#org/Wipro
+231,Flipkart,印度电商平台,班加罗尔,班加罗尔,电子商务,运营,,5,8,https://people.morganouyang.cn/#org/Flipkart
+232,Zerodha,印度线上券商,班加罗尔,班加罗尔,证券经纪,运营,,3,9,https://people.morganouyang.cn/#org/Zerodha
+233,Razorpay,印度企业支付平台,班加罗尔,班加罗尔,金融科技,运营,,2,7,https://people.morganouyang.cn/#org/Razorpay
+234,Biocon,百康集团,班加罗尔,班加罗尔,生物制药,运营,,2,8,https://people.morganouyang.cn/#org/Biocon
+235,Tata Consultancy Services,塔塔咨询服务,班加罗尔,孟买 · 浦那,软件服务,运营,,4,9,https://people.morganouyang.cn/#org/Tata%20Consultancy%20Services
+236,ISRO,印度空间研究组织,班加罗尔,班加罗尔,航天科研,运营,,4,11,https://people.morganouyang.cn/#org/ISRO
+237,Freshworks,原 Freshdesk,班加罗尔,金奈 · 圣马特奥,企业软件,运营,,3,8,https://people.morganouyang.cn/#org/Freshworks
+238,Zoho,卓豪,班加罗尔,金奈,企业云软件,运营,,5,9,https://people.morganouyang.cn/#org/Zoho
+239,Samsung Electronics,三星电子,东亚星群,水原,半导体与消费电子,运营,,6,11,https://people.morganouyang.cn/#org/Samsung%20Electronics
+240,SK hynix,SK 海力士,东亚星群,利川,存储芯片,运营,,3,10,https://people.morganouyang.cn/#org/SK%20hynix
+241,Naver,NAVER 搜索,东亚星群,城南,搜索与内容,运营,,5,10,https://people.morganouyang.cn/#org/Naver
+242,Kakao,Kakao 通讯,东亚星群,济州,即时通信与本地服务,运营,,2,11,https://people.morganouyang.cn/#org/Kakao
+243,Hyundai Motor,现代汽车,东亚星群,首尔,汽车制造,运营,,4,10,https://people.morganouyang.cn/#org/Hyundai%20Motor
+244,LG Electronics,LG 电子,东亚星群,首尔,家电与电子,运营,,2,8,https://people.morganouyang.cn/#org/LG%20Electronics
+245,Coupang,酷澎,东亚星群,首尔 · 西雅图,电商与物流,运营,,2,8,https://people.morganouyang.cn/#org/Coupang
+246,Nintendo,任天堂,东亚星群,京都,游戏与互动娱乐,运营,,4,10,https://people.morganouyang.cn/#org/Nintendo
+247,Sony,索尼,东亚星群,东京,电子与内容,运营,,4,10,https://people.morganouyang.cn/#org/Sony
+248,Toyota,丰田汽车,东亚星群,丰田市,汽车制造,运营,,6,9,https://people.morganouyang.cn/#org/Toyota
+249,Keyence,基恩士,东亚星群,大阪,工业自动化,运营,,3,10,https://people.morganouyang.cn/#org/Keyence
+250,Theranos,塞拉诺斯,镜像迷雾,帕洛阿尔托,医疗检测,解散,2018,3,9,https://people.morganouyang.cn/#org/Theranos
+251,Enron,安然,镜像迷雾,休斯敦,能源交易,破产,2001,3,8,https://people.morganouyang.cn/#org/Enron
+252,WorldCom,世通,镜像迷雾,克林顿（密西西比州）,通信,破产,2002,3,8,https://people.morganouyang.cn/#org/WorldCom
+253,FTX,FTX 交易所,镜像迷雾,拿骚,数字资产,破产,2022,4,10,https://people.morganouyang.cn/#org/FTX
+254,Madoff Investment Securities,麦道夫投资证券,镜像迷雾,纽约,资产管理,清算,2008,2,8,https://people.morganouyang.cn/#org/Madoff%20Investment%20Securities
+255,Wirecard,德国线卡,镜像迷雾,阿施海姆,支付,破产,2020,3,7,https://people.morganouyang.cn/#org/Wirecard
+256,OneCoin,维卡币,镜像迷雾,索非亚,投资骗局,查处,2017,2,8,https://people.morganouyang.cn/#org/OneCoin
+257,Stanford International Bank,斯坦福国际银行,镜像迷雾,安提瓜,离岸银行,接管,2009,2,8,https://people.morganouyang.cn/#org/Stanford%20International%20Bank
+258,Silk Road,丝绸之路（初代）,暗网深渊,美国,非法交易平台,查封,2013,3,7,https://people.morganouyang.cn/#org/Silk%20Road
+259,AlphaBay,阿尔法湾（初代）,暗网深渊,跨国案件,非法交易平台,查封,2017,3,7,https://people.morganouyang.cn/#org/AlphaBay
+260,Hydra Market,九头蛇市场,暗网深渊,德国与俄语区,非法交易平台,查封,2022,2,6,https://people.morganouyang.cn/#org/Hydra%20Market
+261,Liberty Reserve,自由储备,暗网深渊,哥斯达黎加,非法资金转移,查封,2013,3,8,https://people.morganouyang.cn/#org/Liberty%20Reserve
+262,Silk Road 2.0,丝绸之路二代,暗网深渊,英国与美国,非法交易平台,查封,2014,2,7,https://people.morganouyang.cn/#org/Silk%20Road%202.0
+263,BTC-e,BTC-e 交易平台,暗网深渊,跨国案件,数字资产,查封,2017,2,7,https://people.morganouyang.cn/#org/BTC-e
+264,Hansa Market,汉萨市场,暗网深渊,荷兰与德国,非法交易平台,查封,2017,2,6,https://people.morganouyang.cn/#org/Hansa%20Market
+265,Webvan,Webvan,余烬遗迹,旧金山湾区,电商物流,破产,2001,2,11,https://people.morganouyang.cn/#org/Webvan
+266,Pets.com,Pets.com,余烬遗迹,旧金山,电商物流,清算,2000,2,8,https://people.morganouyang.cn/#org/Pets.com
+267,Quibi,Quibi,余烬遗迹,洛杉矶,影视媒体,停业,2020,2,8,https://people.morganouyang.cn/#org/Quibi
+268,Juicero,Juicero,余烬遗迹,旧金山,消费硬件,停业,2017,2,7,https://people.morganouyang.cn/#org/Juicero
+269,Better Place,Better Place,余烬遗迹,以色列与丹麦,新能源车,破产,2013,2,8,https://people.morganouyang.cn/#org/Better%20Place
+270,Jawbone,Jawbone,余烬遗迹,旧金山,消费硬件,清算,2017,3,8,https://people.morganouyang.cn/#org/Jawbone
+271,Solyndra,Solyndra,余烬遗迹,弗里蒙特,清洁能源,破产,2011,2,9,https://people.morganouyang.cn/#org/Solyndra
+272,Boo.com,Boo.com,余烬遗迹,伦敦,电商物流,清算,2000,2,7,https://people.morganouyang.cn/#org/Boo.com
+273,Pan Am,泛美航空,余烬遗迹,纽约,航空航天,停航,1991,2,11,https://people.morganouyang.cn/#org/Pan%20Am
+274,Blockbuster,百视达,余烬遗迹,达拉斯,影视媒体,收缩,2014,3,10,https://people.morganouyang.cn/#org/Blockbuster
+275,Northvolt,北伏电池,余烬遗迹,斯德哥尔摩,电池制造,破产,2025,2,11,https://people.morganouyang.cn/#org/Northvolt
+277,Oracle,甲骨文,硅谷,奥斯汀 · 硅谷起家,数据库与云服务,运营,,12,7,https://people.morganouyang.cn/#org/Oracle
+278,Salesforce,赛富时,硅谷,旧金山,企业软件,运营,,3,5,https://people.morganouyang.cn/#org/Salesforce
+279,Adobe,奥多比,硅谷,圣何塞,创意软件,运营,,4,8,https://people.morganouyang.cn/#org/Adobe
+280,Cisco,思科,硅谷,圣何塞,网络设备,运营,,7,5,https://people.morganouyang.cn/#org/Cisco
+282,Databricks,Databricks 数据平台,硅谷,旧金山,数据与人工智能,运营,,5,6,https://people.morganouyang.cn/#org/Databricks
+283,Snowflake,Snowflake 云数据平台,硅谷,圣马特奥起家,云数据仓库,运营,,4,6,https://people.morganouyang.cn/#org/Snowflake
+284,Figma,Figma 协作设计,硅谷,旧金山,设计软件,运营,,2,7,https://people.morganouyang.cn/#org/Figma
+285,Notion,Notion 工作空间,硅谷,旧金山 · 京都,协作软件,运营,,2,6,https://people.morganouyang.cn/#org/Notion
+286,Cursor,Cursor · Anysphere,硅谷,旧金山,AI 编程,并入,2026,4,6,https://people.morganouyang.cn/#org/Cursor
+287,Midjourney,Midjourney 图像实验室,硅谷,旧金山,生成式影像,运营,,2,6,https://people.morganouyang.cn/#org/Midjourney
+288,Hugging Face,Hugging Face 模型社区,华尔街,纽约 · 巴黎,开源机器学习,运营,,5,7,https://people.morganouyang.cn/#org/Hugging%20Face
+289,Airwallex,空中云汇,环太平洋,墨尔本 · 旧金山,跨境支付,运营,,5,7,https://people.morganouyang.cn/#org/Airwallex
+290,Atlassian,Atlassian 协作软件,环太平洋,悉尼,开发者工具,运营,,2,7,https://people.morganouyang.cn/#org/Atlassian
+291,Revolut,Revolut 数字银行,欧洲走廊,伦敦,金融科技,运营,,3,9,https://people.morganouyang.cn/#org/Revolut
+292,Wise,Wise 跨境汇款,欧洲走廊,伦敦,跨境支付,运营,,2,6,https://people.morganouyang.cn/#org/Wise
+293,Mistral AI,米斯特拉尔人工智能,欧洲走廊,巴黎,人工智能,运营,,4,9,https://people.morganouyang.cn/#org/Mistral%20AI
+294,DeepL,DeepL 翻译,欧洲走廊,科隆,语言技术,运营,,2,9,https://people.morganouyang.cn/#org/DeepL
+295,Adyen,Adyen 支付平台,欧洲走廊,阿姆斯特丹,商户支付,运营,,3,11,https://people.morganouyang.cn/#org/Adyen
+297,DJI,大疆创新,东亚星群,深圳,无人机与影像,运营,,2,9,https://people.morganouyang.cn/#org/DJI
+298,CATL,宁德时代,东亚星群,宁德,动力与储能电池,运营,,4,13,https://people.morganouyang.cn/#org/CATL
+299,Meituan,美团,东亚星群,北京,本地生活,运营,,3,11,https://people.morganouyang.cn/#org/Meituan
+300,PDD Holdings,拼多多集团,东亚星群,上海 · 都柏林,电子商务,运营,,3,10,https://people.morganouyang.cn/#org/PDD%20Holdings
+301,JD.com,京东集团,东亚星群,北京,零售与物流,运营,,3,12,https://people.morganouyang.cn/#org/JD.com
+302,Xpeng,小鹏汽车,东亚星群,广州,智能电动汽车,运营,,5,12,https://people.morganouyang.cn/#org/Xpeng
+303,NetEase,网易,东亚星群,杭州 · 广州,游戏与互联网,运营,,3,15,https://people.morganouyang.cn/#org/NetEase
+304,SenseTime,商汤科技,东亚星群,香港 · 上海,人工智能,运营,,4,10,https://people.morganouyang.cn/#org/SenseTime
+305,SMIC,中芯国际,东亚星群,上海,晶圆代工,运营,,3,9,https://people.morganouyang.cn/#org/SMIC
+306,MediaTek,联发科技,东亚星群,新竹,芯片设计,运营,,2,11,https://people.morganouyang.cn/#org/MediaTek
+307,Foxconn,鸿海精密 · 富士康,东亚星群,新北 · 深圳,电子制造,运营,,2,11,https://people.morganouyang.cn/#org/Foxconn
+308,Binance,币安,环太平洋,跨国运营,数字资产交易,运营,,3,8,https://people.morganouyang.cn/#org/Binance
+309,Robinhood,罗宾汉证券,硅谷,门洛帕克,互联网券商,运营,,2,11,https://people.morganouyang.cn/#org/Robinhood
+310,Jane Street,简街资本,华尔街,纽约,量化交易与做市,运营,,7,8,https://people.morganouyang.cn/#org/Jane%20Street
+311,Two Sigma,双西格玛,华尔街,纽约,量化投资,运营,,4,5,https://people.morganouyang.cn/#org/Two%20Sigma
+312,Bloomberg,彭博,华尔街,纽约,金融信息,运营,,4,15,https://people.morganouyang.cn/#org/Bloomberg
+313,NYSE,纽约证券交易所,华尔街,纽约,证券交易所,运营,,2,16,https://people.morganouyang.cn/#org/NYSE
+314,Nasdaq,纳斯达克,华尔街,纽约,交易所与金融技术,运营,,4,10,https://people.morganouyang.cn/#org/Nasdaq
+315,Federal Reserve,美国联邦储备系统,华尔街,华盛顿 · 纽约,中央银行,运营,,5,17,https://people.morganouyang.cn/#org/Federal%20Reserve
+316,CME Group,芝商所集团,华尔街,芝加哥,衍生品交易所,运营,,3,15,https://people.morganouyang.cn/#org/CME%20Group
+317,Bain Capital,贝恩资本,华尔街,波士顿,私募投资,运营,,3,10,https://people.morganouyang.cn/#org/Bain%20Capital
+318,Fidelity Investments,富达投资,华尔街,波士顿,资产管理,运营,,4,13,https://people.morganouyang.cn/#org/Fidelity%20Investments
+319,Wells Fargo,富国银行,华尔街,旧金山 · 纽约,商业银行,运营,,4,9,https://people.morganouyang.cn/#org/Wells%20Fargo
+320,Silicon Valley Bank,硅谷银行,余烬遗迹,圣克拉拉,商业银行,接管,2023,3,12,https://people.morganouyang.cn/#org/Silicon%20Valley%20Bank
+321,Credit Suisse,瑞士信贷,余烬遗迹,苏黎世,投资银行,并入,2023,7,9,https://people.morganouyang.cn/#org/Credit%20Suisse
+322,Long-Term Capital Management,长期资本管理公司,余烬遗迹,格林尼治,对冲基金,清盘,2000,4,8,https://people.morganouyang.cn/#org/Long-Term%20Capital%20Management
+323,Washington Mutual,华盛顿互惠银行,余烬遗迹,西雅图,商业银行,接管,2008,2,11,https://people.morganouyang.cn/#org/Washington%20Mutual
+324,WeWork,共享办公 WeWork,华尔街,纽约,商业服务,重整,2024,4,9,https://people.morganouyang.cn/#org/WeWork
+325,Nubank,Nu 数字银行,拉丁美洲,圣保罗,数字金融,运营,,4,9,https://people.morganouyang.cn/#org/Nubank
+326,Mercado Libre,美客多,拉丁美洲,布宜诺斯艾利斯起家,电商与金融科技,运营,,3,9,https://people.morganouyang.cn/#org/Mercado%20Libre
+327,Embraer,巴西航空工业,拉丁美洲,圣若泽杜斯坎普斯,航空制造,运营,,2,12,https://people.morganouyang.cn/#org/Embraer
+328,iFood,iFood 巴西外卖,拉丁美洲,奥萨斯库,即时配送,运营,,2,11,https://people.morganouyang.cn/#org/iFood
+329,Globant,Globant 软件服务,拉丁美洲,布宜诺斯艾利斯,软件与数字服务,运营,,4,8,https://people.morganouyang.cn/#org/Globant
+330,Rappi,Rappi 即时服务,拉丁美洲,波哥大,配送与金融科技,运营,,3,7,https://people.morganouyang.cn/#org/Rappi
+331,StoneCo,Stone 巴西支付,拉丁美洲,圣保罗,商户支付,运营,,3,9,https://people.morganouyang.cn/#org/StoneCo
+332,Banco Itaú,伊塔乌联合银行,拉丁美洲,圣保罗,商业银行,运营,,3,11,https://people.morganouyang.cn/#org/Banco%20Ita%C3%BA
+333,Shopify,Shopify 独立站,环太平洋,渥太华,电商软件,运营,,5,12,https://people.morganouyang.cn/#org/Shopify
+335,Vector Institute,向量研究所,科学前沿,多伦多,人工智能研究,运营,,5,8,https://people.morganouyang.cn/#org/Vector%20Institute
+336,Cohere,Cohere 企业人工智能,科学前沿,多伦多,企业人工智能,运营,,3,8,https://people.morganouyang.cn/#org/Cohere
+338,Moderna,莫德纳,科学前沿,剑桥 · 马萨诸塞州,生物医药,运营,,4,9,https://people.morganouyang.cn/#org/Moderna
+339,BioNTech,拜恩泰科,欧洲走廊,美因茨,生物医药,运营,,4,12,https://people.morganouyang.cn/#org/BioNTech
+340,Boston Dynamics,波士顿动力,科学前沿,沃尔瑟姆,机器人,运营,,4,12,https://people.morganouyang.cn/#org/Boston%20Dynamics
+341,MIT,麻省理工学院,科学前沿,剑桥 · 马萨诸塞州,大学与工程研究,运营,,33,11,https://people.morganouyang.cn/#org/MIT
+342,Harvard University,哈佛大学,科学前沿,剑桥 · 马萨诸塞州,大学与研究,运营,,30,14,https://people.morganouyang.cn/#org/Harvard%20University
+343,NASA,美国国家航空航天局,科学前沿,华盛顿,航天与科学,运营,,10,16,https://people.morganouyang.cn/#org/NASA
+344,CERN,欧洲核子研究中心,科学前沿,日内瓦 · 法瑞边境,粒子物理,运营,,4,14,https://people.morganouyang.cn/#org/CERN
+346,Rocket Lab,火箭实验室,环太平洋,奥克兰 · 长滩,商业航天,运营,,2,12,https://people.morganouyang.cn/#org/Rocket%20Lab
+347,ESA,欧洲空间局,科学前沿,巴黎,航天与科学,运营,,2,9,https://people.morganouyang.cn/#org/ESA
+348,Airbus,空中客车,欧洲走廊,图卢兹,航空制造,运营,,4,14,https://people.morganouyang.cn/#org/Airbus
+349,W3C,万维网联盟,科学前沿,剑桥 · 国际协作,网络技术标准,改组,2023,7,18,https://people.morganouyang.cn/#org/W3C
+350,Kozmo.com,科兹莫即时配送,余烬遗迹,纽约,即时零售,停业,2001,3,10,https://people.morganouyang.cn/#org/Kozmo.com
+351,eToys,网上玩具店 eToys,余烬遗迹,洛杉矶,玩具电商,破产,2001,2,9,https://people.morganouyang.cn/#org/eToys
+352,Aereo,云端电视 Aereo,余烬遗迹,纽约,流媒体电视,破产,2014,2,8,https://people.morganouyang.cn/#org/Aereo
+353,Gowalla,Gowalla 初代,余烬遗迹,奥斯汀,位置社交,停运,2012,2,6,https://people.morganouyang.cn/#org/Gowalla
+354,Rdio,在线音乐 Rdio,余烬遗迹,旧金山,音乐订阅,破产,2015,3,7,https://people.morganouyang.cn/#org/Rdio
+355,Pebble,Pebble 智能手表,余烬遗迹,帕洛阿尔托,可穿戴设备,停业,2016,2,9,https://people.morganouyang.cn/#org/Pebble
+356,Vine,六秒视频 Vine,余烬遗迹,纽约,短视频,停运,2017,3,7,https://people.morganouyang.cn/#org/Vine
+357,Zume,祖姆披萨与包装,余烬遗迹,芒廷维尤,餐饮自动化,停业,2023,2,6,https://people.morganouyang.cn/#org/Zume
+358,Virgin Orbit,维珍轨道,余烬遗迹,长滩,小卫星发射,破产,2023,2,6,https://people.morganouyang.cn/#org/Virgin%20Orbit
+359,Convoy,数字货运平台 Convoy,余烬遗迹,西雅图,公路物流,停业,2023,4,8,https://people.morganouyang.cn/#org/Convoy
+360,Lilium,电动航空 Lilium,余烬遗迹,慕尼黑,电动航空,破产,2024,3,10,https://people.morganouyang.cn/#org/Lilium
+361,Nikola,尼古拉汽车,镜像迷雾,菲尼克斯,新能源重卡,破产,2025,2,13,https://people.morganouyang.cn/#org/Nikola
+362,Luckin Coffee,瑞幸咖啡,镜像迷雾,厦门,连锁咖啡,重组,2022,2,11,https://people.morganouyang.cn/#org/Luckin%20Coffee
+363,Archegos Capital Management,阿奇戈斯家族办公室,镜像迷雾,纽约,投资管理,清盘,2021,4,12,https://people.morganouyang.cn/#org/Archegos%20Capital%20Management
+364,Parmalat,帕玛拉特,镜像迷雾,科莱基奥,乳制品,重组,2005,2,9,https://people.morganouyang.cn/#org/Parmalat
+365,Satyam Computer Services,萨蒂扬计算机服务,镜像迷雾,海得拉巴,软件外包,并入,2013,3,9,https://people.morganouyang.cn/#org/Satyam%20Computer%20Services
+366,Megaupload,文件寄存平台 Megaupload,暗网深渊,香港,网络存储,查封,2012,3,8,https://people.morganouyang.cn/#org/Megaupload
+367,Backpage,分类广告平台 Backpage,暗网深渊,菲尼克斯,分类广告,查封,2018,2,8,https://people.morganouyang.cn/#org/Backpage
+368,e-gold,电子黄金 e-gold,暗网深渊,佛罗里达州,数字支付,停运,2009,3,8,https://people.morganouyang.cn/#org/e-gold
+369,Libra / Diem,天秤币计划,余烬遗迹,日内瓦,数字支付,终止,2022,2,7,https://people.morganouyang.cn/#org/Libra%20%2F%20Diem

@@ -1,0 +1,106 @@
+{
+  "id": 93,
+  "name": "DNNresearch",
+  "zh": "神经网络研究公司",
+  "other": [],
+  "hub": "orbit",
+  "city": "多伦多",
+  "field": "人工智能",
+  "state": "并入",
+  "until": "2013",
+  "dead": false,
+  "changed": true,
+  "title": "三名作者如何把一篇论文带进大公司",
+  "story": "多伦多大学团队用深层卷积网络显著降低图像分类错误率。实验结果清楚，继续扩大数据与算力却需要不同规模的基础设施。三名研究者把相关技术装进新公司，几个月后进入 Google，学生与教授在产业实验室继续合作。",
+  "refs": [
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Contributions to Industry",
+      "url": "https://www.cs.toronto.edu/~hinton/fullcv14.pdf#page=39"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Six degrees of separation: how U of T's Geoffrey Hinton is connected to top AI researchers a…",
+      "url": "https://www.utoronto.ca/news/six-degrees-separation-how-u-t-s-geoffrey-hinton-connected-top-ai-researchers-around-world"
+    },
+    {
+      "title": "Krizhevsky 等 · ImageNet 深度卷积神经网络论文",
+      "url": "https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=1"
+    },
+    {
+      "title": "The Secret Auction That Set Off the Race for AI Supremacy | WIRED",
+      "url": "https://www.wired.com/story/secret-auction-race-ai-supremacy-google-microsoft-baidu/"
+    }
+  ],
+  "links": [
+    212,
+    25,
+    0,
+    92,
+    335,
+    14
+  ],
+  "metric": "2012 年 11 月至 2013 年 3 月 · 从成立到出售",
+  "cast": [
+    {
+      "slug": "geoffrey-hinton",
+      "kind": "^",
+      "role": "联合创始人、指导教授，长期研究如何训练多层神经网络，参与设计研究和技术转移。"
+    },
+    {
+      "slug": "alex-krizhevsky",
+      "kind": "^",
+      "role": "AlexNet 第一作者，负责高效 GPU 计算实现和大规模训练。"
+    },
+    {
+      "slug": "ilya-sutskever",
+      "kind": "^",
+      "role": "共同创办公司，参与深度卷积网络实验，之后加入 Google Brain。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "克里热夫斯基等人用两块显卡训练卷积网络。团队的参赛模型在 ImageNet 比赛中前五名预测错误率为 15.3%，第二名为 26.2%。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2012.11",
+      "text": "辛顿与学生克里热夫斯基、苏茨克维共同成立 DNNresearch。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012.12",
+      "text": "据《连线》回顾，辛顿在太浩湖参加会议时组织竞价。谷歌出价达到 4,400 万美元时，他决定停止竞价。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2013.03.12",
+      "text": "多伦多大学公布收购消息，三人团队的技术转入谷歌，辛顿保留校内科研工作。校方未公布合同金额。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2013.03",
+      "text": "校方同时说明，谷歌此前另向辛顿课题组捐赠 60 万美元支持神经网络研究。收购安排也保留了研究生的学术自主权。",
+      "refs": [
+        1
+      ]
+    }
+  ]
+}

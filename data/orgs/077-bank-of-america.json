@@ -1,0 +1,147 @@
+{
+  "id": 77,
+  "name": "Bank of America",
+  "zh": "美国银行",
+  "other": [],
+  "hub": "street",
+  "city": "夏洛特",
+  "field": "综合银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从移民储户的存折到大型财富账户",
+  "story": "美国银行把两条历史接在一起。一条源自旧金山面向移民和小商户的零售银行，另一条是夏洛特银行跨州并购形成的分行网络。金融危机期间收购按揭机构与美林，既带来财富管理客户，也留下需要多年处理的住房贷款纠纷。",
+  "refs": [
+    {
+      "title": "Bank of America Celebrates America's 250th Anniversary",
+      "url": "https://about.bankofamerica.com/en/our-company/celebrating250"
+    },
+    {
+      "title": "March 22, 1999 - 10-K: Annual report pursuant to Section 13 and 15(d) | Bank of America Corp…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950168-99-000782/10-K.txt"
+    },
+    {
+      "title": "November 16, 1998 - 8-K: Current report filing | Bank of America Corporation (BAC) :: Bank o…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000009672-98-000085/8-K.txt"
+    },
+    {
+      "title": "Form 8-K",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-09-120066/0001193125-09-120066.pdf#page=109"
+    },
+    {
+      "title": "美国银行董事长与首席执行官履历",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+    },
+    {
+      "title": "Andrea Orcel - Group Chief Executive Officer of UniCredit - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/governance/management/andrea-orcel.html"
+    },
+    {
+      "title": "美国银行 · 完成收购 Countrywide 的监管披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1427301/000090514808003170/efc8-1044_emailedfm8k.htm"
+    },
+    {
+      "title": "美林 · 被美国银行收购的会计附注",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0905/09056465.pdf#page=9"
+    },
+    {
+      "title": "美国银行 · 莫伊尼汉出任首席执行官",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950123-09-071521/0000950123-09-071521.pdf#page=5"
+    },
+    {
+      "title": "美国银行 · 2026 年第三季度业绩，第 6 页",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000481/0000070858-26-000481.pdf#page=6"
+    }
+  ],
+  "links": [
+    182,
+    3,
+    319,
+    315,
+    332
+  ],
+  "metric": "1998 年 · 两家跨州银行合为一体",
+  "cast": [
+    {
+      "slug": "a-p-giannini",
+      "kind": "!",
+      "role": "早期零售银行创办人，推动分行网络向普通家庭和小商户延伸。"
+    },
+    {
+      "slug": "hugh-mccoll",
+      "kind": "^",
+      "role": "率领 NationsBank 推进跨州整合，主持 1998 年合并。"
+    },
+    {
+      "slug": "ken-lewis",
+      "kind": "^",
+      "role": "担任 CEO 期间主导收购 Countrywide 和美林。"
+    },
+    {
+      "slug": "brian-moynihan",
+      "kind": "*",
+      "role": "2010 年起任 CEO，主导危机后的资产整理和零售、财富管理业务调整。"
+    },
+    {
+      "slug": "andrea-orcel",
+      "kind": "-",
+      "role": "在美国银行收购美林后继续负责国际投行和新兴市场业务，2012 年转往瑞银。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1904",
+      "text": "贾尼尼在旧金山创立意大利银行，为当地移民和小商户服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1958",
+      "text": "推出 BankAmericard 信用卡，后来发展出 Visa 网络。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "NationsBank 与 BankAmerica 合并，总部设在夏洛特。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2008.07.01",
+      "text": "收购住房贷款机构 Countrywide，承担按揭资产和相关法律风险。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2009.01.01",
+      "text": "完成收购美林，扩大证券投行和理财顾问网络。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2010.01.01",
+      "text": "莫伊尼汉接任 CEO，推动处置遗留问题、削减非核心业务。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2026.10.14",
+      "text": "公布第三季度收入约 300 亿美元，其中净利息收入约 164 亿美元。净利润从上年同期的 83 亿美元降到 69 亿美元。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

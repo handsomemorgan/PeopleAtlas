@@ -1,0 +1,80 @@
+{
+  "name": "Zhang Yiming",
+  "zh": "张一鸣",
+  "hub": "北京",
+  "org": "ByteDance",
+  "orgZh": "字节跳动",
+  "role": "联合创始人、前首席执行官",
+  "field": "互联网",
+  "summary": "他从房产搜索创业转向内容推荐，建立了今日头条、抖音与 TikTok 背后的技术公司。",
+  "education": "毕业于南开大学软件工程专业。",
+  "focus": "在酷讯、微软等公司工作后，张一鸣创办房产搜索网站九九房。移动互联网兴起时，他将团队经验用于个性化信息分发，随后把业务扩展到短视频。2021 年宣布把 CEO 职责交给梁汝波。",
+  "timeline": [
+    [
+      "2005",
+      "从南开大学毕业。"
+    ],
+    [
+      "2009",
+      "创办九九房。"
+    ],
+    [
+      "2012",
+      "与梁汝波共同创办字节跳动，推出今日头条。"
+    ],
+    [
+      "2016",
+      "抖音上线。"
+    ],
+    [
+      "2017",
+      "推出 TikTok。"
+    ],
+    [
+      "2021",
+      "卸任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "今日头条",
+      "用兴趣推荐组织移动端资讯阅读。"
+    ],
+    [
+      "TikTok",
+      "通过短视频创作工具和个性化内容分发拓展海外市场。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "关于我们 - 字节跳动",
+      "url": "https://www.bytedance.com/about?locale=zh"
+    },
+    {
+      "title": "维基百科 · 张一鸣生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Yiming"
+    }
+  ],
+  "other": [
+    "Microsoft",
+    "酷讯",
+    "九九房"
+  ],
+  "slug": "zhang-yiming",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:The_CEO_Magazine_Cover.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "CEO Magazine",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/zhang-yiming.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    55,
+    51,
+    56,
+    57
+  ],
+  "photo": null
+}

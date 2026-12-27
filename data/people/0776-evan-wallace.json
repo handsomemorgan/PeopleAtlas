@@ -1,0 +1,130 @@
+{
+  "slug": "evan-wallace",
+  "name": "Evan Wallace",
+  "zh": "埃文·华莱士",
+  "role": "联合创始人、早期 CTO，主导浏览器图形渲染和实时协作技术。",
+  "org": "Figma",
+  "orgZh": "Figma 协作设计",
+  "field": "设计软件",
+  "hub": "旧金山",
+  "summary": "埃文·华莱士在浏览器上试验实时水面、光照和图像处理，后来把图形性能研究用于 Figma 编辑器。多人共同修改同一份设计稿时，每个用户都需要立即看见自己的操作，又得与其他人的修改合并。他在技术文章中解释了团队为此做出的取舍。",
+  "oids": [
+    284
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Made by Evan",
+      "url": "https://www.madebyevan.com/"
+    },
+    {
+      "title": "Figma - Made by Evan",
+      "url": "https://www.madebyevan.com/figma/"
+    },
+    {
+      "title": "How Figma’s multiplayer technology works | Figma Blog",
+      "url": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/"
+    },
+    {
+      "title": "How Figma's Dylan Field Won Over the Haters | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/dylan-field-figma-spotlight"
+    },
+    {
+      "title": "fig-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+    },
+    {
+      "title": "Design Meet the Internet | Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/design-meet-the-internet/"
+    },
+    {
+      "title": "Multiplayer Editing in Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/multiplayer-editing-in-figma/"
+    },
+    {
+      "title": "Introducing FigJam | Figma Blog",
+      "url": "https://www.figma.com/blog/introducing-figjam/"
+    },
+    {
+      "title": "Figma and Adobe are abandoning our proposed merger | Figma Blog",
+      "url": "https://www.figma.com/blog/figma-adobe-abandon-proposed-merger/"
+    },
+    {
+      "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "title": "Design Firm Figma’s Stellar IPO Makes Cofounder A Multibillionaire | Forbes Mirror",
+      "url": "https://forbestodays.pages.dev/sites/iainmartin/2025/07/31/thwarted-by-regulators-dylan-field-vindicated-by-wall-street-design-startup-figmas-ceo-is-now-a-billionaire/"
+    },
+    {
+      "title": "Figma · 年报中的创立时间、设计工具与 FigJam 产品史",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026026646/figma2026annualreport.pdf#page=23"
+    },
+    {
+      "title": "A New Collaboration with Adobe | Figma Blog",
+      "url": "https://www.figma.com/blog/a-new-collaboration-with-adobe/"
+    },
+    {
+      "title": "Adobe to Acquire Figma",
+      "url": "https://news.adobe.com/news/news-details/2022/adobe-to-acquire-figma"
+    }
+  ],
+  "timeline": [
+    [
+      "2010",
+      "发布 WebGL Water 与浏览器路径追踪实验。"
+    ],
+    [
+      "2012",
+      "与菲尔德创办 Figma，担任首席技术官。"
+    ],
+    [
+      "2015",
+      "发布编程语言项目 Skew。"
+    ],
+    [
+      "2019",
+      "撰文介绍 Figma 的多人编辑技术。"
+    ],
+    [
+      "2020",
+      "开始开发前端构建工具 esbuild。"
+    ],
+    [
+      "2021",
+      "离开 Figma。"
+    ]
+  ],
+  "works": [
+    [
+      "WebGL",
+      "把实时图形处理交给浏览器可调用的图形硬件，探索网页的绘图和交互性能。"
+    ],
+    [
+      "esbuild",
+      "以较低的构建时间完成 JavaScript、TypeScript 等前端代码的转换与打包。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2019 · 技术文章",
+      "title": "How Figma’s multiplayer technology works",
+      "desc": "华莱士亲自解释多人同时修改对象时如何处理顺序、同步与撤销。",
+      "url": "https://www.figma.com/blog/how-figmas-multiplayer-technology-works/",
+      "together": []
+    },
+    {
+      "type": "个人作品集 · Made by Evan",
+      "title": "WebGL Water、esbuild 与图形实验",
+      "desc": "按项目和年份浏览从网页图形到编程工具的个人作品。",
+      "url": "https://www.madebyevan.com/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "布朗大学校友，与菲尔德在校期间相识。",
+  "headline": "Figma 联合创始人、前 CTO，esbuild 作者",
+  "direct": 4
+}

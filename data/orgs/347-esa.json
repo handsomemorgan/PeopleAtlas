@@ -1,0 +1,139 @@
+{
+  "id": 347,
+  "name": "ESA",
+  "zh": "欧洲空间局",
+  "other": [],
+  "hub": "orbit",
+  "city": "巴黎",
+  "field": "航天与科学",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "多个国家怎样共用一套进入太空的能力",
+  "story": "欧洲早期的运载火箭与空间科学由不同机构推进。ESA 把这些长期任务组织到共同框架中，成员国可以合作建设单一国家难以负担的科学探测器。阿丽亚娜系列关注进入轨道的能力，罗塞塔任务则展示了跨国团队如何维持长达十年的深空飞行。",
+  "refs": [
+    {
+      "title": "The story of ESA",
+      "url": "https://www.esa.int/about-us/who-we-are/history"
+    },
+    {
+      "title": "ESA - Roy Gibson",
+      "url": "https://www.esa.int/About_Us/Corporate_news/Roy_Gibson"
+    },
+    {
+      "title": "Ariane (also known as LIIIS) | ESA Archives Portal",
+      "url": "https://historicalarchives.esa.int/node/420"
+    },
+    {
+      "title": "Philae’s extraordinary comet landing relived",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived"
+    },
+    {
+      "title": "Governance Q&A",
+      "url": "https://www.esa.int/about-us/who-we-are/governance/governance-q-a"
+    },
+    {
+      "title": "Josef Aschbacher",
+      "url": "https://www.esa.int/leaderships/news-media/news/josef-aschbacher"
+    },
+    {
+      "title": "ESA - Europe's new Ariane 6 rocket powers into space",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    },
+    {
+      "title": "More power: first Ariane 6 with four boosters lifts off",
+      "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/ariane/more-power-first-ariane-6-with-four-boosters-lifts-off"
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    }
+  ],
+  "links": [
+    343,
+    348,
+    236,
+    344,
+    82
+  ],
+  "metric": "2014 年首次实现航天器在彗星表面软着陆",
+  "cast": [
+    {
+      "slug": "josef-aschbacher",
+      "kind": "*",
+      "role": "长期从事地球观测，2021 年起负责 ESA 的运载、导航、科学与卫星项目。"
+    },
+    {
+      "slug": "roy-gibson",
+      "kind": "^",
+      "role": "曾领导欧洲空间研究组织，1975 至 1980 年任 ESA 首任总干事，主持新机构整合。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1975",
+      "text": "欧洲空间局成立，将欧洲此前分立的空间科研与发射器合作纳入同一组织。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1979",
+      "text": "12 月 24 日，首枚阿丽亚娜火箭发射成功。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "11 月 12 日，罗塞塔探测器释放的菲莱着陆器抵达彗星 67P 表面。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "约瑟夫·阿施巴赫出任总干事。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2024.07.09",
+      "text": "阿丽亚娜 6 型从法属圭亚那首飞，完成入轨及部分载荷部署。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "阿施巴赫开始第二个任期，成员国在部长级理事会上承诺出资总计 223 亿欧元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.02.12",
+      "text": "首次以四枚助推器配置发射阿丽亚娜 6 型，将亚马逊 Leo 星座的 32 颗卫星送入近地轨道。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.12.10",
+      "text": "欧洲与日本的团队确认贝皮科伦坡号两艘轨道器在水星轨道成功分离。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.12.18",
+      "text": "遮阳罩释放程序曾回传成功信号。复核其他观测后，团队判断遮阳罩仍相连，探测器处于安全状态，原因尚在调查。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

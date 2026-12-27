@@ -1,0 +1,113 @@
+{
+  "id": 204,
+  "name": "Slide",
+  "zh": "照片与社交应用开发商",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "社交软件",
+  "state": "关停",
+  "until": "2011",
+  "dead": true,
+  "changed": false,
+  "title": "寄居在别人平台上的热门应用",
+  "story": "Slide 允许用户把照片做成可以嵌入网页的幻灯片，又把产品扩展到社交网站上的互动应用。社交平台既能带来用户，也掌握分发规则。Google 买下团队，希望补强社交产品，但在公司统一社交战略时，独立实验和产品线很快被缩减。",
+  "refs": [
+    {
+      "title": "Google shutting down Slide",
+      "url": "https://phys.org/news/2011-08-google.html"
+    },
+    {
+      "title": "Google shuts down Slide, Max Levchin departs - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/blogs/technology-blog/story/2011-08-26/google-shuts-down-slide-max-levchin-departs"
+    },
+    {
+      "title": "Official Google Blog: Google and Slide: building a more social web",
+      "url": "https://googleblog.blogspot.com/2010/08/google-and-slide-building-more-social.html"
+    },
+    {
+      "title": "PayPal Founder Debuts Photo Slideshow App - BetaNews",
+      "url": "https://betanews.com/article/paypal-founder-debuts-photo-slideshow-app/"
+    },
+    {
+      "title": "Slide adding one million new Flash widgets daily | VentureBeat",
+      "url": "https://venturebeat.com/business/slide-adding-one-million-new-flash-widgets-per-day"
+    },
+    {
+      "title": "Backed With $6M, Max Levchin's Glow App For Tracking Female Fertility Debuts On The App Stor…",
+      "url": "https://techcrunch.com/2013/08/08/glow-fertility-app/"
+    },
+    {
+      "title": "Gigya To Ease Widget Publishing On Social Networks | TechCrunch",
+      "url": "https://techcrunch.com/2007/04/09/gigya-to-ease-widget-publishing-on-social-networks/"
+    },
+    {
+      "title": "Slide Gets Their Huge Valuation And Raises $50 million | TechCrunch",
+      "url": "https://techcrunch.com/2008/01/18/slide-gets-their-huge-valuation-and-raises-50-million/"
+    }
+  ],
+  "links": [
+    25,
+    60,
+    205,
+    79
+  ],
+  "metric": "2011 年 8 月 · 收购约一年后宣布关闭",
+  "cast": [
+    {
+      "slug": "max-levchin",
+      "kind": "^",
+      "role": "创办人兼 CEO，把可嵌入的相册工具扩展成社交应用业务，出售后短暂留任 Google。"
+    },
+    {
+      "slug": "michael-huang",
+      "kind": "-",
+      "role": "曾任 Slide 高管，随后与列夫琴合作创办健康应用公司 Glow。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "列夫琴推出照片分享和幻灯片工具，最初帮助用户整理电脑里的数字相片。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "用户开始把 Slide 生成的代码嵌入 MySpace 等个人主页。照片展示工具由此获得了新的传播渠道。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "团队把社交应用推广到 Facebook 等平台，在好友之间传播。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2008.01",
+      "text": "据 TechCrunch 报道，公司筹得 5,000 万美元融资。应用的高传播量也让投资者开始追问它将如何赚钱。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "Google 宣布收购，Slide 团队继续试验照片和社交产品。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "Google 宣布结束 Slide 部门并陆续关闭应用，列夫琴离职。",
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ]
+}

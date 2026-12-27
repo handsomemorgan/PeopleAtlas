@@ -1,0 +1,155 @@
+{
+  "id": 184,
+  "name": "China Motion Telecom",
+  "zh": "润迅通信",
+  "other": [],
+  "hub": "asia",
+  "city": "深圳",
+  "field": "通信基础设施",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "寻呼台怎样走向数据中心",
+  "story": "运营寻呼台要接收、转写和分发大量消息，还要保证网络和机房稳定。手机普及后，单向寻呼需求迅速下降，润迅把原有通信和运维能力移到系统集成、呼叫中心与数据中心业务。这里沿深圳润迅的运营沿革展开。",
+  "refs": [
+    {
+      "title": "发展历程 — 关于润迅",
+      "url": "https://www.runxun.com/about/history"
+    },
+    {
+      "title": "马化腾：QQ之父-深大关工委",
+      "url": "https://ggw.szu.edu.cn/info/1016/2161.htm"
+    },
+    {
+      "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+      "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+    },
+    {
+      "title": "企业形象展示：润迅通信集团_会议讲座_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/hy/20070726/20363824299.shtml"
+    },
+    {
+      "title": "虚拟运营商：慢了一步等了十年[图] - 综合\\行业分析\\市场 — C114通信网",
+      "url": "https://www.c114.com.cn/market/220/a753795.html"
+    },
+    {
+      "title": "《马化腾的腾讯帝国》试读：润讯工程师",
+      "url": "https://book.douban.com/reading/10704711/"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2002/0731/00989/f109_c.pdf#page=1"
+    },
+    {
+      "title": "侯東迎先生，主席，51歲，為集團創辦人及於一九九四年起出任為本公司執行董事兼主席。作為集",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2005/0729/00989/F110_c.pdf#page=2"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2003/0804/00989/f110_c.pdf#page=2"
+    },
+    {
+      "title": "China Motion Telecom International",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0402/ltn20040402060_c.pdf#page=1"
+    },
+    {
+      "title": "CM AR Inside-chi",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0708/00989/f109_c.pdf#page=1"
+    }
+  ],
+  "links": [
+    183,
+    86
+  ],
+  "metric": "1997 年 · 罗湖数据中心投产",
+  "cast": [
+    {
+      "slug": "hou-dongying",
+      "kind": "^",
+      "role": "早期发起人之一，曾在电信行业工作，参与组建深圳的寻呼服务网络。"
+    },
+    {
+      "slug": "yang-jun",
+      "kind": "^",
+      "role": "早期创业团队成员，参与深圳寻呼业务的组建和扩张。"
+    },
+    {
+      "slug": "pony-ma",
+      "kind": "-",
+      "role": "早期软件工程师，参与互联网寻呼系统开发，离职后共同创办腾讯。"
+    },
+    {
+      "slug": "shui-minghua",
+      "kind": "-",
+      "role": "参与早期筹办，后在润迅通信国际担任执行董事，具备财务管理和会计经验。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1992",
+      "text": "从深圳的无线寻呼服务起步，为用户转送短消息和回电信息。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "马化腾加入，参与寻呼系统软件开发。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "移动电话开始抢走寻呼用户，杨军与广东移动合作销售号码和移动通信服务。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "深圳罗湖数据中心投入运营，为从用户通信转入企业服务提供基础设施。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "马化腾离开后参与创办腾讯，早期仍在为通信行业开发软件。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "深圳大前海片区的模块化数据中心投产，业务进一步向企业机房和网络服务演进。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "开始为金融客户建设定制化机房。客户购买的服务从通信线路扩展到存放、运行设备的场地。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "前海云三期建成，继续扩大可供客户部署设备的机柜规模。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "前海云园区四期落成，距第一期投产已有七年。",
+      "refs": [
+        1
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "frank-slootman",
+  "name": "Frank Slootman",
+  "zh": "弗兰克·斯洛特曼",
+  "role": "前 CEO，负责公司规模扩张和公开上市，2024 年交出首席执行官职位，继续任董事长。",
+  "org": "Snowflake",
+  "orgZh": "Snowflake 云数据平台",
+  "field": "云数据仓库",
+  "hub": "圣马特奥起家",
+  "summary": "弗兰克·斯洛特曼先后执掌 Data Domain、ServiceNow 与 Snowflake。三家公司分别从事备份存储、企业工作流和云数据仓库业务。他的工作重心是把早期产品扩展成有明确销售流程、交付能力和管理分工的企业。",
+  "oids": [
+    283
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=16"
+    },
+    {
+      "title": "0001373715-17-000040",
+      "url": "https://s205.q4cdn.com/916135447/files/doc_financials/2016/ar/53b6d521-42f6-4a68-a7be-74d362bfebae.pdf#page=15"
+    },
+    {
+      "title": "Snowflake Appoints Frank Slootman As Chairman And CEO",
+      "url": "https://www.prnewswire.com/news-releases/snowflake-appoints-frank-slootman-as-chairman-and-ceo-300841758.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/"
+    },
+    {
+      "title": "Amp It Up: Leading for Hypergrowth by Raising Expectations, Increasing Urgency, and Elevatin…",
+      "url": "https://www.wiley.com/en-us/-p-9781119836117"
+    },
+    {
+      "title": "Continuously Improving Developer Productivity at Snowflake",
+      "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+    },
+    {
+      "title": "Delivering a Single Data Experience Across Multiple Clouds & Regions",
+      "url": "https://www.snowflake.com/en/blog/how-snowflake-delivers-a-single-data-experience-across-multiple-clouds-and-regions/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "How generative AI is ra",
+      "url": "https://www.snowflake.com/wp-content/uploads/2023/10/Data-and-AI-Predictions-2024.pdf#page=24"
+    },
+    {
+      "title": "snow-20201031",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014720000023/snow-20201031.htm"
+    },
+    {
+      "title": "Snowflake Announces Closing of Initial Public Offering",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "Frank Slootman",
+      "url": "https://www.snowflake.com/en/blog/authors/frank-slootman/"
+    }
+  ],
+  "timeline": [
+    [
+      "2003.07",
+      "出任 Data Domain 总裁兼首席执行官。"
+    ],
+    [
+      "2007",
+      "带领 Data Domain 上市。"
+    ],
+    [
+      "2009",
+      "EMC 收购 Data Domain，斯洛特曼转任备份与恢复业务负责人。"
+    ],
+    [
+      "2011.05",
+      "接掌 ServiceNow，至 2017 年四月卸任。"
+    ],
+    [
+      "2019.05",
+      "被任命为 Snowflake 董事长兼首席执行官。"
+    ],
+    [
+      "2020.09",
+      "推动 Snowflake 公开上市。"
+    ],
+    [
+      "2024.02",
+      "卸任首席执行官，保留董事长职责。"
+    ]
+  ],
+  "works": [
+    [
+      "企业软件经营",
+      "在《Amp It Up》中回顾如何减少优先事项、缩短决策周期，并明确谁对销售与交付结果负责。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "管理著作 · Wiley",
+      "title": "Amp It Up",
+      "desc": "斯洛特曼回顾自己重组管理团队和推动销售扩张的实践。",
+      "url": "https://www.wiley.com/en-us/-p-9781119836117",
+      "together": []
+    },
+    {
+      "type": "2019 · 人事公告",
+      "title": "斯洛特曼接掌 Snowflake",
+      "desc": "回看企业上市之前的领导层交接及其在存储软件行业的经历。",
+      "url": "https://www.prnewswire.com/news-releases/snowflake-appoints-frank-slootman-as-chairman-and-ceo-300841758.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Snowflake 董事长、前首席执行官",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Frank_Slootman_Snowflake.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Alivecoverage"
+  },
+  "pic": "portraits/frank-slootman.jpg"
+}

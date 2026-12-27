@@ -1,0 +1,176 @@
+{
+  "id": 80,
+  "name": "Berkshire Hathaway Energy",
+  "zh": "伯克希尔哈撒韦能源",
+  "other": [],
+  "hub": "street",
+  "city": "得梅因",
+  "field": "能源控股",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "为什么保险控股集团愿意修输电线",
+  "story": "电网、管道和发电站开工前就要投入大笔资金，回收却需要很多年。伯克希尔入股后，能源平台可以把经营所得持续投入受监管的公用事业，再通过跨州收购分散地区需求和气候风险。集团与同名的爱荷华电力公司分层经营。",
+  "refs": [
+    {
+      "title": "伯克希尔能源 · 企业沿革及全资化",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000108131617000005/bhe123116form10-k.htm"
+    },
+    {
+      "title": "中美能源控股与 NV Energy · 双方签订合并协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/741508/000119312513239748/d545936dex991.htm"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2000 年一季度财务报告",
+      "url": "https://www.berkshirehathaway.com/qtrly/1stqtr00.pdf#page=4"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 收购中美能源控股",
+      "url": "https://www.berkshirehathaway.com/news/oct2599.html"
+    },
+    {
+      "title": "Notes to Consolidated Financial Statements",
+      "url": "https://berkshirehathaway.com/qtrly/3rdqtr24.pdf#page=10"
+    },
+    {
+      "title": "bhe-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/90144/000108131626000003/bhe-20251231.htm"
+    },
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+    },
+    {
+      "title": "苏格兰电力 · 完成出售 PacifiCorp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045513/000119163806000631/spw200603216k.htm"
+    },
+    {
+      "title": "PacifiCorp : Berkshire Hathaway Energy",
+      "url": "https://www.brkenergy.com/our-businesses/pacificorp.aspx"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2026 年第三季度经营结果",
+      "url": "https://www.berkshirehathaway.com/news/nov0726.pdf#page=2"
+    },
+    {
+      "title": "NV Energy · 2013 年年报及 12 月并购完成记录",
+      "url": "https://www.brkenergy.com/assets/upload/financial-filing/20131231_19_nve_annual.pdf#page=10"
+    },
+    {
+      "title": "中美能源控股 · 2014 年 4 月公司章程更名修订",
+      "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131614000022/bhec33114ex31.htm"
+    },
+    {
+      "title": "中美能源 · 2014 年一季度财报中的公司架构及名称",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000092857614000014/llcmec33114form10-q.htm"
+    },
+    {
+      "title": "MidAmerican Energy parent company changes name - Radio Iowa",
+      "url": "https://www.radioiowa.com/2014/04/30/midamerican-energy-parent-company-changes-name/"
+    }
+  ],
+  "links": [
+    81,
+    12,
+    140
+  ],
+  "metric": "2024 年 · 伯克希尔实现全资持有",
+  "cast": [
+    {
+      "slug": "greg-abel",
+      "kind": "^",
+      "role": "曾主管能源控股公司及其并购和电网投资，随后接手伯克希尔非保险业务。"
+    },
+    {
+      "slug": "david-sokol",
+      "kind": "^",
+      "role": "领导早期能源企业合并，并参与 2000 年的收购安排。"
+    },
+    {
+      "slug": "walter-scott-jr",
+      "kind": "!",
+      "role": "早期重要股东，参与将能源控股平台引入伯克希尔体系。"
+    },
+    {
+      "slug": "warren-buffett",
+      "kind": "?",
+      "role": "在集团层面配置长期资金，支持公用事业投资和收购。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1971",
+      "text": "前身 California Energy Company 在美国注册。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999.03",
+      "text": "合并交易后改为 MidAmerican Energy Holdings，在爱荷华州注册。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "伯克希尔与沃尔特·斯科特、戴维·索科尔等完成对控股公司的收购。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2006.03.21",
+      "text": "苏格兰电力宣布完成出售 PacifiCorp。MidAmerican Energy Holdings 取得这家西部电力企业，扩大了区域电网覆盖。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2013.12.19",
+      "text": "完成对 NV Energy 的收购，将内华达州的电力业务纳入控股公司。",
+      "refs": [
+        2,
+        12
+      ]
+    },
+    {
+      "date": "2014.04.30",
+      "text": "控股公司由 MidAmerican Energy Holdings 更名为 Berkshire Hathaway Energy。提供地方公用事业服务的 MidAmerican Energy 继续使用原名。",
+      "refs": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "伯克希尔收购剩余少数股权，能源平台成为全资子公司。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2026.05",
+      "text": "旗下 PacifiCorp 与加州独立系统运营商启动扩大后的日前电力市场，让不同区域提前一天协调发电和交易。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11.07",
+      "text": "伯克希尔公布三季度业绩，能源业务在集团经营收益中贡献 16.12 亿美元，上年同期为 14.89 亿美元。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

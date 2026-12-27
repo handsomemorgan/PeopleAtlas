@@ -1,0 +1,233 @@
+{
+  "id": 104,
+  "name": "Yahoo",
+  "zh": "雅虎",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔／纽约",
+  "field": "互联网",
+  "state": "出售",
+  "until": "2017",
+  "dead": false,
+  "changed": true,
+  "title": "曾经的互联网入口分成了两笔资产",
+  "story": "雅虎的分类目录先帮用户寻找网站，后来用邮箱、新闻和财经内容吸引用户停留。搜索广告和社交平台改变了流量分配，雅虎却同时持有价值可观的亚洲互联网股权。出售核心网络业务时，经营品牌与投资资产被分开处理。",
+  "refs": [
+    {
+      "title": "Yahoo! celebrates 20th anniversary",
+      "url": "https://www.yahoo.com/news/20-years-of-yahoo-slideshow.html"
+    },
+    {
+      "title": "Yahoo's evolution from rising to fading internet star",
+      "url": "https://finance.yahoo.com/news/yahoos-evolution-rising-fading-internet-123716562.html"
+    },
+    {
+      "title": "Yahoo",
+      "url": "https://en.wikipedia.org/wiki/Yahoo"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo"
+    },
+    {
+      "title": "第1章 创新融资与创业融资概述",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/089056-01.pdf#page=14"
+    },
+    {
+      "title": "What I Worked On",
+      "url": "https://www.paulgraham.com/worked.html"
+    },
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Spotify - Governance - Board of Directors - Person Details",
+      "url": "https://investors.spotify.com/governance/board-of-directors/person-details/default.aspx?ItemId=269eb6a7-bdf2-464f-a487-da0b23788c32"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Abstract/Bio",
+      "url": "https://web.stanford.edu/class/ee380/Abstracts/090401.html"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "title": "美国证券交易委员会存档 · 雅虎对阿里巴巴持股及出售营业资产",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312517376583/d467311d4033.pdf#page=4"
+    },
+    {
+      "title": "美国证券交易委员会与雅虎 · 雅虎中国交易会计问询",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000000000006042293/filename1.pdf#page=2"
+    },
+    {
+      "title": "2018 Annual Report",
+      "url": "https://www.verizon.com/about/sites/default/files/2018-Verizon-Annual-Report-Financial-Section.pdf#page=63"
+    },
+    {
+      "title": "Yahoo announces the acquisition of Artifact, the news discovery platform created by Instagra…",
+      "url": "https://unified.www.yahooinc.com/press/yahoo-announces-the-acquisition-of-artifact-the-news-discovery-platform-created-by-instagram-cofounders-kevin-systrom-and-mike-krieger"
+    },
+    {
+      "title": "Introducing Yahoo Scout, a New AI Answer Engine | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo",
+      "url": "https://www.apollo.com/institutional/insights-news/pressreleases/2021/09/apollo-funds-complete-acquisition-of-yahoo-161530593"
+    }
+  ],
+  "links": [
+    188,
+    215,
+    63,
+    25,
+    103,
+    210
+  ],
+  "metric": "2021 年 · Apollo 完成对 Verizon Media 的收购",
+  "cast": [
+    {
+      "slug": "jerry-yang",
+      "kind": "^",
+      "role": "联合创始人，搭建分类目录并参与与阿里巴巴的战略投资。"
+    },
+    {
+      "slug": "david-filo",
+      "kind": "^",
+      "role": "联合创始人，负责早期目录系统和后台技术。"
+    },
+    {
+      "slug": "marissa-mayer",
+      "kind": "^",
+      "role": "曾任 CEO，推动移动产品和收购调整，见证核心业务出售。"
+    },
+    {
+      "slug": "andrew-braccia",
+      "kind": "-",
+      "role": "在雅虎担任多个经营与产品管理职位，随后转入 Accel。"
+    },
+    {
+      "slug": "paul-graham",
+      "kind": "-",
+      "role": "所创 Viaweb 被收购后参与 Yahoo Store 的发展。"
+    },
+    {
+      "slug": "max-levchin",
+      "kind": "?",
+      "role": "曾担任雅虎董事，参与治理。"
+    },
+    {
+      "slug": "gustav-soderstrom",
+      "kind": "-",
+      "role": "雅虎收购 Kenet Works 后担任产品与业务开发主管。"
+    },
+    {
+      "slug": "jeff-weiner",
+      "kind": "-",
+      "role": "曾担任雅虎执行副总裁，后转往风险投资和职业网络平台。"
+    },
+    {
+      "slug": "trevor-blackwell",
+      "kind": "-",
+      "role": "在雅虎收购 Viaweb 后继续参与在线店铺软件的开发。"
+    },
+    {
+      "slug": "balaji-thiagarajan",
+      "kind": "-",
+      "role": "在成为 LendingClub 与 Flipkart 技术高管之前，曾在雅虎担任高级技术职务。"
+    },
+    {
+      "slug": "lei-chen",
+      "kind": "-",
+      "role": "在美国期间曾在雅虎实习，后回国参与电商和游戏创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "杨致远和大卫·费罗在斯坦福整理网站目录。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "雅虎上市，向综合门户扩张。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1997.10.20",
+      "text": "收购提供在线通信和目录服务的 Four11，扩大门户之外的个人通信服务。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "1998.06.10",
+      "text": "收购 Viaweb，将浏览器开店工具发展为 Yahoo Store。",
+      "refs": [
+        6,
+        14
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "将雅虎中国业务投入与阿里巴巴的合作，取得对方少数股权。后来业务合作减弱，持股逐渐转为财务投资。",
+      "refs": [
+        15,
+        16
+      ]
+    },
+    {
+      "date": "2017.06.13",
+      "text": "Verizon 收购互联网经营资产，原上市主体改名 Altaba，保留部分投资。",
+      "refs": [
+        15,
+        17
+      ]
+    },
+    {
+      "date": "2021.09.01",
+      "text": "Apollo 旗下基金完成对 Verizon Media 的收购，业务重新使用 Yahoo 名称。",
+      "refs": [
+        4,
+        20
+      ]
+    },
+    {
+      "date": "2024.04.02",
+      "text": "收购新闻聚合应用 Artifact，计划将推荐与个性化阅读技术移入雅虎旗下产品。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2026.01.27",
+      "text": "推出 AI 问答引擎 Yahoo Scout，把新闻、财经等自有内容和结构化数据带入搜索。",
+      "refs": [
+        19
+      ]
+    }
+  ]
+}

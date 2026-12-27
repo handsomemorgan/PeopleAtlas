@@ -1,0 +1,124 @@
+{
+  "slug": "ingo-uytdehaage",
+  "name": "Ingo Uytdehaage",
+  "zh": "英戈·乌特哈赫",
+  "role": "2011 年以 CFO 身份加入，2023 年升任联席 CEO，参与全球银行基础设施和经营体系建设。",
+  "org": "Adyen",
+  "orgZh": "Adyen 支付平台",
+  "field": "商户支付",
+  "hub": "阿姆斯特丹",
+  "summary": "英戈·乌特哈赫在 Adyen 担任财务负责人十二年，经历公司取得银行牌照、公开上市和向美国扩展的阶段。与创始人共同掌舵后，他面对的业务从单笔支付延伸到给企业客户计费、会员激励和重复购买。",
+  "oids": [
+    295
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Meet the leadership and global team - Adyen",
+      "url": "https://www.adyen.com/about/team"
+    },
+    {
+      "title": "Ingo Uytdehaage to become Adyen’s co-CEO, Ethan Tandowsky to join its Management Board as CF…",
+      "url": "https://www.adyen.com/press-and-media/ingo-uytdehaage-new-co-ceo-ethan-cfo"
+    },
+    {
+      "title": "Pieter van der Does to retire as Adyen Co-CEO; Ingo Uytdehaage to become sole CEO - Adyen",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm"
+    },
+    {
+      "title": "Adyen publishes Q3 2026 Business Update - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0"
+    },
+    {
+      "title": "Adyen closes Talon.One and Orb Acquisitions: Announces Leadership Updates Across Product and…",
+      "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates"
+    },
+    {
+      "title": "About Adyen - Adyen",
+      "url": "https://www.adyen.com/about/"
+    },
+    {
+      "title": "Adyen announces intention to list shares on Euronext - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-announces-intention-to-launch-an-offering-and-listing-of-its-shares-on-euronext-amsterdam/"
+    },
+    {
+      "title": "Adyen's Banking License - Adyen",
+      "url": "https://www.adyen.com/knowledge-hub/adyen-banking-license"
+    },
+    {
+      "title": "Adyen’s branch license application approved by US Federal Reserve - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyens-branch-license-application-approved-by-us-federal-reserve"
+    },
+    {
+      "title": "Adyen publishes H2 2025 financial results - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2"
+    },
+    {
+      "title": "First steps in entrepreneurship and faced difficulties",
+      "url": "https://ec.europa.eu/programmes/erasmus-plus/project-result-content/ae3f5baf-6b8a-4877-b9fb-06d7d5e9035d/IO1-Annex-1-Storybook-of-success-EN.pdf#page=95"
+    },
+    {
+      "title": "Co-founder and CTO Arnout Schuijff to step down - Adyen",
+      "url": "https://www.adyen.com/press-and-media/co-founder-and-cto-arnout-schuijff-to-step-down"
+    },
+    {
+      "title": "About Tebi",
+      "url": "https://www.tebi.com/about"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在多家大型企业从事财务和管理工作。"
+    ],
+    [
+      "2011",
+      "出任 Adyen 首席财务官。"
+    ],
+    [
+      "2018",
+      "任职期间公司在阿姆斯特丹上市。"
+    ],
+    [
+      "2023",
+      "公司设立联席 CEO 岗位，他与范德杜斯共同负责经营。"
+    ],
+    [
+      "2026.07",
+      "团队完成收购 Talon.One 与 Orb，把优惠、积分和企业计费能力接入支付平台。"
+    ],
+    [
+      "2026.11",
+      "公司宣布在范德杜斯 12 月底退休后，由他独立担任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "两种规模",
+      "2026 年第三季度，Adyen 经手的支付额达 4,511 亿欧元。同期平台的净收入是 7.381 亿欧元。商户销售额、平台收入与平台利润需要分别理解。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 经营报告",
+      "title": "Adyen 第三季度业务更新",
+      "desc": "将支付处理额、净收入和各业务线增长分别披露。",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0",
+      "together": []
+    },
+    {
+      "type": "2026 · 管理公告",
+      "title": "从联席管理到独立掌舵",
+      "desc": "公告说明公司治理变化的时间表以及两位联席 CEO 此后的职责。",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm",
+      "together": [
+        "pieter-van-der-does"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "马斯特里赫特大学会计和金融学位，后在阿姆斯特丹自由大学完成注册会计师研究生课程。",
+  "headline": "Adyen 联席 CEO、前首席财务官",
+  "direct": 5
+}

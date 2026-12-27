@@ -1,0 +1,106 @@
+{
+  "slug": "gao-chunhui",
+  "name": "Gao Chunhui",
+  "zh": "高春辉",
+  "role": "早期网站负责人之一，参与资讯和软件下载时期的产品运营。",
+  "org": "卓越网",
+  "orgZh": "Joyo.com",
+  "field": "网上零售",
+  "hub": "北京",
+  "summary": "高春辉从个人主页和软件下载服务起步。他参与的金山卓越电脑资讯站，早期靠用户寻找软件的需求积累访问量。卓越后来转向商品零售，高春辉则继续围绕垂直社区、网店软件和网络数据服务创业。",
+  "oids": [
+    151
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "一条横跨20年的轨迹 从卓越网到亚马逊中国退出传言|金山|亚马逊|卓越网_新浪科技_新浪网",
+      "url": "https://tech.sina.com.cn/i/2019-02-22/doc-ihrfqzka8260590.shtml"
+    },
+    {
+      "title": "2008年第7期：高春辉，只有相对最佳选择_杂志导读_经济观察网_2008-10-29_",
+      "url": "https://www.eeo.com.cn/zt/ftzgx/pmhzmt/2008/10/29/118013.html"
+    },
+    {
+      "title": "腾讯云最具价值专家TVP-高春辉-个人简介",
+      "url": "https://cloud.tencent.com.cn/tvp/member/252"
+    },
+    {
+      "title": "腾讯云最具价值专家TVP-高春辉-个人简介",
+      "url": "https://cloud.tencent.com/tvp/member/252"
+    },
+    {
+      "title": "中国 B2C 电商的第一场仗 | 极客公园",
+      "url": "https://www.geekpark.net/news/246556"
+    },
+    {
+      "title": "亚马逊向SEC提交文件 称完成对卓越收购_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/w/2004-09-09/0807421445.shtml"
+    },
+    {
+      "title": "亚马逊7500万美元收购卓越网_手机新浪网",
+      "url": "https://finance.sina.cn/sa/2004-08-20/detail-ikkntiak8283886.d.html"
+    },
+    {
+      "title": "卓越亚马逊网站更名为亚马逊中国 启用短域名z.cn_凤凰网",
+      "url": "https://news.ifeng.com/c/7fafIoOtsBZ"
+    },
+    {
+      "title": "失意的15年：亚马逊电商败走中国简史|亚马逊_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/roll/2019-04-18/doc-ihvhiqax3775886.shtml"
+    },
+    {
+      "title": "卓越网换帅：“精品”模式和全品种模式之争_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2005-11-07/1058758471.shtml"
+    },
+    {
+      "title": "卓越网更名为卓越亚马逊_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2007-06-07/15191551182.shtml"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "开始接触互联网。"
+    ],
+    [
+      "早期",
+      "经营个人网站，参与创建金山卓越电脑资讯站。"
+    ],
+    [
+      "此后",
+      "开发手机之家、ECSHOP 和手机壁纸应用等产品。"
+    ],
+    [
+      "后期",
+      "将主要精力转向 IPIP.NET 的网络地理数据服务。"
+    ]
+  ],
+  "works": [
+    [
+      "个人网站",
+      "提供软件和电脑资讯的导航与下载服务。"
+    ],
+    [
+      "网店软件",
+      "参与建立面向商户的 ECSHOP 产品。"
+    ],
+    [
+      "数据服务",
+      "创建 IPIP.NET，提供网络地理数据产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物采访 · 经济观察报",
+      "title": "高春辉，只有相对最佳选择",
+      "desc": "记录从个人站长转向软件创业的职业选择。",
+      "url": "https://www.eeo.com.cn/zt/ftzgx/pmhzmt/2008/10/29/118013.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "卓越早期创业者、IPIP.NET 创始人",
+  "direct": 4
+}

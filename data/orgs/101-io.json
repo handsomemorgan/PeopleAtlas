@@ -1,0 +1,114 @@
+{
+  "id": 101,
+  "name": "io",
+  "zh": "硬件团队 io",
+  "other": [],
+  "hub": "pacific",
+  "city": "旧金山",
+  "field": "智能硬件",
+  "state": "并入",
+  "until": "2025",
+  "dead": false,
+  "changed": true,
+  "title": "概念设计如何变成一支硬件团队",
+  "story": "一个能理解周围场景的 AI 设备需要处理传感、供电、加工和软件交互。最初与 OpenAI 合作的设计师于是另建硬件公司，集中招募产品、制造和工程人才。交易完成后，工程人员进入 OpenAI，独立工作室继续参与设计。",
+  "refs": [
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "OpenAI buys AI hardware startup from famed iPhone designer Jony Ive for nearly $6.5 billion",
+      "url": "https://finance.yahoo.com/news/openai-buys-ai-hardware-startup-173126488.html"
+    },
+    {
+      "title": "Jony Ive to form independent design company with Apple as client - Apple",
+      "url": "https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/"
+    },
+    {
+      "title": "Jony Ive to lead OpenAI's design work following $6.5B acquisition of his company | TechCrunch",
+      "url": "https://techcrunch.com/2025/05/21/jony-ive-to-lead-openais-design-work-following-6-5b-acquisition-of-his-company/"
+    },
+    {
+      "title": "OpenAI Abandons ‘io’ Branding for Its AI Hardware | WIRED",
+      "url": "https://www.wired.com/story/openai-drops-io-branding-hardware-devices/"
+    },
+    {
+      "title": "OpenAI recruits legendary iPhone designer Jony Ive to work on AI hardware in $6.5B deal",
+      "url": "https://techxplore.com/news/2025-05-openai-legendary-iphone-jony-ive.html"
+    }
+  ],
+  "links": [
+    14,
+    100,
+    46
+  ],
+  "metric": "2025 年 7 月 · 硬件团队加入 OpenAI",
+  "cast": [
+    {
+      "slug": "jony-ive",
+      "kind": "^",
+      "role": "联合创始人，从消费电子设计转向 AI 设备概念，并通过 LoveFrom 持续参与设计。"
+    },
+    {
+      "slug": "scott-cannon",
+      "kind": "^",
+      "role": "联合创始人，负责组织硬件工程与产品开发资源。"
+    },
+    {
+      "slug": "evans-hankey",
+      "kind": "^",
+      "role": "曾领导苹果工业设计，参与创建 io 并连接硬件与造型团队。"
+    },
+    {
+      "slug": "tang-tan",
+      "kind": "^",
+      "role": "前苹果硬件工程高管，带来消费电子产品开发与制造经验。"
+    },
+    {
+      "slug": "sam-altman",
+      "kind": "?",
+      "role": "合作方 OpenAI 的 CEO，与艾夫共同公布团队整合安排。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023",
+      "text": "LoveFrom 与 OpenAI 开始讨论新一代 AI 使用界面。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2024.04",
+      "text": "艾夫、斯科特·坎农、埃文斯·汉基和 Tang Tan 创办的 io 在加州注册，团队横跨硬件、软件、物理和制造。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2025.05.21",
+      "text": "艾夫和奥特曼宣布合并计划。TechCrunch 报道，换股交易给 io 的估值约为 65 亿美元。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2025.07.09",
+      "text": "公开信更新确认团队正式加入，设计与工程由两个组织分工承担。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "《连线》根据商标诉讼文件报道，OpenAI 决定为硬件产品改用其他品牌。io 仍是这支创业团队的历史名称。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

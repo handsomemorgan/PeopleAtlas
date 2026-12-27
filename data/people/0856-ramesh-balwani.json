@@ -1,0 +1,129 @@
+{
+  "slug": "ramesh-balwani",
+  "name": "Ramesh Balwani",
+  "zh": "拉梅什·巴尔瓦尼",
+  "role": "前总裁兼首席运营官，管理日常运营和实验室业务，2022 年获刑。",
+  "org": "Theranos",
+  "orgZh": "塞拉诺斯",
+  "field": "医疗检测",
+  "hub": "帕洛阿尔托",
+  "summary": "拉梅什·巴尔瓦尼早年从事企业软件业务，后在 Theranos 负责日常运营、实验室和财务预测。他与创始人分案受审，陪审团在他的案件中也认定了针对患者的欺诈。",
+  "oids": [
+    250
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "All you need to know about Theranos' former COO Ramesh 'Sunny' Balwani",
+      "url": "https://www.business-standard.com/article/current-affairs/everything-you-need-to-know-about-theranos-former-coo-sunny-balwani-122120900321_1.html"
+    },
+    {
+      "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+    },
+    {
+      "title": "Northern District of California | Theranos Chief Operating Officer Ramesh “Sunny” Balwani Fo…",
+      "url": "https://www.justice.gov/usao-ndca/pr/theranos-chief-operating-officer-ramesh-sunny-balwani-found-guilty-conspiracy-wire"
+    },
+    {
+      "title": "USA V. HOLMES, No. 22-10312 (9th Cir. 2025) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/22-10312/22-10312-2025-02-24.html"
+    },
+    {
+      "title": "美国最高法院 · Balwani v. United States 案卷 25-1330",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F25-1330.html"
+    },
+    {
+      "title": "Events leading up to the trial of Theranos founder Elizabeth Holmes By Reuters",
+      "url": "https://www.investing.com/news/economy/events-leading-up-to-the-trial-of-theranos-founder-elizabeth-holmes-2610770"
+    },
+    {
+      "title": "Northern District of California | Elizabeth Holmes Sentenced To More Than 11 Years For Defra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+    },
+    {
+      "title": "USA v. HOLMES 9",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/22/23-1166.pdf#page=9"
+    },
+    {
+      "title": "Who Were the Victims of Elizabeth Holmes' Theranos? | A&E",
+      "url": "https://www.aetv.com/articles/elizabeth-holmes-theranos-victims"
+    },
+    {
+      "title": "Transcript: John Carreyrou on Theranos - The Big Picture",
+      "url": "https://ritholtz.com/2018/07/transcript-john-carreyrou-theranos/"
+    },
+    {
+      "title": "霍姆斯辩护律师提交的联邦判后救济动议（2026 年 12 月）",
+      "url": "https://www.kasowitz.com/media/ypepfniw/20261217-elizabeth-holmes-section-2255-motion.pdf#page=8"
+    },
+    {
+      "title": "Elizabeth Holmes and Theranos, Inc.",
+      "url": "https://www.sec.gov/files/litigation/complaints/2018/comp-pr2018-41-theranos-holmes.pdf#page=9"
+    },
+    {
+      "title": "Embattled blood-testing firm Theranos to dissolve: WSJ By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/embattled-bloodtesting-firm-theranos-to-dissolve-wsj-1597880"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "出任电子商务创业公司 CommerceBid 总裁。"
+    ],
+    [
+      "2000",
+      "退出 CommerceBid。"
+    ],
+    [
+      "2009.09",
+      "加入 Theranos，出任总裁兼首席运营官。"
+    ],
+    [
+      "2016.07",
+      "结束在 Theranos 的任职。"
+    ],
+    [
+      "2022.07",
+      "陪审团裁定涉及患者与投资者的十二项罪名全部成立。"
+    ],
+    [
+      "2022.12",
+      "被判处 155 个月监禁。"
+    ],
+    [
+      "2025.02",
+      "第九巡回上诉法院维持原判。"
+    ],
+    [
+      "2026.10",
+      "美国最高法院拒绝受理其复审申请。"
+    ]
+  ],
+  "works": [
+    [
+      "实验室管理",
+      "运营团队掌握每日检测的仪器分工、质量控制和客户报告。法院据具体经手事项分别审查两名高管的责任。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 法院案卷",
+      "title": "巴尔瓦尼复审申请，案号 25-1330",
+      "desc": "最高法院记录了申请与拒绝受理的日期。",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F25-1330.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Theranos 前总裁兼首席运营官",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ramesh_%22Sunny%22_Balwani_(SEC_testimony,_August_10,_2017)_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "United States Securities and Exchange Commission"
+  },
+  "pic": "portraits/ramesh-balwani.jpg"
+}

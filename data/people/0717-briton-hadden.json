@@ -1,0 +1,112 @@
+{
+  "slug": "briton-hadden",
+  "name": "Briton Hadden",
+  "zh": "布里顿·哈登",
+  "role": "共同创办并担任早期编辑，塑造周刊的精炼行文方式。",
+  "org": "Time",
+  "orgZh": "《时代》周刊",
+  "field": "新闻出版",
+  "hub": "纽约",
+  "summary": "哈登是《时代》早期编辑风格的重要设计者。他和卢斯从学生刊物一路合作到新闻周刊。面对已经被日报报道过的事件，他让编辑挑出一周内值得保留的人物、行动和细节，并以紧凑鲜明的语言重新讲述。",
+  "oids": [
+    69
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Richard Corliss reviews the first issue of TIME",
+      "url": "https://time.com/archive/7119673/the-first-time/"
+    },
+    {
+      "title": "Milestones: Mar. 11, 1929 - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C846301-1%2C00.html"
+    },
+    {
+      "title": "Briton Hadden: A Biography of the Co-founder of TIME - Lume Books",
+      "url": "https://www.lumebooks.co.uk/book/briton-hadden-a-biography-of-the-co-founder-of-time/"
+    },
+    {
+      "title": "The Story Of An Experiment: TIME'S MILESTONES",
+      "url": "https://time.com/archive/6790755/the-story-of-an-experiment-times-milestones/"
+    },
+    {
+      "title": "The Impact of TIME’s First Cover",
+      "url": "https://time.com/collections/a-century-of-impact/6257019/first-issue-time-magazine/"
+    },
+    {
+      "title": "About Us - TIME",
+      "url": "https://time.com/about-time/"
+    },
+    {
+      "title": "A History: The Time Of Our Lives - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C987916-6%2C00.html"
+    },
+    {
+      "title": "Meredith Finalizes Sale Of TIME Media Brand To Marc And Lynne Benioff",
+      "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html"
+    },
+    {
+      "title": "Michael Moritz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/michael-moritz"
+    },
+    {
+      "title": "Strategic Content Partnership with TIME | OpenAI",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time/"
+    },
+    {
+      "title": "TIME · 2026 年度人物专题",
+      "url": "https://time.com/poy/"
+    },
+    {
+      "title": "The Paradox at the Heart of AI's Future",
+      "url": "https://time.com/article/2026/12/21/ai-industry-backlash-future/"
+    }
+  ],
+  "timeline": [
+    [
+      "求学时期",
+      "在霍奇基斯学校担任校刊主编，与卢斯共事。"
+    ],
+    [
+      "1923.03.03",
+      "《时代》首期发行。"
+    ],
+    [
+      "1923—1929",
+      "参与编辑和经营，塑造早期周刊的写作方式。"
+    ],
+    [
+      "1929",
+      "去世，时年 31 岁。"
+    ]
+  ],
+  "works": [
+    [
+      "新闻周刊",
+      "将国内、国际和文化新闻按栏目组织，让读者可以在有限时间内掌握一周要闻。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "刊史 · TIME",
+      "title": "重读 1923 年的第一期",
+      "desc": "通过早期报道与栏目还原创刊时两位编辑的选择。",
+      "url": "https://time.com/archive/7119673/the-first-time/",
+      "together": [
+        "henry-luce"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "《时代》联合创办人、早期编辑",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Briton_Hadden.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/briton-hadden.jpg"
+}

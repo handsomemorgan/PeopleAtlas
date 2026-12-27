@@ -1,0 +1,110 @@
+{
+  "slug": "laurent-charlin",
+  "name": "Laurent Charlin",
+  "zh": "洛朗·沙兰",
+  "role": "研究机器学习与推荐系统，2025 年 3 月受命担任临时科学总监。",
+  "org": "Mila",
+  "orgZh": "魁北克人工智能研究院",
+  "field": "人工智能",
+  "hub": "蒙特利尔",
+  "summary": "沙兰研究推荐系统怎样在偏好不完整、资源有限时做匹配。学术会议就是一个例子，既要给论文找到合适的审稿人，也要保证每人接到的任务数量合理。他在蒙特利尔从事研究和教学，2025 年曾临时负责 Mila 的科学工作。",
+  "oids": [
+    120
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Laurent Charlin | Mila",
+      "url": "https://mila.quebec/en/directory/laurent-charlin"
+    },
+    {
+      "title": "Laurent Charlin | HEC Montréal",
+      "url": "https://www.hec.ca/en/profs/laurent-charlin"
+    },
+    {
+      "title": "A Framework for Optimizing Paper Matching",
+      "url": "https://arxiv.org/abs/1202.3706"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Facebook invests over $7M U.S. in MILA and AI research in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/facebook-invests-over-7m-us-in-mila-and-ai-research-in-montreal"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "title": "Télé-Québec and Mila Join Forces to Harness AI in the Service of Quebec Culture | Mila",
+      "url": "https://mila.quebec/en/news/tele-quebec-and-mila-join-forces-to-harness-ai-in-the-service-of-quebec-culture"
+    }
+  ],
+  "timeline": [
+    [
+      "2012",
+      "与合作者发表论文和审稿人匹配的优化框架。"
+    ],
+    [
+      "研究阶段",
+      "在 HEC Montréal 任教，担任加拿大 CIFAR 人工智能讲席。"
+    ],
+    [
+      "2025.03",
+      "在本吉奥转任科学顾问后担任临时科学总监。"
+    ],
+    [
+      "2025.09",
+      "拉罗谢尔正式接任科学总监。"
+    ]
+  ],
+  "works": [
+    [
+      "推荐系统",
+      "从历史行为和有限的反馈中学习偏好。"
+    ],
+    [
+      "论文匹配",
+      "在审稿人专长、任务量与每篇论文需获评审的数量之间做整体分配。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2012 · 研究论文",
+      "title": "A Framework for Optimizing Paper Matching",
+      "desc": "研究会议如何在专业匹配与任务分配限制下安排审稿。",
+      "url": "https://arxiv.org/abs/1202.3706",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Mila 研究人员、前临时科学总监",
+  "direct": 4
+}

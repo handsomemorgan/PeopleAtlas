@@ -1,0 +1,200 @@
+{
+  "id": 135,
+  "name": "Fairchild Semiconductor",
+  "zh": "仙童半导体",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "半导体",
+  "state": "并入",
+  "until": "2016",
+  "dead": false,
+  "changed": true,
+  "title": "一家实验室如何分出几十家公司",
+  "story": "八名工程师离开肖克利的实验室后，获得仙童相机仪器公司的资金支持。平面工艺让晶体管的制造更稳定，也为在一片硅上连接多个元件创造条件。核心人员后来分批离开，带走工艺经验、销售关系和共同创业的方法。",
+  "refs": [
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "links": [
+    54,
+    136,
+    1,
+    53,
+    68,
+    59,
+    2
+  ],
+  "metric": "1957 年 · 8 名工程师共同创业",
+  "cast": [
+    {
+      "slug": "robert-noyce",
+      "kind": "!",
+      "role": "联合创始人，将平面工艺与金属互连结合，发展单片集成电路。"
+    },
+    {
+      "slug": "gordon-moore",
+      "kind": "!",
+      "role": "联合创始人，早期负责研发，离开后共同创办英特尔。"
+    },
+    {
+      "slug": "jean-hoerni",
+      "kind": "!",
+      "role": "参与创办仙童，发展有利于量产的平面制造工艺。"
+    },
+    {
+      "slug": "eugene-kleiner",
+      "kind": "!",
+      "role": "八名创始人之一，后来把工程与建厂经验带入风险投资。"
+    },
+    {
+      "slug": "don-valentine",
+      "kind": "%",
+      "role": "在市场与销售岗位接触芯片客户，后来进入国家半导体并创办红杉资本。"
+    },
+    {
+      "slug": "jerry-sanders",
+      "kind": "-",
+      "role": "曾负责全球销售和市场营销，离开后与七位旧同事创办 AMD。"
+    },
+    {
+      "slug": "wilfred-corrigan",
+      "kind": "^",
+      "role": "曾领导仙童相机与仪器公司，随后与半导体同行另行创办 LSI Logic。"
+    },
+    {
+      "slug": "charlie-sporck",
+      "kind": "%",
+      "role": "1959 年从生产管理起步，升至总经理，1967 年转往国家半导体。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1957",
+      "text": "诺伊斯、摩尔、霍尔尼等八人离职创业，获得仙童方面的资助。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1958",
+      "text": "IBM 联邦系统部门下了第一笔订单，购买 100 只单价 150 美元的晶体管。新团队第一次需要把设计变成可以按时交货的产品。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "1959",
+      "text": "霍尔尼发展硅平面工艺，诺伊斯提出利用金属互连制造集成电路。",
+      "refs": [
+        3,
+        13
+      ]
+    },
+    {
+      "date": "1960.05",
+      "text": "杰伊·拉斯特带领的团队做出可工作的单片集成电路，先靠蚀刻深槽隔离元件。同年 9 月，适合量产的结隔离方案也得到验证。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "1961.03",
+      "text": "仙童公开展示名为 Micrologic 的 F 型触发器。设计者把多个原本单独连接的元件放在一片硅上。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "1968",
+      "text": "诺伊斯和摩尔离开，创办英特尔。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1979",
+      "text": "斯伦贝谢收购仙童。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "斯伦贝谢把仙童的半导体业务出售给国家半导体。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "管理层通过杠杆收购，从国家半导体分出一部分产品线，重新以仙童的名字独立经营。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2016.09.19",
+      "text": "安森美以约 24 亿美元现金完成收购，合并功率管理与模拟半导体产品线。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

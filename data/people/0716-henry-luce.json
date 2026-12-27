@@ -1,0 +1,118 @@
+{
+  "slug": "henry-luce",
+  "name": "Henry Luce",
+  "zh": "亨利·卢斯",
+  "role": "创始人，参与确立新闻周刊的编辑和商业模式，随后扩展其他杂志。",
+  "org": "Time",
+  "orgZh": "《时代》周刊",
+  "field": "新闻出版",
+  "hub": "纽约",
+  "summary": "卢斯和哈登想为读者压缩一周的国际与国内新闻。《时代》形成固定读者群后，卢斯又把同一出版机构的采访、广告和发行能力用于商业、摄影和体育内容，建立面向不同读者的刊物。",
+  "oids": [
+    69
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Nation: He Ran the Course - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C836724-4%2C00.html"
+    },
+    {
+      "title": "Richard Corliss reviews the first issue of TIME",
+      "url": "https://time.com/archive/7119673/the-first-time/"
+    },
+    {
+      "title": "Nation: He Ran the Course",
+      "url": "https://time.com/archive/6630574/nation-he-ran-the-course/"
+    },
+    {
+      "title": "The Story Of An Experiment: TIME'S MILESTONES",
+      "url": "https://time.com/archive/6790755/the-story-of-an-experiment-times-milestones/"
+    },
+    {
+      "title": "The Impact of TIME’s First Cover",
+      "url": "https://time.com/collections/a-century-of-impact/6257019/first-issue-time-magazine/"
+    },
+    {
+      "title": "About Us - TIME",
+      "url": "https://time.com/about-time/"
+    },
+    {
+      "title": "A History: The Time Of Our Lives - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C987916-6%2C00.html"
+    },
+    {
+      "title": "Meredith Finalizes Sale Of TIME Media Brand To Marc And Lynne Benioff",
+      "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html"
+    },
+    {
+      "title": "Michael Moritz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/michael-moritz"
+    },
+    {
+      "title": "Strategic Content Partnership with TIME | OpenAI",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time/"
+    },
+    {
+      "title": "TIME · 2026 年度人物专题",
+      "url": "https://time.com/poy/"
+    },
+    {
+      "title": "The Paradox at the Heart of AI's Future",
+      "url": "https://time.com/article/2026/12/21/ai-industry-backlash-future/"
+    }
+  ],
+  "timeline": [
+    [
+      "学生时期",
+      "与哈登共同参与校刊工作。"
+    ],
+    [
+      "1923.03",
+      "合办的《时代》创刊。"
+    ],
+    [
+      "1928",
+      "编辑《时代》期间深入关注美国企业经营。"
+    ],
+    [
+      "1930",
+      "《财富》创刊。"
+    ],
+    [
+      "1954",
+      "出版团队推出《体育画报》。"
+    ]
+  ],
+  "works": [
+    [
+      "《时代》",
+      "组织编辑按一周为单位重新编排新闻，兼顾背景解释和紧凑篇幅。"
+    ],
+    [
+      "《财富》",
+      "将大型企业与管理者的经营选择作为专门的报道对象。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物回顾 · TIME",
+      "title": "He Ran the Course",
+      "desc": "《时代》回顾卢斯如何从新闻编辑转向经营多种刊物。",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C836724-4%2C00.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "《时代》联合创办人、出版人",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Henry_Luce_1954.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "New York World-Telegram and the Sun staff photographer: Stanziola, Phil, photographer."
+  },
+  "pic": "portraits/henry-luce.jpg"
+}

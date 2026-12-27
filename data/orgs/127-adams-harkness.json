@@ -1,0 +1,111 @@
+{
+  "id": 127,
+  "name": "Adams Harkness",
+  "zh": "亚当斯·哈克尼斯",
+  "other": [],
+  "hub": "street",
+  "city": "波士顿",
+  "field": "投资银行",
+  "state": "并入",
+  "until": "2006",
+  "dead": false,
+  "changed": true,
+  "title": "专注成长股的投行如何接入跨境经纪网络",
+  "story": "这家波士顿投行围绕成长企业提供证券研究、经纪和承销。重组把资产管理与经纪业务分开后，加拿大的 Canaccord 可以通过收购快速进入美国机构市场。YC 联合创始人利文斯顿则从这里的市场部门转向服务初创公司。",
+  "refs": [
+    {
+      "title": "基金招募文件 · Adams Harkness 历史沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/315774/000127512505000224/ff05-191.txt"
+    },
+    {
+      "title": "JOHN W. ADAMS RECEIVES HUNTINGTON AWARD HONOR",
+      "url": "https://coinbooks.org/v17/esylum_v17n18a02.html"
+    },
+    {
+      "title": "Canaccord Adams Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0600/06008090.pdf#page=7"
+    },
+    {
+      "title": "CANACCORD CAPITAL INC. TO ACQUIRE",
+      "url": "https://www.canaccordgenuity.com/490a72/globalassets/investor-relations/documents/press-releases-en/2005/13-sep---canaccord-genuity-to-acquire-adams-harkness_sept-13-2005_.pdf#page=1"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston '93 to Deliver Bucknell's 175th Commencement Address",
+      "url": "https://www.bucknell.edu/news/jessica-livingston-93-deliver-bucknells-175th-commencement-address"
+    },
+    {
+      "title": "E-Sylum v29n48, November 30, 2026",
+      "url": "https://www.coinbooks.org/v29/esylum_v29n48.html"
+    },
+    {
+      "title": "Canaccord · 2010 财年报告与投行业务更名",
+      "url": "https://www.canaccordgenuity.com/49347c/globalassets/investor-relations/documents/financial-reports-en/2010/2010-annual-report---en.pdf#page=17"
+    }
+  ],
+  "links": [
+    16,
+    124
+  ],
+  "metric": "2006 年 1 月 · 交易完成",
+  "cast": [
+    {
+      "slug": "john-w-adams",
+      "kind": "!",
+      "role": "参与创办波士顿投资机构 Adams, Harkness & Hill，经营机构证券研究和经纪业务。"
+    },
+    {
+      "slug": "jessica-livingston",
+      "kind": "-",
+      "role": "曾负责市场工作，2005 年离开投行环境参与创办 Y Combinator。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1966",
+      "text": "创办人传记将亚当斯在波士顿创业的起点记为这一年。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "基金披露文件将机构的形成追溯到该年的合并。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "重组经纪与资产管理业务，分别纳入独立子公司。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2005.09.13",
+      "text": "Canaccord 宣布以 2,000 万美元购买 Adams Harkness，计划合并全球资本市场品牌。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2006.01.03",
+      "text": "交易完成，相关业务改用 Canaccord Adams 名称。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2010.05",
+      "text": "母公司完成对 Genuity 的收购后，把资本市场部门更名为 Canaccord Genuity，逐步统一原有的投资银行品牌。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

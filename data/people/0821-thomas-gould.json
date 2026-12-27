@@ -1,0 +1,117 @@
+{
+  "slug": "thomas-gould",
+  "name": "Thomas Gould",
+  "zh": "托马斯·古尔德",
+  "role": "与弗里姆共同经营最初的银行合伙企业。",
+  "org": "Barclays",
+  "orgZh": "巴克莱集团",
+  "field": "银行与资本市场",
+  "hub": "伦敦",
+  "summary": "托马斯·古尔德与约翰·弗里姆共同经营伦巴第街的金匠银行，两人的合作持续近四十年。后来广为人知的巴克莱姓氏，在古尔德去世后才进入这家商号。",
+  "oids": [
+    213
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Barclays Bank and its Quaker roots",
+      "url": "https://www.quakersintheworld.org/quakers-in-action/barclays-bank-and-its-quaker-roots/"
+    },
+    {
+      "title": "Barclays, Lloyds, and Midland Banks",
+      "url": "https://www.nottingham.ac.uk/edi/documents/nottinghams-universities-and-historical-slavery-report.pdf#page=89"
+    },
+    {
+      "title": "Freame, John: (1665–1745), banker and lobbyist",
+      "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580468078"
+    },
+    {
+      "title": "United Kingdom | Barclays Private Bank",
+      "url": "https://privatebank.barclays.com/private-bank-wm/where-were-located/uk/"
+    },
+    {
+      "title": "BARCLAYS BANK – TIMELINE",
+      "url": "https://www.bitc.org.uk/wp-content/uploads/2022/06/bitc-40anniversary-report-thismuchweknow-june22.pdf#page=95"
+    },
+    {
+      "title": "Barclays",
+      "url": "https://en.wikipedia.org/wiki/Barclays"
+    },
+    {
+      "title": "Barclays PLC 2017 annual report",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/annualreports/ar2017/Barclays%20PLC%20Annual%20Report%202017.pdf#page=27"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "巴克莱会议嘉宾介绍",
+      "url": "https://events.barclays.com/ereg/popups/speakerdetails.php?eventid=604107&language=eng&speakerid=1838106"
+    },
+    {
+      "title": "KISD: Clive Grinyer",
+      "url": "https://kisd.de/en/studium/menschen/clive-grinyer/"
+    },
+    {
+      "title": "Experience — clivegrinyer.com",
+      "url": "https://www.clivegrinyer.com/experience"
+    },
+    {
+      "title": "Rohit Bhagat named Executive Chair and CEO of Flipkart Group",
+      "url": "https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group"
+    },
+    {
+      "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+      "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+    },
+    {
+      "title": "巴克莱 · 2008 年年度报告及雷曼业务收购",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/annualreports/ar2008/2008-barclays-bank-plc-annual-report.pdf#page=34"
+    },
+    {
+      "title": "巴克莱 · 2024 年股东大会通知与董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/AGM2024/Notice%20of%20Meeting%202024%20_Barclays_Interactive%20version_V4%20%281%29.pdf#page=31"
+    }
+  ],
+  "timeline": [
+    [
+      "1690",
+      "与弗里姆在伦敦开始合伙经营。"
+    ],
+    [
+      "1704",
+      "合伙商号参与伦敦铅业公司的融资。"
+    ],
+    [
+      "1728",
+      "古尔德去世，二人的合伙关系到此结束。"
+    ],
+    [
+      "1736",
+      "后继合伙人詹姆斯·巴克莱加入。"
+    ]
+  ],
+  "works": [
+    [
+      "早期银行业",
+      "商号通过商人网络和贵金属业务承接资金往来，在伦敦的贸易与产业之间提供信用。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "商业史 · 贵格会",
+      "title": "Barclays Bank and its Quaker roots",
+      "desc": "记录古尔德与弗里姆共同经营的银行、早期客户和后继合伙人。",
+      "url": "https://www.quakersintheworld.org/quakers-in-action/barclays-bank-and-its-quaker-roots/",
+      "together": [
+        "john-freame"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "巴克莱前身创办人",
+  "direct": 3,
+  "deceased": true
+}

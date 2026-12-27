@@ -1,0 +1,98 @@
+{
+  "name": "Sam Altman",
+  "zh": "山姆·奥特曼",
+  "hub": "硅谷",
+  "org": "OpenAI",
+  "orgZh": "OpenAI",
+  "role": "联合创始人、首席执行官",
+  "field": "人工智能",
+  "summary": "从位置社交应用 Loopt 到创业孵化器 YC，再到 OpenAI，他面对的问题从获取第一批用户转为如何将前沿模型交付给大众。",
+  "education": "在斯坦福大学学习计算机科学，未完成学位即创业。",
+  "focus": "在 YC 期间推动创业项目扩展至硬科技等领域。进入 OpenAI 后参与组建研究和产品团队，通过 API 向开发者提供模型，再用聊天界面把技术带给普通用户。个人博客也长期讨论公司增长和技术成本。",
+  "timeline": [
+    [
+      "2005",
+      "共同创办 Loopt，进入 YC 首批项目。"
+    ],
+    [
+      "2014",
+      "接任 Y Combinator 总裁。"
+    ],
+    [
+      "2015",
+      "参与成立 OpenAI。"
+    ],
+    [
+      "2019",
+      "转向全职领导 OpenAI。"
+    ],
+    [
+      "2022",
+      "OpenAI 推出 ChatGPT。"
+    ]
+  ],
+  "works": [
+    [
+      "ChatGPT",
+      "让用户通过多轮对话试用模型，团队据反馈改进产品。"
+    ],
+    [
+      "《Startup Playbook》",
+      "把对创始人的建议按想法、产品、执行和融资整理成册。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Event Replay: Sam Altman on Building the Future of AI - Video | OpenAI Forum",
+      "url": "https://forum.openai.com/public/videos/event-replay-sam-altman-on-building-the-future-of-ai-2026-04-06"
+    },
+    {
+      "title": "维基百科 · 山姆·奥特曼生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Sam_Altman"
+    }
+  ],
+  "other": [
+    "Loopt",
+    "Y Combinator"
+  ],
+  "slug": "sam-altman",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "Steve Jurvetson",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/sam-altman.webp",
+  "reading": [
+    {
+      "type": "2025 · 文章",
+      "title": "Three Observations",
+      "desc": "讨论模型能力、使用成本和经济价值之间的关系，所列趋势为作者判断。",
+      "url": "https://blog.samaltman.com/three-observations",
+      "together": []
+    },
+    {
+      "type": "2024 · 文章",
+      "title": "The Intelligence Age",
+      "desc": "阐述算力、算法和基础设施如何共同影响人工智能的普及，并表达对未来的判断。",
+      "url": "https://ia.samaltman.com/",
+      "together": []
+    },
+    {
+      "type": "2019 · 文章",
+      "title": "How To Be Successful",
+      "desc": "从长期积累、自主判断和团队建设谈个人成长，举例说明如何选择值得投入的工作。",
+      "url": "https://blog.samaltman.com/how-to-be-successful",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    14,
+    15,
+    16,
+    100,
+    101
+  ],
+  "photo": null
+}

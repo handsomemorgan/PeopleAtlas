@@ -1,0 +1,378 @@
+{
+  "slug": "frederick-terman",
+  "name": "Frederick Terman",
+  "zh": "弗雷德里克·特曼",
+  "role": "工程学院院长、后任教务长，鼓励师生创业，推动大学与本地电子产业合作。",
+  "org": "Stanford University",
+  "orgZh": "斯坦福大学",
+  "field": "大学",
+  "hub": "斯坦福",
+  "summary": "特曼既教无线电工程，也改变了工程学院组织研究的方式。他鼓励学生留在湾区创业，支持研究生培养和以公共资金为基础的研究。惠普的起步正是一例。",
+  "oids": [
+    9,
+    45
+  ],
+  "other": [
+    "HP"
+  ],
+  "sources": [
+    {
+      "title": "The Frederick Emmons Terman Book Collection | University Libraries",
+      "url": "https://library.stanford.edu/news/frederick-emmons-terman-book-collection"
+    },
+    {
+      "title": "Frederick E. Terman - CHIC",
+      "url": "https://chic.caltech.edu/genealogy/frederick-e-terman/"
+    },
+    {
+      "title": "Fred Terman | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2011-heroes/fred-terman"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    },
+    {
+      "title": "HP History and Facts: HP's Garage: Timeline",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/garage/timeline.html"
+    },
+    {
+      "title": "History | HPE",
+      "url": "https://www.hpe.com/us/en/about/history.html?country=international"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "HP Inc. Reports Hewlett-Packard Company Fiscal 2015 Full-Year and Fourth Quarter Results | H…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2015/hp-inc--reports-hewlett-packard-company-fiscal-2015-full-year-an.html"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "HP - HP Introduces Future Boards of Directors for Hewlett Packard Enterprise and HP Inc.",
+      "url": "https://investor.hp.com/news-events/news/news-details/2015/HP-Introduces-Future-Boards-of-Directors-for-Hewlett-Packard-Enterprise-and-HP-Inc/default.aspx"
+    },
+    {
+      "title": "HP - Voting Results: HP 2014 Annual Meeting",
+      "url": "https://investor.hp.com/news-events/news/news-details/2014/Voting-Results-HP-2014-Annual-Meeting/default.aspx"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Thomas Perkins, 84; tech financier funded Google - The Boston Globe",
+      "url": "https://www.bostonglobe.com/metro/obituaries/2016/06/09/thomas-perkins-tech-financier-funded-google/sdroe2rlQwQMAcN6zKkpyJ/story.html"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - Executive Leadership - Executive Leadership",
+      "url": "https://about.pypl.com/who-we-are/executive-leadership/enrique-lores/default.aspx"
+    },
+    {
+      "title": "Palo Alto, CA 94304",
+      "url": "https://www.hp.com/content/dam/sites/garage-press/press/press-releases/2025/executive-bios/HP%20Executive%20Biography%20%20-%20Enrique%20Lores.pdf#page=1"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "HP Virtual Museum: Hewlett-Packard-35 handheld scientific calculator, 1972",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/index.html"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    },
+    {
+      "title": "HP Closes Opsware Acquisition | WebWire",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+    },
+    {
+      "title": "HP Inc Announces HP Leadership Transition | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-announces-hp-leadership-transition.html"
+    },
+    {
+      "title": "HP Inc. Appoints Emma Walmsley as Chief Executive Officer | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-appoints-emma-walmsley-chief-executive-officer.html"
+    },
+    {
+      "title": "HP Inc. Reports Fiscal 2026 Full Year and Fourth Quarter Results; Announces Dividend Increas…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1925",
+      "在斯坦福开展无线电工程教学与研究。"
+    ],
+    [
+      "1944",
+      "起任工程学院院长，任期持续到 1958 年。"
+    ],
+    [
+      "1955",
+      "出任大学教务长，参与扩展全校研究力量。"
+    ],
+    [
+      "1965",
+      "结束教务长任期。"
+    ],
+    [
+      "1982",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "《无线电工程》",
+      "把电子电路和无线电设计整理为可用于工程教育的教材。"
+    ],
+    [
+      "校企联系",
+      "鼓励工程师就地创办技术企业，也让本地企业更容易接触大学的师生与研究。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学化学学士、电气工程硕士，后赴麻省理工学院深造。",
+  "headline": "工程教育家、前教务长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Frederick_Terman_(1955).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Ric Teague"
+  },
+  "pic": "portraits/frederick-terman.jpg"
+}

@@ -1,0 +1,147 @@
+{
+  "slug": "john-bardeen",
+  "name": "John Bardeen",
+  "zh": "约翰·巴丁",
+  "role": "参与发明点接触晶体管，解释半导体表面态。",
+  "org": "Bell Labs",
+  "orgZh": "贝尔实验室",
+  "field": "基础研究",
+  "hub": "新泽西州",
+  "summary": "巴丁的两次重要突破都围绕固体中的电子行为。他与布拉顿研究锗表面的电子状态，做出能放大电信号的器件。转到伊利诺伊大学后，他又和库珀、施里弗合作解释超导现象。",
+  "oids": [
+    59
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "John Bardeen | The Franklin Institute",
+      "url": "https://fi.edu/en/awards/laureates/john-bardeen-0"
+    },
+    {
+      "title": "John Bardeen | Physics | Illinois",
+      "url": "https://physics.illinois.edu/people/memorials/bardeen"
+    },
+    {
+      "title": "John Bardeen",
+      "url": "https://data.nobelprize.org/resource/laureate/66"
+    },
+    {
+      "title": "John Bardeen - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture-1.pdf#page=1"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    }
+  ],
+  "timeline": [
+    [
+      "1930—1933",
+      "在匹兹堡从事地球物理研究。"
+    ],
+    [
+      "1947",
+      "与布拉顿在贝尔实验室演示点接触晶体管。"
+    ],
+    [
+      "1951",
+      "转到伊利诺伊大学任教。"
+    ],
+    [
+      "1956",
+      "因半导体研究与晶体管效应分享诺贝尔物理学奖。"
+    ],
+    [
+      "1972",
+      "因超导理论再次分享诺贝尔物理学奖。"
+    ]
+  ],
+  "works": [
+    [
+      "晶体管效应",
+      "研究半导体表面的电荷状态，帮助解释放大现象。"
+    ],
+    [
+      "BCS理论",
+      "与两位合作者共同提出对常规超导现象的微观解释。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1972 · 诺贝尔演讲",
+      "title": "超导研究的历程",
+      "desc": "巴丁回顾实验和理论怎样逐步汇合，解释微观超导理论的形成。",
+      "url": "https://www.nobelprize.org/uploads/2018/06/bardeen-lecture-1.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "大学阶段学习电气工程，后转向理论物理研究。",
+  "headline": "两次诺贝尔物理学奖得主",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bardeen.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Nobel foundation"
+  },
+  "pic": "portraits/john-bardeen.jpg"
+}

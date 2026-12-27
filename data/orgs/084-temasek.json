@@ -1,0 +1,136 @@
+{
+  "id": 84,
+  "name": "Temasek",
+  "zh": "淡马锡",
+  "other": [],
+  "hub": "pacific",
+  "city": "新加坡",
+  "field": "长期投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "政府持股如何变成独立管理的投资组合",
+  "story": "新加坡政府将一批企业股权交给商业公司统一持有，把企业经营与公共政策职能分开。淡马锡从管理本地交通、制造和金融股权起步，逐渐增加海外直接投资，再引入面向合作伙伴的管理业务。它和管理外汇储备的 GIC 有不同的资金职责。",
+  "refs": [
+    {
+      "title": "History of Temasek - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/history-of-temasek"
+    },
+    {
+      "title": "Commemorating 50 Years - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/history-of-temasek/t50"
+    },
+    {
+      "title": "Leadership Transition at Temasek Holdings: Dilhan Pillay Sandrasegara to be appointed Execut…",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2021/leadership-transition-at-temasek-holdings"
+    },
+    {
+      "title": "Our Leadership - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/our-leadership"
+    },
+    {
+      "title": "The Temaesk Charter",
+      "url": "https://www.temasek.com.sg/content/dam/temasek-corporate/news-and-views/news/files/Charter_2002_-_Background_and_Context.pdf#page=1"
+    },
+    {
+      "title": "淡马锡中文领导团队介绍",
+      "url": "https://www.temasek.com.sg/zh/about-us/our-leadership"
+    },
+    {
+      "title": "Speech by Mr Lim Boon Heng, Chairman of Temasek, at Temasek’s Community Day Event - Temasek",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/speeches/2024/speech-mr-lim-boon-heng-chairman-community-day"
+    },
+    {
+      "title": "Our Portfolio - Temasek",
+      "url": "https://www.temasek.com.sg/en/our-investments/our-portfolio"
+    },
+    {
+      "title": "Corporate Governance - Temasek",
+      "url": "https://www.temasek.com.sg/en/about-us/corporate-governance"
+    }
+  ],
+  "links": [
+    85,
+    141,
+    115,
+    206
+  ],
+  "metric": "1974 年 · 35 家公司，初始组合 3.54 亿新元",
+  "cast": [
+    {
+      "slug": "dilhan-pillay-sandrasegara",
+      "kind": "*",
+      "role": "从企业并购律师转向投资，历任地区、投资与组合管理岗位，2021 年起领导集团。"
+    },
+    {
+      "slug": "ho-ching",
+      "kind": "^",
+      "role": "前 CEO，推动海外直接投资和年度组合披露。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1974.06.25",
+      "text": "接收 35 家公司的股权，初始组合价值 3.54 亿新元。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "公布淡马锡宪章，明确商业投资与长期回报目标。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "发布首份淡马锡年度回顾，向公众披露组合和投资表现。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "狄澜出任淡马锡国际 CEO。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2021.10",
+      "text": "何晶交棒，狄澜出任淡马锡控股执行董事兼 CEO。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2024.06.25",
+      "text": "成立五十周年，回顾从新加坡企业持股到全球投资的转变。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2026.03.31",
+      "text": "按淡马锡年度回顾，投资组合净值为 5,180 亿新元。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.04.01",
+      "text": "改由三家全资企业分别管理投资组合，拆分新加坡业务、全球投资和合作伙伴解决方案。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

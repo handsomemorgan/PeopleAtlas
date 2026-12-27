@@ -1,0 +1,96 @@
+{
+  "slug": "kwi-wook-kim",
+  "name": "Kwi Wook Kim",
+  "zh": "Kwi Wook Kim",
+  "role": "负责 HBM3 器件开发，让量产团队在设计初期就参与工艺选择与验证。",
+  "org": "SK hynix",
+  "orgZh": "SK 海力士",
+  "field": "存储芯片",
+  "hub": "利川",
+  "summary": "Kwi Wook Kim 负责 SK 海力士 HBM3 的器件开发工作。团队在产品设计阶段就引入开发和量产人员，及早确定新一代产品需要哪些工艺。这样做使设计人员在原型完成前就能考虑制造中的限制。",
+  "oids": [
+    240
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "“First Movers on a Path That No-one Has Taken Before” – Meet the Engineers Leading the World…",
+      "url": "https://news.skhynix.com/en/meet-the-engineers-leading-the-worlds-first-mass-production-of-hbm3/"
+    },
+    {
+      "title": "“아무도 가보지 않은 길을 여는 First Mover”…세계 최초 HBM3 양산 성공 이끈 개발 주역들을 만나다 | SK hynix Newsroom",
+      "url": "https://news.skhynix.co.kr/meet-hbm3-development-leader/"
+    },
+    {
+      "title": "HYUNDAI ELECTRONICS SUCCESSFULLY ACQUIRES HYUNDAI SEMICONDUCTOR | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-successfully-acquires-hyundai-semiconductor/"
+    },
+    {
+      "title": "Past 10 Years We Built Together & Next 100 Years We Will Build Together : 10th Anniversary o…",
+      "url": "https://news.skhynix.com/en/past-10-years-we-built-together-next-100-years-we-will-build-together-10th-anniversary-of-sk-hynix/"
+    },
+    {
+      "title": "Hyundai Electronics Name Change to ‘hynix Semiconductor Inc.’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-name-change-to-hynix-semiconductor-inc/"
+    },
+    {
+      "title": "SK hynix Declared its Taking off for ‘World’s Best Semiconductor Company’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-declared-its-taking-off-for-worlds-best-semiconductor-company/"
+    },
+    {
+      "title": "SK hynix’s HBM Design Head Myeong-Jae Park: “Unrivalled Tech Prowess Key to Our HBM Success”…",
+      "url": "https://news.skhynix.com/en/hbm-design-head-myeong-jae-park/"
+    },
+    {
+      "title": "Continuing to Make HBM History: The Story of SK hynix’s HBM Development | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/the-story-of-sk-hynixs-hbm-development/"
+    },
+    {
+      "title": "SK hynix to Supply Industry’s First HBM3 DRAM to NVIDIA | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-to-supply-industrys-first-hbm3-dram-to-nvidia/"
+    },
+    {
+      "title": "SK hynix Announces FY25 Financial Results | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/"
+    },
+    {
+      "title": "SK hynix CEO Kwak Noh-Jung’s Commemorative Remarks at the Nasdaq Opening Bell Ceremony in th…",
+      "url": "https://news.skhynix.com/en/fact-09/"
+    },
+    {
+      "title": "SK 海力士 · 2026 年第三季度业绩",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+    }
+  ],
+  "timeline": [
+    [
+      "产品设计期",
+      "组织图形与高带宽内存团队提前参与 HBM3 的技术准备。"
+    ],
+    [
+      "2022.06",
+      "在 HBM3 量产团队的联合访谈中介绍器件开发、验证和部门协作过程。"
+    ]
+  ],
+  "works": [
+    [
+      "器件开发",
+      "参与 HBM2E 与 HBM3 两代产品相邻的研发和量产安排，协调产品规格与工艺实现。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 研发团队访谈",
+      "title": "First Movers on a Path That No-one Has Taken",
+      "desc": "团队成员分别解释产品规划、芯片设计、器件开发和封装之间的分工。",
+      "url": "https://news.skhynix.com/en/meet-the-engineers-leading-the-worlds-first-mass-production-of-hbm3/",
+      "together": [
+        "myeong-jae-park"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "SK 海力士 HBM3 器件开发负责人",
+  "direct": 2
+}

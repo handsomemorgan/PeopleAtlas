@@ -1,0 +1,143 @@
+{
+  "id": 282,
+  "name": "Databricks",
+  "zh": "Databricks 数据平台",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "数据与人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "开源计算引擎背后的商业平台",
+  "story": "研究团队为了减少反复把中间结果写回磁盘的开销，开发了 Spark。使用开源引擎的企业还要解决数据版本、集群调度和权限问题。Databricks 围绕这部分工作提供云平台，后来又收购训练模型的工具，让企业能在同一套数据管理体系里做分析和机器学习。",
+  "refs": [
+    {
+      "title": "Who invented the lakehouse? | Databricks",
+      "url": "https://answers.databricks.com/who-invented-the-lakehouse"
+    },
+    {
+      "title": "Databricks Unveils Apache Spark-Based Cloud Platform; Announces Series B Funding | Databrick…",
+      "url": "https://www.databricks.com/blog/2014/06/30/databricks-unveils-spark-based-cloud-platform.html"
+    },
+    {
+      "title": "What open-source projects did Databricks create? (Spark, Delta Lake, MLflow, Unity Catalog O…",
+      "url": "https://answers.databricks.com/open-source-projects-databricks-create-spark-delta-lake"
+    },
+    {
+      "title": "Databricks Founders - Company Overview | Databricks",
+      "url": "https://www.databricks.com/company/founders"
+    },
+    {
+      "title": "Matei Zaharia | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/matei-zaharia"
+    },
+    {
+      "title": "Databricks Open Sources Delta Lake for Data Lake Reliability",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-open-sources-delta-lake-for-data-lake-reliability"
+    },
+    {
+      "title": "Databricks Completes Acquisition of MosaicML - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    },
+    {
+      "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+      "title": "Reynold Xin | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/reynold-xin"
+    },
+    {
+      "title": "Matei Zaharia | Bakar Computational Biomedicine Initiative",
+      "url": "https://bcbi.berkeley.edu/people/matei-zaharia"
+    },
+    {
+      "title": "Matei Zaharia awarded ACM Prize in Computing for contributions to data systems, enabling AI…",
+      "url": "https://cdss.berkeley.edu/news/matei-zaharia-awarded-acm-prize-computing-contributions-data-systems-enabling-ai"
+    }
+  ],
+  "links": [
+    283,
+    83,
+    10,
+    51,
+    288,
+    74
+  ],
+  "metric": "2026 年 12 月收入年化规模超过 80 亿美元",
+  "cast": [
+    {
+      "slug": "ali-ghodsi",
+      "kind": "*",
+      "role": "联合创始人、CEO，将开源系统的研究成果组织成面向企业的数据与 AI 平台。"
+    },
+    {
+      "slug": "matei-zaharia",
+      "kind": "*",
+      "role": "Spark 最初的开发者，联合创始人兼 CTO，参与 Delta Lake 等系统设计。"
+    },
+    {
+      "slug": "ion-stoica",
+      "kind": "*",
+      "role": "伯克利分布式系统学者，联合创始人兼执行董事长，连接学术项目和商业团队。"
+    },
+    {
+      "slug": "reynold-xin",
+      "kind": "+",
+      "role": "联合创始人、首席架构师，长期参与 Spark 和分布式数据处理引擎的设计。"
+    },
+    {
+      "slug": "patrick-wendell",
+      "kind": "+",
+      "role": "联合创始人、工程副总裁，负责扩大平台工程团队与交付能力。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2009",
+      "text": "扎哈里亚在加州大学伯克利分校攻读博士时启动 Spark 项目，研究怎样减少重复计算中频繁读写磁盘的开销。",
+      "refs": [
+        1,
+        10
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "Spark 原始团队成员创办 Databricks，将开源项目带入企业场景。",
+      "refs": [
+        4,
+        11
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "发布基于 Spark 的云端分析平台，降低自行运维集群的门槛。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "开源 Delta Lake，给数据湖增加事务和版本管理能力。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "完成对 MosaicML 的收购，把模型训练和部署纳入平台。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "12 月，公司公布收入按当时速度年化超过 80 亿美元。这个数字衡量近期业务规模，不能当作全年已确认营收。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

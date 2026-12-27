@@ -1,0 +1,73 @@
+{
+  "name": "Steve Wozniak",
+  "zh": "史蒂夫·沃兹尼亚克",
+  "hub": "硅谷",
+  "org": "Apple",
+  "orgZh": "苹果",
+  "role": "联合创始人、工程师",
+  "field": "消费电子",
+  "summary": "他独立完成 Apple I 的核心设计，又把彩色图形、键盘输入与可扩展接口整合进 Apple II。",
+  "education": "在科罗拉多大学等校学习，后回到加州大学伯克利分校完成电气工程与计算机科学学位。",
+  "focus": "在惠普工作期间参加家酿计算机俱乐部，向爱好者展示自己的电路设计。乔布斯看到了出售组装主板的机会，两人由此创办苹果。此后他也在学校教授计算机课程，参与技术教育项目。",
+  "timeline": [
+    [
+      "1976",
+      "合作成立苹果并推出 Apple I。"
+    ],
+    [
+      "1977",
+      "Apple II 上市。"
+    ],
+    [
+      "1978",
+      "设计 Disk II 驱动控制器。"
+    ],
+    [
+      "1985",
+      "与乔布斯获美国国家技术奖章。"
+    ]
+  ],
+  "works": [
+    [
+      "Apple II",
+      "以较少的元件实现彩色图形等功能，便于家庭和学校使用。"
+    ],
+    [
+      "《iWoz》",
+      "从工程师视角记录早期计算机文化和苹果创业经过。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Steve Wozniak - CHM",
+      "url": "https://computerhistory.org/profile/steve-wozniak/?alias=bio&person=steve-wozniak"
+    },
+    {
+      "title": "Steve Wozniak | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/steve-wozniak/"
+    },
+    {
+      "title": "August 11: Apple Inventor Wozniak Born | This Day in History | Computer History Museum",
+      "url": "https://www.computerhistory.org/tdih/august/11/"
+    }
+  ],
+  "other": [
+    "HP"
+  ],
+  "slug": "steve-wozniak",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "by": "Gage Skidmore",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pic": "portraits/steve-wozniak.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    46,
+    45,
+    202
+  ],
+  "photo": null
+}

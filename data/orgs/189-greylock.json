@@ -1,0 +1,165 @@
+{
+  "id": 189,
+  "name": "Greylock",
+  "zh": "格雷洛克创投",
+  "other": [],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "早期投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从波士顿企业技术到硅谷关系网络",
+  "story": "Greylock 从波士顿的早期专业合伙制基金发展而来。企业技术投资要求团队了解采购决策，社交产品更依赖网络能否形成。领英是一个交点，合伙人参与了融资，创始人后来也成为投资人，把建立职业网络的经验带回基金。",
+  "refs": [
+    {
+      "title": "Alumni Partners | Greylock",
+      "url": "https://greylock.com/team/alumni-partners/"
+    },
+    {
+      "title": "A $1 Billion Commitment to Day One | Greylock",
+      "url": "https://greylock.com/blog/announcing-greylock-17/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "LinkedIn | Greylock",
+      "url": "https://greylock.com/portfolio/linkedin/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Welcome Sean White, Vice President of Technology Strategy",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Welcome, Jacob Andreou! | Greylock",
+      "url": "https://greylock.com/blog/welcome-jacob-andreou/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Introducing Parallax: America's AI Energy Company | Greylock",
+      "url": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    }
+  ],
+  "links": [
+    171,
+    60,
+    76,
+    156,
+    192
+  ],
+  "metric": "Greylock 17 · 10 亿美元早期基金",
+  "cast": [
+    {
+      "slug": "bill-elfers",
+      "kind": "!",
+      "role": "联合创始人，从早期风险投资机构 ARD 离开后发起专业合伙制基金。"
+    },
+    {
+      "slug": "dan-gregory",
+      "kind": "^",
+      "role": "联合创始人，参与筹建波士顿投资团队与基金结构。"
+    },
+    {
+      "slug": "david-sze",
+      "kind": "*",
+      "role": "顾问合伙人，聚焦移动和网络效应，参与 LinkedIn、Facebook 与 Roblox 投资。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "*",
+      "role": "2009 年加入，利用创业与产品经验支持社交、人工智能和企业软件团队。"
+    },
+    {
+      "slug": "jeff-weiner",
+      "kind": "-",
+      "role": "担任驻场高管，后来接手 LinkedIn 的经营。"
+    },
+    {
+      "slug": "sean-white",
+      "kind": "-",
+      "role": "曾任驻场技术专家，为潜在投资项目做技术评估，后来进入 Mozilla 管理团队。"
+    },
+    {
+      "slug": "jacob-andreou",
+      "kind": "-",
+      "role": "2023 年以普通合伙人身份加入，关注消费产品，此后转往微软。"
+    },
+    {
+      "slug": "sridhar-ramaswamy",
+      "kind": "-",
+      "role": "2018 年加入，曾任风险投资合伙人，重点关注数据和人工智能应用。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1965",
+      "text": "比尔·埃尔弗斯与丹·格雷戈里在波士顿组织 Greylock。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "施大卫加入，随后主导对 LinkedIn、Facebook 等网络产品的投资。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "里德·霍夫曼成为合伙人，继续投资有网络效应的消费及企业产品。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "组合公司 LinkedIn 宣布接受微软约 262 亿美元的收购。",
+      "refs": [
+        6,
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "推出规模 10 亿美元的 Greylock 17 与 Edge 计划，将支持提前到组建团队和验证需求阶段。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "共同领投 Parallax 的 A 轮。团队瞄准数据中心建设周期与供电周期的错位，尝试为算力设施更快接入电力。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

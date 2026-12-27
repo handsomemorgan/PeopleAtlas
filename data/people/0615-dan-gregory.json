@@ -1,0 +1,104 @@
+{
+  "slug": "dan-gregory",
+  "name": "Dan Gregory",
+  "zh": "丹·格雷戈里",
+  "role": "联合创始人，参与筹建波士顿投资团队与基金结构。",
+  "org": "Greylock",
+  "orgZh": "格雷洛克创投",
+  "field": "早期投资",
+  "hub": "门洛帕克",
+  "summary": "格雷戈里与有风险投资经验的埃尔弗斯在波士顿组建 Greylock。合伙关系确立后，他很早就把资金投向企业软件，支持了多家后来参与行业整合的公司。",
+  "oids": [
+    189
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Alumni Partners | Greylock",
+      "url": "https://greylock.com/team/alumni-partners/"
+    },
+    {
+      "title": "A $1 Billion Commitment to Day One | Greylock",
+      "url": "https://greylock.com/blog/announcing-greylock-17/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "LinkedIn | Greylock",
+      "url": "https://greylock.com/portfolio/linkedin/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Welcome Sean White, Vice President of Technology Strategy",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Welcome, Jacob Andreou! | Greylock",
+      "url": "https://greylock.com/blog/welcome-jacob-andreou/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Introducing Parallax: America's AI Energy Company | Greylock",
+      "url": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    }
+  ],
+  "timeline": [
+    [
+      "投资管理",
+      "进入风险投资前在投资管理机构工作。"
+    ],
+    [
+      "1965",
+      "与埃尔弗斯共同创立 Greylock，采用有限合伙形式。"
+    ],
+    [
+      "早期软件",
+      "参与投资 American Management Systems、Pansophic 和 Cullinane 等企业。"
+    ]
+  ],
+  "works": [
+    [
+      "企业软件",
+      "在软件产业形成初期，通过投资专业厂商参与企业管理、数据库和信息系统市场的成长。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "机构档案 · 创始合伙人",
+      "title": "Greylock Alumni Partners",
+      "desc": "机构回顾合伙人的早期投资，列出多家企业软件公司。",
+      "url": "https://greylock.com/team/alumni-partners/",
+      "together": [
+        "bill-elfers"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Greylock 联合创始人",
+  "direct": 1
+}

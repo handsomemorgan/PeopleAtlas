@@ -1,0 +1,181 @@
+{
+  "id": 300,
+  "name": "PDD Holdings",
+  "zh": "拼多多集团",
+  "other": [],
+  "hub": "asia",
+  "city": "上海 · 都柏林",
+  "field": "电子商务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从熟人拼单到跨境市场",
+  "story": "拼单把用户拉新与价格折扣连接起来。商家可以先聚集需求，再安排供货。多多买菜把订单聚合用到次日自提，Temu 则把供给端和海外消费者相连。进入不同国家后，交付时效、商品合规和消费者保护都要适应当地市场。",
+  "refs": [
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "PDD Holdings Inc._December 31, 2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm"
+    },
+    {
+      "title": "Exhibit 99.2",
+      "url": "https://investor.pddholdings.com/static-files/9f447dfc-af0a-4f30-a023-21710fd23673#page=20"
+    },
+    {
+      "title": "2021 Letter to Shareholders",
+      "url": "https://investor.pddholdings.com/static-files/30823826-a8c8-4fce-95b0-ee3b2f6e557e#page=1"
+    },
+    {
+      "title": "Jiazhen Zhao | Board Member,Management | PDD Holdings",
+      "url": "https://investor.pddholdings.com/board-member-management/jiazhen-zhao"
+    },
+    {
+      "title": "Management | PDD Holdings",
+      "url": "https://investor.pddholdings.com/corporate-governance/management"
+    },
+    {
+      "title": "Notice of Effectiveness",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/999999999518001883/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "title": "Cost-Based Labeling of Groups of Mass Spectra · SIGMOD 2004",
+      "url": "https://doi.org/10.1145/1007568.1007589"
+    },
+    {
+      "title": "University of Wisconsin – Madison",
+      "url": "https://research.cs.wisc.edu/EDAM/SpectrumTR.pdf#page=1"
+    },
+    {
+      "title": "拼多多换帅 黄峥选了个“克隆版”的自己接班？|拼多多|黄峥|陈磊_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/2021-03-18/doc-ikkntiam5034807.shtml"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "黄峥致公司全员信：拼多多的一小步",
+      "url": "https://www.yangkeduo.com/home/static/pdf/letter-pinduoduo-staff-another-baby-step-pinduoduo.pdf#page=1"
+    },
+    {
+      "title": "PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results | PDD Holdings",
+      "url": "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/"
+    },
+    {
+      "title": "Pinduoduo Announces Fourth Quarter 2021 and Fiscal Year 2021 Unaudited Financial Results | P…",
+      "url": "https://investor.pddholdings.com/news-releases/news-release-details/pinduoduo-announces-fourth-quarter-2021-and-fiscal-year-2021/"
+    },
+    {
+      "title": "拼多多赵佳臻：品牌自营业务将长期投入，即时零售与核心业务协同有限 | 每经网",
+      "url": "https://www.nbd.com.cn/articles/2026-08-24/4553345.html"
+    },
+    {
+      "title": "泥土地长出的“冬枣”——拼多多新任联席CEO赵佳臻其人 | 每经网",
+      "url": "https://www.nbd.com.cn/articles/2023-04-04/2746509.html"
+    }
+  ],
+  "links": [
+    63,
+    301,
+    82,
+    231,
+    314,
+    25
+  ],
+  "metric": "2026 年第三季度收入 1,083 亿元",
+  "cast": [
+    {
+      "slug": "lei-chen",
+      "kind": "*",
+      "role": "创始团队成员，曾任首席技术官，2020 年接任 CEO，2021 年接任董事长，2025 年底转任联席董事长兼联席 CEO。"
+    },
+    {
+      "slug": "jiazhen-zhao",
+      "kind": "*",
+      "role": "创始团队成员，参与多多买菜及农业供应链建设，后接任联席 CEO 和联席董事长。"
+    },
+    {
+      "slug": "colin-huang",
+      "kind": "^",
+      "role": "创始人，建立拼单模式，2020 年卸任 CEO，次年卸任董事长。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "黄峥和团队上线拼多多，发展面向消费者的拼单购物。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "公司在纳斯达克首次公开发行，代码 PDD。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2020.07",
+      "text": "黄峥通过全员信公布 CEO 交接，由技术负责人陈磊接手。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "8 月启动多多买菜，用集中采购和次日自提服务生鲜需求。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "黄峥退出董事会，陈磊接任董事长。公司将部分季度利润投入百亿农研专项，支持农业科技。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "9 月推出面向全球市场的 Temu。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "赵佳臻出任联席 CEO，业务和技术分工进一步明确。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "12 月陈磊、赵佳臻共同担任联席董事长与联席 CEO。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "赵佳臻在业绩会上介绍品牌自营计划，希望与制造商共同设计产品。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公布第三季度收入 1,083 亿元，与上年同期大致持平。管理层提出继续投资供应链并支持商户。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

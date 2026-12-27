@@ -1,0 +1,114 @@
+{
+  "slug": "hugh-mccoll",
+  "name": "Hugh McColl",
+  "zh": "休·麦科尔",
+  "role": "率领 NationsBank 推进跨州整合，主持 1998 年合并。",
+  "org": "Bank of America",
+  "orgZh": "美国银行",
+  "field": "综合银行",
+  "hub": "夏洛特",
+  "summary": "麦科尔在美国东南部推进跨州银行并购。网点、存款与商业客户随交易一起增加，新的问题是怎样把地方银行接到共同的运营系统里。与 BankAmerica 的合并最终把这家夏洛特银行带到美国西海岸。",
+  "oids": [
+    77
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Hugh L. McColl, Jr. - The Official South Carolina Hall of Fame",
+      "url": "https://theofficialschalloffame.com/inductee/hugh-l-mccoll-jr/"
+    },
+    {
+      "title": "美国银行 · 董事长兼 CEO 休·麦科尔的退休安排",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-01-000002/0002.txt"
+    },
+    {
+      "title": "“M” is for McColl, Hugh Leon, Jr. (b. 1935) | South Carolina Public Radio",
+      "url": "https://www.southcarolinapublicradio.org/show/south-carolina-from-a-to-z/2023-06-19/m-is-for-mccoll-hugh-leon-jr-b-1935"
+    },
+    {
+      "title": "Hugh McColl receives UNC Charlotte Distinguished Service Award - Alumni Association",
+      "url": "https://alumni.charlotte.edu/hugh-mccoll-receives-unc-charlotte-distinguished-service-award/"
+    },
+    {
+      "title": "Bank of America Celebrates America's 250th Anniversary",
+      "url": "https://about.bankofamerica.com/en/our-company/celebrating250"
+    },
+    {
+      "title": "March 22, 1999 - 10-K: Annual report pursuant to Section 13 and 15(d) | Bank of America Corp…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950168-99-000782/10-K.txt"
+    },
+    {
+      "title": "November 16, 1998 - 8-K: Current report filing | Bank of America Corporation (BAC) :: Bank o…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000009672-98-000085/8-K.txt"
+    },
+    {
+      "title": "Form 8-K",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-09-120066/0001193125-09-120066.pdf#page=109"
+    },
+    {
+      "title": "美国银行董事长与首席执行官履历",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+    },
+    {
+      "title": "Andrea Orcel - Group Chief Executive Officer of UniCredit - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/governance/management/andrea-orcel.html"
+    },
+    {
+      "title": "美国银行 · 完成收购 Countrywide 的监管披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1427301/000090514808003170/efc8-1044_emailedfm8k.htm"
+    },
+    {
+      "title": "美林 · 被美国银行收购的会计附注",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0905/09056465.pdf#page=9"
+    },
+    {
+      "title": "美国银行 · 莫伊尼汉出任首席执行官",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950123-09-071521/0000950123-09-071521.pdf#page=5"
+    },
+    {
+      "title": "美国银行 · 2026 年第三季度业绩，第 6 页",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000481/0000070858-26-000481.pdf#page=6"
+    }
+  ],
+  "timeline": [
+    [
+      "1959",
+      "结束两年海军陆战队服役后，从银行管理培训生做起。"
+    ],
+    [
+      "1980年代",
+      "推动北卡罗来纳州的 NCNB 跨州收购，把业务扩展到七个州。"
+    ],
+    [
+      "1991",
+      "与 C&S/Sovran 合并成立 NationsBank。"
+    ],
+    [
+      "1998",
+      "领导 NationsBank 与 BankAmerica 合并，合并后采用美国银行名称。"
+    ],
+    [
+      "2001.04",
+      "退休，由刘易斯接任。"
+    ]
+  ],
+  "works": [
+    [
+      "跨州银行网络",
+      "以收购和合并扩大地区覆盖，把不同市场的零售与公司金融业务纳入同一集团。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "北卡罗来纳大学教堂山分校工商管理学士。",
+  "headline": "美国银行前董事长、CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:ICV09_Center_City_talk_with_Hugh_McColl_2009.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Justin Ruckman from Charlotte, NC, USA"
+  },
+  "pic": "portraits/hugh-mccoll.jpg"
+}

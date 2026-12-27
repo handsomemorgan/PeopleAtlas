@@ -1,0 +1,116 @@
+{
+  "slug": "shuntaro-furukawa",
+  "name": "Shuntaro Furukawa",
+  "zh": "古川俊太郎",
+  "role": "任天堂社长，负责主机平台换代、软件发行和知识产权业务布局。",
+  "org": "Nintendo",
+  "orgZh": "任天堂",
+  "field": "游戏与互动娱乐",
+  "hub": "京都",
+  "summary": "古川俊太郎曾在任天堂海外子公司和总部企划部门工作，也参与过全球市场营销。接任社长时，初代 Switch 已经上市。他面临的任务是让既有用户和游戏开发团队愿意跟随平台进入下一代主机。",
+  "oids": [
+    246
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Proposal No. 2: Election of Nine Directors (Excluding Directors Who Are Audit and Supervisor…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6"
+    },
+    {
+      "title": "(2) Members of the Board of Directors",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2024/annual2403e.pdf#page=38"
+    },
+    {
+      "title": "Corporate Information : Company Profile",
+      "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
+    },
+    {
+      "title": "(Note) As a proposal (a matter subject to resolution) at the Annual General Meeting of Share…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2025/annual2503e.pdf#page=44"
+    },
+    {
+      "title": "Corporate Information : Directors/Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html"
+    },
+    {
+      "title": "News Release : Jun. 11, 2025 \"Nintendo Switch 2 Sells Over 3.5 Million Units Worldwide in Fi…",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2025/250611.html"
+    },
+    {
+      "title": "History of Nintendo",
+      "url": "https://www.nintendo.co.jp/kessan/annual0503e.pdf#page=31"
+    },
+    {
+      "title": "Corporate Information : Company History",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html?hl=tr-TR"
+    },
+    {
+      "title": "Nintendo video game pioneer Hiroshi Yamauchi dies at 85",
+      "url": "https://www.yahoo.com/news/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-105422116--finance.html"
+    },
+    {
+      "title": "About Nintendo: Creating smiles for generations",
+      "url": "https://www.nintendo.com/us/about/"
+    },
+    {
+      "title": "会社情報：会社の沿革",
+      "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+    },
+    {
+      "title": "MIYAMOTO Shigeru - 文化庁メディア芸術祭 - JAPAN MEDIA ARTS FESTIVAL",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html"
+    },
+    {
+      "title": "任天堂 · 主机和软件累计销量",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1994",
+      "进入任天堂。"
+    ],
+    [
+      "2012",
+      "任宝可梦公司外部董事。"
+    ],
+    [
+      "2015",
+      "负责经营企划部门。"
+    ],
+    [
+      "2016",
+      "进入任天堂董事会，随后负责全球市场营销。"
+    ],
+    [
+      "2018.06",
+      "接任代表董事社长。"
+    ],
+    [
+      "2025.06",
+      "任天堂推出 Switch 2。"
+    ]
+  ],
+  "works": [
+    [
+      "平台换代",
+      "协调硬件生产、软件发售和各地市场销售，为下一代主机建立用户基础。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "董事履历 · 任天堂",
+      "title": "任天堂董事候选人的任职经历与遴选理由",
+      "desc": "同一份公司文件列出经营企划、全球市场和内容制作两条管理路径。",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6",
+      "together": [
+        "shigeru-miyamoto"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "任天堂代表董事社长",
+  "direct": 6
+}

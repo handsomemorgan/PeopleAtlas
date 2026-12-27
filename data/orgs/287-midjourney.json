@@ -1,0 +1,130 @@
+{
+  "id": 287,
+  "name": "Midjourney",
+  "zh": "Midjourney 图像实验室",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "生成式影像",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让旁观别人作图也变成学习过程",
+  "story": "许多生成工具把输入和结果留在私人窗口。Midjourney 最初借助 Discord 的公共频道，让新用户看到别人怎样写提示、挑选变体和反复调整。这个共同学习的空间同时承担展示、反馈与传播功能。模型后来从单张图片延伸到短视频。",
+  "refs": [
+    {
+      "title": "How Midjourney Built a Business on Discord",
+      "url": "https://discord.com/build-case-studies/midjourney"
+    },
+    {
+      "title": "An Interview with Midjourney Founder David Holz about Generative AI, VR, and Silicon Valley…",
+      "url": "https://stratechery.com/2022/an-interview-with-midjourney-founder-david-holz-about-generative-ai-vr-and-silicon-valley/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Legacy Features – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features"
+    },
+    {
+      "title": "Introducing Our V1 Video Model",
+      "url": "https://updates.midjourney.com/introducing-our-v1-video-model/"
+    },
+    {
+      "title": "V7 Alpha",
+      "url": "https://updates.midjourney.com/v7-alpha/"
+    },
+    {
+      "title": "Version – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "title": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/"
+    },
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "From ISEF finalist to Midjourney founder: David Holz reflects on creativity, entrepreneurshi…",
+      "url": "https://www.societyforscience.org/blog/from-isef-to-midjourney-founder-david-holz/"
+    }
+  ],
+  "links": [
+    186,
+    46,
+    279,
+    14,
+    288
+  ],
+  "metric": "2025 年 6 月上线首个视频模型",
+  "cast": [
+    {
+      "slug": "david-holz",
+      "kind": "*",
+      "role": "创始人兼 CEO，从 Leap Motion 的手势交互研究转向生成式影像和创作者社区。"
+    },
+    {
+      "slug": "ahmad-abbas",
+      "kind": "+",
+      "role": "曾参与苹果 Vision Pro 的硬件工程，2024 年加入 Midjourney 负责硬件探索。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021",
+      "text": "戴维·霍尔茨创办独立研究实验室，探索新的视觉创作工具。",
+      "refs": [
+        1,
+        10
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "在 Discord 上开放图像生成测试，用户在频道内查看和迭代结果。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023.12.20",
+      "text": "发布第六代模型，继续改进提示理解和图像细节。",
+      "refs": [
+        8,
+        5
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "组建硬件团队，尝试把生成式交互延伸到软件之外。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "先后开放 V7 测试和首个视频生成模型，可将静态图像扩展为动态片段。",
+      "refs": [
+        7,
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "12 月 9 日，V9 成为默认模型，增强长提示、文字与纹理表现。",
+      "refs": [
+        8,
+        9
+      ]
+    }
+  ]
+}

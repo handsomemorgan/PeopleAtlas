@@ -1,0 +1,163 @@
+{
+  "id": 20,
+  "name": "BlackRock",
+  "zh": "贝莱德",
+  "other": [
+    "贝莱德"
+  ],
+  "hub": "street",
+  "city": "纽约",
+  "field": "资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "风险系统与指数基金相遇",
+  "story": "团队从债券管理做起，每一笔资产都需要衡量利率和信用变化的影响。内部风险系统 Aladdin 后来成为其他机构也能使用的服务。收购 BGI 又让主动管理、被动指数和技术服务进入同一家公司。",
+  "refs": [
+    {
+      "title": "History | BlackRock",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/history"
+    },
+    {
+      "title": "Who We Are - Careers at BlackRock",
+      "url": "https://careers.blackrock.com/who-we-are"
+    },
+    {
+      "title": "BlackRock Completes Acquisition of GIP | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-completes-acquisition-of-global-infrastructure-partners"
+    },
+    {
+      "title": "Larry Fink's 2025 Chairman's Letter | BlackRock",
+      "url": "https://www.blackrock.com/corporate/investor-relations/2025-larry-fink-annual-chairmans-letter"
+    },
+    {
+      "title": "Rohit Bhagat named Executive Chair and CEO of Flipkart Group",
+      "url": "https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group"
+    },
+    {
+      "title": "Chuck Robbins",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/executives/robbins-chuck.html"
+    },
+    {
+      "title": "Carter Lyons '97 | Lehigh Business",
+      "url": "https://business.lehigh.edu/spotlight/carter-lyons-97"
+    },
+    {
+      "title": "BlackRock Is Remaking the Capital Markets | Institutional Investor",
+      "url": "https://www.institutionalinvestor.com/article/2bszq4knp0u5ik9o5i58g/portfolio/blackrock-is-remaking-the-capital-markets"
+    },
+    {
+      "title": "BlackRock Completes Acquisition of HPS | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-acquires-hps-investment-partners"
+    },
+    {
+      "title": "BlackRock Reports Third Quarter 2026 Diluted EPS | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-reports-third-quarter-2026"
+    }
+  ],
+  "links": [
+    21,
+    216,
+    213,
+    193,
+    318,
+    70,
+    141,
+    182
+  ],
+  "metric": "2009 年 · iShares 随 BGI 加入",
+  "cast": [
+    {
+      "slug": "larry-fink",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，从抵押贷款证券交易转向重视资产负债与风险分析。"
+    },
+    {
+      "slug": "rob-kapito",
+      "kind": "*",
+      "role": "联合创始人、总裁，负责连接投资团队、产品和客户服务。"
+    },
+    {
+      "slug": "salim-ramji",
+      "kind": "-",
+      "role": "曾领导 iShares 与指数投资业务，2024 年转任先锋领航 CEO。"
+    },
+    {
+      "slug": "rohit-bhagat",
+      "kind": "-",
+      "role": "担任过贝莱德亚太区主席，曾负责亚太市场管理。"
+    },
+    {
+      "slug": "chuck-robbins",
+      "kind": "+",
+      "role": "思科董事长兼首席执行官，同时担任贝莱德董事。"
+    },
+    {
+      "slug": "carter-lyons",
+      "kind": "-",
+      "role": "在全球客户部门任董事总经理，负责美国和加拿大机构投资者的关系管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1988",
+      "text": "拉里·芬克、罗布·卡皮托等八人组建固定收益团队，早期得到黑石支持。",
+      "refs": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "团队把原先用于分析自有组合的 Aladdin 风险管理工具逐步开放给其他机构。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999.10.01",
+      "text": "在纽约证券交易所上市，发行价每股 14 美元。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "成立以 Aladdin 为基础的 BlackRock Solutions，将风险分析和技术服务作为独立业务经营。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "收购 Barclays Global Investors，接收 iShares，指数投资成为支柱业务。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2024.10.01",
+      "text": "收购 Global Infrastructure Partners，扩展机场、能源等非上市基础设施投资。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025.07.01",
+      "text": "完成收购 HPS Investment Partners，将私人信贷和公开市场债券放进更大的固定收益业务。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10.14",
+      "text": "公布 9 月末资产管理规模达 15.5 万亿美元。第三季度净流入为 2,050 亿美元，代表期间新增的客户净资金。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

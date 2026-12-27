@@ -1,0 +1,134 @@
+{
+  "id": 56,
+  "name": "酷讯",
+  "zh": "酷讯",
+  "other": [],
+  "hub": "asia",
+  "city": "北京",
+  "field": "垂直搜索",
+  "state": "并入",
+  "until": "2015",
+  "dead": false,
+  "changed": true,
+  "title": "从一张火车票分出两条创业路线",
+  "story": "火车票转让信息散落在各个论坛，酷讯先把它们聚合起来，再将搜索技术用到机票、酒店和房产。不同品类的信息时效、交易频率和收入来源各异。旅游搜索被两家大平台先后接手，房产频道则独立发展。",
+  "refs": [
+    {
+      "title": "《财经》独家|美团确定以数千万美元全资收购酷讯 | 《财经》客户端",
+      "url": "https://www.mycaijing.com/article/detail/199557"
+    },
+    {
+      "title": "美团整体收购酷讯--IT--人民网",
+      "url": "https://it.people.com.cn/n/2015/0820/c1009-27492278.html"
+    },
+    {
+      "title": "酷讯旅游 | 项目信息-36氪",
+      "url": "https://pitchhub.36kr.com/project/2073722523156742"
+    },
+    {
+      "title": "人脉天使吴世春：重仓聪明的年轻人，用小圈子影响大世界--人民创投--人民网",
+      "url": "https://capital.people.com.cn/n1/2016/0921/c405954-28730551.html"
+    },
+    {
+      "title": "汉坤代表美团就其收购酷讯旅游网境外及境内全部权益等交易提供法律服务",
+      "url": "https://www.hankunlaw.com/portal/article/index/cid/7/id/5593"
+    },
+    {
+      "title": "懂房帝张一鸣|张一鸣|房地产|久久房_新浪科技_新浪网",
+      "url": "https://tech.sina.com.cn/i/2018-10-15/doc-ifxeuwws4437207.shtml"
+    },
+    {
+      "title": "酷讯网再融资1000万美元 _通讯与电讯_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/t/2006-09-19/07051145916.shtml"
+    },
+    {
+      "title": "酷讯网创始人陈华离职_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2008-11-11/13412571332.shtml"
+    },
+    {
+      "title": "TripAdvisor Expands in China With Agreement to Acquire Kuxun.cn - Oct 30, 2009",
+      "url": "https://tripadvisor.mediaroom.com/2009-10-30-TripAdvisor-Expands-in-China-With-Agreement-to-Acquire-Kuxun-cn"
+    }
+  ],
+  "links": [
+    57,
+    55,
+    299
+  ],
+  "metric": "2009、2015 年 · 旅游业务两次易主",
+  "cast": [
+    {
+      "slug": "chen-hua",
+      "kind": "^",
+      "role": "联合创始人，开发早期搜索产品，离开后创办唱吧。"
+    },
+    {
+      "slug": "wu-shichun",
+      "kind": "^",
+      "role": "联合创始人，参与早期经营和融资，后来转向天使投资。"
+    },
+    {
+      "slug": "zhang-haijun",
+      "kind": "^",
+      "role": "由副总裁、运营负责人升任 CEO，参与旅游业务出售与整合。"
+    },
+    {
+      "slug": "zhang-yiming",
+      "kind": "-",
+      "role": "早期工程师，参与搜索系统开发，随后将房产频道独立运营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006.01.01",
+      "text": "陈华、吴世春等人把查火车票的工具做成酷讯网，后来加入租房和求职等生活信息搜索。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2006.09",
+      "text": "宣布获得联创策源与 SIG 合计 1,000 万美元投资，为不同品类的搜索服务提供扩张资金。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2008.06",
+      "text": "大幅改版，首页集中展示机票、酒店、度假和景点。多品类生活搜索逐渐让位于旅游比价。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2008.11",
+      "text": "陈华确认即将离开。另一位创始人吴世春此前已经离职。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2009.09",
+      "text": "房产频道独立为九九房，张一鸣带领团队专做找房。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2009.10.30",
+      "text": "TripAdvisor 宣布签署收购酷讯的协议。它已在中国推出点评服务到到网，此次加入的是机票和酒店搜索能力。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "美团收购酷讯，补充机票与酒店在线搜索能力。",
+      "refs": [
+        1,
+        5
+      ]
+    }
+  ]
+}

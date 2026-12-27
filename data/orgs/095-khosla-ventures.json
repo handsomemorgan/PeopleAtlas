@@ -1,0 +1,137 @@
+{
+  "id": 95,
+  "name": "Khosla Ventures",
+  "zh": "科斯拉创投",
+  "other": [],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "怎样为技术尚未成熟的公司安排资金",
+  "story": "科斯拉做过芯片设计工具和工作站，转向投资后仍偏好技术难度大的项目。早期资金先帮助团队验证关键实验，随后才需要为工厂、客户和销售渠道筹资。投资组合覆盖能源、食品、医疗、企业软件和人工智能，也保留对消费平台的投资。",
+  "refs": [
+    {
+      "title": "About",
+      "url": "https://www.khoslaventures.com/about"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "维基百科 · 维诺德·科斯拉生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Vinod_Khosla"
+    },
+    {
+      "title": "Khosla Ventures Raises $1.1 Billion. It's For More Than Just Clean Tech. | TechCrunch",
+      "url": "https://techcrunch.com/2009/09/01/khosla-ventures-raises-11-billion-its-for-more-than-just-clean-tech/"
+    },
+    {
+      "title": "Why Keith Rabois just left Founders Fund for Khosla Ventures | TechCrunch",
+      "url": "https://techcrunch.com/2024/01/09/keith-rabois-dishes-on-his-surprising-return-to-khosla-ventures-after-leaving-the-firm-in-2019-for-founders-fund/"
+    },
+    {
+      "title": "Terra AI raises $20M to Accelerate Mineral and Reservoir Exploration to Meet Global Critical…",
+      "url": "https://www.prnewswire.com/news-releases/terra-ai-raises-20m-to-accelerate-mineral-and-reservoir-exploration-to-meet-global-critical-mineral-and-energy-demands-302789507.html"
+    },
+    {
+      "title": "Genesis AI Raises $500M Series A at $3.5B Valuation to Master Human-Level Dexterity in Gener…",
+      "url": "https://www.prnewswire.com/news-releases/genesis-ai-raises-500m-series-a-at-3-5b-valuation-to-master-human-level-dexterity-in-general-purpose-robots-and-deploy-at-scale-302941249.html"
+    },
+    {
+      "title": "Vinod Khosla | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/vinod-khosla"
+    },
+    {
+      "title": "Khosla VC Rabois Looks To Make Homes Easy To Sell In A Few Clicks | TechCrunch",
+      "url": "https://techcrunch.com/2014/04/03/rabois-homerun/"
+    },
+    {
+      "title": "TIME | Why Vinod Khosla Is All In on AI",
+      "url": "https://www.khoslaventures.com/posts/time-why-vinod-khosla-is-all-in-on-ai"
+    }
+  ],
+  "links": [
+    96,
+    52,
+    53,
+    14,
+    203,
+    173,
+    129
+  ],
+  "metric": "2004 年 · 由企业家转型设立独立基金",
+  "cast": [
+    {
+      "slug": "vinod-khosla",
+      "kind": "*",
+      "role": "创始人，曾创办 Sun、投资网络设备，将工程和创业经验带入高技术项目投资。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "*",
+      "role": "合伙人，投资金融、配送和交易平台，曾参与创办 Opendoor。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2004",
+      "text": "维诺德·科斯拉创办独立投资机构，开始系统投资能源与信息技术。",
+      "refs": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "date": "2009.09",
+      "text": "向外部投资人募集约 11 亿美元，分为第三期主基金与种子基金。初创团队在拿到大额资金前可以先测试技术。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2010年代",
+      "text": "拉博伊斯参与对 DoorDash、Affirm 等公司的早期机构投资，还将房产买卖的构想发展为 Opendoor。",
+      "refs": [
+        3,
+        10
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "向 OpenAI 投资 5,000 万美元，将资金投入仍在研发中的大模型团队。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "拉博伊斯从 Founders Fund 回到科斯拉创投。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "领投 Terra AI 的 2,000 万美元 A 轮。团队用地质资料和机器学习，帮助勘探人员判断地下矿藏和能源资源的位置。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "与 Premji Invest、Eclipse 共同领投机器人公司 Genesis AI 的 5 亿美元 A 轮，支持训练机器人执行多种真实任务。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

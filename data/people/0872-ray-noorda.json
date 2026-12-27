@@ -1,0 +1,119 @@
+{
+  "slug": "ray-noorda",
+  "name": "Ray Noorda",
+  "zh": "雷·诺尔达",
+  "role": "领导公司转向网络软件，建立通过经销商推广 NetWare 的渠道。",
+  "org": "Novell",
+  "orgZh": "诺威尔",
+  "field": "企业软件",
+  "hub": "普罗沃",
+  "summary": "诺尔达接手 Novell 时，公司原来的硬件业务已经难以为继。他把重心转到网络软件，让办公室里的多台个人电脑共享文件和打印机，再通过经销商把产品装到各地企业。随着操作系统自带网络功能，独立网络软件的优势受到挑战。",
+  "oids": [
+    137
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ray Noorda, 82; Novell Inc. Leader Fought Microsoft - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2006-oct-10-me-noorda10-story.html"
+    },
+    {
+      "title": "Ray Noorda; Headed Computer, Venture Capital Companies - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/local/2006/10/11/ray-noorda/46a30ff4-7742-4216-aa8a-30fa649a076a/"
+    },
+    {
+      "title": "Former Novell CEO Noorda dies | InfoWorld",
+      "url": "https://www.infoworld.com/article/2201462/former-novell-ceo-noorda-dies.html"
+    },
+    {
+      "title": "Remembering Novell’s Ray Noorda | Network World",
+      "url": "https://www.networkworld.com/article/833040/software-remembering-novell-s-ray-noorda.html"
+    },
+    {
+      "title": "Novell · 企业网络与目录服务大事记",
+      "url": "https://www.novell.com/news/press/pressroom/milestones2001.pdf#page=1"
+    },
+    {
+      "title": "Novell Announces Agreement to Acquire Leading Enterprise Linux Technology Company SUSE Linux…",
+      "url": "https://www.novell.com/news/press/archive/2003/suse_archive/novell_suse.html"
+    },
+    {
+      "title": "The Attachmate Group Completes Acquisition of Novell - Golden Gate Capital",
+      "url": "https://goldengatecap.com/the-attachmate-group-completes-acquisition-of-novell/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Eric Schmidt - AI2050",
+      "url": "https://ai2050.schmidtsciences.org/leadership/eric-schmidt/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Dr. Eric Schmidt Appointed Chairman of the Board and Chief Executive Officer of Novell, Inc.…",
+      "url": "https://www.novell.com/news/press/archive/1997/03/pr97039.html"
+    },
+    {
+      "title": "Novell schließt Kauf von SUSE Linux ab",
+      "url": "https://www.novell.com/de-de/news/press/archive/2004/suse_archive/novell_closing.html"
+    },
+    {
+      "title": "FAQ for Attachmate Customers",
+      "url": "https://support.microfocus.com/programs/lifecycle/attachmate-faq.html"
+    },
+    {
+      "title": "Open Text Corporation - OpenText Buys Micro Focus",
+      "url": "https://investors.opentext.com/press-releases/press-releases-details/2023/OpenText-Buys-Micro-Focus/default.aspx"
+    }
+  ],
+  "timeline": [
+    [
+      "1983",
+      "执掌重组后的 Novell，聚焦网络软件。"
+    ],
+    [
+      "1980年代",
+      "通过渠道销售推广 NetWare。"
+    ],
+    [
+      "1990年代初",
+      "产品进入跨服务器的用户和权限管理，与微软竞争加剧。"
+    ],
+    [
+      "1994",
+      "结束公司领导任期。"
+    ],
+    [
+      "2006",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "局域网软件",
+      "让企业在现有电脑之间共享文件与硬件资源。"
+    ],
+    [
+      "渠道建设",
+      "经销与服务伙伴负责软件安装、维护和客户培训。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2006 · 行业回顾",
+      "title": "NetWare 与个人电脑联网时代",
+      "desc": "同行回忆诺尔达怎样帮助企业客户建立局域网。",
+      "url": "https://www.networkworld.com/article/833040/software-remembering-novell-s-ray-noorda.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Novell 前 CEO",
+  "direct": 4,
+  "deceased": true
+}

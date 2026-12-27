@@ -1,0 +1,211 @@
+{
+  "id": 239,
+  "name": "Samsung Electronics",
+  "zh": "三星电子",
+  "other": [],
+  "hub": "asia",
+  "city": "水原",
+  "field": "半导体与消费电子",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一端是晶圆，另一端是手机",
+  "story": "三星电子面对两种节奏。存储器需要提前数年建设工厂，智能手机和电视却要一代代争取消费者。把两者放在同一家公司里，可以让零部件与终端一起开发，也意味着芯片部门必须同时服务自家产品和外部客户。",
+  "refs": [
+    {
+      "title": "2. Company history",
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_1Q_Interim_Report.pdf#page=17"
+    },
+    {
+      "title": "Leadership & Mission | About Us | Samsung US",
+      "url": "https://www.samsung.com/us/about-us/leadership-and-mission/"
+    },
+    {
+      "title": "The History of Samsung Electronics (1): Paving a New Path (1968~1970) – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970"
+    },
+    {
+      "title": "Jay Y. Lee Appointed Samsung Electronics Executive Chairman – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/jay-y-lee-appointed-samsung-electronics-executive-chairman"
+    },
+    {
+      "title": "Biography timeline of late Samsung head Lee Kun-hee - The Korea Times",
+      "url": "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20201025/biography-timeline-of-late-samsung-head-lee-kun-hee"
+    },
+    {
+      "title": "Lee Kun-hee Has Passed, Leaving Behind a Bright Global Samsung and Dark “Imperial Management…",
+      "url": "https://www.khan.co.kr/en/article/202010261846347"
+    },
+    {
+      "title": "From AMOLED to Space Zoom: Looking Back at the Galaxy S Series’ History of Innovation – Sams…",
+      "url": "https://news.samsung.com/global/from-amoled-to-space-zoom-looking-back-at-the-galaxy-s-series-history-of-innovation"
+    },
+    {
+      "title": "Samsung Electronics Announces New Leadership – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-new-leadership-4"
+    },
+    {
+      "title": "三星電子發佈高管人事任免 兩大部門總裁敲定 | 韓聯社",
+      "url": "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20251121000800881"
+    },
+    {
+      "title": "(LEAD) Supreme Court finalizes acquittal of Samsung Chairman Lee in 2015 merger case | Yonha…",
+      "url": "https://en.yna.co.kr/view/AEN20250717001151315"
+    },
+    {
+      "title": "[Infographic] 20 Things You Didn’t Know about Samsung – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/20-things-you-didnt-know-about-samsung"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "三星电子 · 2026 年 11 月组织与人事调整",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5"
+    },
+    {
+      "title": "三星电子 · 2026 年第三季度业绩",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+    }
+  ],
+  "links": [
+    240,
+    38,
+    218,
+    46,
+    244,
+    148,
+    86,
+    305,
+    306,
+    307,
+    247,
+    190,
+    293
+  ],
+  "metric": "1992 年开发 64Mb DRAM",
+  "cast": [
+    {
+      "slug": "jay-y-lee",
+      "kind": "*",
+      "role": "三星电子执行会长，董事会在 2022 年任命他负责公司的长期发展。"
+    },
+    {
+      "slug": "tm-roh",
+      "kind": "*",
+      "role": "从移动业务走向 DX 部门，统筹手机、电视、家电等面向用户的产品。"
+    },
+    {
+      "slug": "young-hyun-jun",
+      "kind": "*",
+      "role": "主管半导体所在的 DS 部门，承担存储器、系统芯片与代工业务的经营责任。"
+    },
+    {
+      "slug": "lee-byung-chul",
+      "kind": "!",
+      "role": "三星集团创办人，推动集团在 1960 年代末进入电子工业。"
+    },
+    {
+      "slug": "lee-kun-hee",
+      "kind": "!",
+      "role": "前会长，主持三星向高附加值芯片和全球消费电子品牌转型。"
+    },
+    {
+      "slug": "liang-mong-song",
+      "kind": "-",
+      "role": "2011 年进入三星电子从事半导体研发，后加入中芯国际担任联席 CEO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1969",
+      "text": "三星电子工业成立，从家用电器起家，早期产品包括黑白电视机。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "合并三星半导体通信，将芯片制造纳入电子公司的主体。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "开发出 64Mb 动态随机存取存储器，进入高密度内存竞赛前列。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "李健熙在法兰克福提出经营改革，要求从追求产量转向提高产品质量。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "首款 Galaxy S 登场，旗舰手机成为屏幕、存储与移动处理器的展示窗口。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "开始量产 3D V-NAND，通过垂直堆叠提高闪存密度。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "董事会任命李在镕为执行会长。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "11 月，卢泰文与全永铉组成双 CEO 团队，分别主管终端体验和器件解决方案。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "领投法国 Mistral AI 的 D 轮融资，这轮合计筹资 30 亿欧元，用于扩大模型研究与算力投入。",
+      "refs": [
+        12,
+        13
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "存储业务刷新单季营收和营业利润纪录。三星电子公布第三季度合并营收 195.3 万亿韩元，营业利润 107.4 万亿韩元。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "任命黄尚俊（Sang Joon Hwang）负责存储业务、崔元俊（Won-Joon Choi）负责移动体验业务。全永铉和卢泰文继续分管两个事业部门。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

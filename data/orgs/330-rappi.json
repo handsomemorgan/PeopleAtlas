@@ -1,0 +1,145 @@
+{
+  "id": 330,
+  "name": "Rappi",
+  "zh": "Rappi 即时服务",
+  "other": [],
+  "hub": "south",
+  "city": "波哥大",
+  "field": "配送与金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家跑腿公司为什么还要做信用卡",
+  "story": "Rappi 把餐饮、杂货和临时跑腿放进一个应用，同一批用户能在不同时间下单。平台开始处理大批日常交易后，支付与会员优惠自然进入产品。与当地银行合作发行的信用卡，是把消费场景和金融产品连起来的尝试。",
+  "refs": [
+    {
+      "title": "Rappi: On-demand delivery and financial services for Latin America.",
+      "url": "https://www.ycombinator.com/companies/rappi"
+    },
+    {
+      "title": "Itaú Corpbanca Relación con Inversionistas",
+      "url": "https://s2.q4cdn.com/476556808/files/doc_news/esp/2021/03/Ita%C3%BA-CorpBanca-21-03-Press-Release-Alianza-Ita%C3%BA-Rappi-%2803-29-2021%29-%28VF_SPAN%29.pdf#page=2"
+    },
+    {
+      "title": "Simon Borrero - Founder at Rappi - Rest of World",
+      "url": "https://restofworld.org/profile/simon-borrero/"
+    },
+    {
+      "title": "Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa | Visa",
+      "url": "https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi-banorte-debuta-con-tarjeta-visa.html"
+    },
+    {
+      "title": "La alianza Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa, ofre…",
+      "url": "https://oscarmariobeteta.com/wp-content/uploads/2021/01/GFNorte-Comunicado-RappiCard-25ENE2021.pdf#page=1"
+    },
+    {
+      "title": "EADA · 西蒙·博雷罗校友访谈",
+      "url": "https://www.eada.edu/sites/default/files/public/pdf/eadaview/eadaview-030.pdf#page=29"
+    },
+    {
+      "title": "Sebastián Mejía deja la presidencia de Rappi - Forbes Colombia",
+      "url": "https://forbes.co/2025/04/12/negocios/sebastian-mejia-cofundador-de-rappi-deja-la-presidencia-de-compania"
+    },
+    {
+      "title": "Felipe Villamarin | AS/COA",
+      "url": "https://www.as-coa.org/speakers/felipe-villamarin"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Banorte · 拟收购 Rappi 持有的股权及营销安排",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/Evento%20Relevante%2015abr25%20vF%20-L_.pdf#page=1"
+    },
+    {
+      "title": "Banorte · Tarjetas del Futuro 股权收购完成",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/EvRel_%20Adq%20TDF_dic25.pdf#page=1"
+    },
+    {
+      "title": "SoftBank makes a huge bet on Latin America | TechCrunch",
+      "url": "https://techcrunch.com/2019/04/30/softbank-makes-a-huge-bet-on-latin-america/"
+    }
+  ],
+  "links": [
+    34,
+    16,
+    328,
+    299,
+    206,
+    326
+  ],
+  "metric": "2025 年 12 月 · 墨西哥合资公司股权出售完成",
+  "cast": [
+    {
+      "slug": "simon-borrero",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，创办 Rappi 前已从事生鲜和零售软件创业。"
+    },
+    {
+      "slug": "sebastian-mejia",
+      "kind": "+",
+      "role": "联合创始人，曾负责融资和跨国扩张，2025 年退出日常管理，继续担任董事。"
+    },
+    {
+      "slug": "felipe-villamarin",
+      "kind": "+",
+      "role": "联合创始人，参与最初的产品开发和城市配送体系建设。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "三位创始人在哥伦比亚首都波哥大推出 Rappi。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "入选 Y Combinator 冬季班，开始把本地即时配送服务复制到更多市场。",
+      "refs": [
+        9,
+        1
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "获软银方面 10 亿美元投资，加快拉丁美洲区域扩张。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "Rappi 与墨西哥银行 Banorte 合作推出 RappiCard，将应用内消费和信用卡权益结合起来。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "梅希亚宣布卸任总裁，继续在董事会任职。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.04.15",
+      "text": "Banorte 同意买下 Rappi 所持墨西哥合资公司 Tarjetas del Futuro 的 44.28% 股权，另约定十五年独家营销合作。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2025.12.17",
+      "text": "Banorte 公告股权交易完成。发行主体纳入银行体系，Rappi 仍是触达客户的渠道。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

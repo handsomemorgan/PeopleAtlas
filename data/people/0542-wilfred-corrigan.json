@@ -1,0 +1,138 @@
+{
+  "slug": "wilfred-corrigan",
+  "name": "Wilfred Corrigan",
+  "zh": "威尔弗雷德·科里根",
+  "role": "曾领导仙童半导体，创办 LSI Logic，推动定制芯片的设计和量产服务。",
+  "org": "LSI Logic",
+  "orgZh": "LSI Logic",
+  "field": "半导体",
+  "hub": "米尔皮塔斯",
+  "summary": "科里根曾经营仙童的半导体业务。创办 LSI Logic 后，他把专用芯片的设计拆成可复用的电路模块、设计工具和制造服务，让整机厂可以为自己的产品定制逻辑电路。",
+  "oids": [
+    2,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "CENTENARY CAMPAIGN NEWS",
+      "url": "https://www.imperial.ac.uk/centenary/images/pdfs/btc7.pdf#page=1"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Data Is the Future for LSI CEO Abhi Talwalkar | Institutional Investor",
+      "url": "https://www.institutionalinvestor.com/article/2bsvpo1nmsir9nheb0f7k/portfolio/data-is-the-future-for-lsi-ceo-abhi-talwalkar"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=30"
+    },
+    {
+      "title": "LSI Logic",
+      "url": "https://en.wikipedia.org/wiki/LSI_Logic"
+    },
+    {
+      "title": "LSI Logic Storage Systems · 集团收购 Symbios 的沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1279400/000095013404009932/f96249ape424a.htm"
+    },
+    {
+      "title": "LSI to Acquire Hyundai Electronics' Symbios Unit - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-jun-30-fi-64808-story.html"
+    },
+    {
+      "title": "LSI Logic names new chairman - EE Times",
+      "url": "https://www.eetimes.com/lsi-logic-names-new-chairman/"
+    },
+    {
+      "title": "LSI Logic · 与 Agere 完成合并的 8-K 报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/703360/000095013407007256/f28907e8vk.htm"
+    },
+    {
+      "title": "Avago Technologies Completes Acquisition of LSI Corporation",
+      "url": "https://www.broadcom.com/company/news/product-releases/11581"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1960",
+      "在伦敦帝国理工学院完成化学工程学业。"
+    ],
+    [
+      "1981",
+      "与一批有半导体经验的同事创办 LSI Logic，获得约 600 万美元初始风险资本。"
+    ],
+    [
+      "2005",
+      "阿比·塔尔瓦卡尔接任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "门阵列",
+      "先制造规整的基础电路，再按客户的逻辑设计连接，缩短每个项目从设计到生产的周期。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "伦敦帝国理工学院化学工程专业。",
+  "headline": "创始人、前首席执行官",
+  "direct": 4
+}

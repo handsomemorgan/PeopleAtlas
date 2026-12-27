@@ -1,0 +1,138 @@
+{
+  "slug": "akio-toyoda",
+  "name": "Akio Toyoda",
+  "zh": "丰田章男",
+  "role": "前社长、现会长，推动以产品和驾驶体验为中心的经营方式，并参与领导层交接。",
+  "org": "Toyota",
+  "orgZh": "丰田汽车",
+  "field": "汽车制造",
+  "hub": "丰田市",
+  "summary": "丰田章男在生产、销售和海外业务岗位工作后进入董事会。他曾在美国的合资企业 NUMMI 任职，也参与建立汽车信息网站 GAZOO。担任社长近十四年后，他转任会长，让新一代经营团队接手日常业务。",
+  "oids": [
+    248
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Akio Toyoda, Chairman of the Board of Directors (Representative Director) | Executives | Pro…",
+      "url": "https://global.toyota/en/company/profile/executives/akio_toyoda.html"
+    },
+    {
+      "title": "Akio Toyoda - Toyota USA Newsroom",
+      "url": "https://pressroom.toyota.com/biographies/akio-toyoda/"
+    },
+    {
+      "title": "代表取締役会長 豊田 章男 | 取締役・監査役 | 役員 | 会社概要 | 企業情報 | トヨタ自動車株式会社 公式企業サイト",
+      "url": "https://global.toyota/jp/company/profile/executives/board-of-director/akio_toyoda.html"
+    },
+    {
+      "title": "FORM 20-F",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf#page=12"
+    },
+    {
+      "title": "A Partner for Half a Century: Corolla's 50 Year Journey | Toyota Motor Corporation Official…",
+      "url": "https://global.toyota/en/detail/13944261"
+    },
+    {
+      "title": "INTEGRATED REPORT 2025",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf#page=15"
+    },
+    {
+      "title": "Toyota Launches the Revolutionary PRIUS Hybrid Passenger Vehicle | Toyota Motor Corporation…",
+      "url": "https://global.toyota/en/detail/7905316/"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/43951723.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Member of…",
+      "url": "https://global.toyota/en/company/profile/executives/board-of-director/kenta_kon.html"
+    },
+    {
+      "title": "Hyundai Motor Company Appoints José Muñoz as Chief Executive Officer",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/0000000867.html"
+    },
+    {
+      "title": "About Kiichiro Toyoda | Toyota Commemorative Museum of Industry and Technology",
+      "url": "https://www.tcmit.org/english/learn/kiichiro-toyoda/"
+    },
+    {
+      "title": "TOYOTA MOTOR CORPORATION GLOBAL WEBSITE | 75 Years of TOYOTA | Part1 Chapter2 Section6 | Ite…",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section6/item6_d.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Executive…",
+      "url": "https://global.toyota/en/company/profile/executives/kenta_kon.html"
+    },
+    {
+      "title": "Koji Sato, Vice Chairman | Operating Officers | Executives | Profile | Company | Toyota Moto…",
+      "url": "https://global.toyota/en/company/profile/executives/operating-officer/koji_sato.html"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/38666519.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "加入丰田汽车。"
+    ],
+    [
+      "1998",
+      "前往加州 NUMMI 合资企业担任执行副总裁等职。"
+    ],
+    [
+      "2000",
+      "返回日本，进入董事会并推动 GAZOO 网站。"
+    ],
+    [
+      "2005",
+      "升任执行副总裁，曾负责中国与亚太等区域业务。"
+    ],
+    [
+      "2009.06",
+      "出任丰田汽车社长。"
+    ],
+    [
+      "2023.04",
+      "向佐藤恒治交棒，转任会长。"
+    ]
+  ],
+  "works": [
+    [
+      "海外生产",
+      "参与丰田与通用汽车在加州的合资经营。"
+    ],
+    [
+      "数字业务",
+      "参与 GAZOO 网站，将新车、二手车和汽车服务信息带到线上。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "公司档案 · 丰田",
+      "title": "Akio Toyoda",
+      "desc": "记录合资生产、数字业务和出任社长前的工作。",
+      "url": "https://global.toyota/en/company/profile/executives/akio_toyoda.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "庆应义塾大学法学学士、美国巴布森学院工商管理硕士。",
+  "headline": "丰田汽车会长",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Akio_Toyoda.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Bertel Schmitt"
+  },
+  "pic": "portraits/akio-toyoda.jpg"
+}

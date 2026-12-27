@@ -1,0 +1,180 @@
+{
+  "id": 241,
+  "name": "Naver",
+  "zh": "NAVER 搜索",
+  "other": [],
+  "hub": "asia",
+  "city": "城南",
+  "field": "搜索与内容",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "韩语搜索怎样长出问答和漫画",
+  "story": "早期韩语网页数量有限。NAVER 把用户提交的问题与答案纳入搜索，让下一位遇上相同难题的人能直接找到本地经验。漫画作者和读者之间的关系又发展出独立的内容平台。进入移动时代后，日本的 LINE 与韩国的搜索门户走出了不同路径。",
+  "refs": [
+    {
+      "title": "국가대표 지식나눔 플랫폼 ‘지식iN’, 질문 수 1억건 돌파하며 10주년 맞아 l NAVER Corp.",
+      "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=28650"
+    },
+    {
+      "title": "About NAVER l NAVER Corp.",
+      "url": "https://navercorp.com/en/company/about"
+    },
+    {
+      "title": "NHN co-founders clash in mobile arena - The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20120806/nhn-co-founders-clash-in-mobile-arena"
+    },
+    {
+      "title": "Notice :: WEBTOON",
+      "url": "https://www.webtoons.com/en/notice/detail?noticeNo=3248"
+    },
+    {
+      "title": "NAVER (035420)",
+      "url": "https://home.imeritz.com/include/resource/research/WorkFlow/20190828215313784K_02.pdf#page=3"
+    },
+    {
+      "title": "NAVER Appoints Choi Soo-yeon as CEO l NAVER Corp.",
+      "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=30725"
+    },
+    {
+      "title": "NAVER Unveils Its Service Lineup Powered by “HyperCLOVA X,” Marking Hyperscale AI Ecosystem…",
+      "url": "https://navercorp.com/en/media/pressReleasesDetail?seq=31243"
+    },
+    {
+      "title": "NAVER Founder Lee Haejin Brings Experience and Expertise to Choi Soo-yeon’s Second Term l NA…",
+      "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=32432"
+    },
+    {
+      "title": "Board > Composition | Kakao IR",
+      "url": "https://www.kakaocorp.com/ir/managementInformation/boardOfDirectors/configuration?lang=en"
+    },
+    {
+      "title": "Resources | WEBTOON Entertainment Inc.",
+      "url": "https://ir.webtoon.com/resources"
+    },
+    {
+      "title": "Governance | WEBTOON Entertainment Inc.",
+      "url": "https://ir.webtoon.com/governance"
+    },
+    {
+      "title": "LEADERSHIP",
+      "url": "https://www.navercorp.com/api/article/download/7ff5d967-2b09-4ee4-be02-6069dd7c064e#page=7"
+    },
+    {
+      "title": "NAVER · 2026 年第三季度业绩",
+      "url": "https://www.navercorp.com/media/pressReleasesDetail?seq=10034882"
+    }
+  ],
+  "links": [
+    242,
+    25,
+    155,
+    183,
+    142
+  ],
+  "metric": "2002 年上线知识 iN",
+  "cast": [
+    {
+      "slug": "lee-hae-jin",
+      "kind": "*",
+      "role": "创办 NAVER，主持搜索与游戏平台早期整合，后参与 LINE 的国际扩展和人工智能战略。"
+    },
+    {
+      "slug": "choi-soo-yeon",
+      "kind": "*",
+      "role": "2022 年出任 CEO，负责搜索、电商、内容与云服务的协同和海外业务。"
+    },
+    {
+      "slug": "junkoo-kim",
+      "kind": "+",
+      "role": "在 NAVER 内部发展网络漫画，后来带领 WEBTOON 以独立内容平台的形式走向全球。"
+    },
+    {
+      "slug": "kim-beom-soo",
+      "kind": "^",
+      "role": "把 Hangame 与 NAVER 合并，曾共同领导 NHN，离开后创办 Kakao。"
+    },
+    {
+      "slug": "shina-chung",
+      "kind": "-",
+      "role": "担任过 NHN 业务管理职务，随后进入 Kakao Ventures 从事投资。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "李海珍创办的 NAVER 建立搜索门户。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "与金范洙的 Hangame 合并，门户与网络游戏业务结合，后以 NHN 名义运营。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "推出知识 iN，用户问答成为韩语检索的重要内容来源。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "WEBTOON 将这一年列为创立年份。在线漫画平台让作者通过连续更新直接积累读者。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "推出即时通信服务 LINE，在日本市场扩大用户基础。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "游戏业务分拆，门户业务重新使用 NAVER 名称。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "发布围绕韩语大模型 HyperCLOVA X 的服务阵容。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2024.06",
+      "text": "由门户漫画业务发展而来的 WEBTOON Entertainment 在纳斯达克挂牌。",
+      "refs": [
+        4,
+        10
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "李海珍回到董事长职位，崔秀妍续任 CEO。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "第三季度营收同比增 10.7% 至 3.4724 万亿韩元。基础设施、内容和数据等投资增加，营业利润同比降 20.9% 至 4,513 亿韩元。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

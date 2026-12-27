@@ -1,0 +1,135 @@
+{
+  "slug": "scott-lake",
+  "name": "Scott Lake",
+  "zh": "斯科特·莱克",
+  "role": "联合创始人、早期经营负责人，参与把雪具店技术转为对外服务的产品。",
+  "org": "Shopify",
+  "orgZh": "Shopify 独立站",
+  "field": "电商软件",
+  "hub": "渥太华",
+  "summary": "莱克是最早和吕特克一起卖滑雪板的合伙人，负责把一家网店变成可以持续经营的生意。网站软件获得其他商家的兴趣后，团队开始卖开店工具。莱克在公司还很小时就决定离开，后来又创业做营销分析。",
+  "oids": [
+    333
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Scott Lake | Wellfound",
+      "url": "https://wellfound.com/p/scott-lake"
+    },
+    {
+      "title": "Shopify | Trevor Cole",
+      "url": "https://www.trevorcole.com/journalism/shopify.html"
+    },
+    {
+      "title": "Shopify Founders: Earliest Merchant Stories (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/earliest-businesses"
+    },
+    {
+      "title": "Source Metrics raises $1.6m in funding | News | Research Live",
+      "url": "https://www.research-live.com/article/news/source-metrics-raises-16m-in-funding/id/4008545"
+    },
+    {
+      "title": "Board of Directors - Shopify",
+      "url": "https://www.shopify.com/investors/board-of-directors"
+    },
+    {
+      "title": "Ecommerce Platform Shopify Is Live and Open for Merchants - Shopify",
+      "url": "https://www.shopify.com/blog/3026632-shopify-is-live"
+    },
+    {
+      "title": "Tobi Lütke: Shopify Founder’s Success Advice (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/shopify-ceo-tobi-lutke-shares-his-secrets-to-entrepreneurial-success"
+    },
+    {
+      "title": "Shopify Launches API Platform and App Store",
+      "url": "https://www.shopify.com/news/shopify-launches-api-platform-and-app-store"
+    },
+    {
+      "title": "The Story of the New Shopify App Store - Shopify Canada",
+      "url": "https://www.shopify.com/ca/partners/blog/story-of-the-new-app-store"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/news/shopify-q4-2025-financial-results"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/investors/press-releases/shopifys-standout-2025-launchpad-new-era-of-commerce-2026"
+    },
+    {
+      "title": "Kaz Nejatian | Management | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/management/kaz-nejatian"
+    },
+    {
+      "title": "Shopify · 2017 年 2 月公司年报及设计团队履历",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001594805/c6f2bbf3-8d32-46dc-a60e-cd8ef1146e5d.pdf#page=64"
+    },
+    {
+      "title": "Shopify Launches Revolutionary Point of Sale System",
+      "url": "https://www.shopify.com/news/shopify-launches-revolutionary-point-of-sale-system"
+    },
+    {
+      "title": "Shopify Launches Shopify Plus",
+      "url": "https://www.shopify.com/news/shopify-launches-shopify-plus"
+    },
+    {
+      "title": "Shopify · 任命首位首席运营官芬克尔斯坦",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480516000012/pressrelease.htm"
+    },
+    {
+      "title": "Shopify Completes Sale of Shopify Logistics to Flexport",
+      "url": "https://www.shopify.com/investors/press-releases/shopify-completes-sale-of-shopify-logistics-flexport"
+    },
+    {
+      "title": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22%",
+      "url": "https://www.shopify.com/news/shopify-q3-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "和吕特克在渥太华经营线上雪具店，使用 Snow Devil 名称。"
+    ],
+    [
+      "2006",
+      "团队把建站工具对外开放，莱克负责早期的经营工作。"
+    ],
+    [
+      "2008",
+      "离开 Shopify，将公司的经营交给吕特克。"
+    ],
+    [
+      "2012",
+      "领导由 Swix 更名而来的 Source Metrics，为企业分析社交平台营销效果并获得新一轮融资。"
+    ],
+    [
+      "2014",
+      "在访谈中回顾最初创业、产品转向及离开的经过。"
+    ]
+  ],
+  "works": [
+    [
+      "第一次转向",
+      "雪具零售是团队观察线上商家痛点的窗口。将软件独立销售后，客户从购买雪具的消费者变成经营网店的商家。"
+    ],
+    [
+      "营销分析",
+      "通过 Source Metrics 为企业提供社交媒体推广效果分析，关注营销活动与实际经营结果之间的关系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2012 · 融资报道",
+      "title": "莱克在 Shopify 之后的新公司",
+      "desc": "Source Metrics 将原有的营销分析工具面向规模更大的企业客户。",
+      "url": "https://www.research-live.com/article/news/source-metrics-raises-16m-in-funding/id/4008545",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "电子商务、营销分析",
+  "headline": "Shopify 联合创始人、早期总裁",
+  "direct": 5
+}

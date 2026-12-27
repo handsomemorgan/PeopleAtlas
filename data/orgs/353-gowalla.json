@@ -1,0 +1,111 @@
+{
+  "id": 353,
+  "name": "Gowalla",
+  "zh": "Gowalla 初代",
+  "other": [],
+  "hub": "ashes",
+  "city": "奥斯汀",
+  "field": "位置社交",
+  "state": "停运",
+  "until": "2012",
+  "dead": true,
+  "changed": false,
+  "title": "从地图上捡纪念品，到把旅途讲给朋友",
+  "story": "Gowalla 把去过的地方做成旅行护照。打卡能收集虚拟纪念品，朋友也能看到一段旅行是怎样串起来的。与 Foursquare 在同一时间起跑后，团队尝试把旅游指南放到产品中心。创始人后来加入 Facebook，原服务停止运行。多年以后，同名新产品又在奥斯汀发布，两个版本之间有一段很长的空白。",
+  "refs": [
+    {
+      "title": "Gowalla – Location-based iPhone 3G Application | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/gowalla/"
+    },
+    {
+      "title": "Gowalla returns to see if location-based networking is ready for its mainstream moment | Tec…",
+      "url": "https://techcrunch.com/2023/03/10/gowalla-location-based-social-app/"
+    },
+    {
+      "title": "Gowalla Is Reborn As A Beautiful App For Travel And Storytelling | TechCrunch",
+      "url": "https://techcrunch.com/2011/09/12/gowalla-reborn/"
+    },
+    {
+      "title": "Gowalla Founders Joining Facebook | KUT Radio, Austin's NPR Station",
+      "url": "https://www.kut.org/business/2011-12-05/gowalla-founders-joining-facebook"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Well that's that. Gowalla shuts down.",
+      "url": "https://thenextweb.com/news/well-thats-that-gowalla-shuts-down"
+    },
+    {
+      "title": "Gowalla is being resurrected as an augmented reality social app | TechCrunch",
+      "url": "https://techcrunch.com/2020/10/20/gowalla-is-getting-resurrected-as-an-augmented-reality-social-app/"
+    }
+  ],
+  "links": [
+    60,
+    78,
+    76
+  ],
+  "metric": "2012 年 3 月 · 初代停运，2023 年同名新版公开发布",
+  "cast": [
+    {
+      "slug": "josh-williams",
+      "kind": "^",
+      "role": "初代联合创始人兼 CEO，带队从签到游戏转向旅行故事，后来重新创立同名公司。"
+    },
+    {
+      "slug": "scott-raymond",
+      "kind": "^",
+      "role": "初代联合创始人，参与早期位置社交产品和技术建设，与部分团队成员一同加入 Facebook。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2009",
+      "text": "在得克萨斯州奥斯汀推出。最初的 iPhone 应用把位置识别、探索地点和收集虚拟物品结合在一起。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2011.09",
+      "text": "改版把相邻的签到活动组织成故事，增加景点指南，让朋友的经历能为下一段行程提供参考。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2011.12",
+      "text": "威廉斯、雷蒙德及部分团队成员确认将加入 Facebook。团队宣布准备导出工具，Facebook 没有接收原来的签到数据。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2012.03",
+      "text": "原服务关闭。玩家多年积累的照片、印章和打卡记录与团队去向是两件事。",
+      "refs": [
+        6,
+        5
+      ]
+    },
+    {
+      "date": "2020.10",
+      "text": "威廉斯重新筹组同名公司，决定再试一次朋友间的地点分享。",
+      "refs": [
+        7,
+        2
+      ]
+    },
+    {
+      "date": "2023.03",
+      "text": "新版在奥斯汀重新公开发布，提供朋友动态和集章机制。这里保留初代的停运节点。",
+      "refs": [
+        2
+      ]
+    }
+  ]
+}

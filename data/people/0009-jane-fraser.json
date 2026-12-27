@@ -1,0 +1,62 @@
+{
+  "name": "Jane Fraser",
+  "zh": "简·弗雷泽",
+  "hub": "华尔街",
+  "org": "Citi",
+  "orgZh": "花旗集团",
+  "role": "董事长兼首席执行官",
+  "field": "银行",
+  "summary": "在私人银行、拉美业务与全球零售银行轮岗后，主导花旗收缩海外消费金融业务。",
+  "education": "剑桥大学经济学硕士，哈佛商学院工商管理硕士。",
+  "focus": "在麦肯锡担任合伙人后进入花旗，先后掌管集团战略和并购、私人银行、拉丁美洲及全球消费银行。出任首席执行官后，她把跨境机构客户、财富管理和美国个人银行列为重点，同时推进业务出售、管理层级精简与技术更新。",
+  "timeline": [
+    [
+      "2004",
+      "从麦肯锡转入花旗。"
+    ],
+    [
+      "2021",
+      "3月升任首席执行官，启动跨年度业务调整。"
+    ],
+    [
+      "2025",
+      "10月由董事会选为董事长，继续兼任首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "国际消费银行业务退出",
+      "通过出售多地消费金融业务减少分散经营，集团在2025年董事长公告中披露主要处置工作已接近完成。"
+    ],
+    [
+      "运营转型",
+      "将内部流程、技术和治理改造纳入同一项多年计划。"
+    ]
+  ],
+  "other": [
+    "McKinsey & Company"
+  ],
+  "sources": [
+    {
+      "title": "花旗集团董事会履历",
+      "url": "https://www.citigroup.com/global/about-us/leadership/jane-fraser"
+    },
+    {
+      "title": "花旗董事长选举及转型进度公告",
+      "url": "https://www.citigroup.com/global/news/press-release/2025/jane-fraser-elected-chair-of-citi-board-of-directors"
+    }
+  ],
+  "photo": null,
+  "slug": "jane-fraser",
+  "credit": {
+    "url": "https://www.citigroup.com/rcs/v1/siteIds/citigpa/asset/66a91de5ea5e6b6b4d133841.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    27,
+    28
+  ]
+}

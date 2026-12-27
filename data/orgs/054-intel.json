@@ -1,0 +1,278 @@
+{
+  "id": 54,
+  "name": "Intel",
+  "zh": "英特尔",
+  "other": [],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "半导体",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "存储器退潮后，微处理器成为主业",
+  "story": "英特尔早期将半导体存储器推向量产。来自日本厂商的竞争压低了存储器利润，IBM PC 选用 8088 则让软件兼容性成了处理器的护城河。后来，无晶圆厂设计公司与专业代工厂分工，迫使英特尔重新衡量自己设计、自己制造的成本。",
+  "refs": [
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "links": [
+    135,
+    17,
+    51,
+    1,
+    38,
+    36,
+    218,
+    0,
+    46,
+    47,
+    192,
+    221
+  ],
+  "metric": "1981 年 · 8088 进入 IBM PC",
+  "cast": [
+    {
+      "slug": "robert-noyce",
+      "kind": "!",
+      "role": "联合创始人，曾在仙童参与平面集成电路发明，推动芯片产业化。"
+    },
+    {
+      "slug": "gordon-moore",
+      "kind": "!",
+      "role": "联合创始人，提出集成电路元件数量增长的经验规律，曾任 CEO。"
+    },
+    {
+      "slug": "andy-grove",
+      "kind": "!",
+      "role": "早期运营负责人、后任 CEO，主导竞争加剧时的业务和管理调整。"
+    },
+    {
+      "slug": "lip-bu-tan",
+      "kind": "*",
+      "role": "2025 年接任 CEO，负责产品与制造体系调整，曾执掌芯片设计工具公司 Cadence。"
+    },
+    {
+      "slug": "john-doerr",
+      "kind": "-",
+      "role": "1970 年代加入英特尔，在销售与技术工作中接触目标管理方法。"
+    },
+    {
+      "slug": "susan-wojcicki",
+      "kind": "%",
+      "role": "加入 Google 前在英特尔任职，后来负责互联网广告和视频业务。"
+    },
+    {
+      "slug": "james-landay",
+      "kind": "-",
+      "role": "曾领导英特尔西雅图实验室，组织普适计算和交互系统研究。"
+    },
+    {
+      "slug": "aryeh-finegold",
+      "kind": "-",
+      "role": "1970 年代曾任工程师，后来与同事开发商业电路设计系统。"
+    },
+    {
+      "slug": "david-stamm",
+      "kind": "-",
+      "role": "在微处理器研发团队开发辅助设计软件，随后参与创建 Daisy。"
+    },
+    {
+      "slug": "rafael-sotomayor",
+      "kind": "-",
+      "role": "早年曾在英特尔工作，后转入无线通信与安全连接产品领域。"
+    },
+    {
+      "slug": "justin-hotard",
+      "kind": "-",
+      "role": "2024 年加入英特尔担任执行副总裁，领导数据中心与人工智能事业部，后转往诺基亚。"
+    },
+    {
+      "slug": "brian-harrison",
+      "kind": "-",
+      "role": "先后负责晶圆制造与测试、区域业务及闪存部门，2008 年转任 Numonyx 首席执行官。"
+    },
+    {
+      "slug": "adam-spice",
+      "kind": "-",
+      "role": "1996 至 2000 年担任财务经理，之后转到博通和 MaxLinear。"
+    },
+    {
+      "slug": "johny-srouji",
+      "kind": "-",
+      "role": "在处理器开发和设计领域任职，后将相关经验带到苹果芯片团队。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1968",
+      "text": "诺伊斯和摩尔离开仙童后创立英特尔。",
+      "refs": [
+        4,
+        12
+      ]
+    },
+    {
+      "date": "1970",
+      "text": "1103 动态随机存储器上市，推动半导体存储取代磁芯存储。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1971",
+      "text": "推出为计算器项目开发的 4004 微处理器。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "发布 8086，形成后来 x86 指令家族的基础。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "IBM PC 使用 8088，兼容机市场随之扩大。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "重组存储器业务，将资源转向微处理器。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1993.03.22",
+      "text": "首批奔腾处理器发布，提供 60 和 66 MHz 两种频率，处理器产品开始使用可辨识的品牌名称。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2006.07.27",
+      "text": "推出新一批酷睿 2 双核和至尊版处理器，在个人电脑上推广多核架构。",
+      "refs": [
+        19
+      ]
+    },
+    {
+      "date": "2025.03",
+      "text": "董事会任命陈立武出任 CEO。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "展示采用 Intel 18A 制程的 Panther Lake 处理器，用自家新一代 PC 芯片验证制造路线。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.01.05",
+      "text": "在 CES 上推出基于 Intel 18A 制程的酷睿 Ultra 第三代处理器，将新工艺带向商用电脑。",
+      "refs": [
+        20
+      ]
+    },
+    {
+      "date": "2026年第三季度",
+      "text": "公司披露当季收入 165 亿美元，同比增长 21%。",
+      "refs": [
+        21
+      ]
+    }
+  ]
+}

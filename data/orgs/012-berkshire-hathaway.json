@@ -1,0 +1,146 @@
+{
+  "id": 12,
+  "name": "Berkshire Hathaway",
+  "zh": "伯克希尔·哈撒韦",
+  "other": [
+    "伯克希尔哈撒韦"
+  ],
+  "hub": "street",
+  "city": "奥马哈",
+  "field": "多元控股",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "纺织厂如何变成资本配置中心",
+  "story": "巴菲特接管纺织厂后发现，竞争对手也会购买相似机器，效率提高的好处很快被价格竞争抵消。保险则在赔付之前持有保费。承保纪律决定这些资金的成本，总部再把可用资本投向证券、铁路、公用事业和其他企业。",
+  "refs": [
+    {
+      "title": "Chairman's Letter - 1977",
+      "url": "https://www.berkshirehathaway.com/letters/1977.html"
+    },
+    {
+      "title": "伯克希尔 · BNSF 铁路收购完成与股东选择结果",
+      "url": "https://www.berkshirehathaway.com/news/feb1210.pdf#page=1"
+    },
+    {
+      "title": "Chairman's Letter - 1985",
+      "url": "https://berkshirehathaway.com/letters/1985.html"
+    },
+    {
+      "title": "Executive Officers of the Registrant",
+      "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf#page=34"
+    },
+    {
+      "title": "伯克希尔 · 董事会宣布沃伦·巴菲特逝世",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
+    },
+    {
+      "title": "Doris Buffett - Learning by Giving Foundation",
+      "url": "https://learningbygivingfoundation.org/blogs/lxg-team/doris-buffett"
+    },
+    {
+      "title": "伯克希尔 · 1995 年报的 GEICO 收购记录",
+      "url": "https://www.berkshirehathaway.com/1995ar/1995ar.html"
+    },
+    {
+      "title": "伯克希尔 · 沃伦·巴菲特出任荣誉董事长，霍华德·巴菲特当选董事长",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf#page=1"
+    }
+  ],
+  "links": [
+    13,
+    80,
+    81,
+    180,
+    124,
+    139
+  ],
+  "metric": "1967 年 · 首次取得保险子公司",
+  "cast": [
+    {
+      "slug": "greg-abel",
+      "kind": "*",
+      "role": "从能源业务起步，后统筹非保险板块，2026 年接任集团 CEO。"
+    },
+    {
+      "slug": "warren-buffett",
+      "kind": "!",
+      "role": "长期负责资本配置与经理人选择，把纺织公司改造成分权经营的多元控股集团。"
+    },
+    {
+      "slug": "charlie-munger",
+      "kind": "!",
+      "role": "长期副董事长，推动巴菲特重视企业质量、定价能力和长期再投资。"
+    },
+    {
+      "slug": "howard-buffett",
+      "kind": "+",
+      "role": "长期董事，2026 年接任董事长，负责董事会层面的治理延续。"
+    },
+    {
+      "slug": "doris-buffett",
+      "kind": "?",
+      "role": "1996 年继承伯克希尔股份，随后为长期公益资助安排资金。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1965",
+      "text": "巴菲特合伙企业取得伯克希尔控制权，当时主业仍是纺织。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "买入 National Indemnity 等保险业务，日后资本配置有了更大的资金来源。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "退出纺织业，巴菲特在股东信中复盘长期追加资本收效甚微的原因。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1996.01.02",
+      "text": "完成对 GEICO 剩余股份的收购，扩大直接销售汽车保险的规模。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2010.02.12",
+      "text": "完成收购 BNSF 铁路，把更多资本投向长期运输基础设施。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.01.01",
+      "text": "格雷格·阿贝尔接任 CEO。沃伦·巴菲特继续担任董事长，经营管理与董事会领导分开交接。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.09.18",
+      "text": "公司宣布霍华德·巴菲特当选董事长。沃伦·巴菲特转为荣誉董事长，留任董事。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "伯克希尔发布公告，宣布沃伦·巴菲特逝世。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

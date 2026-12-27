@@ -1,0 +1,455 @@
+{
+  "slug": "james-gosling",
+  "name": "James Gosling",
+  "zh": "詹姆斯·高斯林",
+  "role": "在 Sun 领导最初的 Java 语言设计，推动跨平台运行环境。",
+  "org": "Sun Microsystems",
+  "orgZh": "太阳微系统",
+  "field": "服务器与软件",
+  "hub": "圣克拉拉",
+  "summary": "高斯林读博时接触不同机器之间的软件移植。在 Sun，他和同事设计后来称为 Java 的编程语言，让程序可以交给适配不同平台的运行环境执行。离开 Sun 后，他又尝试将软件用在海洋机器人和云计算上。",
+  "oids": [
+    52,
+    25,
+    82
+  ],
+  "other": [
+    "Google",
+    "Amazon"
+  ],
+  "sources": [
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Oral History of James Gosling, part 1 of 2 - YouTube",
+      "url": "https://www.youtube.com/watch?v=TJ6XHroNewc"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    }
+  ],
+  "timeline": [
+    [
+      "1977—1983",
+      "在卡内基梅隆大学开展博士研究，期间开发 Unix 上的 Emacs 实现。"
+    ],
+    [
+      "1995",
+      "Sun 公开发布 Java。"
+    ],
+    [
+      "2010",
+      "甲骨文收购 Sun 后离开，先后到 Google、Liquid Robotics 任职。"
+    ],
+    [
+      "此后",
+      "在亚马逊担任杰出工程师，工作七年后宣布退休。"
+    ]
+  ],
+  "works": [
+    [
+      "Java",
+      "与迈克·谢里丹、帕特里克·诺顿等人设计新语言和运行环境，降低程序在不同硬件之间迁移的成本。"
+    ],
+    [
+      "海洋机器人",
+      "在 Liquid Robotics 从事自主海洋观测设备相关软件工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 计算机历史博物馆",
+      "title": "James Gosling 访谈上篇",
+      "desc": "从早期编辑器和虚拟机器的经验，谈到后来语言设计的技术背景。",
+      "url": "https://www.youtube.com/watch?v=TJ6XHroNewc",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "卡内基梅隆大学计算机科学博士。",
+  "headline": "Java 主要设计者",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:James_Gosling_2008.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Peter Campbell"
+  },
+  "pic": "portraits/james-gosling.jpg"
+}

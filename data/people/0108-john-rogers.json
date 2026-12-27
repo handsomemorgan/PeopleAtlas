@@ -1,0 +1,62 @@
+{
+  "name": "John Rogers",
+  "zh": "约翰·罗杰斯",
+  "hub": "芝加哥",
+  "org": "Ariel Investments",
+  "orgZh": "艾瑞尔投资",
+  "role": "创始人、董事长、联席首席执行官兼首席投资官",
+  "field": "资产管理",
+  "summary": "专注估值偏低、但仍有长期成长潜力的美国中小市值企业。",
+  "education": "1980 年毕业于普林斯顿大学，获经济学学士学位。",
+  "focus": "在威廉·布莱尔工作后，他创立 Ariel，提倡耐心持有被低估的企业。其投资方法以公司基本面为起点，考察中小企业的长期增长是否得到股价充分反映。作为公司首席投资官，他也通过季度文章和基金经理问答向持有人解释投资思路。",
+  "timeline": [
+    [
+      "1980",
+      "大学毕业，进入金融业。"
+    ],
+    [
+      "1983",
+      "24岁时创立 Ariel。"
+    ],
+    [
+      "2008",
+      "获普林斯顿大学伍德罗·威尔逊校友奖。"
+    ]
+  ],
+  "works": [
+    [
+      "Ariel Fund",
+      "旗舰价值基金，在中小市值公司中寻找估值与经营前景有差距的机会。"
+    ],
+    [
+      "The Patient Investor",
+      "通过季度评论分享对企业价值和市场定价的看法。"
+    ]
+  ],
+  "other": [
+    "William Blair"
+  ],
+  "sources": [
+    {
+      "title": "Ariel创始人履历与投资组合",
+      "url": "https://www.arielinvestments.com/person/john-w-rogers-jr/"
+    },
+    {
+      "title": "普林斯顿大学校友日记录",
+      "url": "https://www.princeton.edu/news/2019/02/23/alumni-day-speakers-hobson-quillen-advocate-service-inclusion"
+    }
+  ],
+  "photo": null,
+  "slug": "john-rogers",
+  "credit": {
+    "url": "https://www.arielinvestments.com/wp-content/uploads/2022/12/John-Headshot-New-900x900-50x50.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    125,
+    214
+  ]
+}

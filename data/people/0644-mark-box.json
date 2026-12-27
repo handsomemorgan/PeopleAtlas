@@ -1,0 +1,89 @@
+{
+  "slug": "mark-box",
+  "name": "Mark Box",
+  "zh": "马克·博克斯",
+  "role": "创始团队成员，参与产品和早期公司的建立。",
+  "org": "Pure Software",
+  "orgZh": "软件开发工具商",
+  "field": "开发工具",
+  "hub": "帕洛阿尔托",
+  "summary": "博克斯参与建立 Pure Software 时，团队从一项具体需求切入企业软件市场，帮助 C 程序员发现内存错误。公司随后增加程序耗时分析和链接工具，并通过合并扩大工程产品范围。公开公司史将他列入早期创办团队。",
+  "oids": [
+    167
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Pure Software | IT History Society",
+      "url": "https://ithistory.org/companies/pure-software"
+    },
+    {
+      "title": "Pure Software",
+      "url": "https://en.wikipedia.org/wiki/Pure_Software"
+    },
+    {
+      "title": "Rational Commits to Pure Atria Merger",
+      "url": "https://www.channelweb.co.uk/news/1871396/rational-commits-pure-atria-merger"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Dr. Dobb’s · 1993 年 9 月的性能分析工具",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9309/9309q/9309q.htm"
+    },
+    {
+      "title": "Dr. Dobb’s · 1994 年 9 月新产品报道",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/CUJ/1994/9409/newprod/newprod.htm"
+    },
+    {
+      "title": "Netflix's 20th Anniversary Is Nice, But It Doesn't Matter | WIRED",
+      "url": "https://www.wired.com/story/netflix-20th-anniversary/"
+    }
+  ],
+  "timeline": [
+    [
+      "1991.10",
+      "与哈斯廷斯等人创办 Pure Software。"
+    ],
+    [
+      "早期",
+      "团队围绕 Purify 开始销售开发工具。"
+    ],
+    [
+      "1995",
+      "公司在扩大产品线后上市。"
+    ],
+    [
+      "1996",
+      "与 Atria 合并。"
+    ],
+    [
+      "1997",
+      "Rational 宣布收购合并后的 Pure Atria。"
+    ]
+  ],
+  "works": [
+    [
+      "软件工具创业",
+      "团队把调试、性能分析等原本依赖内部经验的工作做成商业软件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "信息技术史档案",
+      "title": "Pure Software 从创办到合并",
+      "desc": "列出初创团队、Purify、后续产品与交易。",
+      "url": "https://ithistory.org/companies/pure-software",
+      "together": [
+        "raymond-peck",
+        "reed-hastings"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Pure Software 创始团队成员",
+  "direct": 3
+}

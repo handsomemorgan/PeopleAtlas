@@ -1,0 +1,108 @@
+{
+  "name": "Fei-Fei Li",
+  "zh": "李飞飞",
+  "hub": "硅谷",
+  "org": "World Labs",
+  "orgZh": "世界实验室",
+  "role": "World Labs 联合创始人、AMD 执行副总裁兼首席科学家、斯坦福大学教授",
+  "field": "人工智能",
+  "summary": "她发起 ImageNet，让不同视觉模型能在同一批数据上比较。创业后，她把注意力从识别图片转向理解三维世界。",
+  "education": "普林斯顿大学物理学学士，加州理工学院电气工程博士。",
+  "focus": "在斯坦福领导视觉实验室期间，她也在 Google Cloud 参与企业 AI 工作。她与同事共同创办斯坦福以人为本人工智能研究院，推动计算机科学与社会科学共同研究技术影响。World Labs 则探索能生成、理解并操作三维空间的世界模型。2026 年 11 月，AMD 完成对 World Labs 的收购。李飞飞加入 AMD，直接向苏姿丰汇报。",
+  "timeline": [
+    [
+      "2009",
+      "团队在 CVPR 发表 ImageNet 数据集论文。"
+    ],
+    [
+      "2010",
+      "启动大规模视觉识别挑战赛。"
+    ],
+    [
+      "2019",
+      "参与创立 Stanford HAI 并出任联合主任。"
+    ],
+    [
+      "2024",
+      "共同创立 World Labs。"
+    ],
+    [
+      "2026.11",
+      "AMD 于 11 月 16 日宣布完成收购，李飞飞任执行副总裁兼首席科学家。"
+    ]
+  ],
+  "works": [
+    [
+      "ImageNet: A Large-Scale Hierarchical Image Database",
+      "与邓嘉等人共同发表，按语义层级组织图像类别。"
+    ],
+    [
+      "《我看见的世界》",
+      "从移民家庭经历写到视觉研究，回顾数据集如何改变实验室的工作方式。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "AMD｜完成收购 World Labs 并任命李飞飞",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "World Labs｜加入 AMD 后的三维视觉研究",
+      "url": "https://worldlabs.ai/blog/atlas-paper"
+    },
+    {
+      "title": "Fei-Fei Li's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/fei-fei-li"
+    },
+    {
+      "title": "斯坦福大学 · 李飞飞学术简历",
+      "url": "https://cap.stanford.edu/profiles/viewCV?facultyId=15052&name=Fei-Fei+Li#page=1"
+    },
+    {
+      "title": "维基百科 · 李飞飞生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Fei-Fei_Li"
+    }
+  ],
+  "other": [
+    "Stanford University",
+    "Google Cloud",
+    "Stanford HAI",
+    "AMD"
+  ],
+  "slug": "fei-fei-li",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+    "license": "CC BY 2.0",
+    "by": "ITU Pictures",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/fei-fei-li.webp",
+  "reading": [
+    {
+      "type": "2015 · 论文",
+      "title": "Deep Visual-Semantic Alignments for Generating Image Descriptions",
+      "desc": "把图片中的局部区域与句子片段相匹配，研究如何自动生成对画面的自然语言描述。",
+      "url": "https://cs.stanford.edu/people/karpathy/deepimagesent/devisagen.pdf#page=1",
+      "together": [
+        "andrej-karpathy"
+      ]
+    },
+    {
+      "type": "2009 · 论文",
+      "title": "ImageNet: A Large-Scale Hierarchical Image Database",
+      "desc": "与邓嘉等合作者介绍以词汇层级组织的大规模图像数据集，说明类别设计、图像采集和人工校验方法。",
+      "url": "https://cs.stanford.edu/groups/vision/pdf/ImageNet_CVPR2009.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    8,
+    9,
+    10,
+    11,
+    1,
+    25
+  ],
+  "photo": null
+}

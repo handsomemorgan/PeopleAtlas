@@ -1,0 +1,372 @@
+{
+  "slug": "hugo-larochelle",
+  "name": "Hugo Larochelle",
+  "zh": "雨果·拉罗谢尔",
+  "role": "曾任谷歌蒙特利尔 AI 实验室负责人，2025 年 9 月接任科学总监。",
+  "org": "Mila",
+  "orgZh": "魁北克人工智能研究院",
+  "field": "人工智能",
+  "hub": "蒙特利尔",
+  "summary": "拉罗谢尔长期从事机器学习研究。2016 年他开始领导谷歌在蒙特利尔设立的深度学习研究组，在产业实验室和当地高校之间开展合作。2025 年，他回到以学术合作为主的 Mila，接替临时总监沙兰。",
+  "oids": [
+    120,
+    121,
+    25
+  ],
+  "other": [
+    "Université de Montréal",
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Google expands support for MILA and opens deep learning research center in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/google-expands-support-for-mila-and-opens-deep-learning-research-center-in-montreal"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "The Neural Autoregressive Distribution Estimator",
+      "url": "https://proceedings.mlr.press/v15/larochelle11a.html"
+    },
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Facebook invests over $7M U.S. in MILA and AI research in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/facebook-invests-over-7m-us-in-mila-and-ai-research-in-montreal"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "title": "Télé-Québec and Mila Join Forces to Harness AI in the Service of Quebec Culture | Mila",
+      "url": "https://mila.quebec/en/news/tele-quebec-and-mila-join-forces-to-harness-ai-in-the-service-of-quebec-culture"
+    },
+    {
+      "title": "UdeM - Université de Montréal",
+      "url": "https://www.umontreal.ca/en/udem/"
+    },
+    {
+      "title": "La création - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/en/histoire-de-luniversite/articles-thematiques/luniversite/la-creation/"
+    },
+    {
+      "title": "BREF HISTORIQUE",
+      "url": "https://collation.umontreal.ca/fileadmin/collations_des_grades/documents/Collation_2012-LR.pdf#page=8"
+    },
+    {
+      "title": "Multi-Task Learning for Stock Selection",
+      "url": "https://papers.nips.cc/paper_files/paper/1996/file/1d72310edc006dadf2190caad5802983-Paper.pdf#page=1"
+    },
+    {
+      "title": "1965-1985 - Croissance et modernisation - Secrétariat général - Université de Montréal",
+      "url": "https://secretariatgeneral.umontreal.ca/es/secretariat-general/histoire-de-luniversite/1965-1985-croissance-et-modernisation/"
+    },
+    {
+      "title": "Yoshua Bengio nommé au Conseil consultatif scientifique du secrétaire général de l’ONU - Ude…",
+      "url": "https://nouvelles.umontreal.ca/article/2023/08/03/yoshua-bengio-nomme-au-conseil-consultatif-scientifique-du-secretaire-general-de-l-onu"
+    },
+    {
+      "title": "Inauguration du nouveau campus MIL – Les membres du CRAQ de l’UdeM déménagent dans le nouvea…",
+      "url": "https://www.astro.umontreal.ca/2019/09/22/inauguration-du-nouveau-campus-mil-les-membres-du-craq-de-ludem-demenagent-dans-le-nouveau-complexe-des-sciences/"
+    },
+    {
+      "title": "Historique du projet - Campus MIL",
+      "url": "https://campusmil.umontreal.ca/_le-campus/historique-du-projet/"
+    },
+    {
+      "title": "Yoshua Bengio elected co-chair of the Independent International Scientific Panel on AI - Ude…",
+      "url": "https://nouvelles.umontreal.ca/en/article/2026/03/06/yoshua-bengio-elected-co-chair-of-the-independent-international-scientific-panel-on-ai"
+    },
+    {
+      "title": "Roger Gaudry - Transformation des espaces - Université de Montréal",
+      "url": "https://espaces.umontreal.ca/exposition/roger-gaudry/"
+    },
+    {
+      "title": "Ernest Cormier (1885 – 1980) - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/histoire-de-luniversite/pionnieres-et-pionniers/ernest-cormier-1885-1980/"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "2011",
+      "与合作者研究神经网络自回归分布估计。"
+    ],
+    [
+      "2016",
+      "负责谷歌在蒙特利尔新设的深度学习研究组。"
+    ],
+    [
+      "此后",
+      "在蒙特利尔大学担任兼职教授。"
+    ],
+    [
+      "2025.09",
+      "接任 Mila 科学总监。"
+    ]
+  ],
+  "works": [
+    [
+      "学术研究",
+      "研究怎样从多维观测中学习概率分布。"
+    ],
+    [
+      "科研组织",
+      "协调蒙特利尔高校、研究所与产业实验室的研究工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2011 · 论文",
+      "title": "The Neural Autoregressive Distribution Estimator",
+      "desc": "用神经网络表示多维数据中各变量之间的依赖关系。",
+      "url": "https://proceedings.mlr.press/v15/larochelle11a.html",
+      "together": []
+    },
+    {
+      "type": "2025 · 任命公告",
+      "title": "Mila 的科学总监交接",
+      "desc": "研究所公布拉罗谢尔的研究组织经历和履职时间。",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila",
+      "together": [
+        "laurent-charlin"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Mila 科学总监、蒙特利尔大学兼职教授",
+  "direct": 3
+}

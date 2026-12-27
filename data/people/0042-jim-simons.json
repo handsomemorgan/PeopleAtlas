@@ -1,0 +1,77 @@
+{
+  "name": "Jim Simons",
+  "zh": "吉姆·西蒙斯",
+  "hub": "纽约长岛",
+  "org": "Renaissance Technologies",
+  "orgZh": "文艺复兴科技",
+  "role": "已故创始人、前首席执行官",
+  "field": "量化投资",
+  "summary": "从微分几何研究转向使用数学模型交易，后来将大量资源投入基础科学。",
+  "education": "1958 年获麻省理工学院数学学士学位，1961 年获加州大学伯克利分校数学博士学位。",
+  "focus": "他曾领导石溪大学数学系，与陈省身合作发表几何学论文。离开大学后，西蒙斯把统计研究和计算方法带入投资，组织跨学科团队从市场数据中寻找可重复的模式。卸任公司首席执行官后，他把更多精力投入数学、物理和生命科学研究资助。",
+  "timeline": [
+    [
+      "1968",
+      "出任石溪大学数学系主任，任职十年。"
+    ],
+    [
+      "1974",
+      "与陈省身发表关于特征形式的论文。"
+    ],
+    [
+      "1978",
+      "创办 Monometrics，1982年更名为文艺复兴科技。"
+    ],
+    [
+      "1994",
+      "共同成立西蒙斯基金会。"
+    ],
+    [
+      "2010",
+      "卸任文艺复兴科技首席执行官。"
+    ],
+    [
+      "2024",
+      "5月10日逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "陈–西蒙斯理论",
+      "与陈省身合作的数学成果后来影响到几何学和理论物理。"
+    ],
+    [
+      "文艺复兴科技",
+      "以数据驱动的模型和协作研究组织交易，改变传统依靠个人判断的投资流程。"
+    ]
+  ],
+  "other": [
+    "Stony Brook University",
+    "Simons Foundation"
+  ],
+  "sources": [
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "基金会2024年5月公告",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+    }
+  ],
+  "photo": null,
+  "slug": "jim-simons",
+  "credit": {
+    "url": "https://www.simonsfoundation.org/wp-content/uploads/2026/03/JimStonyBrook.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    97,
+    98,
+    99
+  ],
+  "deceased": true
+}

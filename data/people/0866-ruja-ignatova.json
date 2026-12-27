@@ -1,0 +1,105 @@
+{
+  "slug": "ruja-ignatova",
+  "name": "Ruja Ignatova",
+  "zh": "鲁娅·伊格纳托娃",
+  "role": "联合创始人和主要宣传者。美国执法部门对其提出指控，合伙人的判决不解决其个人责任。",
+  "org": "OneCoin",
+  "orgZh": "维卡币",
+  "field": "投资骗局",
+  "hub": "索非亚",
+  "summary": "鲁娅·伊格纳托娃是 OneCoin 的联合创始人和主要对外发言人。她通过大会和网络演讲推广项目。美国检方就欺诈及洗钱等罪提出指控，她在 2017 年离开保加利亚后未在美国归案。合伙人的认罪和量刑只适用于其本人。",
+  "oids": [
+    256
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ruja Ignatova",
+      "url": "https://www.fbi.gov/wanted/topten/ruja-ignatova/%40%40download.pdf#page=1"
+    },
+    {
+      "title": "Ruja Ignatova Added to FBI’s Ten Most Wanted Fugitives List — FBI",
+      "url": "https://www.fbi.gov/news/stories/ruja-ignatova-added-to-fbis-ten-most-wanted-fugitives-list"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Multibillion-Dollar Cryptocurrency Scheme “One…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison"
+    },
+    {
+      "title": "Up to $5 Million Reward Offer for Information Leading to Arrest and/or Conviction of Cryptoc…",
+      "url": "https://2021-2025.state.gov/up-to-5-million-reward-offer-for-information-leading-to-arrest-and-or-conviction-of-cryptocurrency-fraudster-ruja-ignatova/"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Announces Compensation Process for OneCoin Fra…",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-compensation-process-onecoin-fraud-victims-funds-recovered"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Multi-Billion-Dollar Cryptocurrency Pyramid Sc…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin-pleads-guilty"
+    },
+    {
+      "title": "Compensation for Victims of OneCoin’s Cryptocurrency Investment Fraud — FBI",
+      "url": "https://www.fbi.gov/news/stories/compensation-for-victims-of-onecoin-cryptocurrency-investment-fraud"
+    },
+    {
+      "title": "Ruja Ignatova Promotes OneCoin at London Event — FBI",
+      "url": "https://www.fbi.gov/video-repository/ruja-cut-v2.mp4/view"
+    },
+    {
+      "title": "Southern District of New York | Bulgarian Woman Charged For Role In Multi-Billion-Dollar Cry…",
+      "url": "https://www.justice.gov/usao-sdny/pr/bulgarian-woman-charged-role-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin"
+    }
+  ],
+  "timeline": [
+    [
+      "2014",
+      "与格林伍德在保加利亚共同创办 OneCoin。"
+    ],
+    [
+      "2015.07",
+      "在网络活动中宣布进入美国市场。"
+    ],
+    [
+      "2017.10",
+      "美国联邦检方提出指控，法院签发逮捕令。同月她自索非亚前往雅典。"
+    ],
+    [
+      "2018.02",
+      "追加起诉书列出电信欺诈、证券欺诈及相关共谋等指控。"
+    ],
+    [
+      "2022.06",
+      "被列入美国联邦调查局十大通缉犯名单。"
+    ],
+    [
+      "2026.04",
+      "美国司法部公布 OneCoin 受害人补偿程序。"
+    ]
+  ],
+  "works": [
+    [
+      "公开推介",
+      "投资者被告知代币有独立的交易记录与价格基础。执法材料把这些承诺与内部记录做了对照。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · FBI 公告",
+      "title": "伊格纳托娃被列入通缉名单",
+      "desc": "公开材料梳理美国检方指控和后续程序。",
+      "url": "https://www.fbi.gov/news/stories/ruja-ignatova-added-to-fbis-ten-most-wanted-fugitives-list",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "OneCoin 联合创始人，受到美国刑事指控",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ruja_Ignatova_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "OneCoin Coporation"
+  },
+  "pic": "portraits/ruja-ignatova.jpg"
+}

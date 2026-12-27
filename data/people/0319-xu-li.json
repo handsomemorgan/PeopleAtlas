@@ -1,0 +1,169 @@
+{
+  "slug": "xu-li",
+  "name": "Xu Li",
+  "zh": "徐立",
+  "role": "联合创始人、董事会执行主席兼 CEO，曾在联想从事研究，负责集团战略和日常经营。",
+  "org": "SenseTime",
+  "orgZh": "商汤科技",
+  "field": "人工智能",
+  "hub": "香港 · 上海",
+  "summary": "徐立的研究从去掉照片里的细小纹理、恢复模糊的边缘入手。在港中文做博士后、在联想担任研究科学家之后，他进入商汤管理层。随着公司从视觉识别走向生成式模型，他把算力设施和对外模型服务一起纳入经营。",
+  "oids": [
+    304
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "68 商汤集团股份有限公司｜2025年报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700723_c.pdf#page=69"
+    },
+    {
+      "title": "徐立-上海交通大学计算机学院（网络空间安全学院、密码学院）",
+      "url": "https://cs.sjtu.edu.cn/jzhspjs/1389.html"
+    },
+    {
+      "title": "商汤投资者关系｜业绩、公告与股价信息（HK.00020）",
+      "url": "https://www.sensetime.com/cn/investor"
+    },
+    {
+      "title": "Image Smoothing via L0 Gradient Minimization",
+      "url": "https://www.cse.cuhk.edu.hk/~leojia/projects/L0smoothing/"
+    },
+    {
+      "title": "Unnatural L0 Sparse Representation for Natural Image Deblurring",
+      "url": "https://www.cse.cuhk.edu.hk/~leojia/projects/l0deblur/"
+    },
+    {
+      "title": "商汤2026上半年首次盈利 “一套模型+一座Token工厂+一套智能体管控系统”开创优质商业价值",
+      "url": "https://www.sensetime.com/cn/news/2026H1-results"
+    },
+    {
+      "title": "企业管治-投资者关系-SenseTime | 商汤科技",
+      "url": "https://www.sensetime.com/cn/investor_corp_governance"
+    },
+    {
+      "title": "引领AI汽车创新潮流，商汤绝影生成式AI汽车新品亮相上海车展",
+      "url": "https://www.sensetime.com/cn/news/51169486"
+    },
+    {
+      "title": "商汤科技发布SenseAuto绝影，构建共生共赢智能汽车产业新局",
+      "url": "https://www.sensetime.com/cn/news/56821"
+    },
+    {
+      "title": "SenseTime Successfully Listed on the Main Board of the Stock Exchange of Hong Kong",
+      "url": "https://sensetime.com/en/news/41164554"
+    },
+    {
+      "title": "商汤科技推出“日日新SenseNova”大模型体系，为行业提供创新引擎",
+      "url": "https://www.sensetime.com/cn/news/51166399"
+    },
+    {
+      "title": "讣告｜商汤科技创始人、著名人工智能科学家汤晓鸥教授去世",
+      "url": "https://www.sensetime.com/cn/news/51167394"
+    },
+    {
+      "title": "汤晓鸥先生告别仪式举行，各界人士送别",
+      "url": "https://www.sensetime.com/cn/news/51167407"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Single Image Haze Removal Using Dark Channel Prior",
+      "url": "https://mmlab.ie.cuhk.edu.hk/pdf/Single%20Image%20Haze%20Removal%20Using%20Dark%20Channel%20Prior.pdf#page=1"
+    },
+    {
+      "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html"
+    },
+    {
+      "title": "王曉剛博士為本公司的聯合創始人、執行董事、執行委員會成員、首席技術官以及執行副總裁(EVP)，自加入本集團，先後擔任首席科學家與首席技術官，並構建了自主可控的技術體系，為產品與應用提供…",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0904/2025090402174_c.pdf#page=6"
+    },
+    {
+      "title": "香港科创标杆奖项！商汤首席科学家林达华荣获中银香港科创奖",
+      "url": "https://www.sensetime.com/cn/news/51170608"
+    },
+    {
+      "title": "商汤集团 · 2021 年年报与行政总裁履历",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2022/0428/2022042802113_c.pdf#page=50"
+    }
+  ],
+  "timeline": [
+    [
+      "2004至2007",
+      "在上海交通大学先后取得计算机科学与工程学士、计算机工程硕士学位。"
+    ],
+    [
+      "2010",
+      "在香港中文大学取得博士学位，并开始博士后研究。"
+    ],
+    [
+      "2011",
+      "与卢策吾等人发表图像平滑论文，用优化方法保留重要轮廓。"
+    ],
+    [
+      "2013",
+      "与合作者研究图像去模糊。同年 8 月加入联想任研究科学家。"
+    ],
+    [
+      "2015",
+      "3 月结束联想任职，12 月获委任为商汤董事。"
+    ],
+    [
+      "2018.12",
+      "开始在上海交通大学担任兼职教授。"
+    ],
+    [
+      "2021.08",
+      "转任商汤执行董事。"
+    ],
+    [
+      "2023至2024",
+      "连续两年获得 SIGGRAPH Asia 时间检验奖。"
+    ],
+    [
+      "2026.08",
+      "介绍商汤如何用算力设施、模型和面向企业的智能体提供服务。"
+    ]
+  ],
+  "works": [
+    [
+      "计算成像",
+      "修图时要区分衣服边缘与布料纹理。徐立等人的图像平滑方法压低细小的明暗变化，同时保留对理解场景很重要的轮廓。"
+    ],
+    [
+      "模型服务",
+      "商汤 2026 年上半年报告把生成式 AI、视觉 AI 和创新业务分开披露。生成式 AI 已贡献约八成收入。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2011 · SIGGRAPH Asia 论文",
+      "title": "Image Smoothing via L0 Gradient Minimization",
+      "desc": "徐立等人用图像中非零梯度的数量来控制平滑程度。项目页提供原图、结果与应用示例。",
+      "url": "https://www.cse.cuhk.edu.hk/~leojia/projects/L0smoothing/",
+      "together": []
+    },
+    {
+      "type": "2013 · CVPR 论文",
+      "title": "Unnatural L0 Sparse Representation for Natural Image Deblurring",
+      "desc": "研究人员先求得便于估计模糊的中间图像，再尝试还原自然图像的细节。",
+      "url": "https://www.cse.cuhk.edu.hk/~leojia/projects/l0deblur/",
+      "together": []
+    },
+    {
+      "type": "2026 · 中期业绩",
+      "title": "从视觉识别到生成式 AI",
+      "desc": "徐立解释了集团如何组织模型、算力和面向企业的应用服务。报告还列出经调整业绩和国际财务报告准则数字。",
+      "url": "https://www.sensetime.com/cn/news/2026H1-results",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "上海交通大学计算机科学与工程学士、计算机工程硕士，香港中文大学计算机科学与工程博士。",
+  "headline": "商汤科技联合创始人、董事会执行主席兼 CEO",
+  "direct": 6
+}

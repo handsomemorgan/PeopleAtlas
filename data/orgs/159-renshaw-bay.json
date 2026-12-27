@@ -1,0 +1,127 @@
+{
+  "id": 159,
+  "name": "Renshaw Bay",
+  "zh": "伦敦信贷资管合伙企业",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "另类资产管理",
+  "state": "收缩",
+  "until": "2015",
+  "dead": false,
+  "changed": true,
+  "title": "银行收缩后出现的放贷窗口",
+  "story": "金融危机之后，银行重新衡量长期房地产贷款占用的资本。温拓思与两家投资机构组建独立团队，让愿意长期出资的机构承接部分信贷需求。创始人转任渣打后，房地产融资团队整体转到 GAM，结构化融资业务则逐步收尾。",
+  "refs": [
+    {
+      "title": "GAM acquires real estate finance business of Renshaw Bay | 10 Aug 2015 | en",
+      "url": "https://www.gam.com/en/news-articles/press-releases/corporate/gam-acquires-real-estate-finance-business-of-renshaw-bay"
+    },
+    {
+      "title": "Renshaw Bay LLP",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC362386/filing-history/MzE4NjQwMTU4OWFkaXF6a2N4/document#page=4"
+    },
+    {
+      "title": "Reinet Investments S.C.A. - Company Announcements",
+      "url": "https://reinet.com/investor-relations/company-announcements.html?id=45&view=article"
+    },
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "Reinet · 房地产融资基金的出资承诺",
+      "url": "https://s3-eu-west-1.amazonaws.com/s3.sourceafrica.net/documents/95785/reinet-investments-s-c-a-consolidated-unaudited.pdf#page=6"
+    },
+    {
+      "title": "Reinet · 2013 年报与 Renshaw Bay 投资",
+      "url": "https://dl.bourse.lu/dl?v=smae%2FSrOPSMGD+aPdIAPnHSc%2FIgFUSJHVIc7tiN1t7TSF6+3%2FYI67No4G32chmjaGkgFkXiEzn5ZBkHSu4K0SrRgG7RF4eCvj3LUHz9O7venUd+kumu2J+u2baQfCL%2FtQM296S11ohGEDz6gjqonfqtjTE4iQTCkMLgAVNeAg6Pyn1R0+gUpPlDDzryOtZ7OPFU%2FdrLlvyOpYWIanIrzmA%3D%3D#page=10"
+    },
+    {
+      "title": "英国公司注册处 · Renshaw Bay 合伙企业的基金管理资格",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC362386/filing-history/MzE4NjQwMTU4OWFkaXF6a2N4/document#page=14"
+    },
+    {
+      "title": "Reinet · 2016 年报中的业务出售与交易交割",
+      "url": "https://www.sharedata.co.za/data/010831/pdfs/REINET_ar_mar16.pdf#page=13"
+    }
+  ],
+  "links": [
+    157,
+    3,
+    31
+  ],
+  "metric": "2015 年 · 房地产融资团队转入 GAM",
+  "cast": [
+    {
+      "slug": "bill-winters",
+      "kind": "^",
+      "role": "创办人，牵头把金融危机后银行信贷业务的变化转化为另类投资机会。"
+    },
+    {
+      "slug": "jon-rickert",
+      "kind": "^",
+      "role": "带领房地产融资团队，业务出售后随团队加入 GAM。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "温拓思与 Reinet Fund、RIT Capital Partners 合作设立 Renshaw Bay。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2012.11",
+      "text": "出资人 Reinet 承诺投资房地产融资基金，瞄准银行缩减放贷后留下的商业地产融资缺口。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2013.04",
+      "text": "Reinet 向 Renshaw Bay 投入此前承诺的 200 万欧元。这笔公司投资与其认缴的房地产基金分开核算。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014.08.04",
+      "text": "合伙企业获准以另类投资基金管理人身份开展业务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2015年6月",
+      "text": "温拓思辞去合伙企业及集团董事职务，转往渣打。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2015年8月",
+      "text": "GAM 宣布收购房地产融资业务，交易涵盖团队、相关合约及客户关系。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2015.10.02",
+      "text": "房地产融资业务完成出售。Reinet 在次年年报中记下了这笔交易的交割日期。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2015年12月",
+      "text": "合伙企业停止担任另类投资基金管理人。递交英国公司注册处的报告还记录了结构化融资业务的收尾。",
+      "refs": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "thomas-wolf",
+  "name": "Thomas Wolf",
+  "zh": "托马斯·沃尔夫",
+  "role": "联合创始人兼首席科学家，推动开源模型工具和多机构研究协作。",
+  "org": "Hugging Face",
+  "orgZh": "Hugging Face 模型社区",
+  "field": "开源机器学习",
+  "hub": "纽约 · 巴黎",
+  "summary": "托马斯·沃尔夫从统计与量子物理进入专利行业，又把自己从小熟悉的编程带到语言模型研究中。他参与创建 Transformers 和 Datasets 两个库，帮助研究者共用模型与数据。近期他关心人工智能如何参与发现新的科学知识。",
+  "oids": [
+    288
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Thomas Wolf",
+      "url": "https://thomwolf.io/index.html"
+    },
+    {
+      "title": "Thomas Wolf | SXSW London 2025 Speakers",
+      "url": "https://www.sxswlondon.com/speakers/2025/thomas-wolf-2c868542"
+    },
+    {
+      "title": "Hugging Face rejoint Nvidia : deux X2003 au cœur de l’essor de l’IA ouverte - École polytech…",
+      "url": "https://www.polytechnique.edu/actualites/hugging-face-rejoint-nvidia-deux-x2003-au-coeur-de-lessor-de-lia-ouverte"
+    },
+    {
+      "title": "Transformers: State-of-the-Art Natural Language Processing",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "title": "Hugging Face: Open-Sourcing the Future of AI | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/clem-delangue-spotlight"
+    },
+    {
+      "title": "What is Hugging Face? | IBM",
+      "url": "https://www.ibm.com/think/topics/hugging-face"
+    },
+    {
+      "title": "Written Testimony of Clement Delangue",
+      "url": "https://huggingface.co/datasets/huggingface/policy-docs/resolve/refs%2Fpr%2F4/2023_HCSST_CongressionalTestimony.pdf#page=1"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "Introducing The World's Largest Open Multilingual Language Model: BLOOM",
+      "url": "https://huggingface.co/blog/bloom"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "Ex-Tesla Optimus scientist unveils European humanoid robot startup | Electrek",
+      "url": "https://electrek.co/2026/07/07/tesla-optimus-scientist-uma-humanoid-robot/"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "进入法国巴黎综合理工学院，与日后的合伙人肖蒙同届。"
+    ],
+    [
+      "研究阶段",
+      "在索邦大学完成统计与量子物理博士研究。"
+    ],
+    [
+      "2011至2017",
+      "在巴黎从事欧洲专利代理工作，为初创企业与大型公司处理知识产权事务。"
+    ],
+    [
+      "2016",
+      "参与创办 Hugging Face。"
+    ],
+    [
+      "2018",
+      "团队将 BERT 移植到 PyTorch 并公开代码。"
+    ],
+    [
+      "2020",
+      "以第一作者身份发表 Transformers 软件论文。"
+    ]
+  ],
+  "works": [
+    [
+      "模型工具",
+      "研究者在一套接口里更换模型，就能在相同任务和数据上比较结果。公开实现也让实验室之外的工程师有机会复用新方法。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · EMNLP",
+      "title": "Transformers · 自然语言处理工具库",
+      "desc": "沃尔夫等人介绍预训练模型的统一接口、下载、微调和部署流程。",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/",
+      "together": [
+        "clement-delangue",
+        "julien-chaumond"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "法国巴黎综合理工学院 2003 级，索邦大学统计与量子物理博士，巴黎第一大学法律学位。",
+  "headline": "Hugging Face 联合创始人兼首席科学家",
+  "direct": 5
+}

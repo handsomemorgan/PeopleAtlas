@@ -1,0 +1,127 @@
+{
+  "id": 91,
+  "name": "Davis Polk & Wardwell",
+  "zh": "达维律师事务所",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "法律服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从铁路重组到跨境证券发行",
+  "story": "美国铁路建设依赖巨额债券和股权融资，企业遇到困难时又要协调银行与债权人。为摩根等金融家处理这些事务，让达维长期参与资本市场。业务后来延伸到大型企业并购和跨境上市，律师及交易所的专业团队也会相互流动。",
+  "refs": [
+    {
+      "title": "Francis N. Bangs - Historical Society of the New York Courts",
+      "url": "https://history.nycourts.gov/figure/francis-bangs/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Company Overview & News",
+      "url": "https://www.forbes.com/companies/davis-polk-wardwell/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/davis-polk-wardwell"
+    },
+    {
+      "title": "Geekplus HK$2.71 billion IPO and HKEX listing | Davis Polk",
+      "url": "https://www.davispolk.com/experience/geekplus-hk-2-71-billion-ipo-and-hkex-listing"
+    },
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "MiniMax concurrent HK$16.04 billion placement of shares and convertible bonds | Davis Polk",
+      "url": "https://www.davispolk.com/experience/minimax-concurrent-hk-16-04-billion-placement-shares-and-convertible-bonds"
+    },
+    {
+      "title": "Change in Senior Executive",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2019/191011_changese_e.pdf#page=1"
+    }
+  ],
+  "links": [
+    89,
+    3,
+    85
+  ],
+  "metric": "1999 年 · 参与埃克森和美孚合并",
+  "cast": [
+    {
+      "slug": "francis-n-bangs",
+      "kind": "!",
+      "role": "早期创办律师，开启律所在纽约的商业法律业务。"
+    },
+    {
+      "slug": "francis-lynde-stetson",
+      "kind": "!",
+      "role": "曾作为摩根的重要法律顾问，参与铁路与大型控股公司安排。"
+    },
+    {
+      "slug": "bonnie-chan",
+      "kind": "-",
+      "role": "香港办公室前合伙人，负责资本市场业务，2020 年回到港交所。"
+    },
+    {
+      "slug": "j-p-morgan",
+      "kind": "?",
+      "role": "金融家和早期重要客户，委托律师处理铁路投资与重组。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1849",
+      "text": "弗朗西斯·班斯在纽约开始执业，成为律所追溯的起点。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1901",
+      "text": "弗朗西斯·斯泰森为摩根参与组建铁路控股公司 Northern Securities，交易随后遭遇反垄断诉讼。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "为埃克森与美孚合并提供法律服务。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2010–2019",
+      "text": "陈翊庭在香港任合伙人，专注资本市场与证券监管。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "律所参与极智嘉在香港的首次公开发行项目。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "担任大模型公司 MiniMax 在香港首次公开发行的法律顾问。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "律所披露，再次协助 MiniMax 配售 3,560 万股新股并同步发行可转换债券，两项合计约 160.4 亿港元。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

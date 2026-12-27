@@ -1,0 +1,116 @@
+{
+  "slug": "qian-zhiya",
+  "name": "Qian Zhiya",
+  "zh": "钱治亚",
+  "role": "联合创始人、首任 CEO，参与开店和扩张，2020 年 5 月被解除 CEO 职务。",
+  "org": "Luckin Coffee",
+  "orgZh": "瑞幸咖啡",
+  "field": "连锁咖啡",
+  "hub": "厦门",
+  "summary": "钱治亚把经营出行服务的经验带入连锁咖啡行业。她从北京的试营业门店起步，领导瑞幸走到纳斯达克上市。离开瑞幸后，她又在库迪咖啡参与经营。两次创业有部分团队交集，企业及治理记录各自独立。",
+  "oids": [
+    362
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "王百因退出，钱治亚担任库迪咖啡法定代表人|财务造假|陆正耀|郭谨一|瑞幸咖啡|董事长_手机新浪网",
+      "url": "https://news.sina.cn/2022-10-19/detail-imqmmthc1400061.d.html"
+    },
+    {
+      "title": "Luckin Coffee Announces Changes to Board of Directors and Senior Management | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-changes-board-directors-and-senior"
+    },
+    {
+      "title": "​瑞幸咖啡创始人钱治亚卸任瑞幸咖啡（中国）法定代表人",
+      "url": "https://m.bjnews.com.cn/detail/159264520615284.html"
+    },
+    {
+      "title": "Luckin Coffee Inc. Announces Pricing of Initial Public Offering | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-inc-announces-pricing-initial-public-offering/"
+    },
+    {
+      "title": "财新商务频道 · 瑞幸早期内测与门店试营业记录",
+      "url": "https://promote.caixin.com/2019-05-20/101417584.html"
+    },
+    {
+      "title": "瑞幸咖啡 · 2025 财年 20-F 年报中的调查、退市及管理层记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm"
+    },
+    {
+      "title": "瑞幸咖啡 · 2020 年 7 月特别委员会调查结果",
+      "url": "https://investor.luckincoffee.com/static-files/2216af79-25a8-4bbd-bb8b-6f27731d30b1#page=4"
+    },
+    {
+      "title": "Luckin Coffee Announces Withdrawal of its Request for Nasdaq Hearing | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-withdrawal-its-request-nasdaq-hearing/"
+    },
+    {
+      "title": "Luckin Coffee Agrees to Pay $180 Million Penalty to Settle Accounting Fraud Charges",
+      "url": "https://www.sec.gov/newsroom/press-releases/2020-319"
+    },
+    {
+      "title": "Luckin Coffee Successfully Emerges from All Bankruptcy Proceedings | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-successfully-emerges-all-bankruptcy-proceedings/"
+    },
+    {
+      "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "曾任神州优车集团首席运营官。"
+    ],
+    [
+      "2017",
+      "参与创办瑞幸咖啡，担任 CEO。"
+    ],
+    [
+      "2019.05",
+      "瑞幸在纳斯达克挂牌交易。"
+    ],
+    [
+      "2020.05",
+      "瑞幸董事会解除其 CEO 职务。"
+    ],
+    [
+      "2022.10",
+      "据《新京报》，出任库迪咖啡（天津）有限公司法定代表人，兼任执行董事、经理。"
+    ]
+  ],
+  "works": [
+    [
+      "瑞幸启动",
+      "负责早期门店试营业和连锁业务扩张。"
+    ],
+    [
+      "库迪咖啡",
+      "参与新品牌组建及经营管理。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 公司公告",
+      "title": "CEO 的交接",
+      "desc": "核对免职、代理任命和公告生效的不同日期。",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-changes-board-directors-and-senior",
+      "together": [
+        "guo-jinyi"
+      ]
+    },
+    {
+      "type": "2022 · 企业报道",
+      "title": "从瑞幸到库迪",
+      "desc": "《新京报》根据企业变更信息报道钱治亚在新公司的职务。",
+      "url": "https://news.sina.cn/2022-10-19/detail-imqmmthc1400061.d.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "零售创业、门店运营",
+  "headline": "瑞幸咖啡联合创始人、首任 CEO，库迪咖啡经营者",
+  "direct": 5
+}

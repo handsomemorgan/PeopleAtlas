@@ -1,0 +1,103 @@
+{
+  "slug": "carl-ferrer",
+  "name": "Carl Ferrer",
+  "zh": "卡尔·费勒",
+  "role": "原 CEO，2018 年认罪，后来出庭作证，2025 年被判缓刑。",
+  "org": "Backpage",
+  "orgZh": "分类广告平台 Backpage",
+  "field": "分类广告",
+  "hub": "菲尼克斯",
+  "summary": "费勒担任 Backpage 的 CEO，参与经营分类广告平台。接受刑事追诉后，他承认与平台业务及资金处置有关的罪名，随后配合调查并作为证人出庭。量刑时法院单独处理了他的案件。",
+  "oids": [
+    367
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国参议院 · 2017 年 Backpage 平台调查报告",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Backpage%20Report%202017.01.10%20FINAL.pdf#page=46"
+    },
+    {
+      "title": "Case 2:18-cr-00422-DJH Document 2063 Filed 04/23/24 Page 3 of 73",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-azd-2_18-cr-00422/pdf/USCOURTS-azd-2_18-cr-00422-35.pdf#page=3"
+    },
+    {
+      "title": "District of Arizona | Backpage Principals Convicted of $500M Prostitution Enterprises Promot…",
+      "url": "https://www.justice.gov/usao-az/pr/backpage-principals-convicted-500m-prostitution-enterprises-promotion-scheme"
+    },
+    {
+      "title": "Former Backpage CEO gets three years of probation after testifying at trial about site's sex ads",
+      "url": "https://apnews.com/article/bebc9b7a90154d195ce614c689a70e6c"
+    },
+    {
+      "title": "费勒的代理律所 · 2025 年 9 月量刑记录",
+      "url": "https://hwglaw.com/2025/09/10/hwg-secures-landmark-sentencing-result-in-high-profile-backpage-com-prosecution/"
+    },
+    {
+      "title": "美国参议院 · 关于 Backpage 广告业务的调查材料",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/PSIActivities115th.pdf#page=89"
+    },
+    {
+      "title": "Office of Public Affairs | Three Owners of Notorious Prostitution Website Backpage Sentenced",
+      "url": "https://www.justice.gov/archives/opa/pr/three-owners-notorious-prostitution-website-backpagecom-sentenced"
+    },
+    {
+      "title": "美国亚利桑那联邦检察官办公室 · 莱西等人案件进度",
+      "url": "https://www.justice.gov/usao-az/us-v-michael-lacey"
+    },
+    {
+      "title": "Central District of California | Justice Department Agrees to $215 Million Settlement Agreem…",
+      "url": "https://www.justice.gov/usao-cdca/pr/justice-department-agrees-215-million-settlement-agreement-related-assets-internet"
+    },
+    {
+      "title": "美国司法部 · 受害者补偿程序启动公告",
+      "url": "https://www.justice.gov/opa/pr/us-department-justice-announces-compensation-process-victims-trafficked-through-backpagecom"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "参与在线分类广告业务，后来出任 CEO。"
+    ],
+    [
+      "2017",
+      "参议院调查聚焦网站如何审核广告。"
+    ],
+    [
+      "2018.04",
+      "认罪，网站被查封。"
+    ],
+    [
+      "此后",
+      "配合执法机关，并在其他被告受审时提供证词。"
+    ],
+    [
+      "2025.09",
+      "被判三年缓刑，并须支付 4 万美元赔偿。"
+    ]
+  ],
+  "works": [
+    [
+      "平台经营",
+      "管理在线分类广告服务。"
+    ],
+    [
+      "出庭作证",
+      "认罪后通过证词说明公司和业务运作情况。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 法院报道",
+      "title": "原 CEO 的量刑结果",
+      "desc": "美联社记录费勒受审、作证和判罚经过。",
+      "url": "https://apnews.com/article/bebc9b7a90154d195ce614c689a70e6c",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "分类广告、平台治理",
+  "headline": "Backpage 原 CEO",
+  "direct": 5
+}

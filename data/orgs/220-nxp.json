@@ -1,0 +1,157 @@
+{
+  "id": 220,
+  "name": "NXP",
+  "zh": "恩智浦半导体",
+  "other": [],
+  "hub": "europe",
+  "city": "埃因霍温",
+  "field": "汽车与嵌入式芯片",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "飞利浦与摩托罗拉的芯片业务在此合流",
+  "story": "飞利浦的半导体团队擅长混合信号、射频和安全连接。摩托罗拉拆出的飞思卡尔则有汽车微控制器和嵌入式处理器积累。两家公司合并后，恩智浦能同时参与车内通信、处理、感知和安全认证，客户也从单个元件采购转向平台选型。",
+  "refs": [
+    {
+      "title": "NXP History",
+      "url": "https://www.nxp.com/company/about-nxp/history%3ANXP-HISTORY"
+    },
+    {
+      "title": "NXP History: A Timeline at Our 15 Year Anniversary",
+      "url": "https://www.nxp.com/docs/en/supporting-information/NXP-TIMELINE-15-YEAR.pdf#page=1"
+    },
+    {
+      "title": "恩智浦 · 在美上市与早期股权结构",
+      "url": "https://investors.nxp.com/static-files/a35380cd-97f9-4eeb-aaae-1d4fea424d0d#page=7"
+    },
+    {
+      "title": "NXP and Freescale Announce Completion of Merger | NXP Semiconductors",
+      "url": "https://investors.nxp.com/news-releases/news-release-details/nxp-and-freescale-announce-completion-merger/"
+    },
+    {
+      "title": "NXP Semiconductors Reports First Quarter 2025 Results, Announces Management Transition | NXP…",
+      "url": "https://media.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-first-quarter-2025-results-announces"
+    },
+    {
+      "title": "恩智浦 · 股东大会资料与 CEO 交接",
+      "url": "https://investors.nxp.com/static-files/e40616e6-f8d1-4356-a622-271b16069356#page=46"
+    },
+    {
+      "title": "Motorola Completes Separation of Freescale Semiconductor",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/investors/doc_downloads/StockOwnership_CompanyActions/12-02-04-press-release-motorola-completes-separation-of-freescale-semiconductor.pdf#page=1"
+    },
+    {
+      "title": "ASM International appoints Frans van Houten as temporary advisor",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312509058245/dex991.htm"
+    },
+    {
+      "title": "(Chief Financial",
+      "url": "https://investors.nxp.com/static-files/7a47bd6b-8baf-4a4e-86ad-d0d33e9b52f4#page=2"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "European Commission - Brussels Economic Forum 2024 - Peter Carlsson",
+      "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2024/speakers/carlsson.html"
+    },
+    {
+      "title": "恩智浦 · 2026 年第三季度业绩",
+      "url": "https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results/"
+    }
+  ],
+  "links": [
+    219,
+    18,
+    224,
+    19
+  ],
+  "metric": "2015 年 · 飞思卡尔并入",
+  "cast": [
+    {
+      "slug": "rick-clemmer",
+      "kind": "^",
+      "role": "前 CEO，负责上市后的业务调整，并主导飞思卡尔交易。"
+    },
+    {
+      "slug": "kurt-sievers",
+      "kind": "^",
+      "role": "由汽车芯片业务成长为 CEO，推动汽车电子和工业平台整合。"
+    },
+    {
+      "slug": "rafael-sotomayor",
+      "kind": "*",
+      "role": "曾领导安全连接与边缘处理业务，2025 年接任 CEO。"
+    },
+    {
+      "slug": "lisa-su",
+      "kind": "?",
+      "role": "曾负责合并前飞思卡尔的网络与多媒体业务，她在两家公司合并前已离开。"
+    },
+    {
+      "slug": "frans-van-houten",
+      "kind": "^",
+      "role": "曾主管飞利浦半导体，在业务分拆后出任恩智浦 CEO，2008 年底完成交棒。"
+    },
+    {
+      "slug": "peter-carlsson",
+      "kind": "-",
+      "role": "曾负责采购与外包，并在新加坡承担区域管理职务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1955",
+      "text": "飞利浦在荷兰奈梅亨开设早期芯片生产设施。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "飞利浦半导体业务独立为 NXP，私募股权财团取得多数权益。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "恩智浦在美国完成首次公开发行。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "完成与飞思卡尔的合并，扩大汽车和工业芯片业务。",
+      "refs": [
+        4,
+        1
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "库尔特·西弗斯接替里克·克莱默执掌公司。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "10 月，拉斐尔·索托马约尔接任 CEO，前任结束在公司约三十年的职业生涯。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "第三季度营收约 38 亿美元，同比增长 19%。公司将增长归因于汽车、工业芯片和数据中心业务。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

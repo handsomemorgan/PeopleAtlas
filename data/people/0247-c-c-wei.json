@@ -1,0 +1,135 @@
+{
+  "slug": "c-c-wei",
+  "name": "C. C. Wei",
+  "zh": "魏哲家",
+  "role": "从制造运营走向公司管理，接任 CEO、董事长，推进海外建厂和先进制程。",
+  "org": "TSMC",
+  "orgZh": "台积电",
+  "field": "晶圆代工",
+  "hub": "新竹",
+  "summary": "魏哲家的技术起点是逻辑与静态存储器工艺。在台积电，他经历了南部厂区运营、成熟技术管理和业务开发三个岗位，既接触良率、交期等生产问题，也参与判断客户会为哪一代工艺下订单。",
+  "oids": [
+    38
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "经营团队 - 台湾积体电路制造股份有限公司",
+      "url": "https://www.tsmc.com/schinese/aboutTSMC/executives"
+    },
+    {
+      "title": "Ten Years of Progress at TSMC (1)",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/1996/annual1996.pdf#page=8"
+    },
+    {
+      "title": "Company Info - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/company_profile"
+    },
+    {
+      "title": "30 Years of TSMC",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2016/e_11_0.pdf#page=3"
+    },
+    {
+      "title": "TSMC 2025 Annual Report Website",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html"
+    },
+    {
+      "title": "Executives - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/executives"
+    },
+    {
+      "title": "TSMC Arizona - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "TSMC Annual Report 2018",
+      "url": "https://investor.tsmc.com/static/annualReports/2018/english/pdf/2018_tsmc_ar_e_ch3.pdf#page=11"
+    },
+    {
+      "title": "MediaTek Announces Dr. Lih Shyng (Rick) Tsai as the Co-CEO",
+      "url": "https://www.mediatek.com/press-room/mediatek-announces-dr-lih-shyng-rick-tsai-officially-takes-the-office-of-co-ceo-on-1-june-2017"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "Low power device technology with SiGe channel, HfSiON, and poly-Si gate",
+      "url": "https://research.tsmc.com/page/logic/102.html"
+    },
+    {
+      "title": "FAQ - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://investor.tsmc.com/english/faq"
+    },
+    {
+      "title": "TSMC Board of Directors Unanimously Re-elects Dr. Morris Chang as Chairman",
+      "url": "https://pr.tsmc.com/english/news/1555"
+    },
+    {
+      "title": "TSMC Dr. Morris Chang Announces Retirement in June 2018. Future Dual Leadership Will Be Mark…",
+      "url": "https://pr.tsmc.com/english/news/1938"
+    },
+    {
+      "title": "TSMC Shareholders Elect Board of Directors; Board of Directors Unanimously Elects Dr. C.C. W…",
+      "url": "https://pr.tsmc.com/schinese/news/3148"
+    },
+    {
+      "title": "TSMC Debuts A13 Technology at 2026 North America Technology Symposium",
+      "url": "https://pr.tsmc.com/english/news/3302"
+    },
+    {
+      "title": "TSMC Reports Third Quarter EPS of NT$29.43",
+      "url": "https://pr.tsmc.com/english/news/3346"
+    },
+    {
+      "title": "台積公司2026年11月營收報告",
+      "url": "https://pr.tsmc.com/chinese/news/3361"
+    }
+  ],
+  "timeline": [
+    [
+      "1998",
+      "从新加坡特许半导体加入台积电，此前曾任职意法半导体。"
+    ],
+    [
+      "2009",
+      "转任业务开发高级主管。"
+    ],
+    [
+      "2012",
+      "出任共同营运长。"
+    ],
+    [
+      "2013.11",
+      "与刘德音共同担任执行长。"
+    ],
+    [
+      "2018.06",
+      "出任总裁。"
+    ],
+    [
+      "2024.06",
+      "当选董事长并续任总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "晶圆厂运营",
+      "曾负责南部厂区运营和主流技术业务，协调客户所需工艺与各厂生产能力。"
+    ],
+    [
+      "海外生产",
+      "在美国与日本扩展制造据点期间担任公司经营负责人。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "台湾交通大学电机工程学士、硕士，耶鲁大学电机工程博士。",
+  "headline": "董事长兼总裁",
+  "direct": 1
+}

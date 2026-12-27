@@ -1,0 +1,131 @@
+{
+  "id": 73,
+  "name": "Posterous",
+  "zh": "邮件博客 Posterous",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "内容平台",
+  "state": "关停",
+  "until": "2013",
+  "dead": true,
+  "changed": false,
+  "title": "发一封邮件就能发布博客",
+  "story": "创始人让邮箱兼任内容编辑器，照片和文字发出后即可生成文章。智能手机普及后，用户越来越多地在社交应用内发布内容。Twitter 收购团队后把人员调入自己的产品，独立站点给用户留下了导出存档的窗口。",
+  "refs": [
+    {
+      "title": "About Me - garry's posthaven",
+      "url": "https://blog.garrytan.com/about-me"
+    },
+    {
+      "title": "Posterous: Dead simple blogs by email",
+      "url": "https://www.ycombinator.com/companies/posterous"
+    },
+    {
+      "title": "Posterous Will Shut Down On April 30th, Co-Founder Garry Tan Launches Posthaven To Save Your…",
+      "url": "https://techcrunch.com/2013/02/15/posterous-will-shut-down-on-april-30th-co-founder-garry-tan-launches-posthaven-to-save-your-sites/"
+    },
+    {
+      "title": "Twitter Acquires Simplified Blogging Platform Posterous | BetaKit",
+      "url": "https://betakit.com/twitter-acquires-simplified-blogging-platform-posterous/"
+    },
+    {
+      "title": "Welcome Alda and Brett. – View from Initialized",
+      "url": "https://blog.initialized.com/2017/06/welcome-alda-and-brett-the-initialized-team-is-leveling-up/"
+    },
+    {
+      "title": "Redpoint Invests $4.4 Million In Fast Growing Posterous | TechCrunch",
+      "url": "https://techcrunch.com/2010/03/05/redpoint-invests-4-4-million-in-fast-growing-posterous/"
+    },
+    {
+      "title": "Posterous Launches Posterous Groups, A Simple Discussion Tool, And Android App | TechCrunch",
+      "url": "https://techcrunch.com/2010/12/15/posterous/"
+    },
+    {
+      "title": "Posterous 2.0 Is A Group Sharing App With A Website Attached | TechCrunch",
+      "url": "https://techcrunch.com/2011/03/02/posterous-2-0/"
+    },
+    {
+      "title": "Posterous Finds A Home In The Arms Of Twitter | TechCrunch",
+      "url": "https://techcrunch.com/2012/03/12/posterous-finds-a-home-in-the-arms-of-twitter/"
+    }
+  ],
+  "links": [
+    16,
+    72,
+    164,
+    15
+  ],
+  "metric": "2013 年 4 月 · 博客服务停止",
+  "cast": [
+    {
+      "slug": "garry-tan",
+      "kind": "^",
+      "role": "联合创始人、设计师和工程师，参与把邮件内容转成公开网页的产品设计。"
+    },
+    {
+      "slug": "sachin-agarwal",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，主导发布工具的开发，在出售后加入 Twitter。"
+    },
+    {
+      "slug": "brett-gibson",
+      "kind": "-",
+      "role": "参与创办和开发早期博客平台，后来创办 Posthaven。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2008",
+      "text": "夏季进入 YC，推出通过电子邮件发布博客的服务。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2010.03",
+      "text": "获得 Redpoint Ventures 的 440 万美元投资。团队让用户通过电子邮件发布内容，也能绑定独立域名。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2010.12",
+      "text": "发布 Posterous Groups，用熟悉的邮件往来组织群组讨论，开始探索个人博客之外的分享场景。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "推出 Posterous Spaces，区分公开发布和面向特定群组的分享。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2012.03.12",
+      "text": "被 Twitter 收购，团队加入收购方。",
+      "refs": [
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2013.02.15",
+      "text": "团队预告停止服务，建议用户提前申请导出自己的站点。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2013.04.30",
+      "text": "网站按计划停止服务。被收购一年后，独立博客产品走到终点。",
+      "refs": [
+        3
+      ]
+    }
+  ]
+}

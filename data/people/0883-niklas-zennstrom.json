@@ -1,0 +1,119 @@
+{
+  "slug": "niklas-zennstrom",
+  "name": "Niklas Zennström",
+  "zh": "尼克拉斯·曾斯特罗姆",
+  "role": "通过 Atomico 参与早期筹建和投资，也是弗里斯早年的 Skype 创业伙伴。",
+  "org": "Rdio",
+  "orgZh": "在线音乐 Rdio",
+  "field": "音乐订阅",
+  "hub": "旧金山",
+  "summary": "曾斯特罗姆从北欧电信业出发，和弗里斯先后把文件与语音放上互联网。作为 Skype 的 CEO，他需要让普通电脑使用者也能完成跨国通话。此后他把企业经营经验用于投资欧洲技术创始人。",
+  "oids": [
+    354
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Niklas Zennström",
+      "url": "https://hmgroup.com/content/dam/hmgroup/groupsite/documents/masterlanguage/Corporate%20Governance/Annual%20General%20Meetings/2017/Information%20about%20members%20of%20the%20Board%20of%20Directors%20proposed%20by%20the%20Nomination%20Committee%20of%20H%20%26%20M%20Hennes%20%26%20Mauritz%20AB%202017.pdf#page=7"
+    },
+    {
+      "title": "Janus Friis - IT-iværksætter - Karriere - Lex",
+      "url": "https://lex.dk/Janus_Friis"
+    },
+    {
+      "title": "Music Startup Rdio Kicks Off US Launch: A Chat With Founders And Management | TechCrunch",
+      "url": "https://techcrunch.com/2010/06/03/rdio-us-launch/"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Rdio now open to all, streams music to any device - Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2010/08/streaming-music-service-rdio-goes-public-with-more-selection/"
+    },
+    {
+      "title": "Cumulus takes stake in music-streaming service Rdio - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-cumulus-rdio-free-service-20130916-story.html"
+    },
+    {
+      "title": "Rdio owed $220 million to creditors when it filed for bankruptcy - Digital Trends",
+      "url": "https://www.digitaltrends.com/music/rdio-owed-220-million-when-it-filed-for-bankruptcy/"
+    },
+    {
+      "title": "Rdio goes bust owing Sony Music $2.4m and Shazam $1.2m - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/rdio-goes-bust-owing-sony-music-2-4m-shazam-1-2m/"
+    },
+    {
+      "title": "Pandora · 2015 年 11 月 16 日签署 Rdio 收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027615000046/p-1116158xk.htm"
+    },
+    {
+      "title": "Pandora · 证券申报文件中的 Rdio 停服日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027618000019/p-12312017x10k.htm"
+    },
+    {
+      "title": "Pandora · 2016 年报中对 Rdio 的收购会计处理",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027617000011/p-12312016x10k.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1990年代",
+      "从事接入网络和电信业务，与弗里斯在 Tele2 相识。"
+    ],
+    [
+      "2000",
+      "共同开发文件共享服务 KaZaA。"
+    ],
+    [
+      "2002–2007",
+      "担任 Skype 创始 CEO，产品在 2003 年上线。"
+    ],
+    [
+      "2005",
+      "Skype 出售给 eBay。"
+    ],
+    [
+      "此后",
+      "在伦敦领导自己创办的风险投资机构 Atomico。"
+    ],
+    [
+      "2010",
+      "通过 Atomico 参与 Rdio 早期筹建与融资。"
+    ]
+  ],
+  "works": [
+    [
+      "网络通话",
+      "领导 Skype 早期产品和全球推广。"
+    ],
+    [
+      "Atomico",
+      "以欧洲为重点，支持技术创业公司和跨国扩张。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "董事履历",
+      "title": "接入网络、Skype 与 Atomico",
+      "desc": "H&M 集团披露其教育、企业经营和董事经历。",
+      "url": "https://hmgroup.com/content/dam/hmgroup/groupsite/documents/masterlanguage/Corporate%20Governance/Annual%20General%20Meetings/2017/Information%20about%20members%20of%20the%20Board%20of%20Directors%20proposed%20by%20the%20Nomination%20Committee%20of%20H%20%26%20M%20Hennes%20%26%20Mauritz%20AB%202017.pdf#page=7",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "瑞典乌普萨拉大学工商管理与工程物理双学位。",
+  "focus": "互联网通信、风险投资",
+  "headline": "Skype 联合创始人、Atomico 创始人",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Niklas_Zennstr%C3%B6m_2008.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Eirik Solheim"
+  },
+  "pic": "portraits/niklas-zennstrom.jpg"
+}

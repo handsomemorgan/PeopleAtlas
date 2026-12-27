@@ -1,0 +1,135 @@
+{
+  "slug": "john-macleod",
+  "name": "John Macleod",
+  "zh": "约翰·麦克劳德",
+  "role": "生理学教授，提供实验条件和研究指导，与班廷共同获奖。",
+  "org": "University of Toronto",
+  "orgZh": "多伦多大学",
+  "field": "高等教育与科研",
+  "hub": "多伦多",
+  "summary": "麦克劳德在糖类代谢领域已有多年研究。班廷来访后，他提供实验室、研究助手和学术指导，随后参与解释结果、组织学术交流，并协助管理早期胰岛素相关事宜。",
+  "oids": [
+    212
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Biography of John James Rickard Macleod (1876-1935) · The Discovery and Early Development of…",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/macleod"
+    },
+    {
+      "title": "JJR Macleod FRS – Aberdeen Medico-Chirurgical Society",
+      "url": "https://med-chi.co.uk/heritage/archive/people/jjr-macleod/"
+    },
+    {
+      "title": "The Nobel Prize of Physiology or Medicine, 1923: controversies on the discovery of the antid…",
+      "url": "https://link.springer.com/article/10.1007/s00592-023-02098-9"
+    },
+    {
+      "title": "Frederick Banting, Charles Best, James Collip, and John Macleod | Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/frederick-banting-charles-best-james-collip-and-john-macleod/"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "1918",
+      "从西储大学转到多伦多大学，担任生理学教授。"
+    ],
+    [
+      "1920",
+      "与班廷讨论其研究设想。"
+    ],
+    [
+      "1921–22",
+      "组织跨学科合作，后担任多伦多大学胰岛素委员会秘书。"
+    ],
+    [
+      "1923",
+      "与班廷共同获诺贝尔生理学或医学奖，将自己的奖金与科利普分享。"
+    ],
+    [
+      "1928",
+      "回到阿伯丁大学任教。"
+    ],
+    [
+      "1935",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "研究组织",
+      "把临床问题引入生理学研究团队，组织结果讨论、学术发表和跨机构协调。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "大学档案 · 科学史",
+      "title": "Biography of John James Rickard Macleod",
+      "desc": "结合研究团队的分工、委员会档案和后续任教经历，回顾他的组织与学术贡献。",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/macleod",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在苏格兰阿伯丁大学接受医学教育。",
+  "headline": "生理学家、诺贝尔奖得主",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:J.J.R._Macleod_ca._1928.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/john-macleod.png"
+}

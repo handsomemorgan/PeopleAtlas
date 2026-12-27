@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>人物经纬 · 全球星图 — People Atlas</title>
+<meta name="description" content="走进硅谷、华尔街和全球产业星系，追溯公司兴衰、关键决策和人物履历。">
+<meta name="theme-color" content="#050916">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23071428'/%3E%3Cellipse cx='20' cy='20' rx='18' ry='7' stroke='%23a0dfff' fill='none' transform='rotate(-32 20 20)'/%3E%3Cpath fill='white' d='M20 4L23 17 32 20 23 23 20 36 17 23 8 20 17 17Z'/%3E%3C/svg%3E">
+<!--PRE-->
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="boot" role="status">
+<div class="glide"><i></i><i></i><i></i></div>
+<b>人物经纬</b>
+<span id="bootlabel">正在展开星图</span>
+<noscript><style>#bootlabel{display:none}</style>请开启 JavaScript 以浏览互动星图。</noscript>
+<a hidden href="./" id="bootretry">重新载入</a>
+</div>
+<script>
+setTimeout(function(){
+  var b=document.getElementById('bootretry');
+  if(b){b.href=location.pathname+location.hash;b.onclick=function(){location.reload();return false};b.hidden=false}
+},15000);
+</script>
+<div id="cosmos" aria-hidden="true"><div id="far"></div><div id="nebula"></div></div>
+<header id="bar">
+<a class="brand" href="#map" aria-label="人物经纬首页">
+<svg viewBox="0 0 62 62" aria-hidden="true">
+<defs><linearGradient id="silver" x1="0" y1="1" x2=".95" y2=".2"><stop stop-color="#5194ed"/><stop offset=".56" stop-color="#ccedff"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
+<g transform="rotate(-34 31 31)" stroke="url(#silver)" fill="none"><circle cx="31" cy="31" r="20" stroke-width="1.7" stroke-dasharray="46 16.83" stroke-dashoffset="-8.4"/><ellipse cx="31" cy="31" rx="31" ry="9" stroke-width="1.7"/><path d="M0 31c3 8 57 14 62 0" stroke-width="1.4"/><circle cx="9" cy="37.5" r="2.4" fill="white" stroke="none"/></g><path fill="url(#silver)" d="M31 9c1 16 3.3 19.8 14 22C34 33 32 36 31 53c-1.3-17-3.4-20-14-22C28 29 30.1 25 31 9Z"/><circle cx="50" cy="12" r="1.85" fill="white"/>
+</svg><span>人物经纬<small>PEOPLE ATLAS</small></span>
+</a>
+<nav aria-label="主要功能"></nav>
+<div class="tools"><button id="find" aria-label="搜索人物、公司或事件"></button><button id="help" class="iconbtn" title="星图指南与收录说明" aria-label="星图指南与收录说明"></button></div>
+</header>
+<main id="atlas" aria-label="探索星图">
+<div id="view">
+<div id="stage" tabindex="0" aria-label="可拖动星图。方向键平移，加减键缩放，回车进入，按 Esc 返回。">
+<canvas id="chart" aria-hidden="true"></canvas>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div id="labels"></div>
+</div>
+<div id="chud"></div>
+<div id="hint" class="glass" hidden></div>
+<div id="zoom"></div>
+<div id="lower"></div>
+<div id="scan" class="glass" hidden></div>
+<div id="layerPicker" class="glass" hidden></div>
+</div>
+<aside id="inspector" class="glass" aria-label="机构档案" hidden></aside>
+</main>
+<main id="directory" hidden></main>
+<dialog id="spot" class="glass" aria-label="搜寻星图">
+<div class="ask"><span id="lupe"></span><input id="needle" type="search" placeholder="搜索人物、机构、产品或关键事件" aria-label="搜索内容" autocomplete="off" spellcheck="false"><button class="iclose" data-action="close">Esc</button></div>
+<div id="results"></div>
+</dialog>
+<dialog id="detail" class="glass" aria-labelledby="detail-title"><div id="detailbar"></div><article id="body"></article><div id="detailfoot"></div></dialog>
+<div id="message" role="status"></div>
+<!--APP-->
+</body>
+</html>

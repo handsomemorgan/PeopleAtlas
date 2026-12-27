@@ -1,0 +1,98 @@
+{
+  "slug": "reid-jackson",
+  "name": "Reid Jackson",
+  "zh": "里德·杰克逊",
+  "role": "原董事，2008 年认罪事项涉及无证经营资金转移业务。",
+  "org": "e-gold",
+  "orgZh": "电子黄金 e-gold",
+  "field": "数字支付",
+  "hub": "佛罗里达州",
+  "summary": "里德·杰克逊是 e-gold 主要董事和所有者之一。美国司法部的通报逐项列出三位董事承认的罪名。他与唐尼承认的是无证经营相关罪名，不能将公司的全部认罪事项归在他个人名下。",
+  "oids": [
+    368
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国司法部 · 2007 年 e-gold 案起诉公告",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2007/egoldIndict.htm"
+    },
+    {
+      "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+      "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+    },
+    {
+      "title": "The company made an attempt to return l",
+      "url": "https://www.resistance.money/research/library/to%20be%20organised%20better/Competition%20and%20Inflation/History%20of%20Digital%20Currency.pdf#page=83"
+    },
+    {
+      "title": "Pearson · 电子黄金的运营、关停及支付史背景",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780789753243/samplepages/9780789753243.pdf#page=15"
+    },
+    {
+      "title": "Bullion and Bandits: The Improbable Rise and Fall of E-Gold | WIRED",
+      "url": "https://www.wired.com/2009/06/e-gold/"
+    },
+    {
+      "title": "美国司法部 · 2008 年公司及董事各自认罪的内容",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/egoldPlea.pdf#page=1"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2012 年账户处置裁定",
+      "url": "https://www.justice.gov/archive/usao/md/news/2012/Morethan10.8MillioninE-GoldAccountsTraceabletoCriminalOffensestoBeForfeiteda2012_template.html"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2014 年资产没收与返还",
+      "url": "https://www.justice.gov/archive/usao/md/news/2014/Over56.6MillionForfeitedInE-GoldAccountsInvolvedInCriminalOffenses.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "作为董事和所有者参与电子黄金业务。"
+    ],
+    [
+      "2007.04",
+      "司法部公布对企业与董事的起诉。"
+    ],
+    [
+      "2008.07.21",
+      "就无证资金转移业务所涉地方罪名认罪。"
+    ],
+    [
+      "2008",
+      "被判三年缓刑和社区服务。"
+    ],
+    [
+      "2009",
+      "e-gold 停止经营。"
+    ]
+  ],
+  "works": [
+    [
+      "经营管理",
+      "参与网络黄金账户服务的治理。"
+    ],
+    [
+      "许可责任",
+      "在与其他董事一同认罪时，承担单列的地方罪名。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2008 · 司法部公告",
+      "title": "三个人分别承认了什么",
+      "desc": "通报区分企业、负责人及其余董事的认罪内容。",
+      "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html",
+      "together": [
+        "douglas-jackson",
+        "barry-downey"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "数字支付、企业管理",
+  "headline": "e-gold 原董事",
+  "direct": 4
+}

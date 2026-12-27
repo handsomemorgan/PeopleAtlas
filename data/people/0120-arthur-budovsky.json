@@ -1,0 +1,94 @@
+{
+  "slug": "arthur-budovsky",
+  "name": "Arthur Budovsky",
+  "zh": "阿瑟·布多夫斯基",
+  "role": "创始人，主导在哥斯达黎加经营的数字货币服务。2016 年就洗钱共谋认罪并获刑。",
+  "org": "Liberty Reserve",
+  "orgZh": "自由储备",
+  "field": "非法资金转移",
+  "hub": "哥斯达黎加",
+  "summary": "阿瑟·布多夫斯基与弗拉基米尔·卡茨先后经营数字货币兑换和支付业务。早期业务因无牌转账受到查处，随后 Liberty Reserve 在哥斯达黎加注册并扩大经营。公司被关闭后，他在美国就共谋洗钱认罪。",
+  "oids": [
+    261
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Southern District of New York | Liberty Reserve Founder Arthur Budovsky Sentenced In Manhatt…",
+      "url": "https://www.justice.gov/usao-sdny/pr/liberty-reserve-founder-arthur-budovsky-sentenced-manhattan-federal-court-20-years"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Sentenced to 20 Years For Laundering Hund…",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-sentenced-20-years-laundering-hundreds-millions-dollars"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Liberty Reserve Pleads Guilty To Money Launder…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    },
+    {
+      "title": "Digital Currency Firm Co-founder Gets 10 Years in Prison in Cash-Laundering Case",
+      "url": "https://www.entrepreneur.com/business-news/digital-currency-firm-co-founder-gets-10-years-in-prison-in/275803"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Extradited from Spain",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-extradited-spain"
+    },
+    {
+      "title": "Office of Public Affairs | Co-founder of Liberty Reserve Pleads Guilty to Money Laundering i…",
+      "url": "https://www.justice.gov/archives/opa/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    }
+  ],
+  "timeline": [
+    [
+      "2001前后",
+      "在纽约与卡茨筹划新的数字支付网络。"
+    ],
+    [
+      "2005年底",
+      "Liberty Reserve 开始运行。"
+    ],
+    [
+      "2006",
+      "两人因经营 GoldAge 被捕，其后就无牌汇款认罪。"
+    ],
+    [
+      "2008",
+      "据检方记录，取得 Liberty Reserve 的实际控制权。"
+    ],
+    [
+      "2013.05",
+      "在西班牙被捕。"
+    ],
+    [
+      "2014.10",
+      "被引渡至美国。"
+    ],
+    [
+      "2016.01",
+      "就共谋洗钱认罪。"
+    ],
+    [
+      "2016.05",
+      "纽约联邦法院判处二十年监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "经营控制",
+      "早期兑换业务与后来的支付网络由不同实体运营，司法文件分别记录了两次案件涉及的经营行为。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 量刑记录",
+      "title": "Liberty Reserve 的早期业务和控制权变动",
+      "desc": "司法文件回顾不同业务实体的沿革及分案处理。",
+      "url": "https://www.justice.gov/usao-sdny/pr/liberty-reserve-founder-arthur-budovsky-sentenced-manhattan-federal-court-20-years",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Liberty Reserve 创始人",
+  "direct": 2
+}

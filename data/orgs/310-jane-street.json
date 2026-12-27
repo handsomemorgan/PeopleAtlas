@@ -1,0 +1,200 @@
+{
+  "id": 310,
+  "name": "Jane Street",
+  "zh": "简街资本",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "量化交易与做市",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "谁来填补 ETF 的价格缝隙",
+  "story": "一只 ETF 既有交易所上的价格，也有对应的一篮子资产。申购赎回与持续报价能让两者保持接近。简街同时需要理解底层证券、计算跨市场交易成本，还要在波动最大的时刻控制库存风险。交易、研究和软件团队因此高度交织。",
+  "refs": [
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "links": [
+    50,
+    49,
+    97,
+    311,
+    253,
+    313,
+    309,
+    316
+  ],
+  "metric": "2023 年约占美国上市 ETF 一级市场活动的 24%",
+  "cast": [
+    {
+      "slug": "rob-granieri",
+      "kind": "*",
+      "role": "创始交易员之一，长期参与交易团队、人才培养和公司的合伙人文化。"
+    },
+    {
+      "slug": "yaron-minsky",
+      "kind": "+",
+      "role": "计算机科学家，倡导让交易和技术团队共用 OCaml，并对外分享工程实践。"
+    },
+    {
+      "slug": "tim-reynolds",
+      "kind": "^",
+      "role": "联合创始人，参与早期交易业务，离开后投入酒店项目与艺术教育资助。"
+    },
+    {
+      "slug": "marc-gerstein",
+      "kind": "^",
+      "role": "联合创始人，历史备案记录了他在早期交易公司和持股实体两处的管理职责。"
+    },
+    {
+      "slug": "michael-jenkins",
+      "kind": "^",
+      "role": "共同创办简街，曾在两个交易实体任董事总经理，并参与集团运营委员会。"
+    },
+    {
+      "slug": "sam-bankman-fried",
+      "kind": "-",
+      "role": "早年在简街从事交易，离开后进入数字资产行业。后来在 FTX 的案件与这里的任职分开记录。"
+    },
+    {
+      "slug": "caroline-ellison",
+      "kind": "-",
+      "role": "曾在股票交易部门工作，2018 年加入 Alameda。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999.12",
+      "text": "格拉涅里、詹金斯和雷诺兹开始筹建公司。Jane Street Trading 早期管理人员的职务登记从此时算起。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "公司在纽约成立。格斯坦于四月加入交易实体的管理团队。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2000年代初",
+      "text": "亚龙·明斯基研究交易策略，后来推动团队采用 OCaml。简街工程博客称他 2002 年加入，著作简介写的是 2003 年。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "团队对外介绍 OCaml 在交易系统设计、工程协作和可靠性方面的取舍。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2018.10.01",
+      "text": "就美国 SEC 拟议的 ETF 规则提交公开意见，从市场参与者角度讨论产品交易机制。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "据次年《观察家》报道，公司经手约 24% 的美国上市 ETF 一级市场活动。该数字指申购、赎回等活动。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "印度证券交易委员会就涉嫌操纵指数发出临时命令。简街否认指控，并按要求将相关款项存入托管账户，临时市场准入限制随之解除。",
+      "refs": [
+        14,
+        15
+      ]
+    },
+    {
+      "date": "2026.12.09",
+      "text": "印度证券上诉法庭要求监管机构提供额外的匿名交易数据，同时驳回扩大查阅范围的部分请求。该项裁定只处理材料披露，案件实体结论仍待监管程序。",
+      "refs": [
+        16,
+        17
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "scott-sullivan",
+  "name": "Scott Sullivan",
+  "zh": "斯科特·沙利文",
+  "role": "前财务官，就虚报公司经营情况的共谋等罪认罪。",
+  "org": "WorldCom",
+  "orgZh": "世通",
+  "field": "通信",
+  "hub": "克林顿（密西西比州）",
+  "summary": "斯科特·沙利文长期兼管世界通信的财务、资金和公司秘书工作。把支付给其他电信运营商的线路费用登记为资本支出，能让数十亿美元的成本从当期损益表中暂时消失。他后来承认参与造假，并在前首席执行官的案件中作证。",
+  "oids": [
+    252
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "SEC Charges Scott D. Sullivan, WorldCom’s Former Chief Financial Officer, with Engaging in M…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2004-25-sec-charges-scott-d-sullivan-worldcoms-former-chief-financial-officer-engaging-multi-billion-dollar"
+    },
+    {
+      "title": "03022004: Prepared Remarks of Attorney General John Ashcroft Indictment of Bernard J. Ebbers…",
+      "url": "https://www.justice.gov/archive/ag/speeches/2004/030204agweb.htm"
+    },
+    {
+      "title": "Complaint: Scott D. Sullivan",
+      "url": "https://www.sec.gov/litigation/complaints/comp18605.htm"
+    },
+    {
+      "title": "Ex-WorldCom CFO Gets 5 Years - CBS News",
+      "url": "https://www.cbsnews.com/news/ex-worldcom-cfo-gets-5-years/"
+    },
+    {
+      "title": "WorldCom",
+      "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+    },
+    {
+      "title": "Southern District of New York | United States v. Bernard Ebbers",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-bernard-ebbers"
+    },
+    {
+      "title": "Verizon · 企业史与 MCI 的整合",
+      "url": "https://www.verizon.com/about/sites/default/files/Verizon-History-Brochure-04-2023.pdf#page=25"
+    },
+    {
+      "title": "WorldCom: Revised Statement Pursuant to Section 21(a)(1) ...",
+      "url": "https://www.sec.gov/news/extra/wcresponserev.htm"
+    },
+    {
+      "title": "WorldCom · 向 SEC 提交的 MCI 收购记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505099615/ds4a.htm"
+    },
+    {
+      "title": "Bernard Ebbers, former CEO convicted in WorldCom scandal, dies at 78 - Los Angeles Times",
+      "url": "https://www.latimes.com/world-nation/story/2020-02-02/bernard-ebbers-ex-ceo-convicted-in-corporate-scandal-dies"
+    }
+  ],
+  "timeline": [
+    [
+      "1985",
+      "在纽约州取得注册会计师资格，登记后于 1989 年失效。"
+    ],
+    [
+      "1994",
+      "开始担任财务负责人、司库及公司秘书。"
+    ],
+    [
+      "1996",
+      "加入公司董事会。"
+    ],
+    [
+      "2002.06",
+      "公司解除其职务。"
+    ],
+    [
+      "2004",
+      "就参与财务欺诈等罪认罪。"
+    ],
+    [
+      "2005",
+      "作为控方证人出庭，随后被判五年监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "线路费用",
+      "将运营费用改列为可在多年摊销的资产，降低了本期费用，却没有相应的新增网络设施作为依据。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "监管记录 · SEC",
+      "title": "沙利文的任职与财务申报责任",
+      "desc": "可查董事、财务主管等多重职务在这一案件中的作用。",
+      "url": "https://www.sec.gov/litigation/complaints/comp18605.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "世界通信前首席财务官",
+  "direct": 4
+}

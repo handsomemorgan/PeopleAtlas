@@ -1,0 +1,178 @@
+{
+  "slug": "benoit-dageville",
+  "name": "Benoit Dageville",
+  "zh": "贝努瓦·达热维尔",
+  "role": "联合创始人、战略顾问，曾负责产品，参与从云端重做数据仓库架构。",
+  "org": "Snowflake",
+  "orgZh": "Snowflake 云数据平台",
+  "field": "云数据仓库",
+  "hub": "圣马特奥起家",
+  "summary": "贝努瓦·达热维尔在 Bull 和甲骨文研究并行数据库。与克鲁阿内斯创业后，他把存储、查询计算和协调服务拆开设计，让不同时段、不同团队能够按需取得算力。他先后负责技术与产品，后转入架构与战略顾问岗位。",
+  "oids": [
+    283,
+    277
+  ],
+  "other": [
+    "Oracle"
+  ],
+  "sources": [
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Revolutionizing the Future of Computing with Benoit Dageville, Co-Founder and President of P…",
+      "url": "https://www.snowflake.com/en/podcast/benoit-dageville/"
+    },
+    {
+      "title": "The Snowﬂake Elastic Data Warehouse",
+      "url": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p215-dageville-snowflake.pdf#page=1"
+    },
+    {
+      "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/"
+    },
+    {
+      "title": "Continuously Improving Developer Productivity at Snowflake",
+      "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+    },
+    {
+      "title": "Delivering a Single Data Experience Across Multiple Clouds & Regions",
+      "url": "https://www.snowflake.com/en/blog/how-snowflake-delivers-a-single-data-experience-across-multiple-clouds-and-regions/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "How generative AI is ra",
+      "url": "https://www.snowflake.com/wp-content/uploads/2023/10/Data-and-AI-Predictions-2024.pdf#page=24"
+    },
+    {
+      "title": "snow-20201031",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014720000023/snow-20201031.htm"
+    },
+    {
+      "title": "Snowflake Announces Closing of Initial Public Offering",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "Frank Slootman",
+      "url": "https://www.snowflake.com/en/blog/authors/frank-slootman/"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 Bull 研究并行系统的性能和架构。"
+    ],
+    [
+      "1990年代末",
+      "加入甲骨文，在公司工作约十五年，参与 RAC 并行执行与 SQL 管理。"
+    ],
+    [
+      "2012.08",
+      "联合创办 Snowflake，担任首席技术官。"
+    ],
+    [
+      "2016",
+      "与团队发表 Snowflake 弹性数据仓库论文。"
+    ],
+    [
+      "2019.05",
+      "转任产品总裁。"
+    ],
+    [
+      "2025.10",
+      "结束产品总裁任期，后在年度委托书中列为首席架构师。"
+    ],
+    [
+      "2026",
+      "公司管理层页面更新为联合创始人兼战略顾问。"
+    ]
+  ],
+  "works": [
+    [
+      "存算分离",
+      "财务报表和数据科学作业可以读取同一份持久数据，各自采用独立的查询集群，减少高峰时互相争抢资源。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "技术访谈 · Snowflake",
+      "title": "云计算如何改变数据平台的设计",
+      "desc": "达热维尔回顾从传统并行数据库转向云平台的技术取舍。",
+      "url": "https://www.snowflake.com/en/podcast/benoit-dageville/",
+      "together": []
+    },
+    {
+      "type": "2016 · SIGMOD",
+      "title": "Snowflake 的存储、计算与服务架构",
+      "desc": "两位创始人与团队发表的系统论文，从并发查询和弹性出发讨论实现。",
+      "url": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p215-dageville-snowflake.pdf#page=1",
+      "together": [
+        "thierry-cruanes"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Snowflake 联合创始人、战略顾问",
+  "direct": 5
+}

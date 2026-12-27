@@ -1,0 +1,78 @@
+{
+  "name": "Robin Li",
+  "zh": "李彦宏",
+  "hub": "北京",
+  "org": "Baidu",
+  "orgZh": "百度",
+  "role": "联合创始人、董事长兼首席执行官",
+  "field": "人工智能",
+  "summary": "他从早期网页搜索和超链接分析研究起步，创立百度，后来将业务扩展到自动驾驶、云计算和生成式 AI。",
+  "education": "北京大学信息管理专业学士，美国纽约州立大学布法罗分校计算机科学硕士。",
+  "focus": "在美国工作时参与金融信息系统与搜索引擎研发，曾任职于 Infoseek。回国后与徐勇创办百度，初期为门户网站提供搜索能力，随后转向直接服务用户。",
+  "timeline": [
+    [
+      "1991",
+      "从北京大学毕业。"
+    ],
+    [
+      "2000",
+      "共同创立百度。"
+    ],
+    [
+      "2005",
+      "百度在纳斯达克上市。"
+    ],
+    [
+      "2017",
+      "发布 Apollo 开放平台。"
+    ],
+    [
+      "2023",
+      "发布文心一言。"
+    ]
+  ],
+  "works": [
+    [
+      "RankDex",
+      "早期研究利用网页之间的链接关系进行排序。"
+    ],
+    [
+      "Apollo",
+      "百度以平台方式组织自动驾驶软件、车辆和出行服务合作。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Management | Baidu Inc",
+      "url": "https://ir.baidu.com/corporate-governance/management/"
+    }
+  ],
+  "other": [
+    "Infoseek",
+    "Dow Jones"
+  ],
+  "slug": "robin-li",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Robin_Li_(2020).png",
+    "license": "CC BY 3.0",
+    "by": "中国新闻社",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/robin-li.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    155,
+    210,
+    211
+  ],
+  "photo": null
+}

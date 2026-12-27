@@ -1,0 +1,101 @@
+{
+  "slug": "karl-sebastian-greenwood",
+  "name": "Karl Sebastian Greenwood",
+  "zh": "卡尔·格林伍德",
+  "role": "联合创始人，负责搭建和推广多层级销售网络。2022 年认罪，次年获刑。",
+  "org": "OneCoin",
+  "orgZh": "维卡币",
+  "field": "投资骗局",
+  "hub": "索非亚",
+  "summary": "卡尔·格林伍德与鲁娅·伊格纳托娃在索非亚共同创立 OneCoin。他负责发展销售网络，个人报酬与全球销售额挂钩。美国法院的判决和没收令明确了这条销售链给他本人带来的收益。",
+  "oids": [
+    256
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Southern District of New York | Co-Founder Of Multibillion-Dollar Cryptocurrency Scheme “One…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Multi-Billion-Dollar Cryptocurrency Pyramid Sc…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin-pleads-guilty"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Announces Compensation Process for OneCoin Fra…",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-compensation-process-onecoin-fraud-victims-funds-recovered"
+    },
+    {
+      "title": "Compensation for Victims of OneCoin’s Cryptocurrency Investment Fraud — FBI",
+      "url": "https://www.fbi.gov/news/stories/compensation-for-victims-of-onecoin-cryptocurrency-investment-fraud"
+    },
+    {
+      "title": "Ruja Ignatova Added to FBI’s Ten Most Wanted Fugitives List — FBI",
+      "url": "https://www.fbi.gov/news/stories/ruja-ignatova-added-to-fbis-ten-most-wanted-fugitives-list"
+    },
+    {
+      "title": "Ruja Ignatova",
+      "url": "https://www.fbi.gov/wanted/topten/ruja-ignatova/%40%40download.pdf#page=1"
+    },
+    {
+      "title": "Ruja Ignatova Promotes OneCoin at London Event — FBI",
+      "url": "https://www.fbi.gov/video-repository/ruja-cut-v2.mp4/view"
+    },
+    {
+      "title": "Southern District of New York | Bulgarian Woman Charged For Role In Multi-Billion-Dollar Cry…",
+      "url": "https://www.justice.gov/usao-sdny/pr/bulgarian-woman-charged-role-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin"
+    }
+  ],
+  "timeline": [
+    [
+      "2014",
+      "在保加利亚参与建立 OneCoin，开始以分层佣金组织推广。"
+    ],
+    [
+      "2016",
+      "销售网络已覆盖多个国家，项目宣传的数字资产缺乏可独立核实的交易基础。"
+    ],
+    [
+      "2018",
+      "在泰国被捕，后被引渡到美国。"
+    ],
+    [
+      "2022.12",
+      "承认电信欺诈及洗钱共谋等罪。"
+    ],
+    [
+      "2023.09",
+      "被判 20 年监禁，另被责令没收约 3 亿美元。"
+    ],
+    [
+      "2026.04",
+      "美国司法部公布受害人补偿申请安排。"
+    ]
+  ],
+  "works": [
+    [
+      "销售激励",
+      "销售人员依赖发展新成员和出售套餐提成。刑事案件追查的是付费参与者的钱最终流向了谁。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 量刑记录",
+      "title": "OneCoin 联合创始人格林伍德案",
+      "desc": "纽约南区检察官办公室说明销售收入、个人收益和没收令。",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison",
+      "together": []
+    },
+    {
+      "type": "2026 · 追偿公告",
+      "title": "OneCoin 受害人补偿程序",
+      "desc": "公布用于赔偿的已没收资产及认定程序，金额与法院下达的没收令分列。",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-compensation-process-onecoin-fraud-victims-funds-recovered",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "OneCoin 联合创始人",
+  "direct": 3
+}

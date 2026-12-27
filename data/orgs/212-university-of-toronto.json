@@ -1,0 +1,198 @@
+{
+  "id": 212,
+  "name": "University of Toronto",
+  "zh": "多伦多大学",
+  "other": [],
+  "hub": "orbit",
+  "city": "多伦多",
+  "field": "高等教育与科研",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从胰岛素到深度学习的两次接力",
+  "story": "班廷和贝斯特的实验需要生理学实验室、提纯工艺和医院合作，才能把胰岛素带到患者身边。将近九十年后，辛顿与学生的神经网络成果则经由比赛、创业和并购进入产业。两段历史都能看到一个发现怎样离开最初的实验室。",
+  "refs": [
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "links": [
+    93,
+    335,
+    0,
+    25,
+    120,
+    336,
+    58,
+    121
+  ],
+  "metric": "1923 年与 2024 年 · 两项诺奖研究",
+  "cast": [
+    {
+      "slug": "frederick-banting",
+      "kind": "!",
+      "role": "胰岛素研究发起者之一，将有关胰腺内分泌的设想带入动物实验和临床。"
+    },
+    {
+      "slug": "charles-best",
+      "kind": "%",
+      "role": "以学生身份参与早期实验，后继续开展糖尿病研究。"
+    },
+    {
+      "slug": "john-macleod",
+      "kind": "!",
+      "role": "生理学教授，提供实验条件和研究指导，与班廷共同获奖。"
+    },
+    {
+      "slug": "james-collip",
+      "kind": "%",
+      "role": "生物化学家，改进提取物的提纯方法，为早期临床使用创造条件。"
+    },
+    {
+      "slug": "geoffrey-hinton",
+      "kind": "*",
+      "role": "荣休教授，指导神经网络训练和图像识别研究，参与组建 DNNresearch。"
+    },
+    {
+      "slug": "alex-krizhevsky",
+      "kind": "-",
+      "role": "研究生期间主导 AlexNet 的高效 GPU 实现和图像分类实验。"
+    },
+    {
+      "slug": "ilya-sutskever",
+      "kind": "-",
+      "role": "辛顿的学生，参与 AlexNet 研究，后与同伴进入 Google。"
+    },
+    {
+      "slug": "aidan-gomez",
+      "kind": "?",
+      "role": "曾就读于多伦多大学，后来与校友共同创办 Cohere。"
+    },
+    {
+      "slug": "nick-frosst",
+      "kind": "?",
+      "role": "多伦多大学校友，与戈麦斯和张共同创办企业 AI 公司。"
+    },
+    {
+      "slug": "ivan-zhang",
+      "kind": "?",
+      "role": "从多伦多大学的技术社群走向 Cohere 创始团队。"
+    },
+    {
+      "slug": "derrick-rossi",
+      "kind": "?",
+      "role": "完成本硕教育后投身干细胞研究和创业，2023 年获母校荣誉学位。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1827",
+      "text": "英王颁发创办国王学院的特许状，这是多伦多大学的前身。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1921",
+      "text": "班廷、贝斯特在麦克劳德提供的实验条件下研究胰腺提取物，科利普随后参与提纯。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1922",
+      "text": "多伦多团队将提取物用于临床治疗，并推进规模生产。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "1923",
+      "text": "班廷和麦克劳德获诺贝尔生理学或医学奖，分别与贝斯特、科利普分享奖金。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "辛顿、克里热夫斯基和苏茨克维的深度卷积网络在 ImageNet 比赛中领先。",
+      "refs": [
+        7,
+        6
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "Google 收购三人创办的 DNNresearch。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "辛顿与约翰·霍普菲尔德同获诺贝尔物理学奖。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "与由校友创办的 Cohere 建立多年合作，计划用 North 把校内分散的信息和服务接到同一套 AI 工作平台。",
+      "refs": [
+        9,
+        12
+      ]
+    }
+  ]
+}

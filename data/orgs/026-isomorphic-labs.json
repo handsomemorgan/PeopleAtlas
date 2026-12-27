@@ -1,0 +1,140 @@
+{
+  "id": 26,
+  "name": "Isomorphic Labs",
+  "zh": "同构实验室",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让结构预测参与药物设计",
+  "story": "蛋白质结构提供一个起点，开发药物还要判断不同分子能否结合，以及这种结合是否值得实验验证。Isomorphic Labs 把模型研发和药企的实验、临床能力接在一起，合作协议和融资进展不能直接当成药物获批。",
+  "refs": [
+    {
+      "title": "Introducing Isomorphic Labs - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/introducing-isomorphic-labs"
+    },
+    {
+      "title": "Isomorphic Labs kicks off 2024 with two pharmaceutical collaborations - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-kicks-off-2024-with-two-pharmaceutical-collaborations"
+    },
+    {
+      "title": "Isomorphic Labs announces $600m external investment round - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round"
+    },
+    {
+      "title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
+    },
+    {
+      "title": "AlphaFold: Using AI for scientific discovery — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+    },
+    {
+      "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+    },
+    {
+      "title": "Isomorphic Labs to appoint Max Jaderberg as President - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-to-appoint-max-jaderberg-as-president"
+    },
+    {
+      "title": "Isomorphic Labs enters into a research collaboration with Johnson & Johnson - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-enters-into-a-research-collaboration-with-johnson-johnson"
+    },
+    {
+      "title": "Isomorphic Labs announces Series B investment round - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-b-investment-round"
+    },
+    {
+      "title": "Isomorphic Labs enters into a strategic research collaboration with MSD - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-enters-into-a-research-collaboration-with-msd"
+    }
+  ],
+  "links": [
+    22,
+    29,
+    338
+  ],
+  "metric": "2026 年 11 月 · 宣布 50 亿美元 C 轮融资",
+  "cast": [
+    {
+      "slug": "demis-hassabis",
+      "kind": "*",
+      "role": "创始人兼 CEO，将 DeepMind 的结构预测研究延伸到分子设计和药企合作。"
+    },
+    {
+      "slug": "john-jumper",
+      "kind": "?",
+      "role": "通过 AlphaFold 系列联合研究提供结构预测基础，主要机构为 Google DeepMind。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021.11",
+      "text": "Alphabet 设立公司，围绕 AI 辅助药物研发建立独立团队。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2024.01.07",
+      "text": "与礼来、诺华分别公布研究合作。这两份协议均包括首付款和后续里程碑付款。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2024.05.08",
+      "text": "与 Google DeepMind 共同发布 AlphaFold 3，论文列出两家机构的研究者。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.03.31",
+      "text": "公布 6 亿美元首轮外部融资，支持内部候选项目与计算平台。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.01.01",
+      "text": "首席 AI 官马克斯·贾德伯格转任公司总裁。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.01.20",
+      "text": "宣布与强生建立研究合作，公司的药企合作网络进一步扩大。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.05.12",
+      "text": "宣布完成 21 亿美元 B 轮融资，由 Thrive Capital 领投，Alphabet 与 GV 再次参投。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.11.17",
+      "text": "宣布获得 50 亿美元 C 轮融资，由 Greenoaks 和红杉资本共同领投。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.11.19",
+      "text": "宣布与默沙东（MSD）开展研究合作。这份公告披露的是合作安排，未报告药品上市。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

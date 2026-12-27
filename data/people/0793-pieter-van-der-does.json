@@ -1,0 +1,137 @@
+{
+  "slug": "pieter-van-der-does",
+  "name": "Pieter van der Does",
+  "zh": "彼得·范德杜斯",
+  "role": "联合创始人、联席 CEO，领导公司从平台开发走向上市，已公布 2026 年末交接计划。",
+  "org": "Adyen",
+  "orgZh": "Adyen 支付平台",
+  "field": "商户支付",
+  "hub": "阿姆斯特丹",
+  "summary": "彼得·范德杜斯早在 Bibit 就从事网络支付业务。他和斯海夫等人创办 Adyen 时，选择重新搭建一套系统，把商户线上线下交易的处理、风险判断与清算接在一起。他领导公司上市，后来与长期负责财务的乌特哈赫分享经营职责。",
+  "oids": [
+    295
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Meet the leadership and global team - Adyen",
+      "url": "https://www.adyen.com/about/team"
+    },
+    {
+      "title": "Meet the Adyen team and leadership - Adyen",
+      "url": "https://www.adyen.com/en_GB/about/team"
+    },
+    {
+      "title": "First steps in entrepreneurship and faced difficulties",
+      "url": "https://ec.europa.eu/programmes/erasmus-plus/project-result-content/ae3f5baf-6b8a-4877-b9fb-06d7d5e9035d/IO1-Annex-1-Storybook-of-success-EN.pdf#page=95"
+    },
+    {
+      "title": "Pieter van der Does to retire as Adyen Co-CEO; Ingo Uytdehaage to become sole CEO - Adyen",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm"
+    },
+    {
+      "title": "Co-founder and CTO Arnout Schuijff to step down - Adyen",
+      "url": "https://www.adyen.com/press-and-media/co-founder-and-cto-arnout-schuijff-to-step-down"
+    },
+    {
+      "title": "Ingo Uytdehaage to become Adyen’s co-CEO, Ethan Tandowsky to join its Management Board as CF…",
+      "url": "https://www.adyen.com/press-and-media/ingo-uytdehaage-new-co-ceo-ethan-cfo"
+    },
+    {
+      "title": "About Adyen - Adyen",
+      "url": "https://www.adyen.com/about/"
+    },
+    {
+      "title": "Adyen announces intention to list shares on Euronext - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-announces-intention-to-launch-an-offering-and-listing-of-its-shares-on-euronext-amsterdam/"
+    },
+    {
+      "title": "Adyen's Banking License - Adyen",
+      "url": "https://www.adyen.com/knowledge-hub/adyen-banking-license"
+    },
+    {
+      "title": "Adyen’s branch license application approved by US Federal Reserve - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyens-branch-license-application-approved-by-us-federal-reserve"
+    },
+    {
+      "title": "Adyen publishes H2 2025 financial results - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2"
+    },
+    {
+      "title": "Adyen closes Talon.One and Orb Acquisitions: Announces Leadership Updates Across Product and…",
+      "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates"
+    },
+    {
+      "title": "About Tebi",
+      "url": "https://www.tebi.com/about"
+    },
+    {
+      "title": "Adyen publishes Q3 2026 Business Update - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "加入支付服务商 Bibit 的董事会，后来担任首席商务官。"
+    ],
+    [
+      "此后",
+      "在苏格兰皇家银行国际商户服务部门担任董事。"
+    ],
+    [
+      "2006",
+      "在阿姆斯特丹共同创办 Adyen。"
+    ],
+    [
+      "2018",
+      "带领公司在阿姆斯特丹上市。"
+    ],
+    [
+      "2023",
+      "与乌特哈赫共同担任 CEO。"
+    ],
+    [
+      "2026.11",
+      "公司公告其将于 12 月 31 日退休，之后继续提供顾问支持。"
+    ]
+  ],
+  "works": [
+    [
+      "统一支付",
+      "商户希望顾客在网上购买后能在门店退款。把不同渠道的支付记录和退款权限关联起来，可以减少门店另行核实和财务手工对账的工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 管理公告",
+      "title": "Adyen 启用联席 CEO 制度",
+      "desc": "范德杜斯说明两位高管如何在正式任命之前就已分担经营职责。",
+      "url": "https://www.adyen.com/press-and-media/ingo-uytdehaage-new-co-ceo-ethan-cfo",
+      "together": [
+        "ingo-uytdehaage"
+      ]
+    },
+    {
+      "type": "2026 · 管理公告",
+      "title": "创办二十年后的交接计划",
+      "desc": "公告区分退休生效日和此后保留的顾问角色。",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm",
+      "together": [
+        "ingo-uytdehaage"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "阿姆斯特丹大学经济学学位。",
+  "headline": "Adyen 联合创始人、联席 CEO",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Pieter_van_der_does.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Web Summit 2015 - Dublin, Ireland"
+  },
+  "pic": "portraits/pieter-van-der-does.jpg"
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "matthew-winkler",
+  "name": "Matthew Winkler",
+  "zh": "马修·温克勒",
+  "role": "共同创办彭博新闻并担任首任总编辑，建立面向市场专业人士的实时报道团队。",
+  "org": "Bloomberg",
+  "orgZh": "彭博",
+  "field": "金融信息",
+  "hub": "纽约",
+  "summary": "马修·温克勒从地方新闻和债券市场报道做起，在彭博新闻成立时成为第一位员工。他要解决的问题是如何在交易员看到价格变化的同时，给出可以核实的新闻解释。他用 25 年建立编辑团队，后来将经验整理成记者手册。",
+  "oids": [
+    312
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Matthew Winkler | UC Berkeley Journalism",
+      "url": "https://journalism.berkeley.edu/person/matthew-winkler/"
+    },
+    {
+      "title": "Matt Winkler - IWMF",
+      "url": "https://www.iwmf.org/people/matt-winkler/"
+    },
+    {
+      "title": "Betting on the Future of Journalism - Kenyon Alumni Magazine",
+      "url": "https://bulletin.kenyon.edu/feature/betting-on-the-future-of-journalism/"
+    },
+    {
+      "title": "彭博 · 创业与国际化大事记（第 27 页）",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0418_Web-Content-PDF-Combined.pdf#page=27"
+    },
+    {
+      "title": "Michael R. Bloomberg | CityLab",
+      "url": "https://citylab.bloomberg.org/people/michael-r-bloomberg/"
+    },
+    {
+      "title": "Case study",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0410_Impact-Book_Final.pdf#page=26"
+    },
+    {
+      "title": "Responsible AI: A Bedrock for a Thriving Tech and Financial Industry | Bloomberg Events",
+      "url": "https://go.bloomberg.com/rsvp/invite/responsible-ai-a-bedrock-for-a-thriving-tech-and-financial-industry/"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "MLTalks: Peter Grauer, Vladimir Kliatchko, and Shawn Edwards — MIT Media Lab",
+      "url": "https://www.media.mit.edu/videos/conversations-2014-04-03/"
+    },
+    {
+      "title": "Bloomberg LP names Vlad Kliatchko CEO amid executive promotions -company memo By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/bloomberg-lp-names-vlad-kliatchko-ceo-in-top-level-overhaul--the-information-3158355"
+    },
+    {
+      "title": "The Next Evolution of ASKB: Your Insights, Bloomberg’s Intelligence, One Conversation | Insi…",
+      "url": "https://professional.content.cirrus.bloomberg.com/professional2023/insights/press-announcement/the-next-evolution-of-askb-your-insights-bloombergs-intelligence-one-conversation/"
+    },
+    {
+      "title": "BloombergGPT: A Large Language Model for Finance",
+      "url": "https://arxiv.org/abs/2303.17564"
+    },
+    {
+      "title": "币安 · 公司背景与联合创始人、经营团队",
+      "url": "https://www.binance.com/en/about"
+    }
+  ],
+  "timeline": [
+    [
+      "1976",
+      "在俄亥俄州的《芒特弗农新闻》做记者。"
+    ],
+    [
+      "1978",
+      "加入《债券买家》，任记者及助理编辑。"
+    ],
+    [
+      "1980.07",
+      "进入道琼斯旗下媒体，先后在纽约和伦敦为《华尔街日报》《巴伦周刊》等报道市场。"
+    ],
+    [
+      "1990",
+      "与迈克尔·布隆伯格共同创办彭博新闻，出任首任总编辑。"
+    ],
+    [
+      "1997",
+      "与布隆伯格合著《Bloomberg by Bloomberg》。"
+    ],
+    [
+      "2007",
+      "获杰拉尔德·勒布基金会终身成就奖。"
+    ],
+    [
+      "2014",
+      "出版面向记者与编辑的《The Bloomberg Way》。"
+    ],
+    [
+      "2015",
+      "创办彭博新闻多元人才培养项目，与大学合作培训经济新闻记者。"
+    ]
+  ],
+  "works": [
+    [
+      "公开记录报道",
+      "在他带领下，记者通过信息公开诉讼追踪金融危机期间美联储的紧急贷款。相关报道在 2012 年获戈德史密斯奖特别表彰。"
+    ],
+    [
+      "新闻教育",
+      "除了编写编辑手册，他也在多所高校讲授经济报道，并在彭博观点栏目写作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1997 · 著作",
+      "title": "Bloomberg by Bloomberg",
+      "desc": "与迈克尔·布隆伯格合著的创业回忆录。国际女性媒体基金会的履历列出合作与出版信息。",
+      "url": "https://www.iwmf.org/people/matt-winkler/",
+      "together": [
+        "michael-bloomberg"
+      ]
+    },
+    {
+      "type": "2014 · 著作",
+      "title": "The Bloomberg Way: A Guide for Reporters and Editors",
+      "desc": "报道和编辑流程的实务手册。伯克利新闻学院记录了作者的代表作与新闻教育项目。",
+      "url": "https://journalism.berkeley.edu/person/matthew-winkler/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "凯尼恩学院历史学学士，获该校荣誉法学博士学位。",
+  "focus": "财经报道与编辑制度",
+  "headline": "彭博新闻联合创始人、首任总编辑",
+  "direct": 4
+}

@@ -1,0 +1,225 @@
+{
+  "id": 63,
+  "name": "Alibaba",
+  "zh": "阿里巴巴",
+  "other": [],
+  "hub": "asia",
+  "city": "杭州",
+  "field": "电子商务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "外贸信息站如何长出交易、物流和算力",
+  "story": "创业团队先替中小出口商寻找海外买家。淘宝把交易带到个人之间后，谁先付款、谁先发货成了问题，担保支付随之出现。购物节的流量高峰又迫使团队重建服务器和配送体系。后来，这些内部能力也能单独卖给其他企业。",
+  "refs": [
+    {
+      "title": "Jack Ma - HKU Business School",
+      "url": "https://www.hkubs.hku.hk/sc/people/jack-ma/"
+    },
+    {
+      "title": "Introduction to Alibaba Group - Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/about-alibaba"
+    },
+    {
+      "title": "第1章 创新融资与创业融资概述",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/089056-01.pdf#page=14"
+    },
+    {
+      "title": "Alibaba Group Listed on Main Board of HKEX-Alibaba Group",
+      "url": "https://www.alibabagroup.com/en-US/document-1491198532105797632"
+    },
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "Alibaba Group Announces Chairman and CEO Succession Plan-Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/document-1607836456397570048"
+    },
+    {
+      "title": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years-Alibab…",
+      "url": "https://home.alibabagroup.com/en-US/document-1830678592242057216"
+    },
+    {
+      "title": "Xiaopeng He | Board Member,Management | XPeng Inc.",
+      "url": "https://ir.xiaopeng.com/board-member-management/xiaopeng-he"
+    },
+    {
+      "title": "Jerry Yang, BS, MS | Sino-US Symposium | Stanford Medicine",
+      "url": "https://med.stanford.edu/sino-us/speakers/jerry-yang.html"
+    },
+    {
+      "title": "阿里巴巴 · 合伙人制度与软银的早期投资",
+      "url": "https://esg.alibabagroup.com/ui/pdfs/Alibaba-ESG-Report-2018.pdf#page=11"
+    },
+    {
+      "title": "阿里巴巴 · 企业发展历史与淘宝创业",
+      "url": "https://data.alibabagroup.com/ecms-files/1513527596/3de29194-0ac4-4e1d-a962-a7db5717e119/Alibaba%20Group%20Corporate%20Overview_20230223_EN.pdf#page=5"
+    },
+    {
+      "title": "Ant Group - Home",
+      "url": "https://www.antgroup.com/en"
+    },
+    {
+      "title": "阿里巴巴 · 云计算业务成立与发展",
+      "url": "https://data.alibabagroup.com/ecms-files/886024452/4f98709d-388f-4dc3-8cb6-fc3b9d54a037.pdf#page=38"
+    },
+    {
+      "title": "Alibaba Group Announces Executive Chairman Succession Plan-Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/document-1491240918374678528"
+    },
+    {
+      "title": "Alibaba’s First Dividend and Solid Q2 Results; New Management Team Commits to Investing for…",
+      "url": "https://www.alibabagroup.com/en-US/document-1663636438236790784"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度分业务业绩",
+      "url": "https://data.alibabagroup.com/ecms-files/1532295521/332cda08-6a83-4bf7-86af-2ef3b348596d/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=8"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度 AI 云与算力服务",
+      "url": "https://data.alibabagroup.com/ecms-files/1567773279/72cd036e-23ef-47fe-a49a-12053cfb7ec1/September%20Quarter%202026%20Results.pdf#page=11"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度业绩电话会",
+      "url": "https://data.alibabagroup.com/ecms-files/1508695866/e5b880c7-446b-454b-8371-592fbeeed571/CN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=5"
+    }
+  ],
+  "links": [
+    64,
+    65,
+    34,
+    301,
+    300,
+    82,
+    299,
+    302,
+    183,
+    326,
+    104,
+    117,
+    142
+  ],
+  "metric": "2025 年公布 · 三年云与 AI 投资计划至少 3,800 亿元",
+  "cast": [
+    {
+      "slug": "jack-ma",
+      "kind": "^",
+      "role": "联合创始人，带领团队从企业黄页转向外贸撮合，主导淘宝等早期业务，2019 年交棒。"
+    },
+    {
+      "slug": "joe-tsai",
+      "kind": "*",
+      "role": "联合创始人、早期财务负责人，参与搭建融资与治理体系，后任董事局主席。"
+    },
+    {
+      "slug": "eddie-wu",
+      "kind": "*",
+      "role": "创始团队技术成员，长期参与淘宝与商业化产品建设，2023 年接任集团 CEO。"
+    },
+    {
+      "slug": "daniel-zhang",
+      "kind": "^",
+      "role": "推动天猫和双十一，后担任集团 CEO 与董事局主席。"
+    },
+    {
+      "slug": "masayoshi-son",
+      "kind": "?",
+      "role": "软银创始人，参与 2000 年融资并长期担任重要股东代表。"
+    },
+    {
+      "slug": "he-xiaopeng",
+      "kind": "-",
+      "role": "UC 并入阿里后曾管理移动相关业务，2017 年离开并全职投入小鹏汽车。"
+    },
+    {
+      "slug": "jerry-yang",
+      "kind": "-",
+      "role": "曾是阿里巴巴集团董事，参与雅虎与阿里巴巴之间的战略投资关系。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "马云和另外 17 位创始人在杭州成立阿里巴巴，首先经营企业间贸易信息。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "获得软银等机构投资，继续扩充买卖双方网络。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "推出淘宝，向个人卖家开放店铺。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "支付宝成立，把买家付款和卖家收款之间的确认环节交给第三方，降低陌生人交易中的信任成本。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2009.09",
+      "text": "成立阿里云，建设分布式计算基础设施。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "在纽约证券交易所上市，股票代码为 BABA。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2019.09.10",
+      "text": "张勇接替马云任董事局主席。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2019.11.26",
+      "text": "在香港联合交易所主板挂牌，股票代码 9988。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.09.10",
+      "text": "蔡崇信和吴泳铭分别接任董事局主席与 CEO。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "宣布未来三年至少投入 3,800 亿元建设云和 AI 基础设施，金额为计划口径。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "截至 9 月底的季度，集团收入 2,715.19 亿元人民币，增长 10%。其中 AI 云与算力服务收入 609.73 亿元，增长 53%。当季资本支出 505 亿元。",
+      "refs": [
+        16,
+        17,
+        18
+      ]
+    }
+  ]
+}

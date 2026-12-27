@@ -1,0 +1,112 @@
+{
+  "slug": "roy-gibson",
+  "name": "Roy Gibson",
+  "zh": "罗伊·吉布森",
+  "role": "曾领导欧洲空间研究组织，1975 至 1980 年任 ESA 首任总干事，主持新机构整合。",
+  "org": "ESA",
+  "orgZh": "欧洲空间局",
+  "field": "航天与科学",
+  "hub": "巴黎",
+  "summary": "吉布森接手的是两套各有任务和成员关系的跨国组织。一套负责空间科学研究，另一套负责运载火箭。他在 1975 年主持向欧洲空间局过渡，又任首任总干事。后来英国建立本国的航天协调机构时，他再次成为首任负责人。",
+  "oids": [
+    347
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "ESA - Roy Gibson",
+      "url": "https://www.esa.int/About_Us/Corporate_news/Roy_Gibson"
+    },
+    {
+      "title": "ESA - ESA's first Director General at 100",
+      "url": "https://www.esa.int/About_Us/50_years_of_ESA/ESA_s_first_Director_General_at_100"
+    },
+    {
+      "title": "The story of ESA",
+      "url": "https://www.esa.int/about-us/who-we-are/history"
+    },
+    {
+      "title": "Ariane (also known as LIIIS) | ESA Archives Portal",
+      "url": "https://historicalarchives.esa.int/node/420"
+    },
+    {
+      "title": "Philae’s extraordinary comet landing relived",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived"
+    },
+    {
+      "title": "Governance Q&A",
+      "url": "https://www.esa.int/about-us/who-we-are/governance/governance-q-a"
+    },
+    {
+      "title": "Josef Aschbacher",
+      "url": "https://www.esa.int/leaderships/news-media/news/josef-aschbacher"
+    },
+    {
+      "title": "ESA - Europe's new Ariane 6 rocket powers into space",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Ariane/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    },
+    {
+      "title": "More power: first Ariane 6 with four boosters lifts off",
+      "url": "https://www.esa.int/articles/about-us/directorates/space-transportation/ariane/more-power-first-ariane-6-with-four-boosters-lifts-off"
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury"
+    }
+  ],
+  "timeline": [
+    [
+      "1948–1958",
+      "在马来亚从事行政工作。"
+    ],
+    [
+      "其后",
+      "返回伦敦，在英国原子能管理局工作至 1967 年。"
+    ],
+    [
+      "1967",
+      "任欧洲空间研究组织技术中心副主任。"
+    ],
+    [
+      "1971",
+      "出任该组织行政主管。"
+    ],
+    [
+      "1974",
+      "出任代理总干事，主持组织改组。"
+    ],
+    [
+      "1975–1980",
+      "任欧洲空间局首任总干事，任内首枚阿丽亚娜火箭发射成功。"
+    ],
+    [
+      "1985–1987",
+      "任英国国家航天中心首任总干事。"
+    ],
+    [
+      "其后",
+      "为欧共体委员会提供航空航天咨询，参与欧洲环境署的筹建。"
+    ]
+  ],
+  "works": [
+    [
+      "欧洲空间局整合",
+      "将原有的空间研究组织 ESRO 和运载火箭研制组织 ELDO 纳入同一协调体系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 档案回顾",
+      "title": "首任总干事百岁之际",
+      "desc": "欧洲空间局回到成立时的组织结构和吉布森的管理工作。",
+      "url": "https://www.esa.int/About_Us/50_years_of_ESA/ESA_s_first_Director_General_at_100",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读于牛津大学和伦敦大学伦敦政治经济学院。",
+  "focus": "航天机构治理、欧洲合作",
+  "headline": "欧洲空间局首任总干事",
+  "direct": 2
+}

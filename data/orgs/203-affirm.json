@@ -1,0 +1,135 @@
+{
+  "id": 203,
+  "name": "Affirm",
+  "zh": "消费分期平台",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把信贷决策放到结账那一刻",
+  "story": "Affirm 在消费者结账时给出分期计划、总成本与还款时间表。商户看重成交率，资金方关心违约风险。平台逐笔评估订单，并通过支付卡扩大可使用的场景。成交总额和公司营业收入在这里是两个差距很大的数字。",
+  "refs": [
+    {
+      "title": "Max Levchin | Board Member,Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/management/max-levchin/"
+    },
+    {
+      "title": "Investor FAQs | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/investor-resources/investor-faqs"
+    },
+    {
+      "title": "Affirm · HVF 与分拆历史",
+      "url": "https://investors.affirm.com/static-files/18f681c6-6818-4f7b-8aed-a83737a62a37#page=161"
+    },
+    {
+      "title": "Form DEF 14A for Affirm Holdings INC filed 10/23/2026",
+      "url": "https://investors.affirm.com/static-files/d1ea4c8d-8ee3-4626-b358-1ddf6d71ee26#page=24"
+    },
+    {
+      "title": "Form 8-K for Affirm Holdings INC filed 08/27/2026",
+      "url": "https://investors.affirm.com/static-files/102ad783-2262-435f-8c4e-2c927316e3a7#page=7"
+    },
+    {
+      "title": "High Leverage Individual Max Levchin To Speak At TechCrunch Disrupt SF | TechCrunch",
+      "url": "https://techcrunch.com/2013/08/20/high-leverage-individual-max-levchin-to-speak-at-techcrunch-disrupt-sf/"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "Affirm partners with Shopify to exclusively power shop pay installments in the U.S. | Affirm…",
+      "url": "https://investors.affirm.com/news-releases/news-release-details/affirm-to-power-shopify-shop-pay-installments"
+    },
+    {
+      "title": "Amazon partners with Affirm to deliver pay-over-time option at checkout | Affirm Holdings, I…",
+      "url": "https://investors.affirm.com/news-releases/news-release-details/amazon-partners-with-affirm"
+    },
+    {
+      "title": "Affirm · 2027 财年首季股东信",
+      "url": "https://investors.affirm.com/static-files/0082a1df-d166-41c5-afee-6293a7c00731#page=13"
+    }
+  ],
+  "links": [
+    205,
+    79,
+    187,
+    309,
+    95
+  ],
+  "metric": "2026 财年营收约 43 亿美元",
+  "cast": [
+    {
+      "slug": "max-levchin",
+      "kind": "*",
+      "role": "创始人、董事长兼 CEO，从支付风控转向逐笔消费信贷和商户合作。"
+    },
+    {
+      "slug": "michael-linford",
+      "kind": "*",
+      "role": "先后负责财务和运营，2026 年 8 月升任总裁，扩大对业务和合规团队的职责。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "?",
+      "role": "作为早期机构投资人支持公司，参与融资及业务判断。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "列夫琴从 HVF 孵化出 Affirm，尝试以单笔交易为单位提供分期信贷。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "首批服务公开推出，在合作商户结账环节提供支付选择。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020.07",
+      "text": "宣布为美国商户的 Shop Pay 分期服务提供支持。通过 Shopify，一份合作协议可以接触许多独立商店。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "1 月 13 日，公司股票在纳斯达克开始交易，代码 AFRM。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021.08",
+      "text": "与亚马逊在部分美国用户中测试结账分期选项，分销范围从独立网店扩大到大型平台。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "截至 6 月底的财年总营收约 43 亿美元，同比增长 32%。8 月，原首席运营官林福德升任总裁。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "披露截至 9 月季度的净营收约 12.62 亿美元，同比增长 35%。季度末活跃消费者达到 2,870 万。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

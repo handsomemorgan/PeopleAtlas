@@ -1,0 +1,70 @@
+{
+  "name": "Stephen Schwarzman",
+  "zh": "苏世民",
+  "hub": "华尔街",
+  "org": "Blackstone",
+  "orgZh": "黑石集团",
+  "role": "联合创始人、董事长兼首席执行官",
+  "field": "私募股权",
+  "summary": "从企业并购顾问转向直接投资，推动黑石形成私募股权、房地产和信贷等多条业务。",
+  "education": "耶鲁大学学士，哈佛商学院工商管理硕士。",
+  "focus": "在雷曼兄弟从事并购工作时成为董事总经理，离开后联合创立黑石。公司通过收购企业和管理实物资产拓展另类投资业务。集团之外，他发起清华大学苏世民学者项目，让不同国家的学生在中国开展跨学科学习。",
+  "timeline": [
+    [
+      "1978",
+      "晋升雷曼兄弟董事总经理。"
+    ],
+    [
+      "1985",
+      "共同创办黑石。"
+    ],
+    [
+      "2007",
+      "黑石旗下基金完成对希尔顿酒店集团的收购。"
+    ]
+  ],
+  "works": [
+    [
+      "希尔顿酒店集团",
+      "黑石旗下基金将希尔顿私有化，投资范围涵盖全球连锁酒店经营与相关资产。"
+    ],
+    [
+      "苏世民学者项目",
+      "在清华大学发起以认识中国和国际交流为重点的教育项目。"
+    ]
+  ],
+  "other": [
+    "Lehman Brothers"
+  ],
+  "sources": [
+    {
+      "title": "黑石公司创始人履历",
+      "url": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+    },
+    {
+      "title": "香港大学商学院人物介绍",
+      "url": "https://www.hkubs.hku.hk/people/stephen-a-schwarzman"
+    },
+    {
+      "title": "黑石与希尔顿交易公告",
+      "url": "https://www.blackstone.com/news/press/hilton-closes-merger-with-blackstone-investment-funds/"
+    },
+    {
+      "title": "耶鲁大学·苏世民学者项目",
+      "url": "https://schwarzman.yale.edu/stephen-schwarzman-yc-69"
+    }
+  ],
+  "photo": null,
+  "slug": "stephen-schwarzman",
+  "credit": {
+    "url": "https://www.hkubs.hku.hk/wp-content/uploads/fly-images/50926/2010-_-Mr-Stephen-A_1550218574-940x1000-ct.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    216,
+    217
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": 244,
+  "name": "LG Electronics",
+  "zh": "LG 电子",
+  "other": [],
+  "hub": "asia",
+  "city": "首尔",
+  "field": "家电与电子",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "关掉手机业务后，资源去了哪里",
+  "story": "从收音机到电视和冰箱，金星靠在韩国本地制造消费电子积累品牌与渠道。手机需要持续投入芯片、相机、系统和营销，产品换代又很快。LG 在 2021 年决定退出这一竞争，把资源转向家电、车载零部件和企业解决方案，同时保留可复用的通信技术。",
+  "refs": [
+    {
+      "title": "Company history | LG Global",
+      "url": "https://www.lg.com/global/about-lg/company-history/"
+    },
+    {
+      "title": "LG to Close Mobile Phone Business Worldwide | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-to-close-mobile-phone-business-worldwide/"
+    },
+    {
+      "title": "LG Announces Organizational Changes for 2026 | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-announces-organizational-changes-for-2026/"
+    },
+    {
+      "title": "Corporate information | LG Global",
+      "url": "https://www.lg.com/global/about-lg/corporate-information/"
+    },
+    {
+      "title": "CI | About LG | LG",
+      "url": "https://m.lg.co.kr/about/ci/story"
+    },
+    {
+      "title": "LG 电子 · 2026 年第三季度业绩",
+      "url": "https://www.lge.co.kr/story/newsroom/236225"
+    }
+  ],
+  "links": [
+    239,
+    247,
+    225,
+    243
+  ],
+  "metric": "2021 年退出手机业务",
+  "cast": [
+    {
+      "slug": "lyu-jae-cheol",
+      "kind": "*",
+      "role": "从工程岗位起步，长期参与洗衣机和家电业务，后出任公司首席执行官。"
+    },
+    {
+      "slug": "koo-in-hwoi",
+      "kind": "!",
+      "role": "创办乐喜集团并发展金星社，在家用产品之外开展本土电子制造。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1947",
+      "text": "具仁会等人设立乐喜化学工业，以化妆品起家，为其后塑料加工与消费品业务奠定基础。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "1958",
+      "text": "金星社 GoldStar 成立，成为 LG 电子的前身。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1959",
+      "text": "制成韩国首台国产收音机。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1966",
+      "text": "生产韩国首台国产电视，业务从声音延伸到影像。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "统一使用 LG Electronics 名称，面向海外消费市场整合品牌。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "董事会决定关闭移动电话业务，转向电动汽车部件、智能家居与其他增长领域。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "12 月，原家电业务负责人柳在哲出任 CEO。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "前三季度合计营收约 71.38 万亿韩元、营业利润约 4.03 万亿韩元。家电与汽车电子业务保持稳定盈利。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

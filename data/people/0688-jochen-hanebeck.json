@@ -1,0 +1,97 @@
+{
+  "slug": "jochen-hanebeck",
+  "name": "Jochen Hanebeck",
+  "zh": "约亨·哈内贝克",
+  "role": "从制造运营和汽车业务走向 CEO，负责集团经营与产能规划。",
+  "org": "Infineon",
+  "orgZh": "英飞凌科技",
+  "field": "功率与汽车芯片",
+  "hub": "诺伊比贝格",
+  "summary": "哈内贝克从存储器工艺转入微控制器和汽车芯片业务，之后管理集团制造和供应链。在掌管运营六年后，他接替普洛斯出任英飞凌 CEO，职责覆盖产品部门、研发与战略投资。",
+  "oids": [
+    224
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jochen Hanebeck | Infineon Technologies",
+      "url": "https://www.infineon.com/about/company/leadership-team/jochen-hanebeck"
+    },
+    {
+      "title": "European Commission - Brussels Economic Forum 2026 - Jochen Hanebeck",
+      "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2026/speakers/hanebeck.html"
+    },
+    {
+      "title": "英飞凌 · CEO 交接与监事会决议",
+      "url": "https://www.infineon.com/press-release/2021/infxx202111-022"
+    },
+    {
+      "title": "The Management Board",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/2026/2026-annual-report-v01-00-en.pdf?type=stagebannerreferral#page=14"
+    },
+    {
+      "title": "Infineon - Debt Issuance Program - Draft Base Prospectus",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/presentations/2024/infineon-dip-2024-base-prospectus-approved-287-february-2024-29.pdf#page=32"
+    },
+    {
+      "title": "Infineon share | Infineon Technologies",
+      "url": "https://www.infineon.com/about/investor/infineon-share"
+    },
+    {
+      "title": "INFINEON TECHNOLOGIES ANNUAL REPORT 2014",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/archive/infineon-annual-report-report-v13-00-en.pdf#page=259"
+    },
+    {
+      "title": "英飞凌 · 完成收购赛普拉斯",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/infineon-cypress-acquisition-complete-news-v01-00-en.pdf#page=1"
+    },
+    {
+      "title": "英飞凌 · 2026 财年业绩",
+      "url": "https://www.infineon.com/press-release/2026/infpr202611-025"
+    }
+  ],
+  "timeline": [
+    [
+      "1994–1999",
+      "在西门子微电子从事动态随机存储器工艺开发。"
+    ],
+    [
+      "其后",
+      "负责微控制器业务，进入汽车芯片管理团队。"
+    ],
+    [
+      "2008–2016",
+      "领导英飞凌汽车业务部。"
+    ],
+    [
+      "2016",
+      "进入管理委员会，出任首席运营官。"
+    ],
+    [
+      "2022.04",
+      "接任集团 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "制造与产能",
+      "在首席运营官任内协调工厂、工艺和供应链，在 CEO 任内统筹芯片业务与投资规划。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 任命公告",
+      "title": "Supervisory Board appoints Jochen Hanebeck as successor to Reinhard Ploss",
+      "desc": "交接公告回顾车用芯片和生产管理经验。",
+      "url": "https://www.infineon.com/press-release/2021/infxx202111-022",
+      "together": [
+        "reinhard-ploss"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "德国亚琛工业大学电气工程学位。",
+  "headline": "英飞凌首席执行官",
+  "direct": 4
+}

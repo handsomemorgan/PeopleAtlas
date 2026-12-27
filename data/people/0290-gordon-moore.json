@@ -1,0 +1,242 @@
+{
+  "slug": "gordon-moore",
+  "name": "Gordon Moore",
+  "zh": "戈登·摩尔",
+  "role": "联合创始人，提出集成电路元件数量增长的经验规律，曾任 CEO。",
+  "org": "Intel",
+  "orgZh": "英特尔",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "摩尔从化学和器件制造进入半导体工业。他关心在成本合算的前提下，一块集成电路上能做多少个元件。1965 年的预测后来成为行业安排工艺、设备和产品开发的一项参照。",
+  "oids": [
+    54,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "Gordon Moore, Intel Co-Founder, Dies at 94",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/gordon-moore-obituary.html"
+    },
+    {
+      "title": "PRESS KIT -- Moore's Law 40th Anniversary",
+      "url": "https://www.intel.com/pressroom/kits/events/moores_law_40th/index.htm"
+    },
+    {
+      "title": "Cramming more components onto integrated circuits (Gordon E. Moore, April 19, 1965)",
+      "url": "https://download.intel.com/newsroom/2023/manufacturing/moores-law-electronics.pdf#page=1"
+    },
+    {
+      "title": "g-moore-timeline-horizontal-032723",
+      "url": "https://download.intel.com/newsroom/2023/corporate/Intel-Gordon-Moore-timeline-2023.pdf#page=1"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1950",
+      "获加州大学伯克利分校化学学士学位。"
+    ],
+    [
+      "1957",
+      "参与创办仙童半导体。"
+    ],
+    [
+      "1965",
+      "在《Electronics》发表关于集成电路元件数的预测。"
+    ],
+    [
+      "1968",
+      "与诺伊斯创办英特尔。"
+    ],
+    [
+      "1975",
+      "将未来增长速度修订为大约每两年翻倍。"
+    ],
+    [
+      "1979",
+      "出任英特尔董事长兼 CEO。"
+    ],
+    [
+      "1987",
+      "将 CEO 职务交给格鲁夫。"
+    ],
+    [
+      "2023",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "摩尔定律",
+      "观察最低单位成本对应的集成复杂度随年份上升的趋势，先后给出两种增长时间尺度。"
+    ],
+    [
+      "摩尔基金会",
+      "2000 年与妻子贝蒂设立基金会，长期支持科学研究和公益项目。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1965 · 原文",
+      "title": "Cramming More Components onto Integrated Circuits",
+      "desc": "摩尔先讨论每个元件的制造成本与电路复杂度之间的关系，再根据已有数据推算未来。",
+      "url": "https://download.intel.com/newsroom/2023/manufacturing/moores-law-electronics.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州大学伯克利分校化学学士，后在加州理工学院攻读博士。",
+  "headline": "英特尔联合创始人、前董事长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Former_Intel_CEO_Gordon_Moore_in_his_cubicle.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Intel Free Press"
+  },
+  "pic": "portraits/gordon-moore.jpg"
+}

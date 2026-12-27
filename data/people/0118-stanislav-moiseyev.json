@@ -1,0 +1,94 @@
+{
+  "slug": "stanislav-moiseyev",
+  "name": "Stanislav Moiseyev",
+  "zh": "斯坦尼斯拉夫·莫伊谢耶夫",
+  "role": "俄法院认定的犯罪组织领导者，俄媒将其与 Hydra 联系。平台身份按媒体归因列示。",
+  "org": "Hydra Market",
+  "orgZh": "九头蛇市场",
+  "field": "非法交易平台",
+  "hub": "德国与俄语区",
+  "summary": "莫斯科州法院因组织犯罪和毒品犯罪判处斯坦尼斯拉夫·莫伊谢耶夫终身监禁。国际文传电讯社等媒体援引执法消息人士，将他与 Hydra 联系起来。公开案情能确认犯罪组织及刑罚，平台创始人身份来自媒体报道。",
+  "oids": [
+    260
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Russia Sentences Alleged Founder of Hydra Darknet Market to Life in Prison - The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2024/12/02/russia-sentences-alleged-founder-of-hydra-darknet-site-to-life-in-prison-a87198"
+    },
+    {
+      "title": "Организатор русскоязычного даркнет-рынка по продаже наркотиков Hydra осужден пожизненно",
+      "url": "https://www.interfax.ru/russia/995517"
+    },
+    {
+      "title": "Russia gives life sentence to Hydra dark web kingpin",
+      "url": "https://www.theregister.com/security/2024/12/03/russia-gives-life-sentence-to-hydra-dark-web-kingpin/713529"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Investigation Leads to Shutdown of Largest Onl…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace"
+    },
+    {
+      "title": "How To Strengthen International Law Enforcement Cooperation For Detecting, Investigating, An…",
+      "url": "https://www.justice.gov/usdoj-media/ag/media/1225896/dl#page=37"
+    },
+    {
+      "title": "Russia delivers historic life sentence to suspected founder of darknet marketplace | The Rec…",
+      "url": "https://therecord.media/hyrda-darknet-drug-marketplace-kingpin-sentenced-life-russia"
+    },
+    {
+      "title": "22-cr-00143-CRB Pavlov Dmitry 04-05-2022 - Indictment_Redacted.pdf",
+      "url": "https://www.justice.gov/opa/press-release/file/1490906/dl#page=2"
+    },
+    {
+      "title": "德国联邦刑警局 · 查封 Hydra 市场",
+      "url": "https://bka.de/DE/Presse/Listenseite_Pressemitteilungen/2022/Presse2022/220405_PM_IllegalerDarknetMarktplatz.html"
+    },
+    {
+      "title": "Treasury Sanctions Russia-Based Hydra, World’s Largest Darknet Market, and Ransomware-Enabli…",
+      "url": "https://home.treasury.gov/news/press-releases/jy0701"
+    },
+    {
+      "title": "Прокуратура обжаловала приговор сооснователю «Гидры»",
+      "url": "https://www.kommersant.ru/doc/9166534"
+    }
+  ],
+  "timeline": [
+    [
+      "2015",
+      "据俄方公布的案情，相关犯罪组织在俄罗斯和白俄罗斯多地活动。"
+    ],
+    [
+      "2018.10",
+      "公开案情所述犯罪活动期间至此结束。"
+    ],
+    [
+      "2022.04",
+      "德国方面查封 Hydra 的服务器。"
+    ],
+    [
+      "2024.12",
+      "莫斯科州法院判处其终身监禁，多家媒体报道其与该平台的关系。"
+    ]
+  ],
+  "works": [
+    [
+      "证据范围",
+      "区分法院公布的组织犯罪事实和新闻报道对特定网站的归属判断。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 司法报道",
+      "title": "莫斯科州法院的判决及媒体归因",
+      "desc": "报道区分检察机关公开的案件范围与消息人士提供的平台名称。",
+      "url": "https://www.themoscowtimes.com/2024/12/02/russia-sentences-alleged-founder-of-hydra-darknet-site-to-life-in-prison-a87198",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "俄法院判刑的犯罪组织负责人，媒体将其与 Hydra 联系",
+  "direct": 3
+}

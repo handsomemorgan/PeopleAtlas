@@ -1,0 +1,144 @@
+{
+  "id": 255,
+  "name": "Wirecard",
+  "zh": "德国线卡",
+  "other": [],
+  "hub": "veil",
+  "city": "阿施海姆",
+  "field": "支付",
+  "state": "破产",
+  "until": "2020",
+  "dead": true,
+  "changed": false,
+  "title": "无法确认的受托账户余额",
+  "story": "Wirecard 以银行卡收单和支付处理业务打入国际市场。争议集中在境外第三方收单业务及其对应的受托账户。审计师无法取得充分的银行确认，财务报告推迟，融资基础随之动摇。公司破产、民事责任与个人刑事责任分别审理。",
+  "refs": [
+    {
+      "title": "29 April 2020 BaFin launches a market manipulation probe against Wirecard’s communication to…",
+      "url": "https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf#page=41"
+    },
+    {
+      "title": "Prosecutors in Wirecard trial seek 13-year sentence for ex-CEO | AFP.com",
+      "url": "https://www.afp.com/es/node/3857272"
+    },
+    {
+      "title": "Pressemitteilung 82/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/82.php"
+    },
+    {
+      "title": "Pressemitteilung 84/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/84.php"
+    },
+    {
+      "title": "The rise and fall of Wirecard By Reuters",
+      "url": "https://uk.investing.com/news/stock-market-news/the-rise-and-fall-of-wirecard-2175168"
+    },
+    {
+      "title": "Financial Times Reporters Discuss the Wirecard Fraud Series – New York Financial Writers Ass…",
+      "url": "https://www.nyfwa.org/financial-times-reporters-discuss-the-wirecard-fraud-series/"
+    },
+    {
+      "title": "Pressemitteilung 80/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/80.php"
+    },
+    {
+      "title": "Wirecard-Urteil soll Mitte Januar verkündet werden",
+      "url": "https://www.lto.de/recht/kanzleien-unternehmen/k/strafprozess-in-muenchen-wirecard-termin-urteilsverkuendung"
+    },
+    {
+      "title": "Wirecard AG · 2006 年公司年报与上市资料",
+      "url": "https://ftalphaville-cdn.ft.com/wp-content/uploads/2015/05/Wirecard-AR-06-FP.pdf#page=15"
+    },
+    {
+      "title": "Wirecard fraud trial begins in Germany",
+      "url": "https://amp.dw.com/en/wirecard-trial-against-fraudulent-fintech-star-kicks-off-in-germany/a-64011129"
+    },
+    {
+      "title": "Wirecard and the missing €1.9bn: my story | FT - YouTube",
+      "url": "https://www.youtube.com/watch?v=u-8-QbDpqqw"
+    }
+  ],
+  "links": [
+    295,
+    71,
+    251,
+    252,
+    364,
+    250
+  ],
+  "metric": "2020 年 6 月 · 约 19 亿欧元账面余额无法确认",
+  "cast": [
+    {
+      "slug": "markus-braun",
+      "kind": "^",
+      "role": "前首席执行官，主导公司扩张。就刑事案否认知情，档案记录到庭审陈词阶段。"
+    },
+    {
+      "slug": "jan-marsalek",
+      "kind": "-",
+      "role": "前首席运营官，曾负责国际业务。账目危机后离开公司，相关指控单独处理。"
+    },
+    {
+      "slug": "dan-mccrum",
+      "kind": "?",
+      "role": "《金融时报》记者，持续调查海外业务、交易对手和资金证明。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "公司在德国成立，发展电子支付处理业务。",
+      "refs": [
+        9,
+        5
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "《金融时报》开始公开质疑部分财务数据，争议随后延伸到海外收单和托管账户。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "成为德国 DAX 指数成分股，海外合作伙伴贡献的收入受到更多关注。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "媒体持续追问海外账目，监管调查与特别审计相继启动。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2020.06",
+      "text": "审计未能证实约 19 亿欧元余额。公司随后表示款项很可能不存在，并申请破产。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2022.12",
+      "text": "慕尼黑刑事庭审开始，核心争议之一是谁了解第三方收单业务的真实情况。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "巴伐利亚法院公告记录辩方结案陈词。检方求刑与辩方意见均不能当作判决。",
+      "refs": [
+        7,
+        3,
+        4,
+        8
+      ]
+    }
+  ]
+}

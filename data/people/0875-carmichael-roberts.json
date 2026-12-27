@@ -1,0 +1,103 @@
+{
+  "slug": "carmichael-roberts",
+  "name": "Carmichael Roberts",
+  "zh": "卡迈克尔·罗伯茨",
+  "role": "参与领导风险投资业务，负责从材料与能源技术中选择可商业化项目。",
+  "org": "Breakthrough Energy",
+  "orgZh": "突破能源",
+  "field": "能源投资",
+  "hub": "美国／欧洲",
+  "summary": "罗伯茨先做材料技术创业，后来联合创办 Material Impact。他的投资工作经常从高校成果出发，寻找愿意参与验证和采购的产业伙伴。在突破能源的投资委员会，他关注一项技术能否从样品走向大规模生产，以及成本能否支持长期减排。",
+  "oids": [
+    140
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Carmichael Roberts, PhD | Material Impact",
+      "url": "https://www.materialimpact.com/the-team/carmichael-roberts-phd/"
+    },
+    {
+      "title": "Notable Alumnus: Carmichael S. Roberts | The Graduate School",
+      "url": "https://gradschool.duke.edu/story/notable-alumnus-carmichael-s-roberts/"
+    },
+    {
+      "title": "MIT Sloan Alumni - MIT Sloan Alumni Online: Carmichael Roberts, SM '00",
+      "url": "https://sloan.alumgroup.mit.edu/s/1314/bp19/interior.aspx?content_id=66432&gid=173&pgid=59133&sid=1314"
+    },
+    {
+      "title": "Breakthrough Energy Catalyst",
+      "url": "https://www.breakthroughenergy.org/wp-content/uploads/2022/09/EU-RFP-1.11.2022.pdf#page=7"
+    },
+    {
+      "title": "People",
+      "url": "https://www.breakthroughenergy.org/people"
+    },
+    {
+      "title": "Breakthrough Energy | Foreword from Bill Gates",
+      "url": "https://2023.breakthroughenergy.org/bill-foreword/"
+    },
+    {
+      "title": "Breakthrough Energy Catalyst",
+      "url": "https://www.breakthroughenergy.org/wp-content/uploads/2022/09/BEC-UK-RFP-REV1_01.18.2022.pdf#page=6"
+    },
+    {
+      "title": "Energy Secretary Moniz Statement on Breakthrough Energy Coalition Fund Announcement | Depart…",
+      "url": "https://www.energy.gov/articles/energy-secretary-moniz-statement-breakthrough-energy-coalition-fund-announcement"
+    },
+    {
+      "title": "Commission, Breakthrough Energy Catalyst and European Investment Bank advance partnership in…",
+      "url": "https://cyprus.representation.ec.europa.eu/news/commission-breakthrough-energy-catalyst-and-european-investment-bank-advance-partnership-climate-2021-11-02_en"
+    },
+    {
+      "title": "Greener food, fuel and chemical production in Europe boosted by EIB, European Commission and…",
+      "url": "https://www.eib.org/en/press/all/2024-224-greener-food-fuel-and-chemical-production-in-europe-boosted-by-eib-european-commission-and-breakthrough-energy-catalyst-support-for-groundbreaking-energy-storage-project"
+    },
+    {
+      "title": "Germany: INERATEC secures €70 million financing commitment for Europe’s largest e-Fuel-produ…",
+      "url": "https://www.eib.org/en/press/all/2025-119-ineratec-secures-eur70-million-financing-commitment-for-europe-s-largest-e-fuel-production-plant-in-frankfurt"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在杜克大学完成研究生阶段学习，后从事技术商业化。"
+    ],
+    [
+      "1999",
+      "入选《麻省理工科技评论》青年技术创业者名单。"
+    ],
+    [
+      "创业投资",
+      "参与创立 Material Impact 并担任管理合伙人。"
+    ],
+    [
+      "能源投资",
+      "共同领导 Breakthrough Energy Ventures 的投资委员会。"
+    ]
+  ],
+  "works": [
+    [
+      "材料产业化",
+      "从大学许可技术，与企业合作开发面向具体市场的产品。"
+    ],
+    [
+      "气候投资",
+      "评估技术在生产、采购和成本上的限制。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "杜克大学 · 校友档案",
+      "title": "从材料研究走向产业投资",
+      "desc": "介绍罗伯茨怎样与高校和工业企业合作开发新产品。",
+      "url": "https://gradschool.duke.edu/story/notable-alumnus-carmichael-s-roberts/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "杜克大学博士，麻省理工学院斯隆管理学院 2000 届校友。",
+  "headline": "Material Impact 联合创始人、突破能源投资委员会共同负责人",
+  "direct": 3
+}

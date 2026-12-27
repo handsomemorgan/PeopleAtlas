@@ -1,0 +1,100 @@
+{
+  "slug": "yu-nakata",
+  "name": "Yu Nakata",
+  "zh": "中田有",
+  "role": "曾负责传感器事业，2019 至 2025 年担任社长，交棒后转为董事特别顾问。",
+  "org": "Keyence",
+  "orgZh": "基恩士",
+  "field": "工业自动化",
+  "hub": "大阪",
+  "summary": "中田有在基恩士工作二十多年后开始主管传感器事业，进入董事会后又兼管业务推进。他担任社长六年，2025 年底交出经营权，继续以董事特别顾问身份参与公司治理。",
+  "oids": [
+    249
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "代表者名 代表取締役社長 中田",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20251029.pdf#page=1"
+    },
+    {
+      "title": "役員紹介 | キーエンス",
+      "url": "https://www.keyence.co.jp/investor/compliance/officers.jsp"
+    },
+    {
+      "title": "基恩士 · 2026 财年有价证券报告",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=28"
+    },
+    {
+      "title": "Corporate Overview | KEYENCE America",
+      "url": "https://www.keyence.com/about-us/corporate/"
+    },
+    {
+      "title": "基恩士 · 公司概要",
+      "url": "https://china.keyence.com/pdf/corporate_profile.pdf#page=3"
+    },
+    {
+      "title": "沿革 | キーエンス",
+      "url": "https://www.keyence.co.jp/company/history.jsp"
+    },
+    {
+      "title": "基恩士 · 第 57 届股东大会资料",
+      "url": "https://www.keyence.co.jp/pdf/57thGeneralmeetingConvocation_202605_ja.pdf#page=9"
+    },
+    {
+      "title": "基恩士 · 早期企业沿革",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=7"
+    },
+    {
+      "title": "基恩士 · 关于创办人退出董事会的公告",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20260424_01.pdf#page=1"
+    },
+    {
+      "title": "基恩士 · 董事与管理人员履历",
+      "url": "https://www.keyence.co.jp/pdf/information_20250616.pdf#page=27"
+    }
+  ],
+  "timeline": [
+    [
+      "1997.04",
+      "加入基恩士。"
+    ],
+    [
+      "2018.06",
+      "负责传感器事业部。"
+    ],
+    [
+      "2019.06",
+      "成为董事，兼任传感器事业部和业务推进部门负责人。"
+    ],
+    [
+      "2019.12",
+      "接任代表董事社长。"
+    ],
+    [
+      "2025.12",
+      "向中野铁也交棒，转任董事特别顾问。"
+    ]
+  ],
+  "works": [
+    [
+      "传感器业务",
+      "从制造现场的检测要求出发管理传感器产品，随后进入全公司经营层。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "董事履历 · 基恩士",
+      "title": "役員紹介",
+      "desc": "现任董事档案列出传感器、业务推进和公司管理岗位的任期。",
+      "url": "https://www.keyence.co.jp/investor/compliance/officers.jsp",
+      "together": [
+        "tetsuya-nakano"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "基恩士前社长、董事特别顾问",
+  "direct": 3
+}

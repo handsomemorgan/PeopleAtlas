@@ -1,0 +1,488 @@
+{
+  "slug": "johny-srouji",
+  "name": "Johny Srouji",
+  "zh": "约翰尼·斯鲁吉",
+  "role": "主导自研芯片与硬件技术，2026 年出任首席硬件官，统筹硅片设计与整机工程。",
+  "org": "Apple",
+  "orgZh": "苹果",
+  "field": "消费硬件",
+  "hub": "库比蒂诺",
+  "summary": "斯鲁吉加入苹果时的任务是组建自研芯片能力，首先交付的是 A4。后来苹果将同一路线带到 Mac，芯片团队开始直接影响笔记本的能耗、性能和体积。2026 年他接管整机工程，职责从芯片设计扩展到整套硬件。",
+  "oids": [
+    46,
+    17,
+    54
+  ],
+  "other": [
+    "IBM",
+    "Intel"
+  ],
+  "sources": [
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple Leadership - Johny Srouji - Apple (AU)",
+      "url": "https://www.apple.com/au/leadership/johny-srouji/"
+    },
+    {
+      "title": "Apple Names Jeff Williams Chief Operating Officer - Apple (JO)",
+      "url": "https://www.apple.com/jo/newsroom/2015/12/17Apple-Names-Jeff-Williams-Chief-Operating-Officer/"
+    },
+    {
+      "title": "Apple unleashes M1 - Apple",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+    },
+    {
+      "title": "Mac computers with Apple silicon - Apple Support",
+      "url": "https://support.apple.com/en-us/116943"
+    },
+    {
+      "title": "Apple Timeline - CHM",
+      "url": "https://computerhistory.org/apple-timeline/"
+    },
+    {
+      "title": "Key dates in Apple history",
+      "url": "https://phys.org/news/2011-08-key-dates-apple-history.pdf#page=1"
+    },
+    {
+      "title": "Apple to celebrate 50 years of thinking different - Apple",
+      "url": "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone - Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+      "title": "iPhone 3G on Sale Tomorrow - Apple",
+      "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+    },
+    {
+      "title": "Apple announces Mac transition to Apple silicon - Apple",
+      "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/"
+    },
+    {
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=8b02746a-cf7a-4d87-b981-e650a0878943"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple (HR)",
+      "url": "https://www.apple.com/hr/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple Leadership - Craig Federighi - Apple",
+      "url": "https://www.apple.com/leadership/craig-federighi/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=32572804-b315-4eb8-9f27-e2f7f700f713"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple",
+      "url": "https://www.apple.com/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Apple Leadership - Sabih Khan - Apple",
+      "url": "https://www.apple.com/leadership/sabih-khan/"
+    },
+    {
+      "title": "John Sculley: Rising to the Challenge of 'Truly Disruptive Innovation' - Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/john-sculley-on-steve-jobs-and-the-future-of-media-marketing-fintech-and-health-care/"
+    },
+    {
+      "title": "Sculley Steps Down as Apple Chairman : Widely Expected Move Is One in Series of Shake-ups at…",
+      "url": "https://www.latimes.com/archives/la-xpm-1993-10-16-fi-46517-story.html"
+    },
+    {
+      "title": "Apple CEO Tim Cook Shakes Up Management Team, iOS Chief Forstall, Retail Leader To Depart",
+      "url": "https://www.forbes.com/sites/connieguglielmo/2012/10/29/apple-says-ios-chief-forstall-retail-chief-browett-to-depart-among-management-shakeup/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (CI)",
+      "url": "https://www.apple.com/ci/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Sachin Agarwal",
+      "url": "https://isachin.com/"
+    },
+    {
+      "title": "Marc Newson | Marc Newson Ltd",
+      "url": "https://marc-newson.com/marc-newson/"
+    },
+    {
+      "title": "Daring Fireball: Gurman on the Team Jony Ive Has Assembled at io",
+      "url": "https://daringfireball.net/linked/2025/05/22/gurman-io-team"
+    },
+    {
+      "title": "Apple Design Chief to Depart Three Years After Replacing Ive (2)",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-design-chief-to-depart-three-years-after-replacing-ive-1"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Avie Tevanian — NextEquity Partners",
+      "url": "https://www.nextequity.com/people/avie-tevanian.html"
+    },
+    {
+      "title": "Avie Tevanian Named Chief Software Technology Officer of Apple - Apple",
+      "url": "https://www.apple.com/newsroom/2003/07/08Avie-Tevanian-Named-Chief-Software-Technology-Officer-of-Apple/"
+    },
+    {
+      "title": "John Warnock - CHM",
+      "url": "https://computerhistory.org/profile/john-warnock/"
+    },
+    {
+      "title": "Charles M. Geschke - CHM",
+      "url": "https://computerhistory.org/profile/charles-m-geschke/"
+    },
+    {
+      "title": "Yucheng Low - Swartz Center for Entrepreneurship - Carnegie Mellon University",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/mentorship-and-programs/project-olympus/advisory-board/yucheng-low.html"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "John Sculley - CHM",
+      "url": "https://computerhistory.org/profile/john-sculley/"
+    },
+    {
+      "title": "计算机历史博物馆 · Newton MessagePad",
+      "url": "https://www.computerhistory.org/revolution/mobile-computing/18/319/1754"
+    },
+    {
+      "title": "Apple Launches the iTunes Music Store - Apple",
+      "url": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    },
+    {
+      "title": "Apple Announces Changes to Increase Collaboration Across Hardware, Software & Services - Apple",
+      "url": "https://www.apple.com/newsroom/2012/10/29Apple-Announces-Changes-to-Increase-Collaboration-Across-Hardware-Software-Services/"
+    },
+    {
+      "title": "Introducing Apple Music — All The Ways You Love Music. All in One Place. - Apple",
+      "url": "https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant - Apple",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/"
+    },
+    {
+      "title": "Apple reports fourth quarter results - Apple",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+    },
+    {
+      "title": "Apple Leadership - Kevan Parekh - Apple",
+      "url": "https://www.apple.com/leadership/kevan-parekh/"
+    },
+    {
+      "title": "Apple Leadership - Eddy Cue - Apple",
+      "url": "https://www.apple.com/leadership/eddy-cue/"
+    },
+    {
+      "title": "Ex-Apple CFO Luca Maestri Winding Down His Time at the Company",
+      "url": "https://www.macrumors.com/2026/09/01/luca-maestri-apple-winding-down/"
+    },
+    {
+      "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+      "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+    },
+    {
+      "title": "Overview of OS X",
+      "url": "https://developer.apple.com/library/archive/documentation/Porting/Conceptual/PortingUnix/background/background.html"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在英特尔和 IBM 担任处理器设计与开发的高级职务。"
+    ],
+    [
+      "2008",
+      "加入苹果，带领 A4 系统级芯片开发。"
+    ],
+    [
+      "2015.12",
+      "加入执行团队，任硬件技术高级副总裁。"
+    ],
+    [
+      "2020.11",
+      "苹果发表首款专为 Mac 设计的 M1，开始在 Mac 上替换英特尔处理器。"
+    ],
+    [
+      "2026.04.20",
+      "出任首席硬件官，统筹硬件工程和硬件技术团队。"
+    ]
+  ],
+  "works": [
+    [
+      "A4",
+      "将手机和平板所需的核心计算功能集成在苹果自行设计的系统级芯片中。"
+    ],
+    [
+      "M1",
+      "将处理器、图形和统一内存架构结合，减少不同计算单元之间重复搬运数据的开销。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 技术发布",
+      "title": "首款为 Mac 设计的 M1",
+      "desc": "从统一内存架构、性能和能耗说明专用芯片对 Mac 的意义。",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/",
+      "together": []
+    },
+    {
+      "type": "2026 · 任命公告",
+      "title": "从芯片到整机的硬件团队合并",
+      "desc": "苹果公布首席硬件官的职责范围和 A4 以来的研发经历。",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "以色列理工学院计算机科学学士、硕士。",
+  "focus": "处理器设计、整机工程",
+  "headline": "苹果首席硬件官",
+  "direct": 5
+}

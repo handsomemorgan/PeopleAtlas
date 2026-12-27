@@ -1,0 +1,115 @@
+{
+  "slug": "charles-bergstresser",
+  "name": "Charles Bergstresser",
+  "zh": "查尔斯·伯格斯特雷瑟",
+  "role": "联合创始人，在初创阶段提供资本与新闻采集支持。",
+  "org": "Dow Jones",
+  "orgZh": "道琼斯公司",
+  "field": "财经信息",
+  "hub": "纽约",
+  "summary": "伯格斯特雷瑟是道琼斯较少出现在公司名称中的第三位合伙人。他曾在金融通讯社工作，也为查尔斯·道与琼斯的出版计划提供早期资金。拉法耶特学院的校史记载，《华尔街日报》这个名字正是他的提议。",
+  "oids": [
+    211
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Charles Bergstresser",
+      "url": "https://en.wikipedia.org/wiki/Charles_Bergstresser"
+    },
+    {
+      "title": "Wall Street Journal Discusses Co-Founder Charles Bergstresser, Class of 1881 · News · Lafaye…",
+      "url": "https://news.lafayette.edu/2014/07/11/wall-street-journal-discusses-co-founder-charles-bergstresser-class-of-1881/"
+    },
+    {
+      "title": "Dow Jones | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/dow-jones"
+    },
+    {
+      "title": "《华尔街日报》· 道琼斯大事记",
+      "url": "https://s.wsj.net/public/resources/documents/info-DJTimeline0706.html"
+    },
+    {
+      "title": "The Dow Turns 120",
+      "url": "https://www.spglobal.com/spdji/en/documents/education/spdji-the-dow-turns-120.pdf#page=1"
+    },
+    {
+      "title": "新闻集团 · 完成收购道琼斯的 8-K 披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000118143107075377/rrd182432.htm"
+    },
+    {
+      "title": "新闻集团 · 2007 年交易成本说明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000119312508019119/dex991.htm"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "标普道琼斯指数公司成立公告",
+      "url": "https://investor.spglobal.com/news-releases/news-details/2012/The-McGraw-Hill-Companies-CME-Group-Announce-the-Launch-of-SP-Dow-Jones-Indices-2012-7-2/default.aspx"
+    },
+    {
+      "title": "新闻集团 · 2027 财年第一季度报告",
+      "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corporation-reports-first-quarter-results-fiscal-2027"
+    }
+  ],
+  "timeline": [
+    [
+      "1881",
+      "从拉法耶特学院毕业，随后在基尔南通讯社工作。"
+    ],
+    [
+      "1882",
+      "参与创办并出资支持道琼斯。"
+    ],
+    [
+      "1883",
+      "团队推出面向投资者的午后快报。"
+    ],
+    [
+      "1889",
+      "快报扩展为《华尔街日报》。"
+    ],
+    [
+      "1902",
+      "两位留任的合伙人将公司卖给新东家。"
+    ],
+    [
+      "1923",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "出版创业",
+      "以股东和新闻从业者的身份参与创办财经信息服务，并为扩版后的报纸命名。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 拉法耶特学院",
+      "title": "报纸名称的由来",
+      "desc": "校方在《华尔街日报》创刊 125 周年之际回顾这位合伙人的出资和命名贡献。",
+      "url": "https://news.lafayette.edu/2014/07/11/wall-street-journal-discusses-co-founder-charles-bergstresser-class-of-1881/",
+      "together": [
+        "charles-dow",
+        "edward-davis-jones"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "拉法耶特学院 1881 届。",
+  "headline": "道琼斯联合创始人、早期出资人",
+  "direct": 3,
+  "deceased": true
+}

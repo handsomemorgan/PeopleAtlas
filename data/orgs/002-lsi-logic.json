@@ -1,0 +1,138 @@
+{
+  "id": 2,
+  "name": "LSI Logic",
+  "zh": "LSI Logic",
+  "other": [],
+  "hub": "valley",
+  "city": "米尔皮塔斯",
+  "field": "半导体",
+  "state": "并入",
+  "until": "2014",
+  "dead": false,
+  "changed": true,
+  "title": "把定制芯片的门槛降下来",
+  "story": "一家公司要设计专用芯片，原本需要很强的制造与版图能力。LSI Logic 预先设计一系列可复用的电路模块，让客户只定制必要的逻辑。后来存储系统和网络连接成为它的新重心。",
+  "refs": [
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=30"
+    },
+    {
+      "title": "LSI Logic",
+      "url": "https://en.wikipedia.org/wiki/LSI_Logic"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "LSI Logic Storage Systems · 集团收购 Symbios 的沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1279400/000095013404009932/f96249ape424a.htm"
+    },
+    {
+      "title": "LSI to Acquire Hyundai Electronics' Symbios Unit - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-jun-30-fi-64808-story.html"
+    },
+    {
+      "title": "LSI Logic names new chairman - EE Times",
+      "url": "https://www.eetimes.com/lsi-logic-names-new-chairman/"
+    },
+    {
+      "title": "LSI Logic · 与 Agere 完成合并的 8-K 报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/703360/000095013407007256/f28907e8vk.htm"
+    },
+    {
+      "title": "Avago Technologies Completes Acquisition of LSI Corporation",
+      "url": "https://www.broadcom.com/company/news/product-releases/11581"
+    }
+  ],
+  "links": [
+    0,
+    135,
+    38
+  ],
+  "metric": "2007 年 · 与 Agere 合并",
+  "cast": [
+    {
+      "slug": "wilfred-corrigan",
+      "kind": "^",
+      "role": "曾领导仙童半导体，创办 LSI Logic，推动定制芯片的设计和量产服务。"
+    },
+    {
+      "slug": "jensen-huang",
+      "kind": "-",
+      "role": "在此从事芯片业务和管理工作，积累系统厂商与半导体供应关系的经验，1993 年离开创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981.01",
+      "text": "曾领导仙童半导体的威尔弗雷德·科里根与同事创办 LSI Logic，首笔风险资本约 600 万美元，主攻客户定制芯片。",
+      "refs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1982.03",
+      "text": "再获得约 1,635 万美元融资，其中约 985 万美元来自新增股本。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1983.05",
+      "text": "首次公开发行股票，为扩大制造和设计服务筹资。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "将电路库和辅助设计工具结合，加快客户从原型到出货的速度。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1998.08.06",
+      "text": "将现代电子旗下的 Symbios 收入集团，交易公布的现金价格为 7.6 亿美元，补强存储控制器业务。",
+      "refs": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2006.05",
+      "text": "科里根不再寻求连任，詹姆斯·基斯接任非执行董事长，结束创始人约 25 年的领导经历。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2007.04.02",
+      "text": "与 Agere Systems 合并，改用 LSI 名称，集中于网络和存储。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2014.05.06",
+      "text": "安华高宣布完成约 66 亿美元的收购，LSI 结束独立上市。",
+      "refs": [
+        1,
+        9
+      ]
+    }
+  ]
+}

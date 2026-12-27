@@ -1,0 +1,214 @@
+{
+  "id": 160,
+  "name": "SpaceX",
+  "zh": "太空探索技术公司",
+  "other": [],
+  "hub": "pacific",
+  "city": "得克萨斯州星舰基地",
+  "field": "商业航天",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把火箭从消耗品变成运力",
+  "story": "如果每次发射都要重新制造最昂贵的一级火箭，增加发射次数也意味着增加制造负担。SpaceX 一边用 NASA 货运和载人任务检验可靠性，一边试验回收与复飞。星链又给这套系统带来了大批内部发射订单，把运力和卫星互联网连在一起。",
+  "refs": [
+    {
+      "title": "Key SpaceX Milestones",
+      "url": "https://www.nasa.gov/wp-content/uploads/2018/07/spacex_nasa_crs-5_presskit-105.pdf#page=24"
+    },
+    {
+      "title": "SpaceX - Mission",
+      "url": "https://new.spacex.com/mission"
+    },
+    {
+      "title": "NASA’s SpaceX Crew-1 Astronauts Headed to International Space Station - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-1-astronauts-headed-to-international-space-station/"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "SpaceX - Space Exploration Technologies Corp. Announces Pricing of Initial Public Offering",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx"
+    },
+    {
+      "title": "SpaceX - Leadership",
+      "url": "https://ir.spacex.com/leadership/"
+    },
+    {
+      "title": "Roelof Botha | Board Member | Ethos",
+      "url": "https://ethos.gcs-web.com/board-member/roelof-botha"
+    },
+    {
+      "title": "SpaceX · 2026 年 8 月 14 日与 Anysphere 合并",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+    },
+    {
+      "title": "Gigafund",
+      "url": "https://www.gigafund.com/"
+    },
+    {
+      "title": "Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/people/jared-isaacman/"
+    },
+    {
+      "title": "NASA · 维克托·格洛弗任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1"
+    },
+    {
+      "title": "Elon Musk Says It's 'So Far, So Good' for SpaceX's 1st 60 Starlink Satellites | Space",
+      "url": "https://www.space.com/elon-musk-says-spacex-starlink-satellites-doing-well.html"
+    },
+    {
+      "title": "NASA Astronauts Launch from America in Historic Test Flight of SpaceX Crew Dragon - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "title": "SpaceX · 2026 年第二季度报告及股票发行情况",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+    },
+    {
+      "title": "SpaceX - Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16/"
+    }
+  ],
+  "links": [
+    343,
+    175,
+    346,
+    163,
+    113,
+    68,
+    297,
+    348,
+    327,
+    164,
+    286,
+    129,
+    358,
+    0,
+    79
+  ],
+  "metric": "2026 年 6 月 · IPO 发行价 135 美元",
+  "cast": [
+    {
+      "slug": "elon-musk",
+      "kind": "*",
+      "role": "创始人兼 CEO，推动可复用火箭、星链和星舰项目。"
+    },
+    {
+      "slug": "gwynne-shotwell",
+      "kind": "*",
+      "role": "总裁兼首席运营官，负责公司日常经营、客户合同与发射业务规模化。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "+",
+      "role": "曾负责 PayPal 财务与红杉投资，2026 年进入 SpaceX 董事会。"
+    },
+    {
+      "slug": "luke-nosek",
+      "kind": "+",
+      "role": "2008 年参与早期风险投资并进入董事会，参与公司治理。"
+    },
+    {
+      "slug": "jared-isaacman",
+      "kind": "?",
+      "role": "指挥 Inspiration4 和「北极星黎明」商业载人任务，乘坐龙飞船进行高轨飞行及出舱活动。"
+    },
+    {
+      "slug": "victor-glover",
+      "kind": "?",
+      "role": "以 NASA 宇航员身份担任 Crew-1 龙飞船飞行员，执行空间站人员轮换任务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "text": "马斯克创办 SpaceX，尝试降低进入轨道的成本。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "猎鹰一号在前三次未能入轨后成功入轨，验证私营团队研制的小型液体火箭。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "龙飞船向国际空间站运送货物，同年开始执行正式商业补给合同。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "猎鹰九号把 11 颗卫星送入轨道后，第一级在陆地着陆。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "完成首次海上平台回收，适用的发射轨迹随之增加。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2019.05",
+      "text": "猎鹰九号将首批 60 颗星链组网卫星送入近地轨道。火箭有了一个需要持续补充和更新卫星的内部客户。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "载人龙飞船将两名 NASA 宇航员送往空间站，随后转入常态化载人任务。",
+      "refs": [
+        3,
+        13
+      ]
+    },
+    {
+      "date": "2026年2月",
+      "text": "SpaceX 公告收购 xAI，把卫星网络与人工智能业务置于同一集团。",
+      "refs": [
+        4,
+        14
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "完成首次公开发行，股票代码 SPCX。含全额行使超额配售权，共售出约 6.389 亿股 A 类普通股，每股 135 美元。",
+      "refs": [
+        5,
+        15
+      ]
+    },
+    {
+      "date": "2026.08.14",
+      "text": "完成对 Cursor 母公司 Anysphere 的收购，交易对价以 SpaceX 股票为主。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.12.21",
+      "text": "星舰第 16 次试飞部署 24 颗星链 V3 卫星。按 SpaceX 的任务记录，助推器与次日返回的上面级均获回收。",
+      "refs": [
+        16
+      ]
+    }
+  ]
+}

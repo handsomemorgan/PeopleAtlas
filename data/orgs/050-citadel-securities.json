@@ -1,0 +1,131 @@
+{
+  "id": 50,
+  "name": "Citadel Securities",
+  "zh": "城堡证券",
+  "other": [],
+  "hub": "street",
+  "city": "迈阿密",
+  "field": "电子做市",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "散户订单与交易所的交汇处",
+  "story": "证券经纪商把订单交给做市商执行，做市商持续计算买卖报价，并管理暂时留在自己账上的风险。收购交易所指定做市业务后，城堡证券也要在开盘、收盘等敏感时点组织撮合。它与同一创始人的基金管理公司分别经营。",
+  "refs": [
+    {
+      "title": "Citadel Securities to Become #1 Designated Market Maker on NYSE - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-securities-become-1-designated-market-maker-nyse/"
+    },
+    {
+      "title": "It’s official: Citadel Securities to be #1 Designated Market Maker on NYSE - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/official-citadel-securities-1-designated-market-maker-nyse/"
+    },
+    {
+      "title": "Citadel Securities Acquires Automated Trading Desk Assets from Citi - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-securities-acquires-automated-trading-desk-assets-citi-2/"
+    },
+    {
+      "title": "Peng Zhao - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/who-we-are/leadership/peng-zhao/"
+    },
+    {
+      "title": "Citadel Securities Announces $1.15 Billion Investment from Sequoia and Paradigm - Citadel Se…",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-securities-announces-1-15-billion-investment-from-sequoia-and-paradigm/"
+    },
+    {
+      "title": "Citadel and Citadel Securities to Relocate HQ from Chicago to Miami - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-to-relocate-hq-from-chicago-to-miami/"
+    },
+    {
+      "title": "Citadel Securities Opens Tokyo Office, Continuing Global Expansion - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-securities-opens-tokyo-office-continuing-global-expansion/"
+    },
+    {
+      "title": "High Touch, Rewired - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/jim-esposito/high-touch-rewired/"
+    }
+  ],
+  "links": [
+    49,
+    313,
+    68,
+    309,
+    27,
+    310,
+    316
+  ],
+  "metric": "2022 年 · 11.5 亿美元少数股权投资",
+  "cast": [
+    {
+      "slug": "peng-zhao",
+      "kind": "*",
+      "role": "从定量研究员成长为首席执行官，负责电子化执行和跨市场业务。"
+    },
+    {
+      "slug": "ken-griffin",
+      "kind": "*",
+      "role": "创办做市业务，支持交易技术与流动性网络建设。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "text": "成立，发展电子化股票和期权做市。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "赵鹏以高级量化研究员身份加入，参与搭建定价和交易系统。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2016.02.05",
+      "text": "宣布拟接手 KCG 在纽约证券交易所的指定做市业务，扩大对上市股票的连续报价覆盖。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2016.05.15",
+      "text": "宣布收购花旗旗下 Automated Trading Desk 的股票交易资产。同一公告已确认 KCG 的指定做市业务完成交割。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "赵鹏接任 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "红杉和 Paradigm 投资 11.5 亿美元取得少数股权。同年宣布将总部迁往迈阿密。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2022.08.31",
+      "text": "宣布设立东京办公室，计划面向日本的机构客户推出美国固定收益产品交易服务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.08.17",
+      "text": "公司披露正在扩充由交易员直接对接大型客户的股票业务，以处理自动化电子交易之外更复杂的机构订单。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

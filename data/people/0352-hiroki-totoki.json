@@ -1,0 +1,113 @@
+{
+  "slug": "hiroki-totoki",
+  "name": "Hiroki Totoki",
+  "zh": "十时裕树",
+  "role": "从集团财务和运营岗位升任 CEO，统筹游戏、音乐、影像与电子业务的资本配置。",
+  "org": "Sony",
+  "orgZh": "索尼",
+  "field": "电子与内容",
+  "hub": "东京",
+  "summary": "十时裕树曾经营索尼银行、网络服务和移动通信业务，之后转入集团财务与战略管理。在成为集团 CEO 前，他还短期主持过索尼互动娱乐，亲自参与游戏业务的管理层交接。",
+  "oids": [
+    247
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Hiroki_Totoki",
+      "url": "https://www.sony.com/en/pressroom/executives/Hiroki_Totoki_202604E.pdf#page=1"
+    },
+    {
+      "title": "Hiroki Totoki",
+      "url": "https://www.sony.com/en/pressroom/executives/Hiroki_Totoki_202504E.pdf#page=1"
+    },
+    {
+      "title": "Changes to Sony Group's Management Structure - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/202501/25-005E/"
+    },
+    {
+      "title": "Corporate History - Sony Global - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Sony Celebrates Walkman® 20th Anniversary - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199907/99-059/"
+    },
+    {
+      "title": "Volume 2 Chapter 9 The PlayStation - 80th Anniversary - Sony Group History - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-09.html"
+    },
+    {
+      "title": "SCEI and Sony announce Executive Management Transition<br>at Sony Computer Entertainment Inc…",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/"
+    },
+    {
+      "title": "（英）年譜 - 盛田昭夫 公式サイト-Akio Morita Official Website",
+      "url": "https://akiomorita.com/en/chronology/"
+    },
+    {
+      "title": "索尼与 TCL 签署家庭娱乐业务合作协议（2026 年 3 月）",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/20260331_E.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1987",
+      "加入索尼。"
+    ],
+    [
+      "2002",
+      "出任索尼银行代表董事。"
+    ],
+    [
+      "2005",
+      "进入集团网络服务公司的管理层。"
+    ],
+    [
+      "2014",
+      "领导索尼移动通信。"
+    ],
+    [
+      "2018",
+      "出任索尼首席财务官。"
+    ],
+    [
+      "2023",
+      "兼任集团社长、首席运营官及首席财务官。"
+    ],
+    [
+      "2024",
+      "担任索尼互动娱乐临时 CEO，随后出任董事长。"
+    ],
+    [
+      "2025.04",
+      "就任索尼集团社长兼 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "集团经营",
+      "在游戏、音乐、影视、传感器与消费电子部门之间安排资本和业务资源。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 公司履历",
+      "title": "Hiroki Totoki",
+      "desc": "索尼集团的官方任职表涵盖银行、网络通信、财务和互动娱乐业务。",
+      "url": "https://www.sony.com/en/pressroom/executives/Hiroki_Totoki_202604E.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "索尼集团社长兼 CEO",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hiroki_Totoki_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "経済産業省ウェブサイト"
+  },
+  "pic": "portraits/hiroki-totoki.jpg"
+}

@@ -1,0 +1,187 @@
+{
+  "id": 219,
+  "name": "Philips",
+  "zh": "飞利浦",
+  "other": [],
+  "hub": "europe",
+  "city": "埃因霍温 · 阿姆斯特丹",
+  "field": "医疗科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家灯泡厂为何陆续放手芯片与照明",
+  "story": "生产廉价可靠的白炽灯需要掌握玻璃、材料和电气技术。这些研究后来进入收音机、电子元件和医学成像。规模扩大后，不同业务需要的投资周期与客户渠道越来越不一样。飞利浦分出芯片和照明，医疗器械的安全与质量控制随之成为公司最关键的经营问题之一。",
+  "refs": [
+    {
+      "title": "Our history - Philips",
+      "url": "https://www.philips.com/about/who-we-are/our-history"
+    },
+    {
+      "title": "Celebrating 135 years of Philips - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/news/135-years-of-philips-an-innovation-diary"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "NXP History",
+      "url": "https://www.nxp.com/company/about-nxp/history%3ANXP-HISTORY"
+    },
+    {
+      "title": "Settlement of Philips Lighting IPO - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/press-release/settlement-of-philips-lighting-ipo"
+    },
+    {
+      "title": "Philips announces CEO succession - News | Philips",
+      "url": "https://www.usa.philips.com/a-w/about/news/archive/standard/news/press/2022/20220816-philips-announces-ceo-succession.html"
+    },
+    {
+      "title": "Explained: Philips Respironics consent decree - Philips",
+      "url": "https://www.philips.com/about/who-we-are/patient-safety-and-quality/explained-philips-respironics-consent-decree"
+    },
+    {
+      "title": "2025 - Philips SEC Form 20-F",
+      "url": "https://www.results.philips.com/app/uploads/2026/04/Philips20F-2025.pdf#page=148"
+    },
+    {
+      "title": "NXP Semiconductors Shareholders Elect Kurt Sievers as Chief Executive Officer",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-ELECT-KURT-CHIEF-EXECUTIVE"
+    },
+    {
+      "title": "飞利浦家族 · 从灯泡厂到跨国企业",
+      "url": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2"
+    },
+    {
+      "title": "飞利浦 · 2018 年报与照明业务分拆",
+      "url": "https://www.philips.com/c-dam/corporate/about-philips/sustainability/downloads/other/philips-full-annual-report-2018.pdf#page=34"
+    },
+    {
+      "title": "美国 FDA · 法院对飞利浦呼吸设备的同意令",
+      "url": "https://www.fda.gov/news-events/press-announcements/federal-court-enters-consent-decree-against-philips-respironics-following-recall-certain-sleep"
+    },
+    {
+      "title": "飞利浦 · 2026 年第三季度业绩",
+      "url": "https://www.philips.com/about/news-and-insights/results-press-release/philips-third-quarter-results-2026"
+    },
+    {
+      "title": "King’s Day 2021 - News | Philips",
+      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/articles/2021/20210429-the-netherlands-royal-family-steps-into-the-future-of-healthcare-during-dutch-kings-day-2021.html"
+    }
+  ],
+  "links": [
+    218,
+    220,
+    222,
+    247,
+    38,
+    40,
+    234,
+    223
+  ],
+  "metric": "2016 年 · 照明业务单独上市",
+  "cast": [
+    {
+      "slug": "gerard-philips",
+      "kind": "!",
+      "role": "联合创始人，负责早期灯泡工艺、制造和技术开发。"
+    },
+    {
+      "slug": "frederik-philips",
+      "kind": "!",
+      "role": "联合创始人，为最初的灯泡工厂提供资金和经营支持。"
+    },
+    {
+      "slug": "anton-philips",
+      "kind": "!",
+      "role": "早期销售与经营负责人，推动跨国扩张和工业化生产。"
+    },
+    {
+      "slug": "frans-van-houten",
+      "kind": "^",
+      "role": "前 CEO，推动照明独立上市以及集团转向医疗健康业务。"
+    },
+    {
+      "slug": "roy-jakobs",
+      "kind": "*",
+      "role": "2022 年接任 CEO，负责集团运营与医疗设备质量体系整改。"
+    },
+    {
+      "slug": "kurt-sievers",
+      "kind": "-",
+      "role": "1995 年加入飞利浦半导体，业务分拆后继续在恩智浦发展汽车芯片和管理业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1891",
+      "text": "弗雷德里克与儿子杰拉德在埃因霍温创办公司，生产白炽灯。",
+      "refs": [
+        2,
+        10
+      ]
+    },
+    {
+      "date": "1895",
+      "text": "安东加入，扩大销售和海外市场，支持产量增长。",
+      "refs": [
+        10,
+        14
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "与 ASM 合资组建后来成为 ASML 的光刻设备企业。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "半导体业务从集团独立，采用 NXP 品牌。",
+      "refs": [
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "照明业务单独上市，2018 年改名 Signify。集团更聚焦诊断、治疗和个人健康。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "旗下 Respironics 召回部分睡眠呼吸和通气设备，后续整改涉及生产、质量体系和监管程序。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "罗伊·雅各布斯接任 CEO。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "Respironics 在美国进入法院同意令框架，在满足规定条件前部分设备的生产和销售受限。",
+      "refs": [
+        8,
+        12
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "第三季度销售额 44 亿欧元，按可比口径增长 3%。公司同时披露了订单增长和利润率变化。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

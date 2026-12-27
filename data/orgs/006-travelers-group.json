@@ -1,0 +1,144 @@
+{
+  "id": 6,
+  "name": "Travelers Group",
+  "zh": "旅行者集团",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "保险与证券",
+  "state": "并入",
+  "until": "1998",
+  "dead": false,
+  "changed": true,
+  "title": "保险、经纪和银行的短暂合流",
+  "story": "桑迪·韦尔依靠连续收购，把消费信贷、人寿保险、证券经纪和投资银行放在一个集团内。这套组合与花旗的银行网络合并，检验了向同一客户交叉销售金融产品的设想。部分保险业务后来又被分拆。",
+  "refs": [
+    {
+      "title": "Citigroup and World Timeline: 1998–2011",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1202/12025572.pdf#page=12"
+    },
+    {
+      "title": "美国众议院听证材料 · 桑迪·韦尔与旅行者集团沿革",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-110hhrg48574/pdf/CHRG-110hhrg48574.pdf#page=104"
+    },
+    {
+      "title": "Heritage | About Us | Citi",
+      "url": "https://www.citigroup.com/global/about-us/heritage"
+    },
+    {
+      "title": "SANFORD WEILL: WALL STREET'S HIGHFLYER - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C987125%2C00.html"
+    },
+    {
+      "title": "Primerica Takes 27% Stake in Insurer Travelers Corp. - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-09-21-fi-947-story.html"
+    },
+    {
+      "title": "Shareholders approve Primerica-Travelers merger - UPI Archives",
+      "url": "https://www.upi.com/Archives/1993/12/30/Shareholders-approve-Primerica-Travelers-merger/8840757227600/"
+    },
+    {
+      "title": "TRAVELERS, PRIMERICA MERGE INTO ONE OF LARGEST FINANCE FIRMS – Deseret News",
+      "url": "https://www.deseret.com/1993/12/31/19084452/travelers-primerica-merge-into-one-of-largest-finance-firms/"
+    },
+    {
+      "title": "旅行者财产险 · 花旗完成业务分拆",
+      "url": "https://www.sec.gov/Archives/edgar/data/919482/000095017202001857/s373075.txt"
+    },
+    {
+      "title": "Travelers Investor Relations | St. Paul Travelers Merger Complete",
+      "url": "https://investor.travelers.com/newsroom/press-releases/news-details/2004/St-Paul-Travelers-Merger-Complete/default.aspx"
+    }
+  ],
+  "links": [
+    27,
+    5,
+    4
+  ],
+  "metric": "1998 年 · 合并组建花旗集团",
+  "cast": [
+    {
+      "slug": "sanford-weill",
+      "kind": "^",
+      "role": "以商业信贷为起点，组织多次收购并与花旗协商合并。"
+    },
+    {
+      "slug": "jamie-dimon",
+      "kind": "-",
+      "role": "在韦尔团队负责运营与交易整合，花旗集团成立后不久离职。"
+    },
+    {
+      "slug": "john-reed",
+      "kind": "?",
+      "role": "时任 Citicorp 掌门人，代表银行方面与韦尔谈定合并。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1986",
+      "text": "韦尔接掌 Commercial Credit，以消费金融业务为收购起点。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "买入 Primerica，获得经纪公司 Smith Barney 等资产。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1992.09",
+      "text": "Primerica 宣布买入遇到财务困难的旅行者保险约 27% 股份，先成为少数股东。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "从美国运通买回 Shearson 的零售经纪和资产管理业务，扩充 Smith Barney 的客户基础。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1993.12.30",
+      "text": "双方股东通过约 40 亿美元的合并交易，新的金融服务集团沿用旅行者名称。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "收购所罗门兄弟的母公司，扩大机构证券和投行业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "与 Citicorp 合并成立 Citigroup，韦尔和约翰·里德共同担任董事长。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2002.08.20",
+      "text": "花旗完成旅行者财产险业务的分拆。保险业务从合并四年的集团中重新独立。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2004.04.01",
+      "text": "分拆出的财产险公司与圣保罗公司合并，组成 St. Paul Travelers。原旅行者集团的银行和证券业务仍留在花旗。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

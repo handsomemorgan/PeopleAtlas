@@ -1,0 +1,143 @@
+{
+  "id": 4,
+  "name": "Bank One",
+  "zh": "美国第一银行",
+  "other": [],
+  "hub": "street",
+  "city": "芝加哥",
+  "field": "商业银行",
+  "state": "并入",
+  "until": "2004",
+  "dead": false,
+  "changed": true,
+  "title": "两家中西部银行合并后的整顿",
+  "story": "俄亥俄州的 Banc One 擅长复制零售银行系统，First Chicago NBD 则带来大型企业和信用卡业务。合并后信用卡经营出现压力，新的管理层先修补信贷和成本控制，随后以一家更大的中西部银行加入摩根大通。",
+  "refs": [
+    {
+      "title": "JPMorgan Chase, Bank One complete merger | JPMorgan Chase & Co.",
+      "url": "https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorgan-chase-bank-one-complete-merger"
+    },
+    {
+      "title": "Banc One, First Chicago NBD Announce Key Integration Decisions | JPMorgan Chase & Co.",
+      "url": "https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/banc-one-first-chicago-nbd-announce-key-integration-decisions/"
+    },
+    {
+      "title": "Chase Financial Services. Chase Financial Services is a major provider of banking, investmen…",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2004-Proxy-JointS4.pdf#page=22"
+    },
+    {
+      "title": "FEDERAL RESERVE press release",
+      "url": "https://www.federalreserve.gov/boarddocs/press/bhc/1998/19980914/19980914.pdf#page=1"
+    },
+    {
+      "title": "James W. Mason III. Mr. Mason has been the President and owner of The Mason Company since 19…",
+      "url": "https://www.bankwithfirstcapital.com/wp-content/uploads/2026/07/First-Capital-Bancshares-2025-Proxy-Statement.pdf#page=13"
+    },
+    {
+      "title": "Bank One's McCoy Resigns From Chairman, CEO Posts - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1999-dec-22-fi-46352-story.html"
+    },
+    {
+      "title": "Bank One Hires Dimon as CEO - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/2000/03/28/bank-one-hires-dimon-as-ceo/722f573a-e63b-4927-9243-101242610e7e/"
+    },
+    {
+      "title": "Bank One Names Dimon CEO - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-mar-28-fi-13490-story.html"
+    },
+    {
+      "title": "Bank One Says Loss Exceeds $1 Billion - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/2000/07/20/bank-one-says-loss-exceeds-1-billion/f4ca8ff4-89fe-4d2b-9bc4-5f9226468b02/"
+    },
+    {
+      "title": "第一银行 · 2001 年报与信用卡部门业绩",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067092/000095013102000745/dex13.htm"
+    },
+    {
+      "title": "第一银行及摩根大通 · 换股合并联合公告",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000095012304000909/y93579exv99w3.htm"
+    },
+    {
+      "title": "第一银行及摩根大通 · 股东批准和合并生效日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067092/000089882204000508/june15ex991.txt"
+    },
+    {
+      "title": "Jamie Dimon | JPMorganChase",
+      "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+    }
+  ],
+  "links": [
+    3,
+    27,
+    6
+  ],
+  "metric": "2004 年 7 月 · 集团合并完成",
+  "cast": [
+    {
+      "slug": "jamie-dimon",
+      "kind": "^",
+      "role": "2000 年接手第一银行，处理信用卡与成本问题，合并后成为摩根大通接班人。"
+    },
+    {
+      "slug": "john-b-mccoy",
+      "kind": "^",
+      "role": "领导 Banc One 的跨州并购，曾掌管 1998 年合并后的银行。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998.09.14",
+      "text": "美联储批准 Banc One 与 First Chicago NBD 合并。合并后的银行使用 Bank One 名称，总部设在芝加哥。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1999.12",
+      "text": "First USA 信用卡部门流失客户，多次下调业绩预期后，约翰·麦考伊卸任董事长兼 CEO。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2000.03",
+      "text": "聘请杰米·戴蒙担任董事长兼 CEO，关键任务是稳住信用卡业务。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2000.07.19",
+      "text": "第一银行披露第二季度净亏损约 12.7 亿美元，涉及信用卡、零售和商业银行业务的减记。戴蒙团队开始调整成本和资产负债表。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2004.01.14",
+      "text": "与摩根大通公布换股合并方案，每股 Bank One 股票可换 1.32 股摩根大通股票。",
+      "refs": [
+        3,
+        11
+      ]
+    },
+    {
+      "date": "2004.05.25",
+      "text": "两家公司股东分别批准合并。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2004.07.01",
+      "text": "交易完成，戴蒙出任合并后公司的总裁兼首席运营官。",
+      "refs": [
+        1,
+        13
+      ]
+    }
+  ]
+}

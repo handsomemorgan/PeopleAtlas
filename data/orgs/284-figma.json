@@ -1,0 +1,133 @@
+{
+  "id": 284,
+  "name": "Figma",
+  "zh": "Figma 协作设计",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "设计软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把源文件变成一个网址",
+  "story": "过去，设计师要发出不同版本的文件，再把修改意见从邮件和聊天记录搬回来。Figma 让浏览器负责绘制复杂画面，让多人直接在同一个文件里工作。原本只由设计师使用的工具也进入产品讨论和工程交付环节。出售给 Adobe 的计划终止后，公司独立走向公开市场。",
+  "refs": [
+    {
+      "title": "fig-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+    },
+    {
+      "title": "Design Meet the Internet | Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/design-meet-the-internet/"
+    },
+    {
+      "title": "Multiplayer Editing in Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/multiplayer-editing-in-figma/"
+    },
+    {
+      "title": "Introducing FigJam | Figma Blog",
+      "url": "https://www.figma.com/blog/introducing-figjam/"
+    },
+    {
+      "title": "Figma and Adobe are abandoning our proposed merger | Figma Blog",
+      "url": "https://www.figma.com/blog/figma-adobe-abandon-proposed-merger/"
+    },
+    {
+      "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "title": "Design Firm Figma’s Stellar IPO Makes Cofounder A Multibillionaire | Forbes Mirror",
+      "url": "https://forbestodays.pages.dev/sites/iainmartin/2025/07/31/thwarted-by-regulators-dylan-field-vindicated-by-wall-street-design-startup-figmas-ceo-is-now-a-billionaire/"
+    },
+    {
+      "title": "Figma · 年报中的创立时间、设计工具与 FigJam 产品史",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026026646/figma2026annualreport.pdf#page=23"
+    },
+    {
+      "title": "A New Collaboration with Adobe | Figma Blog",
+      "url": "https://www.figma.com/blog/a-new-collaboration-with-adobe/"
+    },
+    {
+      "title": "Adobe to Acquire Figma",
+      "url": "https://news.adobe.com/news/news-details/2022/adobe-to-acquire-figma"
+    }
+  ],
+  "links": [
+    279,
+    66,
+    285,
+    313,
+    290
+  ],
+  "metric": "2025 年上市代码 FIG",
+  "cast": [
+    {
+      "slug": "dylan-field",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，主导浏览器协作产品定位、与 Adobe 谈判和独立上市。"
+    },
+    {
+      "slug": "evan-wallace",
+      "kind": "^",
+      "role": "联合创始人、早期 CTO，主导浏览器图形渲染和实时协作技术。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012.10",
+      "text": "迪伦·菲尔德和埃文·华莱士共同创业，探索浏览器图形技术。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "推出 Figma Design 早期版本，利用 WebGL 将界面设计放到网页里。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "扩展多人实时编辑，让评审与修改在同一文件中发生。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021.04.21",
+      "text": "发布 FigJam 在线白板，覆盖团队正式设计之前的讨论。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022.09.15",
+      "text": "Figma 与 Adobe 公布拟议收购协议，对价约 200 亿美元，由现金和股票组成，仍需取得监管批准。",
+      "refs": [
+        5,
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "双方因监管审批障碍终止交易。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "以 FIG 为代码在纽交所挂牌，并于 8 月完成首次公开发行。",
+      "refs": [
+        1,
+        7
+      ]
+    }
+  ]
+}

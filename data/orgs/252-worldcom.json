@@ -1,0 +1,140 @@
+{
+  "id": 252,
+  "name": "WorldCom",
+  "zh": "世通",
+  "other": [],
+  "hub": "veil",
+  "city": "克林顿（密西西比州）",
+  "field": "通信",
+  "state": "破产",
+  "until": "2002",
+  "dead": true,
+  "changed": false,
+  "title": "把线路费用写成资产",
+  "story": "长途电话市场靠租用其他运营商的网络连接用户。市场降温时，世通把本应在当期扣除的部分线路成本当成长期资产，推迟确认费用。会计处理一经纠正，投资者看到的利润和实际成本之间出现巨大缺口。",
+  "refs": [
+    {
+      "title": "WorldCom",
+      "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+    },
+    {
+      "title": "Southern District of New York | United States v. Bernard Ebbers",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-bernard-ebbers"
+    },
+    {
+      "title": "03022004: Prepared Remarks of Attorney General John Ashcroft Indictment of Bernard J. Ebbers…",
+      "url": "https://www.justice.gov/archive/ag/speeches/2004/030204agweb.htm"
+    },
+    {
+      "title": "Verizon · 企业史与 MCI 的整合",
+      "url": "https://www.verizon.com/about/sites/default/files/Verizon-History-Brochure-04-2023.pdf#page=25"
+    },
+    {
+      "title": "WorldCom: Revised Statement Pursuant to Section 21(a)(1) ...",
+      "url": "https://www.sec.gov/news/extra/wcresponserev.htm"
+    },
+    {
+      "title": "Complaint: Scott D. Sullivan",
+      "url": "https://www.sec.gov/litigation/complaints/comp18605.htm"
+    },
+    {
+      "title": "Ex-WorldCom CFO Gets 5 Years - CBS News",
+      "url": "https://www.cbsnews.com/news/ex-worldcom-cfo-gets-5-years/"
+    },
+    {
+      "title": "WorldCom · 向 SEC 提交的 MCI 收购记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505099615/ds4a.htm"
+    },
+    {
+      "title": "Bernard Ebbers, former CEO convicted in WorldCom scandal, dies at 78 - Los Angeles Times",
+      "url": "https://www.latimes.com/world-nation/story/2020-02-02/bernard-ebbers-ex-ceo-convicted-in-corporate-scandal-dies"
+    }
+  ],
+  "links": [
+    251,
+    255,
+    362,
+    365
+  ],
+  "metric": "2006 年 1 月 · 网络资产并入 Verizon",
+  "cast": [
+    {
+      "slug": "bernard-ebbers",
+      "kind": "!",
+      "role": "前 CEO，借连续并购扩大长途电话网络，2005 年因财务欺诈案获刑。"
+    },
+    {
+      "slug": "scott-sullivan",
+      "kind": "^",
+      "role": "前财务官，就虚报公司经营情况的共谋等罪认罪。"
+    },
+    {
+      "slug": "cynthia-cooper",
+      "kind": "-",
+      "role": "时任内部审计负责人，团队检查了资本支出记录，揭开线路费用入账问题。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983",
+      "text": "长途电话折扣服务公司 LDDS 成立，随后通过收购扩大网络。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998.09.14",
+      "text": "WorldCom 收购 MCI，进入美国长途通信市场第一梯队。",
+      "refs": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2002.06",
+      "text": "内审团队查出异常的资本化分录，公司公开承认会计差错。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2002.07",
+      "text": "启动破产重整，网络仍继续提供服务。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "公司以 MCI 名义走出破产程序。前财务官斯科特·沙利文认罪。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "前 CEO 埃伯斯因欺诈等罪被判刑。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2005.08",
+      "text": "前首席财务官沙利文在庭审中作证后被判五年监禁。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "Verizon 完成收购，原网络资产成为企业通信业务的一部分。",
+      "refs": [
+        1,
+        4
+      ]
+    }
+  ]
+}

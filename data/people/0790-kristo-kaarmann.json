@@ -1,0 +1,140 @@
+{
+  "slug": "kristo-kaarmann",
+  "name": "Kristo Käärmann",
+  "zh": "克里斯托·凯尔曼",
+  "role": "联合创始人兼 CEO，参与设计本地支付网络的换汇模式，并负责公司扩展到企业和平台客户。",
+  "org": "Wise",
+  "orgZh": "Wise 跨境汇款",
+  "field": "跨境支付",
+  "hub": "伦敦",
+  "summary": "克里斯托·凯尔曼在伦敦领英镑工资，却需要欧元偿还爱沙尼亚房贷。他和领欧元的朋友每月按市场中间价互转本地货币。两人把这种互助办法变成 TransferWise，并逐步把汇款服务扩展成个人与企业可长期使用的多币种账户。",
+  "oids": [
+    292
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Leadership Team | Wise Plc.",
+      "url": "https://owners.wise.com/governance/leadership-team"
+    },
+    {
+      "title": "Board of Directors | Wise Group plc",
+      "url": "https://owners.wise.com/governance/board-of-directors"
+    },
+    {
+      "title": "The Story of Wise",
+      "url": "https://wise.com/gb/about/our-story/"
+    },
+    {
+      "title": "Taavet Hinrikus hands over CEO reins at TransferWise to cofounder Kristo Kaarmann | TechCrunch",
+      "url": "https://techcrunch.com/2017/07/18/taavet-hinrikus-hands-over-ceo-reins-transferwise-to-cofounder-kristo-kaarmann/"
+    },
+    {
+      "title": "FCA fines Kristo Käärmann £350,000 for failing to notify the FCA of significant tax issues | FCA",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-fines-kristo-kaarmann-failing-notify-significant-tax-issues"
+    },
+    {
+      "title": "Kristo Käärmann | Co-founder and CEO, Wise",
+      "url": "https://blogs.worldbank.org/en/team/k/kristo-kaarmann"
+    },
+    {
+      "title": "Wise Group plc H1 FY27 Results",
+      "url": "https://owners.wise.com/node/10416/pdf#page=1"
+    },
+    {
+      "title": "Microsoft Word - Owl - Prospectus (2 July 2021) No Margin Refs",
+      "url": "https://wise.com/imaginary-v2/images/66edcbaae5e13b596fd612fede0a9482-Wise_Prospectus.pdf#page=48"
+    },
+    {
+      "title": "The Story of Wise",
+      "url": "https://wise.com/us/about/our-story/"
+    },
+    {
+      "title": "WISE 2023 Annual Report and Accounts",
+      "url": "https://wise.com/imaginary-v2/Wise-Annual-Report-Accounts-FY2023.pdf#page=8"
+    },
+    {
+      "title": "Strategic Report — At a glance",
+      "url": "https://wise.com/imaginary-v2/images/2aeb66e27009d06acbd6f46f746feae2-WIS001_Book.pdf#page=4"
+    },
+    {
+      "title": "Governance — Directors’ report continued",
+      "url": "https://wise.com/imaginary-v2/images/2aeb66e27009d06acbd6f46f746feae2-WIS001_Book.pdf#page=116"
+    },
+    {
+      "title": "Wise Group plc H1 FY27 Results | Fri, 11/13/2026 - 02:00",
+      "url": "https://owners.wise.com/news-releases/news-release-details/wise-group-plc-h1-fy27-results"
+    },
+    {
+      "title": "Wise debuts US listing on Nasdaq | Wise Newsroom",
+      "url": "https://newsroom.wise.com/en-NAM/265506-wise-debuts-us-listing-on-nasdaq/"
+    },
+    {
+      "title": "Governance at a glance",
+      "url": "https://owners.wise.com/static-files/2e0235eb-4d10-4e79-8697-58bd53e4abc8#page=57"
+    },
+    {
+      "title": "Revealing our 2019 annual report - Wise",
+      "url": "https://wise.com/gb/blog/annualreport2019"
+    }
+  ],
+  "timeline": [
+    [
+      "咨询时期",
+      "在普华永道和德勤工作，接触跨国资金转移问题。"
+    ],
+    [
+      "2010",
+      "与欣里库斯共同创业，次年推出 TransferWise。"
+    ],
+    [
+      "2015",
+      "入选世界经济论坛技术先锋。"
+    ],
+    [
+      "2017.07",
+      "两位创始人再次调整管理分工，凯尔曼接手 CEO 职责。"
+    ],
+    [
+      "2021",
+      "改用 Wise 品牌，在伦敦直接上市。"
+    ],
+    [
+      "2024.10",
+      "英国金融行为监管局因其未及时向该局报告个人税务重大事项，按高级管理人员行为规则对其处以 35 万英镑罚款。"
+    ],
+    [
+      "2026",
+      "Wise 在纳斯达克开始交易，并保留伦敦上市地。"
+    ]
+  ],
+  "works": [
+    [
+      "汇款的两端",
+      "互相抵消的汇款可以用两笔本地支付完成。平台的难点在于不同方向的金额、到账时间并不总是匹配，需要安排备用流动性和结算。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "公司史 · Wise",
+      "title": "两位朋友如何互换工资币种",
+      "desc": "从一笔房贷和一笔日常开支理解本地付款模式。",
+      "url": "https://wise.com/gb/about/our-story/",
+      "together": [
+        "taavet-hinrikus"
+      ]
+    },
+    {
+      "type": "2024 · 监管公告",
+      "title": "英国金融行为监管局对凯尔曼的决定",
+      "desc": "监管机构说明处罚针对高级管理人员的披露义务，并分别列明税务部门及金融监管部门的处理。",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-fines-kristo-kaarmann-failing-notify-significant-tax-issues",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "塔尔图大学数学与技术学士、硕士。",
+  "headline": "Wise 联合创始人兼 CEO",
+  "direct": 7
+}

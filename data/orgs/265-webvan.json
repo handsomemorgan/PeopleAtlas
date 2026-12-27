@@ -1,0 +1,166 @@
+{
+  "id": 265,
+  "name": "Webvan",
+  "zh": "Webvan",
+  "other": [],
+  "hub": "ashes",
+  "city": "旧金山湾区",
+  "field": "电商物流",
+  "state": "破产",
+  "until": "2001",
+  "dead": true,
+  "changed": false,
+  "title": "仓库建好以后，订单在哪里",
+  "story": "在网上卖生鲜，仓库和车队要靠同一路线上足够密集的订单分摊。Webvan 为尚未形成的需求先造了一张重资产网络，用户可以买到方便，企业却要为大量未被使用的分拣和配送能力付账。",
+  "refs": [
+    {
+      "title": "Online Grocer Webvan Shuts Operations - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2001-jul-10-mn-20432-story.html"
+    },
+    {
+      "title": "Webvan signs deal with Bechtel",
+      "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+    },
+    {
+      "title": "Webvan · 技术平台出售方案与破产拍卖程序",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000101287001502127/dex991.txt"
+    },
+    {
+      "title": "Grocery Dot-Com Folds - CBS News",
+      "url": "https://www.cbsnews.com/news/grocery-dot-com-folds/"
+    },
+    {
+      "title": "股东大会委托书 · 乔治·沙欣任职履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095012310065225/f56301def14a.htm"
+    },
+    {
+      "title": "Start-Up Pioneer Learns to Ease Up on the Pedal - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2003-sep-22-fi-golden22-story.html"
+    },
+    {
+      "title": "Webvan · 2000 年第三季度 10-Q，整合费用及经营结果",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000089161800005126/f67248e10-q.txt"
+    },
+    {
+      "title": "Webvan 与 HomeGrocer 宣布合并方案（2000 年 6 月）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000109581100002075/ex99-1.txt"
+    },
+    {
+      "title": "Webvan · S-4 股份注册与收购文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000109581100002103/s-4.txt"
+    },
+    {
+      "title": "Webvan · 2001 年 7 月《破产法》第十一章重整申请",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000102140801504054/d8k.txt"
+    },
+    {
+      "title": "Webvan Founder Off Board",
+      "url": "https://www.sfgate.com/business/article/webvan-founder-off-board-2951806.php"
+    }
+  ],
+  "links": [
+    82,
+    266,
+    328,
+    272,
+    350,
+    351,
+    301
+  ],
+  "metric": "2000 年第三季度 · 毛利 1,455 万美元，销售与营销费用 1,399 万美元",
+  "cast": [
+    {
+      "slug": "louis-borders",
+      "kind": "^",
+      "role": "创始人、书店连锁创业者，尝试用自动化仓库把实体零售搬到网上。"
+    },
+    {
+      "slug": "george-shaheen",
+      "kind": "^",
+      "role": "曾执掌安达信咨询，加入 Webvan 后负责全国扩张和上市阶段的管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1996.12",
+      "text": "连锁书店创办人路易斯·博德斯创办 Webvan，尝试把大型仓库的自动分拣能力用于家庭杂货配送。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1999.05",
+      "text": "在湾区试行杂货配送。奥克兰仓库要同时承担分拣、包装和按时发车的任务。",
+      "refs": [
+        7,
+        2
+      ]
+    },
+    {
+      "date": "1999.07",
+      "text": "与工程公司 Bechtel 公布自动仓库扩建计划，规划金额约 10 亿美元。签约时，首个市场还在验证订单密度。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1999.10",
+      "text": "从安达信咨询转来的沙欣出任董事长兼 CEO，负责推进跨城市扩张。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1999.11",
+      "text": "股票开始在纳斯达克交易。上市融资与自动仓扩张在同一年内展开。",
+      "refs": [
+        9,
+        11
+      ]
+    },
+    {
+      "date": "2000.06",
+      "text": "宣布以股票收购 HomeGrocer。按公告前的股价估算，交易价值约 12 亿美元，随股价浮动。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2000.09",
+      "text": "9 月 5 日完成合并。两家企业重叠的建设计划需要重排，第三季度确认 4,081 万美元重组费用。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2000年第三季度",
+      "text": "净销售额约 5,206 万美元，毛利 1,455 万美元。仅销售与营销费用就达到 1,399 万美元，几乎用掉全部毛利。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2001.04",
+      "text": "乔治·沙欣离职。公司缩减站点并尝试降低现金消耗。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2001.07",
+      "text": "停止配送。7 月 13 日，公司和相关子公司向法院申请破产保护。",
+      "refs": [
+        1,
+        10
+      ]
+    },
+    {
+      "date": "2001.09",
+      "text": "与博德斯控制的 Mercury 签署 250 万美元的技术平台出售协议。破产程序仍允许其他买家竞价。",
+      "refs": [
+        3
+      ]
+    }
+  ]
+}

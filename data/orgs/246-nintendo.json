@@ -1,0 +1,164 @@
+{
+  "id": 246,
+  "name": "Nintendo",
+  "zh": "任天堂",
+  "other": [],
+  "hub": "asia",
+  "city": "京都",
+  "field": "游戏与互动娱乐",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家纸牌厂反复改变玩家手里的东西",
+  "story": "任天堂从纸牌到主机，始终把输入方式和内容一起设计。十字键适合控制二维角色，体感手柄让旁观者也能读懂动作，Switch 则让同一款游戏可以在电视和手持设备之间切换。每次硬件换代，公司都要说服旧玩家和开发者一起迁移。",
+  "refs": [
+    {
+      "title": "Corporate Information : Company Profile",
+      "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
+    },
+    {
+      "title": "History of Nintendo",
+      "url": "https://www.nintendo.co.jp/kessan/annual0503e.pdf#page=31"
+    },
+    {
+      "title": "Corporate Information : Company History",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html?hl=tr-TR"
+    },
+    {
+      "title": "Nintendo video game pioneer Hiroshi Yamauchi dies at 85",
+      "url": "https://www.yahoo.com/news/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-105422116--finance.html"
+    },
+    {
+      "title": "Corporate Information : Directors/Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html"
+    },
+    {
+      "title": "About Nintendo: Creating smiles for generations",
+      "url": "https://www.nintendo.com/us/about/"
+    },
+    {
+      "title": "News Release : Jun. 11, 2025 \"Nintendo Switch 2 Sells Over 3.5 Million Units Worldwide in Fi…",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2025/250611.html"
+    },
+    {
+      "title": "会社情報：会社の沿革",
+      "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+    },
+    {
+      "title": "Proposal No. 2: Election of Nine Directors (Excluding Directors Who Are Audit and Supervisor…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6"
+    },
+    {
+      "title": "MIYAMOTO Shigeru - 文化庁メディア芸術祭 - JAPAN MEDIA ARTS FESTIVAL",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html"
+    },
+    {
+      "title": "任天堂 · 主机和软件累计销量",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+    }
+  ],
+  "links": [
+    247,
+    51,
+    183,
+    202
+  ],
+  "metric": "Switch 2 上市前四天销量超过 350 万台",
+  "cast": [
+    {
+      "slug": "shuntaro-furukawa",
+      "kind": "*",
+      "role": "任天堂社长，负责主机平台换代、软件发行和知识产权业务布局。"
+    },
+    {
+      "slug": "shigeru-miyamoto",
+      "kind": "*",
+      "role": "长期负责游戏设计与制作，参与塑造任天堂的角色、操作方式和软硬件协作方法。"
+    },
+    {
+      "slug": "hiroshi-yamauchi",
+      "kind": "!",
+      "role": "1949 至 2002 年主持任天堂，推动公司从纸牌制造走向家用与掌上游戏机。"
+    },
+    {
+      "slug": "fusajiro-yamauchi",
+      "kind": "!",
+      "role": "以京都花札制造和销售开创家业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1889",
+      "text": "山内房治郎在京都开始制作和销售花札。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1902",
+      "text": "开始制造西式扑克牌，产品范围从花札延伸到新的纸牌市场。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1949",
+      "text": "山内溥接掌企业，后来推动公司尝试玩具和电子娱乐。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "在日本推出家用电视游戏机。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "Family Computer 上市，游戏卡带与主机形成可持续扩展的产品组合。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "Game Boy 上市，便携设备成为另一条重要产品线。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "Wii 将体感操作带入家庭客厅。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "Switch 将掌机和家用机体验合并。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "6 月 5 日发售 Switch 2，全球上市前四天售出超过 350 万台。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "截至 9 月 30 日，Switch 2 硬件累计销量达到 2,635 万台，对应软件累计销量达 7,321 万份。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

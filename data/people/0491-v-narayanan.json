@@ -1,0 +1,127 @@
+{
+  "slug": "v-narayanan",
+  "name": "V. Narayanan",
+  "zh": "维·纳拉亚南",
+  "role": "推进系统研究人员，曾任液体推进系统中心主任，2025 年 1 月出任主席。",
+  "org": "ISRO",
+  "orgZh": "印度空间研究组织",
+  "field": "航天科研",
+  "hub": "班加罗尔",
+  "summary": "纳拉亚南在印度空间研究组织从一线工程师成长为液体推进系统中心主任。他在接任主席前已有四十年航天项目经历，任内印度与美国共同研制的地球观测卫星 NISAR 进入轨道。",
+  "oids": [
+    236
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Chairman ISRO, Secretary DOS | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/leadership.html"
+    },
+    {
+      "title": "Dr. V. Narayanan Assumed Charge of Secretary, Department of Space and Chairman, Space Commis…",
+      "url": "https://www.isro.gov.in/DrVNarayanan_Assumed_Charge_Secretary_DOS_Chairman_Space_Commission.html"
+    },
+    {
+      "title": "NISAR – NASA ISRO Synthetic Aperture Radar Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "FAQ - About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_AboutISRO.html"
+    },
+    {
+      "title": "Genesis",
+      "url": "https://www.isro.gov.in/genesis.html"
+    },
+    {
+      "title": "Former Chairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/drSSomanath.html"
+    },
+    {
+      "title": "Aryabhata",
+      "url": "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html?timeline=timeline"
+    },
+    {
+      "title": "FAQ - Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_MarsOrbiterMission.html"
+    },
+    {
+      "title": "Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/MarsOrbiterMissionSpacecraft.html"
+    },
+    {
+      "title": "Release of Chandrayaan-3 science data to the Scientific Community | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "title": "About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/profile.html"
+    },
+    {
+      "title": "formerchairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/SatishDhawan.html"
+    },
+    {
+      "title": "S. Somanath – Department of Aerospace Engineering",
+      "url": "https://aero.iisc.ac.in/people/dr-s-somanath/"
+    },
+    {
+      "title": "ISRO · SpaDeX 二次对接与双向供电",
+      "url": "https://www.isro.gov.in/Spadex_Successful_demonstration_of_Second_Docking_and_Power_Transfer.html"
+    },
+    {
+      "title": "ISRO · 2026 年度任务进展",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "加入印度空间研究组织。"
+    ],
+    [
+      "1989",
+      "取得低温工程硕士学位，进入液体推进系统中心相关团队。"
+    ],
+    [
+      "2001",
+      "在印度理工学院克勒格布尔分校获博士学位。"
+    ],
+    [
+      "其后",
+      "出任液体推进系统中心主任。"
+    ],
+    [
+      "2025.01",
+      "接任印度空间研究组织主席、空间委员会主席及空间部秘书。"
+    ],
+    [
+      "2025.07",
+      "任内联合地球观测任务 NISAR 发射。"
+    ]
+  ],
+  "works": [
+    [
+      "地球观测",
+      "NISAR 利用两种频段的雷达反复观测地表和冰层变化，为灾害和环境监测提供数据。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 联合任务",
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces",
+      "desc": "NASA 介绍 NISAR 的发射、地表位移观测与灾害监测任务。",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度理工学院克勒格布尔分校低温工程硕士、航空航天工程博士。",
+  "headline": "印度空间研究组织主席",
+  "direct": 4
+}

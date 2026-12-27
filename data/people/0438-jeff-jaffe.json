@@ -1,0 +1,549 @@
+{
+  "slug": "jeff-jaffe",
+  "name": "Jeff Jaffe",
+  "zh": "杰夫·贾菲",
+  "role": "2010 至 2022 年任 CEO，协调研究机构、会员企业与技术团队。",
+  "org": "W3C",
+  "orgZh": "万维网联盟",
+  "field": "网络技术标准",
+  "hub": "剑桥 · 国际协作",
+  "summary": "贾菲先后在 IBM、贝尔实验室和 Novell 管理研究与产品团队。他在 W3C 的职责转向组织会员单位协作，任内 HTML5、Canvas 等技术经历了从规格稳定到不同浏览器验证实现的过程。",
+  "oids": [
+    349,
+    59,
+    137,
+    17,
+    341
+  ],
+  "other": [
+    "Bell Labs",
+    "Novell",
+    "IBM",
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe steps down as W3C CEO; Ralph Swick appointed Interim CEO | 2022 | News | W3C",
+      "url": "https://www.w3.org/news/2022/dr-jeffrey-jaffe-steps-down-as-w3c-ceo-ralph-swick-appointed-interim-ceo/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    },
+    {
+      "title": "Novell · 企业网络与目录服务大事记",
+      "url": "https://www.novell.com/news/press/pressroom/milestones2001.pdf#page=1"
+    },
+    {
+      "title": "Novell Announces Agreement to Acquire Leading Enterprise Linux Technology Company SUSE Linux…",
+      "url": "https://www.novell.com/news/press/archive/2003/suse_archive/novell_suse.html"
+    },
+    {
+      "title": "The Attachmate Group Completes Acquisition of Novell - Golden Gate Capital",
+      "url": "https://goldengatecap.com/the-attachmate-group-completes-acquisition-of-novell/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Eric Schmidt - AI2050",
+      "url": "https://ai2050.schmidtsciences.org/leadership/eric-schmidt/"
+    },
+    {
+      "title": "Dr. Eric Schmidt Appointed Chairman of the Board and Chief Executive Officer of Novell, Inc.…",
+      "url": "https://www.novell.com/news/press/archive/1997/03/pr97039.html"
+    },
+    {
+      "title": "Novell schließt Kauf von SUSE Linux ab",
+      "url": "https://www.novell.com/de-de/news/press/archive/2004/suse_archive/novell_closing.html"
+    },
+    {
+      "title": "FAQ for Attachmate Customers",
+      "url": "https://support.microfocus.com/programs/lifecycle/attachmate-faq.html"
+    },
+    {
+      "title": "Open Text Corporation - OpenText Buys Micro Focus",
+      "url": "https://investors.opentext.com/press-releases/press-releases-details/2023/OpenText-Buys-Micro-Focus/default.aspx"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1979",
+      "在麻省理工学院取得计算机科学博士学位，进入 IBM 沃森研究中心。"
+    ],
+    [
+      "在IBM期间",
+      "曾任系统与软件研究副总裁。"
+    ],
+    [
+      "其后",
+      "负责贝尔实验室研究与先进技术业务，在爱尔兰和印度设立研究设施。"
+    ],
+    [
+      "加入联盟前",
+      "任 Novell 执行副总裁兼首席技术官，管理技术方向和产品部门。"
+    ],
+    [
+      "2010.03",
+      "出任 W3C 首席执行官。"
+    ],
+    [
+      "2012.12",
+      "W3C 公布 HTML5 和 Canvas 2D 的完整功能定义，进入后续实施与检验阶段。"
+    ],
+    [
+      "2022",
+      "结束长达十二年的联盟管理工作。"
+    ]
+  ],
+  "works": [
+    [
+      "标准协作",
+      "与主任伯纳斯-李、技术团队和会员单位确定联盟的发展方向，组织开放平台规范的推进工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2012 · 标准进度",
+      "title": "HTML5 与 Canvas 2D 的功能定义",
+      "desc": "当年的公告区分功能定义完成与正式推荐标准两个阶段。",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "数学学士、电气工程与计算机科学硕士，麻省理工学院计算机科学博士。",
+  "focus": "科研管理、开放网络标准",
+  "headline": "W3C 原 CEO、Novell 原首席技术官",
+  "direct": 3
+}

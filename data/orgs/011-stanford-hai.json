@@ -1,0 +1,162 @@
+{
+  "id": 11,
+  "name": "Stanford HAI",
+  "zh": "斯坦福以人为本人工智能研究院",
+  "other": [],
+  "hub": "orbit",
+  "city": "斯坦福",
+  "field": "科研机构",
+  "state": "改组",
+  "until": "2026",
+  "dead": false,
+  "changed": true,
+  "title": "谁来研究算法进入社会后的影响",
+  "story": "研究院同时支持工程、经济学和人文研究。它用跨院系资助和公共报告把模型能力、人才流向、资本投入与社会影响放在一起看，AI Index 由此成为观察产业变化的一套公开数据。",
+  "refs": [
+    {
+      "title": "About | Stanford HAI",
+      "url": "https://hai.stanford.edu/about"
+    },
+    {
+      "title": "Stanford’s New Institute Will Unite Humanities and Computer Science to Study, Guide and Deve…",
+      "url": "https://hai.stanford.edu/news/stanfords-new-institute-will-unite-humanities-and-computer-science-study-guide-and-develop"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "Why Stanford Is Restructuring For AI’s Next Era | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/why-stanford-is-restructuring-for-ais-next-era"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Christopher Manning | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "The Stanford Institute for Human-Centered Artificial Intelligence (HAI) Announces 2020 Seed…",
+      "url": "https://hai.stanford.edu/news/stanford-institute-human-centered-artificial-intelligence-hai-announces-2020-seed-grant"
+    },
+    {
+      "title": "Workshop on Foundation Models | Stanford HAI",
+      "url": "https://hai.stanford.edu/events/workshop-foundation-models"
+    },
+    {
+      "title": "The 2026 AI Index Report | Stanford HAI",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
+    {
+      "title": "Inside the AI Index: 12 Takeaways from the 2026 Report | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report"
+    }
+  ],
+  "links": [
+    9,
+    8,
+    122,
+    194
+  ],
+  "metric": "2019 年 · 研究院成立",
+  "cast": [
+    {
+      "slug": "james-landay",
+      "kind": "*",
+      "role": "人机交互研究者，参与领导 HAI 以及与数据科学计划的整合。"
+    },
+    {
+      "slug": "fei-fei-li",
+      "kind": "+",
+      "role": "创始主任之一，倡导将增进人的能力纳入 AI 设计目标，后出任咨询委员会联席主席。"
+    },
+    {
+      "slug": "john-etchemendy",
+      "kind": "^",
+      "role": "前教务长、哲学教授，以创始主任身份推动跨院系合作和研究资助。"
+    },
+    {
+      "slug": "christopher-manning",
+      "kind": "^",
+      "role": "计算语言学研究者、创始成员之一，曾任副主任。"
+    },
+    {
+      "slug": "john-hennessy",
+      "kind": "?",
+      "role": "斯坦福前校长，与李飞飞共同担任校级 AI 咨询委员会主席。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2019",
+      "text": "李飞飞、约翰·埃切门迪、詹姆斯·兰迪和克里斯托弗·曼宁共同启动 HAI，鼓励多个学科共同决定 AI 研究问题。",
+      "refs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2020.12.07",
+      "text": "公布 34 个获得种子资助的跨学科项目，合计超过 250 万美元。76 名教师来自斯坦福全部七个学院。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "由 Percy Liang 领导的基础模型研究中心成立。8 月的研讨会讨论通用模型可以服务哪些任务，以及有哪些风险。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "基础模型研究中心推出 HELM，按相同场景和指标比较语言模型，便于研究者复查实验结果。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "推出基础模型透明度指数，比较开发方公开了多少有关数据、模型和使用方式的信息。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "与加州政府及加州大学伯克利分校合办生成式 AI 峰会，还与斯坦福设计学院启动面向社会服务机构的设计项目。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "斯坦福人工智能实验室（SAIL）与 HAI 联手，把计算机科学研究与跨学科工作连接起来。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.04.13",
+      "text": "发布年度 AI Index 报告解读。按其统计口径，2025 年美国私人 AI 投资达到 2,859 亿美元。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2026.05.04",
+      "text": "斯坦福宣布将 HAI 与数据科学计划整合，詹姆斯·兰迪领导合并后的研究院。李飞飞转任校长 AI 特别顾问，与约翰·亨尼斯共同主持咨询委员会。",
+      "refs": [
+        1,
+        3,
+        5
+      ]
+    }
+  ]
+}

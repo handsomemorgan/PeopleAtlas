@@ -1,0 +1,115 @@
+{
+  "slug": "guo-jinyi",
+  "name": "Guo Jinyi",
+  "zh": "郭谨一",
+  "role": "联合创始人。2020 年先任代理 CEO，7 月正式接任，负责重组后的门店经营和业务拓展。",
+  "org": "Luckin Coffee",
+  "orgZh": "瑞幸咖啡",
+  "field": "连锁咖啡",
+  "hub": "厦门",
+  "summary": "郭谨一在交通规划领域做过研究，后来加入瑞幸创业团队。2020 年他从董事转任代理 CEO，接手一家需要同时完成财务调查、重组和正常售卖咖啡的公司。重组后，观察门店网络要分开看直营与联营。",
+  "oids": [
+    362
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "瑞幸咖啡 · 2025 财年 20-F 年报中的调查、退市及管理层记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm"
+    },
+    {
+      "title": "Luckin Coffee Announces Changes to Board of Directors and Senior Management | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-changes-board-directors-and-senior"
+    },
+    {
+      "title": "Luckin Coffee Successfully Emerges from All Bankruptcy Proceedings | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-successfully-emerges-all-bankruptcy-proceedings/"
+    },
+    {
+      "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "瑞幸咖啡 · 2020 年 7 月特别委员会调查结果",
+      "url": "https://investor.luckincoffee.com/static-files/2216af79-25a8-4bbd-bb8b-6f27731d30b1#page=4"
+    },
+    {
+      "title": "财新商务频道 · 瑞幸早期内测与门店试营业记录",
+      "url": "https://promote.caixin.com/2019-05-20/101417584.html"
+    },
+    {
+      "title": "Luckin Coffee Inc. Announces Pricing of Initial Public Offering | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-inc-announces-pricing-initial-public-offering/"
+    },
+    {
+      "title": "​瑞幸咖啡创始人钱治亚卸任瑞幸咖啡（中国）法定代表人",
+      "url": "https://m.bjnews.com.cn/detail/159264520615284.html"
+    },
+    {
+      "title": "Luckin Coffee Announces Withdrawal of its Request for Nasdaq Hearing | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-withdrawal-its-request-nasdaq-hearing/"
+    },
+    {
+      "title": "Luckin Coffee Agrees to Pay $180 Million Penalty to Settle Accounting Fraud Charges",
+      "url": "https://www.sec.gov/newsroom/press-releases/2020-319"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "取得博士学位，进入交通运输部科学研究院做研究。"
+    ],
+    [
+      "2011–2016",
+      "在交通运输部工作。"
+    ],
+    [
+      "2018.06",
+      "起任瑞幸董事。"
+    ],
+    [
+      "2020.05",
+      "接任代理 CEO，7 月正式出任 CEO。"
+    ],
+    [
+      "2022.04",
+      "瑞幸完成金融债务重组。"
+    ],
+    [
+      "2026.11",
+      "第三季度业绩披露的门店总数达到 38,909 家。"
+    ]
+  ],
+  "works": [
+    [
+      "门店网络",
+      "以自营和联营两种方式扩大咖啡零售覆盖范围。"
+    ],
+    [
+      "重组经营",
+      "在更换管理层后接手业务，带领公司继续运营。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 年报",
+      "title": "管理层变动与经营恢复",
+      "desc": "将高管履历同财务重组、退市时间放在一起核对。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm",
+      "together": []
+    },
+    {
+      "type": "2026 · 第三季度业绩",
+      "title": "两类门店怎样统计",
+      "desc": "查看季度末的自营和联营门店、客户与收入。",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "北京交通大学交通运输规划与管理专业博士，2009 年获得学位。",
+  "focus": "连锁零售、交通规划",
+  "headline": "瑞幸咖啡联合创始人、CEO",
+  "direct": 5
+}

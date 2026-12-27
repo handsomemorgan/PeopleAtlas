@@ -1,0 +1,124 @@
+{
+  "id": 23,
+  "name": "Elixir Studios",
+  "zh": "灵药游戏工作室",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "游戏",
+  "state": "停业",
+  "until": "2005",
+  "dead": true,
+  "changed": false,
+  "title": "让虚拟社会自己运转的尝试",
+  "story": "哈萨比斯想让电脑游戏里的人物独立作出决策。这需要同时处理大量角色和关系，开发时间很长。原团队在发布两款作品后无法落实下一阶段资金和发行安排，工作室关停，创办人后来回到认知科学。",
+  "refs": [
+    {
+      "title": "Elixir Studios To Close Doors",
+      "url": "https://www.gamedeveloper.com/game-platforms/elixir-studios-to-close-doors"
+    },
+    {
+      "title": "Elixir Studios",
+      "url": "https://en.wikipedia.org/wiki/Elixir_Studios"
+    },
+    {
+      "title": "Elixir Studios - MobyGames",
+      "url": "https://www.mobygames.com/company/4001/elixir-studios/"
+    },
+    {
+      "title": "Elixir Studios Closes | Shacknews",
+      "url": "https://www.shacknews.com/article/36796/elixir-studios-closes"
+    },
+    {
+      "title": "Republic: The Revolution credits (Windows, 2003) - MobyGames",
+      "url": "https://www.mobygames.com/game/10168/republic-the-revolution/credits/windows/"
+    },
+    {
+      "title": "Adrian Carless - MobyGames",
+      "url": "https://www.mobygames.com/person/5209/adrian-carless/"
+    },
+    {
+      "title": "Adrian Carless - Video Game Credits - MobyGames",
+      "url": "https://www.mobygames.com/person/5209/adrian-carless/credits/"
+    },
+    {
+      "title": "Eidos takes a stake in the Elixir of games | Business | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/aug/13/9"
+    },
+    {
+      "title": "Elixir Studios: Closes Down – Techgage",
+      "url": "https://techgage.com/news/b_elixir_studiosb_closes_down/"
+    },
+    {
+      "title": "Evil Genius 2: World Domination | Rebellion",
+      "url": "https://rebellion.com/games/evil-genius-2/"
+    }
+  ],
+  "links": [
+    22
+  ],
+  "metric": "2005 年 · 工作室关闭",
+  "cast": [
+    {
+      "slug": "demis-hassabis",
+      "kind": "^",
+      "role": "工作室创始人和设计负责人，探索游戏中自主角色的行为与模拟，后来联合创办 DeepMind。"
+    },
+    {
+      "slug": "adrian-carless",
+      "kind": "-",
+      "role": "参与《共和国：革命》设计，在制作人员名单中列为联合首席设计师。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "哈萨比斯离开 Lionhead 后在伦敦组建 Elixir Studios。",
+      "refs": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "date": "1999.08",
+      "text": "已签有发行协议的 Eidos 支付 60 万英镑购入工作室 5% 股份。新游戏仍处于开发阶段。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "哈萨比斯与卡利斯等人参与设计的政治模拟游戏《共和国：革命》发行，尝试模拟城市居民之间的关系。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "发布策略游戏 Evil Genius，将角色行为用于基地管理。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2005.04.28",
+      "text": "一个开发多年的项目遭取消，工作室没有落实足以维持团队的新资金，开始停止运营并出售资产。",
+      "refs": [
+        1,
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2021.03.30",
+      "text": "后续取得系列权利的 Rebellion 推出《邪恶天才 2》。新作沿用了原系列的基地管理玩法，Elixir 团队并未因此复业。",
+      "refs": [
+        2,
+        10
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Liang Wenfeng",
+  "zh": "梁文锋",
+  "hub": "杭州",
+  "org": "DeepSeek",
+  "orgZh": "深度求索",
+  "role": "创始人、幻方量化联合创始人",
+  "field": "人工智能",
+  "summary": "他从量化研究积累的计算资源出发，在杭州组建独立模型研究团队，推出 DeepSeek 系列模型。",
+  "education": "浙江大学电子信息工程本科、信息与通信工程硕士。",
+  "focus": "求学阶段研究计算机视觉，随后进入量化投资行业。与团队共同发展幻方量化，之后把通用人工智能研究单独组织起来。DeepSeek 发布模型时也公开技术报告，使外部开发者可以对照论文理解模型评测与计算开销。",
+  "timeline": [
+    [
+      "2002",
+      "进入浙江大学。"
+    ],
+    [
+      "2010",
+      "获硕士学位。"
+    ],
+    [
+      "2015",
+      "参与创办幻方量化。"
+    ],
+    [
+      "2023",
+      "创立 DeepSeek。"
+    ],
+    [
+      "2024",
+      "团队发布 DeepSeek-V3。"
+    ],
+    [
+      "2025",
+      "推出 DeepSeek-R1。"
+    ]
+  ],
+  "works": [
+    [
+      "DeepSeek-V3 Technical Report",
+      "团队报告梳理大规模语言模型的训练资源和评测结果。"
+    ],
+    [
+      "DeepSeek-R1",
+      "团队发布的推理模型及配套论文，涉及数学、代码等任务。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Cracking the code: How Zhejiang University shapes the “Six Little Dragons”",
+      "url": "https://www.zju.edu.cn/english/2025/0313/c75270a3026836/page.htm"
+    },
+    {
+      "title": "China’s new face of AI: Who is DeepSeek founder Liang Wenfeng? - CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-deepseek-ai-liang-wenfeng-4900986"
+    },
+    {
+      "title": "维基百科 · 梁文锋生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Liang_Wenfeng"
+    }
+  ],
+  "other": [
+    "High-Flyer",
+    "幻方量化"
+  ],
+  "slug": "liang-wenfeng",
+  "reading": [
+    {
+      "type": "2025 · 团队论文",
+      "title": "DeepSeek-R1",
+      "desc": "团队公开有关强化学习与大语言模型推理表现的实验，对比不同训练路线。",
+      "url": "https://arxiv.org/abs/2501.12948",
+      "together": []
+    },
+    {
+      "type": "2024 · 团队报告",
+      "title": "DeepSeek-V3 Technical Report",
+      "desc": "梁文锋以 Wenfeng Liang 署名，团队介绍混合专家模型的架构、训练方法及评估。",
+      "url": "https://arxiv.org/abs/2412.19437",
+      "together": []
+    }
+  ],
+  "credit": {
+    "url": "https://www.gdwc.gov.cn/zjwctb/gkmlpt/content/2/2006/post_2006811.html?jump=true",
+    "by": "央视《新闻联播》画面，南方+供图，吴川市政府转载",
+    "license": ""
+  },
+  "full": true,
+  "oids": [
+    117,
+    119
+  ],
+  "photo": null
+}

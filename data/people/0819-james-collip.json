@@ -1,0 +1,143 @@
+{
+  "slug": "james-collip",
+  "name": "James Collip",
+  "zh": "詹姆斯·科利普",
+  "role": "生物化学家，改进提取物的提纯方法，为早期临床使用创造条件。",
+  "org": "University of Toronto",
+  "orgZh": "多伦多大学",
+  "field": "高等教育与科研",
+  "hub": "多伦多",
+  "summary": "科利普来到多伦多时，已在阿尔伯塔大学从事生物化学研究。他解决了早期胰腺提取物用于人体时的一项关键障碍。首例患者的治疗取得进展后，团队还要面对能否重复生产、稳定供应的难题。",
+  "oids": [
+    212
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Biography of James Bertram Collip (1892-1965) · The Discovery and Early Development of Insul…",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/collip"
+    },
+    {
+      "title": "James Bertram Collip | RCP Museum",
+      "url": "https://history.rcp.ac.uk/inspiring-physicians/james-bertram-collip"
+    },
+    {
+      "title": "Leonard Thompson · The Discovery of Insulin at the University of Toronto · Digitus - Online…",
+      "url": "https://fisherdigitus.library.utoronto.ca/exhibits/show/insulin100/early-patients/leonard-thompson"
+    },
+    {
+      "title": "Frederick Banting, Charles Best, James Collip, and John Macleod | Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/frederick-banting-charles-best-james-collip-and-john-macleod/"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "1915",
+      "进入阿尔伯塔大学任教。"
+    ],
+    [
+      "1916",
+      "取得多伦多大学生物化学博士学位。"
+    ],
+    [
+      "1921.12",
+      "加入班廷和贝斯特的胰岛素研究。"
+    ],
+    [
+      "1922.01",
+      "改进后的制品在伦纳德·汤普森的早期治疗中取得成效。"
+    ],
+    [
+      "1922.05",
+      "回阿尔伯塔大学主持生物化学工作。"
+    ],
+    [
+      "1928",
+      "转入麦吉尔大学，发展内分泌研究团队。"
+    ],
+    [
+      "1965",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "胰岛素研究",
+      "以生物化学专长改善早期制品的纯度，帮助团队从实验研究迈向临床。"
+    ],
+    [
+      "内分泌研究",
+      "在麦吉尔大学建设跨学科研究中心。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "大学档案 · 科学史",
+      "title": "Biography of James Bertram Collip",
+      "desc": "追溯科利普加入多伦多团队的过程和迁往麦吉尔大学后的内分泌研究。",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/collip",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "多伦多大学生物化学博士。",
+  "headline": "生物化学家、胰岛素研究团队成员",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:J._B._Collip_in_his_office_at_McGill_University_ca._1930.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Scrapbook compiled by Barbara Collip-Wyatt FAIR USE: Use of this image is limited to personal and educational purposes. To request permission for reproductions, please contact the University of Toronto Library at:https://insulin.library.utoronto.ca/contact_info"
+  },
+  "pic": "portraits/james-collip.png"
+}

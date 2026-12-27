@@ -1,0 +1,155 @@
+{
+  "id": 247,
+  "name": "Sony",
+  "zh": "索尼",
+  "other": [],
+  "hub": "asia",
+  "city": "东京",
+  "field": "电子与内容",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "拥有播放设备之后，为什么还需要内容",
+  "story": "随身听让听音乐从家庭活动变成随身体验。进入电影、音乐版权和游戏业务后，索尼开始同时面对创作者、开发者和设备用户。PlayStation 把销售主机、发行游戏和运营平台连成一门长期生意，集团的收入也逐渐跨越硬件换代周期。",
+  "refs": [
+    {
+      "title": "Corporate History - Sony Global - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Sony Celebrates Walkman® 20th Anniversary - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199907/99-059/"
+    },
+    {
+      "title": "Volume 2 Chapter 9 The PlayStation - 80th Anniversary - Sony Group History - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-09.html"
+    },
+    {
+      "title": "SCEI and Sony announce Executive Management Transition<br>at Sony Computer Entertainment Inc…",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/"
+    },
+    {
+      "title": "Changes to Sony Group's Management Structure - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/202501/25-005E/"
+    },
+    {
+      "title": "（英）年譜 - 盛田昭夫 公式サイト-Akio Morita Official Website",
+      "url": "https://akiomorita.com/en/chronology/"
+    },
+    {
+      "title": "索尼与 TCL 签署家庭娱乐业务合作协议（2026 年 3 月）",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/20260331_E.pdf#page=1"
+    }
+  ],
+  "links": [
+    246,
+    51,
+    109,
+    166,
+    239,
+    244,
+    307,
+    219,
+    226,
+    202
+  ],
+  "metric": "1994 年推出初代 PlayStation",
+  "cast": [
+    {
+      "slug": "hiroki-totoki",
+      "kind": "*",
+      "role": "从集团财务和运营岗位升任 CEO，统筹游戏、音乐、影像与电子业务的资本配置。"
+    },
+    {
+      "slug": "masaru-ibuka",
+      "kind": "!",
+      "role": "联合创始人，负责技术与产品构想，希望在旅途中听立体声音乐的需求推动了随身听的诞生。"
+    },
+    {
+      "slug": "akio-morita",
+      "kind": "!",
+      "role": "联合创始人，推动索尼品牌国际化和 Walkman 的商业化。"
+    },
+    {
+      "slug": "ken-kutaragi",
+      "kind": "^",
+      "role": "组织 PlayStation 硬件和平台开发，领导索尼电脑娱乐跨越多代游戏机。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1946",
+      "text": "井深大与盛田昭夫等人创立东京通信工业。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1955",
+      "text": "推出 TR-55 晶体管收音机，向便携消费产品迈进。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "设立美国公司，由盛田昭夫出任社长，开始在当地建设销售渠道。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1968",
+      "text": "与美国 CBS 合办唱片公司，将业务从音响设备扩展到音乐内容。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1979",
+      "text": "推出首款 Walkman，把立体声音乐带到通勤与旅行途中。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "收购哥伦比亚影业，扩大影视制作和发行能力。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "初代 PlayStation 在日本上市，索尼开始运营自己的游戏主机平台。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "久多良木健卸任索尼电脑娱乐经营职务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "4 月，十时裕树出任索尼集团社长兼 CEO。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "与 TCL 签署家庭娱乐业务合作协议，拟设立由 TCL 持股 51%、索尼持股 49% 的合资公司。计划 2027 年 4 月开始运营，仍需满足监管审批等条件。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

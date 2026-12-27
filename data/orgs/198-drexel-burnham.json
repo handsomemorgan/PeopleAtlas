@@ -1,0 +1,140 @@
+{
+  "id": 198,
+  "name": "Drexel Burnham",
+  "zh": "德崇证券",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "投资银行",
+  "state": "破产",
+  "until": "1990",
+  "dead": true,
+  "changed": false,
+  "title": "高收益债市场的造市者",
+  "story": "德崇把评级较低企业的债券从小众市场推向收购融资的中心。发行承销和二级市场造市高度集中在同一家公司。调查、信用评级下调和短期融资收紧叠加后，控股公司失去给业务持续供资的能力。",
+  "refs": [
+    {
+      "title": "Drexel Burnham Lambert",
+      "url": "https://static.moaf.org/docs/Drexel%20Burnham%20Finding%20Aid.pdf#page=2"
+    },
+    {
+      "title": "Managing the Crisis: The FDIC and RTC Experience, Volume 1: History",
+      "url": "https://www.fdic.gov/resources/publications/managing-the-crisis/documents/managing-the-crisis.pdf#page=281"
+    },
+    {
+      "title": "Drexel Burnham Lambert emerges from bankruptcy - UPI Archives",
+      "url": "https://www.upi.com/Archives/1992/04/30/Drexel-Burnham-Lambert-emerges-from-bankruptcy/2736704606400/"
+    },
+    {
+      "title": "美国司法部 · 1989 年 9 月德崇证券案",
+      "url": "https://www.justice.gov/sites/default/files/usao/legacy/2010/10/12/usab3709.pdf#page=11"
+    },
+    {
+      "title": "It's Official: Drexel Burnham Is History - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-05-01-fi-1508-story.html"
+    },
+    {
+      "title": "Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000119312508077312/ds1.htm"
+    },
+    {
+      "title": "The Private-Equity Diaries - Wharton Magazine",
+      "url": "https://magazine.wharton.upenn.edu/issues/winter-2012/the-private-equity-diaries/"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "DREXEL ENTERS GUILTY PLEAS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1989/09/12/drexel-enters-guilty-pleas/a09648af-bb97-4e3b-9fe9-a178db95df45/"
+    }
+  ],
+  "links": [
+    188,
+    197,
+    128,
+    199
+  ],
+  "metric": "1990 年 2 月 · 控股公司申请破产",
+  "cast": [
+    {
+      "slug": "michael-milken",
+      "kind": "^",
+      "role": "高收益债业务的主要推动者，组织发行人和机构投资者之间的市场。"
+    },
+    {
+      "slug": "i-w-burnham-ii",
+      "kind": "!",
+      "role": "创办经纪公司，通过合并建立综合投行业务。"
+    },
+    {
+      "slug": "david-solomon",
+      "kind": "-",
+      "role": "职业早期曾在该公司工作，后来转往贝尔斯登和高盛。"
+    },
+    {
+      "slug": "leon-black",
+      "kind": "^",
+      "role": "担任并购部门主管、企业融资部门联席主管，后来与原同事创办阿波罗。"
+    },
+    {
+      "slug": "josh-harris",
+      "kind": "-",
+      "role": "曾任职于德崇证券的并购组，1990 年参与创立阿波罗。"
+    },
+    {
+      "slug": "jonathan-lavine",
+      "kind": "-",
+      "role": "在德崇证券的并购岗位开始金融职业生涯，之后转入管理咨询行业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1935",
+      "text": "伯纳姆创建小型经纪公司 Burnham & Company。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "与 Drexel Firestone 合并。1976 年再与比利时朗贝尔集团的美国业务合并，形成 Drexel Burnham Lambert。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "迈克尔·米尔肯推动高收益债券承销，为大规模杠杆收购提供资金。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "1989.09",
+      "text": "公司对六项重罪指控认罪，并同意配合后续调查。此后债务融资愈发困难。",
+      "refs": [
+        9,
+        5,
+        4
+      ]
+    },
+    {
+      "date": "1990.02",
+      "text": "无力续借短期债务，母公司申请破产。",
+      "refs": [
+        5,
+        3
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "退出破产重整程序，由规模小得多的后继公司管理剩余债券，原投行业务没有恢复。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

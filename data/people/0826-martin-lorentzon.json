@@ -1,0 +1,120 @@
+{
+  "slug": "martin-lorentzon",
+  "name": "Martin Lorentzon",
+  "zh": "马丁·洛伦特松",
+  "role": "联合创始人，带来广告技术、早期资金和公司治理经验。",
+  "org": "Spotify",
+  "orgZh": "声田",
+  "field": "音频平台",
+  "hub": "斯德哥尔摩",
+  "summary": "洛伦特松早年创办网络营销公司 Tradedoubler。这家公司收购丹尼尔·埃克的广告技术企业后，两人共同筹建 Spotify。他带来资金和广告商业化经验，使团队可以在争取音乐授权的同时，尝试用广告补贴免费收听。",
+  "oids": [
+    109,
+    110
+  ],
+  "other": [
+    "Advertigo"
+  ],
+  "sources": [
+    {
+      "title": "Spotify - Governance - Board of Directors - Person Details",
+      "url": "https://investors.spotify.com/governance/board-of-directors/person-details/default.aspx?ItemId=ed8f2d4a-2958-490c-b842-cbc74641b5b9"
+    },
+    {
+      "title": "Wall of fame | Chalmers",
+      "url": "https://www.chalmers.se/en/about-chalmers/alumni/wall-of-fame/"
+    },
+    {
+      "title": "TradeDoubler buys provider of Pay-Per-Call and Contextual Advertising Technology - NYORDA AB",
+      "url": "https://news.cision.com/nyorda-ab/r/tradedoubler-buys-provider-of-pay-per-call-and-contextual-advertising-technology%2Cc9466324"
+    },
+    {
+      "title": "Spotify — Spotify: A Visual History",
+      "url": "https://newsroom.spotify.com/spotify-timeline/"
+    },
+    {
+      "title": "Spotify — About Spotify",
+      "url": "https://newsroom.spotify.com/company-info/"
+    },
+    {
+      "title": "Spotify - Governance",
+      "url": "https://investors.spotify.com/governance/"
+    },
+    {
+      "title": "Spotify Announces Leadership Evolution: Daniel Ek to Become Executive Chairman, Alex Norströ…",
+      "url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    },
+    {
+      "title": "Daniel Ek, Spotify - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+    },
+    {
+      "title": "Lunch with the FT: Daniel Ek",
+      "url": "https://www.euro2day.gr/ftcom_en/article-ft-en/1139430/lunch-with-the-ft-daniel-ek.html"
+    },
+    {
+      "title": "Spotify投资档案",
+      "url": "https://www.accel.com/companies/spotify"
+    },
+    {
+      "title": "Audio-First — Spotify",
+      "url": "https://newsroom.spotify.com/2019-02-06/audio-first/"
+    },
+    {
+      "title": "With Audiobooks Launching in the U.S. Today, Spotify Is the Home for All the Audio You Love…",
+      "url": "https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/"
+    },
+    {
+      "title": "Spotify Reports Third Quarter 2026 Earnings — Spotify",
+      "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    },
+    {
+      "title": "TradeDoubler · 2006 年第一季度报告，第 6 至 7 页",
+      "url": "https://mb.cision.com/Main/2680/9466319/159990.pdf#page=6"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "参与创办 Tradedoubler，担任董事。"
+    ],
+    [
+      "2006.03",
+      "Tradedoubler 收购 Advertigo。"
+    ],
+    [
+      "2006",
+      "与埃克共同创办 Spotify。"
+    ],
+    [
+      "2008.07",
+      "成为 Spotify 董事，同年平台在欧洲多个国家上线。"
+    ],
+    [
+      "2018",
+      "参与创办的公司在纽约证券交易所直接上市。"
+    ]
+  ],
+  "works": [
+    [
+      "广告业务",
+      "建立按效果衡量网络营销的企业，之后把这类经营经验带到音乐流媒体。"
+    ],
+    [
+      "公司治理",
+      "作为联合创始人和长期董事参与公司的重大决策。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "Spotify 联合创始人、董事",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Martin_Lorentzon.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "Ah-kwong"
+  },
+  "pic": "portraits/martin-lorentzon.jpg"
+}

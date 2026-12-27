@@ -1,0 +1,124 @@
+{
+  "slug": "sam-ramadori",
+  "name": "Sam Ramadori",
+  "zh": "萨姆·拉马多里",
+  "role": "联合总裁、执行主任，负责组织建设和管理，曾任建筑节能技术公司 BrainBox AI 首席执行官。",
+  "org": "LawZero",
+  "orgZh": "零律人工智能研究机构",
+  "field": "人工智能",
+  "hub": "蒙特利尔",
+  "summary": "拉马多里有十五年私募股权投资经验。到 BrainBox AI 后，他从资金提供者转为经营者，负责融资和拓展楼宇节能业务。后来他与本吉奥在非营利机构 LawZero 合作，为长期 AI 安全研究组织人力和资金。",
+  "oids": [
+    122
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sam Ramadori | LawZero",
+      "url": "https://lawzero.org/en/team/sam-ramadori"
+    },
+    {
+      "title": "Sam Ramadori",
+      "url": "https://www.ivey.uwo.ca/about/leadership/ai-fellows/ramadori-sam/"
+    },
+    {
+      "title": "Brainbox AI Announces the Appointment of Sam Ramadori as the Company's New President | Brain…",
+      "url": "https://brainboxai.com/en/newsroom/brainbox-ai-announces-the-appointment-of-sam-ramadori-as-the-company-s-new-president"
+    },
+    {
+      "title": "Executive Biography",
+      "url": "https://brainboxai.com/hubfs/BrainBox%20AI%20Media%20Kit%202025.pdf#page=10"
+    },
+    {
+      "title": "Yoshua Bengio Launches LawZero: A New Nonprofit Advancing Safe-by-Design AI | LawZero",
+      "url": "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+    },
+    {
+      "title": "Yoshua Bengio | LawZero",
+      "url": "https://lawzero.org/en/team/yoshua-bengio"
+    },
+    {
+      "title": "LawZero Receives Grant to Develop Safe-by-Design AI Systems That Can Improve Scientific Disc…",
+      "url": "https://lawzero.org/en/news/lawzero-receives-grant-develop-safe-design-ai-systems-can-improve-scientific-discovery"
+    },
+    {
+      "title": "An AI that Predicts but has no Hidden Agenda: LawZero Lays out a Formal Safety Case for its…",
+      "url": "https://lawzero.org/en/news/ai-predicts-has-no-hidden-agenda-lawzero-lays-out-formal-safety-case-its-scientist-ai"
+    },
+    {
+      "title": "Research | LawZero",
+      "url": "https://lawzero.org/en/research"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "LawZero Appoints 7 Global Leaders, Including Top AI and Business Figures as well as a Former…",
+      "url": "https://lawzero.org/en/news/lawzero-appoints-7-global-leaders-including-top-ai-and-business-figures-well-former-head"
+    },
+    {
+      "title": "The Scientist AI: Safe by Design, by Not Desiring | LawZero",
+      "url": "https://lawzero.org/en/publication/scientist-ai-safe-design-not-desiring"
+    },
+    {
+      "title": "LawZero receives a commitment of up to $300M in joint funding from Canada and Germany | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany"
+    },
+    {
+      "title": "LawZero receives additional funding from Coefficient Giving | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-additional-funding-coefficient-giving"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "取得法律和工商管理学位，进入私募股权投资行业。"
+    ],
+    [
+      "投资阶段",
+      "在 Brookfield Capital Partners 和 Walter Capital Partners 等机构从事投资、运营和交易执行。"
+    ],
+    [
+      "2019",
+      "加入 BrainBox AI，参与筹资和拓展合作关系。"
+    ],
+    [
+      "其后",
+      "接任总裁，后来担任 CEO，负责公司增长、融资与日常管理。"
+    ],
+    [
+      "在LawZero",
+      "出任联合总裁兼执行主任，参与非营利研究机构的管理。"
+    ]
+  ],
+  "works": [
+    [
+      "建筑节能",
+      "团队利用 AI 调节建筑供暖、通风和空调等设备的运行，减少不必要的能耗。"
+    ],
+    [
+      "科研管理",
+      "在 LawZero 负责组织经营，与负责科学方向的研究人员分工。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "任命公告",
+      "title": "从投资人到楼宇技术公司总裁",
+      "desc": "BrainBox AI 介绍拉马多里加入后的融资、合作关系与业务管理工作。",
+      "url": "https://brainboxai.com/en/newsroom/brainbox-ai-announces-the-appointment-of-sam-ramadori-as-the-company-s-new-president",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "渥太华大学民法和普通法学位，西安大略大学毅伟商学院 MBA。",
+  "focus": "私募股权、建筑节能、科研管理",
+  "headline": "LawZero 联合总裁兼执行主任",
+  "direct": 4
+}

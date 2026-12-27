@@ -1,0 +1,63 @@
+{
+  "name": "Georges Elhedery",
+  "zh": "艾桥智",
+  "hub": "伦敦",
+  "org": "HSBC",
+  "orgZh": "汇丰控股",
+  "role": "集团行政总裁",
+  "field": "银行",
+  "summary": "从交易业务走到集团财务与经营管理，曾分别领导中东地区和全球市场业务。",
+  "education": "毕业于法国巴黎综合理工学院，获工程学学位，后取得法国国立统计与经济管理学院统计及经济学研究生学位。",
+  "focus": "早年在欧洲从事交易，加入汇丰后在中东、北非和土耳其业务担任地区管理职务。回到伦敦后，他负责过全球市场及环球银行与资本市场业务，随后由集团财务负责人转任行政总裁。",
+  "timeline": [
+    [
+      "2005",
+      "加入汇丰。"
+    ],
+    [
+      "2023",
+      "1月进入集团董事会，担任集团财务总监。"
+    ],
+    [
+      "2024",
+      "9月2日就任集团行政总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "中东、北非及土耳其业务",
+      "曾任区域行政总裁，负责协调集团在多个市场的业务。"
+    ],
+    [
+      "环球银行及资本市场",
+      "先后担任全球市场主管及该业务联席行政总裁，职责从交易管理扩大到机构客户服务。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "汇丰董事会履历",
+      "url": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery"
+    },
+    {
+      "title": "汇丰集团首席执行官履新公告",
+      "url": "https://www.hsbc.com/news-and-views/news/hsbc-news-archive/georges-elhedery-becomes-our-new-group-chief-executive"
+    },
+    {
+      "title": "中国人民银行行长会见金融机构负责人 · 北京日报转载",
+      "url": "https://news.bjd.com.cn/2026/03/26/11653868.shtml"
+    }
+  ],
+  "photo": null,
+  "slug": "georges-elhedery",
+  "credit": {
+    "url": "https://www.hsbc.com/-/files/hsbc/who-we-are/leadership/main-image-low-res/250317-georges-elhedery-1200x675.jpg?la=en-GB&h=658&w=1170&hash=E167C7CAF39A06B0D5437F945D20ECB0",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    94
+  ]
+}

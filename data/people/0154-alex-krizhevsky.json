@@ -1,0 +1,362 @@
+{
+  "slug": "alex-krizhevsky",
+  "name": "Alex Krizhevsky",
+  "zh": "亚历克斯·克里热夫斯基",
+  "role": "AlexNet 第一作者，负责高效 GPU 计算实现和大规模训练。",
+  "org": "DNNresearch",
+  "orgZh": "神经网络研究公司",
+  "field": "人工智能",
+  "hub": "多伦多",
+  "summary": "克里热夫斯基先为小尺寸图片整理训练数据，后来与苏茨克维、辛顿把卷积神经网络训练扩大到 ImageNet。他负责的 GPU 实现让研究团队可以在两块消费级显卡上完成训练，并在大规模视觉识别比赛中验证效果。",
+  "oids": [
+    93,
+    212,
+    25
+  ],
+  "other": [
+    "University of Toronto",
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Alex Krizhevsky",
+      "url": "https://cave.cs.toronto.edu/kriz/index.html"
+    },
+    {
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=1"
+    },
+    {
+      "title": "Learning Multiple Layers of Features from Tiny Images",
+      "url": "https://cave.cs.toronto.edu/kriz/learning-features-2009-TR.pdf#page=1"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Contributions to Industry",
+      "url": "https://www.cs.toronto.edu/~hinton/fullcv14.pdf#page=39"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Six degrees of separation: how U of T's Geoffrey Hinton is connected to top AI researchers a…",
+      "url": "https://www.utoronto.ca/news/six-degrees-separation-how-u-t-s-geoffrey-hinton-connected-top-ai-researchers-around-world"
+    },
+    {
+      "title": "Krizhevsky 等 · ImageNet 深度卷积神经网络论文",
+      "url": "https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=1"
+    },
+    {
+      "title": "The Secret Auction That Set Off the Race for AI Supremacy | WIRED",
+      "url": "https://www.wired.com/story/secret-auction-race-ai-supremacy-google-microsoft-baidu/"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "完成关于小图像特征学习的技术报告。"
+    ],
+    [
+      "2012",
+      "以第一作者身份发表 ImageNet 图像分类论文。"
+    ],
+    [
+      "2012.11",
+      "三人共同成立 DNNresearch。"
+    ],
+    [
+      "2013.03",
+      "Google 收购公司，研究成果进入更大的计算平台。"
+    ]
+  ],
+  "works": [
+    [
+      "CIFAR图像数据",
+      "参与整理用于图像分类和特征学习的小型彩色图片数据集。"
+    ],
+    [
+      "AlexNet",
+      "用 CUDA 实现深层卷积网络的高效训练和图像分类。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2009 · 技术报告",
+      "title": "Learning Multiple Layers of Features from Tiny Images",
+      "desc": "从低分辨率图像学习视觉特征，是理解后来大规模实验的起点。",
+      "url": "https://cave.cs.toronto.edu/kriz/learning-features-2009-TR.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "2012 · NeurIPS 论文",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "desc": "论文记载数据规模、硬件分工、训练方法与图像识别比赛结果。",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf#page=1",
+      "together": [
+        "ilya-sutskever",
+        "geoffrey-hinton"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在多伦多大学从事计算机视觉与机器学习研究。",
+  "headline": "AlexNet 第一作者、DNNresearch 联合创始人",
+  "direct": 3
+}

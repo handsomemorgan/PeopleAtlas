@@ -1,0 +1,319 @@
+{
+  "slug": "dominique-hazael-massieux",
+  "name": "Dominique Hazaël-Massieux",
+  "zh": "多米尼克·阿扎埃尔-马西厄",
+  "role": "2000 年进入网站维护团队，2026 年 5 月获任临时 CEO，并负责欧洲合作伙伴 ERCIM 的管理。",
+  "org": "W3C",
+  "orgZh": "万维网联盟",
+  "field": "网络技术标准",
+  "hub": "剑桥 · 国际协作",
+  "summary": "阿扎埃尔-马西厄最初为 W3C 维护网站和协作工具，后来参与解决网页在不同手机、传感器和浏览器上行为不一致的问题。他先后参与移动网页测试、实时通信和网页机器学习等工作，2026 年被董事会任命为临时 CEO。",
+  "oids": [
+    349,
+    341
+  ],
+  "other": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "2000.10",
+      "通过在麻省理工学院的交流项目加入万维网联盟网站团队。"
+    ],
+    [
+      "其后",
+      "担任移动网页最佳实践工作组联络人，联合主持移动测试、地理定位及设备和传感器工作组。"
+    ],
+    [
+      "2019",
+      "在慕尼黑介绍网页技术与 5G 的结合。"
+    ],
+    [
+      "之后",
+      "参与实时音视频通信、沉浸式网页及浏览器机器学习工作组。"
+    ],
+    [
+      "2026.05.28",
+      "接替塞思·多布斯担任 W3C 临时 CEO，另任欧洲信息学与数学研究联盟总经理。"
+    ]
+  ],
+  "works": [
+    [
+      "WebRTC",
+      "参与制定让浏览器直接交换实时音视频数据的标准。"
+    ],
+    [
+      "网页机器学习",
+      "参与浏览器利用硬件加速模型推理的标准工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "个人技术档案",
+      "title": "从移动网页到 WebRTC",
+      "desc": "按工作组和报告查看阿扎埃尔-马西厄参与的标准项目。",
+      "url": "https://www.w3.org/People/Dom/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "法国巴黎中央理工学院工程学位。",
+  "focus": "网页标准、浏览器互操作性",
+  "headline": "W3C 临时 CEO、ERCIM 总经理",
+  "direct": 3
+}

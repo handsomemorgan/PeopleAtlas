@@ -1,0 +1,139 @@
+{
+  "slug": "michael-jenkins",
+  "name": "Michael Jenkins",
+  "zh": "迈克尔·詹金斯",
+  "role": "共同创办简街，曾在两个交易实体任董事总经理，并参与集团运营委员会。",
+  "org": "Jane Street",
+  "orgZh": "简街资本",
+  "field": "量化交易与做市",
+  "hub": "纽约",
+  "summary": "迈克尔·詹金斯曾与罗布·格拉涅里一起在费城的做市商工作，两人随后参与创办简街。几份历史登记把他与交易部门、专业做市实体和集团运营委员会联系起来。他也是埃塞克斯大道基金会的主要捐赠人。",
+  "oids": [
+    310
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "Growing foundations from Texas, Nebraska and Delaware | Inside Philanthropy",
+      "url": "https://www.insidephilanthropy.com/home/three-newly-major-foundations-from-texas-nebraska-and-delaware"
+    },
+    {
+      "title": "Essex Avenue Foundation - Nonprofit Explorer - ProPublica",
+      "url": "https://projects.propublica.org/nonprofits/organizations/851891431"
+    },
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "1999.12",
+      "Jane Street Trading 的备案将其列为董事总经理。"
+    ],
+    [
+      "2000",
+      "与格拉涅里、雷诺兹和格斯坦共同创办简街。"
+    ],
+    [
+      "2001.07",
+      "Jane Street Specialists 登记其董事总经理职务。"
+    ],
+    [
+      "2010.01",
+      "Jane Street Markets 备案列其为集团运营委员会成员。"
+    ],
+    [
+      "2025.10",
+      "《Inside Philanthropy》报道他是埃塞克斯大道基金会的主要捐赠者。"
+    ]
+  ],
+  "works": [
+    [
+      "公益捐赠",
+      "埃塞克斯大道基金会资助的纽约地方机构包括服务学生的学校、提供住房服务的公益组织以及环境项目。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 公益报道",
+      "title": "埃塞克斯大道基金会的捐赠与支出",
+      "desc": "报道从基金会的公开申报中梳理捐赠来源和纽约地区的资助对象。",
+      "url": "https://www.insidephilanthropy.com/home/three-newly-major-foundations-from-texas-nebraska-and-delaware",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "交易机构运营与公益资助",
+  "headline": "简街联合创始人、早期董事总经理",
+  "direct": 7
+}

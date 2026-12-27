@@ -1,0 +1,134 @@
+{
+  "slug": "james-o-mckinsey",
+  "name": "James O. McKinsey",
+  "zh": "詹姆斯·麦肯锡",
+  "role": "会计学教授，把预算控制和经营分析应用到企业管理咨询。",
+  "org": "McKinsey & Company",
+  "orgZh": "麦肯锡",
+  "field": "专业服务",
+  "hub": "芝加哥与纽约",
+  "summary": "麦肯锡在芝加哥大学教授会计。他关注一个部门作出的计划如何制约另一个部门，主张把各项经营预算放在一起检查。这让他有机会从审核既有财务数字，走向替经营者设计组织和管理办法。",
+  "oids": [
+    28
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Description: Budgetary control,",
+      "url": "https://catalog.library.tamu.edu/Record/in00000245335/Description"
+    },
+    {
+      "title": "Budgetary control,",
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.budgetarycontrol01mcki/"
+    },
+    {
+      "title": "History of our firm",
+      "url": "https://www.mckinsey.com/about-us/overview/history-of-our-firm"
+    },
+    {
+      "title": "History of our firm",
+      "url": "https://www.mckinsey.com/about-us/overview/history-of-our-firm/ms-my"
+    },
+    {
+      "title": "Our history and c",
+      "url": "https://www.mckinsey.com/~/media/mckinsey/about%20us/code%20of%20conduct/mckinsey-our-code-of-conduct.pdf#page=3"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "James Gorman | General Atlantic",
+      "url": "https://www.generalatlantic.com/people/james-gorman/"
+    },
+    {
+      "title": "Bruce Booth, DPhil - Atlas Venture",
+      "url": "https://atlasventure.com/team/bruce-booth-dphil/"
+    },
+    {
+      "title": "Tencent Appoints Chief Strategy and Investment Officer - Tencent 腾讯",
+      "url": "https://www.tencent.com/en-us/articles/1600070.html"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "Grab co-founder joins NUS Board",
+      "url": "https://news.nus.edu.sg/grab-co-founder-joins-nus-board/"
+    },
+    {
+      "title": "securities by Enron, and letters to shareholders accompanying Enron’s annual reports to shar…",
+      "url": "https://www.sec.gov/files/litigation/complaints/comp18776.pdf#page=4"
+    },
+    {
+      "title": "JEFFREY K. SKILLING",
+      "url": "https://www.justice.gov/archive/enron/exhibit/03-28-p1/BBC-0001/Images/EXH024-00293.PDF#page=2"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Our story | Kearney",
+      "url": "https://www.kearney.com/about/our-story"
+    },
+    {
+      "title": "Accelerating with QuantumBlack",
+      "url": "https://www.mckinsey.com/about-us/mckinsey-blog/accelerating-with-quantumblack"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Announces Resolution of Criminal and Civil Inv…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-resolution-criminal-and-civil-investigations-mckinsey-companys"
+    },
+    {
+      "title": "Deferred Prosecution Agreement Relating to Our Work for Purdue Pharma",
+      "url": "https://www.mckinsey.com/about-us/opioidfacts"
+    },
+    {
+      "title": "1926–1936: When technology started to scale",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/1926-1936-when-technology-started-to-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "1922",
+      "出版《预算控制》，讨论各类业务计划的编制和衔接。"
+    ],
+    [
+      "1926",
+      "在芝加哥创办以自己名字命名的咨询公司。"
+    ],
+    [
+      "1937",
+      "去世。纽约业务后来沿用他的姓氏。"
+    ]
+  ],
+  "works": [
+    [
+      "预算控制",
+      "用事先拟定的计划衡量经营表现，让管理者更早发现生产、销售和资金需求之间的缺口。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1922 · 著作",
+      "title": "Budgetary Control",
+      "desc": "美国国会图书馆的扫描本，可以按原书章节查看预算如何进入日常管理。",
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.budgetarycontrol01mcki/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "创办人、管理会计学者",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:James_O_McKinsey.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "McKinsey & Company"
+  },
+  "pic": "portraits/james-o-mckinsey.jpg"
+}

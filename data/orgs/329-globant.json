@@ -1,0 +1,146 @@
+{
+  "id": 329,
+  "name": "Globant",
+  "zh": "Globant 软件服务",
+  "other": [],
+  "hub": "south",
+  "city": "布宜诺斯艾利斯",
+  "field": "软件与数字服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "拉美工程团队如何走进全球品牌",
+  "story": "四位创始人在阿根廷组织工程团队，将软件开发服务卖给海外客户。当地与北美工作时间重合，方便产品经理和工程师实时沟通。项目从实现需求延伸到界面设计和营销创意后，公司又通过收购补充了自己缺少的专业服务。",
+  "refs": [
+    {
+      "title": "Globant · 业务沿革和组织架构",
+      "url": "https://statics.globant.com/com/public/2024-02/Sustainability_report_2016.pdf#page=59"
+    },
+    {
+      "title": "Globant Investor Relations - FAQs",
+      "url": "https://investors.globant.com/faq"
+    },
+    {
+      "title": "Globant Shakes the Creative and Tech Industries by acquiring GUT, Cannes Lions 2023's Indepe…",
+      "url": "https://investors.globant.com/2023-11-28-Globant-Shakes-the-Creative-and-Tech-Industries-by-acquiring-GUT%2C-Cannes-Lions-2023s-Independent-Network-of-the-Year"
+    },
+    {
+      "title": "Globant Reports 2024 Fourth Quarter and Full Year Financial Results - Feb 20, 2025",
+      "url": "https://investors.globant.com/2025-02-20-Globant-Reports-2024-Fourth-Quarter-and-Full-Year-Financial-Results"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=2"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=3"
+    },
+    {
+      "title": "Néstor Nocetti - ISE 2027",
+      "url": "https://www.iseurope.org/past-speakers/nestor-nocetti"
+    },
+    {
+      "title": "Globant Reports 2026 Third Quarter Financial Results - Nov 19, 2026",
+      "url": "https://investors.globant.com/2026-11-19-Globant-Reports-2026-Third-Quarter-Financial-Results"
+    },
+    {
+      "title": "Globant selected by Harvard as a case study | Globant News",
+      "url": "https://www.globant.com/news/globant-selected-harvard-case-study-second-time-its-history"
+    }
+  ],
+  "links": [
+    229,
+    230,
+    235,
+    313
+  ],
+  "metric": "2026 年第三季度营收 6.111 亿美元，同比下降 1%",
+  "cast": [
+    {
+      "slug": "martin-migoya",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，建立面向海外客户的拉美技术服务网络。"
+    },
+    {
+      "slug": "guibert-englebienne",
+      "kind": "*",
+      "role": "联合创始人，任 CTO 至 2021 年，转向 Globant X、创投部门及拉丁美洲业务。"
+    },
+    {
+      "slug": "martin-umaran",
+      "kind": "+",
+      "role": "联合创始人，从交付管理转向并购整合，后来主持欧洲、中东和非洲业务。"
+    },
+    {
+      "slug": "nestor-nocetti",
+      "kind": "+",
+      "role": "联合创始人，参与企业事务、组织发展和外部关系。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2003",
+      "text": "米戈亚等四人在布宜诺斯艾利斯创业，从拉丁美洲向国际市场提供软件开发。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "米戈亚任董事长兼 CEO，乌马兰组织运营与交付。四位创始人一同入选 Endeavor 创业者计划。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "乌马兰开始负责并购和战略项目，为后续跨地区扩张做准备。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "7 月 17 日完成首次公开发行定价，随后在纽约证券交易所交易，代码 GLOB。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "首任 CTO 恩格尔比恩转去负责集团的产品孵化与创投部门，团队开始把一部分开发经验做成可重复销售的产品。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "收购独立创意机构 GUT 的多数股权，将软件工程与品牌创意服务连接起来。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "第四季度收入达到 6.425 亿美元，公司在次年 2 月公布的业绩中披露这一规模。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.11.19",
+      "text": "披露第三季度营收 6.111 亿美元，同比减少 1%。AI Pods 按当期速度折算的年化收入为 1.066 亿美元，和季度实际收入分开披露。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

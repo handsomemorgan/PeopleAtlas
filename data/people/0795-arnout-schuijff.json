@@ -1,0 +1,119 @@
+{
+  "slug": "arnout-schuijff",
+  "name": "Arnout Schuijff",
+  "zh": "阿尔诺特·斯海夫",
+  "role": "联合创始人、原 CTO，招募首批工程师并搭建技术团队，2021 年退出管理委员会，后创办餐饮软件平台 Tebi。",
+  "org": "Adyen",
+  "orgZh": "Adyen 支付平台",
+  "field": "商户支付",
+  "hub": "阿姆斯特丹",
+  "summary": "阿尔诺特·斯海夫参与租下 Adyen 的第一间办公室并招聘最早的工程师。离开这家支付公司后，他从朋友酒吧里记在餐巾纸上的账目重新起步，创办面向餐饮商户的软件平台 Tebi。",
+  "oids": [
+    295
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Co-founder and CTO Arnout Schuijff to step down - Adyen",
+      "url": "https://www.adyen.com/press-and-media/co-founder-and-cto-arnout-schuijff-to-step-down"
+    },
+    {
+      "title": "About Tebi",
+      "url": "https://www.tebi.com/about"
+    },
+    {
+      "title": "Tebi, the Fintech From Adyen’s... | Index Ventures",
+      "url": "https://www.indexventures.com/perspectives/tebi-the-fintech-from-adyens-co-founder-raises-30m-qa-with-arnout-schuijff/"
+    },
+    {
+      "title": "About Adyen - Adyen",
+      "url": "https://www.adyen.com/about/"
+    },
+    {
+      "title": "Adyen announces intention to list shares on Euronext - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-announces-intention-to-launch-an-offering-and-listing-of-its-shares-on-euronext-amsterdam/"
+    },
+    {
+      "title": "Adyen's Banking License - Adyen",
+      "url": "https://www.adyen.com/knowledge-hub/adyen-banking-license"
+    },
+    {
+      "title": "Adyen’s branch license application approved by US Federal Reserve - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyens-branch-license-application-approved-by-us-federal-reserve"
+    },
+    {
+      "title": "Pieter van der Does to retire as Adyen Co-CEO; Ingo Uytdehaage to become sole CEO - Adyen",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm"
+    },
+    {
+      "title": "Meet the leadership and global team - Adyen",
+      "url": "https://www.adyen.com/about/team"
+    },
+    {
+      "title": "Adyen publishes H2 2025 financial results - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2"
+    },
+    {
+      "title": "First steps in entrepreneurship and faced difficulties",
+      "url": "https://ec.europa.eu/programmes/erasmus-plus/project-result-content/ae3f5baf-6b8a-4877-b9fb-06d7d5e9035d/IO1-Annex-1-Storybook-of-success-EN.pdf#page=95"
+    },
+    {
+      "title": "Adyen closes Talon.One and Orb Acquisitions: Announces Leadership Updates Across Product and…",
+      "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates"
+    },
+    {
+      "title": "Ingo Uytdehaage to become Adyen’s co-CEO, Ethan Tandowsky to join its Management Board as CF…",
+      "url": "https://www.adyen.com/press-and-media/ingo-uytdehaage-new-co-ceo-ethan-cfo"
+    },
+    {
+      "title": "Adyen publishes Q3 2026 Business Update - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0"
+    }
+  ],
+  "timeline": [
+    [
+      "2006",
+      "参与创办 Adyen，出任首席技术官，招募首批工程师。"
+    ],
+    [
+      "2021.01",
+      "退出 Adyen 管理委员会。"
+    ],
+    [
+      "2021",
+      "启动 Tebi，把朋友手写的未结账单整理成电子账本。"
+    ],
+    [
+      "2025.06",
+      "Tebi 宣布新增 3,000 万欧元融资并进入英国。"
+    ]
+  ],
+  "works": [
+    [
+      "餐饮账本",
+      "从点单、加单到最终结账，同一张账单可能由多位店员共同处理。Tebi 围绕店内运营和付款共享一套记录来设计产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 交接公告",
+      "title": "Adyen 首批工程师与管理交接",
+      "desc": "公告回顾斯海夫组建技术团队的过程，并注明实际退出管理委员会的日期。",
+      "url": "https://www.adyen.com/press-and-media/co-founder-and-cto-arnout-schuijff-to-step-down",
+      "together": [
+        "pieter-van-der-does"
+      ]
+    },
+    {
+      "type": "2025 · 创始人访谈",
+      "title": "为什么离开支付行业后又为餐饮公司做软件",
+      "desc": "斯海夫谈如何把 Adyen 的经验带入 Tebi，以及餐饮软件走出荷兰要面对的问题。",
+      "url": "https://www.indexventures.com/perspectives/tebi-the-fintech-from-adyens-co-founder-raises-30m-qa-with-arnout-schuijff/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Adyen 联合创始人及前 CTO、Tebi 联合创始人",
+  "direct": 3
+}

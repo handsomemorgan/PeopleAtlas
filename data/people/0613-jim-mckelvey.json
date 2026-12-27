@@ -1,0 +1,118 @@
+{
+  "slug": "jim-mckelvey",
+  "name": "Jim McKelvey",
+  "zh": "吉姆·麦凯尔维",
+  "role": "联合创始人，早期从小商户的实际支付困难出发，参与读卡器原型设计。",
+  "org": "Block",
+  "orgZh": "原 Square 集团",
+  "field": "金融科技",
+  "hub": "旧金山湾区",
+  "summary": "一次卖不成的玻璃作品让麦凯尔维发现，小商户要接受信用卡付款，手续和成本都很高。他和多尔西从插在手机上的读卡器入手，随后还得解决商户开户、支付处理和结算问题。他在书中把这批相互依赖的发明串了起来。",
+  "oids": [
+    187
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "James (Jim) McKelvey | Museum of American Finance",
+      "url": "https://www.moaf.org/about/people/jim-mckelvey"
+    },
+    {
+      "title": "The Innovation Stack - The Source - WashU",
+      "url": "https://source.washu.edu/bookshelf/the-innovation-stack/"
+    },
+    {
+      "title": "The Innovation Stack by Jim McKelvey: 9780593086735 | PenguinRandomHouse.com: Books",
+      "url": "https://www.penguinrandomhouse.com/books/617493/the-innovation-stack-by-jim-mckelvey/"
+    },
+    {
+      "title": "sq-20260423",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026027203/sq-20260423.htm"
+    },
+    {
+      "title": "Square · 2015 年首次公开发行招股书",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312515382249/d937622d424b41.pdf#page=27"
+    },
+    {
+      "title": "Square, Inc. Changes Name to Block",
+      "url": "https://squareup.com/gb/en/press/square-changes-name-to-block"
+    },
+    {
+      "title": "sq-20220630",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828022021091/sq-20220630.htm"
+    },
+    {
+      "title": "sq-20241231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828025007376/sq-20241231.htm"
+    },
+    {
+      "title": "Seven Questions with Roelof Botha",
+      "url": "https://articles.sequoiacap.com/2018-07-11-roelof-botha"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "What is Cash App and How Does it Work? | Cash App",
+      "url": "https://cash.app/learn/getting-started/what-is-cash-app-and-how-does-it-work"
+    },
+    {
+      "title": "Block · 人员调整计划及财务影响",
+      "url": "https://www.sec.gov/Archives/edgar/data/1398656/000139865626000003/CAI_FY25_SOFC_Public_EDGAR.pdf#page=11"
+    },
+    {
+      "title": "Block · 2026 年第三季度股东信",
+      "url": "https://s29.q4cdn.com/628966176/files/content_files/Q3-2026-Shareholder-Letter_Block.pdf#page=9"
+    }
+  ],
+  "timeline": [
+    [
+      "1987",
+      "在圣路易斯华盛顿大学完成本科学业。"
+    ],
+    [
+      "2009",
+      "与多尔西创办 Square，参与制作早期读卡器。"
+    ],
+    [
+      "2013",
+      "创办非营利组织 LaunchCode，培训程序员并协助就业。"
+    ],
+    [
+      "此后",
+      "在 FINTOP Capital 从事金融科技投资。"
+    ]
+  ],
+  "works": [
+    [
+      "Square",
+      "把小型读卡器与手机应用和商户服务打包，减少个体经营者第一次收款的准备工作。"
+    ],
+    [
+      "LaunchCode",
+      "用课程和雇主合作为缺乏传统技术履历的人提供进入软件行业的机会。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "著作 · 创业",
+      "title": "The Innovation Stack",
+      "desc": "以小商户收款为起点，讲述一项产品创新怎样引出一连串必须一起解决的新问题。",
+      "url": "https://www.penguinrandomhouse.com/books/617493/the-innovation-stack-by-jim-mckelvey/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "圣路易斯华盛顿大学文理及计算机科学学位。",
+  "headline": "Square 联合创始人、LaunchCode 创办人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jim_Studio_Headshow.jpeg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Jessica Kopitske"
+  },
+  "pic": "portraits/jim-mckelvey.jpg"
+}

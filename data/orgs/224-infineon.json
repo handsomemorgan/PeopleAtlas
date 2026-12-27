@@ -1,0 +1,112 @@
+{
+  "id": 224,
+  "name": "Infineon",
+  "zh": "英飞凌科技",
+  "other": [],
+  "hub": "europe",
+  "city": "诺伊比贝格",
+  "field": "功率与汽车芯片",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "离开存储器周期，押注电能转换",
+  "story": "从西门子分离后，英飞凌既有强周期的存储器业务，也有电机、电源和汽车所需的半导体。分出存储器后，公司将技术积累集中到功率控制与嵌入式系统。收购赛普拉斯补上了微控制器、连接和软件能力。",
+  "refs": [
+    {
+      "title": "Infineon - Debt Issuance Program - Draft Base Prospectus",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/presentations/2024/infineon-dip-2024-base-prospectus-approved-287-february-2024-29.pdf#page=32"
+    },
+    {
+      "title": "Infineon share | Infineon Technologies",
+      "url": "https://www.infineon.com/about/investor/infineon-share"
+    },
+    {
+      "title": "INFINEON TECHNOLOGIES ANNUAL REPORT 2014",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/archive/infineon-annual-report-report-v13-00-en.pdf#page=259"
+    },
+    {
+      "title": "英飞凌 · 完成收购赛普拉斯",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/infineon-cypress-acquisition-complete-news-v01-00-en.pdf#page=1"
+    },
+    {
+      "title": "英飞凌 · CEO 交接与监事会决议",
+      "url": "https://www.infineon.com/press-release/2021/infxx202111-022"
+    },
+    {
+      "title": "英飞凌 · 2026 财年业绩",
+      "url": "https://www.infineon.com/press-release/2026/infpr202611-025"
+    }
+  ],
+  "links": [
+    220,
+    19,
+    177,
+    248
+  ],
+  "metric": "2020 年 4 月 · 赛普拉斯并入",
+  "cast": [
+    {
+      "slug": "reinhard-ploss",
+      "kind": "^",
+      "role": "前 CEO，任内推动汽车和功率器件扩张并完成赛普拉斯交易。"
+    },
+    {
+      "slug": "jochen-hanebeck",
+      "kind": "*",
+      "role": "从制造运营和汽车业务走向 CEO，负责集团经营与产能规划。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "西门子将半导体业务分出，英飞凌开始独立运营。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "股票在法兰克福和纽约公开交易。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "将主要存储器业务转入奇梦达，改变集团的业务构成。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "赖因哈德·普洛斯接掌公司，进一步发展汽车和功率半导体。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "完成收购赛普拉斯，扩充汽车、工业和物联网产品线。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "约亨·哈内贝克接任 CEO，负责制造布局和长期投资。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "披露 2026 财年营收 163.53 亿欧元，同比增长 12%，业务部门合计利润 32.23 亿欧元。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

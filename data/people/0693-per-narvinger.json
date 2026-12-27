@@ -1,0 +1,103 @@
+{
+  "slug": "per-narvinger",
+  "name": "Per Narvinger",
+  "zh": "裴纳闻",
+  "role": "1997 年加入公司，曾负责网络业务，2026 年 10 月接任总裁兼 CEO。",
+  "org": "Ericsson",
+  "orgZh": "爱立信",
+  "field": "通信设备",
+  "hub": "斯德哥尔摩",
+  "summary": "裴纳闻从爱立信的标准化和研发工作起步，曾在澳大利亚、西班牙任职，也负责过北欧和中欧的客户业务。出任 CEO 前，他先后主管云软件与服务、网络两块业务，工作跨越运营商的后台系统和无线接入设备。",
+  "oids": [
+    226
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Per Narvinger - Executive Team - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/corporate-governance/management/per-narvinger"
+    },
+    {
+      "title": "爱立信任命裴纳闻出任总裁兼首席执行官 鲍毅康卸任",
+      "url": "https://www.ericsson.com/zh-cn/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down"
+    },
+    {
+      "title": "Ericsson reports third quarter results 2026",
+      "url": "https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026"
+    },
+    {
+      "title": "The Ericsson story - Telecom history from 1876 until today",
+      "url": "https://www.ericsson.com/en/about-us/history"
+    },
+    {
+      "title": "2001 - Sony Ericsson is created - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2001-sony-ericsson-is-created"
+    },
+    {
+      "title": "Shaping history - Humble beginnings - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history"
+    },
+    {
+      "title": "Ownership over the years - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/ericsson-as-business/ownership-over-the-years"
+    },
+    {
+      "title": "Innovation story - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history/innovation-story"
+    },
+    {
+      "title": "134 Corporate governance – Corporate governance report Ericsson | Annual Report 2017",
+      "url": "https://www.ericsson.com/4ac637/assets/local/investors/documents/2017/ericsson-annual-report-2017-en.pdf#page=136"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "爱立信 · AXE 交换系统的开发历程",
+      "url": "https://www.ericsson.com/en/about-us/history/products/the-switches/development-of-the-axe-system"
+    },
+    {
+      "title": "索尼 · 收购索尼爱立信剩余股权",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201202/12-025E/"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "加入爱立信，历经标准化、研发、产品和销售岗位。"
+    ],
+    [
+      "2022",
+      "进入集团高管团队，负责云软件与服务事业部。"
+    ],
+    [
+      "2025.03",
+      "接管网络事业部。"
+    ],
+    [
+      "2026.10",
+      "接替鲍毅康，任爱立信总裁兼 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "运营商网络",
+      "参与产品规划与大客户合作，在两大事业部管理过网络设备交付、软件与配套服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 季度报告",
+      "title": "Ericsson reports third quarter results 2026",
+      "desc": "上任后的首份季度业绩说明中，裴纳闻谈运营商需求和网络产品业务。",
+      "url": "https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "瑞典皇家理工学院电气工程理学硕士。",
+  "headline": "爱立信总裁兼 CEO",
+  "direct": 3
+}

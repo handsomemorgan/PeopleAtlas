@@ -1,0 +1,157 @@
+{
+  "slug": "rod-canion",
+  "name": "Rod Canion",
+  "zh": "罗德·卡尼恩",
+  "role": "联合创始人兼首任 CEO，选择以便携设计和软件兼容性切入 PC 市场。",
+  "org": "Compaq",
+  "orgZh": "康柏",
+  "field": "计算设备",
+  "hub": "休斯敦",
+  "summary": "卡尼恩和两位同事离开德州仪器后，选择做一台能带在路上、又能运行 IBM PC 软件的电脑。兼容性允许经销商向已有软件的客户推销新机器，也让康柏能在英特尔推出新处理器时争取先发优势。",
+  "oids": [
+    47,
+    19
+  ],
+  "other": [
+    "Texas Instruments"
+  ],
+  "sources": [
+    {
+      "title": "Success In and On the Air: UH Alumni and Compaq Founder Featured on NPR | UH Cullen College…",
+      "url": "https://www.egr.uh.edu/news/201705/success-and-air-uh-alumni-and-compaq-founder-featured-npr"
+    },
+    {
+      "title": "Joseph (Rod) Rodney Canion | IT History Society",
+      "url": "https://ithistory.org/honoree/joseph-rod-rodney-canion"
+    },
+    {
+      "title": "Compaq Computer Corporation: Introducing portable computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/"
+    },
+    {
+      "title": "Open | Book by Rod Canion | Official Publisher Page | Simon & Schuster",
+      "url": "https://www.simonandschuster.net/books/Open/Rod-Canion/9781637748145"
+    },
+    {
+      "title": "The Rise and Fall of Compaq: A Texas Tech Pioneer",
+      "url": "https://www.tshaonline.org/handbook/entries/compaq-computer-corporation"
+    },
+    {
+      "title": "苹果 · 蒂姆·库克在 Intelligent Electronics 的职责",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0000320193/b0b7d71b-26ce-46b6-a84d-30b07944baa9.pdf#page=111"
+    },
+    {
+      "title": "Compaq: Gone But Not Forgotten - TechSpot",
+      "url": "https://www.techspot.com/article/2112-compaq/"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "Ailing Compaq Fires Co-Founder Canion - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-10-26-fi-375-story.html"
+    },
+    {
+      "title": "美联社 · DEC 被康柏收购始末",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/08/102740409-05-01-acc.pdf#page=76"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    },
+    {
+      "title": "About TI | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti"
+    },
+    {
+      "title": "From idea to invention: The origin story of the tiny chip that | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+    },
+    {
+      "title": "Frequently asked questions | Investor relations | TI.com",
+      "url": "https://investor.ti.com/node/5941"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Gregg Lowe Named President and CEO of Freescale Semiconductor | Rose-Hulman",
+      "url": "https://www.rose-hulman.edu/news/archive/2012/gregg-lowe-named-president-and-ceo-of-freescale-semiconductor.html"
+    },
+    {
+      "title": "Power Integrations, Inc. - Power Integrations Names Gregg Lowe to Its Board of Directors",
+      "url": "https://investors.power.com/news/news-details/2025/Power-Integrations-Names-Gregg-Lowe-to-Its-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "0010.tif",
+      "url": "https://newspaper.library.tamu.edu/lccn/sn84009780/1989-11-01/ed-1/seq-10.pdf#page=1"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "德州仪器 · 2026 年第三季度 10-Q 报告，含拟收购 Silicon Labs 的安排",
+      "url": "https://investor.ti.com/static-files/b862a18d-c3ee-4f08-ba4d-583019cdd4f8#page=16"
+    },
+    {
+      "title": "Texas Instruments to acquire Silicon Labs | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-02-04-texas-instruments-to-acquire-silicon-labs"
+    },
+    {
+      "title": "TI reports third quarter 2026 financial results and shareholder | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns"
+    }
+  ],
+  "timeline": [
+    [
+      "1966—1968",
+      "在休斯敦大学完成电气工程本科和硕士学习。"
+    ],
+    [
+      "1982",
+      "共同创办康柏，担任首任 CEO。"
+    ],
+    [
+      "1983",
+      "首款便携式电脑发售。"
+    ],
+    [
+      "1986",
+      "公司推出 Deskpro 386，抢先采用英特尔新一代处理器。"
+    ]
+  ],
+  "works": [
+    [
+      "Compaq",
+      "Portable 用可携带的机箱和软件兼容性进入由 IBM 建立的 PC 市场。"
+    ],
+    [
+      "产业回忆录",
+      "在《Open》中回顾自己和同事如何参与形成兼容机产业。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "著作 · 创业回忆录",
+      "title": "Open: How Compaq Ended IBM’s PC Domination and Helped Invent Modern Computing",
+      "desc": "从创始人的角度回顾兼容性、开放市场与个人电脑产业竞争。",
+      "url": "https://www.simonandschuster.net/books/Open/Rod-Canion/9781637748145",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "休斯敦大学电气工程学士、硕士。",
+  "headline": "康柏联合创始人、首任 CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Rod_Canion_-_SiliconCowboys-MFF16.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Montclair Film"
+  },
+  "pic": "portraits/rod-canion.jpg"
+}

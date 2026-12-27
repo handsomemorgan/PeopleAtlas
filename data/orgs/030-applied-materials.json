@@ -1,0 +1,138 @@
+{
+  "id": 30,
+  "name": "Applied Materials",
+  "zh": "应用材料",
+  "other": [],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "半导体设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "晶圆厂每多一层材料，就多一道工艺",
+  "story": "制造芯片要在晶圆上不断形成、去除和改变薄膜。应用材料把多道步骤组织到受控环境中，减少搬运时的污染。后来通过并购补齐离子注入等环节，能够为更复杂的晶体管提供一组相邻工艺。",
+  "refs": [
+    {
+      "title": "Frequently Asked Questions",
+      "url": "https://www.appliedmaterials.com/us/en/frequently-asked-questions.html"
+    },
+    {
+      "title": "About",
+      "url": "https://www.appliedmaterials.com/content/applied-materials/us/en/about"
+    },
+    {
+      "title": "应用材料 · 公司创立、Precision 5000 系列及产品历程",
+      "url": "https://ir.appliedmaterials.com/static-files/4accbab3-467e-4f41-b6dc-c80dbd739cc9#page=2"
+    },
+    {
+      "title": "Applied Materials Completes Acquisition of Varian Semiconductor Equipment Associates | Appli…",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-completes-acquisition-varian-semiconductor/"
+    },
+    {
+      "title": "Michael McNeilly Obituary (2005) - San Jose, CA - Mercury News",
+      "url": "https://www.legacy.com/us/obituaries/mercurynews/name/michael-mcneilly-obituary?id=26280878"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Organized in 1967, Appli",
+      "url": "https://ir.appliedmaterials.com/static-files/6b384dbf-677e-46d0-9fd0-e3ebf3c160a9#page=2"
+    },
+    {
+      "title": "应用材料 · 合资公司 AKT 及平板显示业务",
+      "url": "https://ir.appliedmaterials.com/static-files/bccb9afb-8253-4b74-85ef-2f8234013390#page=6"
+    },
+    {
+      "title": "Applied Materials Announces Samsung Electronics Will Join the New, Multibillion-Dollar EPIC…",
+      "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/021126-applied-materials-announces-samsung-electronics-will-join-new-epic-center.html"
+    },
+    {
+      "title": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results | Applied Materials",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+    }
+  ],
+  "links": [
+    218,
+    222,
+    38
+  ],
+  "metric": "2011 年 · 完成 Varian 半导体设备收购",
+  "cast": [
+    {
+      "slug": "michael-mcneilly",
+      "kind": "!",
+      "role": "创办公司，从晶圆加工所需的反应设备做起。"
+    },
+    {
+      "slug": "james-morgan",
+      "kind": "^",
+      "role": "前 CEO，推动聚焦工艺设备、全球服务和日本市场。"
+    },
+    {
+      "slug": "sundar-pichai",
+      "kind": "-",
+      "role": "职业早期在应用材料参与工程及产品管理，后转入咨询和互联网。"
+    },
+    {
+      "slug": "chris-gronet",
+      "kind": "-",
+      "role": "1991 年其半导体设备企业被应用材料收购，之后在此工作约十一年。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1967",
+      "text": "在硅谷创立，早期为半导体厂供应化学气相沉积等设备。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "推出 Precision 5000 的介质薄膜沉积设备。客户可在同一套真空传输平台上连接多个工艺腔室。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "把刻蚀加入 Precision 5000 系列，次年再加入钨沉积，扩大了同一平台的用途。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1993.09",
+      "text": "与日本小松各持一半股份成立合资公司 AKT，将晶圆制造积累的技术用于大面积平板显示器。",
+      "refs": [
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "完成对 Varian Semiconductor Equipment 的收购，取得离子注入技术。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02.11",
+      "text": "宣布三星电子将加入硅谷 EPIC 中心。这个投资 50 亿美元的研发设施让设备商与芯片厂能够共同验证新技术。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.11.12",
+      "text": "披露 2026 财年营收 344.5 亿美元，同比增长 21%。其中第四季度为 104.1 亿美元，同比增长 53%。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

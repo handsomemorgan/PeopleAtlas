@@ -1,0 +1,126 @@
+{
+  "id": 147,
+  "name": "Securities and Futures Commission",
+  "zh": "香港证监会",
+  "other": [],
+  "hub": "asia",
+  "city": "香港",
+  "field": "证券监管",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "跨境交易背后的两套监管制度",
+  "story": "香港证券及期货事务监察委员会负责中介人发牌、调查市场失当行为和监督市场营运机构。沪港通让两地投资者通过本地经纪买卖对方市场的股票，也提出了跨境调查和投资者保护问题。监管机构与经营交易系统的港交所承担不同责任。",
+  "refs": [
+    {
+      "title": "Our role | Securities & Futures Commission of Hong Kong",
+      "url": "https://www.sfc.hk/en/About-the-SFC/Our-role"
+    },
+    {
+      "title": "Regulators approve launch of Shanghai-Hong Kong Stock Connect | Securities & Futures Commiss…",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/corporate-news/doc?refNo=14PR137"
+    },
+    {
+      "title": "SFC welcomes re-appointment of Chief Executive Officer",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR193"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "證監會歡迎主席及非執行董事的任命",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=12PR104"
+    },
+    {
+      "title": "两地证监会 · 启动深港通的联合公告",
+      "url": "https://www.sfc.hk/TC/News-and-announcements/Policy-statements-and-announcements/Joint-Announcement-of-the-China-Securities-Regulatory-Commission-and-20161125"
+    },
+    {
+      "title": "有關專為虛擬資產交易平台而設的全新發牌制度的過渡安排的通函",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?lang=TC&refNo=23EC27"
+    },
+    {
+      "title": "香港证监会 · 2026 年 7 月至 9 月季报",
+      "url": "https://www.sfc.hk/-/media/EN/files/COM/QR-Reports/202607-09/E-SFC-QR7-9.pdf#page=5"
+    }
+  ],
+  "links": [
+    89,
+    209,
+    146
+  ],
+  "metric": "2014 年 11 月 · 沪港通启动",
+  "cast": [
+    {
+      "slug": "julia-leung",
+      "kind": "*",
+      "role": "行政总裁，负责监管工作和市场发展政策的执行。"
+    },
+    {
+      "slug": "carlson-tong",
+      "kind": "^",
+      "role": "2012 至 2018 年任主席，任内见证沪港通、深港通和基金互认先后落地。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1989",
+      "text": "香港设立独立法定机构，专责监管证券及期货市场。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "《证券及期货条例》生效，整合原有法例和监管权力。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2012.10.20",
+      "text": "唐家成接任主席。此前他曾领导毕马威的中国及香港业务。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2014.11",
+      "text": "中国证监会和香港证监会批准沪港通于 11 月 17 日启动。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016.12.05",
+      "text": "深港通启动。两地监管机构除协调交易和结算安排，还需约定跨境执法的协作方式。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "新的虚拟资产交易平台发牌制度生效，证监会为已在港经营的平台说明过渡安排和申请条件。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "梁凤仪续任行政总裁，新一届任期两年。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "证监会在第三季处理了 713 宗上市申请，其中 123 宗为新申请。季报将审阅流程与市场融资情况分开披露。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

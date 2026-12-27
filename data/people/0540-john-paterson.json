@@ -1,0 +1,116 @@
+{
+  "slug": "john-paterson",
+  "name": "John Paterson",
+  "zh": "约翰·帕特森",
+  "role": "推动成立英属南非标准银行，构成合并前非洲业务的一支。",
+  "org": "Standard Chartered",
+  "orgZh": "渣打集团",
+  "field": "商业银行",
+  "hub": "伦敦",
+  "summary": "约翰·帕特森从苏格兰来到南非，早年做教师，后来在伊丽莎白港创办报纸。他在港口贸易和当地商业中看到企业需要信贷与结算服务，推动组建英属南非标准银行。这条非洲业务线在一个世纪后成为渣打的组成部分。",
+  "oids": [
+    157
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our history | Standard Chartered",
+      "url": "https://www.sc.com/en/about/our-history"
+    },
+    {
+      "title": "standard-chartered-plc-china-investor-event-china-securities-reverse-roadshow-2024",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-china-investor-event-china-securities-reverse-roadshow-2024.pdf#page=4"
+    },
+    {
+      "title": "WATCH | The Herald celebrates milestone 175th birthday",
+      "url": "https://www.theherald.co.za/news/2020-05-07-watch-the-herald-celebrates-milestone-175th-birthday/"
+    },
+    {
+      "title": "Annual integrated report 2010",
+      "url": "https://www.standardbank.com/static_file/StandardBankGroup/filedownloads/2010%20SBG%20annual%20integrated%20report.pdf#page=26"
+    },
+    {
+      "title": "Standard Chartered Investor Overview Dec'25",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-investor-overview-december-2025.pdf#page=2"
+    },
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "渣打股东大会董事重选资料",
+      "url": "https://www.sc.com/global/av/hk-e-agm-notice-announcement.pdf#page=8"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的 Grindlays 收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=99"
+    },
+    {
+      "title": "渣打集团 · 2005 年报中的韩国第一银行收购",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Annual_Report_2005.pdf#page=95"
+    },
+    {
+      "title": "We've announced a comprehensive package of changes to our Board | Standard Chartered",
+      "url": "https://www.sc.com/en/press-release/weve-announced-a-comprehensive-package-of-changes-to-our-board/"
+    },
+    {
+      "title": "Third quarter 2026 results | Standard Chartered",
+      "url": "https://www.sc.com/EN/press-release/q3-2026-financial-results/"
+    }
+  ],
+  "timeline": [
+    [
+      "1842",
+      "到达伊丽莎白港，开始教学生涯。"
+    ],
+    [
+      "此后",
+      "创办《东省先驱报》。"
+    ],
+    [
+      "1862",
+      "推动成立英属南非标准银行。"
+    ],
+    [
+      "1860年代",
+      "银行在南非开办业务，服务当地商贸。"
+    ],
+    [
+      "1969",
+      "标准银行与特许银行合并，形成渣打。"
+    ]
+  ],
+  "works": [
+    [
+      "地方出版",
+      "通过创办报纸参与港口城市的商业和公共生活。"
+    ],
+    [
+      "银行筹建",
+      "推动建立可向南非商户提供存款和贸易结算的机构。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "渣打历史年表",
+      "title": "两家银行的形成与合并",
+      "desc": "对照南非的标准银行和从亚洲贸易起步的特许银行。",
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/standard-chartered-plc-china-investor-event-china-securities-reverse-roadshow-2024.pdf#page=4",
+      "together": [
+        "james-wilson"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "英属南非标准银行发起人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:JohnPaterson.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Roché Petersen"
+  },
+  "pic": "portraits/john-paterson.jpg"
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "andrew-fastow",
+  "name": "Andrew Fastow",
+  "zh": "安德鲁·法斯托",
+  "role": "前首席财务官，管理与公司交易的合伙企业，2004 年认罪。",
+  "org": "Enron",
+  "orgZh": "安然",
+  "field": "能源交易",
+  "hub": "休斯敦",
+  "summary": "安德鲁·法斯托任安然财务负责人时，也管理与安然做交易的 LJM 合伙企业。他同时坐在交易双方的位置，能够影响资产转让价格和风险安排。认罪后，他同意交出财产，并就高管如何处理亏损资产配合调查。",
+  "oids": [
+    251
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "06-647: 09-26-06 Former Enron Chief Financial Officer Andrew Fastow Sentenced to Six Years i…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/September/06_crm_647.html"
+    },
+    {
+      "title": "019: 01-14-04 FORMER ENRON CHIEF FINANCIAL OFFICER ANDREW FASTOW PLEADS GUILTY TO CONSPIRACY…",
+      "url": "https://www.justice.gov/archive/opa/pr/2004/January/04_crm_019.htm"
+    },
+    {
+      "title": "SEC Complaint",
+      "url": "https://www.sec.gov/files/litigation/complaints/2007/comp20058.pdf#page=7"
+    },
+    {
+      "title": "Andrew S. Fastow, Former Enron Chief Financial Officer, Pleads Guilty, Settles Civil Fraud C…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2004-6-andrew-s-fastow-former-enron-chief-financial-officer-pleads-guilty-settles-civil-fraud-charges"
+    },
+    {
+      "title": "美国证交会 · 安然破产重组与资产处置",
+      "url": "https://www.sec.gov/divisions/investment/opur/filing/35-27995.pdf#page=2"
+    },
+    {
+      "title": "Department of Justice | U.S. v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/doj/case/us-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "06-328: 05-25-06 Federal Jury Convicts Former Enron Chief Executives Ken Lay, Jeff Skilling…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/May/06_crm_328.html"
+    },
+    {
+      "title": "Criminal Division | United States v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/criminal-vns/case/united-states-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "Testimony of Mr. John J. Ray III",
+      "url": "https://www.desilvalawoffices.com/documents/Testimony-of-John-Ray-before-the-House-12.13.22.pdf#page=1"
+    },
+    {
+      "title": "John J. Ray III - FTX | CryptoSlate",
+      "url": "https://cryptoslate.com/people/john-j-ray-iii/"
+    },
+    {
+      "title": "The Rise and Fall of Enron: A Corporate Scandal",
+      "url": "https://www.tshaonline.org/handbook/entries/enron-corporation"
+    },
+    {
+      "title": "美国财政部档案 · EnronOnline 上线公告",
+      "url": "https://home.treasury.gov/system/files/236/04252002.pdf#page=127"
+    },
+    {
+      "title": "Testimony: Recent Events Relating to Enron Corporation",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/121201tsrkh-testimony-recent-events-relating-enron-corporation"
+    },
+    {
+      "title": "Complaint No. 3: SEC v. Andrew S. Fastow",
+      "url": "https://www.sec.gov/litigation/complaints/comp3lr17270.htm"
+    },
+    {
+      "title": "Office of Public Affairs | Former Enron CEO Jeffrey Skilling Resentenced to 168 Months for F…",
+      "url": "https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges"
+    },
+    {
+      "title": "The New New Power Business - Inside Energy Alley | Blackout | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/blackout/traders/inside.html"
+    },
+    {
+      "title": "McNamar · 安然的会计处理和内部控制",
+      "url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/2003/10/v26n3-14.pdf#page=3"
+    }
+  ],
+  "timeline": [
+    [
+      "1998.03",
+      "出任安然首席财务官。"
+    ],
+    [
+      "1999",
+      "参与建立 LJM 合伙企业，与安然进行多笔关联交易。"
+    ],
+    [
+      "2001.10",
+      "离开财务负责人岗位。"
+    ],
+    [
+      "2004.01",
+      "承认两项共谋罪，同意没收价值超过 2,000 万美元的财产。"
+    ],
+    [
+      "2006.09",
+      "联邦法院判处六年监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "关联交易",
+      "对外出售资产能否真正转移风险，取决于买方的独立性、资金来源和未写在合同正文中的回购承诺。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2004 · 认罪记录",
+      "title": "法斯托承认参与证券与电信欺诈共谋",
+      "desc": "文件分别说明合伙企业交易、利益冲突与没收安排。",
+      "url": "https://www.justice.gov/archive/opa/pr/2004/January/04_crm_019.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "安然前首席财务官",
+  "direct": 4
+}

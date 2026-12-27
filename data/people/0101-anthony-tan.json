@@ -1,0 +1,74 @@
+{
+  "name": "Anthony Tan",
+  "zh": "陈炳耀",
+  "hub": "新加坡",
+  "org": "Grab",
+  "orgZh": "Grab",
+  "role": "联合创始人兼集团首席执行官",
+  "field": "互联网",
+  "summary": "他与 Tan Hooi Ling 从马来西亚出租车叫车服务起步，在东南亚不同城市扩展出外卖、支付和金融服务。",
+  "education": "芝加哥大学本科学位，哈佛商学院 MBA。",
+  "focus": "读商学院时与同学讨论出租车服务的安全性和可靠性，两人把方案带到吉隆坡试运营。公司随后迁往新加坡，并针对各地的摩托车出行、现金交易和餐饮配送需求调整服务。",
+  "timeline": [
+    [
+      "2011",
+      "与合伙人参加哈佛商学院商业计划竞赛。"
+    ],
+    [
+      "2012",
+      "推出 MyTeksi。"
+    ],
+    [
+      "2016",
+      "更名为 Grab。"
+    ],
+    [
+      "2018",
+      "收购 Uber 东南亚业务。"
+    ],
+    [
+      "2021",
+      "在纳斯达克上市。"
+    ]
+  ],
+  "works": [
+    [
+      "MyTeksi",
+      "把乘客与附近的出租车司机匹配，并留下车辆和行程信息。"
+    ],
+    [
+      "GrabFood",
+      "利用当地商家、骑手与用户网络建立餐饮配送服务。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Grab · Anthony Tan 个人履历",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-anthony.pdf#page=1"
+    },
+    {
+      "title": "Anthony Tan | World Economic Forum",
+      "url": "https://www.weforum.org/people/anthony-tan"
+    },
+    {
+      "title": "How CEO Anthony Tan managed Grab’s capital from startup to Nasdaq listing",
+      "url": "https://www.grab.com/inside-grab/stories/inside-grab-podcast-ep-1/"
+    }
+  ],
+  "other": [
+    "MyTeksi"
+  ],
+  "slug": "anthony-tan",
+  "reading": [],
+  "credit": {
+    "url": "https://www.grab.com/sg/pressdownload/",
+    "by": "Grab 官方媒体资料库",
+    "license": ""
+  },
+  "full": true,
+  "oids": [
+    206,
+    207
+  ],
+  "photo": null
+}

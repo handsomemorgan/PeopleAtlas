@@ -1,0 +1,67 @@
+{
+  "name": "C. S. Venkatakrishnan",
+  "zh": "文卡塔克里希南",
+  "hub": "伦敦",
+  "org": "Barclays",
+  "orgZh": "巴克莱",
+  "role": "集团首席执行官",
+  "field": "银行",
+  "summary": "从资产管理与风险管理跨入全球市场业务，再出任英国大型综合银行的首席执行官。",
+  "education": "在麻省理工学院先后获得学士、硕士和博士学位。",
+  "focus": "他在摩根大通担任多项资产管理和银行业务职务后加入巴克莱。先担任集团首席风险官，再直接管理市场业务，由此经历从设定风险约束到在约束内运营交易部门的角色转变。",
+  "timeline": [
+    [
+      "1994",
+      "加入摩根大通。"
+    ],
+    [
+      "2016",
+      "转入巴克莱，任集团首席风险官。"
+    ],
+    [
+      "2020",
+      "10月出任全球市场负责人兼巴克莱银行联席总裁。"
+    ],
+    [
+      "2021",
+      "11月升任集团首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "集团风险管理",
+      "2016至2020年负责全集团风险管理。"
+    ],
+    [
+      "全球市场业务",
+      "曾管理涵盖信贷和股票等产品的交易部门。"
+    ]
+  ],
+  "other": [
+    "JPMorgan Chase"
+  ],
+  "sources": [
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "巴克莱会议嘉宾介绍",
+      "url": "https://events.barclays.com/ereg/popups/speakerdetails.php?eventid=604107&language=eng&speakerid=1838106"
+    }
+  ],
+  "photo": null,
+  "slug": "c-s-venkatakrishnan",
+  "credit": {
+    "url": "https://events.barclays.com/image.php?acc=3542&id=1590644&width=200",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    213,
+    3,
+    341
+  ]
+}

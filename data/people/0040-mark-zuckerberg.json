@@ -1,0 +1,72 @@
+{
+  "name": "Mark Zuckerberg",
+  "zh": "马克·扎克伯格",
+  "hub": "硅谷",
+  "org": "Meta",
+  "orgZh": "Meta",
+  "role": "创始人、董事长兼首席执行官",
+  "field": "互联网",
+  "summary": "他把大学校园通讯录发展成全球社交网络，之后通过收购和自研进入移动通信、虚拟现实与人工智能。",
+  "education": "曾在哈佛大学学习计算机科学与心理学，创业后离校。",
+  "focus": "Facebook 最早依托校园身份建立社交关系。智能手机普及后，公司将产品开发重心转向移动端，先后纳入 Instagram、WhatsApp 和 Oculus。更名 Meta 后，同时经营社交应用家族和 Reality Labs。",
+  "timeline": [
+    [
+      "2004",
+      "与同学推出 Facebook。"
+    ],
+    [
+      "2012",
+      "公司上市并收购 Instagram。"
+    ],
+    [
+      "2014",
+      "完成 WhatsApp 与 Oculus 收购。"
+    ],
+    [
+      "2021",
+      "公司更名为 Meta。"
+    ]
+  ],
+  "works": [
+    [
+      "Facebook News Feed",
+      "将好友动态汇集为持续更新的信息流。"
+    ],
+    [
+      "Llama",
+      "Meta 面向开发者发布的模型系列，部分版本开放权重。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "Meta - Leadership & Governance",
+      "url": "https://investor.atmeta.com/leadership-and-governance/default.aspx?section=governancedocuments"
+    },
+    {
+      "title": "Mark Zuckerberg: Biography, Entrepreneur, Facebook, Meta",
+      "url": "https://www.biography.com/business-leaders/mark-zuckerberg"
+    }
+  ],
+  "other": [
+    "Facebook"
+  ],
+  "slug": "mark-zuckerberg",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+    "license": "Public domain",
+    "by": "The White House",
+    "licenseUrl": ""
+  },
+  "pic": "portraits/mark-zuckerberg.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    60,
+    342
+  ],
+  "photo": null
+}

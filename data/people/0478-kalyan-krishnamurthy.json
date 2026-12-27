@@ -1,0 +1,112 @@
+{
+  "slug": "kalyan-krishnamurthy",
+  "name": "Kalyan Krishnamurthy",
+  "zh": "卡利扬·克里希那穆尔蒂",
+  "role": "曾领导平台扩展商户和商品品类，参与沃尔玛入股后的整合。",
+  "org": "Flipkart",
+  "orgZh": "印度电商平台",
+  "field": "电子商务",
+  "hub": "班加罗尔",
+  "summary": "克里希那穆尔蒂两次进入 Flipkart，第一次临时负责销售和财务，第二次回来搭建商品品类体系。他在沃尔玛入股前成为 CEO，后来继续推动商户增长和年度大促，把综合商城扩展成多业务电商平台。",
+  "oids": [
+    231
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Flipkart CEO Kalyan Krishnamurthy to exit after 11 years; Balaji Thiagarajan to lead in interim",
+      "url": "https://www.fortuneindia.com/business-news/flipkart-ceo-kalyan-krishnamurthy-to-exit-after-11-years-balaji-thiagarajan-to-lead-in-interim/172113"
+    },
+    {
+      "title": "Kalyan Krishnamurthy to Leave Flipkart After More Than Eleven Years with the Company",
+      "url": "https://stories.flipkart.com/announcement/kalyan-krishnamurthy-to-leave-flipkart-after-more-than-eleven-years-with-the-company"
+    },
+    {
+      "title": "Rohit Bhagat named Executive Chair and CEO of Flipkart Group",
+      "url": "https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group"
+    },
+    {
+      "title": "Who is Kalyan Krishnamurthy? Meet Flipkart CEO stepping down after nearly a decade at the he…",
+      "url": "https://www.livemint.com/companies/people/who-is-kalyan-krishnamurthy-meet-flipkart-ceo-stepping-down-after-nearly-a-decade-at-the-helm-what-s-next-for-him-11795596463140.html"
+    },
+    {
+      "title": "The Flipkart Story in India: From the Start to Walmart",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/0972820120914526"
+    },
+    {
+      "title": "Flipkart Journey: Bookseller to Bestseller: A timeline of Flipkart’s growth - Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/bookseller-to-bestseller-a-timeline-of-flipkarts-growth/articleshow/64108494.cms"
+    },
+    {
+      "title": "A legacy of innovation: The Flipkart group empowerment story",
+      "url": "https://stories.flipkart.com/about-us/about-us"
+    },
+    {
+      "title": "Walmart and Flipkart Announce Completion of Walmart Investment in Flipkart, India’s Leading…",
+      "url": "https://corporate.walmart.com/news/2018/08/18/walmart-and-flipkart-announce-completion-of-walmart-investment-in-flipkart-indias-leading-marketplace-ecommerce-platform"
+    },
+    {
+      "title": "Walmart Inc to Invest in Flipkart Group M&A Call on May 09, 2018 / 12:00PM",
+      "url": "https://corporate.walmart.com/content/dam/corporate/documents/press-center/walmart-to-invest-in-flipkart-group-indias-innovative-ecommerce-company/wmt-flipkart-transcript-2018-05-09.pdf#page=4"
+    },
+    {
+      "title": "Flipkart completes full separation of PhonePe",
+      "url": "https://www.phonepe.com/press/flipkart-completes-full-separation-of-phonepe/"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Flipkart Minutes Marks Two Years with 4X Growth, Reaches 150+ Cities",
+      "url": "https://stories.flipkart.com/announcement/flipkart-minutes-marks-two-years-with-4x-growth-reaches-over-150-cities"
+    }
+  ],
+  "timeline": [
+    [
+      "2013.05",
+      "临时负责 Flipkart 的销售和财务工作。"
+    ],
+    [
+      "2014.11",
+      "离开平台，加入投资公司 Tiger Global。"
+    ],
+    [
+      "2016.06",
+      "重返 Flipkart，主管商品品类设计。"
+    ],
+    [
+      "2017.01",
+      "出任 CEO。"
+    ],
+    [
+      "2018",
+      "沃尔玛入股后继续经营平台。"
+    ],
+    [
+      "2026.12",
+      "结束在 Flipkart 的任职，管理工作转交过渡团队。"
+    ]
+  ],
+  "works": [
+    [
+      "平台经营",
+      "任内扩大商家与商品覆盖，发展 Big Billion Days 年度促销活动和配套服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 企业回顾",
+      "title": "Kalyan Krishnamurthy to Leave Flipkart",
+      "desc": "公司回顾商户和平台的增长，并公布交接期间的负责人。",
+      "url": "https://stories.flipkart.com/announcement/kalyan-krishnamurthy-to-leave-flipkart-after-more-than-eleven-years-with-the-company",
+      "together": [
+        "balaji-thiagarajan"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Flipkart 前首席执行官",
+  "direct": 4
+}

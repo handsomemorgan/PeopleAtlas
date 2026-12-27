@@ -1,0 +1,379 @@
+{
+  "slug": "robert-tappan-morris",
+  "name": "Robert Tappan Morris",
+  "zh": "罗伯特·莫里斯",
+  "role": "联合创始人，负责核心软件和服务器工程，后来在麻省理工学院任教。",
+  "org": "Viaweb",
+  "orgZh": "在线商店软件",
+  "field": "企业软件",
+  "hub": "剑桥 · 马萨诸塞州",
+  "summary": "莫里斯在哈佛研究大量连接如何共享网络资源。参与创办 Viaweb 后，他将系统工程经验用于托管网店。后来他在麻省理工学院研究分布式系统，也与原先的创业伙伴一起创办 Y Combinator。",
+  "oids": [
+    215,
+    16,
+    341
+  ],
+  "other": [
+    "Y Combinator",
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Chord: A Scalable Peer-to-peer Lookup Service for Internet Applications",
+      "url": "https://pdos.csail.mit.edu/papers/chord%3Asigcomm01/chord_sigcomm.pdf#page=1"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people/"
+    },
+    {
+      "title": "Robert Tappan Morris",
+      "url": "https://en.wikipedia.org/wiki/Robert_Tappan_Morris"
+    },
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "Viaweb's Last Press Release",
+      "url": "https://www.paulgraham.com/tlbphd.html"
+    },
+    {
+      "title": "Beating the Averages",
+      "url": "https://www.paulgraham.com/avg.html"
+    },
+    {
+      "title": "Yahoo! Media Relations - Press Release",
+      "url": "https://web.cs.wpi.edu/~cs1102/a14/Assignments/Hwk5/cached/Viaweb.html"
+    },
+    {
+      "title": "Yahoo Buys Portal-Puzzle Piece | WIRED",
+      "url": "https://www.wired.com/1998/06/yahoo-buys-portal-puzzle-piece/"
+    },
+    {
+      "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston Shares 9 Things She Learned From Founding YC | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-shares-9-things-she-learned-from-founding-yc"
+    },
+    {
+      "title": "Welcome Home, Garry Tan | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes"
+    },
+    {
+      "title": "Sam Altman for President | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/"
+    },
+    {
+      "title": "Two New Partners: Kirsty Nathoo and Carolynn Levy | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-kirsty-nathoo-and-carolyn"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Two New YC Partners: Justin Kan and Aaron Harris | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-justin-kan-and-aaron-harris/"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Harj Taggar: YC Partner",
+      "url": "https://www.ycombinator.com/people/harj-taggar"
+    },
+    {
+      "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+      "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+    },
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Airbnb: Book accommodations around the world.",
+      "url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "title": "Startup School Week 4 Recap - Kat Mañalac and Gustaf Alströmer | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/"
+    },
+    {
+      "title": "YC’s $500,000 Standard Deal | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
+    },
+    {
+      "title": "The Y Combinator Standard Deal",
+      "url": "https://www.ycombinator.com/deal/"
+    },
+    {
+      "title": "2026 Demo Day Dates | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/2026-demo-days"
+    },
+    {
+      "title": "Beeper: One chat app to rule them all",
+      "url": "https://www.ycombinator.com/companies/beeper"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "与保罗·格雷厄姆合作开发 Viaweb。"
+    ],
+    [
+      "1998",
+      "雅虎收购 Viaweb，产品成为 Yahoo Store。"
+    ],
+    [
+      "2001",
+      "与同事发表 Chord 分布式查找协议论文。"
+    ],
+    [
+      "2005",
+      "共同创办 Y Combinator。"
+    ],
+    [
+      "2010",
+      "获 ACM SIGOPS 马克·韦泽奖。"
+    ]
+  ],
+  "works": [
+    [
+      "托管软件",
+      "负责 Viaweb 服务器与软件系统，让商户通过浏览器维护店面。"
+    ],
+    [
+      "计算机系统",
+      "在麻省理工学院 CSAIL 研究分布式操作系统、无线网络和互联网流量。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2001 · 合著论文",
+      "title": "Chord, A Scalable Peer-to-peer Lookup Service for Internet Applications",
+      "desc": "研究在节点不断加入和离开的网络中，怎样高效找到负责某项数据的节点。",
+      "url": "https://pdos.csail.mit.edu/papers/chord%3Asigcomm01/chord_sigcomm.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛大学计算机科学学士、博士。",
+  "headline": "麻省理工学院教授、Viaweb 与 YC 联合创始人",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Robert_Tappan_Morris.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Trevor Blackwell"
+  },
+  "pic": "portraits/robert-tappan-morris.jpg"
+}

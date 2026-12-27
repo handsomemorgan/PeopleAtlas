@@ -1,0 +1,106 @@
+{
+  "slug": "takemitsu-takizaki",
+  "name": "Takemitsu Takizaki",
+  "zh": "泷崎武光",
+  "role": "创业时聚焦工厂自动化传感器，构建以工程师直销为支点的销售体系，2015 年卸任会长，2026 年退出董事会。",
+  "org": "Keyence",
+  "orgZh": "基恩士",
+  "field": "工业自动化",
+  "hub": "大阪",
+  "summary": "泷崎武光先在兵库县伊丹市创办 Lead Electric，两年后才在尼崎市改组为股份公司。他把业务集中在工厂自动化、传感器和检测工具，让销售工程师到使用现场理解客户需求。",
+  "oids": [
+    249
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "基恩士 · 早期企业沿革",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=7"
+    },
+    {
+      "title": "基恩士 · 董事与管理人员履历",
+      "url": "https://www.keyence.co.jp/pdf/information_20250616.pdf#page=27"
+    },
+    {
+      "title": "基恩士 · 关于创办人退出董事会的公告",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20260424_01.pdf#page=1"
+    },
+    {
+      "title": "沿革 | キーエンス",
+      "url": "https://www.keyence.co.jp/company/history.jsp"
+    },
+    {
+      "title": "论会赚钱，苹果都卷不过它_澎湃号·湃客_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_20544303"
+    },
+    {
+      "title": "Corporate Overview | KEYENCE America",
+      "url": "https://www.keyence.com/about-us/corporate/"
+    },
+    {
+      "title": "基恩士 · 公司概要",
+      "url": "https://china.keyence.com/pdf/corporate_profile.pdf#page=3"
+    },
+    {
+      "title": "役員紹介 | キーエンス",
+      "url": "https://www.keyence.co.jp/investor/compliance/officers.jsp"
+    },
+    {
+      "title": "基恩士 · 2026 财年有价证券报告",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=28"
+    },
+    {
+      "title": "基恩士 · 第 57 届股东大会资料",
+      "url": "https://www.keyence.co.jp/pdf/57thGeneralmeetingConvocation_202605_ja.pdf#page=9"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "在伊丹市创办 Lead Electric。"
+    ],
+    [
+      "1973",
+      "开始制造与销售工厂自动化传感器。"
+    ],
+    [
+      "1974",
+      "改组为股份公司。"
+    ],
+    [
+      "1986",
+      "公司名称改为基恩士。"
+    ],
+    [
+      "2000.12",
+      "由社长转任会长。"
+    ],
+    [
+      "2015.03",
+      "转任董事兼名誉会长。"
+    ],
+    [
+      "2026.06",
+      "结束董事任期，保留名誉会长称号。"
+    ]
+  ],
+  "works": [
+    [
+      "工程师直销",
+      "从多个工厂反复出现的测量与控制难题中筛选值得开发的标准化产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 退任公告",
+      "title": "取締役の異動について（創業者の退任）",
+      "desc": "创办人从董事会卸任，与保留名誉会长称号是两项不同安排。",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20260424_01.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "基恩士创办人、名誉会长",
+  "direct": 5
+}

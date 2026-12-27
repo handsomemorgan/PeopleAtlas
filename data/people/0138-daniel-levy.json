@@ -1,0 +1,266 @@
+{
+  "slug": "daniel-levy",
+  "name": "Daniel Levy",
+  "zh": "丹尼尔·利维",
+  "role": "联合创始人，参与研究团队建设，后出任总裁。",
+  "org": "Safe Superintelligence",
+  "orgZh": "安全超级智能实验室",
+  "field": "人工智能",
+  "hub": "帕洛阿尔托／特拉维夫",
+  "summary": "利维在斯坦福研究优化方法，后来负责 OpenAI 的优化团队。训练模型时，平均表现可能掩盖某些环境下的明显退化。他与合作者研究怎样在数据分布发生变化时控制损失，随后加入苏茨克维的创业团队。",
+  "oids": [
+    92,
+    14
+  ],
+  "other": [
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Large-Scale Methods for Distributionally Robust Optimization",
+      "url": "https://arxiv.org/abs/2010.05893"
+    },
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/"
+    },
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/updates"
+    },
+    {
+      "title": "Ilya Sutskever’s Safe Superintelligence Inc. and NVIDIA Announce Long-Term Strategic Partner…",
+      "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
+    },
+    {
+      "title": "多伦多大学｜伊利亚·苏茨克维获荣誉学位",
+      "url": "https://www.utoronto.ca/news/ilya-sutskever-leader-ai-and-its-responsible-development-receives-u-t-honorary-degree"
+    },
+    {
+      "title": "AI startup Safe Superintelligence to use Google's TPU chips for research - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+    },
+    {
+      "title": "OpenAI co-founder Ilya Sutskever’s Safe Superintelligence reportedly valued at $32B | TechCrunch",
+      "url": "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    }
+  ],
+  "timeline": [
+    [
+      "2014—2015",
+      "在法国完成前期理工科学习，随后到斯坦福从事博士研究。"
+    ],
+    [
+      "OpenAI时期",
+      "负责优化团队。"
+    ],
+    [
+      "2024",
+      "与苏茨克维、格罗斯共同创办 Safe Superintelligence。"
+    ],
+    [
+      "2025.07",
+      "公司管理层调整，出任总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "分布鲁棒优化",
+      "研究如何在大规模样本上控制不同数据分布下的模型损失。"
+    ],
+    [
+      "SSI",
+      "协助组建专注通用智能安全问题的独立研究团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 论文",
+      "title": "Large-Scale Methods for Distributionally Robust Optimization",
+      "desc": "研究大规模优化方法，让模型在不同数据分布下的表现可以纳入同一训练目标。",
+      "url": "https://arxiv.org/abs/2010.05893",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在法国路易大帝中学和巴黎综合理工学院学习，后在斯坦福大学计算机科学系师从约翰·杜奇。",
+  "headline": "SSI 联合创始人、总裁",
+  "direct": 4
+}

@@ -1,0 +1,114 @@
+{
+  "id": 48,
+  "name": "Intelligent Electronics",
+  "zh": "智能电子公司",
+  "other": [],
+  "hub": "valley",
+  "city": "宾夕法尼亚州",
+  "field": "电脑分销",
+  "state": "并入",
+  "until": "1998",
+  "dead": false,
+  "changed": true,
+  "title": "分销仓库和网络服务走向两个买家",
+  "story": "Intelligent Electronics 一头从硬件厂大批采购，一头为经销商供货，也直接给企业安装网络。批发业务的优势取决于库存周转和订单规模，服务业务则依赖工程师。两种资源分别被大型分销商和准备扩展文档服务的施乐接手。",
+  "refs": [
+    {
+      "title": "Intelligent Electronics, Inc. | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/intelligent-electronics-inc"
+    },
+    {
+      "title": "O.C. Wholesaler Ingram Micro Will Acquire Competing Unit for $78 Million - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1997-05-01-fi-54133-story.html"
+    },
+    {
+      "title": "施乐 · 收购 XLConnect 与 Intelligent Electronics 的报告",
+      "url": "https://investors.xerox.com/static-files/a949277a-f1ff-4180-9628-c0daacd617ac#page=44"
+    },
+    {
+      "title": "苹果 · 蒂姆·库克在 Intelligent Electronics 的职责",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0000320193/b0b7d71b-26ce-46b6-a84d-30b07944baa9.pdf#page=111"
+    },
+    {
+      "title": "SECURITIES AND EX",
+      "url": "https://investors.xerox.com/static-files/a949277a-f1ff-4180-9628-c0daacd617ac#page=9"
+    }
+  ],
+  "links": [
+    47,
+    46
+  ],
+  "metric": "1998 年 5 月 · 施乐接手余下公司",
+  "cast": [
+    {
+      "slug": "richard-sanford",
+      "kind": "^",
+      "role": "创办并经营电脑分销业务，早期尝试与百货商店合作开设销售点。"
+    },
+    {
+      "slug": "tim-cook",
+      "kind": "-",
+      "role": "历任经销部门运营负责人，管理厂商供货与零售经销渠道之间的运作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1982",
+      "text": "离开 Commodore 的理查德·桑福德组建团队，先向百货公司推销在店内开设电脑营业点的计划。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "竞争对手抬高百货专柜租金。桑福德注册公司，把业务重心从直营柜台转到加盟经销商。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "增加康柏电脑产品，经销网络扩至 68 个网点，年收入超过 5,700 万美元。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1987.07",
+      "text": "面向公众发行 100 万股普通股，扩充购买库存和收购经销网络的资金来源。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "通过收购 Connecting Point 引入苹果电脑产品，年底三套品牌网络合计拥有 710 多家加盟商。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "发展面向经销商的批发渠道与企业技术服务，库克负责经销部门运营。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "英迈宣布收购其电脑分销业务，交易上限为 7,800 万美元。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1998.05",
+      "text": "施乐以 4.13 亿美元现金收购服务公司 XLConnect Solutions 及其母公司 Intelligent Electronics，把技术交付团队纳入自身业务。",
+      "refs": [
+        3,
+        5
+      ]
+    }
+  ]
+}

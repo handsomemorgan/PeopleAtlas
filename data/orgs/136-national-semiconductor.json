@@ -1,0 +1,140 @@
+{
+  "id": 136,
+  "name": "National Semiconductor",
+  "zh": "国家半导体",
+  "other": [],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "半导体",
+  "state": "并入",
+  "until": "2011",
+  "dead": false,
+  "changed": true,
+  "title": "通用芯片怎样靠模拟电路留下位置",
+  "story": "数字系统仍要接收声音、电流、温度等连续信号，离不开放大、转换与电源管理。国家半导体从多类集成电路转向模拟器件，客户覆盖工业和通信设备。德州仪器收购它之后，可以把更宽的器件目录交给同一支销售与技术支持团队。",
+  "refs": [
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Item 2.01 Completion of Acquisition or Disposition of Assets",
+      "url": "https://investor.ti.com/static-files/dbca2f70-a4c6-4c2c-b707-ef26beb3f0c8#page=2"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "计算机历史博物馆人物档案",
+      "url": "https://computerhistory.org/profile/donald-t-valentine/"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    },
+    {
+      "title": "National Semi Quits the Field | WIRED",
+      "url": "https://www.wired.com/1999/05/national-semi-quits-the-field/"
+    },
+    {
+      "title": "国家半导体 · 2001 年报与退出通用处理器业务",
+      "url": "https://www.sec.gov/Archives/edgar/data/70530/000007053001500005/form10k_080101.txt"
+    },
+    {
+      "title": "National Semiconductor",
+      "url": "https://en.wikipedia.org/wiki/National_Semiconductor"
+    }
+  ],
+  "links": [
+    135,
+    19,
+    68
+  ],
+  "metric": "2011 年 · 德州仪器收购价约 65 亿美元",
+  "cast": [
+    {
+      "slug": "charlie-sporck",
+      "kind": "!",
+      "role": "从仙童进入国家半导体，主持制造扩张与成本管理。"
+    },
+    {
+      "slug": "bernard-rothlein",
+      "kind": "!",
+      "role": "创始工程师之一，组织最早的半导体创业团队。"
+    },
+    {
+      "slug": "don-valentine",
+      "kind": "%",
+      "role": "负责过市场与销售，积累芯片客户关系，随后创办红杉资本。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1959",
+      "text": "伯纳德·罗斯林等工程师从 Sperry 离职创业，最初在康涅狄格州经营。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "查理·斯波克等仙童旧部加盟，领导公司在硅谷扩大生产。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "收购仙童半导体。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "分离部分标准产品业务，仙童重新独立。",
+      "refs": [
+        3,
+        8
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "收购 Cyrix，试图在个人电脑微处理器市场挑战英特尔。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "处理器业务持续亏损。国家半导体宣布退出通用 PC 处理器竞争，后来把 Cyrix 相关业务交给威盛电子。",
+      "refs": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "德州仪器完成总价约 65 亿美元的收购，加强模拟芯片业务。",
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ]
+}

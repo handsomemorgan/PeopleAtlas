@@ -1,0 +1,131 @@
+{
+  "slug": "marc-gerstein",
+  "name": "Marc Gerstein",
+  "zh": "马克·格斯坦",
+  "role": "联合创始人，历史备案记录了他在早期交易公司和持股实体两处的管理职责。",
+  "org": "Jane Street",
+  "orgZh": "简街资本",
+  "field": "量化交易与做市",
+  "hub": "纽约",
+  "summary": "马克·格斯坦是简街早期四位合伙人之一。监管登记保留了他在两个实体的管理职务，可以从中看到创业团队如何从单一交易主体扩展出持股和专业交易实体。",
+  "oids": [
+    310
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "Why Jane Street Capital co-founder left Wall St for art schools",
+      "url": "https://www.forbes.com.au/news/innovation/tim-reynolds-left-wall-st-to-build-art-schools/"
+    },
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "2000.04",
+      "Jane Street Trading 的历史备案将其列为经理，登记的职务起始月份为四月。"
+    ],
+    [
+      "2006.12",
+      "Jane Street Specialists 报告的间接所有权部分，列出他在 Jane Street Holding II 的成员兼经理身份。"
+    ],
+    [
+      "2023",
+      "《福布斯》澳大利亚版在对联合创始人雷诺兹的采访中，回顾了包括格斯坦在内的四人创业团队。"
+    ]
+  ],
+  "works": [
+    [
+      "公司治理",
+      "交易公司与持股公司的历史登记记录了不同的职责。公开采访能确认他参与创业，之后各交易部门的具体分工披露很少。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "历史登记",
+      "title": "Jane Street Trading 的早期管理团队",
+      "desc": "美国金融业监管局的机构报告保留了四名联合创始人在交易实体的职务和起始月份。",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6",
+      "together": [
+        "rob-granieri",
+        "tim-reynolds",
+        "michael-jenkins"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "做市机构的早期经营与治理",
+  "headline": "简街联合创始人、早期管理人",
+  "direct": 5
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "hiroshi-yamauchi",
+  "name": "Hiroshi Yamauchi",
+  "zh": "山内溥",
+  "role": "1949 至 2002 年主持任天堂，推动公司从纸牌制造走向家用与掌上游戏机。",
+  "org": "Nintendo",
+  "orgZh": "任天堂",
+  "field": "游戏与互动娱乐",
+  "hub": "京都",
+  "summary": "山内溥接手任天堂时，纸牌仍是公司的主要产品。他先把纸牌业务做大，再带领团队进入玩具、街机和家用主机。游戏机、卡带与开发商之间的合作逐渐成为任天堂的主要生意。",
+  "oids": [
+    246
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Hiroshi Yamauchi obituary: Nintendo chief dies at 85 - Los Angeles Times",
+      "url": "https://www.latimes.com/local/obituaries/la-me-hiroshi-yamauchi-20130920-story.html"
+    },
+    {
+      "title": "Nintendo Co., Ltd.",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2013/131225e.pdf#page=1"
+    },
+    {
+      "title": "会社情報：会社の沿革",
+      "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+    },
+    {
+      "title": "Nintendo video game pioneer Hiroshi Yamauchi dies at 85",
+      "url": "https://www.yahoo.com/news/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-105422116--finance.html"
+    },
+    {
+      "title": "Corporate Information : Company Profile",
+      "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
+    },
+    {
+      "title": "History of Nintendo",
+      "url": "https://www.nintendo.co.jp/kessan/annual0503e.pdf#page=31"
+    },
+    {
+      "title": "Corporate Information : Company History",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html?hl=tr-TR"
+    },
+    {
+      "title": "Corporate Information : Directors/Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html"
+    },
+    {
+      "title": "About Nintendo: Creating smiles for generations",
+      "url": "https://www.nintendo.com/us/about/"
+    },
+    {
+      "title": "News Release : Jun. 11, 2025 \"Nintendo Switch 2 Sells Over 3.5 Million Units Worldwide in Fi…",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2025/250611.html"
+    },
+    {
+      "title": "Proposal No. 2: Election of Nine Directors (Excluding Directors Who Are Audit and Supervisor…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6"
+    },
+    {
+      "title": "MIYAMOTO Shigeru - 文化庁メディア芸術祭 - JAPAN MEDIA ARTS FESTIVAL",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html"
+    },
+    {
+      "title": "任天堂 · 主机和软件累计销量",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1949",
+      "接手家族企业。"
+    ],
+    [
+      "1977",
+      "任天堂开始在日本销售家用电视游戏机。"
+    ],
+    [
+      "1983",
+      "Family Computer 在日本发售。"
+    ],
+    [
+      "1989",
+      "推出掌上主机 Game Boy。"
+    ],
+    [
+      "1992",
+      "出资支持西雅图水手棒球队留在当地。"
+    ],
+    [
+      "2002",
+      "卸任社长。"
+    ],
+    [
+      "2013",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "家用娱乐",
+      "在任内把硬件、游戏软件和外部内容开发结合起来，逐步建立跨世代的发行体系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 人物回顾",
+      "title": "Hiroshi Yamauchi obituary",
+      "desc": "《洛杉矶时报》记录他在纸牌、电子游戏和职业棒球领域的经营经历。",
+      "url": "https://www.latimes.com/local/obituaries/la-me-hiroshi-yamauchi-20130920-story.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "任天堂前社长",
+  "direct": 4,
+  "deceased": true
+}

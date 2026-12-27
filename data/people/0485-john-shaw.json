@@ -1,0 +1,104 @@
+{
+  "slug": "john-shaw",
+  "name": "John Shaw",
+  "zh": "约翰·肖",
+  "role": "前副董事长，长期参与集团财务、治理和国际业务发展。",
+  "org": "Biocon",
+  "orgZh": "百康集团",
+  "field": "生物制药",
+  "hub": "班加罗尔",
+  "summary": "约翰·肖进入 Biocon 前曾在纺织集团工作三十多年。他加入时公司正从工业酶业务走向生物制药。此后的二十二年里，他负责的重点是财务管理、公司治理和国际业务发展。",
+  "oids": [
+    234
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "John Shaw - Vice Chairman And Non-Executive Director - Biocon",
+      "url": "https://www.biocon.com/about-us/board-of-directors-biocon/john-shaw-biocon/"
+    },
+    {
+      "title": "Brief Profile",
+      "url": "https://archive.biocon.com/docs/John_Shaw_2017.pdf#page=1"
+    },
+    {
+      "title": "John McCallum Marshall Shaw",
+      "url": "https://www.biocon.com/docs/Analyst-Call-Deck-video-link-Q2FY23.pdf#page=5"
+    },
+    {
+      "title": "Board Appointments",
+      "url": "https://www.biocon.com/docs/Biocon_Integrated_Annual_Report_2023.pdf#page=34"
+    },
+    {
+      "title": "Legacy - Biocon - Biocon",
+      "url": "https://www.biocon.com/legacy-biocon/"
+    },
+    {
+      "title": "Our Transformative Journey over the Years",
+      "url": "https://www.biocon.com/docs/IR-Presentation-June2026.pdf#page=7"
+    },
+    {
+      "title": "Our Transformative Journey over the Years",
+      "url": "https://www.biocon.com/docs/IR-Presentation-February-2026-no-coverletter.pdf#page=6"
+    },
+    {
+      "title": "Biocon History",
+      "url": "https://archive.biocon.com/biocon_invrelation_com_history.asp"
+    },
+    {
+      "title": "Biocon Biologics Completes Acquisition of Viatris’ Global Biosimilars Business - Biocon Biol…",
+      "url": "https://www.bioconbiologics.com/biocon-biologics-completes-acquisition-of-viatris-global-biosimilars-business/"
+    },
+    {
+      "title": "Shreehas Tambe Appointed CEO & Managing Director of Biocon Limited, Effective April 1, 2026…",
+      "url": "https://www.biocon.com/shreehas-tambe-appointed-ceo-managing-director-of-biocon-limited-effective-april-1-2026/"
+    },
+    {
+      "title": "Biocon Q2FY27 Total Income at Rs 4,423 Cr; EBITDA at Rs 865 Cr; Net Profit at Rs 41 Cr; Biop…",
+      "url": "https://www.biocon.com/biocon-q2fy27-revenue/"
+    }
+  ],
+  "timeline": [
+    [
+      "1970",
+      "在格拉斯哥大学完成历史和政治经济学学习。"
+    ],
+    [
+      "1991–1998",
+      "任 Madura Coats 董事长。"
+    ],
+    [
+      "1999",
+      "进入 Biocon 董事会及管理团队，后来任副董事长。"
+    ],
+    [
+      "2021.07",
+      "从董事会退休。"
+    ],
+    [
+      "2022.10",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "财务治理",
+      "把在 Coats Viyella 从事财务和跨国经营的经验带到 Biocon，支持集团上市前后的经营管理。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 公司档案",
+      "title": "John McCallum Marshall Shaw",
+      "desc": "季报说明会材料中收录的纪念页列出董事会任期和主要职责。",
+      "url": "https://www.biocon.com/docs/Analyst-Call-Deck-video-link-Q2FY23.pdf#page=5",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "格拉斯哥大学历史与政治经济学专业。",
+  "headline": "Biocon 前副董事长",
+  "direct": 4,
+  "deceased": true
+}

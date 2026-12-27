@@ -1,0 +1,195 @@
+{
+  "id": 112,
+  "name": "Anthropic",
+  "zh": "安特罗匹克",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从安全评测到参与编写软件的模型",
+  "story": "一批 OpenAI 研究与运营成员创建了新的公益公司，将模型行为研究与应用开发放在一起。Claude 最初以对话和接口服务接触客户，代码工具后来可以读取项目、提出修改并调用工具。模型执行的任务越长，测试、权限管理和算力投入就越重要。",
+  "refs": [
+    {
+      "title": "Introducing Claude \\ Anthropic",
+      "url": "https://www.anthropic.com/news/introducing-claude"
+    },
+    {
+      "title": "Anthropic's core views on AI safety \\ Anthropic",
+      "url": "https://www.anthropic.com/news/core-views-on-ai-safety?subjects=claude"
+    },
+    {
+      "title": "Claude 3.7 Sonnet and Claude Code \\ Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
+    },
+    {
+      "title": "Anthropic raises $65B Series H at $965B valuation \\ Anthropic",
+      "url": "https://www.anthropic.com/news/series-h"
+    },
+    {
+      "title": "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team | TechCrunch",
+      "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+    },
+    {
+      "title": "Leadership at Anthropic \\ Anthropic",
+      "url": "https://www.anthropic.com/company/leadership"
+    },
+    {
+      "title": "斯坦福大学｜丹妮拉·阿莫代伊创业讲座",
+      "url": "https://events.stanford.edu/event/daniela_amodei_entrepreneurial_thought_leader_speaker_series_etl"
+    },
+    {
+      "title": "Anthropic prices initial public offering \\ Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering?hl=en-US"
+    },
+    {
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwrit…",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "title": "OpenAI co-founder Schulman leaves for Anthropic, Brockman takes extended leave | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic/"
+    },
+    {
+      "title": "Anthropic raises $124 million Series A \\ Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "title": "Constitutional AI: Harmlessness from AI feedback \\ Anthropic",
+      "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+    },
+    {
+      "title": "Introducing the next generation of Claude \\ Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-family"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering \\ Anthropic",
+      "url": "https://www.anthropic.com/news/s1-sec"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+  ],
+  "links": [
+    14,
+    83,
+    25,
+    114,
+    314,
+    185,
+    155,
+    71,
+    10
+  ],
+  "metric": "2026 年 11 月 · 首次公开发行价每股 83 美元",
+  "cast": [
+    {
+      "slug": "dario-amodei",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，参与早期模型扩展研究，负责研究方向与公司发展。"
+    },
+    {
+      "slug": "daniela-amodei",
+      "kind": "*",
+      "role": "联合创始人兼总裁，协调产品、商业、招聘和机构运营。"
+    },
+    {
+      "slug": "andrej-karpathy",
+      "kind": "+",
+      "role": "加入预训练团队，研究大规模模型的训练方法，同时保留面向公众的 AI 教学作品。"
+    },
+    {
+      "slug": "jack-clark",
+      "kind": "+",
+      "role": "联合创始人，负责研究能力评估与政策沟通，长期撰写 AI 研究通讯。"
+    },
+    {
+      "slug": "jared-kaplan",
+      "kind": "+",
+      "role": "联合创始人、科学研究负责人，研究模型规模、数据和性能的关系。"
+    },
+    {
+      "slug": "john-schulman",
+      "kind": "-",
+      "role": "从 OpenAI 转来从事模型研究，后参与创办 Thinking Machines Lab。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021.05",
+      "text": "阿莫代伊兄妹等人创办的 Anthropic 宣布完成 1.24 亿美元 A 轮融资，研究如何让通用 AI 系统更可靠。",
+      "refs": [
+        11,
+        6
+      ]
+    },
+    {
+      "date": "2022.12.15",
+      "text": "公布 Constitutional AI 研究，尝试用明确写出的原则协助生成和评估回答。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2023.03",
+      "text": "推出 Claude，向外部用户提供对话和开发接口。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2024.03.04",
+      "text": "推出 Claude 3 系列，将不同成本和能力的模型分层提供。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2025.02",
+      "text": "发布 Claude 3.7 Sonnet 与 Claude Code 研究预览，将产品延伸至开发者终端。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.05.19",
+      "text": "卡帕西宣布加入预训练团队，重回前沿模型开发。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.05.28",
+      "text": "宣布完成 650 亿美元 H 轮融资，投后估值 9,650 亿美元。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.10.26",
+      "text": "向美国证券交易委员会提交 S-1 注册文件，拟公开发行 A 类普通股。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.11.19",
+      "text": "A 类普通股以 ANT 为代码在纳斯达克开始交易。次日宣布完成首次公开发行，含售股股东在内共发行 11.27 亿股，每股 83 美元。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2026.12.21",
+      "text": "发布 Claude Opus 5.6 与 Sonnet 5.6，改进编程、分析和视觉理解，尤其强调识别空间关系及绘制可视化图形的能力。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

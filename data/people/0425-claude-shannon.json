@@ -1,0 +1,302 @@
+{
+  "slug": "claude-shannon",
+  "name": "Claude Shannon",
+  "zh": "克劳德·香农",
+  "role": "研究信道能传递多少信息，奠定现代信息论基础。",
+  "org": "Bell Labs",
+  "orgZh": "贝尔实验室",
+  "field": "基础研究",
+  "hub": "新泽西州",
+  "summary": "香农把布尔代数引入开关电路分析，随后又在贝尔实验室研究通信问题。他把消息来源、信道与噪声分开处理，让工程师能够比较不同编码方法，并计算可靠传输的理论极限。",
+  "oids": [
+    59,
+    341
+  ],
+  "other": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Claude E. Shannon | IEEE Information Theory Society",
+      "url": "https://www.itsoc.org/about/shannon"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1940",
+      "在麻省理工学院取得硕士与博士学位。"
+    ],
+    [
+      "1941",
+      "进入贝尔实验室。"
+    ],
+    [
+      "1948",
+      "分两期发表《通信的数学理论》。"
+    ],
+    [
+      "此后",
+      "回到麻省理工学院任教，继续研究数学、通信及学习机器。"
+    ]
+  ],
+  "works": [
+    [
+      "信息论",
+      "用熵描述消息来源的不确定性，以信道容量说明可以可靠传输信息的速率上限。"
+    ],
+    [
+      "忒修斯迷宫鼠",
+      "制作能通过试错找到路径、记住路线的机电装置。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1948 · 论文",
+      "title": "A Mathematical Theory of Communication",
+      "desc": "给出消息、编码和通信信道的数学模型，讨论噪声对可靠传输速率的限制。",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "麻省理工学院硕士、博士，早期论文研究继电器与开关电路。",
+  "headline": "信息论奠基者",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:ClaudeShannon_MFO3807.jpg",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "by": "Jacobs, Konrad"
+  },
+  "pic": "portraits/claude-shannon.jpg"
+}

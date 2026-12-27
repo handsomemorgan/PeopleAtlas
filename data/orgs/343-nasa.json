@@ -1,0 +1,298 @@
+{
+  "id": 343,
+  "name": "NASA",
+  "zh": "美国国家航空航天局",
+  "other": [],
+  "hub": "orbit",
+  "city": "华盛顿",
+  "field": "航天与科学",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从登月竞赛到重新建立载人绕月能力",
+  "story": "NASA 在美苏太空竞赛中诞生，整合了已有的航空研究力量和新的民用航天任务。阿波罗计划让人类第一次登上月球，航天飞机与空间站又把重点转向长期在轨工作。阿耳忒弥斯二号把载人飞行带回月球附近，飞行的目标是验证系统和乘组操作。",
+  "refs": [
+    {
+      "title": "65 Years Ago: NASA Begins Operations - NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/"
+    },
+    {
+      "title": "Apollo 11 - NASA",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "NASA Announces Memorial Service for Astronaut Neil Armstrong - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-memorial-service-for-astronaut-neil-armstrong/"
+    },
+    {
+      "title": "STS-1 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-1/"
+    },
+    {
+      "title": "STS-88 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-88/"
+    },
+    {
+      "title": "NASA Welcomes 15th Administrator Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/"
+    },
+    {
+      "title": "Artemis II: NASA’s First Crewed Lunar Flyby in 50 Years - NASA",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "title": "Artemis II Flight Day 10: Live Re-Entry Updates - NASA",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "formerchairman",
+      "url": "https://www.isro.gov.in/ISRO_EN/sarabhaiformer.html"
+    },
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/people/jared-isaacman/"
+    },
+    {
+      "title": "Neil A. Armstrong - NASA",
+      "url": "https://www.nasa.gov/people/neil-a-armstrong/"
+    },
+    {
+      "title": "55 Years Ago: Gemini VIII, the First Docking in Space - NASA",
+      "url": "https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/"
+    },
+    {
+      "title": "NASA · 里德·怀斯曼任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf#page=2"
+    },
+    {
+      "title": "NASA · 维克托·格洛弗任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1"
+    },
+    {
+      "title": "Christina Koch - NASA",
+      "url": "https://www.nasa.gov/people/christina-koch-2/"
+    },
+    {
+      "title": "Astronaut Jeremy Hansen's biography | Canadian Space Agency",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/canadian/retired/bio-jeremy-hansen.asp"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "title": "The History of Hubble - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/"
+    },
+    {
+      "title": "Shuttle Fleet Left Mark in Space, Hearts - NASA",
+      "url": "https://www.nasa.gov/history/shuttle-fleet-left-mark-in-space-hearts/"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "NASA Astronauts Launch from America in Historic Test Flight of SpaceX Crew Dragon - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    }
+  ],
+  "links": [
+    160,
+    175,
+    236,
+    347,
+    346,
+    358
+  ],
+  "metric": "2026 年阿耳忒弥斯二号完成四人绕月任务",
+  "cast": [
+    {
+      "slug": "jared-isaacman",
+      "kind": "*",
+      "role": "曾参与商业载人航天，2025 年 12 月出任 NASA 局长。"
+    },
+    {
+      "slug": "neil-armstrong",
+      "kind": "!",
+      "role": "阿波罗 11 号指令长，1969 年成为第一位踏上月球的人。"
+    },
+    {
+      "slug": "reid-wiseman",
+      "kind": "^",
+      "role": "阿耳忒弥斯二号指令长，负责四人乘组在首次载人深空试飞中的任务协调，2026 年 9 月转为荣休宇航员。"
+    },
+    {
+      "slug": "victor-glover",
+      "kind": "-",
+      "role": "阿耳忒弥斯二号飞行员，参与猎户座飞船的载人飞行操作，2026 年 9 月转为荣休宇航员。"
+    },
+    {
+      "slug": "christina-koch",
+      "kind": "+",
+      "role": "阿耳忒弥斯二号任务专家，参与绕月观测与飞船系统验证，后任 NASA 代理副总工程师。"
+    },
+    {
+      "slug": "jeremy-hansen",
+      "kind": "?",
+      "role": "以加拿大航天局宇航员身份担任阿耳忒弥斯二号任务专家，2026 年 9 月结束现役宇航员工作。"
+    },
+    {
+      "slug": "vikram-sarabhai",
+      "kind": "?",
+      "role": "1966 年以印度空间计划负责人的身份与 NASA 讨论卫星教学，后来促成两国的 SITE 电视教学试验。"
+    },
+    {
+      "slug": "david-holz",
+      "kind": "?",
+      "role": "在研究生阶段为 NASA 兰利研究中心开展研究，后创办 Leap Motion 与 Midjourney。"
+    },
+    {
+      "slug": "peter-beck",
+      "kind": "?",
+      "role": "其创办的 Rocket Lab 为 NASA 与 Advanced Space 发射 CAPSTONE，并完成奔月轨道注入。"
+    },
+    {
+      "slug": "dan-hart",
+      "kind": "?",
+      "role": "带领维珍轨道执行 NASA 的 ELaNa 20 任务，将 10 颗立方星送入轨道。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1958",
+      "text": "10 月 1 日，NASA 正式开始运行，承接美国国家航空咨询委员会的部分人才与设施。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1966.03",
+      "text": "双子座 8 号完成首次在轨对接。姿态控制故障导致飞船急速翻滚，乘组启用再入推进器后提前返航。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "阿波罗 11 号完成首次载人登月，阿姆斯特朗与奥尔德林在月面活动，柯林斯留在月球轨道。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "哥伦比亚号执行 STS-1，开启航天飞机时代。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1986.01.28",
+      "text": "挑战者号在升空过程中解体，航天飞机计划中断，阿姆斯特朗出任事故调查委员会副主席。",
+      "refs": [
+        22
+      ]
+    },
+    {
+      "date": "1990.04",
+      "text": "发现号将哈勃太空望远镜送入轨道，但主镜的球面像差导致成像模糊。",
+      "refs": [
+        21
+      ]
+    },
+    {
+      "date": "1993.12",
+      "text": "首次在轨维修装上新相机和矫正光学装置，恢复哈勃的成像能力。",
+      "refs": [
+        21
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "STS-88 飞行将团结号节点舱送入轨道，与曙光号对接，国际空间站进入组装期。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2003.02.01",
+      "text": "哥伦比亚号在返回大气层时解体，直至 2005 年 7 月才由发现号执行事故后的首次复飞。",
+      "refs": [
+        22
+      ]
+    },
+    {
+      "date": "2020.05.30",
+      "text": "美国宇航员首次乘坐 SpaceX 载人龙飞船升空，商业载人计划进入有人试飞阶段。",
+      "refs": [
+        24
+      ]
+    },
+    {
+      "date": "2022.06",
+      "text": "Rocket Lab 为 NASA 和 Advanced Space 发射 CAPSTONE，随后完成奔月转移轨道注入。",
+      "refs": [
+        23
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "与印度空间研究组织共同研制的雷达卫星 NISAR 升空，监测地表和冰层的位移。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2025.12.18",
+      "text": "贾里德·艾萨克曼宣誓就任第 15 任局长。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026年4月1日",
+      "text": "阿耳忒弥斯二号搭载四名宇航员升空，执行载人绕月飞行。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026年4月10日",
+      "text": "猎户座飞船在加州外海溅落，四名成员安全返航。乘组最远到达距地球 252,756 英里处。",
+      "refs": [
+        9,
+        8
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "罗曼太空望远镜升空，完成在轨调试后开始观测暗能量、暗物质和系外行星。",
+      "refs": [
+        20
+      ]
+    }
+  ]
+}

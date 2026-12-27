@@ -1,0 +1,110 @@
+{
+  "slug": "lv-xiangyang",
+  "name": "Lv Xiangyang",
+  "zh": "吕向阳",
+  "role": "联合创始人，参与早期出资和公司治理，为最初的电池业务提供资本支持。",
+  "org": "BYD",
+  "orgZh": "比亚迪",
+  "field": "新能源汽车与电池",
+  "hub": "深圳",
+  "summary": "比亚迪起家时，吕向阳从金融行业转入制造业，和有电池研发经验的王传福搭档。他后来一面以非执行董事身份参与比亚迪治理，一面通过融捷开展投资与实业经营。",
+  "oids": [
+    177
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "保尔森基金会投资论文 案例研究系列",
+      "url": "https://www.paulsoninstitute.org/wp-content/uploads/2015/06/PPI_Case-Study-Series_BYD_Chinese.pdf#page=8"
+    },
+    {
+      "title": "78 BYD Company Limited 比亞迪股份有限公司",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032703008.pdf#page=78"
+    },
+    {
+      "title": "比亚迪股份有限公司 2025 年年度报告全文",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF#page=60"
+    },
+    {
+      "title": "融捷股份有限公司公告（2023）",
+      "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2023-04-27/961c9743-858c-4eb0-beca-476e672e34d1.PDF#page=3"
+    },
+    {
+      "title": "比亚迪股份有限公司 2025 年年度报告全文",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF?n=%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=60"
+    },
+    {
+      "title": "Hello! We are BYD!",
+      "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+    },
+    {
+      "title": "About BYD Group | Company Profile",
+      "url": "https://www.bydglobal.com/en/about"
+    },
+    {
+      "title": "Wang Chuanfu - BYD",
+      "url": "https://media.byd.com/wang-chuanfu/?lang=eng"
+    },
+    {
+      "title": "比亚迪 · 2025 年 12 月产销快报",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-1/2026-01-05/11897406.PDF#page=1"
+    },
+    {
+      "title": "Stella Li - BYD",
+      "url": "https://media.byd.com/stella-li/?lang=eng"
+    },
+    {
+      "title": "Stella Li Honored with the Xataka Legend 2025 Award for Her Leadership in Global Sustainable…",
+      "url": "https://www.byd.com/mea/news-list/stella-li-honored-with-the-xataka-legend-2025-award-for-her-leadership-in-global-sustainable-mobility.html"
+    },
+    {
+      "title": "电动化上半场完美收官：比亚迪发布第二代刀片电池及闪充技术",
+      "url": "https://www.byd.com/cn/detail617"
+    },
+    {
+      "title": "比亚迪 · 2026 年 11 月产销快报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103292_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "任职于中国人民银行巢湖分行。"
+    ],
+    [
+      "1993",
+      "在广州创建天新科贸实业有限公司。"
+    ],
+    [
+      "1995.02",
+      "和王传福共同创办比亚迪实业，从充电电池进入制造业。"
+    ],
+    [
+      "此后",
+      "担任融捷投资控股集团董事长、比亚迪副董事长兼非执行董事。"
+    ]
+  ],
+  "works": [
+    [
+      "创业出资",
+      "为比亚迪起步阶段提供资金，支持电池业务从技术开发走向投产。"
+    ],
+    [
+      "企业治理",
+      "在融捷股份、融捷健康等企业担任董事职务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "案例研究 · 创业融资",
+      "title": "比亚迪的早期出资与电池业务",
+      "desc": "保尔森基金会的案例研究追溯技术创始人如何与早期投资人合作组建制造企业。",
+      "url": "https://www.paulsoninstitute.org/wp-content/uploads/2015/06/PPI_Case-Study-Series_BYD_Chinese.pdf#page=8",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "比亚迪联合创始人、融捷投资控股集团董事长",
+  "direct": 4
+}

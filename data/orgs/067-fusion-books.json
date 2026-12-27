@@ -1,0 +1,110 @@
+{
+  "id": 67,
+  "name": "Fusion Books",
+  "zh": "在线年鉴 Fusion Books",
+  "other": [],
+  "hub": "pacific",
+  "city": "珀斯",
+  "field": "设计软件",
+  "state": "历史项目",
+  "until": "2013",
+  "dead": false,
+  "changed": false,
+  "title": "在一所学校里验证在线协作",
+  "story": "制作年鉴需要学生提交照片、教师校对、印刷方接收定稿。Fusion Books 把这条流程接进浏览器，参与者可以在同一项目里完成不同页面。用户随后提出能否用同一工具设计海报和宣传资料，给创始人开发通用产品的理由。",
+  "refs": [
+    {
+      "title": "Software Development for Canva's First Startup - Case Study | Cirrena",
+      "url": "https://cirrena.com/case-studies/canva/"
+    },
+    {
+      "title": "800K Users in One Year With SaaS Product-Led Growth",
+      "url": "https://saasclub.io/podcast/melanie-perkins-canva/"
+    },
+    {
+      "title": "Kitesurfing and pitching: How yearbooks transformed into a $3.6b business",
+      "url": "https://www.brisbanetimes.com.au/business/small-business/kitesurfing-and-pitching-how-yearbooks-transformed-into-a-3-6bn-business-20190523-p51qh5.html"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "How I Built This · 珀金斯口述首批学校和印刷业务",
+      "url": "https://audio.com/belen-1811013958267907/audio/20210226-hibt-hibt-canva-casey-2021-repeat-030121"
+    },
+    {
+      "title": "21 Questions from Aussie Startups: Highs, lows & lessons learned during Canva’s journey so f…",
+      "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-1/"
+    },
+    {
+      "title": "About Canva",
+      "url": "https://www.canva.com/about/"
+    }
+  ],
+  "links": [
+    66
+  ],
+  "metric": "2007 年 · 从多人协作制作年鉴起步",
+  "cast": [
+    {
+      "slug": "melanie-perkins",
+      "kind": "^",
+      "role": "共同创办年鉴服务，将教授设计软件时观察到的操作难题变成产品功能。"
+    },
+    {
+      "slug": "cliff-obrecht",
+      "kind": "^",
+      "role": "联合创始人，负责联系学校、获取首批订单和组织交付。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007",
+      "text": "珀金斯与奥布雷希特在珀斯启动年鉴平台，委托当地软件团队开发多人编辑功能。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2007年起",
+      "text": "创始人决定让学校免费使用设计工具，再按实际印出的年鉴收费。印刷商提供设备，团队按耗材付费，减少了启动阶段的现金需求。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "两人参加西澳创新项目，继续验证在线出版和版面协作的构想。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2008年前后",
+      "text": "据珀金斯回忆，首个经营年度只有 16 所学校，随后两个年度分别增至 50 所和 100 所。团队将利润继续投进下一年招生季的推广。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "团队迁入新办公室。两位创始人同时开始与亚当斯搭建通用设计平台 Canva。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "Canva 正式发布。此处截止于新产品上线，两项业务并未因此成为同一家公司。",
+      "refs": [
+        4,
+        7
+      ]
+    }
+  ]
+}

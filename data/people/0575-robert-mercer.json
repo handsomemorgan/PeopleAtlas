@@ -1,0 +1,250 @@
+{
+  "slug": "robert-mercer",
+  "name": "Robert Mercer",
+  "zh": "罗伯特·默瑟",
+  "role": "曾研究统计语言模型，与布朗一起推动自动化交易并任联席 CEO。",
+  "org": "Renaissance Technologies",
+  "orgZh": "文艺复兴科技",
+  "field": "量化投资",
+  "hub": "东塞托基特",
+  "summary": "默瑟与布朗在 IBM 研究怎样让机器从大量人类译文中学习两种语言的对应关系。两人后来共同管理文艺复兴科技的股票交易、研究和工程团队。卸任联席 CEO 时，他向投资者表示会继续参与研究。",
+  "oids": [
+    97,
+    17
+  ],
+  "other": [
+    "IBM"
+  ],
+  "sources": [
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "Peter Brown - HBS Investment Conference 2024",
+      "url": "https://www.hbs-investmentconference.com/teams/peter-brown/"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Billionaire Mercer to step down as co-CEO at Renaissance Technologies",
+      "url": "https://finance.yahoo.com/news/billionaire-mercer-step-down-co-153535017.html"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Renaissance Technologies",
+      "url": "https://en.wikipedia.org/wiki/Renaissance_Technologies"
+    },
+    {
+      "title": "《征服市场的人》· 文艺复兴关键年表",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241309735/9780241309735-sample.pdf#page=12"
+    },
+    {
+      "title": "The performance of Renaissance Technol",
+      "url": "https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf#page=2"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Simons Foundation Co-Founder, Mathematician and Investor Jim Simons Dies at 86 – Simons Foun…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+    },
+    {
+      "title": "Abuse of Structured Financial Products: Misusing Basket Options to Avoid Taxes and Leverage…",
+      "url": "https://www.hsgac.senate.gov/subcommittees/investigations/hearings/abuse-of-structured-financial-products-misusing-basket-options-to-avoid-taxes-and-leverage-limits/"
+    },
+    {
+      "title": "Renaissance executives agree to pay around $7 billion to settle tax dispute with IRS -source…",
+      "url": "https://wtaq.com/2021/09/02/renaissance-executives-agree-to-pay-around-7-billion-to-settle-tax-dispute-with-irs-source/"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "加入 IBM 沃森研究中心的语音识别研究团队。"
+    ],
+    [
+      "1990",
+      "作为合作者发表统计机器翻译论文。"
+    ],
+    [
+      "1993",
+      "从 IBM 转到文艺复兴科技。"
+    ],
+    [
+      "1997",
+      "与布朗开始共同管理股票业务。"
+    ],
+    [
+      "2003",
+      "两人将管理范围扩大至交易、研究与技术。"
+    ],
+    [
+      "2014",
+      "获计算语言学协会终身成就奖。"
+    ],
+    [
+      "2017.11",
+      "宣布将于次年 1 月卸任联席 CEO 及董事。"
+    ]
+  ],
+  "works": [
+    [
+      "统计翻译",
+      "与合作者研究如何给多个候选译文打分。"
+    ],
+    [
+      "量化研究",
+      "与布朗接手股票策略，将研究和交易执行交给同一技术团队协作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1990 · 研究论文",
+      "title": "A Statistical Approach to Machine Translation",
+      "desc": "默瑟与布朗等人合著，记录 IBM 团队如何把语言翻译转化为可进行统计估计的问题。",
+      "url": "https://aclanthology.org/J90-2002/",
+      "together": [
+        "peter-brown"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "文艺复兴科技前联席 CEO、语言技术研究者",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bob_Mercer_-_Caricature_(35930032470).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "DonkeyHotey"
+  },
+  "pic": "portraits/robert-mercer.jpg"
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "akio-morita",
+  "name": "Akio Morita",
+  "zh": "盛田昭夫",
+  "role": "联合创始人，推动索尼品牌国际化和 Walkman 的商业化。",
+  "org": "Sony",
+  "orgZh": "索尼",
+  "field": "电子与内容",
+  "hub": "东京",
+  "summary": "盛田昭夫与井深大一起创办索尼的前身。井深关注产品可能性，盛田则长期经营国际品牌、销售和合作渠道。他在美国设立子公司，又推动与 CBS 合资做唱片，把制造播放设备的企业带入内容业务。",
+  "oids": [
+    247
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "（英）年譜 - 盛田昭夫 公式サイト-Akio Morita Official Website",
+      "url": "https://akiomorita.com/en/chronology/"
+    },
+    {
+      "title": "Mr. “Made in Japan” | FCCJ",
+      "url": "https://www.fccj.or.jp/number-1-shimbun-article/mr-made-japan"
+    },
+    {
+      "title": "会社沿革 | Sony Japan | ソニーグループポータル",
+      "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Sony Celebrates Walkman® 20th Anniversary - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199907/99-059/"
+    },
+    {
+      "title": "Corporate History - Sony Global - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Volume 2 Chapter 9 The PlayStation - 80th Anniversary - Sony Group History - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-09.html"
+    },
+    {
+      "title": "SCEI and Sony announce Executive Management Transition<br>at Sony Computer Entertainment Inc…",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/"
+    },
+    {
+      "title": "Changes to Sony Group's Management Structure - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/202501/25-005E/"
+    },
+    {
+      "title": "索尼与 TCL 签署家庭娱乐业务合作协议（2026 年 3 月）",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/20260331_E.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1944",
+      "从大阪帝国大学物理系毕业。"
+    ],
+    [
+      "1946",
+      "参与创办东京通信工业。"
+    ],
+    [
+      "1960",
+      "索尼美国公司成立，出任社长。"
+    ],
+    [
+      "1968",
+      "促成 CBS／Sony 唱片公司成立。"
+    ],
+    [
+      "1971",
+      "出任索尼社长。"
+    ],
+    [
+      "1979",
+      "推动 Walkman 走向消费市场。"
+    ],
+    [
+      "1999",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "国际经营",
+      "直接经营美国销售公司，参与跨国合资与品牌推广。"
+    ],
+    [
+      "《日本制造》",
+      "通过自传呈现索尼创业、消费电子市场与跨国经营经历。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "生平年表 · 盛田昭夫基金会",
+      "title": "Akio Morita · Chronology",
+      "desc": "从战后创办企业到成立美国子公司和唱片合资公司，按年份查阅档案。",
+      "url": "https://akiomorita.com/en/chronology/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "大阪帝国大学物理系。",
+  "headline": "索尼联合创始人、前社长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Morita_Akio.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "プレジデント社 撮影者不明"
+  },
+  "pic": "portraits/akio-morita.jpg"
+}

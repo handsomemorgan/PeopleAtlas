@@ -1,0 +1,97 @@
+{
+  "slug": "patrick-vandenameele",
+  "name": "Patrick Vandenameele",
+  "zh": "帕特里克·范德纳梅尔",
+  "role": "从技术战略与产业合作岗位接任 CEO，负责新一阶段研究计划。",
+  "org": "imec",
+  "orgZh": "比利时微电子研究中心",
+  "field": "半导体联合研发",
+  "hub": "鲁汶",
+  "summary": "范德纳梅尔第一次来到 imec 时研究无线通信。他随后离开研究机构参与技术创业，2017 年重返中心，开始帮助研究成果走向初创企业。出任 CEO 前，他同时参与技术路线与运营决策。",
+  "oids": [
+    221
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Leadership Transition at imec | imec",
+      "url": "https://www.imec-int.com/en/press/leadership-transition-imec-luc-van-den-hove-becomes-chairman-patrick-vandenameele-appointed"
+    },
+    {
+      "title": "Interview with Luc Van den hove and Patrick Vandenameele | imec",
+      "url": "https://www.imec-int.com/en/articles/leadership-transition-at-imec"
+    },
+    {
+      "title": "Imec’s vision for 2026 | imec",
+      "url": "https://www.imec-int.com/en/articles/scaling-chip-innovation-speed-ai"
+    },
+    {
+      "title": "A look back at imec's forty-year microchip odyssey | imec",
+      "url": "https://www.imec-int.com/en/articles/extremely-small-profoundly-big-imecs-forty-year-microchip-odyssey"
+    },
+    {
+      "title": "History | imec",
+      "url": "https://www.imec-int.com/en/about-imec/history"
+    },
+    {
+      "title": "Infrastructure: semiconductor cleanrooms and labs | imec",
+      "url": "https://www.imec-int.com/en/infrastructure"
+    },
+    {
+      "title": "Luc Van den hove reflects on his journey to imec CEO | imec",
+      "url": "https://www.imec-int.com/en/articles/lab-leadership-luc-van-den-hove-reflects-remarkable-journey-researcher-imec-ceo"
+    },
+    {
+      "title": "Imec demonstrates logic and DRAM structures using High NA | imec",
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-logic-and-dram-structures-using-high-na-euv-lithography"
+    },
+    {
+      "title": "imec · 欧洲 NanoIC 试验线启用",
+      "url": "https://www.imec-int.com/en/press/imec-inaugurates-nanoic-pilot-line-accelerating-innovation-sub-2nm-systems-chip"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "在鲁汶完成博士学业后加入 imec。"
+    ],
+    [
+      "创业时期",
+      "参与技术企业的创办和经营。"
+    ],
+    [
+      "2017",
+      "回到 imec，拓展创业与成果转化业务。"
+    ],
+    [
+      "2021",
+      "起参与制定研发战略，后任执行副总裁兼联席首席运营官。"
+    ],
+    [
+      "2026.04.01",
+      "接任 imec CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "技术转化",
+      "把实验室技术、企业合作与创业支持放在一起评估，帮助研究人员找到愿意率先采用成果的伙伴。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 联合访谈",
+      "title": "交接中的 imec",
+      "desc": "两任负责人谈研究议程和产业合作的延续。",
+      "url": "https://www.imec-int.com/en/articles/leadership-transition-at-imec",
+      "together": [
+        "luc-van-den-hove"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "鲁汶大学电气工程博士。",
+  "headline": "imec CEO",
+  "direct": 3
+}

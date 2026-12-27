@@ -1,0 +1,334 @@
+{
+  "slug": "ahmad-abbas",
+  "name": "Ahmad Abbas",
+  "zh": "艾哈迈德·阿巴斯",
+  "role": "曾参与苹果 Vision Pro 的硬件工程，2024 年加入 Midjourney 负责硬件探索。",
+  "org": "Midjourney",
+  "orgZh": "Midjourney 图像实验室",
+  "field": "生成式影像",
+  "hub": "旧金山",
+  "summary": "艾哈迈德·阿巴斯研究过无线传感器网络，在 Leap Motion 参与手部追踪装置的硬件设计。后来，他在苹果把工作重心放到头戴设备。戴维·霍尔茨为 Midjourney 组建硬件团队时，再次找到了这位老同事。",
+  "oids": [
+    287,
+    46,
+    186
+  ],
+  "other": [
+    "Apple",
+    "Leap Motion"
+  ],
+  "sources": [
+    {
+      "title": "AI company Midjourney teases hardware product in a new form factor - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Ahmad Abbas - Midjourney | LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-abbas-28460662"
+    },
+    {
+      "title": "From ISEF finalist to Midjourney founder: David Holz reflects on creativity, entrepreneurshi…",
+      "url": "https://www.societyforscience.org/blog/from-isef-to-midjourney-founder-david-holz/"
+    },
+    {
+      "title": "How Midjourney Built a Business on Discord",
+      "url": "https://discord.com/build-case-studies/midjourney"
+    },
+    {
+      "title": "An Interview with Midjourney Founder David Holz about Generative AI, VR, and Silicon Valley…",
+      "url": "https://stratechery.com/2022/an-interview-with-midjourney-founder-david-holz-about-generative-ai-vr-and-silicon-valley/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Legacy Features – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features"
+    },
+    {
+      "title": "Introducing Our V1 Video Model",
+      "url": "https://updates.midjourney.com/introducing-our-v1-video-model/"
+    },
+    {
+      "title": "V7 Alpha",
+      "url": "https://updates.midjourney.com/v7-alpha/"
+    },
+    {
+      "title": "Version – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "title": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/"
+    },
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "Apple Timeline - CHM",
+      "url": "https://computerhistory.org/apple-timeline/"
+    },
+    {
+      "title": "Key dates in Apple history",
+      "url": "https://phys.org/news/2011-08-key-dates-apple-history.pdf#page=1"
+    },
+    {
+      "title": "Apple to celebrate 50 years of thinking different - Apple",
+      "url": "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone - Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+      "title": "iPhone 3G on Sale Tomorrow - Apple",
+      "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+    },
+    {
+      "title": "Apple announces Mac transition to Apple silicon - Apple",
+      "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/"
+    },
+    {
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=8b02746a-cf7a-4d87-b981-e650a0878943"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple (HR)",
+      "url": "https://www.apple.com/hr/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple Leadership - Craig Federighi - Apple",
+      "url": "https://www.apple.com/leadership/craig-federighi/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=32572804-b315-4eb8-9f27-e2f7f700f713"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple",
+      "url": "https://www.apple.com/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Apple Leadership - Sabih Khan - Apple",
+      "url": "https://www.apple.com/leadership/sabih-khan/"
+    },
+    {
+      "title": "John Sculley: Rising to the Challenge of 'Truly Disruptive Innovation' - Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/john-sculley-on-steve-jobs-and-the-future-of-media-marketing-fintech-and-health-care/"
+    },
+    {
+      "title": "Sculley Steps Down as Apple Chairman : Widely Expected Move Is One in Series of Shake-ups at…",
+      "url": "https://www.latimes.com/archives/la-xpm-1993-10-16-fi-46517-story.html"
+    },
+    {
+      "title": "Apple CEO Tim Cook Shakes Up Management Team, iOS Chief Forstall, Retail Leader To Depart",
+      "url": "https://www.forbes.com/sites/connieguglielmo/2012/10/29/apple-says-ios-chief-forstall-retail-chief-browett-to-depart-among-management-shakeup/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (CI)",
+      "url": "https://www.apple.com/ci/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Sachin Agarwal",
+      "url": "https://isachin.com/"
+    },
+    {
+      "title": "Marc Newson | Marc Newson Ltd",
+      "url": "https://marc-newson.com/marc-newson/"
+    },
+    {
+      "title": "Daring Fireball: Gurman on the Team Jony Ive Has Assembled at io",
+      "url": "https://daringfireball.net/linked/2025/05/22/gurman-io-team"
+    },
+    {
+      "title": "Apple Design Chief to Depart Three Years After Replacing Ive (2)",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-design-chief-to-depart-three-years-after-replacing-ive-1"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Avie Tevanian — NextEquity Partners",
+      "url": "https://www.nextequity.com/people/avie-tevanian.html"
+    },
+    {
+      "title": "Avie Tevanian Named Chief Software Technology Officer of Apple - Apple",
+      "url": "https://www.apple.com/newsroom/2003/07/08Avie-Tevanian-Named-Chief-Software-Technology-Officer-of-Apple/"
+    },
+    {
+      "title": "John Warnock - CHM",
+      "url": "https://computerhistory.org/profile/john-warnock/"
+    },
+    {
+      "title": "Charles M. Geschke - CHM",
+      "url": "https://computerhistory.org/profile/charles-m-geschke/"
+    },
+    {
+      "title": "Yucheng Low - Swartz Center for Entrepreneurship - Carnegie Mellon University",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/mentorship-and-programs/project-olympus/advisory-board/yucheng-low.html"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "John Sculley - CHM",
+      "url": "https://computerhistory.org/profile/john-sculley/"
+    },
+    {
+      "title": "计算机历史博物馆 · Newton MessagePad",
+      "url": "https://www.computerhistory.org/revolution/mobile-computing/18/319/1754"
+    },
+    {
+      "title": "Apple Launches the iTunes Music Store - Apple",
+      "url": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    },
+    {
+      "title": "Apple Names Jeff Williams Chief Operating Officer - Apple (JO)",
+      "url": "https://www.apple.com/jo/newsroom/2015/12/17Apple-Names-Jeff-Williams-Chief-Operating-Officer/"
+    },
+    {
+      "title": "Apple Announces Changes to Increase Collaboration Across Hardware, Software & Services - Apple",
+      "url": "https://www.apple.com/newsroom/2012/10/29Apple-Announces-Changes-to-Increase-Collaboration-Across-Hardware-Software-Services/"
+    },
+    {
+      "title": "Introducing Apple Music — All The Ways You Love Music. All in One Place. - Apple",
+      "url": "https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/"
+    },
+    {
+      "title": "Apple unleashes M1 - Apple",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant - Apple",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/"
+    },
+    {
+      "title": "Apple reports fourth quarter results - Apple",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+    },
+    {
+      "title": "Apple Leadership - Kevan Parekh - Apple",
+      "url": "https://www.apple.com/leadership/kevan-parekh/"
+    },
+    {
+      "title": "Apple Leadership - Eddy Cue - Apple",
+      "url": "https://www.apple.com/leadership/eddy-cue/"
+    },
+    {
+      "title": "Ex-Apple CFO Luca Maestri Winding Down His Time at the Company",
+      "url": "https://www.macrumors.com/2026/09/01/luca-maestri-apple-winding-down/"
+    },
+    {
+      "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+      "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+    },
+    {
+      "title": "Overview of OS X",
+      "url": "https://developer.apple.com/library/archive/documentation/Porting/Conceptual/PortingUnix/background/background.html"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Ultraleap launches, ready to redefine interaction – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-09-19c"
+    },
+    {
+      "title": "Ultrahaptics and Leap Motion join forces – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-05-30"
+    },
+    {
+      "title": "About Us — Leap Motion",
+      "url": "https://www.leapmotiontechnology.com/about-us"
+    },
+    {
+      "title": "Augmented Reality: Leap Motion officially launches | WIRED",
+      "url": "https://www.wired.com/2013/07/augmented-reality-leap-motion-officially-launches/"
+    },
+    {
+      "title": "Ultraleap is joining ROLI | ROLI | ROLI",
+      "url": "https://roli.com/blog/ultraleap-is-joining-roli"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Ultraleap launches second generation of iconic hand tracking camera - Leap Motion Controller 2",
+      "url": "https://www.prnewswire.com/news-releases/ultraleap-launches-second-generation-of-iconic-hand-tracking-camera--leap-motion-controller-2-301838782.html"
+    },
+    {
+      "title": "Ultraleap社製ハンドトラッキングセンサー「Leap Motion Controller 2」の取り扱いを開始 | 株式会社 アスクのプレスリリース",
+      "url": "https://prtimes.com/main/html/rd/p/000000539.000008686.html"
+    }
+  ],
+  "timeline": [
+    [
+      "2011至2012",
+      "在马里兰大学巴尔的摩县分校攻读计算机工程硕士。"
+    ],
+    [
+      "早期",
+      "在 Leap Motion 负责硬件工程，参与元件选择、电路图与电路板布局。"
+    ],
+    [
+      "此后",
+      "在苹果工作约五年，曾任 Vision Pro 硬件工程经理。"
+    ],
+    [
+      "2024",
+      "加入 Midjourney，负责硬件方向。"
+    ]
+  ],
+  "works": [
+    [
+      "空间交互",
+      "手部追踪装置要将现实中的手势变成软件能够识别的信号。传感器的布局、成本和整机尺寸都会影响最终体验。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 报道",
+      "title": "从 Vision Pro 到 Midjourney 的硬件团队",
+      "desc": "报道梳理阿巴斯与霍尔茨在 Leap Motion 的交集，并区分已确认的硬件招聘和外界猜测的产品形态。",
+      "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/",
+      "together": [
+        "david-holz"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "马里兰大学巴尔的摩县分校计算机工程硕士，研究无线传感器网络。",
+  "headline": "Midjourney 硬件负责人、前苹果硬件工程经理",
+  "direct": 3
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Steve Jobs",
+  "zh": "史蒂夫·乔布斯",
+  "hub": "硅谷",
+  "org": "Apple",
+  "orgZh": "苹果",
+  "role": "已故联合创始人、前首席执行官",
+  "field": "消费电子",
+  "summary": "他先后在苹果、NeXT 和皮克斯工作，推动个人电脑、数字动画与智能手机成为消费市场的重要产品。",
+  "education": "曾就读里德学院，退学后继续旁听书法等课程。",
+  "focus": "与沃兹尼亚克联合创业，早期从个人电脑主板起步。1985 年离开苹果后创建 NeXT，并从卢卡斯影业买下计算机图形团队。重回苹果后缩减产品线，推出 iMac、iPod 和 iPhone。",
+  "timeline": [
+    [
+      "1976",
+      "创办苹果。"
+    ],
+    [
+      "1984",
+      "发布 Macintosh。"
+    ],
+    [
+      "1985",
+      "创建 NeXT。"
+    ],
+    [
+      "1997",
+      "随 NeXT 并购回到苹果。"
+    ],
+    [
+      "2007",
+      "发布初代 iPhone。"
+    ],
+    [
+      "2011",
+      "辞去 CEO 职务，同年去世。"
+    ]
+  ],
+  "works": [
+    [
+      "Macintosh",
+      "把鼠标与图形界面带给更广泛的个人电脑用户。"
+    ],
+    [
+      "斯坦福大学毕业演讲",
+      "2005 年以三段个人经历讨论兴趣、失业与生命有限性。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Steve Jobs Resigns as CEO of Apple - Apple",
+      "url": "https://www.apple.com/newsroom/2011/08/24Steve-Jobs-Resigns-as-CEO-of-Apple/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "Steve Jobs | Book by Walter Isaacson | Official Publisher Page | Simon & Schuster",
+      "url": "https://www.simonandschuster.com/books/Steve-Jobs/Walter-Isaacson/9781451648539"
+    }
+  ],
+  "other": [
+    "NeXT",
+    "Pixar",
+    "Atari"
+  ],
+  "slug": "steve-jobs",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010-CROP2.jpg",
+    "license": "CC BY-SA 3.0",
+    "by": "Matthew Yohe at en.wikipedia",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pic": "portraits/steve-jobs.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    46,
+    200,
+    201,
+    202
+  ],
+  "photo": null,
+  "deceased": true
+}

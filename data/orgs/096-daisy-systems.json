@@ -1,0 +1,110 @@
+{
+  "id": 96,
+  "name": "Daisy Systems",
+  "zh": "黛西系统",
+  "other": [],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "芯片设计工具",
+  "state": "破产",
+  "until": "1990",
+  "dead": true,
+  "changed": false,
+  "title": "设计芯片的工具为何也要卖整台机器",
+  "story": "Daisy 把电路图绘制和逻辑验证软件装在专用工作站上，芯片工程师可以在制造前发现设计问题。通用工作站普及后，客户越来越希望把硬件和软件分开购买。与 Cadnetix 的整合未能解决资金压力，产品随后被其他厂商接手。",
+  "refs": [
+    {
+      "title": "Daisy Systems",
+      "url": "https://en.wikipedia.org/wiki/Daisy_Systems"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "欧洲信息服务调研 · Intergraph 的收购记录",
+      "url": "https://www.inputicenter.com/wp-content/uploads/2015/12/informationservi22unse.pdf#page=437"
+    },
+    {
+      "title": "Dazix - Semiconductor Engineering",
+      "url": "https://semiengineering.com/entities/dazix/"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "CHAPTER 1 — Capitalism and the Technology Entrepreneur",
+      "url": "https://web.stanford.edu/group/techventures/1e/book/dor53530_ch01.pdf#page=11"
+    },
+    {
+      "title": "佛罗里达大学与加州大学洛杉矶分校 · Daisy 破产案件档案",
+      "url": "https://www.lopucki.law.ufl.edu/companyinfo.php?name=Daisy+Systems+Corp."
+    }
+  ],
+  "links": [
+    52,
+    95,
+    218
+  ],
+  "metric": "1990 年 12 月 · 收购价 1,400 万美元",
+  "cast": [
+    {
+      "slug": "aryeh-finegold",
+      "kind": "^",
+      "role": "共同创办公司，推动电路设计与验证工具的商业化。"
+    },
+    {
+      "slug": "david-stamm",
+      "kind": "^",
+      "role": "创始团队成员，参与早期电子设计自动化产品建设。"
+    },
+    {
+      "slug": "vinod-khosla",
+      "kind": "^",
+      "role": "参与创建专用工程工作站业务，随后共同创办 Sun。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981",
+      "text": "法因戈尔德、斯坦姆等创办 Daisy。科斯拉也参与早期团队，产品面向设计电子电路的工程师。",
+      "refs": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "推出集成软件与硬件的工程工作站，参与早期计算机辅助电路设计竞争。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "与 Cadnetix 合并，采用 Daisy/Cadnetix 名称，两家工程设计工具供应商合为一家。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1990.05.30",
+      "text": "向美国破产法院提出申请。破产案数据库记录了此后依据破产法第 363 条出售资产的处置路径。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1990.12",
+      "text": "Intergraph 以 1,400 万美元购入 Daisy Systems 及其全资子公司 Daisy/Cadnetix，设计工具业务更换归属。",
+      "refs": [
+        3,
+        4
+      ]
+    }
+  ]
+}

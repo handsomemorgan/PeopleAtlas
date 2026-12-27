@@ -1,0 +1,155 @@
+{
+  "id": 35,
+  "name": "SoftBank Vision Fund",
+  "zh": "软银愿景基金",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "成长投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "巨额资金能否缩短市场争夺战",
+  "story": "首期愿景基金集合了软银、主权基金和科技公司的资金，愿意在企业上市前一次投下大额资本。共享出行和共享办公可以迅速开拓城市，但也积累了租赁和补贴成本。WeWork 暂停上市后，非上市股权的价格如何变成真实回款，成为理解这组基金的关键。",
+  "refs": [
+    {
+      "title": "SoftBank Vision Fund Announces First Major Close",
+      "url": "https://www.softbank.jp/corp/d/group_news/press_20170520_01_en.pdf#page=1"
+    },
+    {
+      "title": "SoftBank reports $17.7bn Vision Fund loss; agrifood performance unclear",
+      "url": "https://agfundernews.com/softbank-reports-17-7bn-loss-on-vision-fund-investments-with-agrifood-performance-unclear"
+    },
+    {
+      "title": "Significant Funding to WeWork | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20191023"
+    },
+    {
+      "title": "SoftBank Group Report 2023",
+      "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/annual_reports/annual-report_fy2023_en.pdf#page=88"
+    },
+    {
+      "title": "WeWork emerges from bankruptcy as CEO Tolley steps down",
+      "url": "https://ca.finance.yahoo.com/news/wework-emerges-bankruptcy-ceo-tolley-171957408.html"
+    },
+    {
+      "title": "Notice of the 38th Annual General Meeting of Shareholders",
+      "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2018/shareholders-meeting_38_01_en.pdf#page=45"
+    },
+    {
+      "title": "TIMELINE-From prized startup to bankruptcy: WeWork's tumultuous path",
+      "url": "https://finance.yahoo.com/news/timeline-prized-startup-bankruptcy-weworks-051450739.html"
+    },
+    {
+      "title": "ANNUAL REPORT 2020",
+      "url": "https://group.softbank/system/files/pdf/ir/financials/annual_reports/annual-report_fy2020_01_en.pdf#page=72"
+    },
+    {
+      "title": "WeWork emerges from Chapter 11 bankruptcy, appoints CRE exec as CEO - Bizwomen",
+      "url": "https://www.bizjournals.com/memphis/bizwomen/news/latest-news/2024/06/wework-emerges-from-chapter-11-bankruptcy.html"
+    },
+    {
+      "title": "Completion of Additional $22.5 Billion Investment in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20251231"
+    },
+    {
+      "title": "Execution of Follow-on Investment (Third Tranche) in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20261001"
+    },
+    {
+      "title": "Launch of SoftBank Vision Fund 2 | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20190726"
+    },
+    {
+      "title": "Rajeev Misra, SoftBank Vision Fund's co-CEO, formally steps down",
+      "url": "https://www.moneycontrol.com/news/business/rajeev-misra-softbank-vision-funds-co-ceo-formally-steps-down-12864751.html"
+    }
+  ],
+  "links": [
+    34,
+    324,
+    206,
+    245
+  ],
+  "metric": "2017 年 5 月 · 首次交割承诺出资超 930 亿美元",
+  "cast": [
+    {
+      "slug": "masayoshi-son",
+      "kind": "*",
+      "role": "发起基金，向外部出资人募资并参与大额投资决策。"
+    },
+    {
+      "slug": "rajeev-misra",
+      "kind": "^",
+      "role": "早期负责愿景基金的募资、组建和投资管理，参与构建一期资金结构。"
+    },
+    {
+      "slug": "adam-neumann",
+      "kind": "?",
+      "role": "被投企业 WeWork 的联合创始人，带领公司进行高成本的全球扩张。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017.05.20",
+      "text": "首期首次大规模交割，承诺出资超过 930 亿美元。出资承诺与到账投资是两个口径。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "参与对 WeWork 的大额投资，支持办公网络扩张。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2019.07.26",
+      "text": "软银宣布筹备愿景基金二期。意向书所列预计出资约 1,080 亿美元，最终规模仍待确定。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2019.10.23",
+      "text": "WeWork 撤回上市申请后，软银公布新的融资方案，涉及债务融资、提前履行出资承诺和股份收购要约。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "首期多项资产减值，集团披露 2019 财年的大额投资损失。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2023.11",
+      "text": "WeWork 在美国申请破产保护，股权投资和办公室租约分别进入处置程序。",
+      "refs": [
+        7,
+        9
+      ]
+    },
+    {
+      "date": "2025.12.26",
+      "text": "软银通过二期基金向 OpenAI 完成 225 亿美元追加交割。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.10.01",
+      "text": "软银通过二期基金交割当年对 OpenAI 的最后 100 亿美元。集团当年这轮投资共 300 亿美元。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

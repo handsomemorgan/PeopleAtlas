@@ -1,0 +1,99 @@
+{
+  "slug": "zhang-xuanlong",
+  "name": "Zhang Xuanlong",
+  "zh": "张旋龙",
+  "role": "早期创业合伙人，支持软件开发的资金、销售和组织建设。",
+  "org": "金山软件",
+  "orgZh": "金山软件",
+  "field": "办公软件与游戏",
+  "hub": "北京 · 珠海",
+  "summary": "张旋龙从泉州到香港创业，在个人电脑进入中文市场的阶段，参与推动方正和金山两条技术路线的发展。方正面向中文出版排版，金山从个人电脑上的文字处理切入。他在回忆中强调，技术团队也需要接得上市场和渠道。",
+  "oids": [
+    150
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "学会跟优秀的人一起做事 -泉州网|泉州晚报社 泉州新闻门户网站",
+      "url": "https://www.qzwb.com/gb/content/2023-11/24/content_9030548.htm"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "投资者常见问题 | 金山软件有限公司",
+      "url": "https://ir.kingsoft.com/zh-hans/financials/investor-faqs/"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/investorNew"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司 招股说明书",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-11-13/1207085616.PDF#page=92"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "求伯君 | Board Member | 金山软件有限公司",
+      "url": "https://kingsoftcorporation.gcs-web.com/zh-hans/board-member/pak-kwan-kau"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司2026年半年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF#page=164"
+    },
+    {
+      "title": "金山软件 · 2026 年第三季度业绩",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1974",
+      "高中毕业后在泉州一中任教，后随家人赴香港创业。"
+    ],
+    [
+      "1980年代",
+      "参与中文电子出版和计算机软件相关创业。"
+    ],
+    [
+      "金山初创期",
+      "与求伯君等人合作，推动早期国产办公软件走向市场。"
+    ],
+    [
+      "随后",
+      "参与方正与金山软件的发展。"
+    ]
+  ],
+  "works": [
+    [
+      "中文信息处理",
+      "参与支持中文出版和办公软件的商业推广。"
+    ],
+    [
+      "创业合作",
+      "与工程团队协作，为早期软件寻找客户和销售渠道。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人回忆 · 泉州晚报",
+      "title": "学会跟优秀的人一起做事",
+      "desc": "张旋龙讲述泉州求学、赴香港创业和中文信息技术合作。",
+      "url": "https://www.qzwb.com/gb/content/2023-11/24/content_9030548.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读于泉州第一中学。",
+  "headline": "金山软件、北大方正早期创业者",
+  "direct": 2
+}

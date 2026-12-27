@@ -1,0 +1,204 @@
+{
+  "id": 105,
+  "name": "YouTube",
+  "zh": "YouTube 视频平台",
+  "other": [],
+  "hub": "valley",
+  "city": "圣布鲁诺",
+  "field": "视频平台",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一个可以嵌入网页的播放器如何改变视频分发",
+  "story": "早期上传和播放视频经常需要安装特定软件。YouTube 在服务器端处理格式，再把播放器嵌入博客和社交网页。收购方 Google 提供带宽、计算与广告系统，创作者分成又带来源源不断的专业内容。短视频和订阅让平台在广告以外继续试验。",
+  "refs": [
+    {
+      "title": "YouTube at 15: My personal journey and the road ahead - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/youtube-at-15-my-personal-journey/"
+    },
+    {
+      "title": "Celebrating 10 Years of YouTube - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/celebrating-10-years-of-youtube/?hl=sl"
+    },
+    {
+      "title": "伊利诺伊大学工程学院校友名人堂",
+      "url": "https://grainger.illinois.edu/alumni/hall-of-fame/Jawed-Karim"
+    },
+    {
+      "title": "YouTube首轮融资公告",
+      "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/"
+    },
+    {
+      "title": "伊利诺伊大学·陈士骏返校访谈",
+      "url": "https://grainger.illinois.edu/news/magazine/steve-chen-visits"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Google To Acquire YouTube for $1.65 Billion in Stock – News announcements – News from Google…",
+      "url": "https://googlepress.blogspot.com/2006/10/google-to-acquire-youtube-for-165_09.html"
+    },
+    {
+      "title": "20 ways we’re celebrating two decades of YouTube - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/happy-birthday-youtube-20/"
+    },
+    {
+      "title": "An incredible life and career",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/an-incredible-life-and-career/"
+    },
+    {
+      "title": "Made on YouTube: Rewarding Creative Entrepreneurs — YouTube Blog - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/supporting-the-next-wave-of-creative-entrepreneurs/"
+    },
+    {
+      "title": "A personal update from Susan - YouTube Insider",
+      "url": "https://blog.youtube/inside-youtube/a-personal-update-from-susan/"
+    },
+    {
+      "title": "Building YouTube Shorts, a new way to watch & create on YouTube - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/building-youtube-shorts/"
+    },
+    {
+      "title": "YouTube CEO Neal Mohan’s 2026 Letter: The Future of YouTube - YouTube Insider",
+      "url": "https://blog.youtube/inside-youtube/the-future-of-youtube-2026/"
+    },
+    {
+      "title": "Alphabet · 2026 年第三季度分业务收入",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+    },
+    {
+      "title": "YOUTUBE RECEIVES $3.5M IN FUNDING FROM SEQUOIA CAPITAL - YouTube Insider",
+      "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/?m=0"
+    },
+    {
+      "title": "Things you love are Made with Code",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/diversity/things-you-love-are-made-code/"
+    }
+  ],
+  "links": [
+    25,
+    79,
+    68,
+    55,
+    166,
+    267,
+    60,
+    106,
+    131,
+    132,
+    356
+  ],
+  "metric": "2025 年 4 月 · 累计上传超 200 亿条视频",
+  "cast": [
+    {
+      "slug": "neal-mohan",
+      "kind": "*",
+      "role": "曾统筹产品，推动 Shorts 等业务，2023 年接任 CEO。"
+    },
+    {
+      "slug": "susan-wojcicki",
+      "kind": "!",
+      "role": "前 CEO，曾在谷歌支持收购，后来主持创作者商业化和订阅业务。"
+    },
+    {
+      "slug": "jawed-karim",
+      "kind": "^",
+      "role": "联合创始人，参与早期产品构思，上传首段视频并参与融资。"
+    },
+    {
+      "slug": "chad-hurley",
+      "kind": "^",
+      "role": "联合创始人兼首任 CEO，负责界面、品牌与商业发展。"
+    },
+    {
+      "slug": "steve-chen",
+      "kind": "^",
+      "role": "联合创始人、前 CTO，负责上传、转码和大规模播放基础设施。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "?",
+      "role": "代表红杉参与早期融资和董事会工作，支持团队应对流量增长。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005.04",
+      "text": "卡里姆上传平台首段视频《我在动物园》。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2005.11",
+      "text": "红杉提供 350 万美元早期融资，支持上传量和带宽增长。",
+      "refs": [
+        4,
+        15
+      ]
+    },
+    {
+      "date": "2006.11",
+      "text": "Google 以价值约 16.5 亿美元的股票完成收购。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "启动合作伙伴计划，让创作者参与广告分成。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "沃西基出任 CEO，扩展付费订阅及创作者服务。",
+      "refs": [
+        9,
+        11,
+        16
+      ]
+    },
+    {
+      "date": "2020.09",
+      "text": "在印度开始测试 Shorts，进入手机竖屏短视频市场。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2023.02.16",
+      "text": "尼尔·莫汉接任 CEO。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "平台二十周年披露，累计上传视频已超 200 亿条。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.01.21",
+      "text": "莫汉在年度公开信中披露，Shorts 平均每日播放量达到 2,000 亿次。该指标统计播放次数，同一观众可以贡献多次。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026年第三季度",
+      "text": "Alphabet 披露 YouTube 广告季度收入 112.07 亿美元，上年同期为 102.61 亿美元。付费会员收入另列在订阅等业务中。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

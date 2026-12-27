@@ -1,0 +1,105 @@
+{
+  "name": "Geoffrey Hinton",
+  "zh": "杰弗里·辛顿",
+  "hub": "多伦多",
+  "org": "University of Toronto",
+  "orgZh": "多伦多大学",
+  "role": "荣休教授、诺贝尔物理学奖得主",
+  "field": "人工智能",
+  "summary": "他长期研究神经网络如何从数据中形成内部表示，参与了反向传播、玻尔兹曼机与深度视觉网络的多项代表性工作。",
+  "education": "剑桥大学实验心理学学位，爱丁堡大学人工智能博士。",
+  "focus": "他在认知科学与计算机科学之间寻找理解学习的办法。在多伦多大学培养多位深度学习研究者，随后进入 Google 工作。2023 年离开公司后，持续公开讨论 AI 研究与社会治理。",
+  "timeline": [
+    [
+      "1986",
+      "与 David Rumelhart、Ronald Williams 发表反向传播论文。"
+    ],
+    [
+      "2012",
+      "与学生发表 AlexNet 论文。"
+    ],
+    [
+      "2018",
+      "与 Bengio、LeCun 共同获图灵奖。"
+    ],
+    [
+      "2024",
+      "与 John Hopfield 分享诺贝尔物理学奖。"
+    ]
+  ],
+  "works": [
+    [
+      "Learning representations by back-propagating errors",
+      "说明多层网络怎样借助误差调整内部表示。"
+    ],
+    [
+      "AlexNet",
+      "与两名学生合作，把大规模分类数据与 GPU 训练结合起来。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Geoffrey Hinton",
+      "url": "https://www.cs.toronto.edu/~hinton/"
+    },
+    {
+      "title": "Geoffrey Hinton granted honorary degree by Harvard University | University of Toronto",
+      "url": "https://www.utoronto.ca/celebrates/geoffrey-hinton-granted-honorary-degree-harvard-university"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    }
+  ],
+  "other": [
+    "Google",
+    "DNNresearch"
+  ],
+  "slug": "geoffrey-hinton",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Cmichel67",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/geoffrey-hinton.webp",
+  "reading": [
+    {
+      "type": "2015 · 论文",
+      "title": "Distilling the Knowledge in a Neural Network",
+      "desc": "与 Oriol Vinyals 合作，研究用大型模型的预测分布训练更小模型的方法。",
+      "url": "https://arxiv.org/abs/1503.02531",
+      "together": [
+        "jeff-dean"
+      ]
+    },
+    {
+      "type": "2015 · 综述",
+      "title": "Deep Learning",
+      "desc": "三位作者在《自然》共同梳理深度学习如何让系统从数据中逐层学出表示，涉及图像、语音和语言。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26017442/",
+      "together": [
+        "yann-lecun",
+        "yoshua-bengio"
+      ]
+    },
+    {
+      "type": "2012 · 论文",
+      "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+      "desc": "AlexNet 团队介绍如何在 ImageNet 上训练深层卷积网络。另有共同作者 Alex Krizhevsky。",
+      "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "together": [
+        "ilya-sutskever"
+      ]
+    }
+  ],
+  "full": true,
+  "oids": [
+    212,
+    25,
+    93,
+    0,
+    335
+  ],
+  "photo": null
+}

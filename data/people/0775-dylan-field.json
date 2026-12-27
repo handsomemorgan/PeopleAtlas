@@ -1,0 +1,126 @@
+{
+  "slug": "dylan-field",
+  "name": "Dylan Field",
+  "zh": "迪伦·菲尔德",
+  "role": "联合创始人兼 CEO，主导浏览器协作产品定位、与 Adobe 谈判和独立上市。",
+  "org": "Figma",
+  "orgZh": "Figma 协作设计",
+  "field": "设计软件",
+  "hub": "旧金山",
+  "summary": "迪伦·菲尔德在 Flipboard 实习时开始思考，能否让更多人参与界面设计。他和华莱士把浏览器当成设计工具的运行环境，产品最难的取舍是既要满足专业设计师对速度的要求，又要让开发和评审人员点开链接就能加入。",
+  "oids": [
+    284
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "How Figma's Dylan Field Won Over the Haters | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/dylan-field-figma-spotlight"
+    },
+    {
+      "title": "Figma-S-1/A",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001579878/5fd75271-708b-41e3-b7bf-6daf180a7a74.pdf#page=200"
+    },
+    {
+      "title": "Figma’s IPO: Design Is Everyone’s Business | Figma Blog",
+      "url": "https://www.figma.com/blog/figma-ipo-founder-letter/"
+    },
+    {
+      "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "title": "fig-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm"
+    },
+    {
+      "title": "Design Meet the Internet | Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/design-meet-the-internet/"
+    },
+    {
+      "title": "Multiplayer Editing in Figma | Figma Blog",
+      "url": "https://www.figma.com/blog/multiplayer-editing-in-figma/"
+    },
+    {
+      "title": "Introducing FigJam | Figma Blog",
+      "url": "https://www.figma.com/blog/introducing-figjam/"
+    },
+    {
+      "title": "Figma and Adobe are abandoning our proposed merger | Figma Blog",
+      "url": "https://www.figma.com/blog/figma-adobe-abandon-proposed-merger/"
+    },
+    {
+      "title": "Design Firm Figma’s Stellar IPO Makes Cofounder A Multibillionaire | Forbes Mirror",
+      "url": "https://forbestodays.pages.dev/sites/iainmartin/2025/07/31/thwarted-by-regulators-dylan-field-vindicated-by-wall-street-design-startup-figmas-ceo-is-now-a-billionaire/"
+    },
+    {
+      "title": "Figma · 年报中的创立时间、设计工具与 FigJam 产品史",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026026646/figma2026annualreport.pdf#page=23"
+    },
+    {
+      "title": "A New Collaboration with Adobe | Figma Blog",
+      "url": "https://www.figma.com/blog/a-new-collaboration-with-adobe/"
+    },
+    {
+      "title": "Adobe to Acquire Figma",
+      "url": "https://news.adobe.com/news/news-details/2022/adobe-to-acquire-figma"
+    }
+  ],
+  "timeline": [
+    [
+      "2012",
+      "暂停布朗大学学业，获得蒂尔研究员项目支持，与华莱士创立 Figma。"
+    ],
+    [
+      "2013",
+      "团队集中开发浏览器设计工具。"
+    ],
+    [
+      "2015",
+      "开放早期测试。"
+    ],
+    [
+      "2021",
+      "推出团队白板 FigJam。"
+    ],
+    [
+      "2022",
+      "与 Adobe 签订拟议收购协议。"
+    ],
+    [
+      "2023",
+      "双方宣布终止交易。"
+    ],
+    [
+      "2025.07",
+      "在纽约证券交易所挂牌之际发布创始人公开信。"
+    ]
+  ],
+  "works": [
+    [
+      "协作设计",
+      "把设计稿放在可共享的网址上，团队能在同一份文件里编辑、评审、交接，减少以邮件和附件传递的版本。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 创始人公开信",
+      "title": "Figma 上市日的设计愿景",
+      "desc": "菲尔德回顾参与设计的人群如何从专业设计师扩展到整个产品团队。",
+      "url": "https://www.figma.com/blog/figma-ipo-founder-letter/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读布朗大学，参加 Thiel Fellowship 创业项目。",
+  "headline": "Figma 联合创始人兼首席执行官",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Dylan_Field_2008_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Joi Ito"
+  },
+  "pic": "portraits/dylan-field.jpg"
+}

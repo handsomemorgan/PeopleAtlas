@@ -1,0 +1,146 @@
+{
+  "slug": "garth-gibson",
+  "name": "Garth Gibson",
+  "zh": "加思·吉布森",
+  "role": "计算机系统研究者、首任总裁兼 CEO，参与搭建研究所早期组织。",
+  "org": "Vector Institute",
+  "orgZh": "向量研究所",
+  "field": "人工智能研究",
+  "hub": "多伦多",
+  "summary": "吉布森的职业生涯始于一个存储问题。若把一批廉价磁盘组成阵列，能不能同时提高读写速度与可靠性？他以此参与开辟了 RAID 研究方向，又创办并行存储公司，后来回加拿大组织人工智能研究。",
+  "oids": [
+    335
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Vector Institute · 加思·吉布森教育和研究经历",
+      "url": "https://s3.ca-central-1.amazonaws.com/vectorinstitute.ai/resources/Garth_Gibson_Bio.pdf#page=2"
+    },
+    {
+      "title": "News Release: Vector Institute appoints Dr. Garth Gibson as President and CEO - Vector Insti…",
+      "url": "https://vectorinstitute.ai/vector-institute-appoints-dr-garth-gibson-as-president-and-ceo/"
+    },
+    {
+      "title": "Garth Gibson @ CMU",
+      "url": "https://www.cs.cmu.edu/~garth/"
+    },
+    {
+      "title": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
+      "url": "https://www.cs.cmu.edu/~garth/RAIDpaper/Patterson88.pdf#page=1"
+    },
+    {
+      "title": "Vector Institute announces Tony Gaffney as new President and CEO",
+      "url": "https://www.globenewswire.com/en/news-release/2023/01/04/2583178/0/en/Vector-Institute-announces-Tony-Gaffney-as-new-President-and-CEO.html"
+    },
+    {
+      "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+      "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+    },
+    {
+      "title": "Vector Institute · 创办初期年度报告",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/03/vector_annual_11.8.18.pdf#page=17"
+    },
+    {
+      "title": "Congratulations to TD’s Layer 6 on Winning Spotify RecSys Challenge 2018 - Vector Institute…",
+      "url": "https://vectorinstitute.ai/congratulations-to-tds-layer-6-on-winning-spotify-recsys-challenge-2018/"
+    },
+    {
+      "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+      "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+    },
+    {
+      "title": "Vector Institute Announces the Appointment of Glenda Crisp as President and CEO - Vector Ins…",
+      "url": "https://vectorinstitute.ai/vector-institute-announces-the-appointment-of-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute hires ex-TD, Thomson Reuters leader Glenda Crisp as president and CEO | BetaKit",
+      "url": "https://betakit.com/vector-institute-hires-ex-td-thomson-reuters-leader-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Jordan Jacobs - Radical Ventures",
+      "url": "https://radical.vc/team/jordan-jacobs/"
+    },
+    {
+      "title": "AI Founders Master Class - Radical Ventures",
+      "url": "https://radical.vc/articles/ai-founders-master-class/"
+    },
+    {
+      "title": "CEO Update - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/"
+    },
+    {
+      "title": "Vector Institute 2025-26 Annual Report",
+      "url": "https://annual-report.vectorinstitute.ai/"
+    }
+  ],
+  "timeline": [
+    [
+      "1983",
+      "取得滑铁卢大学数学学士。"
+    ],
+    [
+      "1987",
+      "在加州大学伯克利分校取得硕士学位。"
+    ],
+    [
+      "1988",
+      "与戴维·帕特森、兰迪·卡茨发表 RAID 奠基论文。"
+    ],
+    [
+      "1991",
+      "取得博士学位，同年加入卡内基梅隆大学。"
+    ],
+    [
+      "1999",
+      "创办并行存储公司 Panasas。"
+    ],
+    [
+      "2018.01.02",
+      "出任 Vector Institute 首任总裁兼 CEO。"
+    ],
+    [
+      "2023.01",
+      "任满五年后交班。"
+    ]
+  ],
+  "works": [
+    [
+      "磁盘阵列",
+      "论文比较不同数据分布和冗余方式，讨论成本、响应时间和容错能力之间的取舍。"
+    ],
+    [
+      "并行存储",
+      "在卡内基梅隆大学开展大规模存储研究，通过 Panasas 将分布式存储用于科研计算和工程设计。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1988 · 论文",
+      "title": "A Case for Redundant Arrays of Inexpensive Disks (RAID)",
+      "desc": "帕特森、吉布森和卡茨讨论用多块磁盘构造具有冗余的存储系统。",
+      "url": "https://www.cs.cmu.edu/~garth/RAIDpaper/Patterson88.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "科研主页",
+      "title": "从冗余存储到并行文件系统",
+      "desc": "吉布森回顾实验室、Panasas 及大型科学计算领域的实际应用。",
+      "url": "https://www.cs.cmu.edu/~garth/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "滑铁卢大学数学学士，加州大学伯克利分校硕士、博士。",
+  "focus": "计算机系统、存储",
+  "headline": "RAID 论文作者、Vector 首任总裁",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Garth_Gibson.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "by": "Brian Lucas"
+  },
+  "pic": "portraits/garth-gibson.jpg"
+}

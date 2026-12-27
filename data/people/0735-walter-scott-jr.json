@@ -1,0 +1,130 @@
+{
+  "slug": "walter-scott-jr",
+  "name": "Walter Scott Jr.",
+  "zh": "沃尔特·斯科特",
+  "role": "早期重要股东，参与将能源控股平台引入伯克希尔体系。",
+  "org": "Berkshire Hathaway Energy",
+  "orgZh": "伯克希尔哈撒韦能源",
+  "field": "能源控股",
+  "hub": "得梅因",
+  "summary": "斯科特在工程承包商 Kiewit 从实习生做到董事长。他长期接触工期跨越多年的大型建设项目，后来作为重要股东参与 MidAmerican 能源平台的交易，与伯克希尔共同持有这项长期基础设施业务。",
+  "oids": [
+    80
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Walter Scott, Jr. & family",
+      "url": "https://www.forbes.com/profile/walter-scott-jr/"
+    },
+    {
+      "title": "In Memory of Walter Scott Jr., a Titan in the Construction and Engineering Industry - Kiewit…",
+      "url": "https://www.kiewit.com/newsroom/in-memory-of-walter-scott-jr-a-titan-in-the-construction-and-engineering-industry/"
+    },
+    {
+      "title": "伯克希尔能源 · 企业沿革及全资化",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000108131617000005/bhe123116form10-k.htm"
+    },
+    {
+      "title": "中美能源控股与 NV Energy · 双方签订合并协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/741508/000119312513239748/d545936dex991.htm"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2000 年一季度财务报告",
+      "url": "https://www.berkshirehathaway.com/qtrly/1stqtr00.pdf#page=4"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 收购中美能源控股",
+      "url": "https://www.berkshirehathaway.com/news/oct2599.html"
+    },
+    {
+      "title": "Notes to Consolidated Financial Statements",
+      "url": "https://berkshirehathaway.com/qtrly/3rdqtr24.pdf#page=10"
+    },
+    {
+      "title": "bhe-20251231",
+      "url": "https://www.sec.gov/Archives/edgar/data/90144/000108131626000003/bhe-20251231.htm"
+    },
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+    },
+    {
+      "title": "苏格兰电力 · 完成出售 PacifiCorp",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045513/000119163806000631/spw200603216k.htm"
+    },
+    {
+      "title": "PacifiCorp : Berkshire Hathaway Energy",
+      "url": "https://www.brkenergy.com/our-businesses/pacificorp.aspx"
+    },
+    {
+      "title": "伯克希尔哈撒韦 · 2026 年第三季度经营结果",
+      "url": "https://www.berkshirehathaway.com/news/nov0726.pdf#page=2"
+    },
+    {
+      "title": "NV Energy · 2013 年年报及 12 月并购完成记录",
+      "url": "https://www.brkenergy.com/assets/upload/financial-filing/20131231_19_nve_annual.pdf#page=10"
+    },
+    {
+      "title": "中美能源控股 · 2014 年 4 月公司章程更名修订",
+      "url": "https://www.sec.gov/Archives/edgar/data/1081316/000108131614000022/bhec33114ex31.htm"
+    },
+    {
+      "title": "中美能源 · 2014 年一季度财报中的公司架构及名称",
+      "url": "https://www.sec.gov/Archives/edgar/data/928576/000092857614000014/llcmec33114form10-q.htm"
+    },
+    {
+      "title": "MidAmerican Energy parent company changes name - Radio Iowa",
+      "url": "https://www.radioiowa.com/2014/04/30/midamerican-energy-parent-company-changes-name/"
+    }
+  ],
+  "timeline": [
+    [
+      "1964",
+      "进入 Kiewit 董事会。"
+    ],
+    [
+      "1979—1998",
+      "担任 Kiewit 董事长兼 CEO。"
+    ],
+    [
+      "2000",
+      "参与伯克希尔与管理层对能源控股公司的收购。"
+    ],
+    [
+      "2020",
+      "结束在 Kiewit 长达 56 年的董事任期。"
+    ],
+    [
+      "2021",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "工程企业管理",
+      "参与扩展大型基础设施项目的施工与组织能力。"
+    ],
+    [
+      "能源投资",
+      "作为早期持有人参与能源平台股权重组。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "工程企业前负责人、能源投资人",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Engr2-scotts_(cropped).jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Colowiki"
+  },
+  "pic": "portraits/walter-scott-jr.jpg"
+}

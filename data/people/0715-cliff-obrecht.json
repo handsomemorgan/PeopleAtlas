@@ -1,0 +1,128 @@
+{
+  "slug": "cliff-obrecht",
+  "name": "Cliff Obrecht",
+  "zh": "克利夫·奥布雷希特",
+  "role": "联合创始人兼 COO，负责早期销售、商业合作与全球运营。",
+  "org": "Canva",
+  "orgZh": "可画",
+  "field": "设计软件",
+  "hub": "悉尼",
+  "summary": "奥布雷希特与梅拉妮·珀金斯先在西澳大利亚做学校年鉴。学生需要共同编辑版面，学校要核对订单并交给印刷厂。他参与把销售和交付的流程组织起来，后来将服务学校的经验带到 Canva 的大规模运营。",
+  "oids": [
+    66,
+    67
+  ],
+  "other": [
+    "Fusion Books"
+  ],
+  "sources": [
+    {
+      "title": "Cliff Obrecht talks Canva, start-ups and the road to success",
+      "url": "https://www.uwa.edu.au/news/article/2022/november/canvas-cliff-obrecht-talks-start-ups"
+    },
+    {
+      "title": "21 Questions from Canva’s 10-year journey: Part two",
+      "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-2/"
+    },
+    {
+      "title": "Masters of Scale: The secret power of onboarding, with Melanie Perkins",
+      "url": "https://mastersofscale.com/melanie-perkins/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "About Canva",
+      "url": "https://www.canva.com/about/"
+    },
+    {
+      "title": "Welcome to Canva, Affinity!",
+      "url": "https://www.canva.com/newsroom/news/affinity/"
+    },
+    {
+      "title": "Introducing Visual Suite 2.0: Productivity, meet creativity",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2025/"
+    },
+    {
+      "title": "Melanie Perkins & Cliff Obrecht - Canva Newsroom",
+      "url": "https://www.canva.com/newsroom/news/author/melanie-cliff/"
+    },
+    {
+      "title": "800K Users in One Year With SaaS Product-Led Growth",
+      "url": "https://saasclub.io/podcast/melanie-perkins-canva/"
+    },
+    {
+      "title": "21 Questions from Aussie Startups: Highs, lows & lessons learned during Canva’s journey so f…",
+      "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-1/"
+    },
+    {
+      "title": "Introducing the all-new Affinity: Professional design, now free for everyone",
+      "url": "https://www.canva.com/newsroom/news/all-new-affinity/"
+    },
+    {
+      "title": "Introducing Canva AI 2.0: Reimagining how the world creates",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2026-ai/"
+    },
+    {
+      "title": "60 billion designs and counting: the moments behind the milestone",
+      "url": "https://www.canva.com/newsroom/news/60-billion-designs/"
+    },
+    {
+      "title": "Software Development for Canva's First Startup - Case Study | Cirrena",
+      "url": "https://cirrena.com/case-studies/canva/"
+    },
+    {
+      "title": "Kitesurfing and pitching: How yearbooks transformed into a $3.6b business",
+      "url": "https://www.brisbanetimes.com.au/business/small-business/kitesurfing-and-pitching-how-yearbooks-transformed-into-a-3-6bn-business-20190523-p51qh5.html"
+    },
+    {
+      "title": "How I Built This · 珀金斯口述首批学校和印刷业务",
+      "url": "https://audio.com/belen-1811013958267907/audio/20210226-hibt-hibt-canva-casey-2021-repeat-030121"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "与珀金斯在珀斯启动 Fusion Books。"
+    ],
+    [
+      "2008",
+      "团队参加西澳创新项目，继续改进在线协作出版方案。"
+    ],
+    [
+      "2012",
+      "与珀金斯、亚当斯合作创办 Canva。"
+    ],
+    [
+      "2013",
+      "通用设计产品面向用户开放。"
+    ]
+  ],
+  "works": [
+    [
+      "校年鉴业务",
+      "联系学校、安排销售与交付，把多人编辑功能放到真实的出版任务里检验。"
+    ],
+    [
+      "Canva",
+      "负责运营、商业合作和团队扩展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创业访谈 · Masters of Scale",
+      "title": "Canva 的第一批学校客户",
+      "desc": "从合伙人珀金斯的回忆了解两人如何从年鉴制作扩展到通用设计。",
+      "url": "https://mastersofscale.com/melanie-perkins/",
+      "together": [
+        "melanie-perkins"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "西澳大学文学与教育专业毕业。",
+  "headline": "Canva 联合创始人、首席运营官",
+  "direct": 3
+}

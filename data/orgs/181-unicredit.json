@@ -1,0 +1,133 @@
+{
+  "id": 181,
+  "name": "UniCredit",
+  "zh": "意大利联合信贷银行",
+  "other": [],
+  "hub": "europe",
+  "city": "米兰",
+  "field": "跨境银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家意大利银行如何越过阿尔卑斯山",
+  "story": "意大利的全国性银行与地方储蓄银行先合并，再通过收购德国 HVB 进入更广的中东欧银行网络。跨境扩张扩大了企业客户的服务半径，也积累了大量地方法人和重复职能。其后，意大利境内的组织整合成为另一项长期工程。",
+  "refs": [
+    {
+      "title": "2014 Consolidated Reports and Accounts",
+      "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-reports/previous-years/2014/2014-Consolidated-Reports-and-Accounts.pdf#page=38"
+    },
+    {
+      "title": "联合信贷 · 集团沿革及历次合并",
+      "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/funding-and-ratings/funding-programs/covered-bond/obg2/issuance-prospectus-and-supplements/2026/Prospectus-OBG-2_Rinnovo-2026_final.pdf#page=133"
+    },
+    {
+      "title": "联合信贷 · 意大利业务重组与法人合并",
+      "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/financial-calendar/2011/UniCredit_Group_2010_Consolidated_Reports_and_Accounts.pdf#page=36"
+    },
+    {
+      "title": "Andrea Orcel - Group Chief Executive Officer of UniCredit - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/governance/management/andrea-orcel.html"
+    },
+    {
+      "title": "Pietro Carlo Padoan and Andrea Orcel appointed respectively as Chairman and Chief Executive…",
+      "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2021/pietro-carlo-padoan-e-andrea-orcel-nominati-rispettivamente-pres.html"
+    },
+    {
+      "title": "瑞银执行委员会履历",
+      "url": "https://www.ubs.com/global/en/our-firm/governance/ubs-ag/executive-board.html"
+    },
+    {
+      "title": "First Supplement EMTN - 14 December 2026",
+      "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/investors/funding-and-ratings/funding-programs/EMTN/2026/UC-EMTN-2026---First-Supplement-%28FINAL%29---14122026.pdf#page=2"
+    },
+    {
+      "title": "UniCredit Announces Final Results of Tender Offer - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/unicredit-announces-final-results-of-tender-offer.html"
+    }
+  ],
+  "links": [
+    182,
+    179,
+    94
+  ],
+  "metric": "2005 年换股后取得 HVB 约 93.93% 股权",
+  "cast": [
+    {
+      "slug": "andrea-orcel",
+      "kind": "*",
+      "role": "曾在美林、瑞银负责投行业务，后来执掌联合信贷集团。"
+    },
+    {
+      "slug": "sergio-ermotti",
+      "kind": "^",
+      "role": "曾任副 CEO，负责企业与投资银行、私人银行等业务，后转往瑞银。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1870",
+      "text": "意大利信贷银行的前身以热那亚银行之名成立。",
+      "refs": [
+        3,
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "Credito Italiano 和持有多家地方银行权益的 UniCredito 合并。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "以公开换股方案取得巴伐利亚联合抵押银行 HVB 控制权，进入德国、奥地利和更多中东欧市场。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "吸收合并 Capitalia，进一步扩大意大利本土业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "在意大利境内推行单一银行架构，整合多家子公司的运营。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "安德烈亚·奥塞尔出任 CEO，接手跨国业务组合和资本分配。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.03.16",
+      "text": "宣布计划以换股方式向德国商业银行其余股东提出自愿收购要约。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.07.08",
+      "text": "公布要约结果，接受换股的股份占德国商业银行发行在外股本的 17.60%。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.12.08",
+      "text": "按包括库存股的总股本计算，联合信贷直接持股约 46.69%，另有可要求实物交割的工具约占 3.36%。公司仍将取得控制权和并表时间列为不确定事项。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

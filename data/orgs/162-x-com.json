@@ -1,0 +1,137 @@
+{
+  "id": 162,
+  "name": "X.com",
+  "zh": "早期网络金融公司",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "互联网金融",
+  "state": "合并",
+  "until": "2000",
+  "dead": false,
+  "changed": true,
+  "title": "综合网银输给了最简单的转账动作",
+  "story": "这个 X.com 是马斯克出售 Zip2 后的互联网金融项目。它和 Confinity 都发现，向一个电子邮箱付款比说服用户更换整套银行服务容易得多。合并后，业务逐步集中到买卖双方每天都会用到的支付工具，最终采用 PayPal 这个产品名。",
+  "refs": [
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=140"
+    },
+    {
+      "title": "X.com (bank)",
+      "url": "https://en.wikipedia.org/wiki/X.com_%28bank%29"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Fast, Simple ... and Vulnerable | WIRED",
+      "url": "https://www.wired.com/2000/01/fast-simple-and-vulnerable/"
+    },
+    {
+      "title": "The Money Shot | WIRED",
+      "url": "https://www.wired.com/2001/09/paypal/"
+    },
+    {
+      "title": "PayPal · 招股文件中的管理层履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103415/000091205702001968/a2067877zex-3_1.htm"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    }
+  ],
+  "links": [
+    161,
+    130,
+    79
+  ],
+  "metric": "2000 年 3 月 30 日 · 与 Confinity 合并",
+  "cast": [
+    {
+      "slug": "elon-musk",
+      "kind": "^",
+      "role": "联合创始人，投入出售 Zip2 所得资金，主导与 Confinity 合并并一度担任 CEO。"
+    },
+    {
+      "slug": "harris-fricker",
+      "kind": "^",
+      "role": "早期联合创始人，带入银行业经验，随后离开团队。"
+    },
+    {
+      "slug": "greg-kouri",
+      "kind": "%",
+      "role": "早期出资人，此前曾参与 Zip2。"
+    },
+    {
+      "slug": "peter-thiel",
+      "kind": "^",
+      "role": "合并方创始人，2000 年 9 月起执掌合并企业并推动支付业务独立。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999.03",
+      "text": "马斯克、哈里斯·弗里克等人创办 X.com，计划在线提供账户和多种金融服务。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1999.12",
+      "text": "面向公众开放网上金融服务，尝试把原来要去银行柜台办理的业务移到浏览器中。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2000年3月",
+      "text": "与经营 PayPal 支付产品的 Confinity 合并，减少在同一批网络交易用户上的重复补贴。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2000年9月",
+      "text": "彼得·蒂尔接替马斯克任 CEO，管理层进一步聚焦网上支付。",
+      "refs": [
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "合并后的公司更名 PayPal，原有综合金融服务目标让位于支付。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2001.09",
+      "text": "支付平台已有 1,060 万个账户，其中商户账户 210 万个。前九个月流入商户的支付额约 20 亿美元，占付款总额的 87.5%。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "PayPal 上市并在同年被 eBay 收购。",
+      "refs": [
+        4,
+        9
+      ]
+    }
+  ]
+}

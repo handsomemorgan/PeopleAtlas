@@ -1,0 +1,80 @@
+{
+  "name": "Mira Murati",
+  "zh": "米拉·穆拉蒂",
+  "hub": "硅谷",
+  "org": "Thinking Machines Lab",
+  "orgZh": "Thinking Machines Lab",
+  "role": "创始人兼首席执行官",
+  "field": "人工智能",
+  "summary": "她从汽车和空间交互产品走进 AI 研究机构，曾牵头把生成式模型做成消费产品，后创办 Thinking Machines Lab。",
+  "education": "达特茅斯学院塞耶工程学院，机械工程方向。",
+  "focus": "她曾在特斯拉参与 Model X 项目，在 Leap Motion 从事增强现实相关工作。进入 OpenAI 后负责研究、产品和安全团队的协作。新公司的方向是让外部研究者和企业能用自己的数据定制模型。",
+  "timeline": [
+    [
+      "2018",
+      "加入 OpenAI。"
+    ],
+    [
+      "2022",
+      "出任首席技术官。"
+    ],
+    [
+      "2024",
+      "宣布离开 OpenAI。"
+    ],
+    [
+      "2025",
+      "推出 Thinking Machines Lab。"
+    ],
+    [
+      "2026",
+      "公司与 NVIDIA 公布多年算力合作。"
+    ]
+  ],
+  "works": [
+    [
+      "ChatGPT 与 DALL·E",
+      "在担任技术管理者期间参与模型产品化。"
+    ],
+    [
+      "Tinker",
+      "将模型定制训练所需的基础设施封装成开发者接口。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Thinking Machines Lab 与英伟达合作公告",
+      "url": "https://thinkingmachines.ai/news/nvidia-partnership/"
+    },
+    {
+      "title": "维基百科 · 米拉·穆拉蒂生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Mira_Murati"
+    }
+  ],
+  "other": [
+    "OpenAI",
+    "Tesla",
+    "Leap Motion"
+  ],
+  "slug": "mira-murati",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Guests_at_the_2026_Met_Gala_274_(Mira_Murati).jpg",
+    "license": "CC BY 4.0",
+    "by": "SWinxy",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/mira-murati.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    185,
+    14,
+    113,
+    186
+  ],
+  "photo": null
+}

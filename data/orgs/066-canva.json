@@ -1,0 +1,143 @@
+{
+  "id": 66,
+  "name": "Canva",
+  "zh": "可画",
+  "other": [],
+  "hub": "pacific",
+  "city": "悉尼",
+  "field": "设计软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从学校年鉴到企业的日常设计工具",
+  "story": "非专业用户常常卡在空白画布和复杂菜单。Canva 将模板、素材与拖放编辑放在浏览器里，把海报、演示和社交图都变成可复制的设计。多人协作和品牌权限让企业也愿意付费，收购 Affinity 又补上专业图形编辑能力。",
+  "refs": [
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "About Canva",
+      "url": "https://www.canva.com/about/"
+    },
+    {
+      "title": "Welcome to Canva, Affinity!",
+      "url": "https://www.canva.com/newsroom/news/affinity/"
+    },
+    {
+      "title": "Introducing Visual Suite 2.0: Productivity, meet creativity",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2025/"
+    },
+    {
+      "title": "Melanie Perkins & Cliff Obrecht - Canva Newsroom",
+      "url": "https://www.canva.com/newsroom/news/author/melanie-cliff/"
+    },
+    {
+      "title": "800K Users in One Year With SaaS Product-Led Growth",
+      "url": "https://saasclub.io/podcast/melanie-perkins-canva/"
+    },
+    {
+      "title": "21 Questions from Aussie Startups: Highs, lows & lessons learned during Canva’s journey so f…",
+      "url": "https://www.canva.com/newsroom/news/melanie-perkins-21-questions-part-1/"
+    },
+    {
+      "title": "Introducing the all-new Affinity: Professional design, now free for everyone",
+      "url": "https://www.canva.com/newsroom/news/all-new-affinity/"
+    },
+    {
+      "title": "Introducing Canva AI 2.0: Reimagining how the world creates",
+      "url": "https://www.canva.com/newsroom/news/canva-create-2026-ai/"
+    },
+    {
+      "title": "60 billion designs and counting: the moments behind the milestone",
+      "url": "https://www.canva.com/newsroom/news/60-billion-designs/"
+    }
+  ],
+  "links": [
+    67,
+    279,
+    284,
+    290,
+    76
+  ],
+  "metric": "2024 年 · 收购 Affinity 专业设计软件",
+  "cast": [
+    {
+      "slug": "melanie-perkins",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，从教学和年鉴制作体验出发，推动通用设计平台与国际市场扩张。"
+    },
+    {
+      "slug": "cliff-obrecht",
+      "kind": "*",
+      "role": "联合创始人兼 COO，负责早期销售、商业合作与全球运营。"
+    },
+    {
+      "slug": "cameron-adams",
+      "kind": "*",
+      "role": "联合创始人、产品负责人，将专业工具简化为可在浏览器里协作的交互。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "珀金斯与奥布雷希特邀请曾参与 Google Wave 的卡梅伦·亚当斯加入，把制作学校年鉴的经验扩展到通用在线设计。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "产品正式开放，早期种子轮筹集 300 万美元。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "推出 Visual Worksuite，用同一个账号编辑文档、白板与演示。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2024.03.26",
+      "text": "收购 Affinity，进入专业照片处理、矢量绘图和排版市场。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "发布 Visual Suite 2.0，允许在同一设计文件中组合多种文档及表格。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025.10.29",
+      "text": "把 Affinity 的照片编辑、矢量绘图和页面排版整合到同一款专业设计应用中，开放免费使用。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "发布 Canva AI 2.0。用户描述设计意图后可得到分层作品，文字、图片和版式仍可逐项修改。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.12.07",
+      "text": "公司公布用户累计创作超过 600 亿件设计，使用场景已经从单张海报扩展至白板、文档和网站。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

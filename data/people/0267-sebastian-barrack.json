@@ -1,0 +1,87 @@
+{
+  "slug": "sebastian-barrack",
+  "name": "Sebastian Barrack",
+  "zh": "塞巴斯蒂安·巴拉克",
+  "role": "负责大宗商品业务，将气象、工程和供应链研究引入交易决策。",
+  "org": "Citadel",
+  "orgZh": "城堡投资",
+  "field": "多策略投资",
+  "hub": "迈阿密",
+  "summary": "巴拉克把商品价格研究和实体供给放在同一支团队里。一次寒潮会改变天然气需求，一处生产设施的检修也会改变可交付数量。为判断这些变化持续多久，他组织交易人员与气象、工程和计算专业人员合作。",
+  "oids": [
+    49
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sebastian Barrack - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/sebastian-barrack/"
+    },
+    {
+      "title": "Commodities | Citadel",
+      "url": "https://www.citadel.com/what-we-do/commodities/"
+    },
+    {
+      "title": "Sebastian Barrack Joins Citadel as Head of Commodities - Citadel",
+      "url": "https://www.citadel.com/news/sebastian-barrack-joins-citadel-head-commodities/"
+    },
+    {
+      "title": "Who We Are - Citadel",
+      "url": "https://www.citadel.com/who-we-are/"
+    },
+    {
+      "title": "Credit & Convertibles | Citadel",
+      "url": "https://www.citadel.com/what-we-do/credit-and-convertibles/"
+    },
+    {
+      "title": "Kenneth C. Griffin - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/kenneth-c-griffin/"
+    },
+    {
+      "title": "Citadel and Citadel Securities to Relocate HQ from Chicago to Miami - Citadel Securities",
+      "url": "https://www.citadelsecurities.com/news-and-insights/citadel-to-relocate-hq-from-chicago-to-miami/"
+    },
+    {
+      "title": "Citadel - Identifying the Highest and Best Uses of Capital",
+      "url": "https://www.citadel.com/"
+    },
+    {
+      "title": "Pablo Salame - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/pablo-salame/"
+    }
+  ],
+  "timeline": [
+    [
+      "加入城堡前",
+      "在麦格理负责过多个市场和地区的商品业务。"
+    ],
+    [
+      "2017",
+      "转任城堡投资大宗商品负责人，继续扩充跨市场研究团队。"
+    ]
+  ],
+  "works": [
+    [
+      "商品研究",
+      "将气象、化工、非常规天然气生产和高性能计算方面的专业知识引入市场研究。"
+    ],
+    [
+      "投资组合委员会",
+      "参与全公司层面的组合风险讨论。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "团队资料 · Citadel",
+      "title": "大宗商品团队的研究分工",
+      "desc": "了解气象学、化学工程和高性能计算人员如何参与供需研究。",
+      "url": "https://www.citadel.com/what-we-do/commodities/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "澳大利亚国立大学学士。",
+  "headline": "大宗商品业务负责人",
+  "direct": 3
+}

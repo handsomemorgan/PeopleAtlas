@@ -1,0 +1,439 @@
+{
+  "slug": "sridhar-ramaswamy",
+  "name": "Sridhar Ramaswamy",
+  "zh": "斯里达尔·拉马斯瓦米",
+  "role": "曾共同创办 Neeva，进入 Snowflake 后先负责 AI，2024 年接任 CEO。",
+  "org": "Snowflake",
+  "orgZh": "Snowflake 云数据平台",
+  "field": "云数据仓库",
+  "hub": "圣马特奥起家",
+  "summary": "斯里达尔·拉马斯瓦米长期领导谷歌广告业务，离职后转向另一种搜索商业模式，创办无广告、按订阅收费的 Neeva。公司被收购后，他把团队的搜索和语言模型经验用于企业数据查询，先负责 Snowflake 的人工智能战略，再接掌全公司。",
+  "oids": [
+    283,
+    25,
+    59,
+    189
+  ],
+  "other": [
+    "Google",
+    "Bell Labs",
+    "Greylock"
+  ],
+  "sources": [
+    {
+      "title": "Sridhar Ramaswamy | Corporation | Brown University",
+      "url": "https://corporation.brown.edu/people/sridhar-ramaswamy"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=13"
+    },
+    {
+      "title": "Continuously Improving Developer Productivity at Snowflake",
+      "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+    },
+    {
+      "title": "Delivering a Single Data Experience Across Multiple Clouds & Regions",
+      "url": "https://www.snowflake.com/en/blog/how-snowflake-delivers-a-single-data-experience-across-multiple-clouds-and-regions/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "How generative AI is ra",
+      "url": "https://www.snowflake.com/wp-content/uploads/2023/10/Data-and-AI-Predictions-2024.pdf#page=24"
+    },
+    {
+      "title": "snow-20201031",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014720000023/snow-20201031.htm"
+    },
+    {
+      "title": "Snowflake Announces Closing of Initial Public Offering",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "Frank Slootman",
+      "url": "https://www.snowflake.com/en/blog/authors/frank-slootman/"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    },
+    {
+      "title": "Alumni Partners | Greylock",
+      "url": "https://greylock.com/team/alumni-partners/"
+    },
+    {
+      "title": "A $1 Billion Commitment to Day One | Greylock",
+      "url": "https://greylock.com/blog/announcing-greylock-17/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "LinkedIn | Greylock",
+      "url": "https://greylock.com/portfolio/linkedin/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Welcome Sean White, Vice President of Technology Strategy",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Welcome, Jacob Andreou! | Greylock",
+      "url": "https://greylock.com/blog/welcome-jacob-andreou/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Introducing Parallax: America's AI Energy Company | Greylock",
+      "url": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "获布朗大学计算机科学博士学位。"
+    ],
+    [
+      "早期",
+      "在贝尔实验室、朗讯与 Bellcore 等机构从事研究。"
+    ],
+    [
+      "2000年代",
+      "进入谷歌，任职约十五年，后来统管搜索、展示及视频广告等产品。"
+    ],
+    [
+      "2018.10",
+      "加入 Greylock，担任风险投资合伙人。"
+    ],
+    [
+      "2019",
+      "共同创立 Neeva。"
+    ],
+    [
+      "2023.05",
+      "随 Neeva 并入 Snowflake，负责人工智能产品并推动 Cortex 上线。"
+    ],
+    [
+      "2024.02",
+      "接任首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "企业搜索",
+      "与面向公众的网页搜索相比，企业查询还得服从组织的访问权限和数据管理规则。Cortex 将模型调用放到原有数据平台里。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 任命公告",
+      "title": "Snowflake 任命拉马斯瓦米接掌公司",
+      "desc": "公告追溯其谷歌、Neeva 及 Cortex 产品经历，也说明董事长职责的安排。",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/",
+      "together": [
+        "frank-slootman"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度理工学院马德拉斯分校工学学士，布朗大学计算机科学博士。",
+  "headline": "Snowflake 首席执行官、Neeva 联合创始人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:2020588_Sridhar_Ramaswamy_38.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Ramaswamy11703"
+  },
+  "pic": "portraits/sridhar-ramaswamy.jpg"
+}

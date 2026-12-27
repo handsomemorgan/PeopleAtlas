@@ -1,0 +1,164 @@
+{
+  "id": 289,
+  "name": "Airwallex",
+  "zh": "空中云汇",
+  "other": [],
+  "hub": "pacific",
+  "city": "墨尔本 · 旧金山",
+  "field": "跨境支付",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从采购咖啡杯到服务跨国企业",
+  "story": "在墨尔本经营咖啡店时，创始团队发现从海外采购包装常常需要人工转账，还要承担不透明的换汇成本。Airwallex 把不同市场的本地收款、外汇、付款和企业卡放进一个账户。客户扩大海外业务时，可以沿用同一套财务流程。",
+  "refs": [
+    {
+      "title": "Who We Are | Airwallex",
+      "url": "https://www.airwallex.com/global/who-we-are"
+    },
+    {
+      "title": "Manifesto & Values | Airwallex HK",
+      "url": "https://www.airwallex.com/en-hk/manifesto-and-values"
+    },
+    {
+      "title": "就在刚刚，融资3亿美元！4个墨尔本大学校友，干出62亿美元独角兽|美元|跨境支付|墨尔本大学_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-05-22/doc-inexiptz2682650.shtml"
+    },
+    {
+      "title": "Airwallex联合创始人兼总裁刘月婷：说说她真实的创业故事 - 快出海",
+      "url": "https://www.kchuhai.com/report/view-9032.html"
+    },
+    {
+      "title": "Airwallex Confirmed as Latest Fintech Unicorn Following Series C | Airwallex",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-unicorn-series-C-DST-100m"
+    },
+    {
+      "title": "Airwallex raises $300 million at a $6.2 billion valuation to build the future of global banking",
+      "url": "https://www.airwallex.com/newsroom/airwallex-raises-usd300-million-at-a-usd6-2-billion-valuation-to-build-the"
+    },
+    {
+      "title": "The Airwallex Equity Advantage: Growth, Stability, and Upside - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/the-airwallex-equity/"
+    },
+    {
+      "title": "Airwallex secures $320 million in Series H funding, valuation hits $11 billion",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion"
+    },
+    {
+      "title": "Venture capital announcement marks huge strides for Airwallex",
+      "url": "https://eng.unimelb.edu.au/ingenium/venture-capital-announcement-marks-huge-strides-for-airwallex"
+    },
+    {
+      "title": "Airwallex Cofounder Lucy Liu Touts Fintech Unicorn’s Prospects Despite Downturn In Tech Sector",
+      "url": "https://www.forbes.com/sites/johnkang/2022/12/06/airwallex-cofounder-lucy-liu-touts-fintech-unicorns-prospects-despite-downturn-in-tech-sector/"
+    },
+    {
+      "title": "Why join the Airwallex Engineering Team? - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/why-join-the-airwallex-engineering-team/"
+    },
+    {
+      "title": "The Unrelenting Ambition of Airwallex - by Mario Gabriele",
+      "url": "https://www.generalist.com/p/airwallex"
+    },
+    {
+      "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+      "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+    },
+    {
+      "title": "Jack Zhang Net Worth (Live) | Forbes Australia",
+      "url": "https://www.forbes.com.au/profile/jack-zhang/"
+    },
+    {
+      "title": "Airwallex raises $330M Series G at $8B valuation, establishes San Francisco as dual global h…",
+      "url": "https://www.airwallex.com/global/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq"
+    }
+  ],
+  "links": [
+    292,
+    71,
+    295,
+    291,
+    213
+  ],
+  "metric": "2026 年 6 月 H 轮融资 3.2 亿美元",
+  "cast": [
+    {
+      "slug": "jack-zhang",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，早期从事支付技术工作，将咖啡店的采购问题转化为跨境金融平台。"
+    },
+    {
+      "slug": "lucy-liu",
+      "kind": "*",
+      "role": "联合创始人、总裁，参与融资、组织建设和国际业务拓展。"
+    },
+    {
+      "slug": "max-li",
+      "kind": "+",
+      "role": "联合创始人，早年与杰克·张经营咖啡店。凭借建筑与产品设计经验，负责支付产品设计。"
+    },
+    {
+      "slug": "xijing-dai",
+      "kind": "+",
+      "role": "联合创始人兼技术负责人，又名 Jacob Dai。从早期产品选择到跨境支付平台建设，负责工程团队与技术架构。"
+    },
+    {
+      "slug": "ki-lok-wong",
+      "kind": "+",
+      "role": "早期创始成员，与杰克·张曾是银行同事，参与筹建面向跨境采购的支付服务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014",
+      "text": "杰克·张与 Max Li 在墨尔本经营咖啡店，跨境采购让他们看到支付摩擦。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "张与 Max Li 邀请从事软件工程的校友、银行同事一起做跨境支付，刘月婷先出资再加入，五人创办 Airwallex。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "完成 1 亿美元 C 轮融资，公司估值超过 10 亿美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025年3月",
+      "text": "公司披露年化收入达到 7.2 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025年10月",
+      "text": "年化收入达到 10 亿美元，增长来自跨境收付之外的更多企业金融产品。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "公司披露收入年化达到 13 亿美元，交易量年化达 2,870 亿美元。两项均按当时业务速度估算。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "完成 3.2 亿美元 H 轮融资，估值 110 亿美元，计划将新资金用于智能支付产品与跨市场合规设施。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

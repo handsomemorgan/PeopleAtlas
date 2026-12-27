@@ -1,0 +1,82 @@
+{
+  "name": "Michael Moritz",
+  "zh": "迈克尔·莫里茨",
+  "hub": "硅谷",
+  "org": "Sequoia Capital",
+  "orgZh": "红杉资本",
+  "role": "前合伙人、作家",
+  "field": "风险投资",
+  "summary": "他曾以记者身份长期跟踪苹果，加入红杉后参与投资 Yahoo、Google、PayPal 和 Stripe。",
+  "education": "牛津大学历史学位，宾夕法尼亚大学沃顿商学院 MBA。",
+  "focus": "在《时代》杂志报道计算机行业期间，他接触到一批硅谷早期企业。进入红杉后，他与创始人共同处理公司治理、管理层招聘和跨境扩张等问题。2023 年离开红杉资本，转向独立的 Sequoia Heritage。",
+  "timeline": [
+    [
+      "1984",
+      "出版苹果早期史著作。"
+    ],
+    [
+      "1986",
+      "加入 Sequoia Capital。"
+    ],
+    [
+      "1999",
+      "参与 Google 早期融资。"
+    ],
+    [
+      "2023",
+      "将工作重心转向 Sequoia Heritage。"
+    ]
+  ],
+  "works": [
+    [
+      "The Little Kingdom",
+      "以采访材料记录乔布斯和沃兹尼亚克创建苹果的经历。"
+    ],
+    [
+      "Leading",
+      "与足球教练 Alex Ferguson 合著，从球队角度谈领导与选人。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael Moritz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/michael-moritz"
+    },
+    {
+      "title": "Stripe Board of Director Bios",
+      "url": "https://assets.ctfassets.net/fzn2n1nzq965/1nX2h51bIxpKBvYrzanFSC/1a90be4c061fe8b05fd3d45113b34fa0/Stripe_Board_of_Director_Bios.pdf#page=1"
+    },
+    {
+      "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+    },
+    {
+      "title": "Google | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/google"
+    }
+  ],
+  "other": [
+    "Time",
+    "Sequoia Heritage",
+    "Google",
+    "Stripe"
+  ],
+  "slug": "michael-moritz",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Moritz_1.jpg",
+    "license": "CC BY 2.0",
+    "by": "b_d_solis",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/michael-moritz.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    68,
+    69,
+    70,
+    25,
+    71
+  ],
+  "photo": null
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Pat Grady",
+  "zh": "帕特·格雷迪",
+  "hub": "硅谷",
+  "org": "Sequoia Capital",
+  "orgZh": "红杉资本",
+  "role": "联合负责人",
+  "field": "风险投资",
+  "summary": "长期领导成长阶段投资，关注企业软件、云端数据和人工智能。",
+  "education": "就读于波士顿学院。",
+  "focus": "格雷迪在红杉投资组合中参与服务多家软件企业。早期关注企业数字化营销，后来扩展到云数据基础设施与人工智能。2025 年与林君睿共同接任机构负责人。",
+  "timeline": [
+    [
+      "2011",
+      "红杉投资 HubSpot。"
+    ],
+    [
+      "2015",
+      "开始负责成长阶段投资。"
+    ],
+    [
+      "2018",
+      "红杉投资 Snowflake。"
+    ],
+    [
+      "2025",
+      "成为红杉联合负责人。"
+    ]
+  ],
+  "works": [
+    [
+      "HubSpot",
+      "红杉项目页将其列为合作投资人，公司2014年上市。"
+    ],
+    [
+      "Snowflake",
+      "参与云数据平台的成长投资，公司2020年上市。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "红杉投资人自述",
+      "url": "https://sequoiacap.com/people/pat-grady"
+    },
+    {
+      "title": "红杉与Snowflake",
+      "url": "https://sequoiacap.com/companies/snowflake"
+    },
+    {
+      "title": "红杉与HubSpot",
+      "url": "https://sequoiacap.com/companies/hubspot"
+    },
+    {
+      "title": "TechCrunch管理层交接",
+      "url": "https://techcrunch.com/2025/11/04/sequoia-names-alfred-lin-and-pat-grady-as-new-co-stewards-as-roelof-botha-steps-down/"
+    },
+    {
+      "title": "红杉2026年组织调整",
+      "url": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
+    }
+  ],
+  "photo": null,
+  "slug": "pat-grady",
+  "credit": {
+    "url": "https://framerusercontent.com/images/bU6ClBKq4i39FiZhxO9WvzID6c4.webp?width=880&height=880",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    68
+  ]
+}

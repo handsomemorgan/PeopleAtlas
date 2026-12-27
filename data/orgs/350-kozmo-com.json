@@ -1,0 +1,148 @@
+{
+  "id": 350,
+  "name": "Kozmo.com",
+  "zh": "科兹莫即时配送",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "即时零售",
+  "state": "停业",
+  "until": "2001",
+  "dead": true,
+  "changed": false,
+  "title": "一盒录像带能不能付清一趟配送费",
+  "story": "一个人晚上想看电影，可以让骑手把录像带和冰激凌一起送到家。下一次路过星巴克时，顺手就能还片。Kozmo 把租赁、零售和配送合成了一项服务，却要在每个新城市先准备库存、人手和取还点。订单小而分散，毛利很难负担单独出车的成本。撤回上市申请后，缩减人手也没能换来足够的时间。",
+  "refs": [
+    {
+      "title": "Kozmo.com Reshuffles Top Management - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-jul-20-fi-55662-story.html"
+    },
+    {
+      "title": "Kozmo Delivers Last Rites | WIRED",
+      "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+    },
+    {
+      "title": "Kozmo.com lays off workers, seeks to widen business – Computerworld",
+      "url": "https://www.computerworld.com/article/1370258/kozmo-com-lays-off-workers-seeks-to-widen-business.html"
+    },
+    {
+      "title": "亚马逊 · 2001 年一季度业绩及对 Kozmo 的投资说明",
+      "url": "https://press.aboutamazon.com/2001/4/amazon-com-releases-2001-first-quarter-results-net-sales-up-22-strong-sales-in-electronics-and-international-gross-profit-up-43"
+    },
+    {
+      "title": "Kozmo.com Cancels IPO - TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/kozmocom-cancels-ipo-1046789"
+    },
+    {
+      "title": "The Social Web Will Help Protect Us From Another Dot-Com Fizzle | TechCrunch",
+      "url": "https://techcrunch.com/2013/03/24/the-social-web-will-help-protect-us-from-another-dot-com-fizzle/"
+    },
+    {
+      "title": "星巴克 · 季报中的 Kozmo 归还点与联合营销协议",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000829224/73443ac5-2ed8-4f5d-baef-021ff2ab233a.pdf#page=15"
+    }
+  ],
+  "links": [
+    82,
+    126,
+    265,
+    266,
+    357,
+    359,
+    351
+  ],
+  "metric": "1999 年 · 收入约 350 万美元，净亏损约 2,630 万美元",
+  "cast": [
+    {
+      "slug": "joseph-park",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，主导早期市场扩张，2000 年转任董事长。"
+    },
+    {
+      "slug": "yong-kang",
+      "kind": "^",
+      "role": "联合创始人，早期负责公司日常经营，从总裁转任副董事长。"
+    },
+    {
+      "slug": "gerry-burdo",
+      "kind": "^",
+      "role": "从财务负责人转任总裁和代理 CEO，受命改善客户体验与经营结果。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "约瑟夫·帕克和 Yong Kang 离开金融业，一起筹划一小时内送达的网上商店。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "送货服务上线，用户可以把电影、零食等不同品类放进同一笔订单。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "亚马逊出资 6,000 万美元购买优先股，战略投资与经营收入分开记账。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1999全年",
+      "text": "后来提交的招股材料显示，当年收入约 350 万美元，净亏损约 2,630 万美元。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2000.02.12",
+      "text": "与星巴克签订五年营销协议，计划在门店设置租赁商品归还箱。文件中的 1.5 亿美元是星巴克在约定期限内预期收取的金额。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2000.03",
+      "text": "递交上市申请，计划融资最高 1.5 亿美元。这与星巴克合同金额相同，资金流向却不同。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2000.07",
+      "text": "已扩展到十个市场。财务负责人伯多出任总裁兼代理 CEO，两位创始人转任董事长与副董事长。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000.08",
+      "text": "申请撤回上市计划，此前预期的公开市场资金没有到账。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2001.02",
+      "text": "裁减 60 名员工，同时考虑通过扩展商品品类提高订单金额。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2001.04",
+      "text": "网站关闭，各市场停止运营。亚马逊在一季度业绩报告中说明已无进一步的投资损失敞口。",
+      "refs": [
+        2,
+        4
+      ]
+    }
+  ]
+}

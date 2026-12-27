@@ -1,0 +1,166 @@
+{
+  "slug": "john-collison",
+  "name": "John Collison",
+  "zh": "约翰·科里森",
+  "role": "联合创始人兼总裁，和哥哥一起开发早期产品，随后负责商业合作和全球拓展。",
+  "org": "Stripe",
+  "orgZh": "斯特莱普",
+  "field": "金融科技",
+  "hub": "旧金山／都柏林",
+  "summary": "约翰与哥哥帕特里克最早为网上卖家开发拍卖管理工具。他们发现商户开通收款往往需要协调银行、支付网关和网站开发。Stripe 把接入流程做成开发者可以直接调用的服务，约翰随后承担合作与业务扩展工作。",
+  "oids": [
+    71,
+    133
+  ],
+  "other": [
+    "Auctomatic"
+  ],
+  "sources": [
+    {
+      "title": "John Collison | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/john-collison"
+    },
+    {
+      "title": "Stripe's 22-Year-Old Irish-Born Founder Is Just Getting Started",
+      "url": "https://www.inc.com/matthew-wong/stripe-john-collison-irish-entrepreneur-tipperary-to-silicon-valley.html"
+    },
+    {
+      "title": "Harvard next on menu for knowledge-hungry dot.com high flyer – The Irish Times",
+      "url": "https://www.irishtimes.com/life-and-style/people/harvard-next-on-menu-for-knowledge-hungry-dot-com-high-flyer-1.738348"
+    },
+    {
+      "title": "About · Patrick Collison",
+      "url": "https://patrickcollison.com/about"
+    },
+    {
+      "title": "The Story Behind Payment Disruptor Stripe.com And Its Founder Patrick Collison | TechCrunch",
+      "url": "https://techcrunch.com/2012/05/20/the-story-behind-payment-disruptor-stripe-com-and-its-founder-patrick-collison/"
+    },
+    {
+      "title": "Stripe Connect at 10: embedded finance and the next decade of software growth",
+      "url": "https://stripe.com/blog/connect-ten-years"
+    },
+    {
+      "title": "Announcing Stripe Atlas—helping entrepreneurs start a global business from anywhere",
+      "url": "https://stripe.com/en-ca/newsroom/news/stripe-launches-atlas"
+    },
+    {
+      "title": "Stripe launches Stripe Billing to accelerate boom in subscription-based businesses",
+      "url": "https://stripe.com/newsroom/news/stripe-launches-billing"
+    },
+    {
+      "title": "Stripe publishes 2025 annual letter and announces tender offer to provide liquidity to curre…",
+      "url": "https://stripe.com/en-sg/newsroom/news/stripe-2025-update"
+    },
+    {
+      "title": "Stripe Board of Director Bios",
+      "url": "https://assets.ctfassets.net/fzn2n1nzq965/1nX2h51bIxpKBvYrzanFSC/1a90be4c061fe8b05fd3d45113b34fa0/Stripe_Board_of_Director_Bios.pdf#page=1"
+    },
+    {
+      "title": "斯坦福大学｜丹妮拉·阿莫代伊创业讲座",
+      "url": "https://events.stanford.edu/event/daniela_amodei_entrepreneurial_thought_leader_speaker_series_etl"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "Stripe Open-Source Retreat",
+      "url": "https://stripe.com/en-de/blog/stripe-open-source-retreat"
+    },
+    {
+      "title": "Improving Connect to enable more platforms",
+      "url": "https://stripe.com/en-it/blog/connect-updates"
+    },
+    {
+      "title": "Stripe completes Bridge acquisition",
+      "url": "https://stripe.com/newsroom/news/stripe-completes-bridge-acquisition"
+    },
+    {
+      "title": "Everything we announced at Sessions 2026",
+      "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026"
+    },
+    {
+      "title": "Auctomatic:",
+      "url": "https://www.ycombinator.com/companies/auctomatic"
+    },
+    {
+      "title": "Live Current Media · 收购 Auctomatic 的公告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000117625608000345/exhibit991.htm"
+    },
+    {
+      "title": "Limerick teens sell software firm for €3m",
+      "url": "https://www.rte.ie/news/business/2008/0327/101294-auctomatic-business/"
+    },
+    {
+      "title": "Live Current Media · 交割文件与分期对价",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000101968708003586/livecurrrent_8k-080808.htm"
+    },
+    {
+      "title": "Auctomatic launches better tools for eBay powersellers | VentureBeat",
+      "url": "https://venturebeat.com/business/auctomatic-launches-better-tools-for-ebay-powersellers"
+    },
+    {
+      "title": "Live Current Media · 收购团队的目的",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000101968709003304/livecurrent_10ka1-123108.htm"
+    },
+    {
+      "title": "Live Current Media · 创始人离职和收购款重新安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000106299317005118/form10-12g.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "参与开发面向网店卖家的管理软件，团队进入 Y Combinator。"
+    ],
+    [
+      "2008",
+      "Auctomatic 与 Live Current Media 达成出售协议。"
+    ],
+    [
+      "2010",
+      "与哥哥创办 Stripe。"
+    ],
+    [
+      "2011",
+      "面向公众提供在线支付服务。"
+    ],
+    [
+      "2012",
+      "公司推出服务平台与商户的 Connect。"
+    ]
+  ],
+  "works": [
+    [
+      "卖家工具",
+      "参与为在线拍卖卖家开发商品、订单和交易管理程序。"
+    ],
+    [
+      "Stripe",
+      "以联合创始人兼总裁身份发展支付业务，协调产品与外部商业伙伴。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创业访谈 · 斯坦福大学",
+      "title": "John Collison 与互联网支付",
+      "desc": "介绍他和帕特里克开始创业的原因，以及面向开发者的产品思路。",
+      "url": "https://stvp.stanford.edu/people/john-collison",
+      "together": [
+        "patrick-collison"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Stripe 联合创始人、总裁",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sportsfile_(Web_Summit)_(15088695584).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Web Summit"
+  },
+  "pic": "portraits/john-collison.jpg"
+}

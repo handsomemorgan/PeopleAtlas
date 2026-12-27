@@ -1,0 +1,138 @@
+{
+  "id": 257,
+  "name": "Stanford International Bank",
+  "zh": "斯坦福国际银行",
+  "other": [],
+  "hub": "veil",
+  "city": "安提瓜",
+  "field": "离岸银行",
+  "state": "接管",
+  "until": "2009",
+  "dead": true,
+  "changed": false,
+  "title": "高息存单和隐蔽的资金去向",
+  "story": "这家安提瓜离岸银行通过关联顾问网络销售存单，宣称资金投向分散而易变现的资产。审判披露，大量资金实际被用于所有者的其他生意。银行的名字来自艾伦·斯坦福，与斯坦福大学无关。",
+  "refs": [
+    {
+      "title": "Office of Public Affairs | Allen Stanford Sentenced to 110 Years in Prison for Orchestrating…",
+      "url": "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
+    },
+    {
+      "title": "Criminal Division | United States v. Robert Allen Stanford et al.",
+      "url": "https://www.justice.gov/criminal/criminal-vns/case/united-states-v-robert-allen-stanford-et-al"
+    },
+    {
+      "title": "SEC Charges R. Allen Stanford, Stanford International Bank for Multi-Billion Dollar Investme…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2009-26-sec-charges-r-allen-stanford-stanford-international-bank-multi-billion-dollar-investment-scheme"
+    },
+    {
+      "title": "Stanford International Bank, Ltd., et al.",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21092"
+    },
+    {
+      "title": "Criminal Division | United States v. James M. Davis",
+      "url": "https://www.justice.gov/criminal/criminal-vns/case/united-states-v-james-m-davis"
+    },
+    {
+      "title": "Southern District of Texas | Former Chief Financial Officer Of Stanford Group Entities Sente…",
+      "url": "https://www.justice.gov/usao-sdtx/pr/former-chief-financial-officer-stanford-group-entities-sentenced-federal-prison-role"
+    },
+    {
+      "title": "Office of Public Affairs | Former Chief Financial Officer of Stanford Financial Group Entiti…",
+      "url": "https://www.justice.gov/archives/opa/pr/former-chief-financial-officer-stanford-financial-group-entities-sentenced-prison-role-fraud"
+    },
+    {
+      "title": "安大略省法院 · McDonald and Dickson v. TD Bank，2021 ONSC 3872",
+      "url": "https://www.sibliquidation.com/wp-content/uploads/2021/06/Conway-J.-SIB-v-TD-Judgment.pdf#page=5"
+    },
+    {
+      "title": "美国司法部得州南区 · 斯坦福银行迁址与赎回危机",
+      "url": "https://www.justice.gov/archive/usao/txs/1News/Releases/2012%20June/120614%20Stanford.html"
+    },
+    {
+      "title": "Analysis of Securities Investor Protection Act Coverage for Stanford Group Company",
+      "url": "https://www.sec.gov/files/rules/other/2011/stanford-sipa-analysis.pdf#page=153"
+    }
+  ],
+  "links": [
+    254,
+    256
+  ],
+  "metric": "2012 年司法部披露 · 挪用约 70 亿美元",
+  "cast": [
+    {
+      "slug": "r-allen-stanford",
+      "kind": "^",
+      "role": "离岸银行所有人和前董事会主席，因以存单募集资金并挪用等罪获刑。"
+    },
+    {
+      "slug": "james-davis",
+      "kind": "^",
+      "role": "斯坦福金融集团前财务负责人，承认参与虚假财务报告等行为。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1985",
+      "text": "艾伦·斯坦福在蒙特塞拉特经营 Guardian International Bank。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "银行迁往安提瓜，四年后改名为斯坦福国际银行。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "银行和关联理财顾问逐步扩大高收益存单销售，资产配置对投资人并不透明。",
+      "refs": [
+        8,
+        1
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "市场动荡加剧，存单背后的资产变现能力受到检验。",
+      "refs": [
+        10,
+        9
+      ]
+    },
+    {
+      "date": "2009.02",
+      "text": "美国证交会提出民事诉讼，法院冻结资产并指定接管人。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2009.08",
+      "text": "时任财务负责人詹姆斯·戴维斯认罪，配合调查。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "联邦陪审团裁定艾伦·斯坦福多项罪名成立，同年法院判处其 110 年监禁。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013.01",
+      "text": "戴维斯被判处五年监禁，法院在量刑时考虑了他提供的证词。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

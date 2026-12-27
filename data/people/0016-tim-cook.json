@@ -1,0 +1,80 @@
+{
+  "name": "Tim Cook",
+  "zh": "蒂姆·库克",
+  "hub": "硅谷",
+  "org": "Apple",
+  "orgZh": "苹果",
+  "role": "执行董事长、前首席执行官",
+  "field": "消费电子",
+  "summary": "他先重整苹果的采购和库存管理，再接手整家公司。任内苹果拓展可穿戴设备、服务业务和自研芯片。",
+  "education": "奥本大学工业工程学士，杜克大学富卡商学院 MBA。",
+  "focus": "在 IBM 工作十二年，后任职于 Intelligent Electronics 和 Compaq。1998 年加入苹果后负责全球供应链与制造体系，担任首席运营官期间协助乔布斯管理日常业务。2026 年 9 月 1 日，约翰·特努斯接任首席执行官，库克转任执行董事长。",
+  "timeline": [
+    [
+      "1998",
+      "加入苹果，负责全球运营。"
+    ],
+    [
+      "2005",
+      "出任首席运营官。"
+    ],
+    [
+      "2011",
+      "从乔布斯手中接任 CEO。"
+    ],
+    [
+      "2020",
+      "宣布 Mac 向 Apple Silicon 过渡。"
+    ],
+    [
+      "2026",
+      "转任执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "Apple Watch",
+      "任内推出的可穿戴产品线，后续重点拓展健康与运动场景。"
+    ],
+    [
+      "Apple Silicon",
+      "推动 Mac 使用苹果自行设计的芯片，首批产品搭载 M1。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Apple Leadership - Tim Cook - Apple",
+      "url": "https://www.apple.com/leadership/tim-cook/"
+    },
+    {
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+    },
+    {
+      "title": "维基百科 · 蒂姆·库克生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Tim_Cook"
+    }
+  ],
+  "other": [
+    "IBM",
+    "Compaq",
+    "Intelligent Electronics"
+  ],
+  "slug": "tim-cook",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/tim-cook.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    46,
+    17,
+    47,
+    48
+  ],
+  "photo": null
+}

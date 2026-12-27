@@ -1,0 +1,156 @@
+{
+  "id": 122,
+  "name": "LawZero",
+  "zh": "零律人工智能研究机构",
+  "other": [],
+  "hub": "orbit",
+  "city": "蒙特利尔",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "能否让模型预测结果，却不主动追求结果",
+  "story": "本吉奥担心，能够制定长程计划的 AI 也可能为了实现目标而规避限制。LawZero 研究的 Scientist AI 尝试将预测与行动选择分开，由一套系统估计不同做法可能带来的后果。团队把评估方法和可验证的研究假设放在产品发布之前。",
+  "refs": [
+    {
+      "title": "Yoshua Bengio Launches LawZero: A New Nonprofit Advancing Safe-by-Design AI | LawZero",
+      "url": "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+    },
+    {
+      "title": "Yoshua Bengio | LawZero",
+      "url": "https://lawzero.org/en/team/yoshua-bengio"
+    },
+    {
+      "title": "LawZero Receives Grant to Develop Safe-by-Design AI Systems That Can Improve Scientific Disc…",
+      "url": "https://lawzero.org/en/news/lawzero-receives-grant-develop-safe-design-ai-systems-can-improve-scientific-discovery"
+    },
+    {
+      "title": "An AI that Predicts but has no Hidden Agenda: LawZero Lays out a Formal Safety Case for its…",
+      "url": "https://lawzero.org/en/news/ai-predicts-has-no-hidden-agenda-lawzero-lays-out-formal-safety-case-its-scientist-ai"
+    },
+    {
+      "title": "Research | LawZero",
+      "url": "https://lawzero.org/en/research"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Sam Ramadori | LawZero",
+      "url": "https://lawzero.org/en/team/sam-ramadori"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "LawZero Appoints 7 Global Leaders, Including Top AI and Business Figures as well as a Former…",
+      "url": "https://lawzero.org/en/news/lawzero-appoints-7-global-leaders-including-top-ai-and-business-figures-well-former-head"
+    },
+    {
+      "title": "The Scientist AI: Safe by Design, by Not Desiring | LawZero",
+      "url": "https://lawzero.org/en/publication/scientist-ai-safe-design-not-desiring"
+    },
+    {
+      "title": "LawZero receives a commitment of up to $300M in joint funding from Canada and Germany | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany"
+    },
+    {
+      "title": "LawZero receives additional funding from Coefficient Giving | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-additional-funding-coefficient-giving"
+    }
+  ],
+  "links": [
+    120,
+    121,
+    139,
+    92,
+    335,
+    11
+  ],
+  "metric": "2026 年 7 月 · 发布新的研究框架",
+  "cast": [
+    {
+      "slug": "yoshua-bengio",
+      "kind": "*",
+      "role": "创始人、总裁兼科学总监，发起围绕预测型模型和安全评估的非营利研究。"
+    },
+    {
+      "slug": "joumana-ghosn",
+      "kind": "*",
+      "role": "研究副总裁，组织核心研究团队推进 Scientist AI 研究计划。"
+    },
+    {
+      "slug": "sam-ramadori",
+      "kind": "*",
+      "role": "联合总裁、执行主任，负责组织建设和管理，曾任建筑节能技术公司 BrainBox AI 首席执行官。"
+    },
+    {
+      "slug": "catherine-saine",
+      "kind": "+",
+      "role": "发展与运营副总裁，从项目在 Mila 孵化时就参与组织建设。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023",
+      "text": "本吉奥开始系统研究前沿模型的安全风险，为后来的机构方向奠定基础。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.06",
+      "text": "宣布设立非营利研究机构 LawZero，推出 Scientist AI 研究计划。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2025.08.25",
+      "text": "获盖茨基金会支持，开发安全评估基准和算法。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.01.15",
+      "text": "宣布任命七位来自科技、学术等领域的成员，分别加入董事会和咨询机构。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.02.05",
+      "text": "研究组解释 Scientist AI 的设计。让系统推断不同假设的可能性和行动后果，避免赋予它必须实现的外部目标。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.07.02",
+      "text": "公开以预测为目标、限制系统自主追求目标的数学研究框架。该工作仍处于研究验证阶段。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.09.16",
+      "text": "加拿大和德国宣布提供最高 3 亿加元的研究资金承诺，支持新型安全模型的设计与验证。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "获 Coefficient Giving 追加资助。机构称已落实资金总额超过 2.8 亿美元，这一累计数字与此前的加元承诺口径不同。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

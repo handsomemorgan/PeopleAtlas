@@ -1,0 +1,129 @@
+{
+  "slug": "scott-becker",
+  "name": "Scott Becker",
+  "zh": "斯科特·贝克尔",
+  "role": "原首席风险官，美国司法部在 2022 年通报其已就相关合谋行为认罪。",
+  "org": "Archegos Capital Management",
+  "orgZh": "阿奇戈斯家族办公室",
+  "field": "投资管理",
+  "hub": "纽约",
+  "summary": "贝克尔从运营岗位进入 Tiger Asia，后来担任 Archegos 风险主管。他与银行讨论持仓和敞口，也在机构倒闭后为检方作证。认罪日期、出庭作证和最终量刑相隔数年。",
+  "oids": [
+    363
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ex-Archegos risk head who testified against Hwang avoids prison - InvestmentNews",
+      "url": "https://www.investmentnews.com/regulation-legal-compliance/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison/261947"
+    },
+    {
+      "title": "The men who flipped on Bill Hwang were trusted lieutenants - The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/men-who-flipped-bill-hwang-were-trusted-lieutenants"
+    },
+    {
+      "title": "Southern District of New York | Four Charged In Connection With Multi-Billion Dollar Collaps…",
+      "url": "https://www.justice.gov/usao-sdny/pr/four-charged-connection-multi-billion-dollar-collapse-archegos-capital-management"
+    },
+    {
+      "title": "美国 SEC · 关于家族办公室及经济敞口的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-70.pdf#page=6"
+    },
+    {
+      "title": "Ex-Archegos Risk Head Who Testified Against Hwang Avoids Prison",
+      "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison"
+    },
+    {
+      "title": "SEC Charges Archegos and its Founder with Massive Market Manipulation Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2022-70"
+    },
+    {
+      "title": "Southern District of New York | Founder And Head Of Archegos Capital Management Bill Hwang S…",
+      "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+      "title": "瑞信董事会特别委员会 · 2021 年 7 月 Archegos 业务调查",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.635508752.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDcyOS02ay1tci1hcmNoZWdvc3JlcG9ydC5wZGY%3D/20210729-6k-mr-archegosreport.pdf#page=36"
+    },
+    {
+      "title": "瑞信专项调查报告 · 融资、保证金与风险管理复盘",
+      "url": "https://www.sec.gov/comments/s7-32-10/s73210-20113776-265983.pdf#page=62"
+    },
+    {
+      "title": "Southern District of New York | Statement Of U.S. Attorney Damian Williams On The Conviction…",
+      "url": "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-convictions-bill-hwang-and-patrick-halligan"
+    },
+    {
+      "title": "Archegos hedge fund founder Bill Hwang gets 18 years in prison for massive fraud",
+      "url": "https://apnews.com/article/7dd89f9833e1ec47f74460655378c4e0"
+    },
+    {
+      "title": "Former Archegos CFO Halligan gets 8-year prison sentence By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/former-archegos-cfo-halligan-gets-8year-prison-sentence-3832711"
+    },
+    {
+      "title": "Archegos Head Trader Who Became Star Witness Avoids Prison (2)",
+      "url": "https://news.bloomberglaw.com/securities-law/ex-archegos-head-trader-who-became-star-witness-avoids-prison"
+    },
+    {
+      "title": "Justia · 美国第二巡回上诉法院第 26-872 号案卷记录",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-872"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "加入 Tiger Asia 运营团队。"
+    ],
+    [
+      "2021.03",
+      "在 Archegos 担任风险管理负责人期间，机构出现保证金违约。"
+    ],
+    [
+      "2022.04.21",
+      "在联邦法官面前认罪，并配合检方调查。"
+    ],
+    [
+      "2024",
+      "在比尔·黄等人的审判中出庭作证。"
+    ],
+    [
+      "2025.09.03",
+      "被判三年缓刑。"
+    ]
+  ],
+  "works": [
+    [
+      "运营管理",
+      "从交易与投资活动的后台运营起步。"
+    ],
+    [
+      "风险沟通",
+      "参与回答银行对组合规模和集中度的询问。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "庭审报道",
+      "title": "从风险台到证人席",
+      "desc": "彭博报道还原两位前雇员的岗位经历及与检方合作的过程。",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/men-who-flipped-bill-hwang-were-trusted-lieutenants",
+      "together": [
+        "william-tomita"
+      ]
+    },
+    {
+      "type": "2025 · 量刑报道",
+      "title": "原风险主管的个人判罚",
+      "desc": "彭博法律记录出庭作证后的量刑。",
+      "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曼哈顿学院会计与金融专业毕业。",
+  "focus": "运营、交易风险",
+  "headline": "Archegos 原首席风险官",
+  "direct": 5
+}

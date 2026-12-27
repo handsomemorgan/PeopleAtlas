@@ -1,0 +1,150 @@
+{
+  "id": 177,
+  "name": "BYD",
+  "zh": "比亚迪",
+  "other": [],
+  "hub": "asia",
+  "city": "深圳",
+  "field": "新能源汽车与电池",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从一枚充电电池到整车供应链",
+  "story": "王传福从材料研究转进电池制造。收购秦川汽车给了团队进入整车行业的基础，也让电池、电机、电控和车身设计能在同一家企业内调整。比亚迪同时保留插电式混合动力和纯电两条路线，以适应补能条件不同的市场。",
+  "refs": [
+    {
+      "title": "比亚迪股份有限公司 2025 年年度报告全文",
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-03-28/f5cdbdbf-b138-4e83-8c6d-5a7eecb9e670.PDF?n=%E6%AF%94%E4%BA%9A%E8%BF%AA%EF%BC%9A2025%E5%B9%B4%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A.pdf#page=60"
+    },
+    {
+      "title": "Hello! We are BYD!",
+      "url": "https://www.byd.com/eu/blog/Hello-we-are-BYD"
+    },
+    {
+      "title": "About BYD Group | Company Profile",
+      "url": "https://www.bydglobal.com/en/about"
+    },
+    {
+      "title": "Wang Chuanfu - BYD",
+      "url": "https://media.byd.com/wang-chuanfu/?lang=eng"
+    },
+    {
+      "title": "比亚迪 · 2025 年 12 月产销快报",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-1/2026-01-05/11897406.PDF#page=1"
+    },
+    {
+      "title": "Stella Li - BYD",
+      "url": "https://media.byd.com/stella-li/?lang=eng"
+    },
+    {
+      "title": "Stella Li Honored with the Xataka Legend 2025 Award for Her Leadership in Global Sustainable…",
+      "url": "https://www.byd.com/mea/news-list/stella-li-honored-with-the-xataka-legend-2025-award-for-her-leadership-in-global-sustainable-mobility.html"
+    },
+    {
+      "title": "电动化上半场完美收官：比亚迪发布第二代刀片电池及闪充技术",
+      "url": "https://www.byd.com/cn/detail617"
+    },
+    {
+      "title": "比亚迪 · 2026 年 11 月产销快报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120103292_c.pdf#page=1"
+    }
+  ],
+  "links": [
+    178,
+    298,
+    113,
+    302,
+    148,
+    269,
+    243,
+    248,
+    249,
+    224,
+    89
+  ],
+  "metric": "2025 年新能源汽车销量 4,602,436 辆",
+  "cast": [
+    {
+      "slug": "wang-chuanfu",
+      "kind": "*",
+      "role": "联合创始人、董事长兼总裁，负责集团战略，推动电池研发和整车制造结合。"
+    },
+    {
+      "slug": "lv-xiangyang",
+      "kind": "*",
+      "role": "联合创始人，参与早期出资和公司治理，为最初的电池业务提供资本支持。"
+    },
+    {
+      "slug": "stella-li",
+      "kind": "+",
+      "role": "集团执行副总裁，参与拓展国际客户和海外市场，负责多地汽车业务落地。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995.02",
+      "text": "王传福和吕向阳在深圳注册成立比亚迪实业，从二次充电电池起步。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "在香港上市，融资为后续扩张提供支持。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "收购秦川汽车，取得整车制造业务基础。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "推出 F3DM 双模车，较早试验插电式混合动力的批量生产。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "发布刀片电池，调整磷酸铁锂电芯形态和电池包结构。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "停止纯燃油汽车整车生产，集中发展纯电与插电式混合动力。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "产销快报披露全年新能源汽车销量 4,602,436 辆，涵盖乘用车及商用车。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.03.05",
+      "text": "推出第二代刀片电池和闪充技术。比亚迪公布的测试称，电量从 10% 充到 70% 用时 5 分钟，实际时间还受温度与充电设备影响。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "当月销售新能源汽车 500,170 辆。前 11 个月累计销量 4,121,914 辆，比上年同期下降 1.44%。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

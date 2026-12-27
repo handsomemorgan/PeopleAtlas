@@ -1,0 +1,178 @@
+{
+  "id": 227,
+  "name": "SAP",
+  "zh": "思爱普",
+  "other": [],
+  "hub": "europe",
+  "city": "瓦尔多夫",
+  "field": "企业管理软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一张订单怎样同时更新库存和账簿",
+  "story": "早期企业往往逐批录入财务和生产数据，不同部门要等到下一次汇总才能核对。SAP 让一笔交易直接更新多个模块，靠通用业务规则和实施伙伴把系统带入不同行业。后来底层计算从大型机转向客户端服务器、内存数据库，再转向云订阅。",
+  "refs": [
+    {
+      "title": "SAP History | About SAP",
+      "url": "https://www.sap.com/about/company/history.html"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "History | 2011 - 2020 | About SAP",
+      "url": "https://www.sap.com/about/company/history/2011-2020.html"
+    },
+    {
+      "title": "SAP Co-Chief Executive Officer Christian Klein Continues as CEO, Jennifer Morgan Departs - S…",
+      "url": "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"
+    },
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/taiwan/about/company/leadership/christian-klein.html"
+    },
+    {
+      "title": "SAP 2015 Annual Report",
+      "url": "https://www.sap.com/docs/download/investors/2015/sap-2015-annual-report.pdf#page=7"
+    },
+    {
+      "title": "The SAP HANA Revolution - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-hana-revolution/ba-p/13446823"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/"
+    },
+    {
+      "title": "Shai Agassi | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/shai-agassi"
+    },
+    {
+      "title": "SAP · 2026 年第三季度业绩",
+      "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    }
+  ],
+  "links": [
+    17,
+    277,
+    278,
+    51,
+    269
+  ],
+  "metric": "1992 年 · R/3 开启客户端与服务器时代",
+  "cast": [
+    {
+      "slug": "hasso-plattner",
+      "kind": "^",
+      "role": "联合创始人、前监事会主席，参与 R/3 和 HANA 技术路线。"
+    },
+    {
+      "slug": "dietmar-hopp",
+      "kind": "^",
+      "role": "联合创始人、前管理层负责人，推动标准企业软件的产品化和国际扩张。"
+    },
+    {
+      "slug": "klaus-tschira",
+      "kind": "!",
+      "role": "联合创始人，参与早期企业应用与研发管理。"
+    },
+    {
+      "slug": "hans-werner-hector",
+      "kind": "^",
+      "role": "联合创始人，参与建立早期企业软件业务。"
+    },
+    {
+      "slug": "claus-wellenreuther",
+      "kind": "!",
+      "role": "联合创始人，参与早期财务会计软件的开发。"
+    },
+    {
+      "slug": "christian-klein",
+      "kind": "*",
+      "role": "从公司内部运营岗位升任 CEO，负责云订阅和客户系统迁移。"
+    },
+    {
+      "slug": "shai-agassi",
+      "kind": "^",
+      "role": "SAP 收购 TopTier 后进入执行董事会，主持技术和产品战略，2007 年离任创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "text": "五位前 IBM 员工在德国创立 SAP，为企业开发实时业务应用。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "推出首套实时财务会计系统 RF，成为后续业务模块的起点。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "新的物料管理模块把采购、库存和发票核对接入财务系统，仓库和会计部门开始共用一套数据。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "公司上市，为国际市场扩张提供资金。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "推出 R/3，采用客户端与服务器架构，扩大可部署的硬件环境。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "展示内存计算平台 HANA，让分析和交易处理能更接近同一份实时数据。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "发布基于 HANA 的 S/4HANA，重建核心企业资源计划软件。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "克里斯蒂安·克莱因成为唯一 CEO，推动客户向云服务迁移。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布第三季度营收首次超过 100 亿欧元。其中云收入同比增长 26%，云端 ERP 套件收入增长 29%。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "john-carreyrou",
+  "name": "John Carreyrou",
+  "zh": "约翰·卡雷鲁",
+  "role": "《华尔街日报》调查记者，采访前员工并追问机器的实际检测能力。",
+  "org": "Theranos",
+  "orgZh": "塞拉诺斯",
+  "field": "医疗检测",
+  "hub": "帕洛阿尔托",
+  "summary": "约翰·卡雷鲁在欧洲和美国报道商业、政治及医疗行业。他在调查 Theranos 时追访前雇员，把检测仪器的数量、实际用途和可靠性逐一与公司说法比对。随后出版《坏血》，追溯创业公司如何赢得投资人和零售商的信任。",
+  "oids": [
+    250
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Reporters Committee honors John Carreyrou with 2019 Freedom of the Press Award | The Reporte…",
+      "url": "https://www.rcfp.org/reporters-committee-honors-john-carreyrou-with-2019-freedom-of-the-press-award/"
+    },
+    {
+      "title": "Bad Blood by John Carreyrou: 9780525431992 | PenguinRandomHouse.com: Books",
+      "url": "https://www.penguinrandomhouse.com/books/549478/bad-blood-by-john-carreyrou/"
+    },
+    {
+      "title": "John Carreyrou - Pan Macmillan",
+      "url": "https://www.panmacmillan.com/authors/john-carreyrou/23844"
+    },
+    {
+      "title": "Events leading up to the trial of Theranos founder Elizabeth Holmes By Reuters",
+      "url": "https://www.investing.com/news/economy/events-leading-up-to-the-trial-of-theranos-founder-elizabeth-holmes-2610770"
+    },
+    {
+      "title": "Northern District of California | Elizabeth Holmes Sentenced To More Than 11 Years For Defra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+    },
+    {
+      "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+    },
+    {
+      "title": "USA v. HOLMES 9",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/22/23-1166.pdf#page=9"
+    },
+    {
+      "title": "Who Were the Victims of Elizabeth Holmes' Theranos? | A&E",
+      "url": "https://www.aetv.com/articles/elizabeth-holmes-theranos-victims"
+    },
+    {
+      "title": "Transcript: John Carreyrou on Theranos - The Big Picture",
+      "url": "https://ritholtz.com/2018/07/transcript-john-carreyrou-theranos/"
+    },
+    {
+      "title": "美国最高法院 · Balwani v. United States 案卷 25-1330",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F25-1330.html"
+    },
+    {
+      "title": "霍姆斯辩护律师提交的联邦判后救济动议（2026 年 12 月）",
+      "url": "https://www.kasowitz.com/media/ypepfniw/20261217-elizabeth-holmes-section-2255-motion.pdf#page=8"
+    },
+    {
+      "title": "Elizabeth Holmes and Theranos, Inc.",
+      "url": "https://www.sec.gov/files/litigation/complaints/2018/comp-pr2018-41-theranos-holmes.pdf#page=9"
+    },
+    {
+      "title": "Embattled blood-testing firm Theranos to dissolve: WSJ By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/embattled-bloodtesting-firm-theranos-to-dissolve-wsj-1597880"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "加入《华尔街日报》，先后在布鲁塞尔、巴黎和纽约工作。"
+    ],
+    [
+      "2015",
+      "作为调查美国医疗保险报销问题的报道团队成员获得普利策奖。"
+    ],
+    [
+      "2015.10",
+      "发表 Theranos 调查报道。"
+    ],
+    [
+      "2018",
+      "出版《坏血》。"
+    ],
+    [
+      "2019",
+      "获美国记者新闻自由委员会表彰。"
+    ]
+  ],
+  "works": [
+    [
+      "调查报道",
+      "从前员工访谈进入实验室，追查药店采集的样本经过哪些设备，核对面向消费者的检测承诺。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 非虚构",
+      "title": "Bad Blood · 坏血",
+      "desc": "卡雷鲁以调查者视角记录血检技术、董事会与零售合作的关系。",
+      "url": "https://www.penguinrandomhouse.com/books/549478/bad-blood-by-john-carreyrou/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "杜克大学政治科学与政府学学士。",
+  "headline": "《坏血》作者、调查记者",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:John_Carreyrou_9-12-2019_DSC02013_(48724580882)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "kellywritershouse"
+  },
+  "pic": "portraits/john-carreyrou.jpg"
+}

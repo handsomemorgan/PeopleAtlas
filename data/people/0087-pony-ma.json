@@ -1,0 +1,76 @@
+{
+  "name": "Pony Ma",
+  "zh": "马化腾",
+  "hub": "深圳",
+  "org": "Tencent",
+  "orgZh": "腾讯",
+  "role": "主要创始人、董事会主席兼首席执行官",
+  "field": "互联网",
+  "summary": "他从网络寻呼系统开发走向即时通信，带领腾讯先后进入网络游戏、移动社交和企业服务。",
+  "education": "深圳大学计算机及应用专业学士。",
+  "focus": "毕业后在润迅从事互联网寻呼系统研发。1998 年与张志东等人创办腾讯，最初以 QQ 建立用户联系，后来叠加增值服务和游戏业务。智能手机时代，微信团队从即时通信拓展到支付、公众号和小程序。",
+  "timeline": [
+    [
+      "1993",
+      "从深圳大学毕业。"
+    ],
+    [
+      "1998",
+      "共同创办腾讯。"
+    ],
+    [
+      "1999",
+      "推出 OICQ。"
+    ],
+    [
+      "2004",
+      "腾讯在港交所上市。"
+    ],
+    [
+      "2018",
+      "组织调整，强调产业互联网。"
+    ]
+  ],
+  "works": [
+    [
+      "QQ",
+      "将实时通信与网络身份、社群及增值服务结合。"
+    ],
+    [
+      "腾讯产业互联网",
+      "把云计算、企业通信和数据服务用于产业客户。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "MA Huateng (Pony Ma) - Tencent",
+      "url": "https://www.tencent.com/team/ma-huateng-pony-ma/"
+    },
+    {
+      "title": "A Letter from Pony Ma: Tencent is an Enabler - Tencent",
+      "url": "https://www.tencent.com/pony-ma-tencent-is-an-enabler-and-connector-for-tech-for-good/"
+    },
+    {
+      "title": "Pony Ma: Consumer, Business and Society - The CBS Trinity - Tencent",
+      "url": "https://www.tencent.com/zh-cn/pony-ma-consumer-business-and-society-the-cbs-trinity/"
+    }
+  ],
+  "other": [
+    "China Motion Telecom"
+  ],
+  "slug": "pony-ma",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%8C%96%E8%85%BE_Pony_Ma_2019.jpg",
+    "license": "CC BY 3.0",
+    "by": "中国新闻网",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/pony-ma.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    183,
+    184
+  ],
+  "photo": null
+}

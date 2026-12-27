@@ -1,0 +1,176 @@
+{
+  "id": 166,
+  "name": "Netflix",
+  "zh": "奈飞",
+  "other": [],
+  "hub": "valley",
+  "city": "洛斯盖图斯",
+  "field": "流媒体娱乐",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "装在红信封里的订阅生意如何跨过宽带时代",
+  "story": "邮寄 DVD 让奈飞先解决了选片、推荐和按月付费的问题。宽带普及后，观众能即点即看，内容版权却需要逐个市场谈判。自制和本地制作给了奈飞更多掌控发行窗口的能力，也让它承担拍摄前就要投入的大笔成本。",
+  "refs": [
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Reed Hastings | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reed-hastings/"
+    },
+    {
+      "title": "奈飞｜2026 年 4 月披露不参加连任选举",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+    },
+    {
+      "title": "Netflix Is Now Available Around the World - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-is-now-available-around-the-world"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-dvd-the-final-season"
+    },
+    {
+      "title": "Netflix - Environmental, Social & Governance - Leadership & Directors - Person Details",
+      "url": "https://ir.netflix.net/governance/Leadership-and-directors/person-details/default.aspx?ItemId=f23c3a43-5633-46e9-a77f-a58e28893a50"
+    },
+    {
+      "title": "Netflix Declines to Raise Offer for Warner Bros. - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros"
+    },
+    {
+      "title": "Netflix.com Transforms DVD Business Eliminating Late Fees and Due Dates From Movie Rentals -…",
+      "url": "https://about.netflix.com/en/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from"
+    },
+    {
+      "title": "Our Newest Plan - Now Available From $6.99 a Month - About Netflix",
+      "url": "https://about.netflix.com/en/news/our-newest-plan-now-available-us"
+    },
+    {
+      "title": "奈飞 · 2026 年第三季度股东信",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf#page=1"
+    }
+  ],
+  "links": [
+    167,
+    274,
+    267,
+    105,
+    247,
+    201,
+    352,
+    354
+  ],
+  "metric": "2023 年 9 月 29 日 · 最后一批 DVD 寄出",
+  "cast": [
+    {
+      "slug": "reed-hastings",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，推动从邮寄影碟到流媒体和订阅制的转型。"
+    },
+    {
+      "slug": "marc-randolph",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，负责早期产品试验、获客和租赁网站。"
+    },
+    {
+      "slug": "ted-sarandos",
+      "kind": "*",
+      "role": "从内容采购和原创制作走向联席 CEO，主导独家剧集和全球内容布局。"
+    },
+    {
+      "slug": "greg-peters",
+      "kind": "*",
+      "role": "曾负责产品、国际拓展和运营，2023 年起任联席 CEO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "里德·哈斯廷斯和马克·伦道夫创办公司，测试通过邮件出租 DVD。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "推出按月订阅，弱化每次租片单付和逾期费用。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "开始提供串流播放，逐渐摆脱光盘库存和往返邮寄。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "推出《纸牌屋》，用独家剧集吸引并留住订阅者。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "服务扩展至全球 190 个国家和地区，开始大规模投资本地内容。",
+      "refs": [
+        5,
+        4
+      ]
+    },
+    {
+      "date": "2022.11",
+      "text": "在 12 个国家推出带广告的低价订阅方案。广告主开始为观众观看内容的部分费用付费。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023.01",
+      "text": "格雷格·彼得斯与泰德·萨兰多斯共同担任 CEO，哈斯廷斯转任执行董事长。",
+      "refs": [
+        7,
+        3
+      ]
+    },
+    {
+      "date": "2023.09.29",
+      "text": "寄出最后一批 DVD，结束持续约四分之一世纪的邮寄租片业务。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "奈飞拒绝上调收购华纳兄弟相关资产的报价，表示新价格超出公司认为有吸引力的范围。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "哈斯廷斯通知董事会，不再参加当年董事连任选举。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "三季度收入约 129 亿美元，同比增长 12%。营业利润率从上年同期的 28.2% 升至 34.6%，公司指出部分费用确认时间也影响了当季表现。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

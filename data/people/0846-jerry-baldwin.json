@@ -1,0 +1,117 @@
+{
+  "slug": "jerry-baldwin",
+  "name": "Jerry Baldwin",
+  "zh": "杰里·鲍德温",
+  "role": "联合创始人，参与早期烘焙、零售与门店经营。",
+  "org": "Starbucks",
+  "orgZh": "星巴克",
+  "field": "餐饮零售",
+  "hub": "西雅图",
+  "summary": "鲍德温和同伴在西雅图开第一家星巴克时，主要想解决买不到优质深烘焙咖啡豆的问题。他们向阿尔弗雷德·皮特学习烘焙。后来他参与经营 Peet’s，星巴克门店和商标则转给了更重视现场饮用体验的舒尔茨团队。",
+  "oids": [
+    126
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Baldwin, Jerry. Papers – UC Davis Library",
+      "url": "https://library.ucdavis.edu/archives-and-special-collections/collection/baldwin-jerry-papers/"
+    },
+    {
+      "title": "Our Founders - About Starbucks",
+      "url": "https://about.starbucks.com/history/our-founders/"
+    },
+    {
+      "title": "Coffee Kings - May 2020 - USF Magazine | University of San Francisco",
+      "url": "https://www.usfca.edu/magazine/may-2020/features/coffee-kings"
+    },
+    {
+      "title": "Starbucks Company Timeline",
+      "url": "https://stories.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+    },
+    {
+      "title": "Starbucks names Brian Niccol as Chairman and Chief Executive Officer",
+      "url": "https://about.starbucks.com/press/2024/starbucks-names-brian-niccol-as-chairman-and-chief-executive-officer/"
+    },
+    {
+      "title": "Message from Brian: Mellody Hobson to retire from Starbucks Board",
+      "url": "https://about.starbucks.com/press/2025/message-from-brian-mellody-hobson-to-retire-from-starbucks-board/"
+    },
+    {
+      "title": "Gratitude and appreciation to Mellody Hobson as she steps down from the Starbucks board",
+      "url": "https://about.starbucks.com/stories/2025/gratitude-and-appreciation-to-mellody-hobson-as-she-steps-down-from-the-starbucks-board/"
+    },
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "Company Factsheet - Reference - 2007-SEP-18 - FINAL.doc",
+      "url": "https://about.starbucks.com/uploads/2026/01/AboutUs-Company-Profile-Jan-2026.pdf#page=2"
+    },
+    {
+      "title": "星巴克 · 公司发展年表",
+      "url": "https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=2"
+    },
+    {
+      "title": "Starbucks and Boyu Capital Finalize Joint Venture to Accelerate Long Term Growth in China",
+      "url": "https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/"
+    },
+    {
+      "title": "Starbucks Coffee Company - Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+      "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx"
+    }
+  ],
+  "timeline": [
+    [
+      "1971",
+      "与戈登·鲍克和泽夫·西格尔共同创立星巴克。"
+    ],
+    [
+      "创业初期",
+      "跟随皮特学习烘焙，门店最初也由其供应熟豆。"
+    ],
+    [
+      "1984",
+      "开始担任 Peet’s Coffee 总裁。"
+    ],
+    [
+      "1987",
+      "星巴克品牌和门店出售给 Il Giornale。"
+    ],
+    [
+      "2001",
+      "结束 Peet’s 总裁任期。"
+    ]
+  ],
+  "works": [
+    [
+      "烘焙零售",
+      "把豆种、烘焙程度和家庭冲煮知识带入早期门店。"
+    ],
+    [
+      "品牌分流",
+      "在星巴克出售后继续经营以深烘焙著称的 Peet’s。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 加州大学戴维斯分校",
+      "title": "Jerry Baldwin 的咖啡行业经历",
+      "desc": "保存早期星巴克与 Peet’s 两段经营历史的个人叙述。",
+      "url": "https://library.ucdavis.edu/archives-and-special-collections/collection/baldwin-jerry-papers/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "星巴克联合创始人、Peet’s 前总裁",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jerry_Baldwin_UC_Davis_2024.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "UC Davis College of Engineering"
+  },
+  "pic": "portraits/jerry-baldwin.jpg"
+}

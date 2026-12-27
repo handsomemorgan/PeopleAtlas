@@ -1,0 +1,110 @@
+{
+  "slug": "william-barclay-peat",
+  "name": "William Barclay Peat",
+  "zh": "威廉·皮特",
+  "role": "执掌英国早期事务所，KPMG 名称中 P 的来源。",
+  "org": "KPMG",
+  "orgZh": "毕马威",
+  "field": "审计与咨询",
+  "hub": "伦敦 · 阿姆斯特丹",
+  "summary": "皮特在伦敦一家会计师事务所从年轻雇员升为负责人。他把自己的名字放进事务所名称，随后参与英国会计行业自律，并与纽约的会计师建立合作。一个客户在大西洋两岸都有业务时，两地伙伴便可协同审查账目。",
+  "oids": [
+    146
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/tr/en/about/our-history1.html"
+    },
+    {
+      "title": "Timeline of the history of ICAEW and the accountancy profession | ICAEW",
+      "url": "https://www.icaew.com/library/historical-resources/timeline"
+    },
+    {
+      "title": "Our history",
+      "url": "https://kpmg.com/al/en/about/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/am/en/about/our-history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/sg/en/about/overview/history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/mk/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/id/en/about/our-history.html"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "Markus Braun - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Markus%2520Braun/00/31560"
+    },
+    {
+      "title": "KPMG and Microsoft enter landmark agreement",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2023/07/kpmg-and-microsoft-enter-landmark-agreement.html"
+    },
+    {
+      "title": "KPMG delivers 4.3% rise in global revenues to US$42.1 billion",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1870",
+      "开始在后来由他执掌的伦敦事务所工作。"
+    ],
+    [
+      "1891",
+      "接任负责人，更名为 William Barclay Peat & Co.。"
+    ],
+    [
+      "1906—1908",
+      "担任英格兰及威尔士特许会计师协会会长。"
+    ],
+    [
+      "1911",
+      "与罗杰·米切尔相识，推动跨大西洋合作。"
+    ]
+  ],
+  "works": [
+    [
+      "专业标准",
+      "以行业协会会长身份参与会计职业治理。"
+    ],
+    [
+      "国际服务",
+      "与美国伙伴协作，为跨境客户提供会计服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "行业年表 · ICAEW",
+      "title": "英国会计行业的专业化",
+      "desc": "可查阅事务所与协会负责人任期。",
+      "url": "https://www.icaew.com/library/historical-resources/timeline",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "英国特许会计师、毕马威前身负责人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:William_Barclay_Peat_(1852-1936).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/william-barclay-peat.jpg"
+}

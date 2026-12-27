@@ -1,0 +1,153 @@
+{
+  "id": 37,
+  "name": "Bridgewater Associates",
+  "zh": "桥水基金",
+  "other": [],
+  "hub": "street",
+  "city": "韦斯特波特",
+  "field": "宏观投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "先区分风险来源，再分配资金",
+  "story": "桥水早期给企业提供汇率、利率和商品风险研究，后来把判断做成可反复检验的交易规则。纯阿尔法试图从相对价格变化赚钱，全天候组合则平衡增长与通胀变化带来的风险。两个目标分开后，客户可以单独决定承担多少主动风险。",
+  "refs": [
+    {
+      "title": "Our Founder",
+      "url": "https://www.bridgewater.com/our-founder"
+    },
+    {
+      "title": "Bridgewater’s Completed Transition",
+      "url": "https://www.bridgewater.com/people/bridgewaters-completed-transition"
+    },
+    {
+      "title": "The All Weather Story",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    },
+    {
+      "title": "Bridgewater founder Ray Dalio sells remaining stake in hedge fund, letter says By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/bridgewater-founder-ray-dalio-sells-remaining-stake-in-hedge-fund-letter-says-4164626"
+    },
+    {
+      "title": "Nir Bar Dea — Bridgewater Associates",
+      "url": "https://www.bridgewater.com/people/nir-bar-dea"
+    },
+    {
+      "title": "People — Bridgewater Associates",
+      "url": "https://www.bridgewater.com/people"
+    },
+    {
+      "title": "providing attractive, relatively stable returns. The strategy was and is passive: in other w…",
+      "url": "https://www.bridgewater.com/resources/all-weather-story.pdf#page=3"
+    },
+    {
+      "title": "LEADERS · 桥水的两大投资策略与组织发展",
+      "url": "https://www.leadersmag.com/issues/2010.3_Jul/PDFs/Bridgewater-Associates-Principles-An-Interview-with-Ray-Dalio.pdf#page=1"
+    },
+    {
+      "title": "ALLW: State Street® Bridgewater® All Weather® ETF",
+      "url": "https://www.ssga.com/us/en/institutional/etfs/state-street-bridgewater-all-weather-etf-allw"
+    },
+    {
+      "title": "Bridgewater’s Greg Jensen Calls for Regulating AI Firms Like Systemically Important Banks",
+      "url": "https://www.bridgewater.com/bridgewaters-greg-jensen-calls-for-regulating-ai-firms-like-systemically-important-banks"
+    }
+  ],
+  "links": [
+    196,
+    97,
+    49,
+    193,
+    322,
+    75
+  ],
+  "metric": "1996 年 · 全天候组合形成",
+  "cast": [
+    {
+      "slug": "ray-dalio",
+      "kind": "^",
+      "role": "创办桥水，发展宏观研究和规则化投资方法，分阶段交出管理权与持股。"
+    },
+    {
+      "slug": "bob-prince",
+      "kind": "*",
+      "role": "联席投资主管，参与创建全天候组合，研究经济环境与资产风险的关系。"
+    },
+    {
+      "slug": "greg-jensen",
+      "kind": "*",
+      "role": "联席投资主管，负责主动宏观策略并推动机器学习研究。"
+    },
+    {
+      "slug": "karen-karniol-tambour",
+      "kind": "*",
+      "role": "联席投资主管，参与组合构建和可持续投资研究。"
+    },
+    {
+      "slug": "nir-bar-dea",
+      "kind": "+",
+      "role": "负责机构运营与管理层交接，后出任 CEO，组织投资委员会以外的公司决策。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1975",
+      "text": "达利欧在纽约创办桥水，为企业客户分析市场风险。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "世界银行委托管理 500 万美元，桥水开始直接替机构客户管理固定收益资产。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "推出 Pure Alpha，把不同市场的主动交易组合在一起。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "达利欧、鲍勃·普林斯和格雷格·詹森等人设计全天候组合，按增长与通胀环境分散风险。最初的用途是管理达利欧的信托资产。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2022.10.04",
+      "text": "管理权和投资监督职责完成交接，创始人退出日常决策。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025.03.05",
+      "text": "道富与桥水合作的全天候 ETF（ALLW）成立。投资者可以通过交易所持有采用这一资产配置思路的基金。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "桥水在致客户信中披露已回购达利欧剩余股权。交出日常管理权与退出持股相隔近三年。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.09.17",
+      "text": "联席投资主管格雷格·詹森公开呼吁，监管大型 AI 企业时应借鉴对具有系统重要性银行的监管。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

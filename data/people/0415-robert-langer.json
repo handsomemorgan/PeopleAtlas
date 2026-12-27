@@ -1,0 +1,307 @@
+{
+  "slug": "robert-langer",
+  "name": "Robert Langer",
+  "zh": "罗伯特·兰格",
+  "role": "麻省理工学院教授，参与科学创立和早期技术评估，连接学术研究与产业开发。",
+  "org": "Moderna",
+  "orgZh": "莫德纳",
+  "field": "生物医药",
+  "hub": "剑桥 · 马萨诸塞州",
+  "summary": "兰格在化学工程和医学之间工作，研究材料能怎样用于药物递送及组织工程。他在麻省理工学院培养工程师，也长期参与创办企业和担任科学顾问。Moderna 是其中一项由产业投资者和高校研究人员共同发起的项目。",
+  "oids": [
+    338,
+    341
+  ],
+  "other": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Robert Langer | Lemelson",
+      "url": "https://lemelson.mit.edu/resources/robert-langer"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Robert S. Langer | Institute for Medical Engineering & Science",
+      "url": "https://imes.mit.edu/people/langer-robert"
+    },
+    {
+      "title": "2026 Moderna NPS",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000130817926000081/mrna-courtesy-pdf.pdf#page=14"
+    },
+    {
+      "title": "Our Story - Moderna",
+      "url": "https://www.modernatx.com/about-us/our-story"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Moderna | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/companies/moderna"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Investor FAQs - Moderna",
+      "url": "https://investors.modernatx.com/investor-faqs"
+    },
+    {
+      "title": "美国 FDA · Moderna 新冠疫苗紧急使用授权审查",
+      "url": "https://www.fda.gov/media/161554/download#page=5"
+    },
+    {
+      "title": "美国 FDA · Spikevax 首次批准日期",
+      "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125752&event=productdetails"
+    },
+    {
+      "title": "MRESVIA | FDA",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/mresvia"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "FDA · 2025 年 5 月 30 日产品批准函",
+      "url": "https://www.fda.gov/media/186740/download#page=1"
+    },
+    {
+      "title": "Quarterly Results - Moderna",
+      "url": "https://investors.modernatx.com/quarterly-results"
+    },
+    {
+      "title": "Moderna · 2026 年第三季度 10-Q 报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1970",
+      "从康奈尔大学化学工程专业毕业。"
+    ],
+    [
+      "1974",
+      "获麻省理工学院化学工程科学博士。"
+    ],
+    [
+      "1970年代中期",
+      "开始研究高分子材料在医学上的用途。"
+    ],
+    [
+      "1989",
+      "当选美国医学研究院成员。"
+    ],
+    [
+      "1998",
+      "获莱梅尔森－麻省理工学院奖。"
+    ],
+    [
+      "2006",
+      "获美国国家科学奖章。"
+    ],
+    [
+      "2010",
+      "参与创办 Moderna。"
+    ],
+    [
+      "2011",
+      "获美国国家技术与创新奖章。"
+    ]
+  ],
+  "works": [
+    [
+      "材料与医药",
+      "在工程学院长期研究材料和医学的交叉问题，包括药物递送及组织工程。"
+    ],
+    [
+      "成果转化",
+      "通过学生创业、专利和科学顾问工作，把实验室发现与需要多年资金支持的产业项目联系起来。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "发明人档案",
+      "title": "材料科学与医学的交会",
+      "desc": "莱梅尔森项目介绍兰格怎样选择化学工程、开展跨学科研究并进入发明创业领域。",
+      "url": "https://lemelson.mit.edu/resources/robert-langer",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "康奈尔大学化学工程学士，麻省理工学院化学工程科学博士。",
+  "focus": "化学工程、科学创业",
+  "headline": "麻省理工学院教授、Moderna 科学创始人",
+  "direct": 4
+}

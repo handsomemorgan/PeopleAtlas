@@ -1,0 +1,168 @@
+{
+  "id": 291,
+  "name": "Revolut",
+  "zh": "Revolut 数字银行",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "换汇卡走向银行要跨几道门槛",
+  "story": "旅行者先用 Revolut 处理跨币种消费。账户、企业支付和信贷功能增加后，客户资金由哪家实体持有、适用哪个国家的监管就变得重要。英国业务从电子货币服务走向银行的过程，与立陶宛实体取得牌照的过程分属不同时间线。",
+  "refs": [
+    {
+      "title": "EN_RBUAB_Annual report and financial statements_2025",
+      "url": "https://assets.revolut.com/pdf/RBUAB_Annual_Financial_Report_2025_EN.pdf#page=4"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2023",
+      "url": "https://assets.revolut.com/pdf/annualreport2023.pdf#page=74"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2023",
+      "url": "https://assets.revolut.com/pdf/annualreport2023.pdf#page=21"
+    },
+    {
+      "title": "Is Revolut a fully licensed bank in the UK? Here’s what's changed | Revolut United Kingdom",
+      "url": "https://www.revolut.com/en-GB/blog/post/is-revolut-a-fully-licensed-bank-in-the-uk/"
+    },
+    {
+      "title": "Revolut Launches UK Bank | Revolut United Kingdom",
+      "url": "https://www.revolut.com/news/revolut_launches_uk_bank/"
+    },
+    {
+      "title": "Revolut reports record profit of $2.3bn for 2025 as revenue surges to $6bn | Revolut Germany",
+      "url": "https://www.revolut.com/en-DE/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/"
+    },
+    {
+      "title": "Vlad Yatsenko - Balderton Capital",
+      "url": "https://www.balderton.com/team/vlad-yatsenko/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "Donato Lucia | VP of Technology, Revolut | Top 30 EMEA CTO",
+      "url": "https://www.neonriver.com/donato-lucia/"
+    },
+    {
+      "title": "Revolut receives French banking licence | Revolut United States",
+      "url": "https://www.revolut.com/en-US/news/revolut_receives_french_banking_licence/"
+    },
+    {
+      "title": "Revolut completes fundraising process establishing $115 billion valuation | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2025",
+      "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+    },
+    {
+      "title": "Revolut co-founder steps down from CTO role",
+      "url": "https://businesscloud.co.uk/news/revolut-co-founder-steps-down-from-cto-role/"
+    },
+    {
+      "title": "Revolut receives UK banking licence | Revolut United Kingdom",
+      "url": "https://www.revolut.com/news/revolut_receives_uk_banking_licence/"
+    }
+  ],
+  "links": [
+    292,
+    295,
+    289,
+    213,
+    325,
+    321,
+    217
+  ],
+  "metric": "2026 年 11 月个人客户超过 8,000 万",
+  "cast": [
+    {
+      "slug": "nik-storonsky",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，从旅行换汇切入，推动产品扩展和不同市场的牌照申请。"
+    },
+    {
+      "slug": "vlad-yatsenko",
+      "kind": "*",
+      "role": "联合创始人，曾任 CTO，带队搭建账户与支付系统。2026 年 7 月转为非执行董事。"
+    },
+    {
+      "slug": "donato-lucia",
+      "kind": "+",
+      "role": "技术副总裁，2026 年 7 月接手全球工程团队，负责核心银行系统的建设。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "两位创始人在伦敦推出数字金融服务，最初聚焦跨境用卡与换汇。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "立陶宛实体取得专门银行牌照，为欧洲银行业务打下基础。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "立陶宛银行实体获得完整银行牌照。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2024.07.25",
+      "text": "宣布获英国附带限制的银行授权，进入正式营业前的筹备阶段。",
+      "refs": [
+        5,
+        14
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "集团年度业绩显示个人客户数达到 6,830 万。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "3 月，Revolut Bank UK 正式启动，获准在英国提供银行账户和接受存款。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "联合创始人亚岑科离开日常技术管理，卢恰接手全球工程团队。",
+      "refs": [
+        7,
+        13,
+        9
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "获得法国银行牌照，计划在巴黎设立西欧总部。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "完成新一轮融资，交易对应估值 1,150 亿美元。公司披露全球个人客户超过 8,000 万。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

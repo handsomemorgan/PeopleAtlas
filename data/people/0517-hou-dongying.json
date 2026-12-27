@@ -1,0 +1,127 @@
+{
+  "slug": "hou-dongying",
+  "name": "Hou Dongying",
+  "zh": "侯东迎",
+  "role": "早期发起人之一，曾在电信行业工作，参与组建深圳的寻呼服务网络。",
+  "org": "China Motion Telecom",
+  "orgZh": "润迅通信",
+  "field": "通信基础设施",
+  "hub": "深圳",
+  "summary": "侯东迎早年在广州和深圳管理电信业务，随后参与创办润迅。深圳的寻呼业务和香港上市公司是两条相关的经营线索。他在后者担任主席，统筹战略。其后涉及上市公司及附属公司顾问费的案件，终审改变了原判罪名。",
+  "oids": [
+    184
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "CM AR Inside-chi",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0708/00989/f109_c.pdf#page=1"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2002/0731/00989/f109_c.pdf#page=1"
+    },
+    {
+      "title": "虚拟运营商：慢了一步等了十年[图] - 综合\\行业分析\\市场 — C114通信网",
+      "url": "https://www.c114.com.cn/market/220/a753795.html"
+    },
+    {
+      "title": "香港特别行政区廉政公署 - 新闻公报 - 上市电讯公司前高层串谋诈骗一千二百万元顾问费被判监四年",
+      "url": "https://www.icac.org.hk/sc/p/press-archive/index_id_4216.html"
+    },
+    {
+      "title": "Hau Tung Ying And Another v Hksar ([2011] 2 HKLRD 782; (2011) 14 HKCFAR 453) - vLex Hong Kon…",
+      "url": "https://vlex.hk/vid/hau-tung-ying-and-845301871"
+    },
+    {
+      "title": "Hau Tung Ying and Another v. HKSAR [FACC 2/2010] | BabelCite",
+      "url": "https://babelcite.com/case/75533"
+    },
+    {
+      "title": "HKSAR v. Hau Tung Ying and Another [CACC 72/2009] | BabelCite",
+      "url": "https://babelcite.com/case/70654"
+    },
+    {
+      "title": "发展历程 — 关于润迅",
+      "url": "https://www.runxun.com/about/history"
+    },
+    {
+      "title": "马化腾：QQ之父-深大关工委",
+      "url": "https://ggw.szu.edu.cn/info/1016/2161.htm"
+    },
+    {
+      "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+      "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+    },
+    {
+      "title": "企业形象展示：润迅通信集团_会议讲座_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/hy/20070726/20363824299.shtml"
+    },
+    {
+      "title": "《马化腾的腾讯帝国》试读：润讯工程师",
+      "url": "https://book.douban.com/reading/10704711/"
+    },
+    {
+      "title": "侯東迎先生，主席，51歲，為集團創辦人及於一九九四年起出任為本公司執行董事兼主席。作為集",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2005/0729/00989/F110_c.pdf#page=2"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2003/0804/00989/f110_c.pdf#page=2"
+    },
+    {
+      "title": "China Motion Telecom International",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0402/ltn20040402060_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在广州电信局任职十余年。"
+    ],
+    [
+      "1985–89",
+      "任深大电话有限公司董事及总经理。"
+    ],
+    [
+      "1992",
+      "参与组建深圳润迅的寻呼业务。"
+    ],
+    [
+      "1994",
+      "起任润迅通信国际执行董事、主席。"
+    ],
+    [
+      "2009",
+      "香港区域法院就顾问费案裁定串谋诈骗罪成立。"
+    ],
+    [
+      "2011.03",
+      "香港终审法院撤销该项定罪，改以盗窃罪定罪。"
+    ]
+  ],
+  "works": [
+    [
+      "早期通信",
+      "在电信合资企业积累管理经验，随后与杨军等人合作经营无线寻呼服务。"
+    ],
+    [
+      "公司治理",
+      "曾在润迅通信国际担任主席兼联席行政总裁，负责集团发展策略和公司政策。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2011 · 终审判决",
+      "title": "Hau Tung Ying and Another v. HKSAR",
+      "desc": "终审法院刑事上诉案 2010 年第 2、3 号，说明原审采用的定罪基础、程序争议和替代定罪。",
+      "url": "https://babelcite.com/case/75533",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "中山大学物理学学士，香港科技大学高级管理人员国际工商管理硕士。",
+  "headline": "润迅早期创办人、润迅通信国际前主席",
+  "direct": 7
+}

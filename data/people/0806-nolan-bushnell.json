@@ -1,0 +1,109 @@
+{
+  "slug": "nolan-bushnell",
+  "name": "Nolan Bushnell",
+  "zh": "诺兰·布什内尔",
+  "role": "联合创始人，组织早期投币游戏业务，随后将公司出售给华纳。",
+  "org": "Atari",
+  "orgZh": "雅达利",
+  "field": "电子游戏",
+  "hub": "森尼韦尔",
+  "summary": "布什内尔想把昂贵计算机上才能玩的游戏搬进街机厅。团队先做出投币机器 Computer Space，随后创立雅达利，让奥尔康试制更容易上手的双人游戏。退出雅达利的经营后，他继续尝试把电子游戏与家庭餐饮结合。",
+  "oids": [
+    202
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Nolan Bushnell - CHM",
+      "url": "https://computerhistory.org/profile/nolan-bushnell-fellow/"
+    },
+    {
+      "title": "Oral History of Nolan Bushnell - YouTube",
+      "url": "https://www.youtube.com/watch?v=izYWqhUGBGA"
+    },
+    {
+      "title": "Atari, Inc. | Selling the Computer Revolution | Computer History Museum",
+      "url": "https://www.computerhistory.org/brochures/a-c/atari-inc/"
+    },
+    {
+      "title": "Chuck E. Cheese History: Founded 1977 | 450+ Locations Today",
+      "url": "https://www.chuckecheese.com/our-history/"
+    },
+    {
+      "title": "Atari sold to Warner Communications – Atari®",
+      "url": "https://atari.com/pages/atari-sold-to-warner-communications"
+    },
+    {
+      "title": "History – Atari®",
+      "url": "https://atari.com/pages/history"
+    },
+    {
+      "title": "finding aid template",
+      "url": "https://museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Atari-design-concept-sketches_053018.pdf#page=2"
+    },
+    {
+      "title": "URD 2025 03 - VEN",
+      "url": "https://atari-investisseurs.fr/wp-content/uploads/2025/07/ATARI-URD-FY2024-25_DEF.pdf#page=8"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "雅达利 · 品牌收购与授权沿革",
+      "url": "https://atari.com/pages/copy-of-atari-corporation-releases-the-7800-prosystem-more"
+    }
+  ],
+  "timeline": [
+    [
+      "求学",
+      "在犹他大学学习电气工程。"
+    ],
+    [
+      "早期",
+      "与达布尼合作开发投币街机 Computer Space。"
+    ],
+    [
+      "1972",
+      "两人创办雅达利，聘请奥尔康，推出 Pong。"
+    ],
+    [
+      "1976",
+      "华纳收购雅达利，为家用游戏系统开发提供资金。"
+    ],
+    [
+      "1977",
+      "创办后来成为 Chuck E. Cheese 的家庭娱乐餐厅。"
+    ]
+  ],
+  "works": [
+    [
+      "街机经营",
+      "把硬件造价、玩家第一次上手所需的时间和单台机器的投币收入放在一起考虑。"
+    ],
+    [
+      "家庭娱乐",
+      "把餐厅、游艺机和现场娱乐放进同一场所。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 计算机历史博物馆",
+      "title": "Oral History of Nolan Bushnell",
+      "desc": "布什内尔回顾早期合作、雅达利的组建和首次商业化尝试。",
+      "url": "https://www.youtube.com/watch?v=izYWqhUGBGA",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "雅达利联合创始人、Chuck E. Cheese 创办人",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nolan_Bushnell_2013.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Tech Cocktail"
+  },
+  "pic": "portraits/nolan-bushnell.jpg"
+}

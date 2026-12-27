@@ -1,0 +1,99 @@
+{
+  "slug": "barry-downey",
+  "name": "Barry Downey",
+  "zh": "巴里·唐尼",
+  "role": "原董事，就与无证经营资金转移业务相关的哥伦比亚特区罪名认罪。",
+  "org": "e-gold",
+  "orgZh": "电子黄金 e-gold",
+  "field": "数字支付",
+  "hub": "佛罗里达州",
+  "summary": "唐尼有律师执业背景，也是 e-gold 的主要董事之一。与公司负责人杰克逊的认罪内容不同，他承认的是未经许可经营资金转移业务所涉的哥伦比亚特区罪名。律师纪律程序另有案卷。",
+  "oids": [
+    368
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "DCCA Opinion No. 08-BG-1160: In re Barry Downey",
+      "url": "https://www.dccourts.gov/sites/default/files/pdf-opinions/08-BG-1160.PDF#page=2"
+    },
+    {
+      "title": "美国司法部 · 2007 年 e-gold 案起诉公告",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2007/egoldIndict.htm"
+    },
+    {
+      "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+      "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+    },
+    {
+      "title": "The company made an attempt to return l",
+      "url": "https://www.resistance.money/research/library/to%20be%20organised%20better/Competition%20and%20Inflation/History%20of%20Digital%20Currency.pdf#page=83"
+    },
+    {
+      "title": "Bullion and Bandits: The Improbable Rise and Fall of E-Gold | WIRED",
+      "url": "https://www.wired.com/2009/06/e-gold/"
+    },
+    {
+      "title": "Pearson · 电子黄金的运营、关停及支付史背景",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780789753243/samplepages/9780789753243.pdf#page=15"
+    },
+    {
+      "title": "美国司法部 · 2008 年公司及董事各自认罪的内容",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/egoldPlea.pdf#page=1"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2012 年账户处置裁定",
+      "url": "https://www.justice.gov/archive/usao/md/news/2012/Morethan10.8MillioninE-GoldAccountsTraceabletoCriminalOffensestoBeForfeiteda2012_template.html"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2014 年资产没收与返还",
+      "url": "https://www.justice.gov/archive/usao/md/news/2014/Over56.6MillionForfeitedInE-GoldAccountsInvolvedInCriminalOffenses.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "作为律师在哥伦比亚特区执业。"
+    ],
+    [
+      "2007.04",
+      "美国司法部公布对公司及相关董事的起诉。"
+    ],
+    [
+      "2008.07.21",
+      "就无证经营相关地方罪名认罪。"
+    ],
+    [
+      "2008",
+      "获判三年缓刑和社区服务。"
+    ],
+    [
+      "其后",
+      "哥伦比亚特区上诉法院审查与其律师资格有关的纪律事项。"
+    ]
+  ],
+  "works": [
+    [
+      "董事职责",
+      "在数字支付项目中参与企业治理。"
+    ],
+    [
+      "执业记录",
+      "刑事认罪后又面临律师执业资质问题。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "法院文件",
+      "title": "认罪后的律师执业程序",
+      "desc": "哥伦比亚特区上诉法院记录认罪与纪律程序的衔接。",
+      "url": "https://www.dccourts.gov/sites/default/files/pdf-opinions/08-BG-1160.PDF#page=2",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "法律服务、企业治理",
+  "headline": "e-gold 原董事、律师",
+  "direct": 4
+}

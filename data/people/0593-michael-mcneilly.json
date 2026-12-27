@@ -1,0 +1,107 @@
+{
+  "slug": "michael-mcneilly",
+  "name": "Michael McNeilly",
+  "zh": "迈克尔·麦克尼利",
+  "role": "创办公司，从晶圆加工所需的反应设备做起。",
+  "org": "Applied Materials",
+  "orgZh": "应用材料",
+  "field": "半导体设备",
+  "hub": "圣克拉拉",
+  "summary": "在晶圆厂里，化学品的纯度和送入反应室的方式都会改变产品质量。麦克尼利先向半导体厂供给超高纯化学品，随后把创业重点移到处理这些材料的设备上。",
+  "oids": [
+    30
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Oral History Interview: Michael McNeilly | SEMI",
+      "url": "https://www.semi.org/en/Oral-History-Interview-Michael-McNeilly"
+    },
+    {
+      "title": "Michael (Mike) A. McNeilly SEMI oral history interview",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/05/102746357-05-01-acc.pdf#page=2"
+    },
+    {
+      "title": "Michael McNeilly Obituary (2005) - San Jose, CA - Mercury News",
+      "url": "https://www.legacy.com/us/obituaries/mercurynews/name/michael-mcneilly-obituary?id=26280878"
+    },
+    {
+      "title": "Frequently Asked Questions",
+      "url": "https://www.appliedmaterials.com/us/en/frequently-asked-questions.html"
+    },
+    {
+      "title": "About",
+      "url": "https://www.appliedmaterials.com/content/applied-materials/us/en/about"
+    },
+    {
+      "title": "应用材料 · 公司创立、Precision 5000 系列及产品历程",
+      "url": "https://ir.appliedmaterials.com/static-files/4accbab3-467e-4f41-b6dc-c80dbd739cc9#page=2"
+    },
+    {
+      "title": "Applied Materials Completes Acquisition of Varian Semiconductor Equipment Associates | Appli…",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-completes-acquisition-varian-semiconductor/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Organized in 1967, Appli",
+      "url": "https://ir.appliedmaterials.com/static-files/6b384dbf-677e-46d0-9fd0-e3ebf3c160a9#page=2"
+    },
+    {
+      "title": "应用材料 · 合资公司 AKT 及平板显示业务",
+      "url": "https://ir.appliedmaterials.com/static-files/bccb9afb-8253-4b74-85ef-2f8234013390#page=6"
+    },
+    {
+      "title": "Applied Materials Announces Samsung Electronics Will Join the New, Multibillion-Dollar EPIC…",
+      "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/021126-applied-materials-announces-samsung-electronics-will-join-new-epic-center.html"
+    },
+    {
+      "title": "Applied Materials Announces Fourth Quarter and Fiscal Year 2026 Results | Applied Materials",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在联合碳化物公司有机硅部门工作。"
+    ],
+    [
+      "25岁",
+      "参与创办 Apogee Chemicals，供应高纯化学品及输送系统。"
+    ],
+    [
+      "1967",
+      "创办应用材料公司。"
+    ],
+    [
+      "2005",
+      "去世，享年 66 岁。"
+    ]
+  ],
+  "works": [
+    [
+      "设备创业",
+      "从化学品供应端转向薄膜制备所需的工艺设备，参与形成独立的半导体设备供应商群体。"
+    ],
+    [
+      "后续创业",
+      "SEMI 的口述史介绍记录了他先后创办的 14 家高技术企业。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 计算机历史博物馆",
+      "title": "Michael McNeilly 访谈记录",
+      "desc": "从联合碳化物公司的原料业务说起，回忆创业团队怎样判断半导体设备市场。",
+      "url": "https://archive.computerhistory.org/resources/access/text/2012/05/102746357-05-01-acc.pdf#page=2",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "应用材料创办人",
+  "direct": 3,
+  "deceased": true
+}

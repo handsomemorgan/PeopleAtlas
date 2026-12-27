@@ -1,0 +1,184 @@
+{
+  "slug": "john-j-ray-iii",
+  "name": "John J. Ray III",
+  "zh": "约翰·雷三世",
+  "role": "破产后接任的重组负责人，组织追查资产和债权清偿。",
+  "org": "FTX",
+  "orgZh": "FTX 交易所",
+  "field": "数字资产",
+  "hub": "拿骚",
+  "summary": "约翰·雷三世专门接手陷入财务危机的企业，早年参与安然破产后的清算。FTX 申请破产时，他接任负责人，需要先确认哪些实体拥有资产、哪些客户享有请求权，才能讨论如何分配财产。",
+  "oids": [
+    253,
+    251
+  ],
+  "other": [
+    "Enron"
+  ],
+  "sources": [
+    {
+      "title": "Testimony of Mr. John J. Ray III",
+      "url": "https://www.desilvalawoffices.com/documents/Testimony-of-John-Ray-before-the-House-12.13.22.pdf#page=1"
+    },
+    {
+      "title": "'Never in my career have I seen such a complete failure of corporate controls', says John J…",
+      "url": "https://hackernoon.com/never-in-my-career-have-i-seen-such-a-complete-failure-of-corporate-controls-says-john-j-ray-iii"
+    },
+    {
+      "title": "John J. Ray III - FTX | CryptoSlate",
+      "url": "https://cryptoslate.com/people/john-j-ray-iii/"
+    },
+    {
+      "title": "FTX Announces Effective Date and Record Date of January 3, 2025 for its Chapter 11 Plan of R…",
+      "url": "https://www.prnewswire.com/news-releases/ftx-announces-effective-date-and-record-date-of-january-3-2025-for-its-chapter-11-plan-of-reorganization-302332816.html"
+    },
+    {
+      "title": "FTX Commences Initial Distributions to Convenience Class and Sets Next Distribution",
+      "url": "https://www.prnewswire.com/news-releases/ftx-commences-initial-distributions-to-convenience-class-and-sets-next-distribution-302379212.html"
+    },
+    {
+      "title": "FTX Announces Fifth Distribution of Approximately $900 Million to Creditors on July 31, 2026",
+      "url": "https://www.prnewswire.com/news-releases/ftx-announces-fifth-distribution-of-approximately-900-million-to-creditors-on-july-31-2026-302828726.html"
+    },
+    {
+      "title": "Southern District of New York | Samuel Bankman-Fried Sentenced To 25 Years In Prison",
+      "url": "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison"
+    },
+    {
+      "title": "Southern District of New York | United States v. Samuel Bankman-Fried, a/k/a “SBF,” 22 Cr. 6…",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-samuel-bankman-fried-aka-sbf-22-cr-673-lak"
+    },
+    {
+      "title": "Caroline Ellison and Zixiao \"Gary\" Wang",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25617"
+    },
+    {
+      "title": "Caroline Ellison, FTX founder's ex-girlfriend and key witness in his fraud trial, sentenced…",
+      "url": "https://abcnews.com/US/caroline-ellison-ftx-sentence-federal-case/story?id=113940919"
+    },
+    {
+      "title": "U.S. v. Bankman-Fried, No. 24-961 (2d Cir. 2026) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/24-961/24-961-2026-06-12.html"
+    },
+    {
+      "title": "CFTC Resolves Actions Against Former Alameda CEO, and Alameda and FTX Co-Founder | CFTC",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9285-26"
+    },
+    {
+      "title": "Docket for 26-349",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-349.html"
+    },
+    {
+      "title": "Rise and fall of crypto exchange FTX By Reuters",
+      "url": "https://www.investing.com/news/economy/rise-and-fall-of-crypto-exchange-ftx-2939072"
+    },
+    {
+      "title": "美国证券交易委员会 · 埃利森与王的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-234.pdf#page=33"
+    },
+    {
+      "title": "美国证交会 · 安然破产重组与资产处置",
+      "url": "https://www.sec.gov/divisions/investment/opur/filing/35-27995.pdf#page=2"
+    },
+    {
+      "title": "Department of Justice | U.S. v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/doj/case/us-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "06-328: 05-25-06 Federal Jury Convicts Former Enron Chief Executives Ken Lay, Jeff Skilling…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/May/06_crm_328.html"
+    },
+    {
+      "title": "Criminal Division | United States v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/criminal-vns/case/united-states-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "Andrew S. Fastow, Former Enron Chief Financial Officer, Pleads Guilty, Settles Civil Fraud C…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2004-6-andrew-s-fastow-former-enron-chief-financial-officer-pleads-guilty-settles-civil-fraud-charges"
+    },
+    {
+      "title": "06-647: 09-26-06 Former Enron Chief Financial Officer Andrew Fastow Sentenced to Six Years i…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/September/06_crm_647.html"
+    },
+    {
+      "title": "019: 01-14-04 FORMER ENRON CHIEF FINANCIAL OFFICER ANDREW FASTOW PLEADS GUILTY TO CONSPIRACY…",
+      "url": "https://www.justice.gov/archive/opa/pr/2004/January/04_crm_019.htm"
+    },
+    {
+      "title": "The Rise and Fall of Enron: A Corporate Scandal",
+      "url": "https://www.tshaonline.org/handbook/entries/enron-corporation"
+    },
+    {
+      "title": "美国财政部档案 · EnronOnline 上线公告",
+      "url": "https://home.treasury.gov/system/files/236/04252002.pdf#page=127"
+    },
+    {
+      "title": "Testimony: Recent Events Relating to Enron Corporation",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/121201tsrkh-testimony-recent-events-relating-enron-corporation"
+    },
+    {
+      "title": "Complaint No. 3: SEC v. Andrew S. Fastow",
+      "url": "https://www.sec.gov/litigation/complaints/comp3lr17270.htm"
+    },
+    {
+      "title": "Office of Public Affairs | Former Enron CEO Jeffrey Skilling Resentenced to 168 Months for F…",
+      "url": "https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges"
+    },
+    {
+      "title": "The New New Power Business - Inside Energy Alley | Blackout | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/blackout/traders/inside.html"
+    },
+    {
+      "title": "McNamar · 安然的会计处理和内部控制",
+      "url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/2003/10/v26n3-14.pdf#page=3"
+    }
+  ],
+  "timeline": [
+    [
+      "2000年代",
+      "参与安然破产后的资产清理，之后处理过北电网络等企业重组。"
+    ],
+    [
+      "2022.11",
+      "接掌 FTX 集团，在法院声明中指出现金管理、财务资料和公司治理方面的严重缺陷。"
+    ],
+    [
+      "2022.12",
+      "向美国众议院金融服务委员会说明重组团队取得的初步发现。"
+    ],
+    [
+      "2025",
+      "重整计划生效，首批符合条件的债权人进入分配程序。"
+    ],
+    [
+      "2026.07",
+      "FTX 公布第五轮约 9 亿美元分配安排。"
+    ]
+  ],
+  "works": [
+    [
+      "破产接管",
+      "团队在账目不完整的情况下重建资产清单，厘清客户与各法人实体的债权关系，追索可供分配的资产。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 国会证词",
+      "title": "接管人向众议院说明 FTX 的治理问题",
+      "desc": "记录破产初期重建银行账户、资产和法人关系的工作。",
+      "url": "https://www.desilvalawoffices.com/documents/Testimony-of-John-Ray-before-the-House-12.13.22.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "企业重组专家、FTX 破产接管负责人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:John_Ray_House_Testimony.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "U. S. House Committee on Financial Services"
+  },
+  "pic": "portraits/john-j-ray-iii.jpg"
+}

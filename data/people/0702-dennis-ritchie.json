@@ -1,0 +1,152 @@
+{
+  "slug": "dennis-ritchie",
+  "name": "Dennis Ritchie",
+  "zh": "丹尼斯·里奇",
+  "role": "开发 C 语言并与汤普森共同建设 Unix。",
+  "org": "Bell Labs",
+  "orgZh": "贝尔实验室",
+  "field": "基础研究",
+  "hub": "新泽西州",
+  "summary": "里奇在改造 Unix 的同时设计了 C 语言。写操作系统时要直接操作数据和内存，又希望大部分代码能迁往另一台计算机。Unix 的移植反过来检验了这门语言能否满足系统程序员的实际需求。",
+  "oids": [
+    59
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dennis Ritchie Bio",
+      "url": "https://www.nokia.com/bell-labs/about/dennis-m-ritchie/bigbio1st.html"
+    },
+    {
+      "title": "Dennis Ritchie - CHM",
+      "url": "https://computerhistory.org/profile/dennis-ritchie/"
+    },
+    {
+      "title": "Dennis Ritchie │ The National Inventors Hall of Fame®",
+      "url": "https://www.invent.org/inductees/dennis-ritchie"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    }
+  ],
+  "timeline": [
+    [
+      "1969—1973",
+      "参与 Unix 的早期开发，由 B 语言演变出 C。"
+    ],
+    [
+      "1974",
+      "与汤普森发表介绍 Unix 分时系统的论文。"
+    ],
+    [
+      "1983",
+      "两人共同获得图灵奖。"
+    ],
+    [
+      "1999",
+      "共同获得美国国家技术奖章。"
+    ],
+    [
+      "2011",
+      "共同获日本国际奖。"
+    ]
+  ],
+  "works": [
+    [
+      "C语言",
+      "将贴近机器的操作和结构化程序设计结合，成为系统软件常用的实现工具。"
+    ],
+    [
+      "Unix",
+      "与汤普森推进文件系统、进程和系统工具的实现与移植。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "作者回顾 · 编程语言史",
+      "title": "The Development of the C Language",
+      "desc": "里奇沿时间线梳理 B、C 与早期 Unix 相互影响的过程。",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "1974 · 论文",
+      "title": "The UNIX Time-Sharing System",
+      "desc": "从操作系统接口与实现方式理解 C 语言的早期应用。",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1",
+      "together": [
+        "ken-thompson"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛大学物理学学士。",
+  "headline": "C 语言创造者、Unix 共同开发者",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Dennis_Ritchie_2011.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Denise Panyik-Dale"
+  },
+  "pic": "portraits/dennis-ritchie.jpg"
+}

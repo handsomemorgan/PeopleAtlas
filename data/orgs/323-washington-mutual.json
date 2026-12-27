@@ -1,0 +1,161 @@
+{
+  "id": 323,
+  "name": "Washington Mutual",
+  "zh": "华盛顿互惠银行",
+  "other": [],
+  "hub": "ashes",
+  "city": "西雅图",
+  "field": "商业银行",
+  "state": "接管",
+  "until": "2008",
+  "dead": true,
+  "changed": false,
+  "title": "住房贷款增长变成资本压力",
+  "story": "这家储蓄机构从帮助居民重建房屋出发，后来把住房按揭变成全国性业务。对风险更高贷款的依赖增加后，房价下跌会同时打击抵押物价值、贷款质量和资产出售价格。存款外流令处置提前发生。",
+  "refs": [
+    {
+      "title": "FDIC Office of Inspector General's Semiannual Report to the Congress, April 1, 2010 - Septem…",
+      "url": "https://fdicoig.gov/reports/semiannual-reports/fdic-office-inspector-generals-semiannual-report-congress-april-1-2010"
+    },
+    {
+      "title": "Crisis and Response: An FDIC History, 2008­–2013",
+      "url": "https://www.fdic.gov/resources/publications/crisis-response/book/crisis-response.pdf#page=157"
+    },
+    {
+      "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+      "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+    },
+    {
+      "title": "美国参议院 · 华盛顿互惠银行调查与听证记录",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf#page=59"
+    },
+    {
+      "title": "Washington Mutual Bank,",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2022-08/10-002EV.pdf#page=66"
+    },
+    {
+      "title": "Bank You Kindly - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1997-nov-30-fi-59127-story.html"
+    },
+    {
+      "title": "美国参议院 · 克里·基林格关于华盛顿互惠银行的书面证词",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/STMTKILLINGERKerry.pdf#page=1"
+    },
+    {
+      "title": "WaMu's woes claim CEO Killinger",
+      "url": "https://www.seattlepi.com/business/article/wamu-s-woes-claim-ceo-killinger-1284521.php"
+    },
+    {
+      "title": "美国参议院调查报告 · 华尔街与金融危机",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf#page=68"
+    },
+    {
+      "title": "Washington Mutual (WaMu) - HistoryLink.org",
+      "url": "https://www.historylink.org/File/8821"
+    },
+    {
+      "title": "华盛顿互惠银行控股公司 · 第 11 章破产申请及重组程序",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001822.pdf#page=5"
+    }
+  ],
+  "links": [
+    3,
+    320,
+    217
+  ],
+  "metric": "2008 年接管交易中，摩根大通支付 19 亿美元",
+  "cast": [
+    {
+      "slug": "kerry-killinger",
+      "kind": "^",
+      "role": "1990 年起担任 CEO，主导并购和房贷扩张，在接管前离职。"
+    },
+    {
+      "slug": "jamie-dimon",
+      "kind": "?",
+      "role": "作为摩根大通负责人，参与承接银行资产、存款与分支网络。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1889",
+      "text": "在西雅图大火后成立，最初为当地住房建设融通资金。",
+      "refs": [
+        10,
+        1
+      ]
+    },
+    {
+      "date": "1982",
+      "text": "收购证券公司 Murphey Favre，随之加入的基林格日后成为掌门人。",
+      "refs": [
+        10,
+        6
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "基林格升任 CEO，次年出任董事长。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "收购大西部银行等多家西部储蓄机构后，资产已达约 960 亿美元。",
+      "refs": [
+        6,
+        10
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "依基林格事后陈述，银行开始做次级按揭业务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "按美国参议院调查，管理层推行更高风险的贷款增长策略，承销与质量控制受到考验。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2008.09",
+      "text": "月初，基林格离任。贷款损失和密集的提款要求加重了银行的压力。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2008.09.25",
+      "text": "监管部门关闭银行，由 FDIC 接管。摩根大通支付 19 亿美元，承接银行存款和大部分资产。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2008.09.26",
+      "text": "控股公司另行申请破产保护。银行客户的存款移交与母公司破产是两套程序。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2010.04",
+      "text": "基林格出席国会调查，书面证词对监管部门选择的接管时机提出异议。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "美国参议院调查报告分析银行的高风险贷款策略、质量控制和贷款销售。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

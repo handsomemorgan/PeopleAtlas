@@ -1,0 +1,111 @@
+{
+  "slug": "thomas-sutherland",
+  "name": "Thomas Sutherland",
+  "zh": "托马斯·萨瑟兰",
+  "role": "提出在香港组建本地贸易银行的计划，参与早期筹建。",
+  "org": "HSBC",
+  "orgZh": "汇丰控股",
+  "field": "综合银行",
+  "hub": "伦敦／香港",
+  "summary": "萨瑟兰从航运公司的基层文员做到驻香港业务负责人。船舶运来货物，买卖双方却常要依靠远方金融机构办理汇兑和融资。他由此提出在香港建立本地银行，由当地商业人士共同出资，服务亚洲口岸贸易。",
+  "oids": [
+    94
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sir Thomas Sutherland – People/Institutions – eMuseum",
+      "url": "https://emuseum.aberdeencity.gov.uk/people/37139/sir-thomas-sutherland"
+    },
+    {
+      "title": "History timeline | Our history | HSBC Holdings plc",
+      "url": "https://www.hsbc.com/who-we-are/our-strategy-and-values/our-history/history-timeline"
+    },
+    {
+      "title": "Our history | Our strategy and values | HSBC Holdings plc",
+      "url": "https://www.hsbc.com/who-we-are/our-strategy-and-values/our-history"
+    },
+    {
+      "title": "HSBC UK (Midland Bank) - HSBC History",
+      "url": "https://history.hsbc.com/collections/global-archives/hsbc-uk-midland-bank"
+    },
+    {
+      "title": "Cut complexity to enhance strategic execution | HSBC",
+      "url": "https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-simplified-organisational-structure-to-accelerate-strategic-execution"
+    },
+    {
+      "title": "HSBC completes next stage of global reorganization | HSBC",
+      "url": "https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-announces-completion-of-next-stage-of-global-reorganisation"
+    },
+    {
+      "title": "汇丰董事会履历",
+      "url": "https://www.hsbc.com/who-we-are/our-people/board-of-directors/georges-elhedery"
+    },
+    {
+      "title": "HSBC History Timeline - 1950 - 1979 - New Opportunities - HSBC History",
+      "url": "https://history.hsbc.com/history/timeline/era-3"
+    },
+    {
+      "title": "Infosys - N.R. Narayana Murthy: Founder | Management Profiles",
+      "url": "https://www.infosys.com/about/management-profiles/narayana-murthy.html"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "HSBC Holdings plc - HSBC History",
+      "url": "https://history.hsbc.com/collections/global-archives/hsbc-holdings-plc"
+    },
+    {
+      "title": "Georges Elhedery appointed as Group Chief Executive",
+      "url": "https://www.hsbc.com/news-and-views/news/media-releases/2024/georges-elhedery-appointed-as-group-chief-executive"
+    },
+    {
+      "title": "HSBC completes privatisation of Hang Seng Bank | HSBC",
+      "url": "https://www.hsbc.com/investors/hsbc-proposal-to-privatise-hang-seng-bank"
+    },
+    {
+      "title": "汇丰控股 · 2026 年第三季度业绩",
+      "url": "https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-holdings-plc-3q-2026-earnings-release"
+    },
+    {
+      "title": "HSBC APPOINTS CHIEF",
+      "url": "https://www.hsbc.com/-/files/hsbc/investors/results-and-announcements/stock-exchange-announcements/2012/January/sea-121301-hsbc-appoints-chief-legal-officer.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在阿伯丁短期求学后，到伦敦加入半岛东方轮船公司。"
+    ],
+    [
+      "香港时期",
+      "参与航运和码头经营，倡议设立贸易银行。"
+    ],
+    [
+      "1865",
+      "新银行先后在香港与上海营业。"
+    ]
+  ],
+  "works": [
+    [
+      "贸易银行筹建",
+      "参考苏格兰银行业经验，组织与跨境商业关系密切的发起人，为进出口企业提供本地银行服务。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "曾在阿伯丁马里沙尔学院学习一年。",
+  "headline": "汇丰筹建者、航运业经理人",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Thomas_Sutherland_c.1890.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/thomas-sutherland.jpg"
+}

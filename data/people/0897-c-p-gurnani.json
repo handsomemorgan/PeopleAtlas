@@ -1,0 +1,119 @@
+{
+  "slug": "c-p-gurnani",
+  "name": "C. P. Gurnani",
+  "zh": "古尔纳尼",
+  "role": "危机后接任 CEO，负责经营修复，推动与 Tech Mahindra 的整合。",
+  "org": "Satyam Computer Services",
+  "orgZh": "萨蒂扬计算机服务",
+  "field": "软件外包",
+  "hub": "海得拉巴",
+  "summary": "古尔纳尼在 Satyam 最困难的时候接手经营。客户合同能否延续，取决于工程师愿不愿意留下以及软件能否按期交付。后来他也出任收购方 Tech Mahindra 的董事总经理，负责衔接两家公司。",
+  "oids": [
+    365
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "AR_prefinal_for_final_Curves",
+      "url": "https://insights.techmahindra.com/investors/mahindra-satyam-annual-report-2008-09-and-2009-10.pdf#page=6"
+    },
+    {
+      "title": "Tech Mahindra · 古尔纳尼与纳亚尔的任职记录",
+      "url": "https://insights.techmahindra.com/investors/mahindra-satyam-annual-report-2008-09-and-2009-10.pdf#page=12"
+    },
+    {
+      "title": "Tech Mahindra appoints Satyam8217;s C P Gurnani as Managing Director News Archive News - The…",
+      "url": "https://indianexpress.com/article/news-archive/web/tech-mahindra-appoints-satyams-c-p-gurnani-as-managing-director/"
+    },
+    {
+      "title": "Tech Mahindra · 2013–14 年报中的合并生效和股份上市日期",
+      "url": "https://insights.techmahindra.com/investors/Annual-Report-FY13-14.pdf#page=24"
+    },
+    {
+      "title": "Annexure B",
+      "url": "https://insights.techmahindra.com/investors/reg-30-disclosure-mr-cp-gurnani.pdf#page=4"
+    },
+    {
+      "title": "Satyam · 公司早期注册与业务记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1106056/000095010901502818/d8053120f1.pdf#page=107"
+    },
+    {
+      "title": "The Satyam Chronology - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/software/the-satyam-chronology/articleshow/3964357.cms"
+    },
+    {
+      "title": "印度证券交易委员会 · 关于萨蒂扬及董事长披露的监管文件",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1441894262377.pdf#page=1"
+    },
+    {
+      "title": "SEC Charges Satyam Computer Services With Financial Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
+    },
+    {
+      "title": "Tech Mahindra · 收购萨蒂扬时的股份配发",
+      "url": "https://insights.techmahindra.com/investors/2009.pdf#page=8"
+    },
+    {
+      "title": "Microsoft Word - call_transcript.doc",
+      "url": "https://insights.techmahindra.com/investors/TechM_Q1_F10_Calltranscripts.pdf#page=2"
+    },
+    {
+      "title": "Satyam scam: Ramalinga Raju, 9 others get bail, sentence suspended | India News - The Indian…",
+      "url": "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "加入马恒达集团。"
+    ],
+    [
+      "2009.06.23",
+      "获任 Satyam 执行董事兼 CEO。"
+    ],
+    [
+      "2012.08",
+      "Tech Mahindra 宣布任命其为董事总经理。"
+    ],
+    [
+      "2013.06",
+      "两家公司完成合并，以 Tech Mahindra 名义运营。"
+    ],
+    [
+      "2023.12.19",
+      "结束在 Tech Mahindra 的董事总经理兼 CEO 任期。"
+    ]
+  ],
+  "works": [
+    [
+      "客户交付",
+      "接手原管理团队之后维持软件服务。"
+    ],
+    [
+      "并购整合",
+      "在买方和被收购方分别担任高管，参与两套交付体系的整合。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 本人信件",
+      "title": "在集团工作的最后一天",
+      "desc": "古尔纳尼写给集团董事长的离任信。",
+      "url": "https://insights.techmahindra.com/investors/reg-30-disclosure-mr-cp-gurnani.pdf#page=4",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度国立理工学院鲁尔克拉分校化学工程专业。",
+  "focus": "信息技术服务、企业整合",
+  "headline": "Mahindra Satyam 与 Tech Mahindra 原 CEO",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:CP_Gurnani_(Horasis_Global_India_Business_Meeting_2010).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Richter Frank-Jurgen"
+  },
+  "pic": "portraits/c-p-gurnani.jpg"
+}

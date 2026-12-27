@@ -1,0 +1,343 @@
+{
+  "slug": "gereon-frahling",
+  "name": "Gereon Frahling",
+  "zh": "格雷翁·弗拉林",
+  "role": "Linguee 创始人，曾参与 DeepL 的神经网络研究，2020 年离开。",
+  "org": "DeepL",
+  "orgZh": "DeepL 翻译",
+  "field": "语言技术",
+  "hub": "科隆",
+  "summary": "格雷翁·弗拉林在谷歌纽约团队做过博士后，回到德国后创办双语例句搜索服务 Linguee。库蒂洛夫斯基带队推出 DeepL 后，他曾参与神经网络研究。离开企业后，他回科隆大学教计算机科学和深度学习。",
+  "oids": [
+    294,
+    25
+  ],
+  "other": [
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "Kommentiertes Vorlesungsverzeichnis",
+      "url": "https://www.mi.uni-koeln.de/KVV/ss22/Vorlesungsverzeichnis_2022-01-07.pdf#page=13"
+    },
+    {
+      "title": "Algorithms for dynamic geometric data streams / Gereon Frahling",
+      "url": "https://digital.ub.uni-paderborn.de/hsmig/content/titleinfo/4256"
+    },
+    {
+      "title": "DeepL Questions - American Translators Association (ATA)",
+      "url": "https://www.atanet.org/tools-and-technology/deepl-questions/"
+    },
+    {
+      "title": "About Us: DeepL's mission to break down language barriers",
+      "url": "https://www.deepl.com/en/about-us"
+    },
+    {
+      "title": "DeepL Press Information | Setting Records!",
+      "url": "https://www.deepl.com/en/press-release"
+    },
+    {
+      "title": "Report: DeepL Business Breakdown & Founding Story | Contrary Research",
+      "url": "https://research.contrary.com/report/deepl"
+    },
+    {
+      "title": "Impressum",
+      "url": "https://www.deepl.com/nl/publisher"
+    },
+    {
+      "title": "DeepL announces $300 million investment at $2 billion valuation fueled by global demand for…",
+      "url": "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions"
+    },
+    {
+      "title": "Make some noise for DeepL Voice: instant translations as you speak",
+      "url": "https://www.deepl.com/en/blog/deepl-voice"
+    },
+    {
+      "title": "DAVIDS ERBE UND IGELS STRATEGIE - forbes.swiss",
+      "url": "https://forbes.swiss/app.php/artikel/davids-erbe-und-igels-strategie"
+    },
+    {
+      "title": "DeepL unveils autonomous AI agent for businesses",
+      "url": "https://www.deepl.com/en/press-release/deepl-unveils-autonomous-ai-agent-for-businesses"
+    },
+    {
+      "title": "DeepL unveils Aure, its most lifelike Voice AI translation model yet",
+      "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    },
+    {
+      "title": "Inside DeepL: World Most Secretive Machine Translation Company",
+      "url": "https://slator.com/inside-deepl-the-worlds-fastest-growing-most-secretive-machine-translation-company/"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "1997至2002",
+      "在科隆大学学习数学。"
+    ],
+    [
+      "2003至2006",
+      "在帕德博恩大学研究动态几何数据流算法。"
+    ],
+    [
+      "2006至2007",
+      "在谷歌纽约从事博士后研究。"
+    ],
+    [
+      "2007至2019",
+      "创办并经营 Linguee，担任 CEO。"
+    ],
+    [
+      "2017至2020.03",
+      "参与 DeepL 神经网络研究，此后离开公司。"
+    ],
+    [
+      "2020至2021",
+      "为多家公司提供人工智能咨询。"
+    ],
+    [
+      "2022.03",
+      "在科隆大学任计算机科学教授。"
+    ]
+  ],
+  "works": [
+    [
+      "双语检索",
+      "例句搜索使读者能比较一个词在不同上下文里的真实用法。原有双语材料后来也为团队训练神经翻译系统提供了基础。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2006 · 博士论文",
+      "title": "Algorithms for Dynamic Geometric Data Streams",
+      "desc": "讨论几何数据持续进入和删除时，如何维护对整体数据的计算结果。",
+      "url": "https://digital.ub.uni-paderborn.de/hsmig/content/titleinfo/4256",
+      "together": []
+    },
+    {
+      "type": "个人履历 · 研究与创业",
+      "title": "Linguee、DeepL 与科隆大学",
+      "desc": "弗拉林本人分别列出担任 Linguee 创始人和参与 DeepL 研究的时间。",
+      "url": "https://www.frahling.de/index-en.php",
+      "together": [
+        "jarek-kutylowski"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "科隆大学数学文凭，帕德博恩大学理论计算机科学博士。",
+  "headline": "Linguee 创始人、科隆大学教授",
+  "direct": 4
+}

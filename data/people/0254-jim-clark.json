@@ -1,0 +1,365 @@
+{
+  "slug": "jim-clark",
+  "name": "Jim Clark",
+  "zh": "吉姆·克拉克",
+  "role": "离开硅图后为新公司提供启动资本，并与安德森组建团队。",
+  "org": "Netscape",
+  "orgZh": "网景",
+  "field": "互联网",
+  "hub": "山景城",
+  "summary": "克拉克早年研究怎样让计算机实时画出三维物体。他把几何变换交给专门硬件，创办硅图公司向工程、设计和影视制作团队销售工作站。第二次重要创业时，他选择与年轻的浏览器团队合作，产品从昂贵工作站转向个人电脑上的网景浏览器。",
+  "oids": [
+    42,
+    9
+  ],
+  "other": [
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "Profile: Jim Clark",
+      "url": "https://cs.stanford.edu/people/eroberts/courses/soco/projects/internet/jimclark.html"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "<visual_element id=\"e1\">",
+      "url": "https://www.sci.utah.edu/~nathang/history/SCI-History.pdf#page=29"
+    },
+    {
+      "title": "Oral History of Jim Clark - YouTube",
+      "url": "https://www.youtube.com/watch?v=phk0w1dGYic"
+    },
+    {
+      "title": "April 4: Marc Andreessen Founds Netscape with Jim Clark | This Day in History | Computer His…",
+      "url": "https://www.computerhistory.org/tdih/april/4/"
+    },
+    {
+      "title": "Networking & The Web | Timeline of Computer History | Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "History of the Mozilla Project — Mozilla",
+      "url": "https://www.mozilla.org/en-US/about/history/"
+    },
+    {
+      "title": "Netscape",
+      "url": "https://en.wikipedia.org/wiki/Netscape"
+    },
+    {
+      "title": "COMPUTING CONVERSATIONS",
+      "url": "https://ihts.pr4e.com/columns/2013-01-Mitchell-Copyright-IEEE.pdf#page=1"
+    },
+    {
+      "title": "Mike McCue | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/mike-mccue"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "May 18: US Justice Department Files Antitrust Lawsuit against Microsoft | This Day in Histor…",
+      "url": "https://www.computerhistory.org/tdih/may/18/"
+    },
+    {
+      "title": "AOL completes Netscape purchase",
+      "url": "https://journalrecord.com/1999/03/18/aol-completes-netscape-purchase/"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "RIP: AOL kills Netscape – Computerworld",
+      "url": "https://www.computerworld.com/article/1573224/rip-aol-kills-netscape.html"
+    },
+    {
+      "title": "美国波多黎各破产法院 · 停用 Netscape 浏览器的兼容性通知",
+      "url": "https://www.prb.uscourts.gov/notices/08-02.pdf#page=1"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "1974",
+      "获犹他大学计算机科学博士学位。"
+    ],
+    [
+      "1979",
+      "开始在斯坦福大学电气工程系任教。"
+    ],
+    [
+      "1982",
+      "创办 Silicon Graphics。"
+    ],
+    [
+      "1994",
+      "与马克·安德森共同创办网景，推出 Navigator。"
+    ],
+    [
+      "1995",
+      "网景完成首次公开发行。"
+    ]
+  ],
+  "works": [
+    [
+      "Geometry",
+      "Engine 用专门硬件加速几何运算，成为硅图早期产品的技术基础。"
+    ],
+    [
+      "网景浏览器",
+      "支持团队把浏览器做成可向大众分发的产品，并为早期组织提供资金。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2019 · 口述史",
+      "title": "计算机历史博物馆访谈 Jim Clark",
+      "desc": "从求学、早期图形研究到连续创业，听克拉克回忆技术进入公司的过程。",
+      "url": "https://www.youtube.com/watch?v=phk0w1dGYic",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "犹他大学计算机科学博士。",
+  "headline": "网景与硅图联合创始人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:James_H._Clark.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Knnkanda"
+  },
+  "pic": "portraits/jim-clark.jpg"
+}

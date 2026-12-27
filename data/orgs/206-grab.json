@@ -1,0 +1,131 @@
+{
+  "id": 206,
+  "name": "Grab",
+  "zh": "Grab 集团",
+  "other": [],
+  "hub": "pacific",
+  "city": "新加坡",
+  "field": "出行与配送",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把一次叫车变成多种本地服务",
+  "story": "不同城市的交通工具、地址写法和付款习惯差别很大。Grab 从出租车预约切入，按城市增加摩托车、私家车和现金支付。司机网络能够在用餐时段承担配送，支付工具也能服务商户。收购优步东南亚业务后，重心逐步从获客转向提高每单效率。",
+  "refs": [
+    {
+      "title": "Grab Merges with Uber in Southeast Asia | Grab SG",
+      "url": "https://www.grab.com/sg/press/business/grab-merges-with-uber-in-southeast-asia/"
+    },
+    {
+      "title": "GrabTaxi Rebrands To Grab To Reflect Market Dominance in Southeast Asia",
+      "url": "https://www.grab.com/sg/press/business/grabtaxi-rebrands-to-grab-to-reflect-market-dominance-in-southeast-asia/"
+    },
+    {
+      "title": "Grab Holdings Limited - Grab to Trade on Nasdaq Following Successful Business Combination wi…",
+      "url": "https://investors.grab.com/news-and-events/news-details/2021/Grab-to-Trade-on-Nasdaq-Following-Successful-Business-Combination-with-Altimeter/default.aspx"
+    },
+    {
+      "title": "Grab co-founder Tan Hooi Ling to step down from official Grab positions by year end | Grab SG",
+      "url": "https://www.grab.com/sg/press/others/grab-co-founder-tan-hooi-ling-to-step-down-from-official-grab-positions-by-year-end/"
+    },
+    {
+      "title": "Grab Holdings Limited - Grab Reports Fourth Quarter and Full Year 2024 Results",
+      "url": "https://investors.grab.com/news-and-events/news-details/2025/Grab-Reports-Fourth-Quarter-and-Full-Year-2024-Results-2025-v9rBPVmWY5/"
+    },
+    {
+      "title": "Grab Reports Fourth Quarter and 2025 Results with First Full Year Net Profit | Grab SG",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-fourth-quarter-and-2025-results-with-first-full-year-net-profit/"
+    },
+    {
+      "title": "Grab · Anthony Tan 个人履历",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-anthony.pdf#page=1"
+    },
+    {
+      "title": "Grab · 2026 年第三季度报告",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/"
+    }
+  ],
+  "links": [
+    207,
+    84,
+    115,
+    299,
+    330,
+    35,
+    242,
+    328,
+    78
+  ],
+  "metric": "2025 年末月交易用户突破 5,000 万",
+  "cast": [
+    {
+      "slug": "anthony-tan",
+      "kind": "*",
+      "role": "联合创始人兼集团 CEO，从吉隆坡出租车预约拓展至跨国出行、外卖和金融服务。"
+    },
+    {
+      "slug": "tan-hooi-ling",
+      "kind": "^",
+      "role": "联合创始人，参与最初安全需求调研，后负责技术、运营和团队建设。"
+    },
+    {
+      "slug": "peter-oey",
+      "kind": "+",
+      "role": "首席财务官，负责资本规划、成本管理和上市后的财务披露。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "在马来西亚以 MyTeksi 名称上线，解决出租车预约和安全问题。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "GrabTaxi 统一改名为 Grab，名称不再局限于出租车。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "并入优步东南亚出行和外卖业务，扩大配送网络。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "完成与特殊目的收购公司的业务合并，12 月在纳斯达克交易。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "联合创始人陈慧玲宣布年底卸下运营和董事会职务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "首次录得全年净利润，年末月交易用户突破 5,000 万。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "披露第三季度收入 11.12 亿美元，同比增长 27%。当季有交易的月均用户达到 5,700 万。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "james-cayne",
+  "name": "James Cayne",
+  "zh": "詹姆斯·凯恩",
+  "role": "长期掌舵者，担任 CEO 直到 2008 年初，见证公司固定收益业务做大。",
+  "org": "Bear Stearns",
+  "orgZh": "贝尔斯登",
+  "field": "投资银行",
+  "hub": "纽约",
+  "summary": "凯恩在贝尔斯登从经纪人升到公司负责人。任内公司扩大投行和固定收益业务，依赖短期市场融资的程度也加深。两只涉足抵押证券的基金在 2007 年崩溃，次年初他交出 CEO 职位。",
+  "oids": [
+    197
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "JAMES CAYNE Obituary (1934 - 2021) - New York, NY - New York Times",
+      "url": "https://www.legacy.com/us/obituaries/nytimes/name/james-cayne-obituary?id=32032770"
+    },
+    {
+      "title": "Wall St chief's bridge to nowhere | Banking | The Guardian",
+      "url": "https://www.theguardian.com/business/2008/mar/14/bearstearns.cayne.bridge"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年 1 月 CEO 交接",
+      "url": "https://www.sec.gov/Archives/edgar/data/777001/000091412108000035/be11616957-ex99_1.txt"
+    },
+    {
+      "title": "The Fed - Bear Stearns, JPMorgan Chase, and Maiden Lane LLC",
+      "url": "https://www.federalreserve.gov/regreform/reform-bearstearns.htm"
+    },
+    {
+      "title": "Financial Crisis Inquiry Commission",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/2010-0831-Governmental-Rescues.pdf#page=22"
+    },
+    {
+      "title": "Support for Specific Institutions",
+      "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+    },
+    {
+      "title": "Newsmaker: Sanford Weill - CBS News",
+      "url": "https://www.cbsnews.com/news/newsmaker-sanford-weill/"
+    },
+    {
+      "title": "George R. Roberts ’62",
+      "url": "https://resources.finalsite.net/images/v1544814259/culverorg/votmazyvn9cutgk1ljoi/Robertsbrochure.pdf#page=7"
+    },
+    {
+      "title": "Private equity pioneer Jerome Kohlberg dies",
+      "url": "https://finance.yahoo.com/news/private-equity-pioneer-jerome-kohlberg-144559888.html"
+    },
+    {
+      "title": "Oral history interview with Jerome Kohlberg, Jr. - OHS Digital Collections",
+      "url": "https://digitalcollections.ohs.org/sr-1254-oral-history-interview-with-jerome-kohlberg-jr"
+    },
+    {
+      "title": "Alan Schwartz Joins Guggenheim Partners | Guggenheim Securities",
+      "url": "https://www.guggenheimsecurities.com/about/news/press-release/alan-schwartz-joins-guggenheim-partners-as-executive-chairman"
+    },
+    {
+      "title": "SEC Charges Two Former Bear Stearns Hedge Fund Managers With Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2008-115-sec-charges-two-former-bear-stearns-hedge-fund-managers-fraud"
+    },
+    {
+      "title": "摩根大通 · 对贝尔斯登的并购会计附注",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009AR-Consolidated-Financial-Statements-Notes.pdf#page=10"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年合并交易生效通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000089882208000592/body8k.htm"
+    },
+    {
+      "title": "纽约联储 · Maiden Lane 资产处置",
+      "url": "https://www.newyorkfed.org/markets/maidenlane/"
+    },
+    {
+      "title": "美联储 · 2012 年危机贷款偿付",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monthlyclbsreport201207.pdf#page=24"
+    }
+  ],
+  "timeline": [
+    [
+      "1969",
+      "以经纪人身份加入贝尔斯登。"
+    ],
+    [
+      "1993",
+      "接替格林伯格出任 CEO。"
+    ],
+    [
+      "2007",
+      "两只投资抵押证券的对冲基金崩溃，公司受到客户和市场质疑。"
+    ],
+    [
+      "2008.01",
+      "卸任 CEO，留任董事长，施瓦茨接管经营。"
+    ],
+    [
+      "2008.05",
+      "摩根大通完成收购。"
+    ],
+    [
+      "2021",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "经营扩张",
+      "从传统经纪业务向证券承销、交易和融资扩展，规模增长也提高了公司对市场信心的依赖。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2008 · 监管文件",
+      "title": "贝尔斯登宣布 CEO 交接",
+      "desc": "收录凯恩留任董事长、施瓦茨接任 CEO 的正式安排。",
+      "url": "https://www.sec.gov/Archives/edgar/data/777001/000091412108000035/be11616957-ex99_1.txt",
+      "together": [
+        "alan-schwartz"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "贝尔斯登前董事长、前 CEO",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_James_Cayne_in_2007.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Camera 1 NYC"
+  },
+  "pic": "portraits/james-cayne.jpg"
+}

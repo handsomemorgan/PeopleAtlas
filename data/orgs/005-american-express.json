@@ -1,0 +1,203 @@
+{
+  "id": 5,
+  "name": "American Express",
+  "zh": "美国运通",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "支付",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从运送贵重物品到经营支付网络",
+  "story": "运通先为远距离运输提供信用担保，再把这套信任转给旅行者。签账卡把一次性票据换成长期账户，商户受理、消费者消费和会员奖励得以在同一个体系内运转。",
+  "refs": [
+    {
+      "title": "American Express History, Values, & Vision | About Amex",
+      "url": "https://www.americanexpress.com/en-us/company/who-we-are/index.html"
+    },
+    {
+      "title": "American Express History, Values, & Vision | About Amex",
+      "url": "https://www.americanexpress.com/en-us/company/who-we-are/?issue=64"
+    },
+    {
+      "title": "Lehman Brothers Timeline | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/lehman/timeline"
+    },
+    {
+      "title": "Sanford I. Weill and Dr. Joseph J. Fins Elected to American Academy of Arts and Sciences | N…",
+      "url": "https://news.weill.cornell.edu/news/2012/04/sanford-i-weill-and-dr-joseph-j-fins-elected-to-american-academy-of-arts-and-sciences"
+    },
+    {
+      "title": "IBM Newsroom - Former CEOs",
+      "url": "https://newsroom.ibm.com/former-CEOs?item=30048"
+    },
+    {
+      "title": "A partnership born to solve challenges - Wells Fargo History",
+      "url": "https://history.wf.com/the-surprising-start-of-wells-fargo-co/"
+    },
+    {
+      "title": "American Express to Spin Off Lehman Bros. : Finance: The investment banking unit will become…",
+      "url": "https://www.latimes.com/archives/la-xpm-1994-01-25-fi-15121-story.html"
+    },
+    {
+      "title": "American Express History, Values, & Vision | About Amex",
+      "url": "https://www.americanexpress.com/en-us/company/who-we-are/"
+    },
+    {
+      "title": "美国运通 · 投资者会议回顾会员积分的起源与发展",
+      "url": "https://media.corporate-ir.net/media_files/irol/64/64467/20070207_FCM/Ralph%20Speech%20Text_Webcast_Final_020707.pdf#page=2"
+    },
+    {
+      "title": "美国众议院听证材料 · 桑迪·韦尔与旅行者集团沿革",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-110hhrg48574/pdf/CHRG-110hhrg48574.pdf#page=104"
+    },
+    {
+      "title": "American Express Company - There’s Nothing Like Platinum™: American Express Unveils Updated…",
+      "url": "https://ir.americanexpress.com/news/investor-relations-news/investor-relations-news-details/2025/Theres-Nothing-Like-Platinum-American-Express-Unveils-Updated-U-S--Consumer-and-Business-Platinum-Cards-Each-with-Over-3500-in-Annual-Value/default.aspx"
+    },
+    {
+      "title": "American Express Reports Third-Quarter 2026 Financial Results",
+      "url": "https://www.americanexpress.com/en-us/newsroom/company-financial-news/american-express-third-quarter-2026-financial-results/"
+    },
+    {
+      "title": "美国运通 · 2026 年第三季度 10-Q 报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm"
+    },
+    {
+      "title": "美国运通 · 2026 年第三季度业绩新闻稿",
+      "url": "https://docs.publicnow.com/viewDoc?filename=23694%5CEXT%5CB4F7A23FD88FF8B78A0B617D2DD23DCD728C65FF_F9398C2D6708B787E718C662AD039D82F6D131BD.PDF#page=1"
+    }
+  ],
+  "links": [
+    319,
+    6,
+    217,
+    79,
+    17
+  ],
+  "metric": "1958 年 · 推出运通签账卡",
+  "cast": [
+    {
+      "slug": "henry-wells",
+      "kind": "!",
+      "role": "快运业开拓者，参与合并组建运通，后来也参与创建富国银行。"
+    },
+    {
+      "slug": "william-g-fargo",
+      "kind": "!",
+      "role": "联合创办人，参与建设快运线路和金融服务网络。"
+    },
+    {
+      "slug": "jamie-dimon",
+      "kind": "-",
+      "role": "早期跟随桑迪·韦尔在运通工作，随后一起转向商业信贷及金融集团并购。"
+    },
+    {
+      "slug": "sanford-weill",
+      "kind": "^",
+      "role": "曾任美国运通总裁并负责旗下保险业务，后转向收购与整合金融企业。"
+    },
+    {
+      "slug": "lou-gerstner",
+      "kind": "!",
+      "role": "曾任美国运通总裁，积累企业服务与大规模运营经验，后来领导 IBM。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1850",
+      "text": "几家快运商合并，运输包裹、票据等贵重物品。",
+      "refs": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "date": "1852",
+      "text": "韦尔斯与法戈另创公司开发西部快运市场，形成富国的起点。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1891",
+      "text": "推出旅行支票，让旅行者在丢失凭证后有机会补发。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1958",
+      "text": "在美国发行首张运通签账卡，消费后按期结算。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "收购经纪商 Shearson Loeb Rhoades，进入证券经纪业务。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "旗下 Shearson 收购雷曼兄弟，业务从零售经纪进一步延伸到投资银行。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "Shearson 第一季度亏损 9 亿美元，证券业务带来的资本压力开始显现。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "推出 Membership Miles 积分计划，在信用和支付之外，用旅行奖励吸引会员持续使用卡片。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "出售 Shearson 零售经纪业务，逐步退回以支付和旅行为主的经营方向。",
+      "refs": [
+        7,
+        10
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "雷曼兄弟从美国运通分拆，理查德·福尔德出任独立公司 CEO。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2025.09",
+      "text": "美国个人及商业白金卡更新权益，年费提高到 895 美元，既有持卡人按续费时间分批转换。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.10.23",
+      "text": "披露第三季度扣除利息费用后的总收入为 200.62 亿美元，同比增长 9%。净利润约 37 亿美元。",
+      "refs": [
+        12,
+        13,
+        14
+      ]
+    }
+  ]
+}

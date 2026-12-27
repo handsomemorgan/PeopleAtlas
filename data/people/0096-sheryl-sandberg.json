@@ -1,0 +1,81 @@
+{
+  "name": "Sheryl Sandberg",
+  "zh": "谢丽尔·桑德伯格",
+  "hub": "硅谷",
+  "org": "Meta",
+  "orgZh": "Meta",
+  "role": "前首席运营官、Lean In 创始人",
+  "field": "互联网",
+  "summary": "她先后参与 Google 广告业务和 Facebook 商业体系建设，把在线广告产品与销售组织连接起来。",
+  "education": "哈佛大学经济学学士、哈佛商学院 MBA。",
+  "focus": "曾在世界银行与美国财政部工作。转入科技行业后，她在 Google 负责全球在线销售和运营，在 Facebook 负责商业运营、销售等职能。后来将职业经历写成《向前一步》，发起面向女性的同伴支持网络。",
+  "timeline": [
+    [
+      "2001",
+      "加入 Google。"
+    ],
+    [
+      "2008",
+      "出任 Facebook 首席运营官。"
+    ],
+    [
+      "2012",
+      "加入董事会。"
+    ],
+    [
+      "2013",
+      "出版 Lean In。"
+    ],
+    [
+      "2022",
+      "卸任 Meta 首席运营官。"
+    ]
+  ],
+  "works": [
+    [
+      "《向前一步》",
+      "从会议发言、薪酬协商和管理工作切入职场性别问题。"
+    ],
+    [
+      "Option B",
+      "与 Adam Grant 合著，讨论面对丧失时的韧性与支持。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Meet the Lean In Authors: Bios and Backgrounds | Lean In",
+      "url": "https://leanin.org/about/author-biographies/"
+    },
+    {
+      "title": "Sheryl Sandberg | World Economic Forum",
+      "url": "https://www.weforum.org/people/sheryl-sandberg"
+    },
+    {
+      "title": "维基百科 · 谢丽尔·桑德伯格生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Sheryl_Sandberg"
+    }
+  ],
+  "other": [
+    "Facebook",
+    "Google",
+    "Lean In",
+    "World Bank"
+  ],
+  "slug": "sheryl-sandberg",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sheryl_Sandberg_Moet_Hennessy_Financial_Times_Club_Dinner_2011.jpg",
+    "license": "CC BY 2.0",
+    "by": "Financial Times",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/sheryl-sandberg.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    60,
+    25,
+    195,
+    196
+  ],
+  "photo": null
+}

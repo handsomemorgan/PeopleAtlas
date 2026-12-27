@@ -1,0 +1,114 @@
+{
+  "slug": "nick-leeson",
+  "name": "Nick Leeson",
+  "zh": "尼克·利森",
+  "role": "原巴林银行新加坡交易员，违规交易造成巨额损失，事件发生在 ING 收购前。",
+  "org": "ING Barings",
+  "orgZh": "荷兰国际霸菱",
+  "field": "投资银行",
+  "hub": "伦敦／阿姆斯特丹",
+  "summary": "利森在巴林银行新加坡团队同时接触交易和后台业务。伦敦总部看到的是盈利，未披露的损失却持续扩大。1995 年巴林银行倒下后，ING 才接手相关业务。利森与 ING Barings 的关联来自这次收购前的事件。",
+  "oids": [
+    116
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Nick Leeson Biography | Official Website",
+      "url": "https://www.nickleeson.com/biography/"
+    },
+    {
+      "title": "Implications of the Barings Collapse for Bank Supervisors | Bulletin – November 1995",
+      "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html"
+    },
+    {
+      "title": "Leeson Gets 6 1/2 Years for Sinking Barings : Crime: A judge says the former trader 'spun a…",
+      "url": "https://www.latimes.com/archives/la-xpm-1995-12-02-fi-9451-story.html"
+    },
+    {
+      "title": "LEESON SENTENCED TO 6 1/2 YEARS FOR CAUSING BARINGS COLLAPSE - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1995/12/02/leeson-sentenced-to-6-12-years-for-causing-barings-collapse/bb7fba2c-0f30-4759-aea4-858362946435/"
+    },
+    {
+      "title": "Decision - 11 April 1995 - EN - EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.C_.1995.114.01.0006.01.ENG"
+    },
+    {
+      "title": "DUTCH GROUP REACHES DEAL ON BARINGS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/politics/1995/03/06/dutch-group-reaches-deal-on-barings/94b1337e-6ace-4e14-95f2-cfed3862ea52/"
+    },
+    {
+      "title": "ABN Amro Adds to North American Wholesale Clients Operation - Blackstone",
+      "url": "https://www.blackstone.com/news/press/abn-amro-adds-to-north-american-wholesale-clients-operation/"
+    },
+    {
+      "title": "星展香港｜陈淑珊中文履历",
+      "url": "https://www.dbs.com/hongkong/zh/about-us/our-management/tan-su-shan.page"
+    },
+    {
+      "title": "星展集团年报履历",
+      "url": "https://www.dbs.com/iwov-resources/pdf/indonesia/investor/AR_2015.pdf#page=40"
+    },
+    {
+      "title": "ING Exec to Be a Jefferies' Vice Chairman - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2001-may-08-fi-60783-story.html"
+    },
+    {
+      "title": "美国证券交易委员会存档 · Furman Selz 收购年份",
+      "url": "https://www.sec.gov/Archives/edgar/data/744187/000095011706001921/a41834.txt"
+    },
+    {
+      "title": "DBS hires Morgan Stanley banker Tan Su Shan | Asian Banking & Finance",
+      "url": "https://asianbankingandfinance.net/investment-banking/people/dbs-hires-morgan-stanley-banker-tan-su-shan"
+    },
+    {
+      "title": "荷兰银行 · 2001 年北美收购的交割时间和业务范围",
+      "url": "https://www.sec.gov/Archives/edgar/data/1038727/000090266401500165/srz9042152v1.txt"
+    },
+    {
+      "title": "Speakers - Asian Insights Conference (Singapore) - DBS Asian Insights",
+      "url": "https://www.dbs.com/insights/conference/sg/speakers.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1980年代中期",
+      "在 Coutts 从事银行基础业务，后来加入巴林银行。"
+    ],
+    [
+      "新加坡时期",
+      "负责期货交易业务。"
+    ],
+    [
+      "1994年底",
+      "调查发现超过两亿英镑累计损失未计入巴林账目。"
+    ],
+    [
+      "1995.02",
+      "损失曝光，银行进入管理程序。"
+    ],
+    [
+      "1995.12",
+      "新加坡法院因其掩盖交易损失等行为判处六年半监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "风险管理案例",
+      "同一团队介入交易和后台核对，独立复核失灵，总部未能及时发现损失。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1995 · 澳大利亚储备银行",
+      "title": "巴林银行倒闭对银行监管的启示",
+      "desc": "监管机构分析交易和结算职责未能独立分开的后果。",
+      "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "巴林银行前交易员、1995 年倒闭案当事人",
+  "direct": 4
+}

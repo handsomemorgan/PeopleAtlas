@@ -1,0 +1,134 @@
+{
+  "id": 322,
+  "name": "Long-Term Capital Management",
+  "zh": "长期资本管理公司",
+  "other": [],
+  "hub": "ashes",
+  "city": "格林尼治",
+  "field": "对冲基金",
+  "state": "清盘",
+  "until": "2000",
+  "dead": true,
+  "changed": false,
+  "title": "价差收敛之前，保证金先到期",
+  "story": "团队擅长识别相似证券之间很小的价格差异，借助杠杆放大预期回报。俄罗斯债务危机时，投资者同时寻找安全且易出售的资产，多组本应分散风险的交易一起亏损。基金若立刻清仓，还会把价格压力传给交易对手。",
+  "refs": [
+    {
+      "title": "Near Failure of Long-Term Capital Management",
+      "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+    },
+    {
+      "title": "by Michael Fleming and Weiling Liu",
+      "url": "https://www.federalreservehistory.org/-/media/Project/FedHistory/FedHistory/Documents/essaysPDFs/Near-Failure-of-Long-Term-Capital-Management-_-Federal-Reserve-History.pdf#page=2"
+    },
+    {
+      "title": "Testimony: Hedge Fund Activities in the U.S. Financial Markets",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/tsty1498-testimony-hedge-fund-activities-us-financial-markets"
+    },
+    {
+      "title": "The Research Foundation of",
+      "url": "https://rpc.cfainstitute.org/-/media/documents/book/rf-lit-review/2009/rflr-v4-n1-1-pdf.pdf#page=5"
+    },
+    {
+      "title": "Risk without Reward | Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2001/01/risk-without-reward-html"
+    },
+    {
+      "title": "哈佛商学院案例 · 长期资本管理公司的资本决策",
+      "url": "https://www.sfu.ca/~rjones/econ410/readings/Perold_1999_LTCM.pdf#page=1"
+    },
+    {
+      "title": "美国审计总署 · 长期资本管理公司的处置进展",
+      "url": "https://www.gao.gov/assets/ggd-00-67r.pdf#page=3"
+    }
+  ],
+  "links": [
+    315,
+    37,
+    97,
+    174,
+    363
+  ],
+  "metric": "1998 年 9 月 · 14 家机构合计注资约 36 亿美元",
+  "cast": [
+    {
+      "slug": "john-meriwether",
+      "kind": "^",
+      "role": "前所罗门兄弟债券交易负责人，组织研究人员与交易团队共同管理基金。"
+    },
+    {
+      "slug": "myron-scholes",
+      "kind": "-",
+      "role": "合伙人，金融衍生品定价研究者，1997 年诺贝尔经济学奖得主。"
+    },
+    {
+      "slug": "robert-c-merton",
+      "kind": "-",
+      "role": "合伙人，连续时间金融理论研究者，与斯科尔斯分享当年奖项。"
+    },
+    {
+      "slug": "warren-buffett",
+      "kind": "?",
+      "role": "1998 年 9 月牵头提出另一份收购与注资方案，未能在时限内成交。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "约翰·梅里韦瑟组织交易员和学者成立基金，采用相对价值策略。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1995–1996",
+      "text": "据美联储历史档案，基金年回报分别为 43% 和 41%。交易本身的价差很小，借入大量资金才得以放大收益。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "两名合伙人获得当年诺贝尔经济学奖。基金向投资者退回部分资本，却未同步缩减头寸。年底每 1 美元资本已对应约 30 美元债务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998.08",
+      "text": "俄罗斯债务危机推动资金转向流动性最好的证券，价差朝预期的反方向扩大。当月基金净值下跌 44%。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998.09.22",
+      "text": "纽约联储召集几家主要交易对手，讨论如何避免同时抛售资产引发连锁损失。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998.09.23",
+      "text": "巴菲特牵头的收购方案没有成交。14 家银行和证券公司合计出资 36.25 亿美元取得 90% 权益，联储未投入自有资金。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999年底",
+      "text": "基金卖出大部分剩余头寸，财团收回最后一笔出资。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "余下投资有序处置，基金退出。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

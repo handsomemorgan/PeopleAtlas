@@ -1,0 +1,78 @@
+{
+  "name": "Sergey Brin",
+  "zh": "谢尔盖·布林",
+  "hub": "硅谷",
+  "org": "Google",
+  "orgZh": "谷歌",
+  "role": "联合创始人、Alphabet 前总裁",
+  "field": "互联网",
+  "summary": "他将数据挖掘研究与网页排序结合，参与创建 Google，并在公司内部组织跨学科技术探索。",
+  "education": "马里兰大学数学和计算机科学学士，斯坦福大学计算机科学硕士。",
+  "focus": "在斯坦福求学时结识 Larry Page，两人搭建早期搜索原型 BackRub。创业后他长期负责技术工作，并参与 Google X 对可穿戴设备等新方向的探索。Alphabet 重组后出任总裁，2019 年卸任。",
+  "timeline": [
+    [
+      "1995",
+      "在斯坦福结识佩奇。"
+    ],
+    [
+      "1998",
+      "两人共同发表搜索引擎论文并成立公司。"
+    ],
+    [
+      "2004",
+      "Google 上市。"
+    ],
+    [
+      "2015",
+      "出任 Alphabet 总裁。"
+    ],
+    [
+      "2019",
+      "辞去总裁职务。"
+    ]
+  ],
+  "works": [
+    [
+      "Google 搜索",
+      "参与将大规模抓取、索引和链接排序整合为搜索系统。"
+    ],
+    [
+      "Google Glass",
+      "在原型阶段公开展示头戴式计算设备的使用场景。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sergey Brin | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/sergey-brin"
+    },
+    {
+      "title": "Sergey Brin Fast Facts - KESQ",
+      "url": "https://kesq.com/news/national-world/cnn-national/2026/08/19/sergey-brin-fast-facts-5/"
+    },
+    {
+      "title": "维基百科 · 谢尔盖·布林生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Sergey_Brin"
+    }
+  ],
+  "other": [
+    "Alphabet",
+    "Stanford University"
+  ],
+  "slug": "sergey-brin",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Sergey_Brin_Ted_2010_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "Steve Jurvetson",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/sergey-brin.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    25,
+    29,
+    9
+  ],
+  "photo": null
+}

@@ -1,0 +1,319 @@
+{
+  "slug": "wang-xiaogang",
+  "name": "Wang Xiaogang",
+  "zh": "王晓刚",
+  "role": "联合创始人、首席技术官，带领绝影团队将视觉感知与生成式技术用于汽车座舱和辅助驾驶。",
+  "org": "SenseTime",
+  "orgZh": "商汤科技",
+  "field": "人工智能",
+  "hub": "香港 · 上海",
+  "summary": "王晓刚在香港中文大学读硕士时结识汤晓鸥。到麻省理工读博后，他又回到港中文任教，研究群体运动和视觉识别。共同创办商汤后，他开始把感知技术用到手机、汽车座舱和辅助驾驶中。",
+  "oids": [
+    304,
+    341
+  ],
+  "other": [
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "68 商汤集团股份有限公司｜2025年报",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700723_c.pdf#page=69"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html"
+    },
+    {
+      "title": "王晓刚",
+      "url": "https://srias.tongji.edu.cn/10/8a/c17864a331914/page.htm"
+    },
+    {
+      "title": "引领AI汽车创新潮流，商汤绝影生成式AI汽车新品亮相上海车展",
+      "url": "https://www.sensetime.com/cn/news/51169486"
+    },
+    {
+      "title": "王曉剛博士為本公司的聯合創始人、執行董事、執行委員會成員、首席技術官以及執行副總裁(EVP)，自加入本集團，先後擔任首席科學家與首席技術官，並構建了自主可控的技術體系，為產品與應用提供…",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0904/2025090402174_c.pdf#page=6"
+    },
+    {
+      "title": "商汤投资者关系｜业绩、公告与股价信息（HK.00020）",
+      "url": "https://www.sensetime.com/cn/investor"
+    },
+    {
+      "title": "企业管治-投资者关系-SenseTime | 商汤科技",
+      "url": "https://www.sensetime.com/cn/investor_corp_governance"
+    },
+    {
+      "title": "商汤科技发布SenseAuto绝影，构建共生共赢智能汽车产业新局",
+      "url": "https://www.sensetime.com/cn/news/56821"
+    },
+    {
+      "title": "SenseTime Successfully Listed on the Main Board of the Stock Exchange of Hong Kong",
+      "url": "https://sensetime.com/en/news/41164554"
+    },
+    {
+      "title": "商汤科技推出“日日新SenseNova”大模型体系，为行业提供创新引擎",
+      "url": "https://www.sensetime.com/cn/news/51166399"
+    },
+    {
+      "title": "讣告｜商汤科技创始人、著名人工智能科学家汤晓鸥教授去世",
+      "url": "https://www.sensetime.com/cn/news/51167394"
+    },
+    {
+      "title": "汤晓鸥先生告别仪式举行，各界人士送别",
+      "url": "https://www.sensetime.com/cn/news/51167407"
+    },
+    {
+      "title": "Single Image Haze Removal Using Dark Channel Prior",
+      "url": "https://mmlab.ie.cuhk.edu.hk/pdf/Single%20Image%20Haze%20Removal%20Using%20Dark%20Channel%20Prior.pdf#page=1"
+    },
+    {
+      "title": "香港科创标杆奖项！商汤首席科学家林达华荣获中银香港科创奖",
+      "url": "https://www.sensetime.com/cn/news/51170608"
+    },
+    {
+      "title": "商汤2026上半年首次盈利 “一套模型+一座Token工厂+一套智能体管控系统”开创优质商业价值",
+      "url": "https://www.sensetime.com/cn/news/2026H1-results"
+    },
+    {
+      "title": "商汤集团 · 2021 年年报与行政总裁履历",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2022/0428/2022042802113_c.pdf#page=50"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "2001",
+      "从中国科学技术大学少年班毕业，进入香港中文大学攻读信息工程硕士。"
+    ],
+    [
+      "2003",
+      "取得研究硕士学位。"
+    ],
+    [
+      "2007",
+      "研究如何从场景中的局部运动学习人群行为。"
+    ],
+    [
+      "2009",
+      "取得麻省理工学院计算机科学博士学位，回到香港中文大学电子工程系任教。"
+    ],
+    [
+      "2014",
+      "与 Yi Sun、汤晓鸥合作发表 DeepID 论文，同年参与创办商汤。"
+    ],
+    [
+      "2016至2017",
+      "带领商汤及港中文团队参加 ImageNet 大规模视觉识别挑战赛。"
+    ],
+    [
+      "2025.04",
+      "以商汤绝影 CEO 身份在上海车展介绍驾驶和座舱产品。"
+    ],
+    [
+      "2025.09",
+      "公司公告披露他先后担任首席科学家与首席技术官，并负责智能汽车与端侧智能业务。"
+    ]
+  ],
+  "works": [
+    [
+      "从实验室到车里",
+      "车载模型需要及时理解车外不断变化的交通环境，还要照顾车内乘客的交互需求。绝影分别为智能驾驶和座舱设计了产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · CVPR 论文",
+      "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+      "desc": "Yi Sun、王晓刚和汤晓鸥用身份分类任务训练网络，考察内部特征对人脸验证的帮助。",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html",
+      "together": [
+        "tang-xiaoou"
+      ]
+    },
+    {
+      "type": "2025 · 上海车展",
+      "title": "绝影的驾驶、座舱和世界模型",
+      "desc": "王晓刚介绍生成式技术在车内外两类环境里的用途，发布内容涉及驾驶场景模拟和座舱交互。",
+      "url": "https://www.sensetime.com/cn/news/51169486",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "中国科学技术大学电子工程与信息科学学士，香港中文大学信息工程硕士，麻省理工学院计算机科学博士。",
+  "headline": "商汤科技联合创始人、首席技术官兼执行副总裁",
+  "direct": 8
+}

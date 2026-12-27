@@ -1,0 +1,157 @@
+{
+  "slug": "chuck-robbins",
+  "name": "Chuck Robbins",
+  "zh": "查克·罗宾斯",
+  "role": "2015 年接掌思科，推动软件服务和 Splunk 收购。",
+  "org": "Cisco",
+  "orgZh": "思科",
+  "field": "网络设备",
+  "hub": "圣何塞",
+  "summary": "查克·罗宾斯从客户经理做起，在思科负责销售团队和合作伙伴体系。接掌公司后，他把交换、路由和安全设备的销售向软件订阅与持续服务延伸。收购 Splunk 让企业可以把网络运行记录和安全事件放到同一套分析流程里。",
+  "oids": [
+    280,
+    20
+  ],
+  "other": [
+    "BlackRock"
+  ],
+  "sources": [
+    {
+      "title": "Mr. Chuck Robbins Cisco – Broadband Commission",
+      "url": "https://broadband.itu.int/commissioner/chuck-robbins/"
+    },
+    {
+      "title": "Chuck Robbins",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/executives/robbins-chuck.html"
+    },
+    {
+      "title": "Cisco Board Names Chuck Robbins As Next CEO - John Chambers To Become Executive Chairman, Ef…",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2015/m05/cisco-board-names-chuck-robbins-as-next-ceo-john-chambers-to-become-executive-chairman-effective-july-26.html"
+    },
+    {
+      "title": "Cisco Completes Acquisition of Splunk",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+    },
+    {
+      "title": "cisco Systems founded – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_founds/"
+    },
+    {
+      "title": "IPO – Cisco Story",
+      "url": "https://heritage.cisco.com/1990_ipo/"
+    },
+    {
+      "title": "2016 Annual Report - Full",
+      "url": "https://www.cisco.com/c/dam/en_us/about/annual-report/2016-annual-report-full.pdf#page=33"
+    },
+    {
+      "title": "On Top of the World: Reflections from Mount Kilimanjaro",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m01/on-top-of-the-world-reflections-from-mount-kilimanjaro.html"
+    },
+    {
+      "title": "Cisco Systems Inc. - Governance - Executive Officers",
+      "url": "https://investor.cisco.com/governance/executive-management/default.aspx"
+    },
+    {
+      "title": "Arista Networks Names Jayshree Ullal President and CEO, Andreas Bechtolsheim CDO and Chairma…",
+      "url": "https://www.arista.com/en/company/news/press-release/142-pr-20081023-00"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Direct",
+      "url": "https://www.cisco.com/c/dam/en_us/about/ac79/docs/bio/Grinyer_Clive_Biography_June_2011.pdf#page=1"
+    },
+    {
+      "title": "Jerry Yang, BS, MS | Sino-US Symposium | Stanford Medicine",
+      "url": "https://med.stanford.edu/sino-us/speakers/jerry-yang.html"
+    },
+    {
+      "title": "History | BlackRock",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/history"
+    },
+    {
+      "title": "Who We Are - Careers at BlackRock",
+      "url": "https://careers.blackrock.com/who-we-are"
+    },
+    {
+      "title": "BlackRock Completes Acquisition of GIP | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-completes-acquisition-of-global-infrastructure-partners"
+    },
+    {
+      "title": "Larry Fink's 2025 Chairman's Letter | BlackRock",
+      "url": "https://www.blackrock.com/corporate/investor-relations/2025-larry-fink-annual-chairmans-letter"
+    },
+    {
+      "title": "Rohit Bhagat named Executive Chair and CEO of Flipkart Group",
+      "url": "https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group"
+    },
+    {
+      "title": "Carter Lyons '97 | Lehigh Business",
+      "url": "https://business.lehigh.edu/spotlight/carter-lyons-97"
+    },
+    {
+      "title": "BlackRock Is Remaking the Capital Markets | Institutional Investor",
+      "url": "https://www.institutionalinvestor.com/article/2bszq4knp0u5ik9o5i58g/portfolio/blackrock-is-remaking-the-capital-markets"
+    },
+    {
+      "title": "BlackRock Completes Acquisition of HPS | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-acquires-hps-investment-partners"
+    },
+    {
+      "title": "BlackRock Reports Third Quarter 2026 Diluted EPS | BlackRock",
+      "url": "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-reports-third-quarter-2026"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "以客户经理身份加入思科。"
+    ],
+    [
+      "2007",
+      "开始主持美国商业客户销售。"
+    ],
+    [
+      "2015.07",
+      "接任首席执行官。"
+    ],
+    [
+      "2017.12",
+      "当选董事长。"
+    ],
+    [
+      "2024.03",
+      "思科完成对 Splunk 的收购，交易股权价值约 280 亿美元。"
+    ]
+  ],
+  "works": [
+    [
+      "网络与安全",
+      "把设备的状态、应用日志和安全告警拿来交叉分析，帮助客户从故障现象追溯到关联的网络活动。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 交易公告",
+      "title": "思科完成对 Splunk 的收购",
+      "desc": "说明设备网络、安全检测和运行数据分析来自哪些产品线。",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "北卡罗来纳大学教堂山分校数学学士，主修方向包括计算机科学。",
+  "headline": "思科董事长兼首席执行官",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Charles_H._Robbins.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States"
+  },
+  "pic": "portraits/chuck-robbins.jpg"
+}

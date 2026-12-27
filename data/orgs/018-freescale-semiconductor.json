@@ -1,0 +1,133 @@
+{
+  "id": 18,
+  "name": "Freescale Semiconductor",
+  "zh": "飞思卡尔半导体",
+  "other": [],
+  "hub": "pacific",
+  "city": "奥斯汀",
+  "field": "半导体",
+  "state": "并入",
+  "until": "2015",
+  "dead": false,
+  "changed": true,
+  "title": "从摩托罗拉独立，最后并入恩智浦",
+  "story": "手机业务之外，摩托罗拉长期积累了汽车电子、无线与嵌入式控制芯片。部门独立后先经历私有化，再回到公开市场。汽车和工业客户的产品周期很长，扩大控制器组合和渠道成为与恩智浦合并的重要理由。",
+  "refs": [
+    {
+      "title": "Motorola Completes Separation of Freescale Semiconductor",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/investors/doc_downloads/StockOwnership_CompanyActions/12-02-04-press-release-motorola-completes-separation-of-freescale-semiconductor.pdf#page=1"
+    },
+    {
+      "title": "NXP and Freescale Announce Completion of Merger",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-NXP-FREESCALE-MERGE"
+    },
+    {
+      "title": "飞思卡尔 · 2004 年分拆、2006 年私有化及 2015 年合并历史",
+      "url": "https://investors.nxp.com/static-files/4a4fb8ef-b93f-4079-984d-c1574b95d5c6#page=89"
+    },
+    {
+      "title": "飞思卡尔 · 2010 年度报告",
+      "url": "https://investors.nxp.com/static-files/7bbc05a8-d449-4de4-9ba7-62e7824f746f#page=68"
+    },
+    {
+      "title": "飞思卡尔 · 摩托罗拉分拆及首次公开发行",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0504/05048111.pdf#page=74"
+    },
+    {
+      "title": "Press Release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1272547/000119312506191976/dex991.htm"
+    },
+    {
+      "title": "飞思卡尔 · 2011 年 5 月的发行定价",
+      "url": "https://www.sec.gov/Archives/edgar/data/1392522/000119312511150631/dfwp.htm"
+    },
+    {
+      "title": "飞思卡尔 · 2012 年报及重新上市后的交易信息",
+      "url": "https://investors.nxp.com/static-files/4a4fb8ef-b93f-4079-984d-c1574b95d5c6#page=41"
+    },
+    {
+      "title": "飞思卡尔 · 2011 年第三季度申报中的发行记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1392522/000119312511277192/d235916d10q.htm"
+    }
+  ],
+  "links": [
+    220,
+    1,
+    216,
+    39,
+    19
+  ],
+  "metric": "2015 年 12 月 · 并入恩智浦",
+  "cast": [
+    {
+      "slug": "gregg-lowe",
+      "kind": "^",
+      "role": "在合并前担任飞思卡尔 CEO，推动聚焦嵌入式和汽车市场。"
+    },
+    {
+      "slug": "lisa-su",
+      "kind": "-",
+      "role": "曾任首席技术官并管理网络及多媒体业务，后加入 AMD。"
+    },
+    {
+      "slug": "rick-clemmer",
+      "kind": "?",
+      "role": "代表收购方恩智浦推动两家半导体公司整合。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2004.07",
+      "text": "在与摩托罗拉分家之前，飞思卡尔先向公众发行 A 类普通股，首发净筹资约 15 亿美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2004.12.02",
+      "text": "摩托罗拉将手中剩余的飞思卡尔股份分给股东，完成半导体部门分拆。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2006.12.01",
+      "text": "黑石、凯雷、Permira 和 TPG 等机构组成的财团完成收购，飞思卡尔转入私有控股。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2011.05",
+      "text": "以 FSL 为交易代码重返纽约证券交易所，发行价每股 18 美元。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2011.06.01",
+      "text": "公司披露本次发行完成，共出售 4,350 万股普通股。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2015.03.01",
+      "text": "签署与恩智浦的合并协议，把汽车电子和工业控制产品放到同一个交易方案中。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2015.12.07",
+      "text": "恩智浦宣布合并完成，并披露射频功率业务已出售给建广资产。汽车微控制器与安全连接产品线汇合。",
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ]
+}

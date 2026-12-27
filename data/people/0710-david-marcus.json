@@ -1,0 +1,310 @@
+{
+  "slug": "david-marcus",
+  "name": "David Marcus",
+  "zh": "大卫·马库斯",
+  "role": "在 Facebook 负责钱包团队，公布 Calibra 到 Novi 的品牌转换。钱包团队与协会各自承担不同职责。",
+  "org": "Libra / Diem",
+  "orgZh": "天秤币计划",
+  "field": "数字支付",
+  "hub": "日内瓦",
+  "summary": "马库斯先领导 PayPal，随后去 Facebook 负责即时通信和支付业务。Libra 计划公开时，他的团队负责面向消费者的钱包。后来他联合创办 Lightspark，继续研究跨境支付基础设施。",
+  "oids": [
+    369,
+    60,
+    79
+  ],
+  "other": [
+    "Meta",
+    "PayPal"
+  ],
+  "sources": [
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "David Marcus Stepping Down as Head of eBay Inc.'s PayPal Business - eBay Inc.",
+      "url": "https://investors.ebayinc.com/investor-news/press-release-details/2014/David-Marcus-Stepping-Down-as-Head-of-eBay-Incs-PayPal-Business/default.aspx"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Coming in 2020: Calibra",
+      "url": "https://about.fb.com/news/2019/06/coming-in-2020-calibra/amp/"
+    },
+    {
+      "title": "Lightspark Launches to Advance Bitcoin Utility via the Lightning Network",
+      "url": "https://www.lightspark.com/news/lightspark/announcing-lightspark"
+    },
+    {
+      "title": "Introducing Libra | Diem Association",
+      "url": "https://www.diem.com/en-us/updates/introducing-libra/"
+    },
+    {
+      "title": "Libra Association charter press release | Diem Association",
+      "url": "https://www.diem.com/en-us/updates/charter-press-release/"
+    },
+    {
+      "title": "瑞士金融市场监管局 · 2021 年 5 月 12 日支付系统申请撤回",
+      "url": "https://www.finma.ch/en/news/2021/05/20210512-mm-diem/"
+    },
+    {
+      "title": "Diem Announces Partnership with Silvergate and Strategic Shift to the United States | Diem A…",
+      "url": "https://www.diem.com/en-us/updates/diem-silvergate-partnership/"
+    },
+    {
+      "title": "Statement by Diem CEO Stuart Levey on the Sale of the Diem Group’s Assets to Silvergate | Di…",
+      "url": "https://www.diem.com/en-us/updates/stuart-levey-statement-diem-asset-sale/"
+    },
+    {
+      "title": "Silvergate · 关于购买 Diem 技术与其他资产的公告",
+      "url": "https://silvergate.com/wp-content/uploads/2023/10/current1312022.pdf#page=4"
+    },
+    {
+      "title": "Silvergate · 2021 年报中的收购协议和对价",
+      "url": "https://www.sec.gov/Archives/edgar/data/1312109/000131210922000051/si-20211231.htm"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    },
+    {
+      "title": "PayPal — Milestones",
+      "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/global/shared/global/media-resources/documents/milestones.pdf#page=1"
+    },
+    {
+      "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+    },
+    {
+      "title": "How the 'PayPal Mafia' redefined success in Silicon Valley - TechRepublic",
+      "url": "https://www.techrepublic.com/article/how-the-paypal-mafia-redefined-success-in-silicon-valley/"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    },
+    {
+      "title": "PayPal, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W. Dorman…",
+      "url": "https://about.pypl.com/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Roelof Botha, MBA ’00 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/roelof-botha-mba-00"
+    },
+    {
+      "title": "Russ Simmons | Siebel School of Computing and Data Science | Illinois",
+      "url": "https://siebelschool.illinois.edu/about/awards/alumni-awards/alumni-awards-past-recipients/russ-simmons"
+    },
+    {
+      "title": "PayPal Holdings, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W…",
+      "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Kevin Hartz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/kevin-hartz"
+    },
+    {
+      "title": "Howery Kenneth A. - Kingdom of Sweden - February 2019 - United States Department of State",
+      "url": "https://2017-2021.state.gov/howery-kenneth-a-kingdom-of-sweden-february-2019/"
+    },
+    {
+      "title": "Nosek, Luke | Electrical & Computer Engineering | Illinois",
+      "url": "https://ece.illinois.edu/alumni/awards/yaaa/11-nosek"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "PayPal · 2026 年第三季度支付总额与活跃账户",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "担任 PayPal 总裁。"
+    ],
+    [
+      "2014.06",
+      "eBay 宣布他将离任，随后加入 Facebook 负责 Messenger。"
+    ],
+    [
+      "2018",
+      "开始筹划后来名为 Libra 的支付项目。"
+    ],
+    [
+      "2019.06",
+      "Facebook 对外介绍 Calibra 钱包。"
+    ],
+    [
+      "2020.05.26",
+      "发布钱包更名为 Novi 的说明。"
+    ],
+    [
+      "2022.05.12",
+      "以联合创始人兼 CEO 身份宣布成立 Lightspark。"
+    ]
+  ],
+  "works": [
+    [
+      "通信产品",
+      "负责 Messenger，后来转向支付业务。"
+    ],
+    [
+      "钱包与结算",
+      "参与消费端钱包开发，并在 Lightspark 探索新的支付网络。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 署名文章",
+      "title": "从 Calibra 到 Novi",
+      "desc": "马库斯介绍钱包名称、设计和面向用户的功能。",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/",
+      "together": []
+    },
+    {
+      "type": "2022 · 创业公告",
+      "title": "为什么创办 Lightspark",
+      "desc": "马库斯介绍团队希望降低支付网络的使用门槛。",
+      "url": "https://www.lightspark.com/news/lightspark/announcing-lightspark",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "金融科技、即时通信",
+  "headline": "Lightspark 联合创始人、PayPal 原总裁",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:David_Marcus.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Loic Le Meur"
+  },
+  "pic": "portraits/david-marcus.jpg"
+}

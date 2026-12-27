@@ -1,0 +1,112 @@
+{
+  "slug": "bill-gross-idealab",
+  "name": "Bill Gross (Idealab)",
+  "zh": "比尔·格罗斯（Idealab）",
+  "role": "创业孵化机构 Idealab 创办人，参与 eToys 早期筹建并担任董事长。",
+  "org": "eToys",
+  "orgZh": "网上玩具店 eToys",
+  "field": "玩具电商",
+  "hub": "洛杉矶",
+  "summary": "这位格罗斯是工程师出身的创业者。卖过太阳能方案，办过教育软件公司，他后来开始把产品想法放在同一机构中试验，验证有需求后再招募团队独立经营。玩具零售商 eToys 就是其中一例。",
+  "oids": [
+    351
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bill Gross | Speaker | TED",
+      "url": "https://www.ted.com/speakers/bill_gross"
+    },
+    {
+      "title": "Idealab - Bill Gross",
+      "url": "https://idealab.com/bio/board/bill_gross.php"
+    },
+    {
+      "title": "Idealab | What We Do",
+      "url": "https://idealab.com/what_we_do.php"
+    },
+    {
+      "title": "TOYS IN THE BANDWIDTH: PHIL POLISHOOK, VICE PRESIDENT, MARKETING - Chief Marketer",
+      "url": "https://www.chiefmarketer.com/toys-in-the-bandwidth-phil-polishook-vice-president-marketing/"
+    },
+    {
+      "title": "Idealab May Be Hatching IPO Plans - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1999-nov-25-fi-37428-story.html"
+    },
+    {
+      "title": "Etoys Inc | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/etoys-inc"
+    },
+    {
+      "title": "eToys · 证券申报文件中的创办人与任职记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027129/a8-k.txt"
+    },
+    {
+      "title": "eToys · 截至 2000 年 3 月 31 日财年的 10-K 年报",
+      "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027125/a10-k.txt"
+    },
+    {
+      "title": "EToys warns on revenues",
+      "url": "https://www.theregister.com/on-prem/2000/12/18/etoys-warns-on-revenues/1356410"
+    },
+    {
+      "title": "Game Over at EToys | WIRED",
+      "url": "https://www.wired.com/2001/02/game-over-at-etoys/"
+    },
+    {
+      "title": "美国特拉华州破产法院 · eToys 案的申请时间与交易背景",
+      "url": "https://www.deb.uscourts.gov/sites/deb/files/opinions/mfw01100803-50003_0.pdf#page=2"
+    },
+    {
+      "title": "Opportunistic KB Buys eToys Inventory | Internet News",
+      "url": "https://www.internetnews.com/small-business/opportunistic-kb-buys-etoys-inventory/"
+    }
+  ],
+  "timeline": [
+    [
+      "中学时期",
+      "经营太阳能利用方案的小生意。"
+    ],
+    [
+      "大学期间",
+      "设计扬声器并申请专利。"
+    ],
+    [
+      "毕业后",
+      "创业开发软件，公司后来被 Lotus 收购。又创办教育软件出版商 Knowledge Adventure。"
+    ],
+    [
+      "1996.03",
+      "创办 Idealab，围绕新产品建立创业团队。"
+    ],
+    [
+      "其后",
+      "参与建立 eToys，曾担任这家玩具电商的董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "Idealab",
+      "以共享的创业资源验证多个产品构想，孵化独立经营的公司。"
+    ],
+    [
+      "教育软件",
+      "创办 Knowledge Adventure，将互动软件带到家庭学习场景。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "演讲与履历",
+      "title": "创业实验怎样变成独立公司",
+      "desc": "TED 收录的个人经历与创业时机演讲。",
+      "url": "https://www.ted.com/speakers/bill_gross",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州理工学院机械工程理学学士。",
+  "focus": "创业孵化、软件、能源",
+  "headline": "Idealab 创始人、eToys 早期董事长",
+  "direct": 5
+}

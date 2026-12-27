@@ -1,0 +1,124 @@
+{
+  "slug": "patrick-halligan",
+  "name": "Patrick Halligan",
+  "zh": "帕特里克·哈利根",
+  "role": "原首席财务官，参与管理融资及交易对手关系。2024 年被定罪，次年获刑。",
+  "org": "Archegos Capital Management",
+  "orgZh": "阿奇戈斯家族办公室",
+  "field": "投资管理",
+  "hub": "纽约",
+  "summary": "哈利根管理 Archegos 的企业财务和融资。多家银行同时向同一家族办公室提供交易能力时，如何披露整体风险会直接影响银行是否继续授信。他的案件与投资负责人共同审理，法院分别量刑。",
+  "oids": [
+    363
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国 SEC · 关于家族办公室及经济敞口的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-70.pdf#page=6"
+    },
+    {
+      "title": "Southern District of New York | Founder And Head Of Archegos Capital Management Bill Hwang S…",
+      "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+      "title": "Southern District of New York | Statement Of U.S. Attorney Damian Williams On The Conviction…",
+      "url": "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-convictions-bill-hwang-and-patrick-halligan"
+    },
+    {
+      "title": "Former Archegos CFO Halligan gets 8-year prison sentence By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/former-archegos-cfo-halligan-gets-8year-prison-sentence-3832711"
+    },
+    {
+      "title": "Justia · 美国第二巡回上诉法院第 26-872 号案卷记录",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-872"
+    },
+    {
+      "title": "SEC Charges Archegos and its Founder with Massive Market Manipulation Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2022-70"
+    },
+    {
+      "title": "瑞信董事会特别委员会 · 2021 年 7 月 Archegos 业务调查",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.635508752.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDcyOS02ay1tci1hcmNoZWdvc3JlcG9ydC5wZGY%3D/20210729-6k-mr-archegosreport.pdf#page=36"
+    },
+    {
+      "title": "瑞信专项调查报告 · 融资、保证金与风险管理复盘",
+      "url": "https://www.sec.gov/comments/s7-32-10/s73210-20113776-265983.pdf#page=62"
+    },
+    {
+      "title": "Southern District of New York | Four Charged In Connection With Multi-Billion Dollar Collaps…",
+      "url": "https://www.justice.gov/usao-sdny/pr/four-charged-connection-multi-billion-dollar-collapse-archegos-capital-management"
+    },
+    {
+      "title": "Archegos hedge fund founder Bill Hwang gets 18 years in prison for massive fraud",
+      "url": "https://apnews.com/article/7dd89f9833e1ec47f74460655378c4e0"
+    },
+    {
+      "title": "Ex-Archegos Risk Head Who Testified Against Hwang Avoids Prison",
+      "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison"
+    },
+    {
+      "title": "Archegos Head Trader Who Became Star Witness Avoids Prison (2)",
+      "url": "https://news.bloomberglaw.com/securities-law/ex-archegos-head-trader-who-became-star-witness-avoids-prison"
+    }
+  ],
+  "timeline": [
+    [
+      "2020–2021",
+      "担任首席财务官，参与与交易对手的沟通。"
+    ],
+    [
+      "2021.03",
+      "机构无法满足多笔保证金要求。"
+    ],
+    [
+      "2022.04",
+      "SEC 对机构及包括他在内的人员提起民事诉讼。"
+    ],
+    [
+      "2024.07.10",
+      "在联邦刑事审判中被裁定有罪。"
+    ],
+    [
+      "2025.01.27",
+      "被判八年监禁。"
+    ],
+    [
+      "2026.09",
+      "第二巡回上诉法院案卷记录了补充答辩状。"
+    ]
+  ],
+  "works": [
+    [
+      "财务管理",
+      "负责协调家族办公室的财务安排与银行关系。"
+    ],
+    [
+      "风险披露",
+      "刑事审判涉及银行如何依据获得的信息决定融资条件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 量刑报道",
+      "title": "财务负责人在案件中的责任",
+      "desc": "路透社记录法院对哈利根个人的量刑和庭审背景。",
+      "url": "https://www.investing.com/news/stock-market-news/former-archegos-cfo-halligan-gets-8year-prison-sentence-3832711",
+      "together": []
+    },
+    {
+      "type": "2026 · 法院案卷",
+      "title": "上诉程序中的书面陈述",
+      "desc": "Justia 汇集的第二巡回上诉法院程序记录。",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-872",
+      "together": [
+        "bill-hwang"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "财务管理、机构融资",
+  "headline": "Archegos 原首席财务官",
+  "direct": 5
+}

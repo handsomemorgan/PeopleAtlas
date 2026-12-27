@@ -1,0 +1,121 @@
+{
+  "slug": "charlie-munger",
+  "name": "Charlie Munger",
+  "zh": "查理·芒格",
+  "role": "长期副董事长，推动巴菲特重视企业质量、定价能力和长期再投资。",
+  "org": "Berkshire Hathaway",
+  "orgZh": "伯克希尔·哈撒韦",
+  "field": "多元控股",
+  "hub": "奥马哈",
+  "summary": "芒格从律师转做投资，与巴菲特共同经营伯克希尔四十多年。巴菲特在回忆中把投资思路的转折归功于他，愿意为能持续产生收益的企业付合理价格，减少只因折价而买入经营欠佳的公司。",
+  "oids": [
+    12
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Charles T. Munger | Law Quadrangle",
+      "url": "https://quadrangle.michigan.law.umich.edu/in-memoriam/charles-t-munger"
+    },
+    {
+      "title": "printmgr file",
+      "url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf#page=4"
+    },
+    {
+      "title": "Charlie Munger, dry-witted sidekick to Warren Buffett, dies at 99 - The Washington Post",
+      "url": "https://www.washingtonpost.com/obituaries/2023/11/28/charles-munger-dead-berkshire-hathaway/"
+    },
+    {
+      "title": "CCC-Strachman 1 (1-116)",
+      "url": "https://catalogimages.wiley.com/images/db/pdf/0471400637.01.pdf#page=19"
+    },
+    {
+      "title": "Charlie Munger",
+      "url": "https://static.moaf.org/docs/Tribute%20to%20Charlie%20Munger.pdf#page=1"
+    },
+    {
+      "title": "Chairman's Letter - 1977",
+      "url": "https://www.berkshirehathaway.com/letters/1977.html"
+    },
+    {
+      "title": "伯克希尔 · BNSF 铁路收购完成与股东选择结果",
+      "url": "https://www.berkshirehathaway.com/news/feb1210.pdf#page=1"
+    },
+    {
+      "title": "Chairman's Letter - 1985",
+      "url": "https://berkshirehathaway.com/letters/1985.html"
+    },
+    {
+      "title": "Executive Officers of the Registrant",
+      "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf#page=34"
+    },
+    {
+      "title": "伯克希尔 · 董事会宣布沃伦·巴菲特逝世",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
+    },
+    {
+      "title": "Doris Buffett - Learning by Giving Foundation",
+      "url": "https://learningbygivingfoundation.org/blogs/lxg-team/doris-buffett"
+    },
+    {
+      "title": "伯克希尔 · 1995 年报的 GEICO 收购记录",
+      "url": "https://www.berkshirehathaway.com/1995ar/1995ar.html"
+    },
+    {
+      "title": "伯克希尔 · 沃伦·巴菲特出任荣誉董事长，霍华德·巴菲特当选董事长",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1948",
+      "从哈佛法学院毕业，之后在加州从事法律工作。"
+    ],
+    [
+      "1959",
+      "在奥马哈与巴菲特相识。"
+    ],
+    [
+      "1965",
+      "按巴菲特回忆，芒格当时就劝他调整收购企业的标准。"
+    ],
+    [
+      "1978",
+      "出任伯克希尔副董事长。"
+    ],
+    [
+      "2023",
+      "去世，享年 99 岁。"
+    ]
+  ],
+  "works": [
+    [
+      "投资与治理",
+      "长期担任多家被投企业的董事，从定价能力、管理层激励和资本回报等角度判断企业质量。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 同行回忆",
+      "title": "巴菲特谈芒格如何影响伯克希尔",
+      "desc": "巴菲特在致股东信开篇回忆两人的初次见面，以及后来对收购标准的讨论。",
+      "url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf#page=4",
+      "together": [
+        "warren-buffett"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在密歇根大学学习数学，二战期间做过气象工作。1948 年获哈佛大学法律学位。",
+  "headline": "前副董事长、投资人",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Nick"
+  },
+  "pic": "portraits/charlie-munger.jpg"
+}

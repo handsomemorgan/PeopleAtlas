@@ -1,0 +1,115 @@
+{
+  "id": 33,
+  "name": "Citicorp Investment Management",
+  "zh": "花旗投资管理（历史部门）",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "资产管理",
+  "state": "历史部门",
+  "until": "1986",
+  "dead": false,
+  "changed": false,
+  "title": "从研究好公司到研究债权价格",
+  "story": "霍华德·马克斯在花旗投资管理业务中工作了十六年，博维奇也在这段时间加入并担任高级组合经理。研究热门成长股和管理信用评级较低的证券，面对的是不同的收益分布。后来他在 TCW 和橡树发展起来的信用投资方法，起点就能追溯到这次岗位转换。",
+  "refs": [
+    {
+      "title": "Howard Marks | Museum of American Finance",
+      "url": "https://www.moaf.org/about/people/howard-marks"
+    },
+    {
+      "title": "Howard Marks",
+      "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+    },
+    {
+      "title": "Howard Marks Presenter Bio",
+      "url": "https://www.calpers.ca.gov/sites/default/files/spf/docs/board-agendas/202501/full/2-presenter-howard-marks-presenter_a.pdf#page=1"
+    },
+    {
+      "title": "联合国投资委员会 · 候选人任职履历",
+      "url": "https://digitallibrary.un.org/nanna/record/223299/files/A_C.5_51_14-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=3"
+    },
+    {
+      "title": "联合国投资委员会 · 弗朗辛·博维奇教育与工作经历",
+      "url": "https://digitallibrary.un.org/record/303596/files/A_C.5_54_8-EN.pdf#page=2"
+    },
+    {
+      "title": "美国 SEC · 基金董事及投资管理履历，含博维奇的工作年表",
+      "url": "https://www.sec.gov/Archives/edgar/data/867955/000086795519000013/lp1132.htm"
+    },
+    {
+      "title": "橡树资本 · 霍华德·马克斯回顾 1978 年转入高收益债投资",
+      "url": "https://www.oaktreecapital.com/docs/default-source/memos/you-bet.pdf#page=10"
+    }
+  ],
+  "links": [
+    27,
+    32,
+    31
+  ],
+  "metric": "1969 至 1985 年 · 马克斯在此任职 16 年",
+  "cast": [
+    {
+      "slug": "howard-marks",
+      "kind": "^",
+      "role": "从股票分析师做到研究主管，1978 年起管理可转换证券和高收益债券。"
+    },
+    {
+      "slug": "francine-j-bovich",
+      "kind": "-",
+      "role": "曾任这家花旗投资管理机构的董事总经理，后在 Westwood 等机构从事组合管理与资产配置。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1969",
+      "text": "马克斯进入花旗的投资管理业务，先在股票研究团队任分析师。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1970年代",
+      "text": "马克斯升任股票研究主管。热门成长股的估值调整促使他重新审视买入价格与长期回报的关系。",
+      "refs": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "出任副总裁和高级组合经理，改管可转换证券与高收益债券。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "博维奇加入，担任董事总经理和高级组合经理。",
+      "refs": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "马克斯转入 TCW，继续从事信用投资。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "博维奇离开花旗，加入 Westwood。年表截至其离任，未推定部门在这一年停业。",
+      "refs": [
+        5,
+        6
+      ]
+    }
+  ]
+}

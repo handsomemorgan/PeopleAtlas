@@ -1,0 +1,133 @@
+{
+  "slug": "jeffrey-katzenberg",
+  "name": "Jeffrey Katzenberg",
+  "zh": "杰弗里·卡森伯格",
+  "role": "梦工厂联合创始人，发起 Quibi 并组织好莱坞制作资源。",
+  "org": "Quibi",
+  "orgZh": "Quibi",
+  "field": "影视媒体",
+  "hub": "洛杉矶",
+  "summary": "杰弗里·卡森伯格先后参与派拉蒙、迪士尼和梦工厂的电影制作业务。发起 Quibi 时，他试图把好莱坞的制作资源用于短时长的手机节目。服务关停后，节目版权仍然有价值，Roku 接过分发权并改用免费加广告的方式发行。",
+  "oids": [
+    267
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jeffrey Katzenberg",
+      "url": "https://www.oscars.org/governors-awards/ceremonies/honoree-bio/jeffrey-katzenberg"
+    },
+    {
+      "title": "Jeffrey Katzenberg | National Endowment for the Arts",
+      "url": "https://www.arts.gov/honors/medals/jeffrey-katzenberg"
+    },
+    {
+      "title": "Jeffrey Katzenberg - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/jeffrey-katzenberg-2/"
+    },
+    {
+      "title": "Quibi is shutting down after subscriber struggles - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2020-10-21/quibi-shutting-down-after-subscriber-struggles"
+    },
+    {
+      "title": "Quibi died, but its shows will live on with Roku - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment-arts/business/story/2021-01-08/roku-quibi-sale-library-katzenberg-teigen"
+    },
+    {
+      "title": "Roku Acquires Quibi Content: What You Need to Know",
+      "url": "https://advertising.roku.com/learn/resources/roku-acquires-quibi-content-what-you-need-to-know"
+    },
+    {
+      "title": "Roku Unveils “Roku Originals” Brand, Bringing Bold, Fresh Entertainment to The Roku Channel…",
+      "url": "https://newsroom.roku.com/news/2021/04/roku-unveils-roku-originals-brand-bringing-bold/oc1c7pzd-1619002403"
+    },
+    {
+      "title": "Jeffrey Katzenberg’s mobile video startup NewTV closes on $1 billion | TechCrunch",
+      "url": "https://techcrunch.com/2018/08/08/jeffrey-katzenbergs-mobile-video-startup-newtv-closes-on-1-billion/"
+    },
+    {
+      "title": "Jeffrey Katzenberg and Meg Whitman announce the name of their stealthy mobile video startup…",
+      "url": "https://techcrunch.com/2018/10/10/jeffrey-katzenberg-and-meg-whitman-announce-the-name-of-their-stealthy-mobile-video-startup-quibi/"
+    },
+    {
+      "title": "The short, strange life of Quibi | TechCrunch",
+      "url": "https://techcrunch.com/2020/10/23/the-short-strange-life-of-quibi/"
+    },
+    {
+      "title": "Quibi says it will shut down in early December | TechCrunch",
+      "url": "https://techcrunch.com/2020/10/22/quibi-says-it-will-shutdown-in-early-december/"
+    },
+    {
+      "title": "美国电视学院 · Quibi 凭 #FreeRayshawn 首获两项艾美奖",
+      "url": "https://www.televisionacademy.com/features/news/features/party-five"
+    },
+    {
+      "title": "Quibi streaming service shutting down after less than 1 year - Ars Technica",
+      "url": "https://arstechnica.com/gaming/2020/10/quibi-streaming-service-shutting-down-after-less-than-one-year-1-75-billion/"
+    },
+    {
+      "title": "Quibi Bets On a Future of Quick Clips and Tiny Screens | WIRED",
+      "url": "https://www.wired.com/story/hollywood-bets-on-a-future-of-quick-clips-and-tiny-screens/"
+    }
+  ],
+  "timeline": [
+    [
+      "1975",
+      "加入派拉蒙影业。"
+    ],
+    [
+      "1984",
+      "转入迪士尼，掌管电影制作业务。"
+    ],
+    [
+      "1994",
+      "与史蒂文·斯皮尔伯格、大卫·格芬共同创办梦工厂。"
+    ],
+    [
+      "2013",
+      "获美国国家艺术勋章。"
+    ],
+    [
+      "2016",
+      "参与创立投资与孵化公司 WndrCo。"
+    ],
+    [
+      "2018",
+      "与梅格·惠特曼推进移动视频项目。"
+    ],
+    [
+      "2020",
+      "Quibi 四月推出，十月宣布停止运营。"
+    ],
+    [
+      "2021",
+      "Roku 收购节目分发权。"
+    ]
+  ],
+  "works": [
+    [
+      "移动短剧",
+      "将长故事拆成适合手机观看的短集，试图通过订阅收回专业制片成本。渠道改变后，同一批内容又进入广告支持的频道。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "电影业 · 电影艺术与科学学院",
+      "title": "杰弗里·卡森伯格的制片生涯",
+      "desc": "覆盖派拉蒙、迪士尼和梦工厂三个阶段。",
+      "url": "https://www.oscars.org/governors-awards/ceremonies/honoree-bio/jeffrey-katzenberg",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "梦工厂联合创始人、Quibi 发起人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg,_World_Travel_%26_Tourism_Council,_Global_Summit_2014-1_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "World Travel & Tourism Council"
+  },
+  "pic": "portraits/jeffrey-katzenberg.jpg"
+}

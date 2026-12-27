@@ -1,0 +1,172 @@
+{
+  "slug": "bert-bos",
+  "name": "Bert Bos",
+  "zh": "贝尔特·博斯",
+  "role": "CSS 共同发明人，建立国际化工作组，长期领导 CSS 标准工作，后转向隐私技术。",
+  "org": "W3C",
+  "orgZh": "万维网联盟",
+  "field": "网络技术标准",
+  "hub": "剑桥 · 国际协作",
+  "summary": "博斯原本在为人文学者开发可以自行设置排版的 Argo 浏览器，看到利提出的样式表方案后，决定一起设计通用规则。两人需要解决一个实际问题，当作者和读者都想决定字体、大小或颜色时，浏览器应该听谁的。",
+  "oids": [
+    349
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    }
+  ],
+  "timeline": [
+    [
+      "博士阶段",
+      "在格罗宁根研究用于图形界面原型制作的语言。"
+    ],
+    [
+      "1994",
+      "参与讨论利提出的样式表草案，结合自研浏览器试验方案。"
+    ],
+    [
+      "1995.04",
+      "在德国达姆施塔特的万维网大会展示 Argo 与样式表。"
+    ],
+    [
+      "1995.10",
+      "加入设在法国的 W3C 团队。"
+    ],
+    [
+      "1996.12",
+      "与利共同编辑的第一版 CSS 成为推荐标准。"
+    ],
+    [
+      "其后",
+      "创建并领导国际化工作，曾主管 CSS 和数学排版相关技术，后来参与隐私技术与传播。"
+    ]
+  ],
+  "works": [
+    [
+      "CSS",
+      "通过层叠规则处理浏览器默认值、网页作者和用户自己的样式之间的冲突。"
+    ],
+    [
+      "国际化",
+      "推动不同语言的文字方向、字符和版式需求进入公共标准。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1995 · 会议材料",
+      "title": "Simple Style Sheets on the Web",
+      "desc": "博斯以自己开发的 Argo 浏览器说明网页样式如何随内容应用。",
+      "url": "https://www.w3.org/People/Bos/style.html",
+      "together": []
+    },
+    {
+      "type": "1996 · 标准公告",
+      "title": "首版层叠样式表",
+      "desc": "W3C 串起两位编辑的提案、现场演示和共同制定规范的过程。",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/",
+      "together": [
+        "hakon-wium-lie"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "荷兰格罗宁根大学博士，研究图形用户界面原型语言。",
+  "focus": "网页排版、国际化、隐私技术",
+  "headline": "CSS 共同发明人、W3C 技术成员",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bert_Bos_1.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Martin Alvarez Espinar from Langreo, Asturias, Spain"
+  },
+  "pic": "portraits/bert-bos.jpg"
+}

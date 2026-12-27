@@ -1,0 +1,131 @@
+{
+  "id": 125,
+  "name": "Ariel Investments",
+  "zh": "艾瑞尔投资",
+  "other": [],
+  "hub": "street",
+  "city": "芝加哥",
+  "field": "资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家主动选股机构走向控股投资",
+  "story": "罗杰斯认为，受关注较少的中小企业更容易出现市价与经营价值的差距。公司先替机构挑选股票，再发行共同基金，让普通储户也可以买入同类组合。后来成立的私募平台则可以通过取得控制权，改变被投企业的经营与客户结构。",
+  "refs": [
+    {
+      "title": "Ariel创始人履历与投资组合",
+      "url": "https://www.arielinvestments.com/person/john-w-rogers-jr/"
+    },
+    {
+      "title": "Ariel Investments Celebrates 40th Anniversary and Unveils New Brand Identity, Reflecting Bus…",
+      "url": "https://www.arielinvestments.com/article/ariel-investments-celebrates-40th-anniversary-unveils-new-brand-identity/"
+    },
+    {
+      "title": "Mutual Funds - Ariel Fund",
+      "url": "https://www.arielinvestments.com/product/ariel-fund/"
+    },
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "Ariel年度报告·ProjectBlack",
+      "url": "https://www.arielinvestments.com/wp-content/uploads/2024/12/Ariel-ESG-Report_2023rev.pdf#page=20"
+    },
+    {
+      "title": "Ariel · 管理层履历与投资顾问披露",
+      "url": "https://www.arielinvestments.com/wp-content/uploads/2023/09/FORM-ADV-PARTS-1-and-2-COMBINED.pdf#page=99"
+    },
+    {
+      "title": "About Us - Ariel Investments",
+      "url": "https://www.arielinvestments.com/about-us/"
+    }
+  ],
+  "links": [
+    214,
+    126,
+    193,
+    318
+  ],
+  "metric": "1986 年 11 月 · Ariel Fund 成立",
+  "cast": [
+    {
+      "slug": "john-rogers",
+      "kind": "*",
+      "role": "创始人兼首席投资官，负责以基本面研究为主的中小盘股票策略。"
+    },
+    {
+      "slug": "mellody-hobson",
+      "kind": "*",
+      "role": "联席 CEO，负责经营和金融教育，创办私募投资平台 Ariel Alternatives。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983",
+      "text": "24 岁的约翰·罗杰斯在芝加哥创立 Ariel，专注中小市值价值投资。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1986.11",
+      "text": "推出首只共同基金 Ariel Fund。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "霍布森大学毕业后全职加入，后来主持公司运营和投资者教育。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "霍布森从负责市场营销的高级副总裁升任总裁，参与领导业务拓展与日常经营。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "霍布森出任联席 CEO，与罗杰斯分担管理。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "成立 Ariel Alternatives，通过 Project Black 投资并培育可进入大企业供应链的少数族裔经营企业。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "创办四十周年，更新公司品牌。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Ariel Alternatives 首只基金 Project Black 完成募资，有限合伙人和共同投资方承诺投入 14.5 亿美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "截至季末，Ariel 及关联投资顾问合计管理资产约 157 亿美元，包含多个投资策略。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

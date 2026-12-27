@@ -1,0 +1,135 @@
+{
+  "slug": "richard-teng",
+  "name": "Richard Teng",
+  "zh": "理查德·滕",
+  "role": "来自金融监管和交易市场管理领域，2023 年接任 CEO，随后与何一共同领导平台。",
+  "org": "Binance",
+  "orgZh": "币安",
+  "field": "数字资产交易",
+  "hub": "跨国运营",
+  "summary": "理查德·滕走过了交易市场的三个岗位。他在新加坡负责企业融资监管和交易所规则，在阿布扎比组织成立金融服务监管局，随后转到交易平台币安，在创始人卸任后接管经营。",
+  "oids": [
+    308
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bio: Richard Teng, the new CEO of Binance | Binance Blog on Binance Square",
+      "url": "https://www.binance.com/en/square/post/394295495010"
+    },
+    {
+      "title": "ADGM appoints new CEO for its Financial Services Regulatory Authority",
+      "url": "https://www.adgm.com/media/announcements/adgm-appoints-new-ceo-for-its-fsra"
+    },
+    {
+      "title": "币安 · 公司背景与联合创始人、经营团队",
+      "url": "https://www.binance.com/en/about"
+    },
+    {
+      "title": "Binance Co-Founder Yi He Appointed Co-CEO as Platform Nears 300 Million Users | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/4951765043144430728"
+    },
+    {
+      "title": "Binance Becomes First Crypto Exchange To Secure a Global License Under ADGM Framework, Setti…",
+      "url": "https://www.adgm.com/media/announcements/binance-becomes-first-crypto-exchange-to-secure-a-global-license-under-adgm-framework-setting-a-new-standard-in-digital-asset-regulation"
+    },
+    {
+      "title": "Binance’s ADGM Launch Update | Binance Announcements ,Binance News,ADGM",
+      "url": "https://www.binance.com/en/support/announcement/detail/a4a7d00e88224224b55293be07724334"
+    },
+    {
+      "title": "Criminal Division | United States v. Changpeng Zhao",
+      "url": "https://www.justice.gov/criminal/case/united-states-v-changpeng-zhao"
+    },
+    {
+      "title": "Office of Public Affairs | Binance and CEO Plead Guilty to Federal Charges in $4B Resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "title": "Binance.Information.pdf",
+      "url": "https://www.justice.gov/archives/opa/media/1326911/dl#page=2"
+    },
+    {
+      "title": "Richard Teng, Binance’s New CEO | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/6819833624741779461"
+    },
+    {
+      "title": "2025-10-21 Pardon CHANGPENG ZHAO",
+      "url": "https://www.justice.gov/pardon/media/1416576/dl#page=1"
+    },
+    {
+      "title": "Issuing of Binance BNB Token | Binance",
+      "url": "https://www.binance.com/en/support/announcement/detail/115000574131"
+    },
+    {
+      "title": "Yi He: Binance will take the arrows for industry compliance, security – Forkast",
+      "url": "https://forkast.news/yi-he-binance-industry-compliance-security/"
+    },
+    {
+      "title": "Binance co-founder Yi He to lead VC arm Binance Labs | The Block",
+      "url": "https://www.theblock.co/news/business/2022-08-03-binance-co-founder-yi-he-to-lead-vc-arm-binance-labs-161255"
+    },
+    {
+      "title": "Office of the Pardon Attorney | Clemency Grants by President Donald J. Trump (2025-Present)",
+      "url": "https://www.justice.gov/index.php/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    }
+  ],
+  "timeline": [
+    [
+      "2015",
+      "加入阿布扎比全球市场，担任金融服务监管局首任 CEO。"
+    ],
+    [
+      "2021.03",
+      "结束在监管局约六年的工作。"
+    ],
+    [
+      "2021.08",
+      "出任币安新加坡 CEO。此后负责中东和北非、欧洲及更广泛的区域业务。"
+    ],
+    [
+      "2023.11",
+      "接替赵长鹏担任币安 CEO。"
+    ],
+    [
+      "2025.12",
+      "何一获任联席 CEO，两人共同管理平台。同月阿布扎比全球市场公布对三个业务实体的许可。"
+    ],
+    [
+      "2026.01",
+      "按平台公告，交易、经纪与清算托管的新安排开始实施。"
+    ]
+  ],
+  "works": [
+    [
+      "监管经验",
+      "在新加坡金融管理局负责企业融资事务，后在新加坡交易所负责监管工作。"
+    ],
+    [
+      "职能分离",
+      "平台在阿布扎比全球市场新框架下分别安排场内交易、场外经纪和清算托管，各实体接受不同许可条件约束。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 机构记录",
+      "title": "阿布扎比全球市场监管局首次交接",
+      "desc": "监管机构说明首任负责人离职前后的职责变化与继任安排。",
+      "url": "https://www.adgm.com/media/announcements/adgm-appoints-new-ceo-for-its-fsra",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "南洋理工大学会计学学士，西澳大学应用金融硕士。",
+  "focus": "市场监管、交易平台治理",
+  "headline": "币安联席 CEO",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:RichardTeng_BBW2023_Istanbul1.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "Binance"
+  },
+  "pic": "portraits/richard-teng.jpg"
+}

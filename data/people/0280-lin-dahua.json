@@ -1,0 +1,487 @@
+{
+  "slug": "lin-dahua",
+  "name": "Lin Dahua",
+  "zh": "林达华",
+  "role": "联合创始人、首席科学家，负责人工智能基础设施和大模型等方向的技术布局。",
+  "org": "SenseTime",
+  "orgZh": "商汤科技",
+  "field": "人工智能",
+  "hub": "香港 · 上海",
+  "summary": "林达华发起开源项目 OpenMMLab，和同事把多种目标检测算法放进统一工具箱，方便不同团队比较和复现结果。在商汤，他负责大模型与生成式 AI 的研发规划，并参与港中文与产业团队的联合研究。",
+  "oids": [
+    304,
+    51,
+    341
+  ],
+  "other": [
+    "Microsoft",
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "商汤集团股份有限公司｜2025年报 69",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0427/2026042700723_c.pdf#page=70"
+    },
+    {
+      "title": "企业管治-投资者关系-SenseTime | 商汤科技",
+      "url": "https://www.sensetime.com/cn/investor_corp_governance"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "MMDetection: Open MMLab Detection Toolbox and Benchmark",
+      "url": "https://arxiv.org/abs/1906.07155"
+    },
+    {
+      "title": "林达华：以原创开源体系，推动大模型落地变革 - 上海人工智能实验室",
+      "url": "https://www.shlab.org.cn/news/5443469"
+    },
+    {
+      "title": "香港科创标杆奖项！商汤首席科学家林达华荣获中银香港科创奖",
+      "url": "https://www.sensetime.com/cn/news/51170608"
+    },
+    {
+      "title": "王曉剛博士為本公司的聯合創始人、執行董事、執行委員會成員、首席技術官以及執行副總裁(EVP)，自加入本集團，先後擔任首席科學家與首席技術官，並構建了自主可控的技術體系，為產品與應用提供…",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0904/2025090402174_c.pdf#page=6"
+    },
+    {
+      "title": "商汤投资者关系｜业绩、公告与股价信息（HK.00020）",
+      "url": "https://www.sensetime.com/cn/investor"
+    },
+    {
+      "title": "引领AI汽车创新潮流，商汤绝影生成式AI汽车新品亮相上海车展",
+      "url": "https://www.sensetime.com/cn/news/51169486"
+    },
+    {
+      "title": "商汤科技发布SenseAuto绝影，构建共生共赢智能汽车产业新局",
+      "url": "https://www.sensetime.com/cn/news/56821"
+    },
+    {
+      "title": "SenseTime Successfully Listed on the Main Board of the Stock Exchange of Hong Kong",
+      "url": "https://sensetime.com/en/news/41164554"
+    },
+    {
+      "title": "商汤科技推出“日日新SenseNova”大模型体系，为行业提供创新引擎",
+      "url": "https://www.sensetime.com/cn/news/51166399"
+    },
+    {
+      "title": "讣告｜商汤科技创始人、著名人工智能科学家汤晓鸥教授去世",
+      "url": "https://www.sensetime.com/cn/news/51167394"
+    },
+    {
+      "title": "汤晓鸥先生告别仪式举行，各界人士送别",
+      "url": "https://www.sensetime.com/cn/news/51167407"
+    },
+    {
+      "title": "Single Image Haze Removal Using Dark Channel Prior",
+      "url": "https://mmlab.ie.cuhk.edu.hk/pdf/Single%20Image%20Haze%20Removal%20Using%20Dark%20Channel%20Prior.pdf#page=1"
+    },
+    {
+      "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html"
+    },
+    {
+      "title": "商汤2026上半年首次盈利 “一套模型+一座Token工厂+一套智能体管控系统”开创优质商业价值",
+      "url": "https://www.sensetime.com/cn/news/2026H1-results"
+    },
+    {
+      "title": "商汤集团 · 2021 年年报与行政总裁履历",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2022/0428/2022042802113_c.pdf#page=50"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "在中国科学技术大学取得工学学士学位，同年在微软亚洲研究院实习。"
+    ],
+    [
+      "2007",
+      "取得香港中文大学信息工程研究硕士学位。"
+    ],
+    [
+      "2009至2010",
+      "先后在微软研究院雷德蒙德和硅谷团队实习。"
+    ],
+    [
+      "2012",
+      "取得麻省理工学院计算机科学博士学位。"
+    ],
+    [
+      "2014",
+      "参与创办商汤，公司年报将其加入时间记为 11 月。"
+    ],
+    [
+      "2019",
+      "与合作者发布 MMDetection 目标检测工具箱技术报告。"
+    ],
+    [
+      "2021",
+      "担任香港中文大学人工智能交叉学科研究所所长，并受聘于上海人工智能实验室。"
+    ],
+    [
+      "2025",
+      "公司披露他在多模态大模型、智能体、实时音视频交互和视频生成等方面的研发分工。"
+    ],
+    [
+      "2026.04",
+      "获第四届中银香港科技创新奖人工智能及机器人领域奖项。"
+    ]
+  ],
+  "works": [
+    [
+      "MMDetection",
+      "这个工具箱源于 2018 年 COCO 挑战赛获奖团队的代码。模型、数据集和训练过程使用统一的组件接口，研究人员可以只替换其中一个部分来比较结果。"
+    ],
+    [
+      "多模态研究",
+      "在日日新模型体系中，团队研究如何让同一模型理解图像细节、视频和文字指令。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2019 · 技术报告",
+      "title": "MMDetection 开源工具箱与基准测试",
+      "desc": "林达华等人回顾工程起源、模型组件和训练评估方式，报告还介绍了可直接使用的模型权重。",
+      "url": "https://arxiv.org/abs/1906.07155",
+      "together": []
+    },
+    {
+      "type": "研究者访谈",
+      "title": "林达华谈开源体系和大模型应用",
+      "desc": "上海人工智能实验室记录了林达华对开源工具如何连接研究社群和应用开发者的看法。",
+      "url": "https://www.shlab.org.cn/news/5443469",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "中国科学技术大学电子工程与信息科学学士，香港中文大学信息工程硕士，麻省理工学院计算机科学博士。",
+  "headline": "商汤科技联合创始人、首席科学家兼执行副总裁",
+  "direct": 9
+}

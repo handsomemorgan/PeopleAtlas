@@ -1,0 +1,95 @@
+{
+  "slug": "gerry-burdo",
+  "name": "Gerry Burdo",
+  "zh": "格里·伯多",
+  "role": "从财务负责人转任总裁和代理 CEO，受命改善客户体验与经营结果。",
+  "org": "Kozmo.com",
+  "orgZh": "科兹莫即时配送",
+  "field": "即时零售",
+  "hub": "纽约",
+  "summary": "伯多先在家具业负责财务，随后在 Kozmo 从财务负责人转到经营岗位。公司清算以后，他又回到物流业，把业务对象从零食和录像带换成需要预约、送入室内的大件家具。",
+  "oids": [
+    350
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Kozmo.com Reshuffles Top Management - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-jul-20-fi-55662-story.html"
+    },
+    {
+      "title": "Family-run trucking/distribution firm expands",
+      "url": "https://www.stamfordadvocate.com/business/article/Family-run-trucking-distribution-firm-expands-10945839.php"
+    },
+    {
+      "title": "Kozmo.com Cancels IPO - TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/kozmocom-cancels-ipo-1046789"
+    },
+    {
+      "title": "Kozmo Delivers Last Rites | WIRED",
+      "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+    },
+    {
+      "title": "Kozmo.com lays off workers, seeks to widen business – Computerworld",
+      "url": "https://www.computerworld.com/article/1370258/kozmo-com-lays-off-workers-seeks-to-widen-business.html"
+    },
+    {
+      "title": "亚马逊 · 2001 年一季度业绩及对 Kozmo 的投资说明",
+      "url": "https://press.aboutamazon.com/2001/4/amazon-com-releases-2001-first-quarter-results-net-sales-up-22-strong-sales-in-electronics-and-international-gross-profit-up-43"
+    },
+    {
+      "title": "The Social Web Will Help Protect Us From Another Dot-Com Fizzle | TechCrunch",
+      "url": "https://techcrunch.com/2013/03/24/the-social-web-will-help-protect-us-from-another-dot-com-fizzle/"
+    },
+    {
+      "title": "星巴克 · 季报中的 Kozmo 归还点与联合营销协议",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000829224/73443ac5-2ed8-4f5d-baef-021ff2ab233a.pdf#page=15"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在家具业工作，曾主管 Ethan Allen 的财务。"
+    ],
+    [
+      "1999.11",
+      "加入 Kozmo，任财务负责人。"
+    ],
+    [
+      "2000.07",
+      "创始人交出经营职位后，出任总裁兼代理 CEO。"
+    ],
+    [
+      "2001",
+      "Kozmo 清算，开始重新考虑家具配送业务。"
+    ],
+    [
+      "2017",
+      "接受采访时已是家庭配送公司 NEHDS 的联合创始人兼 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "企业财务",
+      "在零售企业承担财务和经营职务，参与业务收缩期的管理。"
+    ],
+    [
+      "大件配送",
+      "共同创办 NEHDS，经营家具等大件商品的末端运输和交付。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2017 · 访谈",
+      "title": "家具交付为什么值得重新做",
+      "desc": "伯多回顾离开 Kozmo 后重回配送行业的经过。",
+      "url": "https://www.stamfordadvocate.com/business/article/Family-run-trucking-distribution-firm-expands-10945839.php",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "物流、家具零售、企业财务",
+  "headline": "Kozmo 原代理 CEO、NEHDS 联合创始人",
+  "direct": 4
+}

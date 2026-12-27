@@ -1,0 +1,135 @@
+{
+  "slug": "ozires-silva",
+  "name": "Ozires Silva",
+  "zh": "奥齐里斯·席尔瓦",
+  "role": "工程师、创办人，领导先锋号飞机研发，推动建立能够批量制造和销售飞机的公司。",
+  "org": "Embraer",
+  "orgZh": "巴西航空工业",
+  "field": "航空制造",
+  "hub": "圣若泽杜斯坎普斯",
+  "summary": "席尔瓦当过飞行员，知道亚马孙地区的短途航线需要什么样的飞机。团队造出了先锋号原型机，却找不到愿意接手生产的本土厂商。他转而推动政府成立巴航工业，多年后又回到公司主持私有化。",
+  "oids": [
+    327
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ozires Silva - Aerospace Caltech - Lynn Booth & Kent Kresa Department of Aerospace",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/ozires-silva"
+    },
+    {
+      "title": "Ozires Silva Bio-and-photo",
+      "url": "https://aiaa.org/wp-content/uploads/2024/12/ozires-silva-bio.pdf#page=1"
+    },
+    {
+      "title": "Embraer celebrates 55 years with focus on growth and confidence in the future",
+      "url": "https://embraer.com/media-center/en/?detail=13420&mediatype=NEWS"
+    },
+    {
+      "title": "Biografia – Educação Transforma | Blog do Dr. Ozires Silva, reitor da Unimonte",
+      "url": "https://www.blogdoozires.com.br/biografia/"
+    },
+    {
+      "title": "História da Embraer",
+      "url": "https://embraer.com/centro-historico-historia-embraer/pt/"
+    },
+    {
+      "title": "LOT Polish Airlines Receive First E195-E2",
+      "url": "https://embraer.com/media-center/pt?detail=13437&mediatype=NEWS&page=0"
+    },
+    {
+      "title": "巴西航空工业公司 · 戈梅斯·内托履历",
+      "url": "https://www.embraer.com/media/5h0bs2lm/biography-francisco-gomes-neto-ceo.pdf#page=1"
+    },
+    {
+      "title": "Boeing Company - Boeing Terminates Agreement to Establish Joint Ventures with Embraer",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2020/Boeing-Terminates-Agreement-to-Establish-Joint-Ventures-with-Embraer/default.aspx"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年第三季度在手订单",
+      "url": "https://www.embraer.com/media-center/en?detail=33246&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · E-Jets E2 系列发展",
+      "url": "https://embraer.com/media/ezohn1js/das-2025-company-profile.pdf#page=1"
+    },
+    {
+      "title": "Norway’s Widerøe to be the E190-E2 Launch Operator",
+      "url": "https://www.embraer.com/media-center/en?detail=28853&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年范堡罗航展发布",
+      "url": "https://embraer.com/media-center/pt?detail=27258&mediatype=NEWS"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在里约热内卢完成军事飞行训练，在亚马孙地区飞行四年。"
+    ],
+    [
+      "1962",
+      "从巴西航空技术学院取得航空工程学位。"
+    ],
+    [
+      "1966",
+      "获加州理工学院航空航天工程硕士。"
+    ],
+    [
+      "1968.10",
+      "团队研制的先锋号原型机首飞。"
+    ],
+    [
+      "1969",
+      "推动成立巴西航空工业公司，首次领导公司至 1986 年。"
+    ],
+    [
+      "1986",
+      "转任巴西国家石油公司总裁。"
+    ],
+    [
+      "1990",
+      "出任巴西基础设施部长，负责交通、通信及能源等行业。"
+    ],
+    [
+      "1991–1995",
+      "再次领导巴航工业，完成私有化。"
+    ],
+    [
+      "2000–2002",
+      "领导巴西航空公司 Varig，此后投身大学管理。"
+    ]
+  ],
+  "works": [
+    [
+      "先锋号",
+      "带队把支线运输需求做成可以试飞的原型，随后组织适航取证、批量生产与国际销售。"
+    ],
+    [
+      "两次体制转变",
+      "首次任期帮助政府控股的制造商建立供应链。第二次任期改变企业所有权结构，为新的民机项目筹资创造条件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "校友档案",
+      "title": "从先锋号原型机到航空工业公司",
+      "desc": "加州理工学院回顾席尔瓦的训练、第一次创业、两次任期和私有化经历。",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/ozires-silva",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "巴西航空技术学院航空工程专业，加州理工学院航空航天工程硕士。",
+  "focus": "航空工程、产业组织",
+  "headline": "巴航工业创办人、原巴西基础设施部长",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ozires_Silva.jpg",
+    "license": "CC BY 3.0 br",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+    "by": "José Cruz/ABr"
+  },
+  "pic": "portraits/ozires-silva.jpg"
+}

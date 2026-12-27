@@ -1,0 +1,138 @@
+{
+  "slug": "walter-brattain",
+  "name": "Walter Brattain",
+  "zh": "沃尔特·布拉顿",
+  "role": "物理实验负责人之一，和巴丁演示晶体管放大效应。",
+  "org": "Bell Labs",
+  "orgZh": "贝尔实验室",
+  "field": "基础研究",
+  "hub": "新泽西州",
+  "summary": "布拉顿是一名实验物理学家。他测量半导体表面遇光和电场时的变化，与理论物理学家巴丁来回比较实验和解释。1947 年底，两人在锗上观察到电信号放大，得到第一批晶体管实验结果。",
+  "oids": [
+    59
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Walter Brattain - Magnet Academy",
+      "url": "https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/walter-brattain/"
+    },
+    {
+      "title": "Lucent - International News",
+      "url": "https://memorial.bellsystem.com/pdf/trans-history.pdf#page=22"
+    },
+    {
+      "title": "Walter H. Brattain - Engineering and Technology History Wiki",
+      "url": "https://ethw.org/Walter_H._Brattain"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    }
+  ],
+  "timeline": [
+    [
+      "1929",
+      "加入贝尔实验室。"
+    ],
+    [
+      "1947",
+      "与巴丁演示点接触晶体管。"
+    ],
+    [
+      "1956",
+      "与巴丁、肖克利共同获诺贝尔物理学奖。"
+    ],
+    [
+      "1962",
+      "离开贝尔实验室，随后在大学任教。"
+    ]
+  ],
+  "works": [
+    [
+      "半导体表面",
+      "研究表面光电效应，辨别表面状态对电流变化的影响。"
+    ],
+    [
+      "点接触晶体管",
+      "通过反复调整材料与触点条件，验证小型固态器件可以放大信号。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1956 · 诺贝尔演讲",
+      "title": "半导体的表面性质",
+      "desc": "从实验观察出发，说明半导体表面的电学行为为什么重要。",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "实验物理学家、晶体管共同发明者",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Brattain.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Nobel foundation"
+  },
+  "pic": "portraits/walter-brattain.jpg"
+}

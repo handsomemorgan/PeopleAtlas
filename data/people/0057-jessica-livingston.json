@@ -1,0 +1,68 @@
+{
+  "name": "Jessica Livingston",
+  "zh": "杰西卡·利文斯顿",
+  "hub": "硅谷",
+  "org": "Y Combinator",
+  "orgZh": "YC",
+  "role": "联合创始人、作者",
+  "field": "风险投资",
+  "summary": "她通过长篇访谈记录初创公司的第一年，同时参与设计 YC 最早的创业者选拔和支持方式。",
+  "education": "毕业于巴克内尔大学，主修英语。",
+  "focus": "在投资银行 Adams Harkness 从事市场工作后，与 Paul Graham、Robert Morris 和 Trevor Blackwell 共同创建 YC。她在选择创始团队时重视合作关系和抗压能力，也组织女性创业者交流。",
+  "timeline": [
+    [
+      "2005",
+      "在马萨诸塞州剑桥创办 YC 并接收首批团队。"
+    ],
+    [
+      "2007",
+      "出版 Founders at Work。"
+    ],
+    [
+      "2014",
+      "推出女性创始人大会。"
+    ]
+  ],
+  "works": [
+    [
+      "Founders at Work",
+      "访谈包括苹果、PayPal 等公司早期成员，关注最初的产品选择和团队冲突。"
+    ],
+    [
+      "How YC Was Created",
+      "回顾早期项目如何由一次暑期实验变成常态化的孵化计划。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston on How To Build The Future | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-on-htfbt"
+    },
+    {
+      "title": "维基百科 · 杰西卡·利文斯顿生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Livingston"
+    }
+  ],
+  "other": [
+    "Adams Harkness"
+  ],
+  "slug": "jessica-livingston",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jessica_Livingston_in_2007.jpg",
+    "license": "CC BY 2.0",
+    "by": "Gabor Cselle from San Francisco",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/jessica-livingston.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    16,
+    127
+  ],
+  "photo": null
+}

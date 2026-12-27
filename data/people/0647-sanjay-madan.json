@@ -1,0 +1,94 @@
+{
+  "slug": "sanjay-madan",
+  "name": "Sanjay Madan",
+  "zh": "桑杰·马丹",
+  "role": "联合创始人，与谢家华创建早期横幅交换服务。",
+  "org": "LinkExchange",
+  "orgZh": "链接交换网",
+  "field": "互联网广告",
+  "hub": "旧金山",
+  "summary": "马丹和谢家华是哈佛的朋友。两人创办 LinkExchange 时，大量小网站很难单独负担宣传费用。他们让站长在自己的页面留出广告位，换取在其他成员网站上展示横幅的机会。网络规模扩大后还可向小企业提供推广服务。",
+  "oids": [
+    169
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sequoia · Zappos 与 LinkExchange 的创业往事",
+      "url": "https://articles.sequoiacap.com/zappos-story"
+    },
+    {
+      "title": "Microsoft Acquires LinkExchange to Greatly Expand Small-Business Services From MSN - Source",
+      "url": "https://news.microsoft.com/source/1998/11/05/microsoft-acquires-linkexchange-to-greatly-expand-small-business-services-from-msn"
+    },
+    {
+      "title": "LinkExchange | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/linkexchange"
+    },
+    {
+      "title": "MSN LinkExchange: Leading the Way for Small Businesses That Want to Make It Big on the Web -…",
+      "url": "https://news.microsoft.com/source/1999/03/22/msn-linkexchange-leading-the-way-for-small-businesses-that-want-to-make-it-big-on-the-web/"
+    },
+    {
+      "title": "LinkExchange",
+      "url": "https://en.wikipedia.org/wiki/LinkExchange"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "LinkExchange Unveils Revenue Avenue - Largest Hub on the Web For Revenue-Generating Affiliat…",
+      "url": "https://news.microsoft.com/source/1998/12/15/linkexchange-unveils-revenue-avenue-largest-hub-on-the-web-for-revenue-generating-affiliate-programs-for-web-site-owners/"
+    },
+    {
+      "title": "MSN LinkExchange and Network Solutions Team Up To Provide Marketing Services to Small Busine…",
+      "url": "https://news.microsoft.com/source/1999/06/15/msn-linkexchange-and-network-solutions-team-up-to-provide-marketing-services-to-small-businesses/"
+    },
+    {
+      "title": "Microsoft Launches New Web Portal to Help Drive Small Businesses Forward - Source",
+      "url": "https://news.microsoft.com/source/1999/09/23/microsoft-launches-new-web-portal-to-help-drive-small-businesses-forward/"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "与谢家华共同创建 LinkExchange。"
+    ],
+    [
+      "1997",
+      "公司获得红杉投资。"
+    ],
+    [
+      "1998",
+      "微软宣布收购这家在线营销企业。"
+    ],
+    [
+      "1999",
+      "买方披露已有接近四十万家小企业在三个月内使用相关服务。"
+    ]
+  ],
+  "works": [
+    [
+      "广告交换",
+      "共同创办通过互换广告版位帮助小网站吸引读者的平台。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1998 · 微软公告",
+      "title": "收购 LinkExchange",
+      "desc": "买方记录广告网络如何纳入面向中小企业的在线服务。",
+      "url": "https://news.microsoft.com/source/1998/11/05/microsoft-acquires-linkexchange-to-greatly-expand-small-business-services-from-msn",
+      "together": [
+        "tony-hsieh",
+        "ali-partovi"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在哈佛大学学习。",
+  "headline": "LinkExchange 联合创始人",
+  "direct": 4
+}

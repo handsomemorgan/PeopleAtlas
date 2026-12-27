@@ -1,0 +1,152 @@
+{
+  "id": 319,
+  "name": "Wells Fargo",
+  "zh": "富国银行",
+  "other": [],
+  "hub": "street",
+  "city": "旧金山 · 纽约",
+  "field": "商业银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一条持续近十年的监管整改时间线",
+  "story": "富国从运送黄金、邮件和资金的网络起家。与西北银行、美联银行的合并让它进入更多州，也把复杂的网点激励和风险管理问题放大。消费者权益事件后，监管机构用资产增长限制迫使银行改善治理。解除规模限制和整项监管行动终止发生在两个不同年份。",
+  "refs": [
+    {
+      "title": "We celebrate our ethos of opportunity and growth—in turn helping businesses like yours",
+      "url": "https://www.pjm.com/-/media/DotCom/committees-groups/task-forces/frmstf/2020/20200826/20200826-item-04-1-future-commission-merchant-fcm-presentation.ashx#page=10"
+    },
+    {
+      "title": "WELLS FARGO & COMPANY",
+      "url": "https://www.alacra.com/alacra/help/alacrabook_wellsfargo.pdf#page=30"
+    },
+    {
+      "title": "WELLS FARGO ANNUAL REPORT 1999 THE NEXT STAGE®",
+      "url": "https://history.wf.com/assets/pdf/annual-reports/1999-annual-report.pdf#page=59"
+    },
+    {
+      "title": "Wachovia Is Now Wells Fargo - Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/wachovia/"
+    },
+    {
+      "title": "Federal Reserve Board - Responding to widespread consumer abuses and compliance breakdowns b…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20180202a.htm"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve announces Wells Fargo is no longer subject to the as…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20250603a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve Board announces termination of enforcement action wi…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260305a.htm"
+    },
+    {
+      "title": "Consumer Financial Protection Bureau Fines Wells Fargo $100 Million for Widespread Illegal P…",
+      "url": "https://www.consumerfinance.gov/archive/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    }
+  ],
+  "links": [
+    5,
+    315,
+    3,
+    77,
+    27
+  ],
+  "metric": "2025 年解除资产增长限制，2026 年终止相关行动",
+  "cast": [
+    {
+      "slug": "charlie-scharf",
+      "kind": "*",
+      "role": "2019 年接任 CEO，2025 年兼任董事长，任内推进治理和控制体系整改。"
+    },
+    {
+      "slug": "henry-wells",
+      "kind": "!",
+      "role": "快运行业创业者，共同发起富国公司，将物流和支付服务带到美国西部。"
+    },
+    {
+      "slug": "william-g-fargo",
+      "kind": "!",
+      "role": "参与创办美国运通与富国公司，发展横跨地区的快运和金融网络。"
+    },
+    {
+      "slug": "bill-biggerstaff",
+      "kind": "%",
+      "role": "在富国银行向亚太地区银行客户介绍万事达卡，后来与友人创办硅谷银行。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1852",
+      "text": "亨利·韦尔斯与威廉·法戈创办公司，在加利福尼亚开展快运和金融服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "与 Norwest 合并，保留 Wells Fargo 名称。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "收购美联银行 Wachovia，扩大美国东部市场覆盖。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2016.09",
+      "text": "美国消费者金融保护局公布对富国银行的处罚。员工为达到销售指标，在未经客户授权的情况下开设账户，该局罚款 1 亿美元。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "美联储针对消费者权益和风险控制问题采取执法行动，限制资产规模增长。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "查尔斯·沙尔夫出任 CEO，负责整改与业务重组。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "6 月 3 日，美联储宣布解除资产增长限制。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.10",
+      "text": "沙尔夫在 CEO 职务之外兼任董事长。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "3 月 5 日，美联储认定所需条件均已满足，正式终止 2018 年的该项执法行动。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

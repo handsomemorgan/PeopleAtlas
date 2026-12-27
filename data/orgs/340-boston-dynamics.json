@@ -1,0 +1,179 @@
+{
+  "id": 340,
+  "name": "Boston Dynamics",
+  "zh": "波士顿动力",
+  "other": [],
+  "hub": "orbit",
+  "city": "沃尔瑟姆",
+  "field": "机器人",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "会跑会跳的机器如何走进工厂",
+  "story": "实验室用越障、奔跑和恢复平衡测试控制系统。工业客户却更关心机器人能否日复一日地巡检、搬运、执行重复动作。Spot 的商业化先给四足机器人找到应用，现代汽车集团又为人形机器人提供了可以反复测试的制造环境。",
+  "refs": [
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "Commercial Sales of Spot Robot Launch | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-launches-commercial-sales-of-spot-robot/"
+    },
+    {
+      "title": "‘Hyundai Motor Way’ Sets Course for Accelerated Electrification and Future Mobility Goals at…",
+      "url": "https://www.hyundaimotorgroup.com/en/news/CONT0000000000097142"
+    },
+    {
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "CMU Robotics Institute",
+      "url": "https://www.cs.cmu.edu/~cga/looking/"
+    },
+    {
+      "title": "SOFTBANK ANNOUNCES AGREEMENT TO ACQUIRE BOSTON DYNAMICS | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20170609_0"
+    },
+    {
+      "title": "Boston Dynamics’ Robert Playter on the New Atlas - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/atlas-humanoid-robot-ceo-interview"
+    },
+    {
+      "title": "Boston Dynamics CEO resigns, company looking for new leader",
+      "url": "https://www.bostonglobe.com/2026/02/10/business/boston-dynamics-ceo-playter-resigns/"
+    },
+    {
+      "title": "Hyundai Motor Group Launches Boston Dynamics AI Institute to Spearhead Advancements in Artif…",
+      "url": "https://rai-inst.com/resources/press-release/hyundai-launches-boston-dynamics-ai-institute/"
+    }
+  ],
+  "links": [
+    243,
+    341,
+    249,
+    113,
+    288,
+    297,
+    176,
+    357,
+    22,
+    34,
+    29
+  ],
+  "metric": "2026 年 1 月 · 工业版 Atlas 亮相",
+  "cast": [
+    {
+      "slug": "rohit-prasad",
+      "kind": "*",
+      "role": "曾将人工智能技术带入大规模消费产品，2026 年出任 CEO，推动智能机器人进入产业场景。"
+    },
+    {
+      "slug": "marc-raibert",
+      "kind": "^",
+      "role": "创始人，延续大学腿足运动研究，建立以动态平衡和移动为核心的机器人团队。"
+    },
+    {
+      "slug": "robert-playter",
+      "kind": "^",
+      "role": "曾任 CEO，主持 Spot 和工业机器人产品化，参与电动 Atlas 的开发转向。"
+    },
+    {
+      "slug": "euisun-chung",
+      "kind": "?",
+      "role": "现代汽车集团会长，通过集团对波士顿动力的控股投资推动汽车制造与机器人研发协作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1980",
+      "text": "雷伯特在卡内基梅隆大学建立腿足实验室，先用单腿跳跃机器人研究动态平衡。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "马克·雷伯特从麻省理工学院腿部实验室分拆创办 Boston Dynamics。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "第一代液压人形机器人 Atlas 亮相，展示全身平衡和复杂动作控制。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "软银宣布与 Alphabet 达成收购协议，公司进入新股东的机器人投资组合。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "早年就加入公司的工程主管普莱特从雷伯特手中接过 CEO 职务。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "四足机器人 Spot 开始商业销售，应用于现场检查与数据采集。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "现代汽车集团取得控制权，机器人研发与汽车制造体系建立联系。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "现代汽车集团支持雷伯特另建研究所，继续开展基础机器人研究。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "发布全电动 Atlas，开发目标转向可在实际工作场所部署的人形机器人。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.01.05",
+      "text": "首次公布工业用途的 Atlas 产品版，并宣布与 Google DeepMind 合作，研究如何将基础模型用于机器人。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "普莱特宣布将在当月底离任。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10.07",
+      "text": "罗希特·普拉萨德出任 CEO，负责智能机器人的商业化。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

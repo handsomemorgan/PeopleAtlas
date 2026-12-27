@@ -1,0 +1,305 @@
+{
+  "slug": "angus-davis",
+  "name": "Angus Davis",
+  "zh": "安格斯·戴维斯",
+  "role": "联合创始人，参与设计将网络信息转换成电话语音服务的平台。",
+  "org": "Tellme Networks",
+  "orgZh": "语音信息服务",
+  "field": "语音技术",
+  "hub": "山景城",
+  "summary": "戴维斯十八岁加入网景，参与浏览器产品管理。创办 Tellme 后，他把网络服务带到电话上，客户可以从查询天气逐步转到通过语音处理订单与客服。微软收购公司后，他继续参与语音业务，后来又投入餐饮管理软件。",
+  "oids": [
+    170,
+    42,
+    51
+  ],
+  "other": [
+    "Netscape",
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft Completes Acquisition of Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/05/03/microsoft-completes-acquisition-of-tellme-networks/"
+    },
+    {
+      "title": "Microsoft to Acquire Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/03/14/microsoft-to-acquire-tellme-networks/"
+    },
+    {
+      "title": "TellMe Offers Info Via Phone",
+      "url": "https://www.sfgate.com/business/article/tellme-offers-info-via-phone-2765019.php"
+    },
+    {
+      "title": "Tellme Makes Friends of Enemies | WIRED",
+      "url": "https://www.wired.com/1999/12/tellme-makes-friends-of-enemies/"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Microsoft and Tellme Deliver Benefits of Voice in the Cloud to Contact Center Customer Servi…",
+      "url": "https://news.microsoft.com/source/2009/04/29/microsoft-and-tellme-deliver-benefits-of-voice-in-the-cloud-to-contact-center-customer-service/"
+    },
+    {
+      "title": "On the Go, Running Errands or Waiting in Line, Study Shows Smartphone Users Prefer Using The…",
+      "url": "https://news.microsoft.com/source/2009/07/29/on-the-go-running-errands-or-waiting-in-line-study-shows-smartphone-users-prefer-using-their-voice-to-typing-or-touching/"
+    },
+    {
+      "title": "April 4: Marc Andreessen Founds Netscape with Jim Clark | This Day in History | Computer His…",
+      "url": "https://www.computerhistory.org/tdih/april/4/"
+    },
+    {
+      "title": "Networking & The Web | Timeline of Computer History | Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "History of the Mozilla Project — Mozilla",
+      "url": "https://www.mozilla.org/en-US/about/history/"
+    },
+    {
+      "title": "Netscape",
+      "url": "https://en.wikipedia.org/wiki/Netscape"
+    },
+    {
+      "title": "COMPUTING CONVERSATIONS",
+      "url": "https://ihts.pr4e.com/columns/2013-01-Mitchell-Copyright-IEEE.pdf#page=1"
+    },
+    {
+      "title": "Mike McCue | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/mike-mccue"
+    },
+    {
+      "title": "May 18: US Justice Department Files Antitrust Lawsuit against Microsoft | This Day in Histor…",
+      "url": "https://www.computerhistory.org/tdih/may/18/"
+    },
+    {
+      "title": "AOL completes Netscape purchase",
+      "url": "https://journalrecord.com/1999/03/18/aol-completes-netscape-purchase/"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "RIP: AOL kills Netscape – Computerworld",
+      "url": "https://www.computerworld.com/article/1573224/rip-aol-kills-netscape.html"
+    },
+    {
+      "title": "美国波多黎各破产法院 · 停用 Netscape 浏览器的兼容性通知",
+      "url": "https://www.prb.uscourts.gov/notices/08-02.pdf#page=1"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "为互联网接入商制作网站，十八岁加入网景。"
+    ],
+    [
+      "1999",
+      "与麦丘共同创立 Tellme。"
+    ],
+    [
+      "2007",
+      "公司被微软收购，随后参与微软的语音识别战略。"
+    ],
+    [
+      "2009",
+      "返回美国新英格兰地区，后来创办发展成 Upserve 的餐饮技术企业。"
+    ],
+    [
+      "2018",
+      "转向董事会工作。"
+    ]
+  ],
+  "works": [
+    [
+      "语音交互",
+      "帮助用户通过电话访问互联网内容和企业服务。"
+    ],
+    [
+      "餐饮软件",
+      "为餐厅提供经营、交易与客户管理工具。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人履历",
+      "title": "Angus Davis 的互联网创业经历",
+      "desc": "戴维斯从早期网页开发写到语音平台出售和再次创业。",
+      "url": "https://ang.us/",
+      "together": [
+        "mike-mccue"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Tellme、Upserve 联合创始人",
+  "direct": 3
+}

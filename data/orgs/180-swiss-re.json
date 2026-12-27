@@ -1,0 +1,146 @@
+{
+  "id": 180,
+  "name": "Swiss Re",
+  "zh": "瑞士再保险",
+  "other": [],
+  "hub": "europe",
+  "city": "苏黎世",
+  "field": "再保险",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一场城镇大火暴露了风险集中",
+  "story": "房屋分属不同业主，却可能在同一场大火中一起烧毁。这样的相关性让当地保险公司难以靠增加保单数量分散风险。瑞再接收保险公司转出的部分风险，再跨国家、灾害类型和时间管理赔付能力，后来还进入人寿与健康再保险。",
+  "refs": [
+    {
+      "title": "Established 1863 | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history/established-1863.html"
+    },
+    {
+      "title": "The Swiss Re Journey | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history.html"
+    },
+    {
+      "title": "Swiss Re: The making of a global leader",
+      "url": "https://www.swissre.com/dam/jcr%3Ad06472ab-2625-48cf-8b4e-7c7ac8aa63f0/The-essential-guide-to-reinsurance.pdf#page=13"
+    },
+    {
+      "title": "瑞银2023年集团首席执行官任命公告",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230329-change.html"
+    },
+    {
+      "title": "Fundamentals of success",
+      "url": "https://www.swissre.com/dam/jcr%3A6d43806f-86b7-4f99-a6e3-6f1a52a1d4db/150Y-Markt-Broschuere_ANZ_EN_Inhalt_web.pdf#page=19"
+    },
+    {
+      "title": "Swiss Reinsurance Company (Schweizerische Rückversicherungs-Gesellschaft) | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/swiss-reinsurance-company-schweizerische-ruckversicherungs-gesellschaft"
+    },
+    {
+      "title": "Swiss Re shareholders approved all proposals put forward by the Board of Directors at Swiss…",
+      "url": "https://www.swissre.com/media/press-release/nr-20210416-annual-general-meeting.html"
+    },
+    {
+      "title": "Sergio P. Ermotti to step down as Swiss Re Chairman on 30 April 2023 after handover to Vice…",
+      "url": "https://www.swissre.com/media/press-release/pr-20230427-chairman-ermotti-vaucleroy-press-release.html"
+    },
+    {
+      "title": "Swiss Re delivers 3% increase in net income to USD 4.2 billion for the first nine months of…",
+      "url": "https://www.swissre.com/media/press-release/pr-20261105-q3-2026-press-release.html"
+    }
+  ],
+  "links": [
+    179,
+    321,
+    12
+  ],
+  "metric": "1863 年创始股本 600 万瑞郎",
+  "cast": [
+    {
+      "slug": "georg-schmidt",
+      "kind": "!",
+      "role": "瑞再首任经理，接手创立初期的经营工作。"
+    },
+    {
+      "slug": "josef-besso",
+      "kind": "!",
+      "role": "在第一个营业年度结束前后接任经理，任职至 1879 年，负责再保险业务早期扩张。"
+    },
+    {
+      "slug": "sergio-ermotti",
+      "kind": "^",
+      "role": "曾任董事长，参与再保险公司的资本与风险治理，随后转回银行业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1861",
+      "text": "格拉鲁斯大火造成集中损失，瑞士保险业重新审视本地承保能力。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1863",
+      "text": "保险公司与银行共同在苏黎世设立瑞再，创始股本为 600 万瑞郎。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1864",
+      "text": "首份合同承接赫尔维蒂亚的部分海上保险业务。首任经理施密特在年末去世。",
+      "refs": [
+        6,
+        2
+      ]
+    },
+    {
+      "date": "1864–65",
+      "text": "约瑟夫·贝索接手经营，任职至 1879 年。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1906",
+      "text": "旧金山地震和火灾考验跨国再保险合同以及巨灾赔付能力。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "开始系统性扩展寿险与健康再保险，先从欧洲延伸到美国。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021.04",
+      "text": "股东选举前瑞银 CEO 埃尔莫蒂为董事长。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023.04",
+      "text": "埃尔莫蒂回瑞银负责整合瑞信，4 月 30 日卸任瑞再董事长，副董事长德沃克鲁瓦接手。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "瑞再披露第三季度净利润 13 亿美元，前九个月累计 42 亿美元，前九个月股东权益回报率为 22.5%。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "morgan-cheatham",
+  "name": "Morgan Cheatham",
+  "zh": "摩根·奇瑟姆",
+  "role": "医生和风险投资人，与布雷耶共同负责医疗及生命科学方向。",
+  "org": "Breyer Capital",
+  "orgZh": "布雷耶资本",
+  "field": "创业投资",
+  "hub": "奥斯汀",
+  "summary": "奇瑟姆把医学训练和风险投资放在一条职业路径上。在贝瑟默创投，他关注临床记录、康复服务等具体环节，并参与 Abridge 与 Hinge Health 的早期投资。他后来在布雷耶资本负责医疗与生命科学方向。",
+  "oids": [
+    194
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our Team | Breyer Capital",
+      "url": "https://breyercapital.com/team/"
+    },
+    {
+      "title": "Q&A: Breyer Capital's Morgan Cheatham on investing in health tech",
+      "url": "https://www.statnews.com/2025/06/24/breyer-capital-morgan-cheatham-health-care-investment-strategy/"
+    },
+    {
+      "title": "Biomedical Informatics… | Harvard Office of Technology Development",
+      "url": "https://otd.harvard.edu/events/biomedical-informatics-entrepreneurs-salon-morgan-cheatham-bessemer-venture-partners/"
+    },
+    {
+      "title": "Morgan Cheatham – SAIL: Symposium on Artificial Intelligence for Learning Health Systems",
+      "url": "https://sail.health/event/sail-2024/profiles/morgan-cheatham/"
+    },
+    {
+      "title": "From Bedside to Boardroom: How AI, Multi-Omics, and New Business Models Are Shaping the Biom…",
+      "url": "https://ai-podcast.nejm.org/e/from-bedside-to-boardroom-how-ai-multi-omics-and-new-business-models-are-shaping-the-biomedical-frontier-with-morgan-cheatham/"
+    },
+    {
+      "title": "Morgan Cheatham, MD - Breyer Capital | LinkedIn",
+      "url": "https://www.linkedin.com/in/morgancheatham"
+    },
+    {
+      "title": "Jim Breyer | Breyer Capital",
+      "url": "https://breyercapital.com/jim-breyer/"
+    },
+    {
+      "title": "Portfolio | Breyer Capital",
+      "url": "https://breyercapital.com/portfolio/"
+    },
+    {
+      "title": "Healthcare and Life Sciences Thesis | Breyer Capital",
+      "url": "https://breyercapital.com/healthcare-thesis/"
+    },
+    {
+      "title": "布雷耶 · 所任职务与任期披露",
+      "url": "https://i.dell.com/sites/doccontent/corporate/secure/en/Documents/DellInc_10K-A.pdf#page=5"
+    },
+    {
+      "title": "Venture capitalist James Breyer to step down from Harvard Corporation — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2019/05/venture-capitalist-james-breyer-to-step-down-from-harvard-corporation/"
+    },
+    {
+      "title": "哈佛大学董事会任命资料",
+      "url": "https://news.harvard.edu/gazette/story/2013/02/breyer_elected/"
+    },
+    {
+      "title": "Circle · 2014 年 B 轮融资与产品试用",
+      "url": "https://www.circle.com/blog/circle-closes-17-million-series-b-rolls-out-consumer-product-in-invite-only-limited-release"
+    },
+    {
+      "title": "Atropos Health · 2022 年 A 轮融资",
+      "url": "https://www.prnewswire.com/news-releases/atropos-health-announces-14m-series-a-taps-co-founder-as-ceo-301599555.html"
+    }
+  ],
+  "timeline": [
+    [
+      "医学训练",
+      "在布朗大学学医，研究兴趣包括生物信息学。"
+    ],
+    [
+      "贝瑟默",
+      "参与医疗和生命科学投资，关注医疗服务与临床软件。"
+    ],
+    [
+      "布雷耶资本",
+      "担任合伙人及医疗与生命科学负责人。"
+    ],
+    [
+      "学术服务",
+      "参与 NEJM AI 编辑工作，并担任医疗人工智能联盟董事。"
+    ]
+  ],
+  "works": [
+    [
+      "临床软件",
+      "考察医生与患者对话能否转化成可用的医疗记录，以及这些系统怎样嵌入工作流程。"
+    ],
+    [
+      "生命科学",
+      "在文章和访谈中讨论临床人工智能、多组学与遗传医学。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "医学访谈 · NEJM AI Grand Rounds",
+      "title": "From Bedside to Boardroom",
+      "desc": "讨论自动生成临床记录、多组学研究与新兴医疗公司的商业模式。",
+      "url": "https://ai-podcast.nejm.org/e/from-bedside-to-boardroom-how-ai-multi-omics-and-new-business-models-are-shaping-the-biomedical-frontier-with-morgan-cheatham/",
+      "together": []
+    },
+    {
+      "type": "行业访谈 · STAT",
+      "title": "医疗与生命科学投资如何选项目",
+      "desc": "奇瑟姆谈对新技术、临床应用和风险投资的判断。",
+      "url": "https://www.statnews.com/2025/06/24/breyer-capital-morgan-cheatham-health-care-investment-strategy/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "布朗大学计算决策科学学士、医学博士。",
+  "headline": "布雷耶资本合伙人、医疗与生命科学负责人",
+  "direct": 6
+}

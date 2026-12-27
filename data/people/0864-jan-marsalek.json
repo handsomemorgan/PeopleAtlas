@@ -1,0 +1,102 @@
+{
+  "slug": "jan-marsalek",
+  "name": "Jan Marsalek",
+  "zh": "扬·马尔萨莱克",
+  "role": "前首席运营官，曾负责国际业务。账目危机后离开公司，相关指控单独处理。",
+  "org": "Wirecard",
+  "orgZh": "德国线卡",
+  "field": "支付",
+  "hub": "阿施海姆",
+  "summary": "扬·马尔萨莱克从支付系统项目经理进入 Wirecard 管理层，任职范围包括销售、亚洲业务及第三方收单合作。德国警方公开的通缉材料列出对他的指控。他没有与布劳恩等人一同在慕尼黑出庭受审。",
+  "oids": [
+    255
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Fahndung nach Jan MARSALEK - Polizei Sachsen - sachsen.de",
+      "url": "https://polizei.sachsen.de/de/74598.htm"
+    },
+    {
+      "title": "62 | NOTES | ADDITIONAL MANDATORY DISCLOSURES",
+      "url": "https://wirecard.com/wp-content/uploads/2020/12/Q1-Report-2010.pdf#page=62"
+    },
+    {
+      "title": "Microsoft Word - AH_2020_06_22_EN_KÃ¼ndigung Marsalek",
+      "url": "https://wirecard.com/wp-content/uploads/2021/01/AH_2020_06_22_Termination-Marsalek.pdf#page=1"
+    },
+    {
+      "title": "29 April 2020 BaFin launches a market manipulation probe against Wirecard’s communication to…",
+      "url": "https://www.esma.europa.eu/sites/default/files/library/esma42-111-5349_fast_track_peer_review_report_-_wirecard.pdf#page=41"
+    },
+    {
+      "title": "Prosecutors in Wirecard trial seek 13-year sentence for ex-CEO | AFP.com",
+      "url": "https://www.afp.com/es/node/3857272"
+    },
+    {
+      "title": "Pressemitteilung 82/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/82.php"
+    },
+    {
+      "title": "Pressemitteilung 84/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/84.php"
+    },
+    {
+      "title": "The rise and fall of Wirecard By Reuters",
+      "url": "https://uk.investing.com/news/stock-market-news/the-rise-and-fall-of-wirecard-2175168"
+    },
+    {
+      "title": "Financial Times Reporters Discuss the Wirecard Fraud Series – New York Financial Writers Ass…",
+      "url": "https://www.nyfwa.org/financial-times-reporters-discuss-the-wirecard-fraud-series/"
+    },
+    {
+      "title": "Pressemitteilung 80/2026 - Bayerisches Staatsministerium der Justiz",
+      "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2026/80.php"
+    },
+    {
+      "title": "Wirecard-Urteil soll Mitte Januar verkündet werden",
+      "url": "https://www.lto.de/recht/kanzleien-unternehmen/k/strafprozess-in-muenchen-wirecard-termin-urteilsverkuendung"
+    },
+    {
+      "title": "Wirecard AG · 2006 年公司年报与上市资料",
+      "url": "https://ftalphaville-cdn.ft.com/wp-content/uploads/2015/05/Wirecard-AR-06-FP.pdf#page=15"
+    },
+    {
+      "title": "Wirecard fraud trial begins in Germany",
+      "url": "https://amp.dw.com/en/wirecard-trial-against-fraudulent-fintech-star-kicks-off-in-germany/a-64011129"
+    },
+    {
+      "title": "Wirecard and the missing €1.9bn: my story | FT - YouTube",
+      "url": "https://www.youtube.com/watch?v=u-8-QbDpqqw"
+    }
+  ],
+  "timeline": [
+    [
+      "2000.01",
+      "加入 Wirecard，担任支付系统项目经理。"
+    ],
+    [
+      "2010.02",
+      "进入管理委员会，担任首席运营官。"
+    ],
+    [
+      "2015",
+      "至迟从这一年起，重点负责亚洲业务与第三方收单安排。"
+    ],
+    [
+      "2020.06",
+      "被免职。慕尼黑法院签发逮捕令，警方发布通缉信息。"
+    ]
+  ],
+  "works": [
+    [
+      "跨境运营",
+      "境外合作方在报表中贡献了大量收入。警方指控涉及这一业务的账目真实性，个人责任仍需司法程序认定。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "Wirecard 前首席运营官",
+  "direct": 3
+}

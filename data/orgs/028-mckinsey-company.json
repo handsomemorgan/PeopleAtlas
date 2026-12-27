@@ -1,0 +1,229 @@
+{
+  "id": 28,
+  "name": "McKinsey & Company",
+  "zh": "麦肯锡",
+  "other": [],
+  "hub": "street",
+  "city": "芝加哥与纽约",
+  "field": "专业服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让管理咨询成为一门独立职业",
+  "story": "会计出身的创始人把预算、成本和组织结构放进同一份诊断。马文·鲍尔后来确立合伙人制度与人才培养传统，把客户从财务部门拓展到公司最高管理层。一套跨办公室的服务方式帮助公司随客户向海外扩张。",
+  "refs": [
+    {
+      "title": "History of our firm",
+      "url": "https://www.mckinsey.com/about-us/overview/history-of-our-firm"
+    },
+    {
+      "title": "History of our firm",
+      "url": "https://www.mckinsey.com/about-us/overview/history-of-our-firm/ms-my"
+    },
+    {
+      "title": "Our history and c",
+      "url": "https://www.mckinsey.com/~/media/mckinsey/about%20us/code%20of%20conduct/mckinsey-our-code-of-conduct.pdf#page=3"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "James Gorman | General Atlantic",
+      "url": "https://www.generalatlantic.com/people/james-gorman/"
+    },
+    {
+      "title": "Bruce Booth, DPhil - Atlas Venture",
+      "url": "https://atlasventure.com/team/bruce-booth-dphil/"
+    },
+    {
+      "title": "Tencent Appoints Chief Strategy and Investment Officer - Tencent 腾讯",
+      "url": "https://www.tencent.com/en-us/articles/1600070.html"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "Grab co-founder joins NUS Board",
+      "url": "https://news.nus.edu.sg/grab-co-founder-joins-nus-board/"
+    },
+    {
+      "title": "securities by Enron, and letters to shareholders accompanying Enron’s annual reports to shar…",
+      "url": "https://www.sec.gov/files/litigation/complaints/comp18776.pdf#page=4"
+    },
+    {
+      "title": "JEFFREY K. SKILLING",
+      "url": "https://www.justice.gov/archive/enron/exhibit/03-28-p1/BBC-0001/Images/EXH024-00293.PDF#page=2"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Our story | Kearney",
+      "url": "https://www.kearney.com/about/our-story"
+    },
+    {
+      "title": "Accelerating with QuantumBlack",
+      "url": "https://www.mckinsey.com/about-us/mckinsey-blog/accelerating-with-quantumblack"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Announces Resolution of Criminal and Civil Inv…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-announces-resolution-criminal-and-civil-investigations-mckinsey-companys"
+    },
+    {
+      "title": "Deferred Prosecution Agreement Relating to Our Work for Purdue Pharma",
+      "url": "https://www.mckinsey.com/about-us/opioidfacts"
+    },
+    {
+      "title": "1926–1936: When technology started to scale",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/tech-forward/1926-1936-when-technology-started-to-scale"
+    }
+  ],
+  "links": [
+    27,
+    25,
+    68,
+    193,
+    317,
+    146,
+    195,
+    196
+  ],
+  "metric": "1959 年 · 设立伦敦办公室",
+  "cast": [
+    {
+      "slug": "james-o-mckinsey",
+      "kind": "!",
+      "role": "会计学教授，把预算控制和经营分析应用到企业管理咨询。"
+    },
+    {
+      "slug": "marvin-bower",
+      "kind": "!",
+      "role": "把法律行业的职业规范、合伙模式和学徒培养方法引进咨询业。"
+    },
+    {
+      "slug": "jane-fraser",
+      "kind": "-",
+      "role": "曾任合伙人，服务金融机构，之后加入花旗。"
+    },
+    {
+      "slug": "sundar-pichai",
+      "kind": "-",
+      "role": "曾任管理顾问，2004 年加入 Google。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "-",
+      "role": "早期在南非工作，离开后赴斯坦福读 MBA。"
+    },
+    {
+      "slug": "salim-ramji",
+      "kind": "-",
+      "role": "曾负责资产与财富管理咨询工作，后进入资产管理机构。"
+    },
+    {
+      "slug": "jonathan-lavine",
+      "kind": "-",
+      "role": "早期从事战略咨询，1993 年进入贝恩资本。"
+    },
+    {
+      "slug": "james-gorman",
+      "kind": "-",
+      "role": "从法律行业转向咨询，在麦肯锡做到高级合伙人。"
+    },
+    {
+      "slug": "bruce-booth",
+      "kind": "-",
+      "role": "在从事医疗投资、加入 Atlas 之前曾任管理咨询顾问。"
+    },
+    {
+      "slug": "martin-lau",
+      "kind": "-",
+      "role": "在加入高盛之前从事管理咨询，后来转向电信、媒体和技术行业投行工作。"
+    },
+    {
+      "slug": "michael-linford",
+      "kind": "-",
+      "role": "职业生涯初期在麦肯锡做商业分析，服务零售和消费行业客户。"
+    },
+    {
+      "slug": "tan-hooi-ling",
+      "kind": "-",
+      "role": "在麦肯锡从事管理咨询，后来走向创业和跨国经营。"
+    },
+    {
+      "slug": "jeffrey-skilling",
+      "kind": "-",
+      "role": "1979 至 1990 年供职麦肯锡，参与对安然的咨询工作，随后进入安然领导天然气金融业务。"
+    },
+    {
+      "slug": "anil-chakravarthy",
+      "kind": "-",
+      "role": "早年曾在麦肯锡工作，后转向企业数据管理和软件行业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1926",
+      "text": "詹姆斯·麦肯锡在芝加哥开业，先从预算和组织问题为企业提供意见。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1933",
+      "text": "律师马文·鲍尔加入，强调保密和服务企业高层。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1939",
+      "text": "创始人于 1937 年去世后，合伙人决定拆分。纽约团队保留麦肯锡名称，芝加哥团队由科尔尼领导。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "1959",
+      "text": "伦敦办公室成立，国际网络开始成形。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "麦肯锡全球研究院成立，系统研究生产率、就业和跨境经济议题。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "收购数据分析公司 QuantumBlack。咨询服务开始更多地配合客户的数据团队，直接开发模型和软件。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2024.12.13",
+      "text": "美国司法部公布普渡制药咨询案的处理结果。麦肯锡同意支付合计 6.5 亿美元解决刑事及民事事项，并签订五年暂缓起诉协议。",
+      "refs": [
+        15,
+        16
+      ]
+    },
+    {
+      "date": "2026.04.08",
+      "text": "创办百年之际发布技术史系列文章，第一篇回看1926 至 1936 年间企业如何组织大规模的技术应用。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

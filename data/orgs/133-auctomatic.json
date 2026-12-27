@@ -1,0 +1,120 @@
+{
+  "id": 133,
+  "name": "Auctomatic",
+  "zh": "网店工具 Auctomatic",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "电子商务",
+  "state": "并入",
+  "until": "2008",
+  "dead": false,
+  "changed": true,
+  "title": "把小卖家反复做的事写成程序",
+  "story": "在 eBay 上管理大量商品，需要反复更新库存、描述和销售状态。Auctomatic 把这些工作合并到网页工具里。Live Current 看中了团队建设交易产品的能力，收购后邀请创始人参与旗下其他网站。科里森兄弟随后转向解决更普遍的线上收款问题。",
+  "refs": [
+    {
+      "title": "Auctomatic:",
+      "url": "https://www.ycombinator.com/companies/auctomatic"
+    },
+    {
+      "title": "Live Current Media · 收购 Auctomatic 的公告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000117625608000345/exhibit991.htm"
+    },
+    {
+      "title": "Limerick teens sell software firm for €3m",
+      "url": "https://www.rte.ie/news/business/2008/0327/101294-auctomatic-business/"
+    },
+    {
+      "title": "Live Current Media · 交割文件与分期对价",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000101968708003586/livecurrrent_8k-080808.htm"
+    },
+    {
+      "title": "Auctomatic launches better tools for eBay powersellers | VentureBeat",
+      "url": "https://venturebeat.com/business/auctomatic-launches-better-tools-for-ebay-powersellers"
+    },
+    {
+      "title": "Live Current Media · 收购团队的目的",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000101968709003304/livecurrent_10ka1-123108.htm"
+    },
+    {
+      "title": "Live Current Media · 创始人离职和收购款重新安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108630/000106299317005118/form10-12g.htm"
+    }
+  ],
+  "links": [
+    16,
+    71,
+    215
+  ],
+  "metric": "2008 年 5 月 22 日 · 完成出售",
+  "cast": [
+    {
+      "slug": "patrick-collison",
+      "kind": "^",
+      "role": "共同开发电商管理软件，交易后与弟弟创建 Stripe。"
+    },
+    {
+      "slug": "john-collison",
+      "kind": "^",
+      "role": "参与软件开发和运营，积累了面向在线商家的创业经验。"
+    },
+    {
+      "slug": "kulveer-taggar",
+      "kind": "^",
+      "role": "联合创始人，参与商家需求识别和产品方向选择。"
+    },
+    {
+      "slug": "harjeet-taggar",
+      "kind": "^",
+      "role": "联合创始人，参与早期经营，后来加入 YC 参与项目辅导。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007",
+      "text": "团队参加 Y Combinator，开发面向高频网店卖家的管理软件。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2007.10",
+      "text": "推出面向 eBay 高频卖家的工具，把商品刊登和每次浏览产生的统计放在一起，便于卖家判断哪些拍卖最受关注。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2008.03.25",
+      "text": "与 Live Current Media 签订收购协议。买方后来在文件中说明，雇用创始团队开发新的电商网站是收购的主要目的。",
+      "refs": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2008.05.22",
+      "text": "完成交割。对价由约 200 万美元现金扣除承接负债，再加约 100 万股买方股票组成，按约定分期支付。",
+      "refs": [
+        4,
+        7
+      ]
+    },
+    {
+      "date": "2009.08",
+      "text": "剩余两名创始人与买方协商离职，放弃原定在随后两年分期取得的部分股份。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "买方再次重谈原定于 2009 年 5 月支付的现金对价。18 位原股东中，12 位收到期票，交易总价与实际收款时间由此分开。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

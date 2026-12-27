@@ -1,0 +1,87 @@
+{
+  "slug": "francis-n-bangs",
+  "name": "Francis N. Bangs",
+  "zh": "弗朗西斯·班斯",
+  "role": "早期创办律师，开启律所在纽约的商业法律业务。",
+  "org": "Davis Polk & Wardwell",
+  "orgZh": "达维律师事务所",
+  "field": "法律服务",
+  "hub": "纽约",
+  "summary": "班斯是今天的达维律师事务所向前追溯的创办律师。他在纽约从师学习法律，取得执业资格后与约翰·塞奇威克合伙。后来历代合伙人多次变更所名，事务所早期的客户与业务关系则得以延续。",
+  "oids": [
+    91
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Francis N. Bangs - Historical Society of the New York Courts",
+      "url": "https://history.nycourts.gov/figure/francis-bangs/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/davis-polk-wardwell"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Company Overview & News",
+      "url": "https://www.forbes.com/companies/davis-polk-wardwell/"
+    },
+    {
+      "title": "Geekplus HK$2.71 billion IPO and HKEX listing | Davis Polk",
+      "url": "https://www.davispolk.com/experience/geekplus-hk-2-71-billion-ipo-and-hkex-listing"
+    },
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "MiniMax concurrent HK$16.04 billion placement of shares and convertible bonds | Davis Polk",
+      "url": "https://www.davispolk.com/experience/minimax-concurrent-hk-16-04-billion-placement-shares-and-convertible-bonds"
+    },
+    {
+      "title": "Change in Senior Executive",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2019/191011_changese_e.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1821",
+      "出生在纽约市。"
+    ],
+    [
+      "学徒时期",
+      "跟随海勒姆·凯彻姆和托马斯·费森登学习法律。"
+    ],
+    [
+      "1849",
+      "获准执业，与塞奇威克合伙，成为律所历史的起点。"
+    ]
+  ],
+  "works": [
+    [
+      "纽约法律业务",
+      "在城市商业快速扩张期间建立合伙执业基础，后继团队逐渐转向服务大型企业。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "法律史 · 纽约法院历史学会",
+      "title": "Francis N. Bangs",
+      "desc": "记录班斯的从师经历、律师资格与早期合伙关系。",
+      "url": "https://history.nycourts.gov/figure/francis-bangs/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "以师徒方式接受法律训练，1849 年获律师资格。",
+  "headline": "达维律师事务所创办律师",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Francis_Nehemiah_Bangs.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/francis-n-bangs.png"
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "janus-friis",
+  "name": "Janus Friis",
+  "zh": "雅努斯·弗里斯",
+  "role": "共同发起音乐服务，把此前互联网通信领域的创业经验带入音乐发现。",
+  "org": "Rdio",
+  "orgZh": "在线音乐 Rdio",
+  "field": "音乐订阅",
+  "hub": "旧金山",
+  "summary": "弗里斯最初在电信公司的客服部门工作。他和曾斯特罗姆先后尝试文件共享与互联网通话，随后又参与筹建音乐订阅平台 Rdio。后来，他与 Skype 早期架构师共同创业，让小型机器人在街道上配送货物。",
+  "oids": [
+    354
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Janus Friis - IT-iværksætter - Karriere - Lex",
+      "url": "https://lex.dk/Janus_Friis"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Music Startup Rdio Kicks Off US Launch: A Chat With Founders And Management | TechCrunch",
+      "url": "https://techcrunch.com/2010/06/03/rdio-us-launch/"
+    },
+    {
+      "title": "Starship Technologies and Bolt launch robot-powered",
+      "url": "https://www.starship.xyz/wp-content/uploads/2024/11/Starship-x-Bolt_press-release.pdf#page=2"
+    },
+    {
+      "title": "Rdio now open to all, streams music to any device - Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2010/08/streaming-music-service-rdio-goes-public-with-more-selection/"
+    },
+    {
+      "title": "Cumulus takes stake in music-streaming service Rdio - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-cumulus-rdio-free-service-20130916-story.html"
+    },
+    {
+      "title": "Rdio owed $220 million to creditors when it filed for bankruptcy - Digital Trends",
+      "url": "https://www.digitaltrends.com/music/rdio-owed-220-million-when-it-filed-for-bankruptcy/"
+    },
+    {
+      "title": "Rdio goes bust owing Sony Music $2.4m and Shazam $1.2m - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/rdio-goes-bust-owing-sony-music-2-4m-shazam-1-2m/"
+    },
+    {
+      "title": "Pandora · 2015 年 11 月 16 日签署 Rdio 收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027615000046/p-1116158xk.htm"
+    },
+    {
+      "title": "Pandora · 证券申报文件中的 Rdio 停服日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027618000019/p-12312017x10k.htm"
+    },
+    {
+      "title": "Pandora · 2016 年报中对 Rdio 的收购会计处理",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027617000011/p-12312016x10k.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "在 Tele2 与曾斯特罗姆相识，负责客户服务。"
+    ],
+    [
+      "2000",
+      "两人离开 Tele2，开发 KaZaA 文件共享服务。"
+    ],
+    [
+      "2003",
+      "互联网通话产品 Skype 推出。"
+    ],
+    [
+      "2005",
+      "与曾斯特罗姆将 Skype 出售给 eBay。"
+    ],
+    [
+      "2010",
+      "参与发起流媒体音乐服务 Rdio。"
+    ],
+    [
+      "其后",
+      "与阿赫蒂·海因拉共同创办配送机器人企业 Starship Technologies。"
+    ]
+  ],
+  "works": [
+    [
+      "Skype",
+      "将网络通话做成面向普通用户的软件。"
+    ],
+    [
+      "Rdio",
+      "把按月使用曲库与朋友间的音乐推荐结合。"
+    ],
+    [
+      "Starship",
+      "Technologies 探索小型地面机器人在社区内的短距离配送。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物辞条",
+      "title": "与曾斯特罗姆共同创业的时间线",
+      "desc": "丹麦国家百科记录从 Tele2 到 Skype 的合作经过。",
+      "url": "https://lex.dk/Janus_Friis",
+      "together": [
+        "niklas-zennstrom"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "互联网通信、消费服务、机器人",
+  "headline": "Skype、Rdio 与 Starship Technologies 联合创始人",
+  "direct": 4
+}

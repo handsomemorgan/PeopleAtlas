@@ -1,0 +1,123 @@
+{
+  "id": 81,
+  "name": "MidAmerican Energy",
+  "zh": "中美能源公司",
+  "other": [],
+  "hub": "street",
+  "city": "得梅因",
+  "field": "公用事业",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "爱荷华的风电怎样接入本地电网",
+  "story": "这家电力与燃气运营公司服务美国中西部的社区和工厂。当地风力资源丰富，但风电出力随天气变化，必须配合输电、调度和其他电源。公司按全年发电量和客户用量比较可再生能源覆盖率，逐小时供电结构仍会变化。",
+  "refs": [
+    {
+      "title": "中美能源 · 设立与重组记录",
+      "url": "https://www.brkenergy.com/assets/upload/financial-filing/BHE%2012.31.17%20Form%2010-K_FINAL.pdf#page=21"
+    },
+    {
+      "title": "About our company",
+      "url": "https://www.midamericanenergy.com/aboutourcompany"
+    },
+    {
+      "title": "MidAmerican served Iowa customers’ electricity demand with 100% renewable energy in 2022",
+      "url": "https://www.midamericanenergy.com/newsroom/2023-wind-generation-100-pct-in-2022"
+    },
+    {
+      "title": "GreenAdvantage",
+      "url": "https://www.midamericanenergy.com/green-advantage"
+    },
+    {
+      "title": "MidAmerican Energy Company : Berkshire Hathaway Energy",
+      "url": "https://www.brkenergy.com/our-businesses/midamerican-energy-company"
+    },
+    {
+      "title": "伯克希尔2026年股东大会委托书",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "MidAmerican Energy Leadership Team",
+      "url": "https://www.midamericanenergy.com/media/pdf/ourleadershipexecutivebios.pdf#page=2"
+    },
+    {
+      "title": "Mike Fehr interview",
+      "url": "https://www.energy.gov/sites/default/files/2023-12/29-10-2021_224_iowas-wind-power-boom-transcript.pdf#page=1"
+    },
+    {
+      "title": "中美能源 · 公司结构与 CalEnergy 合并记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1098296/000108131605000019/mecllc10k2004.htm"
+    },
+    {
+      "title": "MidAmerican outlines long-term plan to meet growing electricity demand and maintain affordab…",
+      "url": "https://www.midamericanenergy.com/newsroom/2026-res-report"
+    }
+  ],
+  "links": [
+    80,
+    12,
+    140
+  ],
+  "metric": "2004 年 · 首座风电场投入运营",
+  "cast": [
+    {
+      "slug": "greg-abel",
+      "kind": "?",
+      "role": "曾在母公司主持公用事业投资和管理，参与扩张电网与可再生能源业务。"
+    },
+    {
+      "slug": "mike-fehr",
+      "kind": "+",
+      "role": "现列为发电及开发高级副总裁，负责可再生能源和火力发电机组的运营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995.07",
+      "text": "Iowa-Illinois Gas and Electric 与 Midwest Resources 等合并，成立 MidAmerican Energy Company。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "重组后成为控股公司旗下的运营企业。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "1999.03.12",
+      "text": "地方电力公司的控股方与 CalEnergy 完成合并。上层股权发生变化，面向用户的电力与燃气业务沿用 MidAmerican 品牌。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "首座风电场上线，以后逐步扩建爱荷华州内风机群。",
+      "refs": [
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "按全年总量计算，风光等可再生能源发电量达到爱荷华零售客户的年度用电量。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2026.12.18",
+      "text": "公布长期电源方案。为应对高峰负荷，除改造既有风场外，计划最迟到 2035 年投运一座 767 兆瓦联合循环燃气电站。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

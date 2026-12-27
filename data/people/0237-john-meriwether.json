@@ -1,0 +1,129 @@
+{
+  "slug": "john-meriwether",
+  "name": "John Meriwether",
+  "zh": "约翰·梅里韦瑟",
+  "role": "前所罗门兄弟债券交易负责人，组织研究人员与交易团队共同管理基金。",
+  "org": "Long-Term Capital Management",
+  "orgZh": "长期资本管理公司",
+  "field": "对冲基金",
+  "hub": "格林尼治",
+  "summary": "梅里韦瑟在所罗门兄弟把学者和交易员放进同一个团队，专做价格理应接近的债券之间的交易。后来他的长期资本管理公司同时在多个市场下注。差价也许终会缩小，交易团队却要每天提供足够的担保才能等到那一天。",
+  "oids": [
+    322
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "[PDF] Fooled by the Winners by David Lockwood | 9781626348806, 9781626348813",
+      "url": "https://www.perlego.com/book/2879558/fooled-by-the-winners-how-survivor-bias-deceives-us-pdf"
+    },
+    {
+      "title": "Risk without Reward | Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2001/01/risk-without-reward-html"
+    },
+    {
+      "title": "Hedge fund guru in trouble again | Investments | The Guardian",
+      "url": "https://www.theguardian.com/money/2008/apr/26/moneyinvestments"
+    },
+    {
+      "title": "Near Failure of Long-Term Capital Management",
+      "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+    },
+    {
+      "title": "Meriwether Said to Shut JWM Hedge Fund After Losses | HedgeCo Insights",
+      "url": "https://hedgeco.net/news/07/2009/meriwether-said-to-shut-jwm-hedge-fund-after-losses.html"
+    },
+    {
+      "title": "by Michael Fleming and Weiling Liu",
+      "url": "https://www.federalreservehistory.org/-/media/Project/FedHistory/FedHistory/Documents/essaysPDFs/Near-Failure-of-Long-Term-Capital-Management-_-Federal-Reserve-History.pdf#page=2"
+    },
+    {
+      "title": "Testimony: Hedge Fund Activities in the U.S. Financial Markets",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/tsty1498-testimony-hedge-fund-activities-us-financial-markets"
+    },
+    {
+      "title": "The Research Foundation of",
+      "url": "https://rpc.cfainstitute.org/-/media/documents/book/rf-lit-review/2009/rflr-v4-n1-1-pdf.pdf#page=5"
+    },
+    {
+      "title": "哈佛商学院案例 · 长期资本管理公司的资本决策",
+      "url": "https://www.sfu.ca/~rjones/econ410/readings/Perold_1999_LTCM.pdf#page=1"
+    },
+    {
+      "title": "美国审计总署 · 长期资本管理公司的处置进展",
+      "url": "https://www.gao.gov/assets/ggd-00-67r.pdf#page=3"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在西北大学毕业后教过一年中学数学，随后攻读工商管理硕士。"
+    ],
+    [
+      "1974",
+      "加入所罗门兄弟，从事债券交易。"
+    ],
+    [
+      "1977",
+      "组建套利团队，后来从大学延揽金融研究人员。"
+    ],
+    [
+      "1991",
+      "所罗门兄弟国债拍卖事件发生后离开该行。"
+    ],
+    [
+      "1994",
+      "创办长期资本管理公司，吸纳所罗门兄弟旧部和金融学者。"
+    ],
+    [
+      "1998.09",
+      "基金遭受大额亏损，14 家银行和证券公司组成的财团注资，接手大部分权益。"
+    ],
+    [
+      "1999",
+      "在格林尼治创办 JWM Partners，继续做相对价值交易。"
+    ],
+    [
+      "2009",
+      "金融危机后，JWM 关闭主要的相对价值基金。"
+    ]
+  ],
+  "works": [
+    [
+      "相对价值交易",
+      "买入较便宜的债券，同时卖出价格略高且特征相近的债券，等待两者价差缩小。"
+    ],
+    [
+      "杠杆与流动性",
+      "LTCM 在 1997 年末退回部分资本而未同步缩减头寸。1998 年投资者转向更容易变现的证券，多组价差同时拉大，基金难以从容平仓。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1998 · 事件回顾",
+      "title": "长期资本管理公司险些倒闭的经过",
+      "desc": "美联储历史档案逐日还原谈判。纽约联储召集债权人，注资资金由参会私营机构提供。",
+      "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+      "together": [
+        "myron-scholes",
+        "robert-c-merton"
+      ]
+    },
+    {
+      "type": "书评 · 金融史",
+      "title": "Risk without Reward",
+      "desc": "《哈佛杂志》评论罗杰·洛温斯坦对 LTCM 兴衰的追踪，写到债券交易部门如何延揽学术人才。",
+      "url": "https://www.harvardmagazine.com/2001/01/risk-without-reward-html",
+      "together": [
+        "myron-scholes",
+        "robert-c-merton"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "毕业于美国西北大学，芝加哥大学 MBA。",
+  "focus": "债券交易、相对价值",
+  "headline": "长期资本管理公司创办人",
+  "direct": 5
+}

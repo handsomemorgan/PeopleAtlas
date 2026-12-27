@@ -1,0 +1,143 @@
+{
+  "id": 351,
+  "name": "eToys",
+  "zh": "网上玩具店 eToys",
+  "other": [],
+  "hub": "ashes",
+  "city": "洛杉矶",
+  "field": "玩具电商",
+  "state": "破产",
+  "until": "2001",
+  "dead": true,
+  "changed": false,
+  "title": "为一个圣诞节准备一整年的仓库",
+  "story": "玩具购物的难题常常是找不到合适的礼物。eToys 让父母按年龄检索，再由仓库负责包装和寄送。为了接住年末突然涌来的订单，它要提前备货和铺设仓储。2000 年节日销售低于计划，固定成本与应付款却没有一起缩减。破产程序中，卖剩的玩具还有人接手，原有股东却排在债权人之后。",
+  "refs": [
+    {
+      "title": "Etoys Inc | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/etoys-inc"
+    },
+    {
+      "title": "eToys · 证券申报文件中的创办人与任职记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027129/a8-k.txt"
+    },
+    {
+      "title": "eToys · 截至 2000 年 3 月 31 日财年的 10-K 年报",
+      "url": "https://www.sec.gov/Archives/edgar/data/1052245/000091205700027125/a10-k.txt"
+    },
+    {
+      "title": "EToys warns on revenues",
+      "url": "https://www.theregister.com/on-prem/2000/12/18/etoys-warns-on-revenues/1356410"
+    },
+    {
+      "title": "Game Over at EToys | WIRED",
+      "url": "https://www.wired.com/2001/02/game-over-at-etoys/"
+    },
+    {
+      "title": "美国特拉华州破产法院 · eToys 案的申请时间与交易背景",
+      "url": "https://www.deb.uscourts.gov/sites/deb/files/opinions/mfw01100803-50003_0.pdf#page=2"
+    },
+    {
+      "title": "Opportunistic KB Buys eToys Inventory | Internet News",
+      "url": "https://www.internetnews.com/small-business/opportunistic-kb-buys-etoys-inventory/"
+    },
+    {
+      "title": "TOYS IN THE BANDWIDTH: PHIL POLISHOOK, VICE PRESIDENT, MARKETING - Chief Marketer",
+      "url": "https://www.chiefmarketer.com/toys-in-the-bandwidth-phil-polishook-vice-president-marketing/"
+    },
+    {
+      "title": "Idealab | What We Do",
+      "url": "https://idealab.com/what_we_do.php"
+    },
+    {
+      "title": "Idealab May Be Hatching IPO Plans - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1999-nov-25-fi-37428-story.html"
+    }
+  ],
+  "links": [
+    266,
+    265,
+    272,
+    350
+  ],
+  "metric": "截至 2000 年 3 月的财年 · 净销售额 1.51 亿美元，净亏损约 1.90 亿美元",
+  "cast": [
+    {
+      "slug": "toby-lenk",
+      "kind": "^",
+      "role": "创办人兼 CEO，将迪士尼的战略规划经验带进在线儿童商品零售。"
+    },
+    {
+      "slug": "bill-gross-idealab",
+      "kind": "^",
+      "role": "创业孵化机构 Idealab 创办人，参与 eToys 早期筹建并担任董事长。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "托比·伦克出任总裁和 CEO，玩具网店面向家庭上线。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "推出全国性广告，在门户网站布局营销渠道，争取节日礼品订单。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999.05",
+      "text": "在美国首次公开发行股票。交易首日股价大涨，给了公司继续扩张的机会。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1999.10",
+      "text": "英国网站上线，将美国网店的技术和商品展示方式带到海外。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2000.03",
+      "text": "截至 3 月 31 日的财年，净销售额达到 1.51 亿美元，净亏损约 1.90 亿美元。上财年两项分别约 3,000 万美元和 2,856 万美元。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2000.12",
+      "text": "假日订单低于预期。公司下调收入指引，预计资金将在次年 3 月而非 6 月耗尽。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2001.02",
+      "text": "宣布裁掉最后 293 名员工，面临纳斯达克摘牌。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2001.03.07",
+      "text": "主体在美国申请第 11 章破产保护。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2001.04",
+      "text": "法院批准 KB Toys 以 540 万美元购买剩余库存。成交标的是玩具存货，不能将它当作整家公司的售价。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

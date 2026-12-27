@@ -1,0 +1,111 @@
+{
+  "slug": "parker-harris",
+  "name": "Parker Harris",
+  "zh": "帕克·哈里斯",
+  "role": "联合创始人，曾负责工程、产品、安全和基础设施，持续参与董事会及技术战略。",
+  "org": "Salesforce",
+  "orgZh": "赛富时",
+  "field": "企业软件",
+  "hub": "旧金山",
+  "summary": "帕克·哈里斯带领 Salesforce 的早期软件工程工作。在线客户管理服务需要一边更新产品，一边保证不同企业的数据独立和系统可用。他后来先后掌管产品、平台、安全与基础设施，还曾主持 Slack 工程团队，现任首席执行官顾问。",
+  "oids": [
+    278
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Parker Harris Bio | Salesforce",
+      "url": "https://www.salesforce.com/company/parker-harris-bio/"
+    },
+    {
+      "title": "Salesforce Announces Appointment of Co-Founder and Chief Technology Officer Parker Harris to…",
+      "url": "https://www.salesforce.com/news/press-releases/2018/08/07/salesforce-announces-appointment-of-co-founder-and-chief-technology-officer-parker-harris-to-its-board-of-directors/"
+    },
+    {
+      "title": "The History of Salesforce - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/the-history-of-salesforce/"
+    },
+    {
+      "title": "Salesforce's First 25 Years: Blazing a Trail to the #1 AI CRM - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/25th-birthday-feature/"
+    },
+    {
+      "title": "Salesforce Acquisitions - 2021 - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-acquisitions/"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Salesforce.com, Inc. - Governance - Executive Management",
+      "url": "https://investor.salesforce.com/governance/executive-management/"
+    },
+    {
+      "title": "Parker Harris, Co-Founder, Advisor to the CEO - Salesforce",
+      "url": "https://www.salesforce.com/news/parker-harris-headshot-2017/"
+    },
+    {
+      "title": "Salesforce 投资者问答 · 首次公开发行",
+      "url": "https://investor.salesforce.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Salesforce Delivers Record Fourth Quarter Fiscal 2026 Results - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/"
+    },
+    {
+      "title": "Microsoft Word - Bio_HooiLing_v1_1 Feb 2018.docx",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-hooiling.pdf#page=1"
+    },
+    {
+      "title": "Grab co-founder joins NUS Board",
+      "url": "https://news.nus.edu.sg/grab-co-founder-joins-nus-board/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Tableau - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2019/08/01/salesforce-completes-acquisition-of-tableau/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Slack - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "与贝尼奥夫等共同创办 Salesforce。"
+    ],
+    [
+      "2004",
+      "公司上市，在线订阅成为核心收入模式。"
+    ],
+    [
+      "2018.08",
+      "获任 Salesforce 董事。"
+    ],
+    [
+      "2021",
+      "Salesforce 完成 Slack 收购，哈里斯后来负责这一业务的工程工作。"
+    ]
+  ],
+  "works": [
+    [
+      "工程管理",
+      "将升级和运行责任由企业客户转到服务商，需要在同一平台上支持不同的权限、工作流程和容量要求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 董事会公告",
+      "title": "帕克·哈里斯进入 Salesforce 董事会",
+      "desc": "回顾创始阶段的技术分工与此后的产品管理责任。",
+      "url": "https://www.salesforce.com/news/press-releases/2018/08/07/salesforce-announces-appointment-of-co-founder-and-chief-technology-officer-parker-harris-to-its-board-of-directors/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "明德学院英国文学学士。",
+  "headline": "Salesforce 联合创始人、董事及首席执行官顾问",
+  "direct": 5
+}

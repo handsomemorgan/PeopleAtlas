@@ -1,0 +1,474 @@
+{
+  "id": 51,
+  "name": "Microsoft",
+  "zh": "微软",
+  "other": [
+    "微软"
+  ],
+  "hub": "pacific",
+  "city": "雷德蒙德",
+  "field": "软件与云",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从每台电脑的许可证到按用量付费的云",
+  "story": "微软先把操作系统授权给多家计算机厂商，随后用 Windows 和 Office 聚集开发者与企业用户。手机兴起削弱了桌面入口，纳德拉带领公司把软件推广到其他平台，并让原本自行购买服务器的客户按用量租用 Azure。今天，算力也成为销售 AI 产品的成本。",
+  "refs": [
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "links": [
+    208,
+    171,
+    14,
+    17,
+    54,
+    82,
+    83,
+    52,
+    42,
+    303,
+    246,
+    247,
+    314,
+    342,
+    238,
+    150,
+    10,
+    192,
+    169,
+    170,
+    225,
+    227,
+    278,
+    282,
+    283,
+    285,
+    286,
+    290,
+    294,
+    349,
+    108,
+    123,
+    137,
+    139,
+    357,
+    359
+  ],
+  "metric": "2026 财年营收 3,318 亿美元，Azure 同比增长 41%",
+  "cast": [
+    {
+      "slug": "satya-nadella",
+      "kind": "*",
+      "role": "在服务器与工具部门推动云转型，后任 CEO、董事长，负责平台与 AI 投入。"
+    },
+    {
+      "slug": "bill-gates",
+      "kind": "^",
+      "role": "联合创始人，确立软件许可模式，领导 DOS、Windows 和 Office 早期发展。"
+    },
+    {
+      "slug": "paul-allen",
+      "kind": "!",
+      "role": "联合创始人，参与 Altair BASIC 和早期微机软件业务。"
+    },
+    {
+      "slug": "steve-ballmer",
+      "kind": "^",
+      "role": "2000 年接任 CEO，任内扩张企业软件、Xbox 与早期云服务。"
+    },
+    {
+      "slug": "mustafa-suleyman",
+      "kind": "+",
+      "role": "领导 Microsoft AI，负责面向消费者的人工智能应用。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "?",
+      "role": "在 LinkedIn 被收购后于 2017 年加入微软董事会。"
+    },
+    {
+      "slug": "zhang-yiming",
+      "kind": "-",
+      "role": "早期短暂任职微软，随后回到创业公司，从事搜索和推荐产品。"
+    },
+    {
+      "slug": "chen-hua",
+      "kind": "-",
+      "role": "在微软参与中文搜索、购物和学术搜索的开发，后参与创办酷讯。"
+    },
+    {
+      "slug": "adam-pisoni",
+      "kind": "-",
+      "role": "随 Yammer 加入微软企业协作业务，后离开并投入教育项目。"
+    },
+    {
+      "slug": "daya-guo",
+      "kind": "?",
+      "role": "中山大学与微软亚洲研究院联合培养期间在研究院实习，研究代码与自然语言处理。"
+    },
+    {
+      "slug": "melinda-french-gates",
+      "kind": "-",
+      "role": "1987 年加入，从营销经理升至总经理，后专注于公益。"
+    },
+    {
+      "slug": "lin-bin",
+      "kind": "-",
+      "role": "1995 至 2006 年任软件工程师及工程总监，之后转到谷歌。"
+    },
+    {
+      "slug": "angus-davis",
+      "kind": "-",
+      "role": "微软收购 Tellme 后参与语音识别业务战略。"
+    },
+    {
+      "slug": "ryan-roslansky",
+      "kind": "^",
+      "role": "曾负责 LinkedIn 和微软办公业务，2026 年 10 月公布职责交接安排。"
+    },
+    {
+      "slug": "karen-simonyan",
+      "kind": "+",
+      "role": "随苏莱曼加入新设的 Microsoft AI，任首席科学家。"
+    },
+    {
+      "slug": "alvy-ray-smith",
+      "kind": "-",
+      "role": "微软收购 Altamira 后担任首位图形技术研究员，研究数字媒体创作工具。"
+    },
+    {
+      "slug": "jacob-andreou",
+      "kind": "+",
+      "role": "2026 年出任 Copilot 执行副总裁，统筹消费与商业用户的产品、设计、工程和增长。"
+    },
+    {
+      "slug": "balaji-thiagarajan",
+      "kind": "-",
+      "role": "曾在微软担任技术职务，之后进入数字金融和电商平台的管理层。"
+    },
+    {
+      "slug": "shashank-kumar",
+      "kind": "-",
+      "role": "早年在微软美国担任软件开发工程师，之后与同学合办印度支付平台 Razorpay。"
+    },
+    {
+      "slug": "lin-dahua",
+      "kind": "-",
+      "role": "2004、2009 和 2010 年先后在微软亚洲研究院、雷德蒙德及硅谷研究团队实习。"
+    },
+    {
+      "slug": "chet-kanojia",
+      "kind": "?",
+      "role": "他创办的互动电视技术企业 Navic Networks 在 2008 年被微软收购。"
+    },
+    {
+      "slug": "anthony-bay",
+      "kind": "-",
+      "role": "在微软从事数字媒体业务，后转向网络视频和音乐订阅。"
+    },
+    {
+      "slug": "dan-lewis",
+      "kind": "-",
+      "role": "2025 年起负责企业 AI 产品，后任公司副总裁。2026 年离开微软再度创业。"
+    },
+    {
+      "slug": "alex-garden",
+      "kind": "-",
+      "role": "曾任 Xbox LIVE 总经理，随后转往 Zynga 管理游戏工作室。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1975",
+      "text": "盖茨与保罗·艾伦为 Altair 编写 BASIC 解释器并创办公司。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "IBM PC 采用微软提供的操作系统，兼容机厂商随后也能获得授权。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1985.11.20",
+      "text": "推出 Windows 1.0，在 MS-DOS 上提供图形操作环境。",
+      "refs": [
+        34
+      ]
+    },
+    {
+      "date": "1995.08",
+      "text": "Windows 95 推出，开始菜单、任务栏等交互方式成为个人电脑用户进入应用程序的常用入口。",
+      "refs": [
+        1,
+        24
+      ]
+    },
+    {
+      "date": "2010.02.01",
+      "text": "Windows Azure 投入商业运营，开始按云资源用量收费。",
+      "refs": [
+        35
+      ]
+    },
+    {
+      "date": "2011.06.28",
+      "text": "在全球推出 Office 365，将办公应用、邮件、在线协作整合为按期订阅的云服务。",
+      "refs": [
+        33
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "纳德拉接任 CEO，推动 Office 跨平台和云订阅。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2015.07",
+      "text": "宣布对收购诺基亚设备与服务业务相关资产计提约 76 亿美元减值，调整手机业务。",
+      "refs": [
+        25
+      ]
+    },
+    {
+      "date": "2016.12.08",
+      "text": "完成收购 LinkedIn，扩展职业网络和企业销售数据。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2018.10",
+      "text": "收购 GitHub，扩大面向开源社区与企业研发团队的工具业务。",
+      "refs": [
+        31
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "与 OpenAI 建立算力和模型合作关系。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023.10",
+      "text": "完成收购动视暴雪。Xbox 的游戏开发能力由此扩展到《使命召唤》《魔兽世界》和《糖果传奇》等系列。",
+      "refs": [
+        32
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "成立 Microsoft AI，整合面向消费者的 Copilot 等团队。",
+      "refs": [
+        7,
+        29
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "财年 Azure 营收首次超过 750 亿美元，同比增长 34%。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.04.27",
+      "text": "与 OpenAI 修订合作协议。微软对模型和产品享有至 2032 年的非独家许可，Azure 保留有条件的优先发布安排。",
+      "refs": [
+        27,
+        28
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "财年结束，全年营收 3,318 亿美元，其中微软云业务营收 2,144 亿美元。",
+      "refs": [
+        29
+      ]
+    },
+    {
+      "date": "2026.09.25",
+      "text": "介绍新版 Copilot，分为 Home、Code 和 Autopilot 等使用方式。用户可以描述一个工作流程，再让软件选择执行方法。",
+      "refs": [
+        36
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "披露截至 9 月 30 日的 2027 财年第一季度营收 923 亿美元，同比增长 19%。",
+      "refs": [
+        30
+      ]
+    }
+  ]
+}

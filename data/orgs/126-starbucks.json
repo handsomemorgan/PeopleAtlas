@@ -1,0 +1,160 @@
+{
+  "id": 126,
+  "name": "Starbucks",
+  "zh": "星巴克",
+  "other": [],
+  "hub": "pacific",
+  "city": "西雅图",
+  "field": "餐饮零售",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从出售咖啡豆到经营街角的会面场所",
+  "story": "最早的门店卖烘焙豆和器具。舒尔茨看见意大利咖啡馆里熟客与店员的互动，希望把饮用场景也带进店里。标准菜单和门店培训帮助连锁扩张，移动点单又增加了高峰时段的拥堵，让制作效率与店内体验成为管理层要同时解决的问题。",
+  "refs": [
+    {
+      "title": "Starbucks Company Timeline",
+      "url": "https://stories.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+    },
+    {
+      "title": "Our Founders - About Starbucks",
+      "url": "https://about.starbucks.com/history/our-founders/"
+    },
+    {
+      "title": "Starbucks names Brian Niccol as Chairman and Chief Executive Officer",
+      "url": "https://about.starbucks.com/press/2024/starbucks-names-brian-niccol-as-chairman-and-chief-executive-officer/"
+    },
+    {
+      "title": "Message from Brian: Mellody Hobson to retire from Starbucks Board",
+      "url": "https://about.starbucks.com/press/2025/message-from-brian-mellody-hobson-to-retire-from-starbucks-board/"
+    },
+    {
+      "title": "Gratitude and appreciation to Mellody Hobson as she steps down from the Starbucks board",
+      "url": "https://about.starbucks.com/stories/2025/gratitude-and-appreciation-to-mellody-hobson-as-she-steps-down-from-the-starbucks-board/"
+    },
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "Company Factsheet - Reference - 2007-SEP-18 - FINAL.doc",
+      "url": "https://about.starbucks.com/uploads/2026/01/AboutUs-Company-Profile-Jan-2026.pdf#page=2"
+    },
+    {
+      "title": "星巴克 · 公司发展年表",
+      "url": "https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=2"
+    },
+    {
+      "title": "Starbucks and Boyu Capital Finalize Joint Venture to Accelerate Long Term Growth in China",
+      "url": "https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/"
+    },
+    {
+      "title": "Starbucks Coffee Company - Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+      "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx"
+    }
+  ],
+  "links": [
+    125,
+    82,
+    350,
+    362
+  ],
+  "metric": "1996 年 · 在东京开出北美外首店",
+  "cast": [
+    {
+      "slug": "jerry-baldwin",
+      "kind": "^",
+      "role": "联合创始人，参与早期烘焙、零售与门店经营。"
+    },
+    {
+      "slug": "howard-schultz",
+      "kind": "^",
+      "role": "推动现制咖啡试营、收购和全球扩张，曾多次回任 CEO。"
+    },
+    {
+      "slug": "brian-niccol",
+      "kind": "*",
+      "role": "2024 年接任董事长兼 CEO，负责门店效率与品牌体验调整。"
+    },
+    {
+      "slug": "mellody-hobson",
+      "kind": "^",
+      "role": "曾任董事会主席，经历多轮管理层交接，于 2025 年离开董事会。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1971",
+      "text": "鲍德温、鲍克和西格尔在西雅图开出首店，主营咖啡豆。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "在市中心门店试卖意式咖啡饮品。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "舒尔茨创办的 Il Giornale 收购星巴克资产，沿用原品牌。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1992.06.26",
+      "text": "在纳斯达克上市，扩大门店网络。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "东京开店，迈出北美以外的第一步。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "霍布森出任董事会主席。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "布莱恩·尼科尔接任董事长兼 CEO，重整美国门店经营。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "霍布森结束董事会任职。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "宣布与博裕资本完成中国零售合资交易。博裕管理的基金持股 60%，星巴克保留 40% 权益和品牌授权关系。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026财年",
+      "text": "截至 9 月 27 日的财年净营收约 379 亿美元，同比增长 2%。中国零售转为授权合资经营后，合并报表的收入范围也随之变化。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

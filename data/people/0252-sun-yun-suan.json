@@ -1,0 +1,118 @@
+{
+  "slug": "sun-yun-suan",
+  "name": "Sun Yun-suan",
+  "zh": "孙运璿",
+  "role": "担任经济主管官员期间推动工研院成立及电子工业技术引进。",
+  "org": "ITRI",
+  "orgZh": "工业技术研究院",
+  "field": "应用研究",
+  "hub": "新竹",
+  "summary": "孙运璿最早处理的是电力修复和电网建设。转向产业政策后，他支持建立公共研究机构，引进电子制造技术，并推动设立新竹科学园区。工程团队有了从共同研究到建厂再到独立经营的路径。",
+  "oids": [
+    40
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "关于孙运璿",
+      "url": "https://www.sysmm.org/sc/about-sys.php"
+    },
+    {
+      "title": "院長 - 行政院珍貴史料展示",
+      "url": "https://history.ey.gov.tw/director/?director=22"
+    },
+    {
+      "title": "潘文淵博士生平",
+      "url": "https://pan.itri.org.tw/datadetail?MmmID=1310651427173376245&SiteID=1"
+    },
+    {
+      "title": "向RCA取經 發展臺灣積體電路 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/1/"
+    },
+    {
+      "title": "台积电崛起背后的故事-电子工程专辑",
+      "url": "https://www.eet-china.com/mp/a72935.html"
+    },
+    {
+      "title": "Developing Semiconductors From Scratch: Taiwan’s Semiconductor Industry Hall of Fame - 50 Ye…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/2/"
+    },
+    {
+      "title": "Major Milestones - 50 Years of Empowering Industry Through Innovations",
+      "url": "https://50th.itri.org.tw/en/history/"
+    },
+    {
+      "title": "Adopting Technical Knowledge from RCA to Develop Taiwan’s IC Capabilities - 50 Years of Empo…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/1/"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "Oral History Interview: Morris Chang | SEMI",
+      "url": "https://www.semi.org/en/Oral-History-Interview-Morris-Chang"
+    },
+    {
+      "title": "臺灣產業發展的推手 工研院的誕生 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/origin/46/"
+    },
+    {
+      "title": "經濟部正式成立智慧機器人研發中心 工研院聚焦醫療照護、物流倉儲、餐飲服務及巡檢救災 壯大機器人核心競爭力",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115052014114581324&MmmID=1036276263153520257&SiteID=1"
+    },
+    {
+      "title": "經濟部布局AI晶片散熱技術落地 工研院攜手一詮精密 成立國內首家AI散熱設計新創",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115090315124382780&MmmID=1036276263153520257&SiteID=1"
+    }
+  ],
+  "timeline": [
+    [
+      "战后",
+      "参与电力系统抢修，随后在台电从事发电和输配电建设。"
+    ],
+    [
+      "1968",
+      "请潘文渊协助组织技术顾问团。"
+    ],
+    [
+      "1969",
+      "转任经济主管官员。"
+    ],
+    [
+      "1973",
+      "推动工业技术研究院成立。"
+    ],
+    [
+      "1974",
+      "参与讨论引入集成电路技术，支持工研院团队推进计划。"
+    ]
+  ],
+  "works": [
+    [
+      "电力建设",
+      "推进农村供电与全岛电网整合，为新增工业负荷提供支持。"
+    ],
+    [
+      "新竹科学园区",
+      "协调公共科研、厂址和人才资源，为技术团队创办制造企业创造条件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述回顾 · 工研院",
+      "title": "从早餐会到技术转移",
+      "desc": "从参与者的回忆了解技术建议是怎样交给工研院工程团队执行的。",
+      "url": "https://50th.itri.org.tw/history/semiconductors/1/",
+      "together": [
+        "pan-wen-yuan"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哈尔滨工业大学电机工程专业。",
+  "headline": "电力工程师、产业政策推动者",
+  "direct": 5,
+  "deceased": true
+}

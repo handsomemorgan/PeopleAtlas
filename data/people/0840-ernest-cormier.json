@@ -1,0 +1,139 @@
+{
+  "slug": "ernest-cormier",
+  "name": "Ernest Cormier",
+  "zh": "埃内斯特·科米耶",
+  "role": "建筑师，设计皇家山校区主楼，改变学校各学院的空间布局。",
+  "org": "Université de Montréal",
+  "orgZh": "蒙特利尔大学",
+  "field": "高等教育",
+  "hub": "蒙特利尔",
+  "summary": "科米耶兼具工程师与建筑师训练。蒙特利尔大学准备迁至皇家山北坡时，他负责规划能让多个院系共同使用的新校舍。经济危机让工程中断多年，主楼最终成为大学最容易辨认的建筑。他还参与了加拿大最高法院大楼的设计。",
+  "oids": [
+    121
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ernest Cormier (1885 – 1980) - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/histoire-de-luniversite/pionnieres-et-pionniers/ernest-cormier-1885-1980/"
+    },
+    {
+      "title": "Ernest Cormier National Historic Person (1885-1980)",
+      "url": "https://parks.canada.ca/culture/designation/personnage-person/ernest-cormier"
+    },
+    {
+      "title": "UdeM - Université de Montréal",
+      "url": "https://www.umontreal.ca/en/udem/"
+    },
+    {
+      "title": "La création - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/en/histoire-de-luniversite/articles-thematiques/luniversite/la-creation/"
+    },
+    {
+      "title": "BREF HISTORIQUE",
+      "url": "https://collation.umontreal.ca/fileadmin/collations_des_grades/documents/Collation_2012-LR.pdf#page=8"
+    },
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "Multi-Task Learning for Stock Selection",
+      "url": "https://papers.nips.cc/paper_files/paper/1996/file/1d72310edc006dadf2190caad5802983-Paper.pdf#page=1"
+    },
+    {
+      "title": "1965-1985 - Croissance et modernisation - Secrétariat général - Université de Montréal",
+      "url": "https://secretariatgeneral.umontreal.ca/es/secretariat-general/histoire-de-luniversite/1965-1985-croissance-et-modernisation/"
+    },
+    {
+      "title": "Yoshua Bengio nommé au Conseil consultatif scientifique du secrétaire général de l’ONU - Ude…",
+      "url": "https://nouvelles.umontreal.ca/article/2023/08/03/yoshua-bengio-nomme-au-conseil-consultatif-scientifique-du-secretaire-general-de-l-onu"
+    },
+    {
+      "title": "Inauguration du nouveau campus MIL – Les membres du CRAQ de l’UdeM déménagent dans le nouvea…",
+      "url": "https://www.astro.umontreal.ca/2019/09/22/inauguration-du-nouveau-campus-mil-les-membres-du-craq-de-ludem-demenagent-dans-le-nouveau-complexe-des-sciences/"
+    },
+    {
+      "title": "Historique du projet - Campus MIL",
+      "url": "https://campusmil.umontreal.ca/_le-campus/historique-du-projet/"
+    },
+    {
+      "title": "Yoshua Bengio elected co-chair of the Independent International Scientific Panel on AI - Ude…",
+      "url": "https://nouvelles.umontreal.ca/en/article/2026/03/06/yoshua-bengio-elected-co-chair-of-the-independent-international-scientific-panel-on-ai"
+    },
+    {
+      "title": "Roger Gaudry - Transformation des espaces - Université de Montréal",
+      "url": "https://espaces.umontreal.ca/exposition/roger-gaudry/"
+    }
+  ],
+  "timeline": [
+    [
+      "1885",
+      "出生。"
+    ],
+    [
+      "1920年代",
+      "受蒙特利尔大学委托规划山坡新校区。"
+    ],
+    [
+      "1928",
+      "主楼动工，后因经济危机暂停。"
+    ],
+    [
+      "1930年代末",
+      "参与渥太华加拿大最高法院大楼的设计与建设。"
+    ],
+    [
+      "1942",
+      "蒙特利尔大学主楼工程完成。"
+    ],
+    [
+      "1980",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "皇家山校区",
+      "将教学、实验与公共空间布置在受山坡地形限制的校园中。"
+    ],
+    [
+      "公共建筑",
+      "在加拿大最高法院项目中结合建筑设计和结构工程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "建筑档案 · 蒙特利尔大学",
+      "title": "皇家山校区主楼的图纸与建造历程",
+      "desc": "学校档案解释设计委托、停工与工程完成的背景。",
+      "url": "https://archives.umontreal.ca/histoire-de-luniversite/pionnieres-et-pionniers/ernest-cormier-1885-1980/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "毕业于蒙特利尔理工学院和巴黎美术学院。",
+  "headline": "建筑师、工程师，蒙特利尔大学主楼设计者",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ernest_Cormier.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Division des archives de l'Université de Montréal"
+  },
+  "pic": "portraits/ernest-cormier.jpg"
+}

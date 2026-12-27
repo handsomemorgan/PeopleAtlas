@@ -1,0 +1,114 @@
+{
+  "id": 75,
+  "name": "First National Bank of Tulsa",
+  "zh": "塔尔萨第一国民银行",
+  "other": [],
+  "hub": "street",
+  "city": "塔尔萨",
+  "field": "商业银行",
+  "state": "更名",
+  "until": "1992",
+  "dead": false,
+  "changed": true,
+  "title": "一家地方银行如何成为宏观研究的客户",
+  "story": "俄克拉何马州的银行名录里，有多家名称近似的机构。这里跟踪塔尔萨第一国民银行及其信托业务。对资产负债表的利率风险管理让该行成为桥水早期的合作方，负责资金的鲍勃·普林斯后来从客户一侧加入了投资团队。",
+  "refs": [
+    {
+      "title": "俄克拉何马州银行监管部门 · 第 4212 号银行更名记录",
+      "url": "https://oklahoma.gov/content/dam/ok/en/banking/documents/history/closed-merged/Closed%20Merged%20Banks%20as%20of%2020251204.pdf#page=180"
+    },
+    {
+      "title": "俄克拉何马州银行监管部门 · 1929 年合并记录",
+      "url": "https://oklahoma.gov/content/dam/ok/en/banking/documents/closed_merged_banks_.pdf#page=179"
+    },
+    {
+      "title": "俄克拉何马州银行监管部门 · 历史银行档案",
+      "url": "https://oklahoma.gov/content/dam/ok/en/banking/documents/closed_merged_banks_.pdf#page=176"
+    },
+    {
+      "title": "桥水·鲍勃·普林斯履历",
+      "url": "https://www.bridgewater.com/people/bob-prince"
+    },
+    {
+      "title": "桥水·全天候策略的起源",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    },
+    {
+      "title": "Garden Guide - Museum of Tulsa History",
+      "url": "https://tulsahistory.org/visit/vintage-garden-five-moon/garden-guide/"
+    },
+    {
+      "title": "Robert Prince - The Trilateral Commission",
+      "url": "https://www.trilateral.org/people/robert-prince/"
+    }
+  ],
+  "links": [
+    37
+  ],
+  "metric": "1992 年 2 月 · 进入 Liberty 体系",
+  "cast": [
+    {
+      "slug": "bob-prince",
+      "kind": "^",
+      "role": "负责银行资金管理时成为桥水客户，1986 年加入桥水，参与设计投资组合。"
+    },
+    {
+      "slug": "ray-dalio",
+      "kind": "?",
+      "role": "作为外部研究和投资机构桥水的创始人，通过客户关系与普林斯合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1895",
+      "text": "据塔尔萨历史博物馆记录，Jay Forsythe 等人出资 1 万美元创办 Tulsa Banking Company，起初在主街的一栋两层小楼经营。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1905",
+      "text": "银行在第二街与主街交会处建起五层楼，改用 First National Bank 名称。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1923.09.28",
+      "text": "州银行档案记录从 First National Bank of Tulsa 更名为 First National Bank & Trust Company of Tulsa。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1929.06.22",
+      "text": "州银行档案记录，Tulsa National Bank 与塔尔萨第一国民银行及信托公司合并。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "普林斯在银行负责资金管理，开始使用桥水的研究与风险分析。",
+      "refs": [
+        5,
+        4,
+        7
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "普林斯转到桥水，继续做机构投资管理。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1992.02.28",
+      "text": "州监管记录显示，第 4212 号银行更名为 Liberty Bank and Trust Co. of Tulsa，结束使用原名。",
+      "refs": [
+        1
+      ]
+    }
+  ]
+}

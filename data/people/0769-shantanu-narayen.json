@@ -1,0 +1,114 @@
+{
+  "slug": "shantanu-narayen",
+  "name": "Shantanu Narayen",
+  "zh": "山塔努·纳拉延",
+  "role": "主持创意工具订阅转型，结束长达 18 年的 CEO 任期后转任执行董事长。",
+  "org": "Adobe",
+  "orgZh": "奥多比",
+  "field": "创意软件",
+  "hub": "圣何塞",
+  "summary": "山塔努·纳拉延从工程与产品管理岗位进入 Adobe 最高管理层。主导 Creative Cloud 转型时，他把隔几年售卖一次大版本的模式改为持续更新、按期订阅，短期内改变了收入确认和客户付费节奏。他还推动数字营销业务成为第二个增长方向。",
+  "oids": [
+    279
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Adobe - Board of Directors",
+      "url": "https://www.adobe.com/about-adobe/leaders/board-directors.html"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Shantanu Narayen Announces Decision to Transition as Adobe’s CEO Once Successor is Named",
+      "url": "https://news.adobe.com/news/2026/03/leadership-update"
+    },
+    {
+      "title": "ADBE 10K FY13 - FINAL",
+      "url": "https://www.adobe.com/content/dam/cc/en/investor-relations/pdfs/ADBE-10K-FY13-FINAL.pdf#page=39"
+    },
+    {
+      "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "title": "Co-founder and former",
+      "url": "https://www.adobe.com/cc-shared/assets/pdf/leaders/geschke.pdf#page=1"
+    },
+    {
+      "title": "Public relations contact",
+      "url": "https://news.adobe.com/assets/downloads/pdfs/2023/08/082023adobeco-founderdrjohnwarnockpassesat82.pdf#page=1"
+    },
+    {
+      "title": "Über Adobe",
+      "url": "https://www.adobe.com/de/about-adobe.html"
+    },
+    {
+      "title": "Acrobat Studio Delivers New AI-Powered Home for Productivity and Creativity with PDF Spaces,…",
+      "url": "https://news.adobe.com/news/2025/08/acrobat-studio-delivers-new-ai-powered-home-for-productivity-creativity"
+    }
+  ],
+  "timeline": [
+    [
+      "1998.01",
+      "加入 Adobe，负责工程技术部门。"
+    ],
+    [
+      "2005.01",
+      "出任总裁兼首席运营官。"
+    ],
+    [
+      "2007.12",
+      "接任首席执行官并进入董事会。"
+    ],
+    [
+      "2012",
+      "推出 Creative Cloud。"
+    ],
+    [
+      "2013",
+      "主要创意软件的新版本转向云订阅交付。"
+    ],
+    [
+      "2017.01",
+      "兼任董事长。"
+    ],
+    [
+      "2023",
+      "与 Figma 共同宣布终止拟议收购。"
+    ],
+    [
+      "2026.12",
+      "交出首席执行官职责，转任执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "商业模式转型",
+      "大版本销售主要看一次性授权金额，订阅服务则要持续观察续订、流失和经常性收入。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 年报",
+      "title": "Adobe 在订阅转型初期怎样报告收入",
+      "desc": "追踪创意软件从永久授权改为订阅时，经营数据出现的变化。",
+      "url": "https://www.adobe.com/content/dam/cc/en/investor-relations/pdfs/ADBE-10K-FY13-FINAL.pdf#page=39",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "奥斯马尼亚大学电子工程学士，鲍灵格林州立大学计算机科学硕士，加州大学伯克利分校哈斯商学院工商管理硕士。",
+  "headline": "Adobe 执行董事长、前首席执行官",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Adobe_CEO_Shantanu_Narayen.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Jolie O'Dell"
+  },
+  "pic": "portraits/shantanu-narayen.jpg"
+}

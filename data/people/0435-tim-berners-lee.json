@@ -1,0 +1,469 @@
+{
+  "slug": "tim-berners-lee",
+  "name": "Tim Berners-Lee",
+  "zh": "蒂姆·伯纳斯-李",
+  "role": "为协作研究设计万维网，编写早期浏览器和服务器，让不同设备能访问互相链接的文档。",
+  "org": "CERN",
+  "orgZh": "欧洲核子研究中心",
+  "field": "粒子物理",
+  "hub": "日内瓦 · 法瑞边境",
+  "summary": "伯纳斯-李遇到的问题很具体。访问 CERN 的研究人员不断更换，人员、实验和设备的关系散落在互不相通的文档里。他用超文本把文档彼此相连，再写出能在网络两端工作的程序。万维网扩展到实验室之外后，他转向协调开放标准。",
+  "oids": [
+    344,
+    349,
+    200,
+    341
+  ],
+  "other": [
+    "W3C",
+    "NeXT",
+    "MIT"
+  ],
+  "sources": [
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Information Management: A Proposal",
+      "url": "https://www.w3.org/History/1989/proposal-msw.html"
+    },
+    {
+      "title": "About This Is For Everyone by Sir Tim Berners-Lee",
+      "url": "https://thisisforeveryone.timbl.com/about-the-book.html"
+    },
+    {
+      "title": "ACM · 伯纳斯-李获 2016 年度图灵奖",
+      "url": "https://awards.acm.org/binaries/content/assets/press-releases/2017/april/turing-award-2016.pdf#page=1"
+    },
+    {
+      "title": "W3C · 历任成员与伯纳斯-李的任期",
+      "url": "https://www.w3.org/staff/alumni/"
+    },
+    {
+      "title": "About – Home | CERN",
+      "url": "https://home.cern/about/"
+    },
+    {
+      "title": "The birth of the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web"
+    },
+    {
+      "title": "World Wide Web at 35 – Home | CERN",
+      "url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "title": "Licensing the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    },
+    {
+      "title": "CERN experiments observe particle consistent with long-sought Higgs boson – Home | CERN",
+      "url": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/"
+    },
+    {
+      "title": "Fabiola Gianotti – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/fabiola-gianotti/"
+    },
+    {
+      "title": "Mark Thomson – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/mark-thomson/"
+    },
+    {
+      "title": "All CERN accelerators now on the road to HiLumi – Home | CERN",
+      "url": "https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/"
+    },
+    {
+      "title": "The Z boson – Home | CERN",
+      "url": "https://home.cern/science/physics/z-boson/"
+    },
+    {
+      "title": "CERN releases analysis of LHC incident – Home | CERN",
+      "url": "https://home.cern/cern-releases-analysis-of-lhc-incident/"
+    },
+    {
+      "title": "Large Hadron Collider – Home | CERN",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+    },
+    {
+      "title": "Second anniversary of the Higgs boson discovery! – ATLAS Experiment at CERN",
+      "url": "https://atlas.cern/updates/news/second-anniversary-higgs-boson-discovery/"
+    },
+    {
+      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+    },
+    {
+      "title": "Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/science/long-shutdown-3"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "CERN celebrates 40th Anniversary – Home | CERN",
+      "url": "https://home.cern/cern-celebrates-40th-anniversary/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues Cascading Style Sheets Recommendation | 1996 | Press re…",
+      "url": "https://www.w3.org/press-releases/1996/css1-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues HTML 4.0 as a W3C Recommendation | 1997 | Press release…",
+      "url": "https://www.w3.org/press-releases/1997/html40-rec/"
+    },
+    {
+      "title": "The World Wide Web Consortium Issues XML 1.0 as a W3C Recommendation | 1998 | Press releases…",
+      "url": "https://www.w3.org/press-releases/1998/xml10-rec/"
+    },
+    {
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.0",
+      "url": "https://www.w3.org/TR/WCAG20/"
+    },
+    {
+      "title": "World Wide Web Consortium Approves Patent Policy | 2003 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2003/patentpolicy/"
+    },
+    {
+      "title": "W3C · 领导团队及分工",
+      "url": "https://www.w3.org/staff/leadership/"
+    },
+    {
+      "title": "W3C and WHATWG to work together to advance the open Web platform | 2019 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2019/w3c-and-whatwg-to-work-together-to-advance-the-open-web-platform/"
+    },
+    {
+      "title": "W3C re-launched as a public-interest non-profit organization | 2023 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2023/w3c-le-launched/"
+    },
+    {
+      "title": "WCAG 2.2 is a Web Standard \"W3C Recommendation\" | Web Accessibility Initiative (WAI) | W3C",
+      "url": "https://www.w3.org/WAI/news/2023-10-05/wcag22rec/"
+    },
+    {
+      "title": "World Wide Web Consortium (W3C) welcomes Seth Dobbs as new Chief Executive Officer | 2023 |…",
+      "url": "https://www.w3.org/press-releases/2023/w3c-welcomes-seth-dobbs-as-new-ceo/"
+    },
+    {
+      "title": "Requirements for WCAG 3.0",
+      "url": "https://www.w3.org/TR/wcag-requirements/"
+    },
+    {
+      "title": "W3C leadership transition | 2026 | Press releases | W3C",
+      "url": "https://www.w3.org/press-releases/2026/w3c-leadership-transition/"
+    },
+    {
+      "title": "Seth Dobbs bio",
+      "url": "https://www.w3.org/People/Seth/"
+    },
+    {
+      "title": "W3C · 技术团队与贝尔特·博斯履历",
+      "url": "https://www.w3.org/staff/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "HTML5 Definition Complete, W3C Moves to Interoperability Testing and Performance | 2012 | Ne…",
+      "url": "https://www.w3.org/news/2012/html5-definition-complete-w3c-moves-to-interoperability-testing-and-performance/"
+    },
+    {
+      "title": "How do we test a Web browser? (one year after) | 2010 | Blog | W3C",
+      "url": "https://www.w3.org/blog/2010/how-do-we-test-a-web-browser-o/"
+    },
+    {
+      "title": "Stream-based style sheets",
+      "url": "https://www.w3.org/People/Bos/style.html"
+    },
+    {
+      "title": "October 12: Steve Jobs Introduces NeXT Computer | This Day in History | Computer History Museum",
+      "url": "https://www.computerhistory.org/tdih/october/12/"
+    },
+    {
+      "title": "Inside NeXT - CHM",
+      "url": "https://computerhistory.org/blog/inside-next/"
+    },
+    {
+      "title": "NeXT: Steve Jobs’ dot com IPO that Never Happened - CHM",
+      "url": "https://computerhistory.org/blog/next-steve-jobs-dot-com-ipo-that-never-happened/"
+    },
+    {
+      "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+      "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+    },
+    {
+      "title": "Overview of OS X",
+      "url": "https://developer.apple.com/library/archive/documentation/Porting/Conceptual/PortingUnix/background/background.html"
+    },
+    {
+      "title": "A short history of the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "Apple Leadership - Craig Federighi - Apple",
+      "url": "https://www.apple.com/leadership/craig-federighi/"
+    },
+    {
+      "title": "Creating Magic: A Conversation with Original iPhone Engineers & Software Team Lead Scott For…",
+      "url": "https://computerhistory.org/blog/creating-magic-a-conversation-with-original-iphone-engineers-software-team-lead-scott-forstall/"
+    },
+    {
+      "title": "NeXT · 1993 年 2 月转向软件业务公告存档",
+      "url": "https://groups.google.com/g/rec.music.makers.synth/c/5UbJZbnHRxI"
+    },
+    {
+      "title": "SEC · 乔布斯在 NeXT 的任职与出售时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002114/000089161800004784/f65463dedef14a.txt"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    }
+  ],
+  "timeline": [
+    [
+      "1976",
+      "从牛津大学王后学院毕业，在校时用处理器和旧电视机组装了第一台电脑。"
+    ],
+    [
+      "1980",
+      "在 CERN 做软件顾问，编写用关联方式保存信息的 Enquire。"
+    ],
+    [
+      "1989.03",
+      "提交《信息管理建议书》，提出用超文本组织实验室资料。"
+    ],
+    [
+      "1990.10",
+      "开发首个万维网服务器与可读写页面的浏览器 WorldWideWeb。"
+    ],
+    [
+      "1991",
+      "软件向互联网用户开放。"
+    ],
+    [
+      "1994.10",
+      "在麻省理工学院创立万维网联盟，协调不同实现之间的标准。"
+    ],
+    [
+      "2016",
+      "加入牛津大学计算机科学系，2017 年公布其获 2016 年度图灵奖。"
+    ],
+    [
+      "2023.06",
+      "结束万维网联盟主任任期，转为荣休主任。"
+    ],
+    [
+      "2025.09",
+      "出版回忆录《This Is for Everyone》。"
+    ]
+  ],
+  "works": [
+    [
+      "万维网",
+      "将网页地址、传输协议和超文本标记配合起来，使独立发布的页面可以互相引用。"
+    ],
+    [
+      "Solid",
+      "在麻省理工学院研究让用户掌控数据存放与授权的方式，参与创办 Inrupt 推广这项技术。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1989 · 原始提案",
+      "title": "Information Management: A Proposal",
+      "desc": "从 CERN 人员流动和文档分散的问题出发，解释为何要用链接组织资料。",
+      "url": "https://www.w3.org/History/1989/proposal-msw.html",
+      "together": []
+    },
+    {
+      "type": "2025 · 回忆录",
+      "title": "This Is for Everyone",
+      "desc": "发明者回顾万维网的形成、开放和后来的数据控制问题。",
+      "url": "https://thisisforeveryone.timbl.com/about-the-book.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1976 年毕业于牛津大学王后学院。",
+  "focus": "万维网、开放标准、个人数据控制",
+  "headline": "万维网发明人、W3C 创办人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:LS3_4919_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Web Summit"
+  },
+  "pic": "portraits/tim-berners-lee.jpg"
+}

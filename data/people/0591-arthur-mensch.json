@@ -1,0 +1,245 @@
+{
+  "slug": "arthur-mensch",
+  "name": "Arthur Mensch",
+  "zh": "阿蒂尔·芒什",
+  "role": "联合创始人兼 CEO，负责融资、产业伙伴和开放模型与商业服务的组合。",
+  "org": "Mistral AI",
+  "orgZh": "米斯特拉尔人工智能",
+  "field": "人工智能",
+  "hub": "巴黎",
+  "summary": "阿蒂尔·芒什研究过大脑功能影像中的机器学习问题，后来在 DeepMind 参与 Chinchilla 研究，讨论有限算力该如何分给模型参数和训练数据。在 Mistral，他从研究岗位转到产品和经营一线，既向开发者发布开放权重，也面向企业提供托管与自主部署选项。",
+  "oids": [
+    293,
+    22
+  ],
+  "other": [
+    "Google DeepMind"
+  ],
+  "sources": [
+    {
+      "title": "Slush",
+      "url": "https://slush.org/past-speakers/arthur-mensch"
+    },
+    {
+      "title": "KI-Unternehmer Mensch: \"Künstliche Intelligenz ist keine Zauberei\"",
+      "url": "https://www.tagesschau.de/wirtschaft/digitales/mistral-arthur-mensch-100.html"
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "title": "Mixtral of Experts",
+      "url": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "About Mistral | Open, frontier AI for all.",
+      "url": "https://mistral.ai/about/"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+    },
+    {
+      "title": "Le Chat | Mistral AI",
+      "url": "https://mistral.ai/news/le-chat-mistral/"
+    },
+    {
+      "title": "Mistral AI raises 1.7B€ to accelerate technological progress with AI | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/"
+    },
+    {
+      "title": "ASML, Mistral AI enter strategic partnership | Tue, 09/09/2025 - 07:00",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership"
+    },
+    {
+      "title": "Le Chat is now Vibe | Mistral Help Center",
+      "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+    },
+    {
+      "title": "Vibe | Mistral documentation",
+      "url": "https://docs.mistral.ai/vibe"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "Introducing Mistral Large 4 | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Launching Vibe: our unified agent across Work, Code, and Chat | Mistral documentation",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-05-28-vibe-unified-agent-launch"
+    },
+    {
+      "title": "About Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/about/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "AlphaGo — Google DeepMind",
+      "url": "https://deepmind.google/research/alphago/"
+    },
+    {
+      "title": "AlphaFold: Using AI for scientific discovery — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+    },
+    {
+      "title": "AlphaFold — Google DeepMind",
+      "url": "https://deepmind.google/science/alphafold/"
+    },
+    {
+      "title": "The Nobel Prize in Chemistry 2024",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+      "url": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+      "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+    },
+    {
+      "title": "Microsoft names DeepMind co-founder and former Google exec as its new CEO of AI – GeekWire",
+      "url": "https://www.geekwire.com/2024/microsoft-names-deepmind-co-founder-and-former-google-exec-as-its-new-ceo-of-ai/"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Gemini Deep Think: Redefining the Future of Scientific Research — Google DeepMind",
+      "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
+    },
+    {
+      "title": "AlphaGenome Atlas: Molecular predictions for 9 Billion human DNA variants — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    },
+    {
+      "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the In…",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+      "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+    },
+    {
+      "title": "Acclaimed Neuroscientist and Google DeepMind founder wins Royal Society Mullard Award | Roya…",
+      "url": "https://royalsociety.org/news/2014/acclaimed-neuroscientist-and-google-deepmind-founder-wins-royal-society-mullard-award/"
+    },
+    {
+      "title": "Introducing Gemini: Google’s most capable AI model yet",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    },
+    {
+      "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+    },
+    {
+      "title": "Gemini 4 Argon - Model Card — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation — Google DeepMind",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    }
+  ],
+  "timeline": [
+    [
+      "2015至2018",
+      "在法国国家信息与自动化研究所 Parietal 团队研究功能脑影像与机器学习。"
+    ],
+    [
+      "2018至2020",
+      "在巴黎高师应用数学团队从事优化与机器学习的博士后研究。"
+    ],
+    [
+      "2020",
+      "进入 DeepMind 巴黎团队研究语言模型。"
+    ],
+    [
+      "2022",
+      "参与发表关于语言模型训练规模与算力分配的论文。"
+    ],
+    [
+      "2023",
+      "与朗普勒、拉克鲁瓦在巴黎创办 Mistral AI，出任 CEO。"
+    ],
+    [
+      "2024.01",
+      "与同事发表 Mixtral 8×7B 研究。"
+    ],
+    [
+      "2026",
+      "三星电子领投 Mistral 的 D 轮，团队计划进一步增加训练算力。"
+    ]
+  ],
+  "works": [
+    [
+      "计算资源分配",
+      "模型越大，每读一个词元就越贵。固定算力之下，减小模型、增加训练材料有时反而能得到更好的效果。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 论文",
+      "title": "Training Compute-Optimal Large Language Models",
+      "desc": "Chinchilla 研究比较一笔固定计算预算下，模型参数量和训练数据量应如何共同增长。",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "together": []
+    },
+    {
+      "type": "2023 · 模型论文",
+      "title": "Mistral 7B",
+      "desc": "创始团队介绍滑动窗口注意力和分组查询注意力如何减少推理时的内存压力。",
+      "url": "https://arxiv.org/abs/2310.06825",
+      "together": [
+        "guillaume-lample",
+        "timothee-lacroix"
+      ]
+    },
+    {
+      "type": "2024 · 模型论文",
+      "title": "Mixtral of Experts",
+      "desc": "每处理一个词元，路由器在每层选择八个专家中的两个。论文对照了模型总参数与实际参与计算的参数。",
+      "url": "https://arxiv.org/abs/2401.04088",
+      "together": [
+        "guillaume-lample",
+        "timothee-lacroix"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "毕业于巴黎综合理工学院和巴黎电信学院，取得巴黎萨克雷大学数学、视觉与学习硕士，在 Inria 完成博士研究。",
+  "headline": "Mistral AI 联合创始人兼 CEO",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Arthur_Mensch.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Jan2342342423"
+  },
+  "pic": "portraits/arthur-mensch.png"
+}

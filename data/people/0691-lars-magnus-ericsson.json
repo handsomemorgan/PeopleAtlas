@@ -1,0 +1,122 @@
+{
+  "slug": "lars-magnus-ericsson",
+  "name": "Lars Magnus Ericsson",
+  "zh": "拉斯·马格努斯·爱立信",
+  "role": "创办人，从维修和自制电话机起步，带领早期设备制造业务。",
+  "org": "Ericsson",
+  "orgZh": "爱立信",
+  "field": "通信设备",
+  "hub": "斯德哥尔摩",
+  "summary": "爱立信最早靠维修电报器材和精密仪器谋生。电话传到瑞典后，客户把新设备送进修理铺，他和同伴从拆修走向改进与制造。他在公司当上总裁后仍然在意自己能否随时到车床旁工作。",
+  "oids": [
+    226
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Lars Magnus Ericsson, 1876-1900 - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/people/presidents/lars-magnus-ericsson-1876-1900"
+    },
+    {
+      "title": "His own workshop - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/phones-for-everyone/his-own-workshop"
+    },
+    {
+      "title": "Shaping history - Humble beginnings - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history"
+    },
+    {
+      "title": "The Ericsson story - Telecom history from 1876 until today",
+      "url": "https://www.ericsson.com/en/about-us/history"
+    },
+    {
+      "title": "2001 - Sony Ericsson is created - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2001-sony-ericsson-is-created"
+    },
+    {
+      "title": "Ownership over the years - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/ericsson-as-business/ownership-over-the-years"
+    },
+    {
+      "title": "Innovation story - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history/innovation-story"
+    },
+    {
+      "title": "134 Corporate governance – Corporate governance report Ericsson | Annual Report 2017",
+      "url": "https://www.ericsson.com/4ac637/assets/local/investors/documents/2017/ericsson-annual-report-2017-en.pdf#page=136"
+    },
+    {
+      "title": "爱立信任命裴纳闻出任总裁兼首席执行官 鲍毅康卸任",
+      "url": "https://www.ericsson.com/zh-cn/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down"
+    },
+    {
+      "title": "Per Narvinger - Executive Team - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/corporate-governance/management/per-narvinger"
+    },
+    {
+      "title": "Ericsson reports third quarter results 2026",
+      "url": "https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "爱立信 · AXE 交换系统的开发历程",
+      "url": "https://www.ericsson.com/en/about-us/history/products/the-switches/development-of-the-axe-system"
+    },
+    {
+      "title": "索尼 · 收购索尼爱立信剩余股权",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201202/12-025E/"
+    }
+  ],
+  "timeline": [
+    [
+      "1876.04",
+      "与卡尔·约翰·安德松在斯德哥尔摩开设机械修理铺。"
+    ],
+    [
+      "1878",
+      "推出自行制造的电话。"
+    ],
+    [
+      "1896",
+      "任公司总裁。"
+    ],
+    [
+      "1900",
+      "卸任，结束近四分之一世纪的企业经营。"
+    ],
+    [
+      "1926",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "电话机",
+      "从维修中发现设备改进机会，工坊后来生产的壁挂式电话成为早期代表产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "企业档案 · 爱立信",
+      "title": "His own workshop",
+      "desc": "追溯第一间修理铺的合伙人、业务与搬迁。",
+      "url": "https://www.ericsson.com/en/about-us/history/changing-the-world/phones-for-everyone/his-own-workshop",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "爱立信创办人、机械技师",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:LM_Ericsson_1890-tal.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "ingen uppgift"
+  },
+  "pic": "portraits/lars-magnus-ericsson.jpg"
+}

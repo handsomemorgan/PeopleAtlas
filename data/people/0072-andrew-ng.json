@@ -1,0 +1,92 @@
+{
+  "name": "Andrew Ng",
+  "zh": "吴恩达",
+  "hub": "硅谷",
+  "org": "DeepLearning.AI",
+  "orgZh": "DeepLearning.AI",
+  "role": "创始人、教育者",
+  "field": "人工智能",
+  "summary": "他先后参与 Google Brain、Coursera 和百度研究团队，把机器学习课程、应用研究与公司孵化结合起来。",
+  "education": "卡内基梅隆大学学士、麻省理工学院硕士、加州大学伯克利分校计算机科学博士。",
+  "focus": "在斯坦福任教期间，他把机器学习课程免费搬到线上。与 Daphne Koller 创办 Coursera 后，又回到企业研发，担任百度首席科学家。此后他通过 DeepLearning.AI 提供系列课程，通过 AI Fund 孵化应用公司。",
+  "timeline": [
+    [
+      "2011",
+      "参与创建 Google Brain。"
+    ],
+    [
+      "2012",
+      "联合创立 Coursera。"
+    ],
+    [
+      "2014",
+      "出任百度首席科学家。"
+    ],
+    [
+      "2017",
+      "发起 DeepLearning.AI。"
+    ],
+    [
+      "2018",
+      "推出 AI Fund。"
+    ]
+  ],
+  "works": [
+    [
+      "Machine Learning",
+      "大规模在线课程，向跨专业学生介绍监督学习等基础概念。"
+    ],
+    [
+      "AI for Everyone",
+      "面向非技术管理者，讨论如何识别值得投入的应用。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "Andrew Ng | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/andrew-ng"
+    },
+    {
+      "title": "维基百科 · 吴恩达生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Ng"
+    }
+  ],
+  "other": [
+    "Google",
+    "Coursera",
+    "Baidu",
+    "AI Fund",
+    "Stanford University"
+  ],
+  "slug": "andrew-ng",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Andrew_Ng_at_TechCrunch_Disrupt_SF_2017.jpg",
+    "license": "CC BY 2.0",
+    "by": "TechCrunch",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/andrew-ng.webp",
+  "reading": [
+    {
+      "type": "著作",
+      "title": "Machine Learning Yearning",
+      "desc": "以组织机器学习项目为主线，讨论如何排查错误、设定评估目标和分配团队精力。",
+      "url": "https://info.deeplearning.ai/machine-learning-yearning-book",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    153,
+    25,
+    154,
+    155,
+    156,
+    9
+  ],
+  "photo": null
+}

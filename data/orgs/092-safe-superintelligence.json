@@ -1,0 +1,114 @@
+{
+  "id": 92,
+  "name": "Safe Superintelligence",
+  "zh": "安全超级智能实验室",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托／特拉维夫",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "围绕一个长期研究目标筹集算力",
+  "story": "苏茨克维离开 OpenAI 后与两名合伙人提出集中研究安全超级智能。没有持续发布应用的节奏，公司的外部里程碑主要是核心人员变动、融资与算力合作。团队公布的扩容目标可以衡量投入，尚不能证明研究目标已经达成。",
+  "refs": [
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/updates"
+    },
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/"
+    },
+    {
+      "title": "Ilya Sutskever’s Safe Superintelligence Inc. and NVIDIA Announce Long-Term Strategic Partner…",
+      "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
+    },
+    {
+      "title": "多伦多大学｜伊利亚·苏茨克维获荣誉学位",
+      "url": "https://www.utoronto.ca/news/ilya-sutskever-leader-ai-and-its-responsible-development-receives-u-t-honorary-degree"
+    },
+    {
+      "title": "AI startup Safe Superintelligence to use Google's TPU chips for research - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+    },
+    {
+      "title": "OpenAI co-founder Ilya Sutskever’s Safe Superintelligence reportedly valued at $32B | TechCrunch",
+      "url": "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/"
+    }
+  ],
+  "links": [
+    14,
+    93,
+    0,
+    68,
+    41,
+    185,
+    122
+  ],
+  "metric": "2026 年公告 · 算力扩充目标为原来的 10 倍",
+  "cast": [
+    {
+      "slug": "ilya-sutskever",
+      "kind": "*",
+      "role": "联合创始人，领导技术研究，2025 年确认正式担任 CEO。"
+    },
+    {
+      "slug": "daniel-levy",
+      "kind": "*",
+      "role": "联合创始人，参与研究团队建设，后出任总裁。"
+    },
+    {
+      "slug": "daniel-gross",
+      "kind": "^",
+      "role": "联合创始人，负责早期组织与融资，2025 年 6 月离开。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024.06",
+      "text": "三名联合创始人宣布将安全超级智能作为唯一研发目标，在帕洛阿尔托和特拉维夫设立办公室。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2024.09.04",
+      "text": "对外宣布完成 10 亿美元融资，投资人包括 a16z、红杉等。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.04.10",
+      "text": "据 Data Center Dynamics 报道，SSI 将通过谷歌云使用其自研 TPU 芯片，增加模型研发所需的计算资源。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.04.12",
+      "text": "TechCrunch 援引《金融时报》消息，团队又筹得 20 亿美元，估值约 320 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.07.03",
+      "text": "公司披露丹尼尔·格罗斯已在六月离开，苏茨克维任 CEO，丹尼尔·利维任总裁。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "宣布与英伟达建立战略合作，计划将算力扩大至原来的十倍。",
+      "refs": [
+        1,
+        3
+      ]
+    }
+  ]
+}

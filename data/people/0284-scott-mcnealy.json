@@ -1,0 +1,122 @@
+{
+  "slug": "scott-mcnealy",
+  "name": "Scott McNealy",
+  "zh": "斯科特·麦克尼利",
+  "role": "1984 年接任 CEO，长期主导网络计算和服务器战略。",
+  "org": "Sun Microsystems",
+  "orgZh": "太阳微系统",
+  "field": "服务器与软件",
+  "hub": "圣克拉拉",
+  "summary": "麦克尼利早期的工作经验来自汽车制造。科斯拉找他加入 Sun 时，看中的是组织生产和运营的能力。担任 CEO 后，他持续推动让工作站、服务器与存储通过网络共同工作的产品路线。",
+  "oids": [
+    52
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Cranbrook Schools Scott McNealy",
+      "url": "https://schools.cranbrook.edu/list-detail?pk=128369"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Form 8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/709519/000119312506091026/d8k.htm"
+    },
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1982",
+      "与科斯拉、贝托尔斯海姆、乔伊共同创办 Sun。"
+    ],
+    [
+      "1984",
+      "接任 CEO，公司推出网络文件系统 NFS。"
+    ],
+    [
+      "1995",
+      "Sun 发布 Java，扩展跨平台应用开发。"
+    ],
+    [
+      "2006",
+      "将 CEO 职位交给乔纳森·施瓦茨，继续处理政府及教育机构关系。"
+    ]
+  ],
+  "works": [
+    [
+      "网络计算",
+      "将处理器、Unix 系统和网络服务配合销售，面向大学、科研机构和企业客户部署。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "曾在斯坦福大学学习，与同校的科斯拉合作创业。",
+  "headline": "Sun 联合创始人、前 CEO",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:ScottMcNealy_Cropped.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Global X"
+  },
+  "pic": "portraits/scott-mcnealy.jpg"
+}

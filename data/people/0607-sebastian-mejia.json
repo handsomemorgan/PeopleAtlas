@@ -1,0 +1,120 @@
+{
+  "slug": "sebastian-mejia",
+  "name": "Sebastián Mejía",
+  "zh": "塞巴斯蒂安·梅希亚",
+  "role": "联合创始人，曾负责融资和跨国扩张，2025 年退出日常管理，继续担任董事。",
+  "org": "Rappi",
+  "orgZh": "Rappi 即时服务",
+  "field": "配送与金融科技",
+  "hub": "波哥大",
+  "summary": "梅希亚在哥伦比亚、西班牙、美国和墨西哥之间工作，长于替跨境业务寻找资金和人才。Rappi 早期靠赠送甜甜圈让人下载应用，之后他开始到得克萨斯和硅谷招募工程师，建立投资人关系。",
+  "oids": [
+    330
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sebastián Mejía deja la presidencia de Rappi - Forbes Colombia",
+      "url": "https://forbes.co/2025/04/12/negocios/sebastian-mejia-cofundador-de-rappi-deja-la-presidencia-de-compania"
+    },
+    {
+      "title": "Sebastián Mejía, Fundador de Rappi » Líderes Mexicanos",
+      "url": "https://lideresmexicanos.com/entrevistas/sebastian-mejia-fundador-de-rappi"
+    },
+    {
+      "title": "Felipe Villamarin | AS/COA",
+      "url": "https://www.as-coa.org/speakers/felipe-villamarin"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "After nearly a decade, I have made the decision to step away from Rappi. I will remain close…",
+      "url": "https://www.linkedin.com/posts/sebastianmejia_after-nearly-a-decade-i-have-made-the-decision-activity-7316465079393112064-Draj"
+    },
+    {
+      "title": "Rappi: On-demand delivery and financial services for Latin America.",
+      "url": "https://www.ycombinator.com/companies/rappi"
+    },
+    {
+      "title": "Itaú Corpbanca Relación con Inversionistas",
+      "url": "https://s2.q4cdn.com/476556808/files/doc_news/esp/2021/03/Ita%C3%BA-CorpBanca-21-03-Press-Release-Alianza-Ita%C3%BA-Rappi-%2803-29-2021%29-%28VF_SPAN%29.pdf#page=2"
+    },
+    {
+      "title": "Simon Borrero - Founder at Rappi - Rest of World",
+      "url": "https://restofworld.org/profile/simon-borrero/"
+    },
+    {
+      "title": "Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa | Visa",
+      "url": "https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi-banorte-debuta-con-tarjeta-visa.html"
+    },
+    {
+      "title": "La alianza Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa, ofre…",
+      "url": "https://oscarmariobeteta.com/wp-content/uploads/2021/01/GFNorte-Comunicado-RappiCard-25ENE2021.pdf#page=1"
+    },
+    {
+      "title": "EADA · 西蒙·博雷罗校友访谈",
+      "url": "https://www.eada.edu/sites/default/files/public/pdf/eadaview/eadaview-030.pdf#page=29"
+    },
+    {
+      "title": "Banorte · 拟收购 Rappi 持有的股权及营销安排",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/Evento%20Relevante%2015abr25%20vF%20-L_.pdf#page=1"
+    },
+    {
+      "title": "Banorte · Tarjetas del Futuro 股权收购完成",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/EvRel_%20Adq%20TDF_dic25.pdf#page=1"
+    },
+    {
+      "title": "SoftBank makes a huge bet on Latin America | TechCrunch",
+      "url": "https://techcrunch.com/2019/04/30/softbank-makes-a-huge-bet-on-latin-america/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在西班牙学习经济和管理，随后接触地产和纽约的投资行业，并创办咨询企业。"
+    ],
+    [
+      "其后",
+      "回到拉美，参与创办服务超市的线上购物平台 Grability。"
+    ],
+    [
+      "2015",
+      "在波哥大共同创办 Rappi。"
+    ],
+    [
+      "扩张阶段",
+      "先后在圣保罗、墨西哥城和迈阿密工作，负责国际招聘及投资人关系。"
+    ],
+    [
+      "2025.04",
+      "宣布辞去总裁职务，退出日常经营，留任董事。"
+    ]
+  ],
+  "works": [
+    [
+      "早期验证",
+      "在波哥大与用户直接接触，测试人们是否愿意反复使用代购和配送服务。"
+    ],
+    [
+      "跨国组织",
+      "业务扩张后，向海外技术人才和投资机构介绍拉美城市的即时服务需求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 新闻访谈",
+      "title": "Rappi 联合创始人辞去总裁职务",
+      "desc": "报道回溯早期用户测试、跨国招募和融资，并介绍梅希亚留下的董事角色。",
+      "url": "https://forbes.co/2025/04/12/negocios/sebastian-mejia-cofundador-de-rappi-deja-la-presidencia-de-compania",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在马德里自治大学与 ESADE 商学院学习经济及管理。",
+  "focus": "跨境融资、消费互联网",
+  "headline": "Rappi 联合创始人、董事及原总裁",
+  "direct": 5
+}

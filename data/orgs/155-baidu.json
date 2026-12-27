@@ -1,0 +1,196 @@
+{
+  "id": 155,
+  "name": "Baidu",
+  "zh": "百度",
+  "other": [],
+  "hub": "asia",
+  "city": "北京",
+  "field": "搜索与人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "搜索框里的算法怎样走上道路",
+  "story": "百度早年向门户网站提供搜索技术，随后用自己的入口积累查询和点击反馈，靠商业推广变现。语音识别、自然语言处理和大规模训练基础设施逐渐成为可复用的能力。一条产品线把模型送回搜索与企业云，另一条借 Apollo 和萝卜快跑进入自动驾驶运营。",
+  "refs": [
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Form 20-F for Baidu INC filed 03/17/2026",
+      "url": "https://ir.baidu.com/static-files/f655f8c4-bfaa-41c5-872c-005087bce94f#page=88"
+    },
+    {
+      "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+      "url": "https://arxiv.org/abs/1512.02595"
+    },
+    {
+      "title": "百度正式发布大语言模型“文心一言” 李彦宏：将影响到每一家企业 | 封面天天见|百度|文心|李彦宏_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2023-03-16/doc-imymaccv4488579.shtml"
+    },
+    {
+      "title": "Baidu Announces Fourth Quarter and Fiscal Year 2025 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-fourth-quarter-and-fiscal-year-2025-results"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "许冉 | Board Member | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/10591"
+    },
+    {
+      "title": "梅花创投 Plum Ventures",
+      "url": "https://www.plumventures.cn/"
+    },
+    {
+      "title": "DIRECTORS AND SENIOR MANAGEMENT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0417/2020041700013.pdf#page=43"
+    },
+    {
+      "title": "美團 2025 年度報告 38",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400180_c.pdf#page=39"
+    },
+    {
+      "title": "Baidu.com, Inc. Announces Initial Public Offering | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baiducom-inc-announces-initial-public-offering"
+    },
+    {
+      "title": "Baidu Opens Silicon Valley Lab, Appoints Andrew Ng as Head of Baidu Research | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-opens-silicon-valley-lab-appoints-andrew-ng-head-baidu/"
+    },
+    {
+      "title": "Intelligent Driving System - Baidu Intelligent Driving Solutions and Automotive Intelligent…",
+      "url": "https://www.apollo.auto/en"
+    },
+    {
+      "title": "百度 · Apollo 平台的起源与自动驾驶业务",
+      "url": "https://ir.baidu.com/static-files/dcf894ad-80d3-46df-b52f-76d4d61f7e37#page=8"
+    },
+    {
+      "title": "Baidu Announces Third Quarter 2026 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results/"
+    }
+  ],
+  "links": [
+    210,
+    211,
+    153,
+    112,
+    25,
+    301,
+    304,
+    241,
+    154,
+    299
+  ],
+  "metric": "2025 年第四季度 · 340 万次全无人运营出行",
+  "cast": [
+    {
+      "slug": "robin-li",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，先后推动搜索商业化、Apollo 与文心模型。"
+    },
+    {
+      "slug": "eric-xu-yong",
+      "kind": "^",
+      "role": "联合创始人，早期负责商务拓展和经营，协助把中文搜索技术推向门户客户。"
+    },
+    {
+      "slug": "andrew-ng",
+      "kind": "^",
+      "role": "前首席科学家，参与深度学习、语音及计算机视觉研究团队建设。"
+    },
+    {
+      "slug": "dario-amodei",
+      "kind": "-",
+      "role": "曾在百度硅谷人工智能实验室研究语音识别，是 Deep Speech 2 论文第一作者。"
+    },
+    {
+      "slug": "wang-haifeng",
+      "kind": "+",
+      "role": "技术负责人，长期从事自然语言处理，参与文心系列模型和产品研发。"
+    },
+    {
+      "slug": "sandy-xu",
+      "kind": "+",
+      "role": "担任独立董事，同时在京东集团负责经营。"
+    },
+    {
+      "slug": "wu-shichun",
+      "kind": "-",
+      "role": "百度早期工程师，离开后创办酷讯等项目。"
+    },
+    {
+      "slug": "mu-rongjun",
+      "kind": "-",
+      "role": "2005 至 2007 年任高级软件工程师和项目经理，之后与王兴等创办饭否。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2000",
+      "text": "李彦宏与徐勇在北京创办百度，为中文网站提供检索技术。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2005.08",
+      "text": "百度在纳斯达克挂牌，搜索营销成为增长引擎。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2014.05",
+      "text": "吴恩达出任首席科学家，推动跨国深度学习团队建设。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "研究团队发表 Deep Speech 2，展示端到端模型在英语和普通话语音识别上的应用。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2017.04",
+      "text": "Apollo 开放平台推出，车企和开发者可复用自动驾驶模块。",
+      "refs": [
+        14,
+        15
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "李彦宏和王海峰发布文心一言，开放首批试用。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "第四季度，萝卜快跑完成约 340 万次全无人运营出行。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "人工智能云基础设施第三季度收入约 82 亿元，同比增长 94%。百度同时披露，深圳的萝卜快跑全无人运营订单量环比增长约 170%。",
+      "refs": [
+        16
+      ]
+    }
+  ]
+}

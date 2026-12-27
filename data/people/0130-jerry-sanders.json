@@ -1,0 +1,170 @@
+{
+  "slug": "jerry-sanders",
+  "name": "Jerry Sanders",
+  "zh": "杰里·桑德斯",
+  "role": "联合创始人、前 CEO，从逻辑芯片和兼容产品做起，推动公司进入微处理器市场。",
+  "org": "AMD",
+  "orgZh": "超威半导体",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "在仙童负责全球销售和市场的经历让桑德斯熟悉了芯片客户对稳定供货的需要。AMD 早年从提供第二供应来源起步，随后把产品线拓展到微处理器。他也参与组织了美国半导体行业协会。",
+  "oids": [
+    1,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "W.J. \"Jerry\" Sanders III - Advanced Micro Devices, Inc. Scholar in Electrical and Computer E…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-scholar"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Walter J. Sanders III | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/hall-of-fame/walter-sanders"
+    },
+    {
+      "title": "FAQ :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/contacts-faq/faq"
+    },
+    {
+      "title": "AMD at 50: Five Decades of Computing Advancements - Tom's Hardware | Tom's Hardware",
+      "url": "https://www.tomshardware.com/picturestory/872-amd-50th-anniversary-milestones-highlights.html"
+    },
+    {
+      "title": "AMD Ryzen(TM) 7 Desktop Processors Featuring Record-Breaking Overclocking Performance Availa…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring-record-breaking-overclocking-performance-available-worldwide-today"
+    },
+    {
+      "title": "AMD Completes Acquisition of Xilinx",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2022-2-14-amd-completes-acquisition-of-xilinx.html"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "AMD · 完成收购 ATI 的公告",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-06-217735/dex991.htm"
+    },
+    {
+      "title": "AMD · 晶圆厂交易与后续供货安排",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-12-075837/0001193125-12-075837.pdf#page=66"
+    },
+    {
+      "title": "AMD Appoints Dr. Lisa Su as President and Chief Executive Officer :: Advanced Micro Devices,…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer"
+    },
+    {
+      "title": "AMD EPYC™ Datacenter Processor Launches with Record-Setting Performance, Optimized Platforms…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/773/amd-epyc-datacenter-processor-launches-with-record-setting-performance-optimized-platforms-and-global-server-ecosystem-support"
+    },
+    {
+      "title": "AMD Completes Acquisition of ZT Systems :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems"
+    },
+    {
+      "title": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs :: Advanced…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus"
+    },
+    {
+      "title": "AMD Completes Divestiture of ZT Systems Data Center Infrastructure Manufacturing Business to…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1263/amd-completes-divestiture-of-zt-systems-data-center-infrastructuremanufacturing-business-to-sanmina"
+    },
+    {
+      "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1958",
+      "获伊利诺伊大学电气工程学士学位。"
+    ],
+    [
+      "1969",
+      "与七名仙童旧同事创办 AMD，担任首席执行官。"
+    ],
+    [
+      "2002",
+      "卸任 CEO，结束三十多年的经营任期。"
+    ],
+    [
+      "2007",
+      "当选美国国家工程院院士。"
+    ]
+  ],
+  "works": [
+    [
+      "第二供应来源",
+      "生产可替代的兼容器件，让整机厂采购时不必只依赖一家厂商。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "伊利诺伊大学厄巴纳－香槟分校电气工程学士。",
+  "headline": "联合创始人、前首席执行官",
+  "direct": 3
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "kiichiro-toyoda",
+  "name": "Kiichiro Toyoda",
+  "zh": "丰田喜一郎",
+  "role": "带领团队从织机业务跨入汽车制造，推动成立独立的汽车公司。",
+  "org": "Toyota",
+  "orgZh": "丰田汽车",
+  "field": "汽车制造",
+  "hub": "丰田市",
+  "summary": "丰田喜一郎先与父亲丰田佐吉一起改进自动织机，再考察欧美汽车工业。他在织机企业内部成立汽车部，从试制发动机和卡车开始，后来把汽车业务独立出来，并提出按需要的时间和数量组织生产。",
+  "oids": [
+    248
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "About Kiichiro Toyoda | Toyota Commemorative Museum of Industry and Technology",
+      "url": "https://www.tcmit.org/english/learn/kiichiro-toyoda/"
+    },
+    {
+      "title": "TOYOTA MOTOR CORPORATION GLOBAL WEBSITE | 75 Years of TOYOTA | Part1 Chapter1 Section3 | Ite…",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter1/section3/item1.html"
+    },
+    {
+      "title": "TOYOTA MOTOR CORPORATION GLOBAL WEBSITE | 75 Years of TOYOTA | Part1 Chapter2 Section6 | Ite…",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section6/item6_d.html"
+    },
+    {
+      "title": "トヨタ企業サイト｜トヨタ自動車75年史｜第1部 第2章 第6節｜第6項 喜一郎社長の辞任",
+      "url": "https://www.toyota.co.jp/jpn/company/history/75years/text/taking_on_the_automotive_business/chapter2/section6/item6_d.html"
+    },
+    {
+      "title": "FORM 20-F",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf#page=12"
+    },
+    {
+      "title": "A Partner for Half a Century: Corolla's 50 Year Journey | Toyota Motor Corporation Official…",
+      "url": "https://global.toyota/en/detail/13944261"
+    },
+    {
+      "title": "INTEGRATED REPORT 2025",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf#page=15"
+    },
+    {
+      "title": "Toyota Launches the Revolutionary PRIUS Hybrid Passenger Vehicle | Toyota Motor Corporation…",
+      "url": "https://global.toyota/en/detail/7905316/"
+    },
+    {
+      "title": "Akio Toyoda, Chairman of the Board of Directors (Representative Director) | Executives | Pro…",
+      "url": "https://global.toyota/en/company/profile/executives/akio_toyoda.html"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/43951723.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Member of…",
+      "url": "https://global.toyota/en/company/profile/executives/board-of-director/kenta_kon.html"
+    },
+    {
+      "title": "Hyundai Motor Company Appoints José Muñoz as Chief Executive Officer",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/0000000867.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Executive…",
+      "url": "https://global.toyota/en/company/profile/executives/kenta_kon.html"
+    },
+    {
+      "title": "Koji Sato, Vice Chairman | Operating Officers | Executives | Profile | Company | Toyota Moto…",
+      "url": "https://global.toyota/en/company/profile/executives/operating-officer/koji_sato.html"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/38666519.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1924",
+      "参与改进 G 型自动织机。"
+    ],
+    [
+      "1929",
+      "前往欧美考察汽车工业。"
+    ],
+    [
+      "1933",
+      "设立汽车部。"
+    ],
+    [
+      "1935",
+      "团队完成 A1 型乘用车和 G1 型卡车原型。"
+    ],
+    [
+      "1937",
+      "推动汽车部独立为丰田汽车工业。"
+    ],
+    [
+      "1938",
+      "举母工厂投产，提出准时化生产设想。"
+    ],
+    [
+      "1941",
+      "出任社长。"
+    ],
+    [
+      "1950",
+      "在企业经营与劳资危机中辞去社长职务。"
+    ],
+    [
+      "1952",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "准时化生产",
+      "根据下游环节的实际需求安排物料和部件供应，成为后来丰田生产方式的重要基础。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "产业技术纪念馆 · 创业档案",
+      "title": "About Kiichiro Toyoda",
+      "desc": "用试制车型、举母工厂和生产制度还原织机企业进入汽车业的过程。",
+      "url": "https://www.tcmit.org/english/learn/kiichiro-toyoda/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "丰田汽车创办人、前社长",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Kiichiro_Toyoda.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/kiichiro-toyoda.jpg"
+}

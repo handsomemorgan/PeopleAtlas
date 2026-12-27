@@ -1,0 +1,134 @@
+{
+  "slug": "marc-randolph",
+  "name": "Marc Randolph",
+  "zh": "马克·伦道夫",
+  "role": "联合创始人、首任 CEO，负责早期产品试验、获客和租赁网站。",
+  "org": "Netflix",
+  "orgZh": "奈飞",
+  "field": "流媒体娱乐",
+  "hub": "洛斯盖图斯",
+  "summary": "伦道夫与哈斯廷斯创办奈飞时，首先要测试 DVD 能不能在邮寄中完好无损。网站开始接单后，按次出租仍有门店租赁的麻烦。团队转向按月订阅，用户还掉一张光盘，系统就寄出片单中的下一张。",
+  "oids": [
+    166
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "About - Marc Randolph",
+      "url": "https://marcrandolph.com/about/"
+    },
+    {
+      "title": "Farewell Red Envelope - Marc Randolph",
+      "url": "https://marcrandolph.com/farewell-red-envelope/"
+    },
+    {
+      "title": "We Launched Netflix 25 Years Ago Today. - Marc Randolph",
+      "url": "https://marcrandolph.com/25years/"
+    },
+    {
+      "title": "The Book - Marc Randolph",
+      "url": "https://marcrandolph.com/the-book/"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Reed Hastings | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reed-hastings/"
+    },
+    {
+      "title": "奈飞｜2026 年 4 月披露不参加连任选举",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+    },
+    {
+      "title": "Netflix Is Now Available Around the World - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-is-now-available-around-the-world"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-dvd-the-final-season"
+    },
+    {
+      "title": "Netflix - Environmental, Social & Governance - Leadership & Directors - Person Details",
+      "url": "https://ir.netflix.net/governance/Leadership-and-directors/person-details/default.aspx?ItemId=f23c3a43-5633-46e9-a77f-a58e28893a50"
+    },
+    {
+      "title": "Netflix Declines to Raise Offer for Warner Bros. - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros"
+    },
+    {
+      "title": "Netflix.com Transforms DVD Business Eliminating Late Fees and Due Dates From Movie Rentals -…",
+      "url": "https://about.netflix.com/en/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from"
+    },
+    {
+      "title": "Our Newest Plan - Now Available From $6.99 a Month - About Netflix",
+      "url": "https://about.netflix.com/en/news/our-newest-plan-now-available-us"
+    },
+    {
+      "title": "奈飞 · 2026 年第三季度股东信",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "与哈斯廷斯创办 Netflix，担任首任 CEO。"
+    ],
+    [
+      "1998.04",
+      "网站上线，团队寄出第一批约一百张 DVD。"
+    ],
+    [
+      "1999",
+      "推动试验按月订阅、取消固定到期日的服务。"
+    ],
+    [
+      "后期",
+      "将早期试验写入创业回忆录，长期辅导创业者。"
+    ]
+  ],
+  "works": [
+    [
+      "邮寄试验",
+      "以低成本测试光盘配送和用户付费意愿。"
+    ],
+    [
+      "订阅模式",
+      "把重复下单改为维护片单和持续接收下一部影片。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创始人回忆",
+      "title": "We Launched Netflix 25 Years Ago Today",
+      "desc": "从上线当天的邮寄和系统问题，讲到早期团队怎样找到订阅模式。",
+      "url": "https://marcrandolph.com/25years/",
+      "together": [
+        "reed-hastings"
+      ]
+    },
+    {
+      "type": "著作",
+      "title": "That Will Never Work",
+      "desc": "伦道夫以亲历者视角写下奈飞早期的产品试验、筹资和创始人关系。",
+      "url": "https://marcrandolph.com/the-book/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Netflix 联合创始人、首任 CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Marc_Randolph_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Gage Skidmore"
+  },
+  "pic": "portraits/marc-randolph.jpg"
+}

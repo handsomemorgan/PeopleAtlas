@@ -1,0 +1,149 @@
+{
+  "id": 294,
+  "name": "DeepL",
+  "zh": "DeepL 翻译",
+  "other": [],
+  "hub": "europe",
+  "city": "科隆",
+  "field": "语言技术",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从查一句例句到翻译一场会议",
+  "story": "双语例句搜索可以让读者比较同一个词在不同上下文里的用法。DeepL 把问题从寻找相似例句推进到生成整段译文，再把服务嵌入企业文档与会议。实时翻译还要处理口语中的停顿、语序差异，以及听众愿意等待多久。",
+  "refs": [
+    {
+      "title": "About Us: DeepL's mission to break down language barriers",
+      "url": "https://www.deepl.com/en/about-us"
+    },
+    {
+      "title": "DeepL Press Information | Setting Records!",
+      "url": "https://www.deepl.com/en/press-release"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "Report: DeepL Business Breakdown & Founding Story | Contrary Research",
+      "url": "https://research.contrary.com/report/deepl"
+    },
+    {
+      "title": "Impressum",
+      "url": "https://www.deepl.com/nl/publisher"
+    },
+    {
+      "title": "DeepL announces $300 million investment at $2 billion valuation fueled by global demand for…",
+      "url": "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions"
+    },
+    {
+      "title": "Make some noise for DeepL Voice: instant translations as you speak",
+      "url": "https://www.deepl.com/en/blog/deepl-voice"
+    },
+    {
+      "title": "DAVIDS ERBE UND IGELS STRATEGIE - forbes.swiss",
+      "url": "https://forbes.swiss/app.php/artikel/davids-erbe-und-igels-strategie"
+    },
+    {
+      "title": "DeepL Questions - American Translators Association (ATA)",
+      "url": "https://www.atanet.org/tools-and-technology/deepl-questions/"
+    },
+    {
+      "title": "DeepL unveils autonomous AI agent for businesses",
+      "url": "https://www.deepl.com/en/press-release/deepl-unveils-autonomous-ai-agent-for-businesses"
+    },
+    {
+      "title": "DeepL unveils Aure, its most lifelike Voice AI translation model yet",
+      "url": "https://www.deepl.com/en/press-release/aure-voice-ai-model"
+    },
+    {
+      "title": "Inside DeepL: World Most Secretive Machine Translation Company",
+      "url": "https://slator.com/inside-deepl-the-worlds-fastest-growing-most-secretive-machine-translation-company/"
+    }
+  ],
+  "links": [
+    293,
+    25,
+    51,
+    336
+  ],
+  "metric": "2024 年融资 3 亿美元",
+  "cast": [
+    {
+      "slug": "jarek-kutylowski",
+      "kind": "*",
+      "role": "DeepL 创始人兼 CEO，领导神经翻译研发、产品发布和企业服务扩张。"
+    },
+    {
+      "slug": "gereon-frahling",
+      "kind": "-",
+      "role": "Linguee 创始人，曾参与 DeepL 的神经网络研究，2020 年离开。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007",
+      "text": "格雷翁·弗拉林创办 Linguee，积累双语文本检索经验。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "库蒂洛夫斯基加入 Linguee 出任技术负责人。双语例句库为后来的神经翻译模型积累了训练材料。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2017.08",
+      "text": "库蒂洛夫斯基在科隆带队推出基于神经网络的 DeepL Translator。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "推出 DeepL Pro，向专业用户提供订阅和接口服务。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "弗拉林离开团队。他在个人履历中区分了创办 Linguee 和参与 DeepL 研究两段经历。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024年5月",
+      "text": "宣布完成 3 亿美元融资，估值 20 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024年11月",
+      "text": "推出 DeepL Voice，把翻译扩展到实时对话和在线会议。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.09",
+      "text": "公布 DeepL Agent，开始与企业客户测试自动处理跨应用工作任务的助手。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公布 Aure 语音模型，尝试在实时翻译中保留说话者的语调与表达变化。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

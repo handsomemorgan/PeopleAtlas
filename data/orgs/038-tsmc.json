@@ -1,0 +1,225 @@
+{
+  "id": 38,
+  "name": "TSMC",
+  "zh": "台积电",
+  "other": [
+    "台积电"
+  ],
+  "hub": "asia",
+  "city": "新竹",
+  "field": "晶圆代工",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "只为客户造芯片，如何换来规模",
+  "story": "张忠谋把制造环节拆成独立生意，承诺不设计与客户竞争的自有品牌芯片。不同设计公司的订单汇集到同一批工厂，分担每代制程的设备和研发开支。随着计算需求增长，先进封装与晶圆制造一起决定了大芯片能否按时交付。",
+  "refs": [
+    {
+      "title": "Ten Years of Progress at TSMC (1)",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/1996/annual1996.pdf#page=8"
+    },
+    {
+      "title": "Company Info - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/company_profile"
+    },
+    {
+      "title": "30 Years of TSMC",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2016/e_11_0.pdf#page=3"
+    },
+    {
+      "title": "TSMC 2025 Annual Report Website",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html"
+    },
+    {
+      "title": "Executives - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/executives"
+    },
+    {
+      "title": "TSMC Arizona - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "TSMC Annual Report 2018",
+      "url": "https://investor.tsmc.com/static/annualReports/2018/english/pdf/2018_tsmc_ar_e_ch3.pdf#page=11"
+    },
+    {
+      "title": "MediaTek Announces Dr. Lih Shyng (Rick) Tsai as the Co-CEO",
+      "url": "https://www.mediatek.com/press-room/mediatek-announces-dr-lih-shyng-rick-tsai-officially-takes-the-office-of-co-ceo-on-1-june-2017"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "Low power device technology with SiGe channel, HfSiON, and poly-Si gate",
+      "url": "https://research.tsmc.com/page/logic/102.html"
+    },
+    {
+      "title": "FAQ - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://investor.tsmc.com/english/faq"
+    },
+    {
+      "title": "TSMC Board of Directors Unanimously Re-elects Dr. Morris Chang as Chairman",
+      "url": "https://pr.tsmc.com/english/news/1555"
+    },
+    {
+      "title": "TSMC Dr. Morris Chang Announces Retirement in June 2018. Future Dual Leadership Will Be Mark…",
+      "url": "https://pr.tsmc.com/english/news/1938"
+    },
+    {
+      "title": "TSMC Shareholders Elect Board of Directors; Board of Directors Unanimously Elects Dr. C.C. W…",
+      "url": "https://pr.tsmc.com/schinese/news/3148"
+    },
+    {
+      "title": "TSMC Debuts A13 Technology at 2026 North America Technology Symposium",
+      "url": "https://pr.tsmc.com/english/news/3302"
+    },
+    {
+      "title": "TSMC Reports Third Quarter EPS of NT$29.43",
+      "url": "https://pr.tsmc.com/english/news/3346"
+    },
+    {
+      "title": "台積公司2026年11月營收報告",
+      "url": "https://pr.tsmc.com/chinese/news/3361"
+    }
+  ],
+  "links": [
+    40,
+    19,
+    219,
+    218,
+    36,
+    0,
+    1,
+    46,
+    54,
+    305,
+    306,
+    239,
+    240,
+    2,
+    30,
+    221,
+    307
+  ],
+  "metric": "2025 年 · 534 家客户，12,682 种产品",
+  "cast": [
+    {
+      "slug": "morris-chang",
+      "kind": "^",
+      "role": "创始人，设计专业代工模式，退休前主持多轮制程切换与扩产。"
+    },
+    {
+      "slug": "c-c-wei",
+      "kind": "*",
+      "role": "从制造运营走向公司管理，接任 CEO、董事长，推进海外建厂和先进制程。"
+    },
+    {
+      "slug": "mark-liu",
+      "kind": "^",
+      "role": "长期负责先进制造与运营，2018 至 2024 年任董事长，推动海外产能布局。"
+    },
+    {
+      "slug": "jensen-huang",
+      "kind": "?",
+      "role": "客户英伟达的负责人，其加速计算产品使用台积电先进制造和封装。"
+    },
+    {
+      "slug": "lisa-su",
+      "kind": "?",
+      "role": "客户 AMD 的负责人，推动高性能处理器采用外部先进制程与芯粒设计。"
+    },
+    {
+      "slug": "rick-tsai",
+      "kind": "^",
+      "role": "有晶圆代工经营与制造管理经验，后来加入芯片设计公司联发科。"
+    },
+    {
+      "slug": "liang-mong-song",
+      "kind": "-",
+      "role": "曾在台积电担任工程师、资深研发处长，参与低功耗器件研究，2009 年离任。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1987",
+      "text": "在工研院技术转移、政府与飞利浦等股东支持下成立，专做晶圆代工。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "1997.10.08",
+      "text": "美国存托凭证以 TSM 为代码在纽约证券交易所挂牌，拓宽国际融资渠道。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2009.06.11",
+      "text": "董事会决定由张忠谋兼任 CEO，蔡力行转向新事业。金融危机后，先进工艺与新业务由不同团队负责。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "张忠谋退休，刘德音和魏哲家分别接任董事长与总裁。",
+      "refs": [
+        8,
+        14
+      ]
+    },
+    {
+      "date": "2024.06",
+      "text": "魏哲家接任董事长，兼任 CEO。",
+      "refs": [
+        5,
+        15
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "第四季度，亚利桑那首座晶圆厂开始以 4 纳米工艺量产。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "第四季度 2 纳米制程进入量产，全年为 534 家客户生产 12,682 种产品。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2026.04.23",
+      "text": "在技术论坛披露由 A14 微缩而来的 A13 计划，预期 2029 年投产。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.10.15",
+      "text": "公布第三季度合并营收 14,942.4 亿新台币。按晶圆营收计算，2 纳米占 8%，3 纳米占 33%。",
+      "refs": [
+        17
+      ]
+    },
+    {
+      "date": "2026.12.10",
+      "text": "披露 11 月合并营收约 5,619.07 亿新台币，同比增长 63.5%。",
+      "refs": [
+        18
+      ]
+    }
+  ]
+}

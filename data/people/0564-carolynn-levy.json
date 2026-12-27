@@ -1,0 +1,153 @@
+{
+  "slug": "carolynn-levy",
+  "name": "Carolynn Levy",
+  "zh": "卡罗琳·利维",
+  "role": "起草 SAFE 标准融资文件，帮助种子轮团队处理可转换投资安排。",
+  "org": "Y Combinator",
+  "orgZh": "YC 创业加速器",
+  "field": "风险投资",
+  "hub": "旧金山",
+  "summary": "利维原在硅谷律所 Wilson Sonsini 为 YC 提供法律服务，之后以合伙人身份加入。她把种子轮反复谈判的一组条款整理为标准文件 SAFE，改变了许多早期团队与投资人约定未来股权的方式。",
+  "oids": [
+    16
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Two New Partners: Kirsty Nathoo and Carolynn Levy | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-kirsty-nathoo-and-carolyn"
+    },
+    {
+      "title": "The SAFE — the open standard for startup fundraising",
+      "url": "https://www.ycombinator.com/safe"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston Shares 9 Things She Learned From Founding YC | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-shares-9-things-she-learned-from-founding-yc"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "Welcome Home, Garry Tan | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes"
+    },
+    {
+      "title": "Sam Altman for President | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Two New YC Partners: Justin Kan and Aaron Harris | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-justin-kan-and-aaron-harris/"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Harj Taggar: YC Partner",
+      "url": "https://www.ycombinator.com/people/harj-taggar"
+    },
+    {
+      "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+      "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+    },
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Airbnb: Book accommodations around the world.",
+      "url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "title": "Startup School Week 4 Recap - Kat Mañalac and Gustaf Alströmer | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/"
+    },
+    {
+      "title": "YC’s $500,000 Standard Deal | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
+    },
+    {
+      "title": "The Y Combinator Standard Deal",
+      "url": "https://www.ycombinator.com/deal/"
+    },
+    {
+      "title": "2026 Demo Day Dates | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/2026-demo-days"
+    },
+    {
+      "title": "Beeper: One chat app to rule them all",
+      "url": "https://www.ycombinator.com/companies/beeper"
+    }
+  ],
+  "timeline": [
+    [
+      "加入",
+      "YC 前 在律所为 YC 提供了约六年法律服务。"
+    ],
+    [
+      "2013年12月",
+      "YC 发布她设计的 SAFE 标准文本，供早期公司使用。"
+    ]
+  ],
+  "works": [
+    [
+      "SAFE",
+      "投资人先出资，满足约定的融资等条件时再确定股份。相较传统可转债，典型 SAFE 不计利息，也没有按期还本的到期日。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 文件发布",
+      "title": "YC 发布 SAFE",
+      "desc": "YC 介绍利维起草投资文件的背景，以及它与可转换票据的区别。",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/",
+      "together": []
+    },
+    {
+      "type": "标准文本",
+      "title": "Safe Financing Documents",
+      "desc": "YC 公布的文件与说明，版本和适用地区在原文中单列。",
+      "url": "https://www.ycombinator.com/safe",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "合伙人、融资文件起草人",
+  "direct": 3
+}

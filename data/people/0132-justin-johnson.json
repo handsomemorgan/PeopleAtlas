@@ -1,0 +1,462 @@
+{
+  "slug": "justin-johnson",
+  "name": "Justin Johnson",
+  "zh": "贾斯廷·约翰逊",
+  "role": "联合创始人、计算机视觉研究者，关注图像理解和三维场景。",
+  "org": "World Labs",
+  "orgZh": "世界实验室",
+  "field": "人工智能",
+  "hub": "旧金山湾区",
+  "summary": "约翰逊研究计算机能从一张图里推断出什么。他在斯坦福跟随李飞飞研究视觉识别，后来在密歇根大学任教并参与 Facebook 的研究工作。创办 World Labs 后，问题延伸到如何生成可探索的三维空间。",
+  "oids": [
+    8,
+    60,
+    9
+  ],
+  "other": [
+    "Meta",
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "Perceptual Losses for Real-Time Style Transfer and Super-Resolution",
+      "url": "https://arxiv.org/abs/1603.08155"
+    },
+    {
+      "title": "After LLMs: Spatial Intelligence and World Models — Fei-Fei Li & Justin Johnson, World Labs…",
+      "url": "https://pod.wave.co/podcast/latent-space-the-ai-engineer-podcast/after-llms-spatial-intelligence-and-world-models-fei-fei-li-justin-johnson-world-labs"
+    },
+    {
+      "title": "About | World Labs",
+      "url": "https://worldlabs.ai/about"
+    },
+    {
+      "title": "Welcome to Marble - Marble",
+      "url": "https://docs.worldlabs.ai/"
+    },
+    {
+      "title": "World Labs Announces New Funding | World Labs",
+      "url": "https://worldlabs.ai/blog/funding-2026"
+    },
+    {
+      "title": "World Labs is Joining AMD | World Labs",
+      "url": "https://worldlabs.ai/blog/amd-announcement"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "Generating Worlds | World Labs",
+      "url": "https://worldlabs.ai/blog/generating-worlds"
+    },
+    {
+      "title": "Research & Insights | World Labs",
+      "url": "https://worldlabs.ai/blog"
+    },
+    {
+      "title": "Atlas: A World Model for Spatial Intelligence | World Labs",
+      "url": "https://worldlabs.ai/blog/atlas"
+    },
+    {
+      "title": "Martel: A Persistent 3D World Generator | World Labs",
+      "url": "https://worldlabs.ai/blog/martel"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "2015",
+      "开始参与教授斯坦福的卷积神经网络视觉课程。"
+    ],
+    [
+      "2016",
+      "与亚历山大·阿拉希、李飞飞共同研究感知损失。"
+    ],
+    [
+      "2019",
+      "在密歇根大学介绍 Mesh R-CNN 等识别和三维推理工作。"
+    ],
+    [
+      "2024",
+      "与李飞飞等人联合创立 World Labs。"
+    ]
+  ],
+  "works": [
+    [
+      "感知损失",
+      "让网络比较图像特征，减少把每个像素逐点拟合作为唯一目标的局限。"
+    ],
+    [
+      "Mesh",
+      "R-CNN 从画面中找出物体，同时预测它的三维三角网格。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 论文",
+      "title": "Perceptual Losses for Real-Time Style Transfer and Super-Resolution",
+      "desc": "让前馈网络学习风格化和超分辨率。训练目标包含预训练网络提取的视觉特征。",
+      "url": "https://arxiv.org/abs/1603.08155",
+      "together": [
+        "fei-fei-li"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学博士，导师为李飞飞。",
+  "headline": "联合创始人、计算机视觉研究者",
+  "direct": 4
+}

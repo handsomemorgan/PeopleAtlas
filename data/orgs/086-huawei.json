@@ -1,0 +1,229 @@
+{
+  "id": 86,
+  "name": "Huawei",
+  "zh": "华为",
+  "other": [],
+  "hub": "asia",
+  "city": "深圳",
+  "field": "通信设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从代理交换机到自建通信技术栈",
+  "story": "早期团队服务中小城市的通信需求，在现场维护中积累交换设备经验，逐渐以自研产品替代代理业务。移动通信换代提供了进入海外运营商的机会。智能手机、芯片与软件平台扩展后，供应限制又使关键元件和系统的可替代性成为经营问题。",
+  "refs": [
+    {
+      "title": "公司简介 - 关于华为",
+      "url": "https://www.huawei.com/cn/corporate-information"
+    },
+    {
+      "title": "5G，10年投入20亿美元研发，引领全球发展 - 华为",
+      "url": "https://www.huawei.com/cn/ipr/milestone-products/5g"
+    },
+    {
+      "title": "任正非先生 - 华为管理层信息",
+      "url": "https://www.huawei.com/cn/executives/board-of-directors/ren-zhengfei"
+    },
+    {
+      "title": "华为2018年年度报告",
+      "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/007ab09aaa3e4c5e85a3dae9ad535340.pdf#page=107"
+    },
+    {
+      "title": "华为创新与知识产权白皮书(2020)",
+      "url": "https://www-file.huawei.com/admin/asset/v1/pro/view/0352b5625e784d0d908f70f2ec183ebf.pdf#page=6"
+    },
+    {
+      "title": "清华管理评论 Tsinghua Business Review 2019年",
+      "url": "https://www.sem.tsinghua.edu.cn/__local/E/5B/4D/9D430E274544E56F7008309D377_CA9C5627_7BF46.pdf#page=2"
+    },
+    {
+      "title": "Huawei Launches World's First 5G Base Station Core Chip for Simplified 5G - Huawei",
+      "url": "https://www.huawei.com/en/news/2019/1/huawei-first-5g-base-station-core-chip-5g"
+    },
+    {
+      "title": "关于我们 - 华为官网",
+      "url": "https://consumer.huawei.com/cn/about-us/"
+    },
+    {
+      "title": "欧阳辉：华为美国并购得与失 - 观点 - 教授/研究 - 长江商学院",
+      "url": "https://www.ckgsb.edu.cn/faculty/news/detail/157/4646.html"
+    },
+    {
+      "title": "浅析华为技术有限公司的国际化战略",
+      "url": "https://journals.istic.ac.cn/qqkjjjlw/ch/reader/view_abstract.aspx?file_no=201905004&flag=1&journal_id=qqkjjjlw"
+    },
+    {
+      "title": "1.38亿“热搜捐赠”，牵出幻方背后量化私募“螺旋式”发展秘密 - 21世纪经济报道",
+      "url": "https://m.21jingji.com/article/20230110/herald/9b2da7d6471d6282fe1d52dcb5fc6e2a_zaker.html"
+    },
+    {
+      "title": "华为2021年年度报告",
+      "url": "https://www-file.huawei.com/minisite/media/annual_report/annual_report_2021_cn.pdf?version=0401#page=124"
+    },
+    {
+      "title": "无锡路通视信网络股份有限公司 2025 年年度报告全文",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-29/1225227000.PDF#page=105"
+    },
+    {
+      "title": "何庭波女士 - 华为管理层信息",
+      "url": "https://www.huawei.com/cn/executives/board-of-directors/he-tingbo"
+    },
+    {
+      "title": "HarmonyOS NEXT正式发布，开启更多机型公测 - 华为",
+      "url": "https://www.huawei.com/cn/news/2024/10/harmonyos5"
+    },
+    {
+      "title": "华为发布2025年年度报告：经营结果符合预期 - 华为",
+      "url": "https://www.huawei.com/cn/news/2026/3/annual-report-2025"
+    },
+    {
+      "title": "华为发布全球首个采用NPO的超节点——昇腾960超节点-华为企业业务",
+      "url": "https://e.huawei.com/cn/news/2026/branding/hc-ascend960-supernode"
+    },
+    {
+      "title": "徐直军先生 - 华为管理层信息",
+      "url": "https://www.huawei.com/cn/executives/board-of-directors/xu-zhijun"
+    },
+    {
+      "title": "余承东先生 - 华为管理层信息",
+      "url": "https://www.huawei.com/cn/executives/board-of-directors/yu-chengdong"
+    },
+    {
+      "title": "HUAWEI Mate60系列购买指引 | 华为官网",
+      "url": "https://consumer.huawei.com/cn/support/content/zh-cn15967410/"
+    }
+  ],
+  "links": [
+    87,
+    148,
+    183,
+    305,
+    36,
+    297,
+    304,
+    239,
+    184,
+    225,
+    226,
+    280,
+    119
+  ],
+  "metric": "1987 年 · 创业筹资 2.1 万元",
+  "cast": [
+    {
+      "slug": "ren-zhengfei",
+      "kind": "*",
+      "role": "创办华为，推动从代理到自研、从本地通信设备到全球运营商市场的转变。"
+    },
+    {
+      "slug": "meng-wanzhou",
+      "kind": "+",
+      "role": "负责财务体系建设与全球支付、核算流程，参与轮值董事长机制。"
+    },
+    {
+      "slug": "richard-yu",
+      "kind": "+",
+      "role": "曾负责无线产品和欧洲市场，后领导终端品牌、智能手机与消费业务。"
+    },
+    {
+      "slug": "xu-zhijun",
+      "kind": "+",
+      "role": "从无线产品线转向战略、市场与产品管理，担任轮值董事长。"
+    },
+    {
+      "slug": "xu-jin",
+      "kind": "-",
+      "role": "曾在上海研究所任职，后来转向机器学习与量化投资。"
+    },
+    {
+      "slug": "he-tingbo",
+      "kind": "+",
+      "role": "历任海思总裁、2012 实验室总裁，现负责科学家委员会和半导体业务部。"
+    },
+    {
+      "slug": "wu-shichun",
+      "kind": "-",
+      "role": "早年担任华为工程师，此后转往互联网创业与早期投资。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1987",
+      "text": "任正非筹集 2.1 万元创办华为，早期从交换设备业务起步。",
+      "refs": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "推出 C&C08 大型数字程控交换机，逐步进入运营商网络。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "与香港和记电讯合作，将自研交换机用于香港本地电话网络。",
+      "refs": [
+        5,
+        12
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "何庭波加入，先后从事芯片开发、研究、架构与供应链工作，后出任海思总裁。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "启动 5G 相关研究，长期参与标准和设备研发。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "发布 5G 芯片与设备方案，并公布鸿蒙操作系统。",
+      "refs": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Mate 60 系列上市，终端业务继续发展软硬件协同。",
+      "refs": [
+        20
+      ]
+    },
+    {
+      "date": "2024.10.23",
+      "text": "正式发布原生鸿蒙 HarmonyOS NEXT，扩大手机和平板等机型的公测，应用开发者面对新的原生应用生态。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2026.03.31",
+      "text": "发布 2025 年年报。全球销售收入 8,809 亿元人民币，净利润 680 亿元，研发投入 1,923 亿元，占收入约 21.8%。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.09.17",
+      "text": "在上海发布采用近封装光学技术的昇腾 960 超节点，尝试解决大规模模型训练时芯片之间的数据交换瓶颈。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

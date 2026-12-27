@@ -1,0 +1,130 @@
+{
+  "id": 256,
+  "name": "OneCoin",
+  "zh": "维卡币",
+  "other": [],
+  "hub": "veil",
+  "city": "索非亚",
+  "field": "投资骗局",
+  "state": "查处",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "代币背后的多层分销",
+  "story": "OneCoin 把培训包、虚拟代币和发展下线的奖励捆在一起。检方披露，所谓币价由内部控制，参与者无法像在独立市场上一样验证报价。新人支付的费用维持销售激励，推广规模和代币价值之间缺乏独立联系。",
+  "refs": [
+    {
+      "title": "Southern District of New York | Co-Founder Of Multibillion-Dollar Cryptocurrency Scheme “One…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multibillion-dollar-cryptocurrency-scheme-onecoin-sentenced-20-years-prison"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Multi-Billion-Dollar Cryptocurrency Pyramid Sc…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin-pleads-guilty"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department Announces Compensation Process for OneCoin Fra…",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-compensation-process-onecoin-fraud-victims-funds-recovered"
+    },
+    {
+      "title": "Compensation for Victims of OneCoin’s Cryptocurrency Investment Fraud — FBI",
+      "url": "https://www.fbi.gov/news/stories/compensation-for-victims-of-onecoin-cryptocurrency-investment-fraud"
+    },
+    {
+      "title": "Ruja Ignatova Added to FBI’s Ten Most Wanted Fugitives List — FBI",
+      "url": "https://www.fbi.gov/news/stories/ruja-ignatova-added-to-fbis-ten-most-wanted-fugitives-list"
+    },
+    {
+      "title": "Ruja Ignatova",
+      "url": "https://www.fbi.gov/wanted/topten/ruja-ignatova/%40%40download.pdf#page=1"
+    },
+    {
+      "title": "Ruja Ignatova Promotes OneCoin at London Event — FBI",
+      "url": "https://www.fbi.gov/video-repository/ruja-cut-v2.mp4/view"
+    },
+    {
+      "title": "Southern District of New York | Bulgarian Woman Charged For Role In Multi-Billion-Dollar Cry…",
+      "url": "https://www.justice.gov/usao-sdny/pr/bulgarian-woman-charged-role-multi-billion-dollar-cryptocurrency-pyramid-scheme-onecoin"
+    }
+  ],
+  "links": [
+    254,
+    257
+  ],
+  "metric": "2023 年量刑 · 格林伍德获刑 20 年",
+  "cast": [
+    {
+      "slug": "karl-sebastian-greenwood",
+      "kind": "^",
+      "role": "联合创始人，负责搭建和推广多层级销售网络。2022 年认罪，次年获刑。"
+    },
+    {
+      "slug": "ruja-ignatova",
+      "kind": "^",
+      "role": "联合创始人和主要宣传者。美国执法部门对其提出指控，合伙人的判决不解决其个人责任。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014",
+      "text": "鲁娅·伊格纳托娃与卡尔·格林伍德在保加利亚共同创办项目。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "推广活动面向多国投资者，靠层级佣金扩大覆盖范围。",
+      "refs": [
+        7,
+        1
+      ]
+    },
+    {
+      "date": "2017.10",
+      "text": "美国检方起诉伊格纳托娃。按美国联邦调查局记录，她在 10 月 25 日从保加利亚乘机前往希腊。此后对共同经营者的审理单独进行。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2018.02",
+      "text": "美国联邦检方追加对伊格纳托娃的指控，个人案件仍待审理。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "格林伍德在泰国被捕，随后被引渡到美国。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "格林伍德承认电信欺诈及洗钱共谋等罪，FBI 同年将伊格纳托娃列入十大通缉犯名单。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "格林伍德被判 20 年监禁。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "美国司法部公布针对符合条件的受害人的补偿申请安排。",
+      "refs": [
+        3,
+        4
+      ]
+    }
+  ]
+}

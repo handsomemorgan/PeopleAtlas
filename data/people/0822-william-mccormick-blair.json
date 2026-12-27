@@ -1,0 +1,88 @@
+{
+  "slug": "william-mccormick-blair",
+  "name": "William McCormick Blair",
+  "zh": "威廉·麦考密克·布莱尔",
+  "role": "创办人，在芝加哥建立服务企业融资和私人投资者的合伙制机构。",
+  "org": "William Blair",
+  "orgZh": "威廉·布莱尔",
+  "field": "投资银行与资管",
+  "hub": "芝加哥",
+  "summary": "布莱尔在芝加哥投资公司成长为管理合伙人。大萧条期间，他与弗朗西斯·邦纳创办新投行，试图同时解决两端的需求，中西部企业需要融资，经历股灾的投资者希望得到更可信的企业分析。",
+  "oids": [
+    214
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "PRITZKER MILITARY",
+      "url": "https://www.pritzkermilitary.org/sites/default/files/files/McCormick_Blair_Finding_Aid_Feb_2018.pdf#page=1"
+    },
+    {
+      "title": "History | William Blair",
+      "url": "https://www.williamblair.com/Who-We-Are/History"
+    },
+    {
+      "title": "Our History",
+      "url": "https://www.williamblair.com/-/media/downloads/im/william-blair-investment-management-capabilities-brochure.pdf#page=5"
+    },
+    {
+      "title": "John W. Rogers, Jr. - Ariel Investments",
+      "url": "https://www.arielinvestments.com/person/john-w-rogers-jr/"
+    },
+    {
+      "title": "FINANCIAL TIMES",
+      "url": "https://www.arielinvestments.com/wp-content/uploads/2022/12/ft-april2021-john-rogers-taking-a-contrarian-view.pdf#page=1"
+    },
+    {
+      "title": "The HistoryMakers · 约翰·罗杰斯生平档案",
+      "url": "https://thehistorymakers.org/sites/default/files/A1993_003_EAC.pdf#page=1"
+    },
+    {
+      "title": "William Blair Private Wealth Management Opens Dallas Office with New Advisory Team | William…",
+      "url": "https://www.williamblair.com/News/William-Blair-Private-Wealth-Management-Opens-Dallas-Office-with-New-Advisory-Team"
+    }
+  ],
+  "timeline": [
+    [
+      "1884",
+      "生于芝加哥。"
+    ],
+    [
+      "早年",
+      "从耶鲁大学毕业后进入投资行业，曾任 Lee, Higginson & Co. 芝加哥业务管理合伙人。"
+    ],
+    [
+      "1935.01",
+      "与邦纳共同开办 Blair, Bonner & Company。"
+    ],
+    [
+      "1941",
+      "商号改用 William Blair & Company 的名称，成为私人合伙企业。"
+    ],
+    [
+      "1982",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "区域投行",
+      "以芝加哥为基地，把企业融资、证券研究和私人客户服务结合起来。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "机构档案 · 创业初期",
+      "title": "William Blair, History",
+      "desc": "芝加哥市场在大萧条期间的困境，以及两名合伙人选择在此时开业的原因。",
+      "url": "https://www.williamblair.com/Who-We-Are/History",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "耶鲁大学毕业。",
+  "headline": "William Blair 创办人",
+  "direct": 3,
+  "deceased": true
+}

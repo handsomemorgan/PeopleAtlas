@@ -1,0 +1,133 @@
+{
+  "slug": "ed-catmull",
+  "name": "Ed Catmull",
+  "zh": "埃德·卡特穆尔",
+  "role": "联合创始人，领导计算机图形技术研发和动画工作室管理。",
+  "org": "Pixar",
+  "orgZh": "皮克斯动画工作室",
+  "field": "数字动画",
+  "hub": "埃默里维尔",
+  "summary": "卡特穆尔读博士时给自己的手翻模，逐点输入计算机，让数字模型动起来。此后他在纽约理工学院、卢卡斯影业和皮克斯持续解决同一个问题，计算机能否稳定地生成足以搬上大银幕的画面。",
+  "oids": [
+    201
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ed Catmull - CHM",
+      "url": "https://computerhistory.org/profile/ed-catmull-2/"
+    },
+    {
+      "title": "ACM · 图灵奖授予埃德·卡特穆尔和帕特·汉拉汉",
+      "url": "https://awards.acm.org/binaries/content/assets/press-releases/2020/march/turing-award-2019.pdf#page=4"
+    },
+    {
+      "title": "ormond@hq.acm.",
+      "url": "https://awards.acm.org/binaries/content/assets/press-releases/2020/march/turing-award-2019.pdf#page=2"
+    },
+    {
+      "title": "Utah: The Place for Computer Graphics - The John and Marcia Price College of Engineering at…",
+      "url": "https://www.price.utah.edu/2023/08/27/utah-the-place-for-computer-graphics"
+    },
+    {
+      "title": "Our Story — Pixar Animation Studios",
+      "url": "https://www.pixar.com/our-story"
+    },
+    {
+      "title": "Ed Catmull | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/ed-catmull"
+    },
+    {
+      "title": "How Toy Story Changed Pixar — and Animation | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/toy-story-pixar-history/"
+    },
+    {
+      "title": "Disney Completes Pixar Acquisition | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/"
+    },
+    {
+      "title": "Disney To Acquire Pixar | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "美国电影艺术与科学学院 · 第 61 届奥斯卡奖",
+      "url": "https://www.oscars.org/oscars/ceremonies/1989"
+    },
+    {
+      "title": "迪士尼 · 2024 年全球票房回顾",
+      "url": "https://thewaltdisneycompany.com/news/walt-disney-studios-2024-box-office/"
+    },
+    {
+      "title": "How the Power of 'Toy Story' Extends Across The Walt Disney Company | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/the-story-of-toy-story/"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "在犹他大学完成早期三维手部动画实验。"
+    ],
+    [
+      "1974",
+      "取得计算机科学博士学位。"
+    ],
+    [
+      "1979",
+      "受邀领导卢卡斯影业计算机部门。"
+    ],
+    [
+      "1986",
+      "与史密斯等人共同创立独立运营的皮克斯。"
+    ],
+    [
+      "2006",
+      "迪士尼收购皮克斯后，参与管理两家动画工作室。"
+    ],
+    [
+      "2019年度",
+      "与帕特·汉拉汉共同获得 ACM 图灵奖。"
+    ]
+  ],
+  "works": [
+    [
+      "三维图形",
+      "参与发展深度缓冲与纹理映射等方法，分别解决物体遮挡和表面细节问题。"
+    ],
+    [
+      "工作室管理",
+      "长期组织研究人员、工程师和艺术家共同制作影片，把实验技术带进日常生产。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "实验史 · 犹他大学",
+      "title": "A Computer Animated Hand",
+      "desc": "校史回顾卡特穆尔把手的实体模型转换成数字几何数据的实验。",
+      "url": "https://www.price.utah.edu/2023/08/27/utah-the-place-for-computer-graphics",
+      "together": []
+    },
+    {
+      "type": "2019年度 · 图灵奖",
+      "title": "计算机图形学与电影制作",
+      "desc": "ACM 说明卡特穆尔和汉拉汉的工作怎样改变三维图像的生成方法。",
+      "url": "https://awards.acm.org/binaries/content/assets/press-releases/2020/march/turing-award-2019.pdf#page=2",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "犹他大学计算机科学博士。",
+  "headline": "皮克斯联合创始人、图灵奖得主",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:VES_Awards_89_cropped.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "VES_Awards_89.jpg: Jeff Heusser derivative work: Ahonc"
+  },
+  "pic": "portraits/ed-catmull.jpg"
+}

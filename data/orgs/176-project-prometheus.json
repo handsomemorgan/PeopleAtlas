@@ -1,0 +1,103 @@
+{
+  "id": 176,
+  "name": "Project Prometheus",
+  "zh": "普罗米修斯",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "工程人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把生成模型送进工程设计室",
+  "story": "一件零部件在图上能画出来，未必能够生产，也未必承受得住真实载荷。贝索斯和维克·巴贾杰把设计、仿真与制造之间的反馈当作模型训练对象。项目目标是让工程师更快筛选方案，公开融资只能说明研发得到支持，不能替代实物验证。",
+  "refs": [
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "Jeff Bezos to co-lead AI startup in first operational role since Amazon, NYT reports By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/jeff-bezos-to-colead-ai-startup-in-first-operational-role-since-amazon-nyt-reports-4361881"
+    },
+    {
+      "title": "Jeff Bezos's Prometheus raises $12B to build an 'artificial general engineer' for the physic…",
+      "url": "https://techcrunch.com/2026/06/11/jeff-bezoss-prometheus-raises-12b-to-build-an-artificial-general-engineer-for-the-physical-world/"
+    },
+    {
+      "title": "Bezos' AI startup Prometheus raises $12B at $41B valuation, and the CEOs explain what they'r…",
+      "url": "https://www.geekwire.com/2026/bezos-ai-startup-prometheus-raises-12b-at-41b-valuation-and-the-ceos-explain-what-theyre-doing/"
+    },
+    {
+      "title": "Prometheus, the industrial AI startup from Jeff Bezos, is now worth $41 billion",
+      "url": "https://www.axios.com/2026/06/11/prometheus-bezos-industrial-ai"
+    },
+    {
+      "title": "Jeff Bezos reportedly wants $100 billion to buy and transform old manufacturing firms with A…",
+      "url": "https://techcrunch.com/2026/03/19/jeff-bezos-reportedly-wants-100-billion-to-buy-and-transform-old-manufacturing-firms-with-ai/"
+    },
+    {
+      "title": "The American Dynamism 50 2026: Production is Deterrence | Andreessen Horowitz",
+      "url": "https://a16z.com/american-dynamism-50-2026/"
+    },
+    {
+      "title": "亚马逊 · 2026 年股东大会委托书中的贝索斯任职时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+    }
+  ],
+  "links": [
+    82,
+    175,
+    25,
+    340
+  ],
+  "metric": "2026 年 6 月 · B 轮融资 120 亿美元",
+  "cast": [
+    {
+      "slug": "jeff-bezos",
+      "kind": "*",
+      "role": "联合创始人、联席 CEO 与投资人，把电子商务、设备和航天工程经验带到工业模型研发。"
+    },
+    {
+      "slug": "vik-bajaj",
+      "kind": "*",
+      "role": "联合创始人兼联席 CEO，曾参与创办谷歌生命科学业务 Verily，关注科研和工程流程的自动化。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025.02",
+      "text": "据亚马逊次年的股东文件，贝索斯在当月共同创立 Prometheus。另一位联合创始人巴贾杰曾参与创办生命科学公司 Verily。",
+      "refs": [
+        1,
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2025.11",
+      "text": "贝索斯、巴贾杰共同执掌公司的消息公开。首笔披露的融资约 62 亿美元，研发覆盖汽车和航天器等复杂产品的设计。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2026.06.11",
+      "text": "披露 120 亿美元 B 轮融资，报道估值约 410 亿美元。投资方包括贝索斯、摩根大通、高盛和贝莱德。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "团队提出“通用人工工程师”目标。模型学习硬件的几何形状和物理约束，让设计师在制作原型和开模前先筛掉不可行的方案。",
+      "refs": [
+        7,
+        3
+      ]
+    }
+  ]
+}

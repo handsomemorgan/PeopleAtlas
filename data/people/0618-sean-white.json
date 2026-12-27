@@ -1,0 +1,169 @@
+{
+  "slug": "sean-white",
+  "name": "Sean White",
+  "zh": "肖恩·怀特",
+  "role": "2024 年接任 CEO，推动产品转向企业部署和定制服务。",
+  "org": "Inflection AI",
+  "orgZh": "拐点人工智能",
+  "field": "对话式人工智能",
+  "hub": "帕洛阿尔托",
+  "summary": "怀特在创业公司做过产品，在 Greylock 评估技术项目，也曾带领 Mozilla 的研发工作。Inflection 的部分创始团队转入微软后，他接手公司，试着将服务个人的对话技术用于企业内部工作，把定制、部署与数据控制交给客户。",
+  "oids": [
+    192,
+    189
+  ],
+  "other": [
+    "Greylock"
+  ],
+  "sources": [
+    {
+      "title": "Sean White | CEO - Inflection AI | Forbes Technology Council",
+      "url": "https://councils.forbes.com/profile/Sean-White-CEO-Inflection-AI/2b273a86-22c8-4878-b618-703f0ff2ccc5"
+    },
+    {
+      "title": "Welcome Sean White, Vice President of Technology Strategy",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/"
+    },
+    {
+      "title": "Inflection AI CEO Sean White Tests Nvidia Speech Models for Pi | Observer",
+      "url": "https://observer.com/2026/12/sean-white-inflection-ai-pi-nvidia-speech-models/"
+    },
+    {
+      "title": "Inflection AI | Blog",
+      "url": "https://inflection.ai/blog"
+    },
+    {
+      "title": "Summary of phase 1 decision",
+      "url": "https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf#page=1"
+    },
+    {
+      "title": "Inflection AI CEO says it's done trying to make next-generation AI models | TechCrunch",
+      "url": "https://techcrunch.com/2024/11/26/inflection-ceo-says-its-done-competing-to-make-next-generation-ai-models/"
+    },
+    {
+      "title": "Full text decision",
+      "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+    },
+    {
+      "title": "Inflection AI | About",
+      "url": "https://inflection.ai/about"
+    },
+    {
+      "title": "微软｜苏莱曼加入并领导人工智能业务",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "Introducing Pi, Your Personal AI",
+      "url": "https://inflection.ai/blog/pi"
+    },
+    {
+      "title": "Bringing Agentic Workflows into Inflection for Enterprise",
+      "url": "https://inflection.ai/blog/agentic"
+    },
+    {
+      "title": "Porting Inflection AI’s Inference Stack to Intel Gaudi: Lessons Learned",
+      "url": "https://inflection.ai/blog/porting-inflection-ai-s-inference-stack-to-intel-gaudi-lessons-learned"
+    },
+    {
+      "title": "Open Safety Data for the Next Generation of Personal Intelligence",
+      "url": "https://inflection.ai/blog/open-safety-data-for-the-next-generation-of-personal-intelligence"
+    },
+    {
+      "title": "Building Inflection AI’s Multi-Speaker Capabilities with NVIDIA Nemotron Speech Open Models",
+      "url": "https://inflection.ai/blog/building-inflection-ais-multi-speaker-capabilities-with-nvidia-nemotron-speech-open-models"
+    },
+    {
+      "title": "Where Synthetic Users Fail: Things the Internet doesn't know and Politics",
+      "url": "https://inflection.ai/blog/where-synthetic-users-fail"
+    },
+    {
+      "title": "Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of…",
+      "url": "https://inflection.ai/blog/training-nvidia-nemotron-3-super-safety"
+    },
+    {
+      "title": "Alumni Partners | Greylock",
+      "url": "https://greylock.com/team/alumni-partners/"
+    },
+    {
+      "title": "A $1 Billion Commitment to Day One | Greylock",
+      "url": "https://greylock.com/blog/announcing-greylock-17/"
+    },
+    {
+      "title": "LinkedIn | Greylock",
+      "url": "https://greylock.com/portfolio/linkedin/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Welcome, Jacob Andreou! | Greylock",
+      "url": "https://greylock.com/blog/welcome-jacob-andreou/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Introducing Parallax: America's AI Energy Company | Greylock",
+      "url": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "创办 BrightSky Labs 并任 CEO。"
+    ],
+    [
+      "风险投资",
+      "在 Greylock 担任驻场技术专家，为潜在投资提供技术评估。"
+    ],
+    [
+      "浏览器业务",
+      "加入 Mozilla 管理技术团队，后来任首席研发官。"
+    ],
+    [
+      "2024",
+      "接任 Inflection AI 的 CEO，推进企业应用与定制服务。"
+    ]
+  ],
+  "works": [
+    [
+      "企业人工智能",
+      "将单人对话助手的能力延伸到企业工作流，尝试在组织内部保留业务上下文。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "任命公告 · Mozilla",
+      "title": "Welcome Sean White",
+      "desc": "介绍他在创业公司和风险基金的经验，以及在 Mozilla 接手的技术工作。",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Inflection AI CEO、Mozilla 前首席研发官",
+  "direct": 4
+}

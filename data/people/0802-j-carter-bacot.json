@@ -1,0 +1,111 @@
+{
+  "slug": "j-carter-bacot",
+  "name": "J. Carter Bacot",
+  "zh": "卡特·贝科特",
+  "role": "纽约银行董事长兼 CEO，代表收购方推动交易及后续银行法人合并。",
+  "org": "Irving Trust",
+  "orgZh": "欧文信托",
+  "field": "商业银行与信托",
+  "hub": "纽约",
+  "summary": "贝科特从投资研究和个人信托业务升到纽约银行负责人。在收购欧文银行时，他没有因为对方董事会的拒绝而放弃，一年多后促成合并。两家控股公司的交易和银行子公司的整合分两步完成。",
+  "oids": [
+    199
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "J. Bacot Obituary (2005) - New York, NY - New York Times",
+      "url": "https://www.legacy.com/us/obituaries/nytimes/name/j-bacot-obituary?id=33038033"
+    },
+    {
+      "title": "Bank of New York, Irving merger completed - UPI Archives",
+      "url": "https://www.upi.com/amp/Archives/1989/10/09/Bank-of-New-York-Irving-merger-completed/2762623908800/"
+    },
+    {
+      "title": "Obituary — J. Carter Bacot | SGB Media Online",
+      "url": "https://sgbonline.com/obituary-j-carter-bacot/"
+    },
+    {
+      "title": "Irving Bank Corp., which has resisted an... - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-06-14-fi-4323-story.html"
+    },
+    {
+      "title": "BANK HAS FLEXED TAKEOVER MUSCLE BEFORE - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1998/04/24/bank-has-flexed-takeover-muscle-before/07afdfbc-3c1c-4440-a502-858c94b605e2/"
+    },
+    {
+      "title": "1 Wall Street Building (originally Irving Trust Company Building, now The Bank of New York B…",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2029.pdf#page=11"
+    },
+    {
+      "title": "IRVING TRUST REJECTS BUYOUT BY BANK OF NEW YORK CO. - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1987/10/10/irving-trust-rejects-buyout-by-bank-of-new-york-co/a1fdd069-2bab-4e93-9b6b-5a8a71f01a6e/"
+    },
+    {
+      "title": "Irving Accepts Bank of N.Y. Merger Offer : $1.48-Billion Deal Ends Bitter Yearlong Feud - Lo…",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-10-08-fi-3173-story.html"
+    },
+    {
+      "title": "合众国际社 UPI · 纽约银行与欧文信托完成合并",
+      "url": "https://www.upi.com/Archives/1989/10/09/Bank-of-New-York-Irving-merger-completed/2762623908800/"
+    },
+    {
+      "title": "Goldman Sachs’ David Solomon: Taking a “Very Closed, Very Private” Company into the Modern W…",
+      "url": "https://www.gsb.stanford.edu/insights/goldman-sachs-david-solomon-taking-very-closed-very-private-company-modern-world"
+    },
+    {
+      "title": "纽约梅隆银行 · 1988 年的欧文信托交易",
+      "url": "https://www.bny.com/assets/corporate/documents/pdf/240-history-timeline.pdf#page=22"
+    }
+  ],
+  "timeline": [
+    [
+      "1960",
+      "加入纽约银行，后来领导投资研究与个人信托部门。"
+    ],
+    [
+      "1975",
+      "出任控股公司副董事长。"
+    ],
+    [
+      "1982–98",
+      "任纽约银行公司董事长兼 CEO。"
+    ],
+    [
+      "1987–89",
+      "推动收购欧文银行并合并银行子公司。"
+    ],
+    [
+      "2003",
+      "离开纽约银行公司董事会。"
+    ],
+    [
+      "2005",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "银行整合",
+      "先取得控股层面的交易同意，再将银行法人和商业银行业务合到同一体系。"
+    ],
+    [
+      "公司治理",
+      "亦曾担任 Foot Locker 董事及非执行董事长。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1989 · 并购报道",
+      "title": "纽约银行与欧文信托完成银行子公司合并",
+      "desc": "报道控股交易之后的法人整合，并记录收购方对经营安排的解释。",
+      "url": "https://www.upi.com/amp/Archives/1989/10/09/Bank-of-New-York-Irving-merger-completed/2762623908800/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "纽约银行公司前董事长、前 CEO",
+  "direct": 5,
+  "deceased": true
+}

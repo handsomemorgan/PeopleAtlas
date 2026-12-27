@@ -1,0 +1,146 @@
+{
+  "id": 150,
+  "name": "金山软件",
+  "zh": "金山软件",
+  "other": [
+    "Kingsoft"
+  ],
+  "hub": "asia",
+  "city": "北京 · 珠海",
+  "field": "办公软件与游戏",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "WPS 之外，为什么会走出游戏和云",
+  "story": "金山起初靠中文文字处理软件立足。操作系统转向图形界面、软件从光盘转向在线服务后，单靠一款桌面程序已很难覆盖不同使用场景。西山居长期运营游戏，办公团队则把文档协作搬到移动端和云上，两条业务线后来有了不同的资本平台。",
+  "refs": [
+    {
+      "title": "金山软件集团",
+      "url": "https://kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "投资者常见问题 | 金山软件有限公司",
+      "url": "https://ir.kingsoft.com/zh-hans/financials/investor-faqs/"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/investorNew"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司 招股说明书",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-11-13/1207085616.PDF#page=92"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "求伯君 | Board Member | 金山软件有限公司",
+      "url": "https://kingsoftcorporation.gcs-web.com/zh-hans/board-member/pak-kwan-kau"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司2026年半年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF#page=164"
+    },
+    {
+      "title": "金山软件 · 2026 年第三季度业绩",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf#page=1"
+    }
+  ],
+  "links": [
+    148,
+    151,
+    51,
+    152
+  ],
+  "metric": "2019 年 · 金山办公登陆科创板",
+  "cast": [
+    {
+      "slug": "qiu-bojun",
+      "kind": "^",
+      "role": "早期核心开发者、前董事长，编写 WPS，推动中文办公软件商业化。"
+    },
+    {
+      "slug": "zhang-xuanlong",
+      "kind": "^",
+      "role": "早期创业合伙人，支持软件开发的资金、销售和组织建设。"
+    },
+    {
+      "slug": "lei-jun",
+      "kind": "*",
+      "role": "从研发岗位成长为业务负责人，2011 年出任董事长，推动移动和云业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1988",
+      "text": "金山软件起步，求伯君开发中文文字处理系统，奠定 WPS 产品线。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "雷军加入，参与研发、产品经营和团队扩张。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "金山软件在香港上市，办公、安全和游戏业务共同支撑公司。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2011.07",
+      "text": "雷军接任董事长，带领业务向移动互联网和云服务延伸。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "控股子公司金山办公在科创板上市，办公业务获得独立融资平台。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "金山云在纳斯达克上市。金山旗下又一项业务有了独立的融资渠道。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "金山云以介绍方式在香港联交所完成双重主要上市。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "金山办公半年报将金山软件列为控股股东，披露的持股比例为 51.38%。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "第三季度收入 24.39 亿元。办公软件及服务收入同比增长 16% 至 17.66 亿元，网络游戏及其他业务收入同比下降 25% 至 6.72 亿元。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

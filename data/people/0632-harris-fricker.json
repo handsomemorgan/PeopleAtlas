@@ -1,0 +1,107 @@
+{
+  "slug": "harris-fricker",
+  "name": "Harris Fricker",
+  "zh": "哈里斯·弗里克",
+  "role": "早期联合创始人，带入银行业经验，随后离开团队。",
+  "org": "X.com",
+  "orgZh": "早期网络金融公司",
+  "field": "互联网金融",
+  "hub": "帕洛阿尔托",
+  "summary": "弗里克在加拿大银行业起步，1999 年和马斯克等人在硅谷发起 X.com，希望把账户与多项金融服务放在同一网站。离开创业团队后，他回到投资银行业，先后在 GMP 与收购方 Stifel 的加拿大业务担任管理职务。",
+  "oids": [
+    162
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Harris Fricker - Stifel Institutional",
+      "url": "https://stifelinstitutional.com/meet/harris-fricker/"
+    },
+    {
+      "title": "X.com (bank)",
+      "url": "https://en.wikipedia.org/wiki/X.com_%28bank%29"
+    },
+    {
+      "title": "ALUMNI PROFILE",
+      "url": "https://www.alumni.stfx.ca/s/650/images/editor_documents/WINTER-2008-AlumniNews.pdf#page=13"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=140"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Fast, Simple ... and Vulnerable | WIRED",
+      "url": "https://www.wired.com/2000/01/fast-simple-and-vulnerable/"
+    },
+    {
+      "title": "The Money Shot | WIRED",
+      "url": "https://www.wired.com/2001/09/paypal/"
+    },
+    {
+      "title": "PayPal · 招股文件中的管理层履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103415/000091205702001968/a2067877zex-3_1.htm"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在加拿大丰业银行工作。"
+    ],
+    [
+      "1999",
+      "参与创办线上金融公司 X.com，后离开团队。"
+    ],
+    [
+      "2002",
+      "加入 GMP 投资银行部。"
+    ],
+    [
+      "2010.10",
+      "出任 GMP Capital CEO。"
+    ],
+    [
+      "收购后",
+      "担任 Stifel 加拿大业务总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "在线金融",
+      "参与早期网络银行服务的定位与筹建。"
+    ],
+    [
+      "投行业务",
+      "从企业融资业务转入加拿大证券机构的经营管理。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "大学校友档案",
+      "title": "Harris Fricker 的职业选择",
+      "desc": "回顾大学、加拿大银行和硅谷网络金融创业时期。",
+      "url": "https://www.alumni.stfx.ca/s/650/images/editor_documents/WINTER-2008-AlumniNews.pdf#page=13",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "圣弗朗西斯泽维尔大学学士，以罗德学者身份在牛津大学取得硕士学位。",
+  "headline": "X.com 联合创始人、加拿大投行经理人",
+  "direct": 3
+}

@@ -1,0 +1,264 @@
+{
+  "id": 315,
+  "name": "Federal Reserve",
+  "zh": "美国联邦储备系统",
+  "other": [],
+  "hub": "street",
+  "city": "华盛顿 · 纽约",
+  "field": "中央银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "金融恐慌之后，谁为系统提供流动性",
+  "story": "1907 年的恐慌暴露了美国银行体系在集中提款时的脆弱性。联储建立后，地区储备银行与联邦理事会分享职责。货币政策由联邦公开市场委员会集体决定。危机时提供流动性与高通胀时收紧货币，体现了同一机构在不同周期中的任务。",
+  "refs": [
+    {
+      "title": "Banking Act of 1935",
+      "url": "https://www.federalreservehistory.org/essays/banking-act-of-1935"
+    },
+    {
+      "title": "Federal Reserve Act Signed into Law",
+      "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    },
+    {
+      "title": "Volcker's Announcement of Anti-Inflation Measures",
+      "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20200303a1.pdf#page=1"
+    },
+    {
+      "title": "Federal Reserve Board - Jerome H. Powell",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh takes oath of office as chairman and a member of the Boa…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Reserve Banks Open for Business",
+      "url": "https://www.federalreservehistory.org/essays/reserve-banks-open"
+    },
+    {
+      "title": "Bank Holiday of 1933",
+      "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
+    },
+    {
+      "title": "The Treasury-Fed Accord",
+      "url": "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+    },
+    {
+      "title": "Federal Reserve Reform Act of 1977",
+      "url": "https://www.federalreservehistory.org/essays/fed-reform-act-of-1977"
+    },
+    {
+      "title": "Recession of 1981-82",
+      "url": "https://www.federalreservehistory.org/essays/recession-of-1981-82"
+    },
+    {
+      "title": "Federal Reserve Board - FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm"
+    },
+    {
+      "title": "美联储 · 2012 年 1 月长期目标和政策框架文件",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20120125.pdf#page=2"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm"
+    },
+    {
+      "title": "Speech by Chair Powell on new economic challenges and the Fed's monetary policy review - Fed…",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20200827a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm?item=48574B24-10EA-44DB-A43C-62AD0094F3AA"
+    },
+    {
+      "title": "Speech by Chair Powell on the economic outlook and framework review - Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+    },
+    {
+      "title": "Transcript of Chairman Warsh’s Press Conference Opening Statement -- December 9, 2026",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=1"
+    },
+    {
+      "title": "Leadership and Membership Announcements for the Federal Reserve Bank of San Francisco’s Boar…",
+      "url": "https://www.frbsf.org/news-and-media/news-articles/press-releases/leadership-and-membership-announcements-board-of-directors/"
+    }
+  ],
+  "links": [
+    3,
+    77,
+    197,
+    217,
+    319,
+    320,
+    322,
+    232,
+    196,
+    209
+  ],
+  "metric": "1913 年 12 月 23 日签署设立法案",
+  "cast": [
+    {
+      "slug": "kevin-warsh",
+      "kind": "*",
+      "role": "曾任联储理事，2026 年就任理事会主席，并主持联邦公开市场委员会。"
+    },
+    {
+      "slug": "jerome-powell",
+      "kind": "+",
+      "role": "2018 至 2026 年主持联储，处理疫情冲击及此后通胀压力，主席任期结束后仍以理事身份参与。"
+    },
+    {
+      "slug": "paul-volcker",
+      "kind": "!",
+      "role": "前联储主席，1979 年推动改变货币政策的操作方式以压低通胀。"
+    },
+    {
+      "slug": "woodrow-wilson",
+      "kind": "?",
+      "role": "以美国总统身份于 1913 年签署立法，是制度创设的外部关键人物。"
+    },
+    {
+      "slug": "greg-becker",
+      "kind": "-",
+      "role": "2019 年入选旧金山联储的 A 类董事，代表成员银行，未担任联邦储备理事。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1913",
+      "text": "12 月 23 日，威尔逊总统签署《联邦储备法》，设立分区运行的中央银行体系。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1914.11.16",
+      "text": "十二家地区储备银行开始营业，中央银行职能在各个区域展开。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "1933.03",
+      "text": "银行挤兑蔓延，全国银行系统暂停日常交易。银行假日和后续审查旨在恢复储户信心。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1935",
+      "text": "《银行法》重整联储理事会和货币政策决策结构，强化全国层面的协调。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1951.03",
+      "text": "财政部与联储达成协议，把国债管理与货币政策分开，为中央银行的政策独立性奠定基础。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1977.11",
+      "text": "国会修法，明确列出最大就业、价格稳定和适度长期利率等目标。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1979.10",
+      "text": "沃尔克主持的委员会把操作重点转向银行准备金供给，以控制货币增速。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1981.07",
+      "text": "抑制通胀的紧缩措施伴随经济衰退，低迷持续到 1982 年十一月。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2008.12",
+      "text": "金融危机期间，将联邦基金利率目标区间降到 0 至 0.25%。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2012.01",
+      "text": "公布长期目标和政策策略，明确用个人消费支出价格指数年变化率衡量的 2% 长期通胀目标。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "杰罗姆·鲍威尔开始担任联储主席。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020.03.15",
+      "text": "应对疫情冲击，联邦公开市场委员会将联邦基金利率目标区间下调至 0 至 0.25%。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2020.08",
+      "text": "公布新策略，力求让通胀率在一段时间内平均为 2%，容许此前长期偏低后出现一定幅度的超调。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2022.03.16",
+      "text": "通胀压力上升，将目标利率区间上调至 0.25% 至 0.50%。",
+      "refs": [
+        17
+      ]
+    },
+    {
+      "date": "2025.08",
+      "text": "政策框架评估后，联储取消弥补过去低通胀的做法，回到灵活通胀目标制。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2026.05.22",
+      "text": "凯文·沃什宣誓就任联储理事会主席，同时获选为联邦公开市场委员会主席。鲍威尔继续担任理事。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.12.09",
+      "text": "委员会以十二票赞成、零票反对，上调联邦基金利率目标区间 0.25 个百分点至 4% 至 4.25%。",
+      "refs": [
+        19,
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "satish-dhawan",
+  "name": "Satish Dhawan",
+  "zh": "萨蒂什·达万",
+  "role": "1972 至 1984 年任主席，推动遥感、卫星通信、教育应用和自主发射计划。",
+  "org": "ISRO",
+  "orgZh": "印度空间研究组织",
+  "field": "航天科研",
+  "hub": "班加罗尔",
+  "summary": "达万是一位流体力学家，也是一位长期管理科研机构的教育者。接替萨拉巴伊主持印度空间计划后，他推动把早期试验变为长期运行的通信和遥感系统，同时继续从事边界层研究。",
+  "oids": [
+    236
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "formerchairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/SatishDhawan.html"
+    },
+    {
+      "title": "Indian Institute of Science",
+      "url": "https://www.iisc.ac.in/history/"
+    },
+    {
+      "title": "Satish Dhawan - Aerospace Caltech - Lynn Booth & Kent Kresa Department of Aerospace",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/satish-dhawan"
+    },
+    {
+      "title": "FAQ - About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_AboutISRO.html"
+    },
+    {
+      "title": "Genesis",
+      "url": "https://www.isro.gov.in/genesis.html"
+    },
+    {
+      "title": "Former Chairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/drSSomanath.html"
+    },
+    {
+      "title": "Aryabhata",
+      "url": "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html?timeline=timeline"
+    },
+    {
+      "title": "FAQ - Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_MarsOrbiterMission.html"
+    },
+    {
+      "title": "Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/MarsOrbiterMissionSpacecraft.html"
+    },
+    {
+      "title": "Release of Chandrayaan-3 science data to the Scientific Community | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "title": "About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/profile.html"
+    },
+    {
+      "title": "Chairman ISRO, Secretary DOS | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/leadership.html"
+    },
+    {
+      "title": "NISAR – NASA ISRO Synthetic Aperture Radar Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "S. Somanath – Department of Aerospace Engineering",
+      "url": "https://aero.iisc.ac.in/people/dr-s-somanath/"
+    },
+    {
+      "title": "ISRO · SpaDeX 二次对接与双向供电",
+      "url": "https://www.isro.gov.in/Spadex_Successful_demonstration_of_Second_Docking_and_Power_Transfer.html"
+    },
+    {
+      "title": "ISRO · 2026 年度任务进展",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1947",
+      "在明尼苏达大学完成航空工程硕士学习。"
+    ],
+    [
+      "1951",
+      "于加州理工学院完成博士研究，随后进入印度科学学院。"
+    ],
+    [
+      "1962–1981",
+      "任印度科学学院院长。"
+    ],
+    [
+      "1972–1984",
+      "任印度空间研究组织主席，推动卫星通信、遥感和教育应用。"
+    ],
+    [
+      "2002",
+      "逝世，斯里赫里戈达岛的航天发射中心后来以他命名。"
+    ]
+  ],
+  "works": [
+    [
+      "流体力学",
+      "研究贴近物体表面的一层气流如何变化，曾在印度科学学院建设超声速风洞。"
+    ],
+    [
+      "空间应用",
+      "支持农村电视教学试验和印度卫星通信系统的发展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "学术传记 · 加州理工学院",
+      "title": "Satish Dhawan",
+      "desc": "从边界层研究到返回印度领导空间计划，介绍科研与机构建设经历。",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/satish-dhawan",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "旁遮普大学物理与数学、机械工程学士及英国文学硕士，明尼苏达大学航空工程硕士，加州理工学院数学与航空工程博士。",
+  "headline": "印度空间研究组织前主席、流体力学家",
+  "direct": 3,
+  "deceased": true
+}

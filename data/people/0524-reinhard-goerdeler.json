@@ -1,0 +1,107 @@
+{
+  "slug": "reinhard-goerdeler",
+  "name": "Reinhard Goerdeler",
+  "zh": "赖因哈德·格德勒",
+  "role": "曾任 KMG 主席，推动跨境会计师合作，G 取自其姓氏。",
+  "org": "KPMG",
+  "orgZh": "毕马威",
+  "field": "审计与咨询",
+  "hub": "伦敦 · 阿姆斯特丹",
+  "summary": "格德勒从德国信托审计机构 DTG 起步，逐步在欧洲拓展办公室和合作伙伴。随着跨国企业增加，各地会计师需要能彼此理解的报告和职业规则。他一面参与组建 KMG，一面出任国际会计师联合会首任主席。",
+  "oids": [
+    146
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/tr/en/about/our-history1.html"
+    },
+    {
+      "title": "Who we are | KPMG in Germany",
+      "url": "https://kpmg.com/de/en/about/who-we-are.html"
+    },
+    {
+      "title": "Who were K P M and G?",
+      "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/History-Who-were-K-P-M-G.pdf#page=1"
+    },
+    {
+      "title": "Leadership | IFAC",
+      "url": "https://www.ifac.org/who-we-are/leadership"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/sg/en/about/overview/history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/mk/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/id/en/about/our-history.html"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "Markus Braun - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Markus%2520Braun/00/31560"
+    },
+    {
+      "title": "KPMG and Microsoft enter landmark agreement",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2023/07/kpmg-and-microsoft-enter-landmark-agreement.html"
+    },
+    {
+      "title": "KPMG delivers 4.3% rise in global revenues to US$42.1 billion",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1953",
+      "加入德国 DTG。"
+    ],
+    [
+      "此后",
+      "在欧洲发展办公室及跨境业务。"
+    ],
+    [
+      "1977—1980",
+      "任国际会计师联合会首任主席。"
+    ],
+    [
+      "1979",
+      "参与建立 Klynveld Main Goerdeler。"
+    ],
+    [
+      "1987",
+      "KMG 与 Peat Marwick International 组成 KPMG。"
+    ]
+  ],
+  "works": [
+    [
+      "国际行业组织",
+      "参与协调不同国家会计专业团体的工作。"
+    ],
+    [
+      "网络合并",
+      "推动欧洲及北美会计机构之间的跨境合作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "行业协会档案",
+      "title": "国际会计师联合会历届主席",
+      "desc": "协会记录格德勒首任会长任期为 1977 至 1980 年。",
+      "url": "https://www.ifac.org/who-we-are/leadership",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "KMG 前主席、国际会计师联合会首任主席",
+  "direct": 4,
+  "deceased": true
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "piet-klynveld",
+  "name": "Piet Klynveld",
+  "zh": "皮特·克莱因费尔德",
+  "role": "荷兰事务所创始人，首字母 K 的由来。",
+  "org": "KPMG",
+  "orgZh": "毕马威",
+  "field": "审计与咨询",
+  "hub": "伦敦 · 阿姆斯特丹",
+  "summary": "克莱因费尔德在阿姆斯特丹创办会计师事务所。客户数量增加后，他开始和税务专业人士合作，团队也把内部培训作为培养年轻会计师的重要方式。后来冠以他姓氏的荷兰事务所参与组建了国际网络 KMG。",
+  "oids": [
+    146
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/am/en/about/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/nl/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our history",
+      "url": "https://kpmg.com/al/en/about/our-history.html"
+    },
+    {
+      "title": "Who were K P M and G?",
+      "url": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/History-Who-were-K-P-M-G.pdf#page=1"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/sg/en/about/overview/history.html"
+    },
+    {
+      "title": "History",
+      "url": "https://kpmg.com/mk/en/about-us/our-history.html"
+    },
+    {
+      "title": "Our History",
+      "url": "https://kpmg.com/id/en/about/our-history.html"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "Markus Braun - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Markus%2520Braun/00/31560"
+    },
+    {
+      "title": "KPMG and Microsoft enter landmark agreement",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2023/07/kpmg-and-microsoft-enter-landmark-agreement.html"
+    },
+    {
+      "title": "KPMG delivers 4.3% rise in global revenues to US$42.1 billion",
+      "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/kpmg-delivers-rise-in-global-revenue.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1917",
+      "在阿姆斯特丹创办事务所。"
+    ],
+    [
+      "扩张期",
+      "与当地税务团队合作，并和同事发展 Klynveld Kraayenhof & Co.。"
+    ],
+    [
+      "1979",
+      "以其姓氏命名的事务所成为 KMG 的组成部分。"
+    ],
+    [
+      "1987",
+      "KMG 与 Peat Marwick International 合并。"
+    ]
+  ],
+  "works": [
+    [
+      "事务所管理",
+      "在给予专业人员判断空间的同时，组织新人准备会计资格考试。"
+    ],
+    [
+      "专业协作",
+      "让会计和税务团队共同服务扩大中的客户群。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "毕马威 · 机构档案",
+      "title": "阿姆斯特丹的早期事务所",
+      "desc": "回顾团队内部培养新人的方式，以及荷兰事务所的发展。",
+      "url": "https://kpmg.com/nl/en/about-us/our-history.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "荷兰会计师、毕马威荷兰前身创办人",
+  "direct": 4,
+  "deceased": true
+}

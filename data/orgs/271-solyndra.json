@@ -1,0 +1,143 @@
+{
+  "id": 271,
+  "name": "Solyndra",
+  "zh": "Solyndra",
+  "other": [],
+  "hub": "ashes",
+  "city": "弗里蒙特",
+  "field": "清洁能源",
+  "state": "破产",
+  "until": "2011",
+  "dead": true,
+  "changed": false,
+  "title": "替代路线碰上硅价下跌",
+  "story": "Solyndra 用圆柱形薄膜组件覆盖商业屋顶，主打无需跟踪支架、能利用反射光。最初昂贵的多晶硅给替代材料留下价格空间。传统组件价格快速下降后，新厂的产量和成本还没追上，融资已经难以为继。",
+  "refs": [
+    {
+      "title": "Special Report: 11-0078-I | Department of Energy",
+      "url": "https://www.energy.gov/ig/articles/special-report-11-0078-i"
+    },
+    {
+      "title": "Vice President Biden Announces Finalized $535 Million Loan Guarantee for Solyndra | The Whit…",
+      "url": "https://obamawhitehouse.archives.gov/realitycheck/the-press-office/vice-president-biden-announces-finalized-535-million-loan-guarantee-solyndra"
+    },
+    {
+      "title": "美国国会 · Solyndra 贷款担保听证材料",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg74874/pdf/CHRG-112hhrg74874.pdf#page=20"
+    },
+    {
+      "title": "- SOLYNDRA AND THE DOE LOAN GUARANTEE PROGRAM",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-112hhrg74404/html/CHRG-112hhrg74404.htm"
+    },
+    {
+      "title": "Solyndra 破产宣誓书 · 新工厂商用投产与停运",
+      "url": "https://media.bizj.us/view/archive/sanfrancisco/pdf/Solyndra-affidavit.pdf#page=3"
+    },
+    {
+      "title": "Solyndra CEO Brian Harrison Resigns - ABC News",
+      "url": "https://abcnews.com/Blotter/solyndra-ceo-brian-harrison-resigns/story?id=14731054"
+    },
+    {
+      "title": "Harrison Joins Solyndra as President, CEO | Business | Jul 2010 | Photonics Spectra",
+      "url": "https://www.photonics.com/Articles/Harrison-Joins-Solyndra-as-President-CEO/a43316"
+    },
+    {
+      "title": "美国能源部监察长 · Solyndra 贷款担保特别报告（2015 年 8 月）",
+      "url": "https://www.energy.gov/documents/11-0078-ipdf#page=1"
+    },
+    {
+      "title": "Solar panel firm Solyndra to cease operations - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2011-sep-01-la-fi-solar-shutdown-20110901-story.html"
+    },
+    {
+      "title": "美国能源部贷款项目办公室 · 2011 年 9 月 14 日听证证词",
+      "url": "https://www.energy.gov/sites/prod/files/9-14-11%20Final_Testimony_LP.pdf#page=5"
+    }
+  ],
+  "links": [
+    275,
+    140
+  ],
+  "metric": "2009 年 · 贷款担保上限 5.35 亿美元",
+  "cast": [
+    {
+      "slug": "chris-gronet",
+      "kind": "^",
+      "role": "创始人，选择圆柱形薄膜光伏路线，并推动在美国设厂。"
+    },
+    {
+      "slug": "brian-harrison",
+      "kind": "^",
+      "role": "接任 CEO 后负责工厂爬坡和企业融资，公司在其任内停止生产。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "克里斯·格罗内特创建公司，开发用于屋顶的圆柱形太阳能组件。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "美国能源部敲定 5.35 亿美元贷款担保，支持新建工厂。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2010.07",
+      "text": "具备闪存产业经验的哈里森接替创始人管理企业，接手工厂量产任务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "营收从上年的约 1 亿美元上升到 1.4 亿美元，扩产仍需要大量资金。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2011.01",
+      "text": "第二工厂开始商业生产。此后数月市场价格继续走低，新厂必须在成本下降之前应对更低报价。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2011.08",
+      "text": "8 月 31 日公司停产裁员。按能源部的听证证词，行业太阳能电池价格在这一年前八个月又下跌约 42%。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2011.09",
+      "text": "公司申请第十一章破产保护。能源部开始向国会说明担保决策和资金安排。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2011.10",
+      "text": "哈里森离职，公司向破产法院通报管理层变动。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "美国能源部监察长发布特别报告，复盘担保申请中的陈述和尽调问题。",
+      "refs": [
+        1,
+        8
+      ]
+    }
+  ]
+}

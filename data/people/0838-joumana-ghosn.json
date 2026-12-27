@@ -1,0 +1,206 @@
+{
+  "slug": "joumana-ghosn",
+  "name": "Joumana Ghosn",
+  "zh": "朱玛娜·戈恩",
+  "role": "研究副总裁，组织核心研究团队推进 Scientist AI 研究计划。",
+  "org": "LawZero",
+  "orgZh": "零律人工智能研究机构",
+  "field": "人工智能",
+  "hub": "蒙特利尔",
+  "summary": "戈恩早年与约书亚·本吉奥研究怎样让多个预测任务共享信息。她在 Nuance 参与研发大规模语音助手，再到 Mila 组织学术成果向企业转移。进入 LawZero 后，她负责带领研究团队检验 Scientist AI 的设想。",
+  "oids": [
+    122,
+    120,
+    121
+  ],
+  "other": [
+    "Mila",
+    "Université de Montréal"
+  ],
+  "sources": [
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "Multi-Task Learning for Stock Selection",
+      "url": "https://papers.nips.cc/paper_files/paper/1996/file/1d72310edc006dadf2190caad5802983-Paper.pdf#page=1"
+    },
+    {
+      "title": "Research | LawZero",
+      "url": "https://lawzero.org/en/research"
+    },
+    {
+      "title": "Yoshua Bengio Launches LawZero: A New Nonprofit Advancing Safe-by-Design AI | LawZero",
+      "url": "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+    },
+    {
+      "title": "Yoshua Bengio | LawZero",
+      "url": "https://lawzero.org/en/team/yoshua-bengio"
+    },
+    {
+      "title": "LawZero Receives Grant to Develop Safe-by-Design AI Systems That Can Improve Scientific Disc…",
+      "url": "https://lawzero.org/en/news/lawzero-receives-grant-develop-safe-design-ai-systems-can-improve-scientific-discovery"
+    },
+    {
+      "title": "An AI that Predicts but has no Hidden Agenda: LawZero Lays out a Formal Safety Case for its…",
+      "url": "https://lawzero.org/en/news/ai-predicts-has-no-hidden-agenda-lawzero-lays-out-formal-safety-case-its-scientist-ai"
+    },
+    {
+      "title": "Sam Ramadori | LawZero",
+      "url": "https://lawzero.org/en/team/sam-ramadori"
+    },
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "LawZero Appoints 7 Global Leaders, Including Top AI and Business Figures as well as a Former…",
+      "url": "https://lawzero.org/en/news/lawzero-appoints-7-global-leaders-including-top-ai-and-business-figures-well-former-head"
+    },
+    {
+      "title": "The Scientist AI: Safe by Design, by Not Desiring | LawZero",
+      "url": "https://lawzero.org/en/publication/scientist-ai-safe-design-not-desiring"
+    },
+    {
+      "title": "LawZero receives a commitment of up to $300M in joint funding from Canada and Germany | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany"
+    },
+    {
+      "title": "LawZero receives additional funding from Coefficient Giving | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-additional-funding-coefficient-giving"
+    },
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Facebook invests over $7M U.S. in MILA and AI research in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/facebook-invests-over-7m-us-in-mila-and-ai-research-in-montreal"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "title": "Télé-Québec and Mila Join Forces to Harness AI in the Service of Quebec Culture | Mila",
+      "url": "https://mila.quebec/en/news/tele-quebec-and-mila-join-forces-to-harness-ai-in-the-service-of-quebec-culture"
+    },
+    {
+      "title": "UdeM - Université de Montréal",
+      "url": "https://www.umontreal.ca/en/udem/"
+    },
+    {
+      "title": "La création - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/en/histoire-de-luniversite/articles-thematiques/luniversite/la-creation/"
+    },
+    {
+      "title": "BREF HISTORIQUE",
+      "url": "https://collation.umontreal.ca/fileadmin/collations_des_grades/documents/Collation_2012-LR.pdf#page=8"
+    },
+    {
+      "title": "1965-1985 - Croissance et modernisation - Secrétariat général - Université de Montréal",
+      "url": "https://secretariatgeneral.umontreal.ca/es/secretariat-general/histoire-de-luniversite/1965-1985-croissance-et-modernisation/"
+    },
+    {
+      "title": "Yoshua Bengio nommé au Conseil consultatif scientifique du secrétaire général de l’ONU - Ude…",
+      "url": "https://nouvelles.umontreal.ca/article/2023/08/03/yoshua-bengio-nomme-au-conseil-consultatif-scientifique-du-secretaire-general-de-l-onu"
+    },
+    {
+      "title": "Inauguration du nouveau campus MIL – Les membres du CRAQ de l’UdeM déménagent dans le nouvea…",
+      "url": "https://www.astro.umontreal.ca/2019/09/22/inauguration-du-nouveau-campus-mil-les-membres-du-craq-de-ludem-demenagent-dans-le-nouveau-complexe-des-sciences/"
+    },
+    {
+      "title": "Historique du projet - Campus MIL",
+      "url": "https://campusmil.umontreal.ca/_le-campus/historique-du-projet/"
+    },
+    {
+      "title": "Yoshua Bengio elected co-chair of the Independent International Scientific Panel on AI - Ude…",
+      "url": "https://nouvelles.umontreal.ca/en/article/2026/03/06/yoshua-bengio-elected-co-chair-of-the-independent-international-scientific-panel-on-ai"
+    },
+    {
+      "title": "Roger Gaudry - Transformation des espaces - Université de Montréal",
+      "url": "https://espaces.umontreal.ca/exposition/roger-gaudry/"
+    },
+    {
+      "title": "Ernest Cormier (1885 – 1980) - Archives et gestion de l’information - Université de Montréal",
+      "url": "https://archives.umontreal.ca/histoire-de-luniversite/pionnieres-et-pionniers/ernest-cormier-1885-1980/"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "与本吉奥发表多任务学习选股论文，考察在不同股票的预测任务之间共享参数的效果。"
+    ],
+    [
+      "2002",
+      "获蒙特利尔大学计算机科学博士学位。"
+    ],
+    [
+      "其后",
+      "在 Nuance 任研发主管，带队开发云端自然语言理解系统。"
+    ],
+    [
+      "2018.10",
+      "Mila 宣布任命她为技术转移主管。"
+    ],
+    [
+      "在Mila期间",
+      "负责应用机器学习研究计划，组织 15 家产业伙伴参与 18 项深度学习研究。"
+    ],
+    [
+      "在LawZero",
+      "任研究副总裁，领导 Scientist AI 核心研究团队。"
+    ]
+  ],
+  "works": [
+    [
+      "多任务学习",
+      "把不同股票的收益预测视为相关任务，研究完全共用模型与完全分开训练之间的折中方案。"
+    ],
+    [
+      "技术转移",
+      "LawZero 履历记载，其团队在 Mila 还与中小企业签订过约 120 份咨询合同。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1996 · 论文",
+      "title": "Multi-Task Learning for Stock Selection",
+      "desc": "使用加拿大股票数据，比较不同预测任务共享一部分模型参数时的效果。",
+      "url": "https://papers.nips.cc/paper_files/paper/1996/file/1d72310edc006dadf2190caad5802983-Paper.pdf#page=1",
+      "together": [
+        "yoshua-bengio"
+      ]
+    },
+    {
+      "type": "2018 · 任命",
+      "title": "Mila 的技术转移工作",
+      "desc": "研究院公布戈恩的博士研究、语音助手开发经历及产业合作职责。",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "蒙特利尔大学计算机科学博士，研究机器学习，导师为约书亚·本吉奥。",
+  "focus": "机器学习、自然语言理解、AI 安全",
+  "headline": "LawZero 研究副总裁",
+  "direct": 4
+}

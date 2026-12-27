@@ -1,0 +1,290 @@
+{
+  "slug": "isa-fulford",
+  "name": "Isa Fulford",
+  "zh": "伊莎·富尔福德",
+  "role": "以 OpenAI 工程师身份参与联合授课，演示如何将语言模型接入应用。",
+  "org": "DeepLearning.AI",
+  "orgZh": "深度学习教育平台",
+  "field": "人工智能教育",
+  "hub": "帕洛阿尔托",
+  "summary": "富尔福德与吴恩达合讲开发者短课时，介绍了如何把语言模型接到实际应用里。后来她参与 OpenAI 的深度研究和 ChatGPT 智能体工作，研究重点转向模型如何连续采取多步行动，在读完材料后修正自己的判断。",
+  "oids": [
+    153,
+    14
+  ],
+  "other": [
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "title": "All-New Short Course ChatGPT Prompt Engineering for Developers - News and Announcements - De…",
+      "url": "https://community.deeplearning.ai/t/all-new-short-course-chatgpt-prompt-engineering-for-developers/321158"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "OpenAI’s Isa Fulford on Buildi… - Sabrina Halper Show - Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/openais-isa-fulford-on-building-deep-research-chatgpts/id1627753991?i=1000736788516"
+    },
+    {
+      "title": "Andrew Ng: Announcing My New Deep Learning Specialization on Coursera - Coursera Blog",
+      "url": "https://blog.coursera.org/andrew-ng-announcing-new-deep-learning-specialization-coursera/"
+    },
+    {
+      "title": "Deep Learning | Coursera",
+      "url": "https://www.coursera.org/specializations/deep-learning"
+    },
+    {
+      "title": "Courses | Andrew Ng",
+      "url": "https://www.andrewng.org/courses"
+    },
+    {
+      "title": "Aug. 3rd, Join us for a live event on Accelerating Your AI Career! - News and Announcements…",
+      "url": "https://community.deeplearning.ai/t/aug-3rd-join-us-for-a-live-event-on-accelerating-your-ai-career/161638"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "It’s here! Andrew Ng’s new course: Generative AI for Everyone! - News and Announcements - De…",
+      "url": "https://community.deeplearning.ai/t/it-s-here-andrew-ng-s-new-course-generative-ai-for-everyone/482765"
+    },
+    {
+      "title": "Generative AI for Software Development, a new course from DeepLearning.AI - News and Announc…",
+      "url": "https://community.deeplearning.ai/t/generative-ai-for-software-development-a-new-course-from-deeplearning-ai/664163"
+    },
+    {
+      "title": "✨ New course! Enroll in Agentic AI with Andrew Ng - News and Announcements - DeepLearning.AI",
+      "url": "https://community.deeplearning.ai/t/new-course-enroll-in-agentic-ai-with-andrew-ng/880949"
+    },
+    {
+      "title": "✨ New course! Enroll in Agent Skills with Anthropic - News and Announcements - DeepLearning.AI",
+      "url": "https://community.deeplearning.ai/t/new-course-enroll-in-agent-skills-with-anthropic/887920"
+    },
+    {
+      "title": "AI Dev NYC 2026 — DeepLearning.AI",
+      "url": "https://ai-dev.deeplearning.ai/"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    }
+  ],
+  "timeline": [
+    [
+      "2023",
+      "与吴恩达合作推出开发者提示工程短课。"
+    ],
+    [
+      "2025",
+      "参与 OpenAI 的深度研究和 ChatGPT 智能体项目。"
+    ],
+    [
+      "此后",
+      "在 GPT-5 相关对谈中介绍团队的训练与评测工作。"
+    ]
+  ],
+  "works": [
+    [
+      "开发者课程",
+      "用编程示例展示文本概括、分类与改写。"
+    ],
+    [
+      "研究型智能体",
+      "领导相关后训练工作，让模型围绕一个问题持续搜集和整合证据。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 在线课程",
+      "title": "ChatGPT Prompt Engineering for Developers",
+      "desc": "联合授课公告，介绍短课主题和课程面向的开发者群体。",
+      "url": "https://community.deeplearning.ai/t/all-new-short-course-chatgpt-prompt-engineering-for-developers/321158",
+      "together": [
+        "andrew-ng"
+      ]
+    },
+    {
+      "type": "2025 · 技术访谈",
+      "title": "GPT-5 and Agents Breakdown",
+      "desc": "OpenAI 研究人员讨论深度研究和智能体开发中的任务分解与结果评估。",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "OpenAI 研究员、DeepLearning.AI 合作讲师",
+  "direct": 3
+}

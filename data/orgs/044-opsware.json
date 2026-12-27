@@ -1,0 +1,126 @@
+{
+  "id": 44,
+  "name": "Opsware",
+  "zh": "运维软件公司 Opsware",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "企业软件",
+  "state": "并入",
+  "until": "2007",
+  "dead": false,
+  "changed": true,
+  "title": "第一位大客户来自前一笔出售",
+  "story": "从 Loudcloud 留下的团队先靠 EDS 软件合同获得收入，再把原先只适合自家机房的工具改成能部署到不同企业的软件。网络设备自动化补齐了服务器管理的缺口，最终让惠普可以把监控、故障发现和执行变更放进同一套产品中。",
+  "refs": [
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "HP Closes Opsware Acquisition | WebWire",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+    },
+    {
+      "title": "惠普 · 收购 Opsware 要约条款",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0900/09002521.pdf#page=116"
+    },
+    {
+      "title": "Opsware · 收购 Rendition Networks 的监管披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100813/000119312505079552/d8ka.htm"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "Opsware · EDS 的追加采购与续约条款",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100813/000119312504145531/dex9901.htm"
+    },
+    {
+      "title": "Opsware · 公司更名和出售托管业务的登记文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100813/000101287002004020/ds3a.htm"
+    },
+    {
+      "title": "Opsware acquires Creekpath for SRM | Computer Graphics World",
+      "url": "https://www.cgw.com/Press-Center/News/2006/Opsware-acquires-Creekpath-for-SRM.aspx"
+    },
+    {
+      "title": "Opsware buys automation software start-up – Computerworld",
+      "url": "https://www.computerworld.com/article/1645832/opsware-buys-automation-software-start-up.html"
+    }
+  ],
+  "links": [
+    43,
+    45,
+    41
+  ],
+  "metric": "2007 年 · 惠普要约价格每股 14.25 美元",
+  "cast": [
+    {
+      "slug": "ben-horowitz",
+      "kind": "^",
+      "role": "CEO，组织从托管工具到独立软件的改造，并在出售后进入惠普软件部门。"
+    },
+    {
+      "slug": "marc-andreessen",
+      "kind": "^",
+      "role": "董事长，参与转型、企业客户拓展和向惠普出售公司。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002.08",
+      "text": "母体 Loudcloud 更名并出售托管业务，保留软件团队。买方 EDS 同时承诺三年采购 5,200 万美元，给新业务提供第一批订单。",
+      "refs": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2004.08.24",
+      "text": "EDS 追加 5,000 万美元采购协议，另有 9,500 万美元分期续约选择权，后者取决于后续续约。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "收购 Rendition Networks，将配置管理扩展到交换机与路由器。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2006.08",
+      "text": "收购 Creekpath Systems。此前产品管理服务器和网络设备，新团队把存储资源的识别与管理纳入同一系统。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2007.03",
+      "text": "公布约 3,000 万美元的 iConclude 收购计划，尝试把多个运维步骤串成可以重复执行的流程。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2007.07",
+      "text": "惠普宣布收购计划，希望将数据中心自动化接入已有管理软件。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2007.09",
+      "text": "惠普以每股 14.25 美元完成对主要股份的要约收购，随后完成合并。软件与团队并入惠普软件部门。",
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ]
+}

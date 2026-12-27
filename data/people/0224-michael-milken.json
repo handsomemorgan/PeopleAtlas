@@ -1,0 +1,137 @@
+{
+  "slug": "michael-milken",
+  "name": "Michael Milken",
+  "zh": "迈克尔·米尔肯",
+  "role": "高收益债业务的主要推动者，组织发行人和机构投资者之间的市场。",
+  "org": "Drexel Burnham",
+  "orgZh": "德崇证券",
+  "field": "投资银行",
+  "hub": "纽约",
+  "summary": "米尔肯在德崇证券把信用评级较低的企业和愿意承担较高风险的投资者组织到同一市场。这类债券既为成长企业提供资金，也帮助杠杆收购买家融资。他后来在证券违法案件中认罪，离开华尔街，投入医学研究与教育公益。",
+  "oids": [
+    198
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Finance Career - Michael Milken",
+      "url": "https://mikemilken.com/finance-career/"
+    },
+    {
+      "title": "Michael Milken | Milken Family Foundation",
+      "url": "https://www.mff.org/about-the-foundation/the-founders/michael-milken/"
+    },
+    {
+      "title": "Sobbing Milken Pleads Guilty to Six Felonies - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1990-04-25-mn-322-story.html"
+    },
+    {
+      "title": "Executive Grant of Clemency",
+      "url": "https://www.justice.gov/pardon/page/file/1250056/dl#page=1"
+    },
+    {
+      "title": "Statement from the Press Secretary Regarding Executive Grants of Clemency – The White House",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-grants-clemency-2/"
+    },
+    {
+      "title": "Drexel Burnham Lambert",
+      "url": "https://static.moaf.org/docs/Drexel%20Burnham%20Finding%20Aid.pdf#page=2"
+    },
+    {
+      "title": "Managing the Crisis: The FDIC and RTC Experience, Volume 1: History",
+      "url": "https://www.fdic.gov/resources/publications/managing-the-crisis/documents/managing-the-crisis.pdf#page=281"
+    },
+    {
+      "title": "Drexel Burnham Lambert emerges from bankruptcy - UPI Archives",
+      "url": "https://www.upi.com/Archives/1992/04/30/Drexel-Burnham-Lambert-emerges-from-bankruptcy/2736704606400/"
+    },
+    {
+      "title": "美国司法部 · 1989 年 9 月德崇证券案",
+      "url": "https://www.justice.gov/sites/default/files/usao/legacy/2010/10/12/usab3709.pdf#page=11"
+    },
+    {
+      "title": "It's Official: Drexel Burnham Is History - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-05-01-fi-1508-story.html"
+    },
+    {
+      "title": "Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000119312508077312/ds1.htm"
+    },
+    {
+      "title": "The Private-Equity Diaries - Wharton Magazine",
+      "url": "https://magazine.wharton.upenn.edu/issues/winter-2012/the-private-equity-diaries/"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "DREXEL ENTERS GUILTY PLEAS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1989/09/12/drexel-enters-guilty-pleas/a09648af-bb97-4e3b-9fe9-a178db95df45/"
+    }
+  ],
+  "timeline": [
+    [
+      "1969",
+      "加入后来成为德崇证券的公司。"
+    ],
+    [
+      "1980年代",
+      "主管高收益债业务，为企业扩张与收购安排资金。"
+    ],
+    [
+      "1982",
+      "共同创立米尔肯家庭基金会。"
+    ],
+    [
+      "1990",
+      "在美国联邦法院就六项重罪认罪，被判刑。"
+    ],
+    [
+      "1995",
+      "举办首届癌症峰会。"
+    ],
+    [
+      "2020",
+      "获美国总统赦免。"
+    ]
+  ],
+  "works": [
+    [
+      "高收益债",
+      "把低评级债券的研究、销售和承销连在一起，让部分企业可以直接进入债券市场。"
+    ],
+    [
+      "医学公益",
+      "组织癌症研究者、临床机构和资助方交流，推动相关研究获得更多支持。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1990 · 法庭报道",
+      "title": "米尔肯就六项重罪认罪",
+      "desc": "报道区分联邦刑事案件与同时解决的民事争议。",
+      "url": "https://www.latimes.com/archives/la-xpm-1990-04-25-mn-322-story.html",
+      "together": []
+    },
+    {
+      "type": "2020 · 政府文件",
+      "title": "Executive Grant of Clemency",
+      "desc": "司法部保留的总统赦免文件，载明此前的定罪、判刑及变更。",
+      "url": "https://www.justice.gov/pardon/page/file/1250056/dl#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州大学伯克利分校本科，宾夕法尼亚大学沃顿商学院 MBA。",
+  "headline": "德崇证券前高收益债负责人、公益机构创办人",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Announcement_of_Recipient_of_$25,000_Milken_National_Educator_Award_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Maryland GovPics"
+  },
+  "pic": "portraits/michael-milken.jpg"
+}

@@ -1,0 +1,177 @@
+{
+  "id": 309,
+  "name": "Robinhood",
+  "zh": "罗宾汉证券",
+  "other": [],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "互联网券商",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "零佣金如何改变经纪业务",
+  "story": "传统按笔收费会让小额交易承受较大成本。Robinhood 把移动开户和免佣交易推给年轻用户，收入则来自交易相关收入、利息和付费订阅。订单如何获得执行、平台能否承受突发流量，也成为与交易界面同样重要的问题。",
+  "refs": [
+    {
+      "title": "hood-20221231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387923000045/hood-20221231.htm"
+    },
+    {
+      "title": "Board of Directors | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/governance/board-of-directors"
+    },
+    {
+      "title": "Form 10-K for Robinhood Markets INC filed 02/18/2025",
+      "url": "https://investors.robinhood.com/static-files/66a82ca3-83b5-418e-bde7-bbdb3c223004#page=7"
+    },
+    {
+      "title": "Robinhood Markets, Inc. Announces Pricing of Initial Public Offering | Wed, 07/28/2021 - 08:00",
+      "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-markets-inc-announces-pricing-initial-public-offering"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "Start Investing. Stop Paying.",
+      "url": "https://robinhood.com/us/en/newsroom/start-investing-stop-paying/"
+    },
+    {
+      "title": "Robinhood Completes Acquisition of Bitstamp",
+      "url": "https://robinhood.com/newsroom/robinhood-completes-acquisition-of-bitstamp/"
+    },
+    {
+      "title": "SEC Charges Robinhood Financial With Misleading Customers About Revenue Sources and Failing…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2020-321"
+    },
+    {
+      "title": "A Note from Our CEO",
+      "url": "https://robinhood.com/newsroom/a-note-from-our-ceo/"
+    },
+    {
+      "title": "FINRA · Robinhood Financial 与 Robinhood Securities 纪律协议",
+      "url": "https://www.finra.org/sites/default/files/2025-03/robinhood-AWC-030725.pdf#page=2"
+    },
+    {
+      "title": "From Seed to A: Robinhood's Aim is... | Index Ventures",
+      "url": "https://www.indexventures.com/perspectives/from-seed-to-a-robinhoods-aim-is-right-on-target/"
+    },
+    {
+      "title": "Robinhood · 完成对 Bitstamp 的收购",
+      "url": "https://investors.robinhood.com/static-files/4183f04d-6658-438d-9045-64ffa8e7402d#page=1"
+    },
+    {
+      "title": "Robinhood Puts the Power of Hedge Funds in Every Trader's Pocket",
+      "url": "https://robinhood.com/newsroom/hood-summit-2026/"
+    },
+    {
+      "title": "Robinhood Reports Third Quarter 2026 Results | Tue, 10/27/2026 - 16:05",
+      "url": "https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-third-quarter-2026-results"
+    }
+  ],
+  "links": [
+    50,
+    314,
+    310,
+    308,
+    187,
+    318,
+    232,
+    203
+  ],
+  "metric": "2026 年第三季度净营收 14.2 亿美元",
+  "cast": [
+    {
+      "slug": "vlad-tenev",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，推动移动免佣产品推出、上市和平台扩张。"
+    },
+    {
+      "slug": "baiju-bhatt",
+      "kind": "+",
+      "role": "共同创办公司，曾任联席 CEO 和首席创意官，参与早期产品与交互设计，后保留董事席位。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2013",
+      "text": "弗拉德·特涅夫与拜朱·巴特共同创办公司。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "向公众推广移动端免佣股票交易。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "巴特结束联席 CEO 任期，特涅夫独立承担首席执行官职责。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020.12",
+      "text": "美国证券交易委员会就订单流付款披露和客户订单执行问题与 Robinhood Financial 达成和解。公司未承认也未否认监管认定，同意支付 6,500 万美元民事罚款。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2021.01.28",
+      "text": "清算保证金需求陡升。公司一度限制部分证券买入，次日开始恢复有限买入，CEO 随后发布公开信说明原因。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2021.06",
+      "text": "Robinhood Financial 与美国金融业监管局就客户沟通、身份识别等问题达成协议，同意支付 5,700 万美元罚款和约 1,260 万美元赔偿金，另计利息。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2021.07",
+      "text": "按每股 38 美元定价公开发行 A 类股票，登陆纳斯达克。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024.03",
+      "text": "巴特卸任首席创意官后继续留任董事。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.06.02",
+      "text": "完成对 Bitstamp 的收购，扩展到更多地区和机构数字资产业务。",
+      "refs": [
+        7,
+        12
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "公布 Robinhood Agents，让用户在独立账户内设定交易策略和限额。同期披露周末股票交易计划。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "第三季度净营收达 14.2 亿美元，其中事件合约贡献 1.73 亿美元，增长来自期权和股票以外的新业务。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

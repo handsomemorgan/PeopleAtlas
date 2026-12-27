@@ -1,0 +1,118 @@
+{
+  "slug": "steve-kirsch",
+  "name": "Steve Kirsch",
+  "zh": "史蒂夫·基尔希",
+  "role": "创始人，组织早期网络搜索和索引产品的商业化。",
+  "org": "Infoseek",
+  "orgZh": "早期搜索引擎",
+  "field": "信息检索",
+  "hub": "森尼韦尔",
+  "summary": "基尔希先后从事输入设备、桌面出版软件和网络搜索创业。他发明过用光源和专用垫板检测移动的光学鼠标，后来组织开发排版软件。互联网开始普及时，他看到了帮助人们从网页中找资料的机会。",
+  "oids": [
+    210
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Kirsch Foundation About the Founders",
+      "url": "https://kirschfoundation.org/who/about.html"
+    },
+    {
+      "title": "Kirsch makes $2.5 million pledge | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1998/kirsch-0318"
+    },
+    {
+      "title": "Steve Kirsch One Page Life History",
+      "url": "https://www.skirsch.com/misc/stklife.html"
+    },
+    {
+      "title": "Infoseek Corp. - D23",
+      "url": "https://d23.com/a-to-z/infoseek-corp/"
+    },
+    {
+      "title": "迪士尼 · 1999 年报与 GO.com 业务合并",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2015/10/1999-Annual-Report.pdf#page=14"
+    },
+    {
+      "title": "Disney Plans Internet Hub With Infoseek - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-sep-22-fi-25143-story.html"
+    },
+    {
+      "title": "Infoseek",
+      "url": "https://en.wikipedia.org/wiki/Infoseek"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Infoseek 软件部门 · Ultraseek 财务报表与收购沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024302/000109238800500070/ex99-2.htm"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    }
+  ],
+  "timeline": [
+    [
+      "1980",
+      "在麻省理工学院取得学士和硕士学位。"
+    ],
+    [
+      "1982",
+      "与伙伴创立 Mouse Systems。"
+    ],
+    [
+      "1986",
+      "共同创办出版软件公司 Frame Technology。"
+    ],
+    [
+      "1994",
+      "创办 Infoseek，担任董事长。"
+    ],
+    [
+      "1999.11",
+      "迪士尼收购 Infoseek 剩余权益。"
+    ]
+  ],
+  "works": [
+    [
+      "光学鼠标",
+      "用发光元件和专用表面替代传统滚球的机械移动检测。"
+    ],
+    [
+      "Infoseek",
+      "把网页索引和关键词搜索做成可直接使用的互联网服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "校友报道 · MIT",
+      "title": "光学鼠标、出版软件与网络检索",
+      "desc": "麻省理工学院介绍基尔希的三次创业，以及对计算机科学教学设施的支持。",
+      "url": "https://news.mit.edu/1998/kirsch-0318",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "麻省理工学院电气工程与计算机科学学士、硕士。",
+  "headline": "Infoseek 创始人、光学鼠标发明人之一",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Kirsch.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Skirsch"
+  },
+  "pic": "portraits/steve-kirsch.jpg"
+}

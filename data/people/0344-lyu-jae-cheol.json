@@ -1,0 +1,86 @@
+{
+  "slug": "lyu-jae-cheol",
+  "name": "Lyu Jae-cheol",
+  "zh": "柳在哲",
+  "role": "从工程岗位起步，长期参与洗衣机和家电业务，后出任公司首席执行官。",
+  "org": "LG Electronics",
+  "orgZh": "LG 电子",
+  "field": "家电与电子",
+  "hub": "首尔",
+  "summary": "柳在哲的职业生涯从金星社的家电研究中心开始，近一半时间用于家电研发。主管家电业务后，他还推动订阅、线上销售和面向企业的嵌入式家电及部件业务。接任 CEO 时，这些经验开始影响整个集团的产品经营。",
+  "oids": [
+    244
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "보도자료 | 미디어 | LG",
+      "url": "https://lg.co.kr/media/release/29639"
+    },
+    {
+      "title": "LG Announces Organizational Changes for 2026 | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-announces-organizational-changes-for-2026/"
+    },
+    {
+      "title": "Press Release | Media | LG",
+      "url": "https://www.lgcorp.com/media/release/29648"
+    },
+    {
+      "title": "Company history | LG Global",
+      "url": "https://www.lg.com/global/about-lg/company-history/"
+    },
+    {
+      "title": "LG to Close Mobile Phone Business Worldwide | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-to-close-mobile-phone-business-worldwide/"
+    },
+    {
+      "title": "Corporate information | LG Global",
+      "url": "https://www.lg.com/global/about-lg/corporate-information/"
+    },
+    {
+      "title": "CI | About LG | LG",
+      "url": "https://m.lg.co.kr/about/ci/story"
+    },
+    {
+      "title": "LG 电子 · 2026 年第三季度业绩",
+      "url": "https://www.lge.co.kr/story/newsroom/236225"
+    }
+  ],
+  "timeline": [
+    [
+      "1989",
+      "加入 LG 电子前身金星社，任家电研究中心研究员。"
+    ],
+    [
+      "其后",
+      "长期从事洗衣设备等家电研发与产品管理。"
+    ],
+    [
+      "2021",
+      "开始领导家电与空气解决方案业务，后来改组为家电解决方案部门。"
+    ],
+    [
+      "2025.12",
+      "就任 LG 电子 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "家电业务",
+      "在整机销售之外发展家电订阅和配套服务，拓展面向住宅开发与企业客户的产品线。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 管理层公告",
+      "title": "LG Announces Organizational Changes for 2026",
+      "desc": "查阅柳在哲在家电研发、订阅和企业市场的任职经历。",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-announces-organizational-changes-for-2026/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "LG 电子首席执行官",
+  "direct": 3
+}

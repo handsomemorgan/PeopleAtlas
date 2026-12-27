@@ -1,0 +1,121 @@
+{
+  "slug": "brian-niccol",
+  "name": "Brian Niccol",
+  "zh": "布莱恩·尼科尔",
+  "role": "2024 年接任董事长兼 CEO，负责门店效率与品牌体验调整。",
+  "org": "Starbucks",
+  "orgZh": "星巴克",
+  "field": "餐饮零售",
+  "hub": "西雅图",
+  "summary": "尼科尔在百胜旗下多个快餐品牌做过运营与营销，后来执掌 Chipotle。接手星巴克时，他面临的难题是门店既要接住手机订单和外带需求，又要保留顾客愿意坐下来的空间。他把出杯速度、员工排班与咖啡馆体验同时列为经营重点。",
+  "oids": [
+    126
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Starbucks Coffee Company - Governance - Board of Directors - Person Details",
+      "url": "https://investor.starbucks.com/governance/board-of-directors/person-details/default.aspx?ItemId=5490d108-aad0-46c9-bd96-e53e863b3bc2"
+    },
+    {
+      "title": "Miami alumnus named CEO of Starbucks",
+      "url": "https://miamioh.edu/news/2024/08/miami-alumnus-named-ceo-of-starbucks.html"
+    },
+    {
+      "title": "Starbucks Coffee Company - Starbucks names Brian Niccol as Chairman and Chief Executive Officer",
+      "url": "https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-names-Brian-Niccol-as-Chairman-and-Chief-Executive-Officer/default.aspx"
+    },
+    {
+      "title": "Starbucks Reports Q3 Fiscal Year 2025 Results",
+      "url": "https://about.starbucks.com/press/2025/starbucks-reports-q3-fiscal-year-2025-results/"
+    },
+    {
+      "title": "Starbucks Company Timeline",
+      "url": "https://stories.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+    },
+    {
+      "title": "Our Founders - About Starbucks",
+      "url": "https://about.starbucks.com/history/our-founders/"
+    },
+    {
+      "title": "Starbucks names Brian Niccol as Chairman and Chief Executive Officer",
+      "url": "https://about.starbucks.com/press/2024/starbucks-names-brian-niccol-as-chairman-and-chief-executive-officer/"
+    },
+    {
+      "title": "Message from Brian: Mellody Hobson to retire from Starbucks Board",
+      "url": "https://about.starbucks.com/press/2025/message-from-brian-mellody-hobson-to-retire-from-starbucks-board/"
+    },
+    {
+      "title": "Gratitude and appreciation to Mellody Hobson as she steps down from the Starbucks board",
+      "url": "https://about.starbucks.com/stories/2025/gratitude-and-appreciation-to-mellody-hobson-as-she-steps-down-from-the-starbucks-board/"
+    },
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "Company Factsheet - Reference - 2007-SEP-18 - FINAL.doc",
+      "url": "https://about.starbucks.com/uploads/2026/01/AboutUs-Company-Profile-Jan-2026.pdf#page=2"
+    },
+    {
+      "title": "星巴克 · 公司发展年表",
+      "url": "https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=2"
+    },
+    {
+      "title": "Starbucks and Boyu Capital Finalize Joint Venture to Accelerate Long Term Growth in China",
+      "url": "https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/"
+    },
+    {
+      "title": "Starbucks Coffee Company - Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+      "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在宝洁、必胜客和 Taco Bell 担任营销或管理职务。"
+    ],
+    [
+      "Chipotle时期",
+      "担任董事长兼 CEO，扩大门店及业务规模。"
+    ],
+    [
+      "2024.09",
+      "接任星巴克董事长兼 CEO。"
+    ],
+    [
+      "此后",
+      "推动 Back to Starbucks 计划，优化门店服务与饮品制作。"
+    ]
+  ],
+  "works": [
+    [
+      "餐饮运营",
+      "统筹点单、制作和取餐环节，减少不同渠道订单互相挤占。"
+    ],
+    [
+      "品牌调整",
+      "在提高服务效率时重新强调手工饮品与店内交流。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "星巴克 · 经营更新",
+      "title": "门店体验与服务调整",
+      "desc": "管理层披露 Back to Starbucks 计划的执行情况。",
+      "url": "https://about.starbucks.com/press/2025/starbucks-reports-q3-fiscal-year-2025-results/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "星巴克董事长兼 CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Niccol.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Phi Delta Theta"
+  },
+  "pic": "portraits/brian-niccol.jpg"
+}

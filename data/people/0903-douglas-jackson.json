@@ -1,0 +1,91 @@
+{
+  "slug": "douglas-jackson",
+  "name": "Douglas Jackson",
+  "zh": "道格拉斯·杰克逊",
+  "role": "创始人和主要董事，从医学工作转入电子支付，2008 年就两项联邦罪名认罪。",
+  "org": "e-gold",
+  "orgZh": "电子黄金 e-gold",
+  "field": "数字支付",
+  "hub": "佛罗里达州",
+  "summary": "杰克逊在行医期间开始写电子黄金账户程序，随后成为 e-gold 的主要负责人。黄金能否兑付与谁有资格经营资金转移，是两件不同的事。公司关停后，账户财产仍需通过民事程序核验和处置。",
+  "oids": [
+    368
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bullion and Bandits: The Improbable Rise and Fall of E-Gold | WIRED",
+      "url": "https://www.wired.com/2009/06/e-gold/"
+    },
+    {
+      "title": "美国司法部 · 2007 年 e-gold 案起诉公告",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2007/egoldIndict.htm"
+    },
+    {
+      "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+      "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+    },
+    {
+      "title": "Pearson · 电子黄金的运营、关停及支付史背景",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780789753243/samplepages/9780789753243.pdf#page=15"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2014 年资产没收与返还",
+      "url": "https://www.justice.gov/archive/usao/md/news/2014/Over56.6MillionForfeitedInE-GoldAccountsInvolvedInCriminalOffenses.html"
+    },
+    {
+      "title": "美国司法部 · 2008 年公司及董事各自认罪的内容",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/egoldPlea.pdf#page=1"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2012 年账户处置裁定",
+      "url": "https://www.justice.gov/archive/usao/md/news/2012/Morethan10.8MillioninE-GoldAccountsTraceabletoCriminalOffensestoBeForfeiteda2012_template.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "一边行医一边着手开发电子黄金系统。"
+    ],
+    [
+      "2007.04",
+      "与公司及其他董事一道受到美国联邦起诉。"
+    ],
+    [
+      "2008.07.21",
+      "就合谋洗钱和无证经营资金转移业务认罪。"
+    ],
+    [
+      "2008.11",
+      "获判 36 个月监督，含六个月居家限制，并须完成社区服务。"
+    ],
+    [
+      "2009",
+      "电子黄金业务停止运营。"
+    ]
+  ],
+  "works": [
+    [
+      "电子账户",
+      "尝试在网上记录有黄金支持的余额。"
+    ],
+    [
+      "支付合规",
+      "个人认罪和账户持有人财产返还分属不同程序。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2008 · 专访报道",
+      "title": "从临床工作到开发电子黄金",
+      "desc": "《连线》追溯项目缘起、执法争议和首席负责人的判罚。",
+      "url": "https://www.wired.com/2009/06/e-gold/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "早期数字支付、监管",
+  "headline": "e-gold 创始人、原董事",
+  "direct": 5
+}

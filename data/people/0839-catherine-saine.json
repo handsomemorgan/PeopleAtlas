@@ -1,0 +1,151 @@
+{
+  "slug": "catherine-saine",
+  "name": "Catherine Saine",
+  "zh": "凯瑟琳·塞恩",
+  "role": "发展与运营副总裁，从项目在 Mila 孵化时就参与组织建设。",
+  "org": "LawZero",
+  "orgZh": "零律人工智能研究机构",
+  "field": "人工智能",
+  "hub": "蒙特利尔",
+  "summary": "塞恩最早是律师，后来接触过管理咨询、演出制作和气候科技加速器。她在 Mila 负责首席执行官的战略项目，LawZero 尚在院内孵化时就已加入筹备，独立后继续负责发展与运营。",
+  "oids": [
+    122,
+    120
+  ],
+  "other": [
+    "Mila"
+  ],
+  "sources": [
+    {
+      "title": "Catherine Saine | LawZero",
+      "url": "https://lawzero.org/en/team/catherine-saine"
+    },
+    {
+      "title": "Catherine Saine | LoiZéro",
+      "url": "https://lawzero.org/fr/equipe/catherine-saine"
+    },
+    {
+      "title": "Yoshua Bengio Launches LawZero: A New Nonprofit Advancing Safe-by-Design AI | LawZero",
+      "url": "https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai"
+    },
+    {
+      "title": "Yoshua Bengio | LawZero",
+      "url": "https://lawzero.org/en/team/yoshua-bengio"
+    },
+    {
+      "title": "LawZero Receives Grant to Develop Safe-by-Design AI Systems That Can Improve Scientific Disc…",
+      "url": "https://lawzero.org/en/news/lawzero-receives-grant-develop-safe-design-ai-systems-can-improve-scientific-discovery"
+    },
+    {
+      "title": "An AI that Predicts but has no Hidden Agenda: LawZero Lays out a Formal Safety Case for its…",
+      "url": "https://lawzero.org/en/news/ai-predicts-has-no-hidden-agenda-lawzero-lays-out-formal-safety-case-its-scientist-ai"
+    },
+    {
+      "title": "Research | LawZero",
+      "url": "https://lawzero.org/en/research"
+    },
+    {
+      "title": "Joumana Ghosn | LawZero",
+      "url": "https://lawzero.org/en/team/joumana-ghosn"
+    },
+    {
+      "title": "Sam Ramadori | LawZero",
+      "url": "https://lawzero.org/en/team/sam-ramadori"
+    },
+    {
+      "title": "LawZero Appoints 7 Global Leaders, Including Top AI and Business Figures as well as a Former…",
+      "url": "https://lawzero.org/en/news/lawzero-appoints-7-global-leaders-including-top-ai-and-business-figures-well-former-head"
+    },
+    {
+      "title": "The Scientist AI: Safe by Design, by Not Desiring | LawZero",
+      "url": "https://lawzero.org/en/publication/scientist-ai-safe-design-not-desiring"
+    },
+    {
+      "title": "LawZero receives a commitment of up to $300M in joint funding from Canada and Germany | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany"
+    },
+    {
+      "title": "LawZero receives additional funding from Coefficient Giving | LawZero",
+      "url": "https://lawzero.org/en/news/lawzero-receives-additional-funding-coefficient-giving"
+    },
+    {
+      "title": "About Mila | Mila",
+      "url": "https://mila.quebec/en/about/about-mila"
+    },
+    {
+      "title": "Facebook invests over $7M U.S. in MILA and AI research in Montreal | Mila",
+      "url": "https://mila.quebec/en/news/facebook-invests-over-7m-us-in-mila-and-ai-research-in-montreal"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "Mila appoints Joumana Ghosn as Director - Technology Transfer | Mila",
+      "url": "https://mila.quebec/en/news/mila-appoints-joumana-ghosn-as-director-technology-transfer"
+    },
+    {
+      "title": "A Neural Probabilistic Language Model",
+      "url": "https://www.jmlr.org/papers/v3/bengio03a.html"
+    },
+    {
+      "title": "Télé-Québec and Mila Join Forces to Harness AI in the Service of Quebec Culture | Mila",
+      "url": "https://mila.quebec/en/news/tele-quebec-and-mila-join-forces-to-harness-ai-in-the-service-of-quebec-culture"
+    }
+  ],
+  "timeline": [
+    [
+      "求学",
+      "在麦吉尔大学完成人文和法律训练。"
+    ],
+    [
+      "职业起点",
+      "在诺顿罗氏律师事务所执业。"
+    ],
+    [
+      "其后",
+      "在咨询公司、太阳马戏团和气候科技加速器 Cycle Momentum 担任商业职务。"
+    ],
+    [
+      "在Mila期间",
+      "为首席执行官负责战略计划，参与孵化 LawZero。"
+    ],
+    [
+      "在LawZero",
+      "出任发展与运营副总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "谈判与创业辅导",
+      "在麦吉尔大学讲授过谈判策略，为创业加速器中的团队提供指导。"
+    ],
+    [
+      "非营利机构运营",
+      "从院内项目筹备转入独立研究机构的运营工作，同时担任蒙特利尔公共市场组织董事。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "官方简历",
+      "title": "从 Mila 到 LawZero",
+      "desc": "研究机构记录其在孵化、战略项目、谈判教学与机构运营中的职责。",
+      "url": "https://lawzero.org/en/team/catherine-saine",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "麦吉尔大学荣誉文学学士、民法学士及 JD 法律学位。",
+  "focus": "机构发展、谈判、非营利组织运营",
+  "headline": "LawZero 发展与运营副总裁",
+  "direct": 2
+}

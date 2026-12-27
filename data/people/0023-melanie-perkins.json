@@ -1,0 +1,72 @@
+{
+  "name": "Melanie Perkins",
+  "zh": "梅拉妮·珀金斯",
+  "hub": "悉尼",
+  "org": "Canva",
+  "orgZh": "可画",
+  "role": "联合创始人兼首席执行官",
+  "field": "软件",
+  "summary": "她先从学校年鉴制作软件验证在线设计需求，再将模板、素材和协作工具推广到更广泛的使用者。",
+  "education": "在西澳大学就读，求学期间教授同学使用设计软件。",
+  "focus": "与 Cliff Obrecht 在珀斯推出 Fusion Books，把学校制作年鉴的漫长过程移到浏览器中。之后与 Cameron Adams 共同创立 Canva，在同一个产品中提供编辑、协作、分享与印刷，逐步拓展企业用户。",
+  "timeline": [
+    [
+      "2007",
+      "开始运营 Fusion Books。"
+    ],
+    [
+      "2012",
+      "与两位合伙人创办 Canva。"
+    ],
+    [
+      "2013",
+      "正式向公众推出在线设计工具。"
+    ],
+    [
+      "2022",
+      "发布 Visual Worksuite。"
+    ]
+  ],
+  "works": [
+    [
+      "Fusion Books",
+      "让师生通过网页合作完成从排版到印刷的年鉴项目。"
+    ],
+    [
+      "Canva",
+      "用拖放编辑和模板降低制作演示文稿、海报及社交图片的门槛。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Melanie Perkins & Cliff Obrecht - Canva Newsroom",
+      "url": "https://www.canva.com/newsroom/news/author/melanie-cliff/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "维基百科 · 梅拉妮·珀金斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Perkins"
+    }
+  ],
+  "other": [
+    "Fusion Books"
+  ],
+  "slug": "melanie-perkins",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:M_Perkins.jpg",
+    "license": "CC BY-SA 2.0",
+    "by": "Melanie Perkins",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "pic": "portraits/melanie-perkins.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    66,
+    67
+  ],
+  "photo": null
+}

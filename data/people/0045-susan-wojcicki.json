@@ -1,0 +1,83 @@
+{
+  "name": "Susan Wojcicki",
+  "zh": "苏珊·沃西基",
+  "hub": "硅谷",
+  "org": "YouTube",
+  "orgZh": "优兔",
+  "role": "已故前首席执行官",
+  "field": "互联网",
+  "summary": "她是 Google 早期员工之一，从广告产品走向视频平台管理，曾推动公司收购 YouTube。",
+  "education": "哈佛大学历史与文学学士，加州大学圣克鲁兹分校经济学硕士，UCLA 安德森商学院 MBA。",
+  "focus": "1998 年把自家车库租给两位创业者，次年成为 Google 的早期营销负责人。之后参与 AdSense 等产品发展。执掌 YouTube 时，平台拓展创作者分成、音乐订阅、电视服务和短视频。",
+  "timeline": [
+    [
+      "1999",
+      "加入 Google。"
+    ],
+    [
+      "2006",
+      "支持 Google 收购 YouTube。"
+    ],
+    [
+      "2014",
+      "出任 YouTube CEO。"
+    ],
+    [
+      "2023",
+      "卸任并由 Neal Mohan 接棒。"
+    ],
+    [
+      "2024",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "AdSense",
+      "参与发展面向网站发布者的广告产品。"
+    ],
+    [
+      "YouTube Premium",
+      "在广告之外开发以会员订阅为基础的业务。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "An incredible life and career",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/an-incredible-life-and-career/"
+    },
+    {
+      "title": "Tech industry leader and UC Santa Cruz alumna Susan Wojcicki dies at 56 - News",
+      "url": "https://news.ucsc.edu/2024/08/susan-wojcicki-memoriam"
+    },
+    {
+      "title": "Susan Wojcicki (’98) | UCLA Anderson School of Management",
+      "url": "https://www.anderson.ucla.edu/alumni/susan-wojcicki-98"
+    },
+    {
+      "title": "维基百科 · 苏珊·沃西基生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Susan_Wojcicki"
+    }
+  ],
+  "other": [
+    "Google",
+    "Intel"
+  ],
+  "slug": "susan-wojcicki",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Susan_Wojcicki_(29393944130)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "TechCrunch",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/susan-wojcicki.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    105,
+    25,
+    54
+  ],
+  "photo": null,
+  "deceased": true
+}

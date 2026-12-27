@@ -1,0 +1,150 @@
+{
+  "id": 331,
+  "name": "StoneCo",
+  "zh": "Stone 巴西支付",
+  "other": [],
+  "hub": "south",
+  "city": "圣保罗",
+  "field": "商户支付",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从刷卡机走到商户的后台",
+  "story": "巴西小商户既需要刷卡和结算，也要对账、管库存和处理周转资金。Stone 以收单终端和本地服务建立客户关系，随后买入零售软件公司 Linx。几年后出售这块软件资产，反映了支付平台在自建、并购与业务聚焦之间的选择。",
+  "refs": [
+    {
+      "title": "StoneCo · 2021 年度 20-F，收单服务与 Linx 整合",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000162828022011534/stne-20211231.htm"
+    },
+    {
+      "title": "StoneCo · 2025 年度 20-F 及 2026 年管理团队调整",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000207097926000170/stne-20251231.htm"
+    },
+    {
+      "title": "FAQ - Stone CO IR",
+      "url": "https://investors.stone.co/investor-services/faq/"
+    },
+    {
+      "title": "About - Stone CO IR",
+      "url": "https://investors.stone.co/about-us/about/?section=purpose"
+    },
+    {
+      "title": "Executive Officers - Stone CO IR",
+      "url": "https://investors.stone.co/governance/executive-officers/"
+    },
+    {
+      "title": "Key Risk Factors - Stone CO IR",
+      "url": "https://investors.stone.co/about-us/key-risk-factors/"
+    },
+    {
+      "title": "André Street deixa a Stone, derrubando o papel e ofuscando ‘beat’ no resultado - Brazil Journal",
+      "url": "https://braziljournal.com/andre-street-deixa-a-stone-derrubando-o-papel-e-ofuscando-beat-no-resultado"
+    },
+    {
+      "title": "StoneCo · 2018 年招股书",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000119312518309043/d580263d424b4.htm"
+    },
+    {
+      "title": "StoneCo Announces Successful Closing of Linx Sale | Nasdaq",
+      "url": "https://www.nasdaq.com/press-release/stoneco-announces-successful-closing-linx-sale-2026-02-27"
+    },
+    {
+      "title": "StoneCo Announces Mateus Scherer as new CFO, Change in Role of our President Augusto Lins an…",
+      "url": "https://www.globenewswire.com/fr/news-release/2023/05/26/2677399/0/en/stoneco-announces-mateus-scherer-as-new-cfo-change-in-role-of-our-president-augusto-lins-and-split-of-board-committees.html"
+    }
+  ],
+  "links": [
+    325,
+    326,
+    332,
+    295,
+    314
+  ],
+  "metric": "2021 年收购 Linx，2026 年退出",
+  "cast": [
+    {
+      "slug": "mateus-scherer-schwening",
+      "kind": "*",
+      "role": "从财务管理岗位走向 CEO，负责软件资产出售后的经营执行与支付业务发展。"
+    },
+    {
+      "slug": "andre-street",
+      "kind": "^",
+      "role": "联合创始人，曾创办支付网关 Braspag，后来推动建立独立收单平台，2024 年卸任董事长。"
+    },
+    {
+      "slug": "diego-ventura-salgado",
+      "kind": "+",
+      "role": "首席财务官兼投资者关系负责人，负责财务披露与市场沟通。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "创业团队开始构想一套服务巴西商家的独立支付方案。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "收单业务主体开始运营，在线下商户发展银行卡支付服务。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "10 月 25 日公开上市，代码 STNE。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "收购 Linx，扩充零售管理软件业务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "谢勒出任 CFO 及投资者关系负责人。",
+      "refs": [
+        2,
+        10
+      ]
+    },
+    {
+      "date": "2024.03",
+      "text": "联合创始人斯特里特宣布卸任董事长并退出董事会。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "评估软件部门后，宣布出售 Linx 等相关资产。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "完成 Linx 相关资产出售，公司披露已不再持有其权益。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "谢勒接任 CEO，主管资金管理的萨尔加多接手财务和投资者关系。",
+      "refs": [
+        2,
+        5
+      ]
+    }
+  ]
+}

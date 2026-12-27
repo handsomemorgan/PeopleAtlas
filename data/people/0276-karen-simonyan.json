@@ -1,0 +1,400 @@
+{
+  "slug": "karen-simonyan",
+  "name": "Karén Simonyan",
+  "zh": "卡伦·西蒙尼扬",
+  "role": "联合创始人、前首席科学家，带领模型研发，后随团队转入微软。",
+  "org": "Inflection AI",
+  "orgZh": "拐点人工智能",
+  "field": "对话式人工智能",
+  "hub": "帕洛阿尔托",
+  "summary": "西蒙尼扬在牛津研究图像和视频识别，与安德鲁·齐瑟曼共同发表 VGG 网络论文。此后他的工作从视觉模型扩展到博弈、语音和蛋白质结构预测。与苏莱曼创办 Inflection 后，两人又一起转到微软人工智能部门。",
+  "oids": [
+    192,
+    51,
+    208,
+    22
+  ],
+  "other": [
+    "Microsoft",
+    "Microsoft AI",
+    "Google DeepMind"
+  ],
+  "sources": [
+    {
+      "title": "Karen Simonyan",
+      "url": "https://www.robots.ox.ac.uk/~karen/"
+    },
+    {
+      "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+      "url": "https://arxiv.org/abs/1409.1556"
+    },
+    {
+      "title": "Two-Stream Convolutional Networks for Action Recognition in Videos",
+      "url": "https://arxiv.org/abs/1406.2199"
+    },
+    {
+      "title": "Microsoft names DeepMind co-founder and former Google exec as its new CEO of AI – GeekWire",
+      "url": "https://www.geekwire.com/2024/microsoft-names-deepmind-co-founder-and-former-google-exec-as-its-new-ceo-of-ai/"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Summary of phase 1 decision",
+      "url": "https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf#page=1"
+    },
+    {
+      "title": "Inflection AI CEO says it's done trying to make next-generation AI models | TechCrunch",
+      "url": "https://techcrunch.com/2024/11/26/inflection-ceo-says-its-done-competing-to-make-next-generation-ai-models/"
+    },
+    {
+      "title": "Full text decision",
+      "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+    },
+    {
+      "title": "Inflection AI | Blog",
+      "url": "https://inflection.ai/blog"
+    },
+    {
+      "title": "Inflection AI | About",
+      "url": "https://inflection.ai/about"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "Introducing Pi, Your Personal AI",
+      "url": "https://inflection.ai/blog/pi"
+    },
+    {
+      "title": "Bringing Agentic Workflows into Inflection for Enterprise",
+      "url": "https://inflection.ai/blog/agentic"
+    },
+    {
+      "title": "Porting Inflection AI’s Inference Stack to Intel Gaudi: Lessons Learned",
+      "url": "https://inflection.ai/blog/porting-inflection-ai-s-inference-stack-to-intel-gaudi-lessons-learned"
+    },
+    {
+      "title": "Open Safety Data for the Next Generation of Personal Intelligence",
+      "url": "https://inflection.ai/blog/open-safety-data-for-the-next-generation-of-personal-intelligence"
+    },
+    {
+      "title": "Building Inflection AI’s Multi-Speaker Capabilities with NVIDIA Nemotron Speech Open Models",
+      "url": "https://inflection.ai/blog/building-inflection-ais-multi-speaker-capabilities-with-nvidia-nemotron-speech-open-models"
+    },
+    {
+      "title": "Where Synthetic Users Fail: Things the Internet doesn't know and Politics",
+      "url": "https://inflection.ai/blog/where-synthetic-users-fail"
+    },
+    {
+      "title": "Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of…",
+      "url": "https://inflection.ai/blog/training-nvidia-nemotron-3-super-safety"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    },
+    {
+      "title": "Microsoft Introduces a More Personalized Copilot with Voice and Vision Features - Source Asia",
+      "url": "https://news.microsoft.com/source/asia/2024/10/09/microsoft-introduces-a-more-personalized-copilot-with-voice-and-vision-features/"
+    },
+    {
+      "title": "Two in-house models in support of our mission | Microsoft AI",
+      "url": "https://microsoft.ai/news/two-new-in-house-models/"
+    },
+    {
+      "title": "Announcing 3 new world class MAI models, available in Foundry | Microsoft AI",
+      "url": "https://microsoft.ai/news/today-were-announcing-3-new-world-class-mai-models-available-in-foundry/"
+    },
+    {
+      "title": "Introducing MAI Thinking 1 | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-thinking-1/"
+    },
+    {
+      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7/"
+    },
+    {
+      "title": "About Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/about/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "AlphaGo — Google DeepMind",
+      "url": "https://deepmind.google/research/alphago/"
+    },
+    {
+      "title": "AlphaFold: Using AI for scientific discovery — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+    },
+    {
+      "title": "AlphaFold — Google DeepMind",
+      "url": "https://deepmind.google/science/alphafold/"
+    },
+    {
+      "title": "The Nobel Prize in Chemistry 2024",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+      "url": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+      "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+    },
+    {
+      "title": "Slush",
+      "url": "https://slush.org/past-speakers/arthur-mensch"
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "title": "Gemini Deep Think: Redefining the Future of Scientific Research — Google DeepMind",
+      "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
+    },
+    {
+      "title": "AlphaGenome Atlas: Molecular predictions for 9 Billion human DNA variants — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    },
+    {
+      "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the In…",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+      "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+    },
+    {
+      "title": "Acclaimed Neuroscientist and Google DeepMind founder wins Royal Society Mullard Award | Roya…",
+      "url": "https://royalsociety.org/news/2014/acclaimed-neuroscientist-and-google-deepmind-founder-wins-royal-society-mullard-award/"
+    },
+    {
+      "title": "Introducing Gemini: Google’s most capable AI model yet",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    },
+    {
+      "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+    },
+    {
+      "title": "Gemini 4 Argon - Model Card — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation — Google DeepMind",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    }
+  ],
+  "timeline": [
+    [
+      "2014",
+      "与齐瑟曼发表视频双流网络和深层卷积网络两项研究。"
+    ],
+    [
+      "DeepMind",
+      "参与 AlphaZero、WaveNet、AlphaFold 等项目。"
+    ],
+    [
+      "2022",
+      "联合创办 Inflection AI，任首席科学家。"
+    ],
+    [
+      "2024.03",
+      "加入新设立的 Microsoft AI，任首席科学家。"
+    ]
+  ],
+  "works": [
+    [
+      "VGG网络",
+      "反复使用小尺寸卷积核，在相近设计下比较增加网络深度对图像识别的作用。"
+    ],
+    [
+      "双流网络",
+      "将画面外观和连续帧之间的运动分开建模，再综合判断视频中的动作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 合著论文",
+      "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+      "desc": "用相似的小卷积核搭建不同深度的网络，比较它们在大规模图像识别任务上的表现。",
+      "url": "https://arxiv.org/abs/1409.1556",
+      "together": []
+    },
+    {
+      "type": "2014 · 合著论文",
+      "title": "Two-Stream Convolutional Networks for Action Recognition in Videos",
+      "desc": "让一条网络看单帧图像，另一条网络看运动信息，组合后识别视频中的动作。",
+      "url": "https://arxiv.org/abs/1406.2199",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Microsoft AI 首席科学家、Inflection AI 联合创始人",
+  "direct": 5
+}

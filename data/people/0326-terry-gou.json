@@ -1,0 +1,133 @@
+{
+  "slug": "terry-gou",
+  "name": "Terry Gou",
+  "zh": "郭台铭",
+  "role": "创办鸿海，从零部件制造扩张到全球电子代工，并组织夏普交易，2019 年交棒。",
+  "org": "Foxconn",
+  "orgZh": "鸿海精密 · 富士康",
+  "field": "电子制造",
+  "hub": "新北 · 深圳",
+  "summary": "郭台铭用新台币十万元创办鸿海，从零部件制造扩展到电脑系统与电子产品代工。与夏普结盟、推动工业富联上市之后，他先交出集团董事长职位，四年后再辞去董事。",
+  "oids": [
+    307
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "创办人 - 富泰华工业(深圳)有限公司",
+      "url": "https://www.foxconn.com/zh-cn/about/group-profile/founder"
+    },
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.foxconn.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "鴻海科技集團聲明 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/press-center/events/csr-events/1105"
+    },
+    {
+      "title": "董事長 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/chairman-of-the-board"
+    },
+    {
+      "title": "Hon Hai Debuts Three Self-Developed Electric Vehicle Models - Hon Hai Technology Group",
+      "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/694"
+    },
+    {
+      "title": "2011SER年报英文版9.20.indd",
+      "url": "https://www.foxconn.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E8%8B%B1%E6%96%87%E7%89%88/2011%20CSR%20report.pdf#page=7"
+    },
+    {
+      "title": "Notice Regarding Executive Personnel Change (PDF:145KB)",
+      "url": "https://global.sharp/corporate/ir/topics/pdf/160813-2.pdf#page=1"
+    },
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "2011SER年报中文版7.9.indd",
+      "url": "https://www.honhai.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E7%B9%81%E4%B8%AD%E7%89%88/2011CSR%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=7"
+    },
+    {
+      "title": "鴻海2026年第三季與前九月累計營收、毛利、營業利益及淨利均創同期新高！ 展望第四季與全年皆強勁成長！AI需求強勁 ICT審慎樂觀 看好2027年！ - Grupo de tecnol…",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153"
+    },
+    {
+      "title": "Foxconn Builds AI Factory in Partnership With Taiwan and NVIDIA | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/foxconn-ai-factory-tsmc-taiwan-nvidia"
+    },
+    {
+      "title": "关于富士康工业互联网股份有限公司人民币普通股股票上市交易的公告 | 上海证券交易所",
+      "url": "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20180606_4567850.shtml"
+    }
+  ],
+  "timeline": [
+    [
+      "1974",
+      "在台湾创办鸿海。"
+    ],
+    [
+      "1988",
+      "在深圳发展大陆制造业务。"
+    ],
+    [
+      "1994",
+      "刘扬伟创办的 Young Micro 并入鸿海，集团由零部件向电脑系统拓展。"
+    ],
+    [
+      "2006",
+      "启动永龄与鸿海合作的课后教育计划，2015 年开放一批学习教材。"
+    ],
+    [
+      "2007",
+      "邀请刘扬伟加入集团担任董事长特别助理。"
+    ],
+    [
+      "2016",
+      "鸿海与夏普结盟，投资方完成注资。"
+    ],
+    [
+      "2018",
+      "旗下工业富联在上海证券交易所挂牌。"
+    ],
+    [
+      "2019",
+      "卸任鸿海董事长，刘扬伟于 7 月接任。"
+    ],
+    [
+      "2023.09",
+      "辞去鸿海董事职务。"
+    ]
+  ],
+  "works": [
+    [
+      "制造网络",
+      "大批量电子产品上市时，制造方需要在很短时间内协调模具、零件和装配工厂。鸿海把这些环节与整机生产集中到同一网络。"
+    ],
+    [
+      "教育项目",
+      "通过永龄基金会和鸿海支持课后学习与奖学金，课后项目面向教育资源不足地区的学童。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 公司声明",
+      "title": "创办人辞任鸿海董事",
+      "desc": "鸿海说明郭台铭辞任普通董事的时间和对董事会席位的影响，与 2019 年交接董事长职位分开记录。",
+      "url": "https://www.honhai.com/zh-tw/press-center/events/csr-events/1105",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "鸿海科技集团创办人、原董事长",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Terry_Gou.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "dilmarousseff"
+  },
+  "pic": "portraits/terry-gou.jpg"
+}

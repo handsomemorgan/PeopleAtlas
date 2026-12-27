@@ -1,0 +1,327 @@
+{
+  "id": 82,
+  "name": "Amazon",
+  "zh": "亚马逊",
+  "other": [
+    "AWS 云"
+  ],
+  "hub": "pacific",
+  "city": "西雅图",
+  "field": "电子商务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家网上书店怎样同时经营仓库和云",
+  "story": "书有标准编号，品种又远超一家门店能陈列的范围，适合从网上销售。亚马逊后来允许第三方卖家使用同一商品页面，再把支付、仓储和配送提供给他们。内部团队对服务器资源的共同需求则催生了另一种按使用量付费的生意。",
+  "refs": [
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    }
+  ],
+  "links": [
+    83,
+    174,
+    175,
+    176,
+    53,
+    63,
+    301,
+    168,
+    265,
+    266,
+    51,
+    300,
+    245,
+    333,
+    231,
+    151,
+    326,
+    126,
+    131,
+    142,
+    350,
+    359,
+    354,
+    347,
+    14
+  ],
+  "metric": "2021 年 · 从云业务负责人到集团 CEO",
+  "cast": [
+    {
+      "slug": "jeff-bezos",
+      "kind": "*",
+      "role": "创始人、执行董事长，主导早期品类选择、第三方市场和物流投入。"
+    },
+    {
+      "slug": "andy-jassy",
+      "kind": "*",
+      "role": "创建并长期领导 AWS，2021 年接手整个集团，统筹零售、云与配送网络。"
+    },
+    {
+      "slug": "john-doerr",
+      "kind": "?",
+      "role": "通过凯鹏华盈参与早期投资和董事会建设，协助公司招募经营人才。"
+    },
+    {
+      "slug": "matt-garman",
+      "kind": "+",
+      "role": "从云计算产品与销售起步，后领导集团旗下 AWS。"
+    },
+    {
+      "slug": "james-gosling",
+      "kind": "-",
+      "role": "在亚马逊任杰出工程师，任职七年后宣布退休。"
+    },
+    {
+      "slug": "adam-selipsky",
+      "kind": "-",
+      "role": "2005 年开始发展 AWS 客户服务，2021 年回到亚马逊担任 AWS 负责人。"
+    },
+    {
+      "slug": "greg-hart",
+      "kind": "-",
+      "role": "参与创立 Alexa、Echo 并领导 Prime Video，曾任贝索斯技术顾问。"
+    },
+    {
+      "slug": "dave-limp",
+      "kind": "^",
+      "role": "任设备与服务高级副总裁，管理 Alexa、Kindle 和低轨卫星等业务。"
+    },
+    {
+      "slug": "sachin-bansal",
+      "kind": "-",
+      "role": "创业前曾任职亚马逊印度，和宾尼·班萨尔在此共事。"
+    },
+    {
+      "slug": "binny-bansal",
+      "kind": "-",
+      "role": "曾在亚马逊印度从事软件开发，与同事萨钦·班萨尔共同创办 Flipkart。"
+    },
+    {
+      "slug": "gaurav-anand",
+      "kind": "-",
+      "role": "2007 至 2014 年间在北美和国际零售、云服务与支付业务任财务职务，后来进入 Coupang。"
+    },
+    {
+      "slug": "clay-magouyrk",
+      "kind": "-",
+      "role": "2014 年加入甲骨文前，在亚马逊及其云服务部门工作约六年。"
+    },
+    {
+      "slug": "john-overdeck",
+      "kind": "-",
+      "role": "曾任贝索斯的技术助理和公司副总裁，后来带领团队改进推荐与客户系统。"
+    },
+    {
+      "slug": "rohit-prasad",
+      "kind": "-",
+      "role": "2013 年加入，带领 Alexa 的机器学习团队，后来负责通用人工智能及 Nova 模型业务。"
+    },
+    {
+      "slug": "joseph-park",
+      "kind": "-",
+      "role": "参与开创亚马逊的广告业务，并负责新产品开发。"
+    },
+    {
+      "slug": "anthony-bay",
+      "kind": "-",
+      "role": "担任全球视频业务负责人，经营订阅与单次购买服务。"
+    },
+    {
+      "slug": "dan-lewis",
+      "kind": "-",
+      "role": "在创办卡车货运平台 Convoy 之前曾任职亚马逊。"
+    },
+    {
+      "slug": "grant-goodale",
+      "kind": "-",
+      "role": "加入亚马逊工作后与同事刘易斯合作创办 Convoy。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "贝索斯离开 D. E. Shaw，在西雅图地区创办公司。",
+      "refs": [
+        6,
+        8,
+        21
+      ]
+    },
+    {
+      "date": "1995.07",
+      "text": "网上书店开门营业，用户开始通过网站检索和订购图书。",
+      "refs": [
+        2,
+        21
+      ]
+    },
+    {
+      "date": "1997.05.15",
+      "text": "在纳斯达克上市，发行价为拆股前每股 18 美元。",
+      "refs": [
+        21
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "推出 Marketplace，让其他卖家在亚马逊商品页参与销售。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2005.02",
+      "text": "推出 Prime 会员。早期年费 79 美元，符合条件的订单可不限次数使用两日送达服务。",
+      "refs": [
+        22
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "AWS 相继开放 S3 和 EC2。开发者开始按需租用与亚马逊网店分开计价的存储和计算服务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2006.09.19",
+      "text": "推出 Fulfillment by Amazon。外部商家可以把货物送入亚马逊仓库，委托平台完成打包发货。",
+      "refs": [
+        23
+      ]
+    },
+    {
+      "date": "2017.08",
+      "text": "收购 Whole Foods，把零售与配送延伸到生鲜门店。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021.07",
+      "text": "贝索斯转任执行董事长，AWS 负责人安迪·贾西接任 CEO。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2026.10.29",
+      "text": "公布第三季度净销售额 2,019 亿美元，同比增长 12%。其中 AWS 为 460 亿美元，增速高于集团整体。",
+      "refs": [
+        24
+      ]
+    }
+  ]
+}

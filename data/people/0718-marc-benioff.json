@@ -1,0 +1,237 @@
+{
+  "slug": "marc-benioff",
+  "name": "Marc Benioff",
+  "zh": "马克·贝尼奥夫",
+  "role": "联合创始人、董事长兼 CEO，从甲骨文离职后推动 CRM 按订阅交付，主导多次大型并购。",
+  "org": "Salesforce",
+  "orgZh": "赛富时",
+  "field": "企业软件",
+  "hub": "旧金山",
+  "summary": "马克·贝尼奥夫在甲骨文工作十三年后创办 Salesforce，尝试让销售人员直接从浏览器使用客户管理软件。按订阅收费使厂商必须持续维持可用性和客户续约。随后他通过应用市场和并购，把业务从销售记录扩展到数据分析、团队协作和智能体服务。",
+  "oids": [
+    278,
+    69,
+    277
+  ],
+  "other": [
+    "Time",
+    "Oracle"
+  ],
+  "sources": [
+    {
+      "title": "Marc Benioff - MIT Initiative on the Digital Economy",
+      "url": "https://ide.mit.edu/people/marc-benioff/"
+    },
+    {
+      "title": "Marc Benioff Bio | Salesforce",
+      "url": "https://www.salesforce.com/company/marc-benioff-bio/"
+    },
+    {
+      "title": "The History of Salesforce - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/the-history-of-salesforce/"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Salesforce Acquisitions - 2021 - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-acquisitions/"
+    },
+    {
+      "title": "Salesforce Delivers Record Fourth Quarter Fiscal 2026 Results - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/"
+    },
+    {
+      "title": "Salesforce's First 25 Years: Blazing a Trail to the #1 AI CRM - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/25th-birthday-feature/"
+    },
+    {
+      "title": "Salesforce.com, Inc. - Governance - Executive Management",
+      "url": "https://investor.salesforce.com/governance/executive-management/"
+    },
+    {
+      "title": "Parker Harris, Co-Founder, Advisor to the CEO - Salesforce",
+      "url": "https://www.salesforce.com/news/parker-harris-headshot-2017/"
+    },
+    {
+      "title": "Salesforce 投资者问答 · 首次公开发行",
+      "url": "https://investor.salesforce.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Microsoft Word - Bio_HooiLing_v1_1 Feb 2018.docx",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-hooiling.pdf#page=1"
+    },
+    {
+      "title": "Grab co-founder joins NUS Board",
+      "url": "https://news.nus.edu.sg/grab-co-founder-joins-nus-board/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Tableau - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2019/08/01/salesforce-completes-acquisition-of-tableau/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Slack - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+    },
+    {
+      "title": "The Story Of An Experiment: TIME'S MILESTONES",
+      "url": "https://time.com/archive/6790755/the-story-of-an-experiment-times-milestones/"
+    },
+    {
+      "title": "The Impact of TIME’s First Cover",
+      "url": "https://time.com/collections/a-century-of-impact/6257019/first-issue-time-magazine/"
+    },
+    {
+      "title": "About Us - TIME",
+      "url": "https://time.com/about-time/"
+    },
+    {
+      "title": "A History: The Time Of Our Lives - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C987916-6%2C00.html"
+    },
+    {
+      "title": "Meredith Finalizes Sale Of TIME Media Brand To Marc And Lynne Benioff",
+      "url": "https://www.prnewswire.com/news-releases/meredith-finalizes-sale-of-time-media-brand-to-marc-and-lynne-benioff-300741709.html"
+    },
+    {
+      "title": "Michael Moritz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/michael-moritz"
+    },
+    {
+      "title": "Strategic Content Partnership with TIME | OpenAI",
+      "url": "https://openai.com/index/strategic-content-partnership-with-time/"
+    },
+    {
+      "title": "TIME · 2026 年度人物专题",
+      "url": "https://time.com/poy/"
+    },
+    {
+      "title": "The Paradox at the Heart of AI's Future",
+      "url": "https://time.com/article/2026/12/21/ai-industry-backlash-future/"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "1986",
+      "获南加州大学商科本科学位，后在甲骨文任职。"
+    ],
+    [
+      "1999",
+      "在旧金山联合创办 Salesforce。"
+    ],
+    [
+      "2001",
+      "出任首席执行官。"
+    ],
+    [
+      "2004",
+      "带领公司在纽约证券交易所上市。"
+    ],
+    [
+      "2005",
+      "推出 AppExchange 应用市场。"
+    ],
+    [
+      "2019",
+      "完成对 Tableau 的收购。"
+    ],
+    [
+      "2021",
+      "收购 Slack。"
+    ],
+    [
+      "2026财年",
+      "公司公布全年收入 415 亿美元，并披露 Agentforce 业务进展。"
+    ]
+  ],
+  "works": [
+    [
+      "订阅软件",
+      "把原先由客户各自安装、升级的软件集中到云端运行，客户持续付费，厂商统一维护。"
+    ],
+    [
+      "公益投入",
+      "与妻子共同支持加州大学旧金山分校儿童医院及住房与无家可归问题研究。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "公司史 · Salesforce",
+      "title": "Salesforce 创业二十五年",
+      "desc": "把软件订阅、平台工具、应用市场和后续并购放在同一条产品线上阅读。",
+      "url": "https://www.salesforce.com/news/stories/25th-birthday-feature/",
+      "together": [
+        "parker-harris"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "南加州大学工商管理理学学士。",
+  "headline": "Salesforce 联合创始人、董事长兼首席执行官",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Marc_Benioff.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Salesforce."
+  },
+  "pic": "portraits/marc-benioff.jpg"
+}

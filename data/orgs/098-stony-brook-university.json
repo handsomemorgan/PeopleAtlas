@@ -1,0 +1,124 @@
+{
+  "id": 98,
+  "name": "Stony Brook University",
+  "zh": "石溪大学",
+  "other": [],
+  "hub": "orbit",
+  "city": "长岛",
+  "field": "高等教育",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从培养中学教师到运营国家实验室",
+  "story": "学校最早在长岛培养数学和科学教师。迁校后，新的研究团队、计算设施和临床学科陆续汇合。与布鲁克海文国家实验室的管理合作让教师和学生接触大型装置。曾领导数学系的西蒙斯后来又通过基金会为学校建立长期捐赠资产。",
+  "refs": [
+    {
+      "title": "Stony Brook University History | From 1957 to Today",
+      "url": "https://www.stonybrook.edu/about/history/"
+    },
+    {
+      "title": "About - BNL History | BNL | Stony Brook University",
+      "url": "https://www.stonybrook.edu/bnl/about/"
+    },
+    {
+      "title": "Past Presidents | Office of the President",
+      "url": "https://www.stonybrook.edu/pres/about/past.html"
+    },
+    {
+      "title": "Jim Simons, the Mathematician",
+      "url": "https://www.math.stonybrook.edu/sites/default/files/JimSimonstheMathematician.pdf#page=1"
+    },
+    {
+      "title": "Simons Foundation Announces Historic $500M Gift to Stony Brook University Endowment - SBU News",
+      "url": "https://news.stonybrook.edu/university/simons-foundation-announces-historic-500m-gift-to-stony-brook-university-endowment/"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "Stony Brook University’s Patented Quantum Memory Technology Makes TIME’s Best Inventions Lis…",
+      "url": "https://news.stonybrook.edu/uncategorized/stony-brook-universitys-patented-quantum-memory-technology-makes-times-best-inventions-list-2/"
+    }
+  ],
+  "links": [
+    97,
+    99,
+    58
+  ],
+  "metric": "2023 年 · 获 5 亿美元长期捐赠承诺",
+  "cast": [
+    {
+      "slug": "jim-simons",
+      "kind": "!",
+      "role": "1968 至 1978 年领导数学系，研究几何学，离校后通过基金会持续支持学校。"
+    },
+    {
+      "slug": "marilyn-simons",
+      "kind": "?",
+      "role": "学校校友、西蒙斯基金会联合创始人，参与推动长期捐赠。"
+    },
+    {
+      "slug": "john-s-toll",
+      "kind": "!",
+      "role": "早期校长、物理学家，推动学校从教学为主转向研究型大学。"
+    },
+    {
+      "slug": "john-hennessy",
+      "kind": "?",
+      "role": "在石溪大学取得计算机科学硕士与博士学位，毕业后进入斯坦福大学任教。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1957",
+      "text": "学校前身在牡蛎湾成立，承担中学数学与科学教师培养。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1962",
+      "text": "迁入石溪现址，逐步扩展为研究型大学。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1968",
+      "text": "西蒙斯出任数学系主任，招募几何等方向的研究人员。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "与巴特尔合作的机构开始管理布鲁克海文国家实验室。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2023.06.01",
+      "text": "西蒙斯基金会宣布捐赠 5 亿美元，作为学校长期捐赠基金。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "学校公布一项专利转化成果。Qunnect 将获许可的技术制成室温量子存储器 Qu-MEM，设备入选《时代》年度发明实验类别。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

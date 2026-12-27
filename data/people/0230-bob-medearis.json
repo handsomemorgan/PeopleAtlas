@@ -1,0 +1,484 @@
+{
+  "slug": "bob-medearis",
+  "name": "Bob Medearis",
+  "zh": "鲍勃·梅迪里斯",
+  "role": "联合创办人，从硅谷创业企业的债务融资与银行服务缺口提出创业设想。",
+  "org": "Silicon Valley Bank",
+  "orgZh": "硅谷银行",
+  "field": "商业银行",
+  "hub": "圣克拉拉",
+  "summary": "梅迪里斯曾开发房地产，也在斯坦福教房地产融资。初创公司缺少厂房一类容易估价的抵押物，又需要在下轮股权融资前周转。他和比格斯塔夫把这样的需求当成创办一家专门银行的理由。",
+  "oids": [
+    320,
+    9,
+    342
+  ],
+  "other": [
+    "Stanford University",
+    "Harvard University"
+  ],
+  "sources": [
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "计算机历史博物馆 · 硅谷银行创办团队口述史",
+      "url": "https://archive.computerhistory.org/resources/access/text/2015/07/102739977-05-01-acc.pdf#page=3"
+    },
+    {
+      "title": "SVB Financial Group - Silicon Valley Bank Celebrates 20 Years Of Dedication To Entrepreneurs",
+      "url": "https://ir.svb.com/news-and-research/news/news-details/2003/Silicon-Valley-Bank-Celebrates-20-Years-Of-Dedication-To-Entrepreneurs/default.aspx"
+    },
+    {
+      "title": "Silicon Valley Bank Celebrates 30 Years of Fueling Innovation Around the World",
+      "url": "https://www.svb.com/news/company-news/silicon-valley-bank-celebrates-30-years-of-fueling-innovation-around-the-world/"
+    },
+    {
+      "title": "The Fed - Review of the Federal Reserve’s Supervision and Regulation of Silicon Valley Bank…",
+      "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm"
+    },
+    {
+      "title": "OIG: Material Loss Review of Silicon Valley Bank - Board Report 2023-SR-B-013",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm"
+    },
+    {
+      "title": "The Fed - Evolution of Silicon Valley Bank",
+      "url": "https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm"
+    },
+    {
+      "title": "SILICON VALLEY BRIDGE BANK, N.A.",
+      "url": "https://www.fdic.gov/bank-failures/frequently-asked-questions-silicon-valley-bank-santa-clara-ca-0#page=1"
+    },
+    {
+      "title": "硅谷银行 8-K · 贝克尔接任首席执行官",
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000119312511011044/d8k.htm"
+    },
+    {
+      "title": "美国参议院 · 格雷格·贝克尔书面证词，2023 年 5 月",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/Becker%20Testimony%205-16-23.pdf#page=3"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Material Loss Review of Silicon Valley Bank",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf#page=9"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    },
+    {
+      "title": "The history of Harvard University",
+      "url": "https://www.harvard.edu/about/history/"
+    },
+    {
+      "title": "History timeline - Harvard University",
+      "url": "https://www.harvard.edu/about/history/timeline/"
+    },
+    {
+      "title": "History of Harvard Medicine | Medical Education",
+      "url": "https://medstudenthandbook.hms.harvard.edu/history-harvard-medicine"
+    },
+    {
+      "title": "These Entrepreneurs Take a Pragmatic Approach to Solving Social Problems | Working Knowledge",
+      "url": "https://www.library.hbs.edu/working-knowledge/these-entrepreneurs-take-a-pragmatic-approach-to-solving-social-problems"
+    },
+    {
+      "title": "Facebook, 10 years after — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2014/02/facebook-10-years-after/"
+    },
+    {
+      "title": "History of the Presidency - Harvard University",
+      "url": "https://www.harvard.edu/president/history/"
+    },
+    {
+      "title": "Biography - Harvard University President",
+      "url": "https://www.harvard.edu/president/biography/"
+    },
+    {
+      "title": "Gates recalls Harvard past, sees problem-solving future — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/04/gates-recalls-harvard-past-sees-problem-solving-future/"
+    },
+    {
+      "title": "Two appointed to HMC Board of Directors — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/newsplus/two-appointed-to-hmc-board-of-directors/"
+    },
+    {
+      "title": "Commencement | Preet Bharara | Pace University New York",
+      "url": "https://www.pace.edu/law/academics/registrar/commencement/preet-bharara"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "Paul A. Volcker - FEDERAL RESERVE BANK of NEW YORK",
+      "url": "https://www.newyorkfed.org/aboutthefed/PVolckerbio"
+    },
+    {
+      "title": "John Connaughton | Bain Capital",
+      "url": "https://www.baincapital.com/people/john-connaughton"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "274 — Congressional Directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2022-10-26/pdf/CDIR-2022-10-26-UT.pdf#page=1"
+    },
+    {
+      "title": "Johnson, Abigail | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/culture-magazines/johnson-abigail"
+    },
+    {
+      "title": "Edward C. Johnson II",
+      "url": "https://en.wikipedia.org/wiki/Edward_C._Johnson_II"
+    },
+    {
+      "title": "EDWARD C. JOHNSON 3RD",
+      "url": "https://fiasi.org/wp-content/uploads/2024/09/2016-Hall-of-Fame-Journal.pdf#page=4"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Andre Street - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/andre-street-stoneco-ltd/28469501"
+    },
+    {
+      "title": "Pedro Moreira Salles | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/pedro-moreira-salles"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "Who was the first woman to graduate from Harvard College? - Ask an Archivist",
+      "url": "https://askarc.hul.harvard.edu/faq/367683"
+    },
+    {
+      "title": "Garber to lead Harvard beyond 2026-27 academic year — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2025/12/garber-to-lead-harvard-beyond-2026-27-academic-year/"
+    },
+    {
+      "title": "Drew Faust | Department of History",
+      "url": "https://history.fas.harvard.edu/people/drew-faust"
+    },
+    {
+      "title": "Where is the John Harvard Statue? - Ask a Librarian",
+      "url": "https://ask.library.harvard.edu/faq/81910"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Lenk - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/lenk-2/"
+    },
+    {
+      "title": "LA500 2022: Dan Hart - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/special-editions/la500/2022-la500/manufacturing-2022/la500-2022-dan-hart/"
+    },
+    {
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312516551530/d151116dex991.htm"
+    },
+    {
+      "title": "Mission North Star as Satyam&#8217;s road map",
+      "url": "https://www.livemint.com/Industry/OIIFKHMxBxwn5ASxvmjkgK/Mission-North-Star-as-Satyam8217s-road-map.html"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "1955",
+      "从斯坦福毕业后进入美国海军。"
+    ],
+    [
+      "1958",
+      "到波士顿，在哈佛商学院学习。"
+    ],
+    [
+      "1969",
+      "参与组建 Builder’s Resources，为不同地区的开发项目寻找合作伙伴，之后开始在斯坦福授课。"
+    ],
+    [
+      "1970年代初",
+      "转向企业董事工作，服务于工程、地产和科技领域。"
+    ],
+    [
+      "1983.10",
+      "与比格斯塔夫、首任 CEO 罗杰·史密斯在圣何塞开出硅谷银行第一间办公室。"
+    ],
+    [
+      "1990年代初",
+      "向俄罗斯和格鲁吉亚的学生介绍西方企业经营实践。"
+    ],
+    [
+      "2024.09",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "从课堂到银行",
+      "在斯坦福三十多年的教学将建设项目与金融结合起来。他在口述史中也回忆了与比格斯塔夫一起寻找银行团队的经过。"
+    ],
+    [
+      "治理边界",
+      "在硅谷银行董事会工作约十年，早在 2023 年银行倒闭前数十年已离开。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 口述史",
+      "title": "硅谷银行创办团队回忆录音整理",
+      "desc": "梅迪里斯等人一起回忆最早的讨论、选址和怎样招募有银行经验的管理人员。",
+      "url": "https://archive.computerhistory.org/resources/access/text/2015/07/102739977-05-01-acc.pdf#page=3",
+      "together": [
+        "bill-biggerstaff"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学土木工程专业，后就读哈佛商学院。",
+  "focus": "创业融资、房地产开发",
+  "headline": "硅谷银行联合创办人、斯坦福教师",
+  "direct": 4,
+  "deceased": true
+}

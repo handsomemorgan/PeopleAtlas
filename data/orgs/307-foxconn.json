@@ -1,0 +1,161 @@
+{
+  "id": 307,
+  "name": "Foxconn",
+  "zh": "鸿海精密 · 富士康",
+  "other": [],
+  "hub": "asia",
+  "city": "新北 · 深圳",
+  "field": "电子制造",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "连接器小厂怎样接住整机订单",
+  "story": "消费电子品牌在新品发布时需要迅速放大产量。鸿海把模具、零件采购、制造、测试和装配组织在同一供应网络里，帮助客户把样机转为大批量产品。服务器机柜对供电、散热、零部件协同的要求，又让整机集成经验有了新的去处。",
+  "refs": [
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "董事長 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/chairman-of-the-board"
+    },
+    {
+      "title": "2011SER年报中文版7.9.indd",
+      "url": "https://www.honhai.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E7%B9%81%E4%B8%AD%E7%89%88/2011CSR%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=7"
+    },
+    {
+      "title": "2011SER年报英文版9.20.indd",
+      "url": "https://www.foxconn.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E8%8B%B1%E6%96%87%E7%89%88/2011%20CSR%20report.pdf#page=7"
+    },
+    {
+      "title": "Notice Regarding Executive Personnel Change (PDF:145KB)",
+      "url": "https://global.sharp/corporate/ir/topics/pdf/160813-2.pdf#page=1"
+    },
+    {
+      "title": "鴻海2026年第三季與前九月累計營收、毛利、營業利益及淨利均創同期新高！ 展望第四季與全年皆強勁成長！AI需求強勁 ICT審慎樂觀 看好2027年！ - Grupo de tecnol…",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153"
+    },
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.foxconn.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "鴻海科技集團聲明 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/press-center/events/csr-events/1105"
+    },
+    {
+      "title": "Hon Hai Debuts Three Self-Developed Electric Vehicle Models - Hon Hai Technology Group",
+      "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/694"
+    },
+    {
+      "title": "Foxconn Builds AI Factory in Partnership With Taiwan and NVIDIA | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/foxconn-ai-factory-tsmc-taiwan-nvidia"
+    },
+    {
+      "title": "关于富士康工业互联网股份有限公司人民币普通股股票上市交易的公告 | 上海证券交易所",
+      "url": "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20180606_4567850.shtml"
+    }
+  ],
+  "links": [
+    46,
+    0,
+    239,
+    247,
+    148,
+    38
+  ],
+  "metric": "2026 年前三季度营收新台币 7.66 万亿元",
+  "cast": [
+    {
+      "slug": "young-liu",
+      "kind": "*",
+      "role": "从计算机系统和芯片设计创业起步，2007 年进入鸿海，接掌集团后推进电动车与服务器转型。"
+    },
+    {
+      "slug": "terry-gou",
+      "kind": "^",
+      "role": "创办鸿海，从零部件制造扩张到全球电子代工，并组织夏普交易，2019 年交棒。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1974",
+      "text": "郭台铭以新台币 10 万元在台湾创办鸿海。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "进入中国大陆，在深圳发展制造业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "主板品牌 Young Micro 并入，帮助鸿海拓展电脑系统业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "品牌创办人刘扬伟加入鸿海，担任郭台铭的特别助理。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "鸿海及相关投资方完成对夏普的注资，建立控制关系，深化显示与电子产品布局。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "旗下富士康工业互联网股份有限公司在上海上市。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2019.07",
+      "text": "刘扬伟接任董事长，提出向电动车、数字健康和机器人等方向延伸。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021.10",
+      "text": "科技日展示电动休旅车、轿车和巴士三款原型车。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.09",
+      "text": "创办人郭台铭辞任董事。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025.05",
+      "text": "与英伟达等宣布合作建设超级计算机，由集团子公司提供云端 AI 基础设施。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "集团第三季度说明会披露，前三季度累计营收新台币 7.66 万亿元，AI 服务器机柜出货成为云端业务的重要驱动。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

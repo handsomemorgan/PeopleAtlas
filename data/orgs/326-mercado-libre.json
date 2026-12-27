@@ -1,0 +1,156 @@
+{
+  "id": 326,
+  "name": "Mercado Libre",
+  "zh": "美客多",
+  "other": [],
+  "hub": "south",
+  "city": "布宜诺斯艾利斯起家",
+  "field": "电商与金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "卖场、钱包和快递如何长在一起",
+  "story": "一个面向拉丁美洲多国的网上市场，要先让陌生人敢于付款，再让货物可靠到达。美客多先搭交易平台，随后用 Mercado Pago 为买卖双方处理支付，再用 Mercado Envíos 组织配送。支付工具也开始为平台外的线下商店服务。",
+  "refs": [
+    {
+      "title": "2025 Global Emerging Markets Presentation",
+      "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwLzZjNDhkYTZmLWYzYTAtNDM2OC1iNTEzLTRjYWE1NDhiYjAwMS8yMDI1X0dsb2JhbF9FbWVyZ2luZ19NYXJrZXRzX1ByZXNlbnRhdGlvbi5wZGY#page=7"
+    },
+    {
+      "title": "Mercado Pago avanza para ser banco digital en Argentina",
+      "url": "https://news.mercadolibre.com/en/node/887"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Mercado Libre · 2025 年报，证券交易与高管签署",
+      "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2Qvc2VjLzAwMDEwOTk1OTAvMDAwMTA5OTU5MC0yNi0wMDAwMDYvZm9ybTEwLUstMDAwMTA5OTU5MC0yNi0wMDAwMDYucGRm#page=74"
+    },
+    {
+      "title": "Mercado Libre · 2025 年度 10-K 报告",
+      "url": "https://investor.mercadolibre.com/open-file?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2Qvc2VjLzAwMDEwOTk1OTAvMDAwMTA5OTU5MC0yNi0wMDAwMDYvZm9ybTEwLUstMDAwMTA5OTU5MC0yNi0wMDAwMDYucGRm#page=74"
+    },
+    {
+      "title": "Mercado Libre 年报 · CEO 交接与高管履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000010/mercadolibreinc-courtesypdf.pdf#page=46"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "Mercado Libre · 2026 年第三季度股东信",
+      "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwL2U4NTk0MzRjLTVkZDQtNGVhMi05ODljLWFkMjdhYjU4ZjRhYi9MZXR0ZXJfdG9fU2hhcmVob2xkZXJzLnBkZg#page=1"
+    },
+    {
+      "title": "Mercado Libre · 2026 年第三季度业绩简报",
+      "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwL2Q5YzlmYTU0LTk1OTAtNDllMi04NzhkLTAwYjUwMjg0NTQ5Ny9FYXJuaW5nc19QcmVzZW50YXRpb24ucGRm#page=5"
+    },
+    {
+      "title": "Mercado Libre · 2026 年 11 月 4 日业绩电话会实录",
+      "url": "https://investor.mercadolibre.com/open-file/pdf?file=aHR0cHM6Ly9odHRwMi5tbHN0YXRpYy5jb20vc3RvcmFnZS9tbC1jbXMtYmFja2VuZC9jbXMtZG9jdW1lbnRzLXByb2QvNWRiYmE5MTktNzIxYy00OTE2LWJiOTEtYzc2YTg3MTNmN2YwLzI4OWZkYmFiLTAxMjQtNGMzNi05ZGJlLThhYTNmY2VhNTVmNi9NZXJjYWRvX0xpYnJlX1EzXzIwMjZfQ29uZmVyZW5jZV9DYWxsX1RyYW5zY3JpcHRfMS5wZGY#page=1"
+    }
+  ],
+  "links": [
+    325,
+    331,
+    330,
+    82,
+    63,
+    245,
+    314,
+    333,
+    328,
+    231,
+    79
+  ],
+  "metric": "2026 年第三季度净营收及金融收入 107.5 亿美元",
+  "cast": [
+    {
+      "slug": "marcos-galperin",
+      "kind": "*",
+      "role": "创始人、执行董事长，带领公司从交易市场扩展到支付、信贷和配送网络。"
+    },
+    {
+      "slug": "ariel-szarfsztejn",
+      "kind": "*",
+      "role": "管理过物流和电商业务，2026 年 1 月接替创始人出任集团 CEO。"
+    },
+    {
+      "slug": "osvaldo-gimenez",
+      "kind": "+",
+      "role": "2000 年加入，曾管理阿根廷及智利业务，2004 年转向 Mercado Pago，后任金融科技总裁。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "马科斯·加尔佩林在阿根廷创建电子商务平台，很快进入巴西、墨西哥和乌拉圭。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "推出 Mercado Pago，处理站内交易支付。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2004.02",
+      "text": "原本负责阿根廷和智利市场的希门尼斯接手支付业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "在纳斯达克上市，股票代码 MELI。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "推出 Mercado Envíos，将运费、跟踪和配送纳入交易流程。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "奥斯瓦尔多·希门尼斯开始负责金融科技板块。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "曾负责配送网络的萨尔夫施泰因开始统管电子商务。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2026.01.01",
+      "text": "加尔佩林转任执行董事长，萨尔夫施泰因接任 CEO。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.11.04",
+      "text": "公布三季度净营收及金融收入合计 107.5 亿美元，同比增长 45%。信贷组合达 179 亿美元，增速 62%。",
+      "refs": [
+        8,
+        9
+      ]
+    }
+  ]
+}

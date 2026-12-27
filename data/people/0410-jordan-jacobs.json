@@ -1,0 +1,135 @@
+{
+  "slug": "jordan-jacobs",
+  "name": "Jordan Jacobs",
+  "zh": "乔丹·雅各布斯",
+  "role": "参与发起研究所，连接加拿大的技术创业、投资和高校研究团队。",
+  "org": "Vector Institute",
+  "orgZh": "向量研究所",
+  "field": "人工智能研究",
+  "hub": "多伦多",
+  "summary": "雅各布斯从科技与娱乐律师做起。他创办的 Milq 想让用户发现喜欢的音乐和电影，团队为此开发的推荐技术又独立成为 Layer 6。他既参与筹建 Vector 研究所，也在新创办的风险投资机构寻找能将研究变成产品的团队。",
+  "oids": [
+    335
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jordan Jacobs - Radical Ventures",
+      "url": "https://radical.vc/team/jordan-jacobs/"
+    },
+    {
+      "title": "AI Founders Master Class - Radical Ventures",
+      "url": "https://radical.vc/articles/ai-founders-master-class/"
+    },
+    {
+      "title": "TD BANK GROUP ACQUIRES ARTIFICIAL INTELLIGENCE INNOVATOR LAYER 6",
+      "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2018/2018-q1-layer6-en.pdf#page=1"
+    },
+    {
+      "title": "Vector Institute · 乔丹·雅各布斯与早期人工智能创业",
+      "url": "https://s3.ca-central-1.amazonaws.com/vectorinstitute.ai/resources/Vector_Board_Biographies.pdf#page=8"
+    },
+    {
+      "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+      "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+    },
+    {
+      "title": "News Release: Vector Institute appoints Dr. Garth Gibson as President and CEO - Vector Insti…",
+      "url": "https://vectorinstitute.ai/vector-institute-appoints-dr-garth-gibson-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute · 创办初期年度报告",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/03/vector_annual_11.8.18.pdf#page=17"
+    },
+    {
+      "title": "Congratulations to TD’s Layer 6 on Winning Spotify RecSys Challenge 2018 - Vector Institute…",
+      "url": "https://vectorinstitute.ai/congratulations-to-tds-layer-6-on-winning-spotify-recsys-challenge-2018/"
+    },
+    {
+      "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+      "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+    },
+    {
+      "title": "Vector Institute Announces the Appointment of Glenda Crisp as President and CEO - Vector Ins…",
+      "url": "https://vectorinstitute.ai/vector-institute-announces-the-appointment-of-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute hires ex-TD, Thomson Reuters leader Glenda Crisp as president and CEO | BetaKit",
+      "url": "https://betakit.com/vector-institute-hires-ex-td-thomson-reuters-leader-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute announces Tony Gaffney as new President and CEO",
+      "url": "https://www.globenewswire.com/en/news-release/2023/01/04/2583178/0/en/Vector-Institute-announces-Tony-Gaffney-as-new-President-and-CEO.html"
+    },
+    {
+      "title": "CEO Update - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/"
+    },
+    {
+      "title": "Vector Institute 2025-26 Annual Report",
+      "url": "https://annual-report.vectorinstitute.ai/"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在多伦多学习法律，成为科技与娱乐律师。"
+    ],
+    [
+      "媒体创业",
+      "创办 SpyBox Media，随后参与创办文化内容发现平台 Milq。"
+    ],
+    [
+      "2016",
+      "把团队开发的预测与推荐技术拆分成 Layer 6 AI，与搭档共同领导公司。"
+    ],
+    [
+      "2017",
+      "与托米·波塔宁、杰弗里·辛顿等共同推动 Vector 成立。"
+    ],
+    [
+      "2018.01",
+      "道明银行宣布收购 Layer 6，他随后负责集团人工智能的业务与战略。"
+    ],
+    [
+      "其后",
+      "参与创办 Radical Ventures，担任管理合伙人。"
+    ],
+    [
+      "2022",
+      "Radical Ventures 与 Vector、Amii 合作开设面向 AI 创业者的课程。"
+    ]
+  ],
+  "works": [
+    [
+      "推荐系统商业化",
+      "原本用于文化内容的个性化技术独立成公司，后来进入银行，服务另一类有大量客户和数据的组织。"
+    ],
+    [
+      "早期投资",
+      "将创业资金、产业需求和大学研究者联系起来，帮助从实验室起步的团队寻找首批客户。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 署名文章",
+      "title": "AI Founders Master Class",
+      "desc": "雅各布斯回顾从 Milq 拆出 Layer 6 的经过，并介绍风险投资机构和研究所合办的创业课程。",
+      "url": "https://radical.vc/articles/ai-founders-master-class/",
+      "together": []
+    },
+    {
+      "type": "2018 · 并购公告",
+      "title": "道明银行收购 Layer 6 AI",
+      "desc": "银行从客户服务的角度解释为什么要收购这家多伦多机器学习公司。",
+      "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2018/2018-q1-layer6-en.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "多伦多奥斯古德霍尔法学院法律博士。",
+  "focus": "人工智能投资、推荐系统",
+  "headline": "Radical Ventures 联合创始人、Vector 发起人",
+  "direct": 4
+}

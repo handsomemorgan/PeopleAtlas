@@ -1,0 +1,147 @@
+{
+  "id": 32,
+  "name": "TCW",
+  "zh": "信托西部公司",
+  "other": [],
+  "hub": "pacific",
+  "city": "洛杉矶",
+  "field": "资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从传统信托到大型债券管理人",
+  "story": "TCW 以委托投资的方式服务机构客户，一批管理人在这里把高收益债和困境资产发展成独立策略。收购 MetWest 后，公司进一步强化固定收益业务。团队分拆与股东更换也让多家后来的信用投资机构与它相连。",
+  "refs": [
+    {
+      "title": "The Carlyle Group and TCW Management Complete TCW Acquisition | Carlyle",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-group-and-tcw-management-complete-tcw-acquisition"
+    },
+    {
+      "title": "The Carlyle Group and TCW Management to Acquire Asset Manager TCW Group from Société Général…",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-group-and-tcw-management-acquire-asset-manager-tcw-group"
+    },
+    {
+      "title": "Carlyle Group leads buyout of TCW from Societe Generale - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2012-aug-10-la-fi-tcw-sales-20120810-story.html"
+    },
+    {
+      "title": "Carlyle Group funds buyout of TCW from Societe Generale - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2012-aug-09-fi-mo-tcw-carlyle-20120809-story.html"
+    },
+    {
+      "title": "Commemorating 25 Years of Mastering the Market Cycle",
+      "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+    },
+    {
+      "title": "Robert Addison Day Passes Away at 79 - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/obituary/robert-addison-day/"
+    },
+    {
+      "title": "Howard Marks",
+      "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+    },
+    {
+      "title": "TCW ousts star fund manager Jeffrey Gundlach - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2009-dec-05-la-fi-tcw5-2009dec05-story.html"
+    },
+    {
+      "title": "Nippon Life Insurance Company to Make Strategic Investment in TCW Group | Carlyle",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/nippon-life-insurance-company-make-strategic-investment-tcw-group"
+    },
+    {
+      "title": "Engine No. 1 Closes Sale of ETF Business to TCW | Engine No. 1",
+      "url": "https://engine1.com/transforming/articles/engine-no-1-closes-sale-of-etf-business-to-tcw/"
+    },
+    {
+      "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
+      "url": "https://www.prnewswire.com/news-releases/tcw-steel-city-serves-as-administrative-agent-on-acquisition-financing-for-epic-piping-llc-302958488.html"
+    }
+  ],
+  "links": [
+    31,
+    33
+  ],
+  "metric": "1971 年 · 洛杉矶创立",
+  "cast": [
+    {
+      "slug": "robert-day",
+      "kind": "!",
+      "role": "创始人，从服务财富客户的信托公司发展出机构资产管理业务。"
+    },
+    {
+      "slug": "howard-marks",
+      "kind": "-",
+      "role": "在此管理高收益债、可转债和困境债务策略，后与同事创业。"
+    },
+    {
+      "slug": "bruce-karsh",
+      "kind": "-",
+      "role": "与马克斯搭建早期困境债务业务，后来成为橡树联合创始人。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1971",
+      "text": "罗伯特·戴在洛杉矶创建 Trust Company of the West。",
+      "refs": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "霍华德·马克斯加入，发展可转债和高收益债投资。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "马克斯、卡什等人离开创办橡树。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2009.12",
+      "text": "TCW 撤换债券基金经理杰弗里·冈拉克，同时宣布收购 MetWest，安排新的固定收益团队接手管理。",
+      "refs": [
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "凯雷及 TCW 管理层完成从法国兴业银行收购公司的交易。",
+      "refs": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2017.12.01",
+      "text": "日本生命保险宣布拟向凯雷购买 24.75% 的 TCW 股份，员工也将增加持股。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.10.13",
+      "text": "收购 Engine No. 1 旗下 Transform 系列 ETF 业务，进入主动管理型交易所交易基金市场。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.12.07",
+      "text": "与 PNC 合作的私人信贷平台 TCW Steel City 公布，已为 One Equity Partners 收购 EPIC Piping 的融资担任独家牵头安排人。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

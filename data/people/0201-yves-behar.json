@@ -1,0 +1,141 @@
+{
+  "slug": "yves-behar",
+  "name": "Yves Béhar",
+  "zh": "伊夫·贝哈尔",
+  "role": "2003 至 2017 年担任首席创意官的工业设计师，帮助塑造耳机、音箱和手环的产品外观。",
+  "org": "Jawbone",
+  "orgZh": "Jawbone",
+  "field": "消费硬件",
+  "hub": "旧金山",
+  "summary": "伊夫·贝哈尔创办设计工作室 fuseproject，长期为 Jawbone 主持创意设计。他把扬声器开孔、外壳纹理、腕带扣合与佩戴手感一并考虑，让同一品牌在桌面音箱和腕上设备上保持可辨认的外观。",
+  "oids": [
+    270
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Yves Behar",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/cp128692/yves-behar"
+    },
+    {
+      "title": "Yves Béhar - Industrial Designers Society of America",
+      "url": "https://www.idsa.org/profile/yves-bhar/"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "JAMBOX: Portable Wireless Speaker by FuseProject",
+      "url": "https://fuseproject.com/news/sit-and-listen-to-jamscape/"
+    },
+    {
+      "title": "On Crafting Wearability: UP2 and UP3 Wristband Design",
+      "url": "https://fuseproject.com/news/on-crafting-wearability/"
+    },
+    {
+      "title": "Yves Behar: Award-Winning Multidisciplinary Industrial Designer",
+      "url": "https://fuseproject.com/yves-behar/"
+    },
+    {
+      "title": "Jaw-boned: Wearables biz Jawbone shuts down",
+      "url": "https://www.theregister.com/on-prem/2017/07/07/jaw-boned-wearables-biz-jawbone-shuts-down/1204211"
+    },
+    {
+      "title": "Jawbone is being liquidated as its CEO launches a related health startup | TechCrunch",
+      "url": "https://techcrunch.com/2017/07/06/jawbone-is-being-liquidated-as-its-ceo-launches-a-related-health-startup/"
+    },
+    {
+      "title": "Jawbone (company)",
+      "url": "https://en.wikipedia.org/wiki/Jawbone_%28company%29"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Jawbone Makers Dream Big for Tiny Headset | WIRED",
+      "url": "https://www.wired.com/2009/04/jawbone-makers/"
+    },
+    {
+      "title": "Aliph(TM) Introduces Jawbone ICON(TM), The World's First Truly Intelligent Bluetooth(R) Headset",
+      "url": "https://www.prnewswire.com/news-releases/aliphtm-introduces-jawbone-icontm-the-worlds-first-truly-intelligent-bluetoothr-headset-81960762.html"
+    },
+    {
+      "title": "Jawbone® Introduces JAMBOX™: The World's First Intelligent Wireless Speaker and Speakerphone",
+      "url": "https://www.prnewswire.com/news-releases/jawbone-introduces-jambox-the-worlds-first-intelligent-wireless-speaker-and-speakerphone-106687438.html"
+    },
+    {
+      "title": "Jawbone announces Up refund program | Macworld",
+      "url": "https://www.macworld.com/article/215645/jawbone_announces_up_refund_program.html"
+    },
+    {
+      "title": "Jawbone re-releases Up wristband sleep and fitness tracker | Macworld",
+      "url": "https://www.macworld.com/article/219728/jawbone-re-releases-up-wristband-sleep-and-fitness-tracker.html"
+    },
+    {
+      "title": "Review: Jawbone Up3 | WIRED",
+      "url": "https://www.wired.com/2015/04/review-jawbone-up3/"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "创办工业设计与品牌工作室 fuseproject。"
+    ],
+    [
+      "2003",
+      "开始担任 Jawbone 首席创意官，合作延续至 2017 年。"
+    ],
+    [
+      "2010",
+      "参与 Jambox 无线音箱设计。"
+    ],
+    [
+      "2010年代",
+      "参与 UP 系列手环设计，包括 UP2 与 UP3。"
+    ],
+    [
+      "2020",
+      "与团队获美国工业设计师协会特别成就奖。"
+    ]
+  ],
+  "works": [
+    [
+      "JAMBOX",
+      "音箱外壳的几何图案同时承担视觉识别和透声功能。"
+    ],
+    [
+      "UP系列",
+      "腕带把电子模块和传感器装进日常可佩戴的产品，贴合度影响外观也影响数据采集。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "设计档案 · fuseproject",
+      "title": "JAMBOX 便携无线音箱",
+      "desc": "观察不同外壳形状如何在一个简单长方体上建立识别度。",
+      "url": "https://fuseproject.com/news/sit-and-listen-to-jamscape/",
+      "together": []
+    },
+    {
+      "type": "设计档案 · fuseproject",
+      "title": "UP2 与 UP3 的可穿戴设计",
+      "desc": "设计团队解释腕带结构、佩戴方式和电子元件之间的关系。",
+      "url": "https://fuseproject.com/news/on-crafting-wearability/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在欧洲和美国学习工业设计。",
+  "headline": "fuseproject 创始人、Jawbone 前首席创意官",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Yves_Behar.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Eirik Solheim"
+  },
+  "pic": "portraits/yves-behar.jpg"
+}

@@ -1,0 +1,128 @@
+{
+  "id": 210,
+  "name": "Infoseek",
+  "zh": "早期搜索引擎",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "信息检索",
+  "state": "并入",
+  "until": "1999",
+  "dead": false,
+  "changed": true,
+  "title": "搜索框被放进迪士尼的门户",
+  "story": "随着网页迅速增加，搜索引擎可以通过索引和排序节省用户寻找信息的时间。迪士尼则希望把检索入口接到新闻、体育和娱乐内容上。Infoseek 因此从独立搜索网站变成 GO Network 的技术组成部分，原有团队也在这一时期分流。",
+  "refs": [
+    {
+      "title": "Infoseek Corp. - D23",
+      "url": "https://d23.com/a-to-z/infoseek-corp/"
+    },
+    {
+      "title": "迪士尼 · 1999 年报与 GO.com 业务合并",
+      "url": "https://thewaltdisneycompany.com/app/uploads/2015/10/1999-Annual-Report.pdf#page=14"
+    },
+    {
+      "title": "Disney Plans Internet Hub With Infoseek - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1998-sep-22-fi-25143-story.html"
+    },
+    {
+      "title": "Infoseek",
+      "url": "https://en.wikipedia.org/wiki/Infoseek"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Infoseek 软件部门 · Ultraseek 财务报表与收购沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024302/000109238800500070/ex99-2.htm"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    }
+  ],
+  "links": [
+    211,
+    155,
+    104,
+    25,
+    201,
+    161
+  ],
+  "metric": "1999 年 11 月 · 股东批准剩余股权收购",
+  "cast": [
+    {
+      "slug": "steve-kirsch",
+      "kind": "^",
+      "role": "创始人，组织早期网络搜索和索引产品的商业化。"
+    },
+    {
+      "slug": "robin-li",
+      "kind": "-",
+      "role": "资深工程师，参与搜索引擎研发，此前在金融信息系统领域工作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "史蒂夫·基尔希创办 Infoseek，向早期互联网用户提供网页检索服务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "股票公开上市，搜索和互联网广告开始结合。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1997.03",
+      "text": "软件部门发布 Ultraseek Server，将面向公众的搜索技术改造成可以部署在企业内部的检索工具。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1997.07",
+      "text": "李彦宏进入工程团队，至 1999 年底从事互联网搜索相关研发。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "迪士尼投资 Infoseek，并筹划结合 Starwave 等网络内容业务。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "1999.11",
+      "text": "迪士尼于 11 月 18 日完成收购，Infoseek 的网络业务纳入 GO.com。",
+      "refs": [
+        7,
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "李彦宏回到中国共同创办百度，独立发展中文搜索。",
+      "refs": [
+        9,
+        5
+      ]
+    }
+  ]
+}

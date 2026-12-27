@@ -1,0 +1,82 @@
+{
+  "name": "Ben Horowitz",
+  "zh": "本·霍洛维茨",
+  "hub": "硅谷",
+  "org": "Andreessen Horowitz",
+  "orgZh": "安德森·霍洛维茨",
+  "role": "联合创始人、普通合伙人",
+  "field": "风险投资",
+  "summary": "他曾在互联网泡沫破裂后将托管服务公司转成软件公司，后来把裁员、转型与招聘经历写进创业管理书籍。",
+  "education": "哥伦比亚大学计算机科学学士，加州大学洛杉矶分校计算机科学硕士。",
+  "focus": "在 Netscape 负责产品工作时结识 Marc Andreessen。担任 Loudcloud 首席执行官期间，团队出售服务业务，将内部管理软件作为独立产品销售。公司被惠普收购后，他转向风险投资。",
+  "timeline": [
+    [
+      "1995",
+      "加入 Netscape。"
+    ],
+    [
+      "1999",
+      "创立 Loudcloud。"
+    ],
+    [
+      "2002",
+      "企业转向 Opsware。"
+    ],
+    [
+      "2007",
+      "惠普收购 Opsware。"
+    ],
+    [
+      "2009",
+      "与安德森创办 a16z。"
+    ]
+  ],
+  "works": [
+    [
+      "《创业维艰》",
+      "从公司现金紧张、重组和高管任免等具体难题切入。"
+    ],
+    [
+      "What You Do Is Who You Are",
+      "结合历史案例探讨组织文化怎样通过日常行动形成。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "Ben Horowitz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/ben-horowitz"
+    },
+    {
+      "title": "维基百科 · 本·霍洛维茨生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Ben_Horowitz"
+    }
+  ],
+  "other": [
+    "Netscape",
+    "Loudcloud",
+    "Opsware",
+    "HP"
+  ],
+  "slug": "ben-horowitz",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(42713740520)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "TechCrunch",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/ben-horowitz.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "photo": null
+}

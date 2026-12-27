@@ -1,0 +1,119 @@
+{
+  "slug": "michiel-de-haan",
+  "name": "Michiel de Haan",
+  "zh": "米希尔·德哈恩",
+  "role": "创办人，参与早期欧洲风险投资平台建设。",
+  "org": "Atlas Venture",
+  "orgZh": "阿特拉斯创投",
+  "field": "生物技术创投",
+  "hub": "剑桥 · 马萨诸塞州",
+  "summary": "德哈恩把欧洲起步的 Atlas Venture 发展成横跨大西洋的风险投资机构，在阿姆斯特丹、慕尼黑、伦敦与波士顿等地建立团队。离开后，他又参与组建专注于生命科学的 Aescap Venture，并推广公益领域的长期投资理念。",
+  "oids": [
+    165
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Michiel de Haan | Impact Europe",
+      "url": "https://www.impacteurope.net/people/michiel-de-haan"
+    },
+    {
+      "title": "EVPA founders interview: Michiel de Haan - Alliance magazine",
+      "url": "https://www.alliancemagazine.org/blog/evpa-founders-interview-michiel-de-haan/"
+    },
+    {
+      "title": "In Memoriam Michiel de Haan (1947-2023)",
+      "url": "https://mena.nl/venture-capital/in-memoriam-michiel-de-haan-1947-2023"
+    },
+    {
+      "title": "Atlas Venture: The Next Chapter - LifeSciVCLifeSciVC",
+      "url": "https://lifescivc.com/2014/10/atlas-venture-the-next-chapter/"
+    },
+    {
+      "title": "Scoop: VC firm Accomplice raises its last-ever fund",
+      "url": "https://www.axios.com/2022/04/13/vc-firm-accomplice-last-ever-fund"
+    },
+    {
+      "title": "Atlas Venture",
+      "url": "https://en.wikipedia.org/wiki/Atlas_Venture"
+    },
+    {
+      "title": "Bruce Booth, DPhil - Atlas Venture",
+      "url": "https://atlasventure.com/team/bruce-booth-dphil/"
+    },
+    {
+      "title": "Atlas Venture Announces $450 Million Fund XIV - Atlas Venture",
+      "url": "https://atlasventure.com/2024/12/05/atlas-venture-announces-450-million-fund-xiv/"
+    },
+    {
+      "title": "Accel伦敦团队履历",
+      "url": "https://www.accel.com/team/sonali-de-rycker"
+    },
+    {
+      "title": "Proskauer Advises Atlas Venture on Closing of Fund XIV with $450 Million in Commitments - In…",
+      "url": "https://www.proskauer.com/release/proskauer-advises-atlas-venture-on-closing-of-fund-xiv-with-450-million-in-commitments"
+    },
+    {
+      "title": "Caldera · 公司成立、融资与临床项目",
+      "url": "https://static1.squarespace.com/static/696036c07c1c3b78e8a219ad/t/6966e3b527a3687a29ca5449/1768350645271/Caldera%2Brelease_011226.pdf#page=1"
+    },
+    {
+      "title": "Atlas Venture Announces $400 Million Third Opportunity Fund - Atlas Venture",
+      "url": "https://atlasventure.com/2025/09/04/atlas-venture-announces-400-million-third-opportunity-fund/"
+    },
+    {
+      "title": "Atlas Venture Announces $400 Million Third Opportunity Fund",
+      "url": "https://finance.yahoo.com/news/atlas-venture-announces-400-million-110000012.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1947",
+      "出生。"
+    ],
+    [
+      "1980",
+      "参与创办 Atlas Venture。"
+    ],
+    [
+      "1987",
+      "推动团队从银行体系分拆，拓展生命科学投资。"
+    ],
+    [
+      "此后",
+      "将投资业务扩展至欧洲和美国多个城市。"
+    ],
+    [
+      "2005",
+      "共同成立 Aescap Venture。"
+    ],
+    [
+      "2023",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "跨国投资",
+      "带领团队在欧洲和美国投资信息技术与生命科学创业公司。"
+    ],
+    [
+      "公益事业",
+      "参与发起欧洲公益创投组织，推动资金和经营支持相结合。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人访谈 · Alliance",
+      "title": "欧洲公益创投的早期实践",
+      "desc": "创始人回顾如何把长期资本和管理支持带到公益组织。",
+      "url": "https://www.alliancemagazine.org/blog/evpa-founders-interview-michiel-de-haan/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Atlas Venture、Aescap Venture 创始人",
+  "direct": 3,
+  "deceased": true
+}

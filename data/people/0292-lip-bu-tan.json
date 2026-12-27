@@ -1,0 +1,154 @@
+{
+  "slug": "lip-bu-tan",
+  "name": "Lip-Bu Tan",
+  "zh": "陈立武",
+  "role": "2025 年接任 CEO，负责产品与制造体系调整，曾执掌芯片设计工具公司 Cadence。",
+  "org": "Intel",
+  "orgZh": "英特尔",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "陈立武从物理与核工程训练转向风险投资和芯片设计软件。他在 Cadence 执掌十二年，推动研发与客户的芯片开发流程配合。接任英特尔 CEO 后，他同时面对自研产品、工厂制程交付和外部代工客户的需求。",
+  "oids": [
+    54
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Lip-Bu Tan",
+      "url": "https://www.intel.com/content/www/us/en/corporate/biography/lip-bu-tan.html"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "以投资人身份参与半导体企业的融资和成长。"
+    ],
+    [
+      "此后",
+      "担任 Cadence 首席执行官，推动设计自动化业务调整。"
+    ],
+    [
+      "2025.03",
+      "被任命为英特尔 CEO，进入公司董事会。"
+    ],
+    [
+      "2025",
+      "英特尔公开展示采用 Intel 18A 制程的 Panther Lake 处理器。"
+    ]
+  ],
+  "works": [
+    [
+      "电子设计自动化",
+      "领导 Cadence 围绕芯片设计客户重新组织产品研发。"
+    ],
+    [
+      "英特尔经营调整",
+      "同时推进处理器产品开发和晶圆制造服务，协调两者的交付节奏。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 公司公告",
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "desc": "英特尔董事会公布任命、交接安排与此前的行业经历。",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新加坡南洋理工大学物理学士、麻省理工学院核工程硕士、旧金山大学工商管理硕士。",
+  "headline": "英特尔首席执行官",
+  "direct": 2,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Intel_CEO_Lip-Bu_Tan_(2025)_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "United States Department of Commerce"
+  },
+  "pic": "portraits/lip-bu-tan.jpg"
+}

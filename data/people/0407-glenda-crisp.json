@@ -1,0 +1,119 @@
+{
+  "slug": "glenda-crisp",
+  "name": "Glenda Crisp",
+  "zh": "格伦达·克里斯普",
+  "role": "曾任汤森路透数据与分析负责人，转入研究所后负责科研、培训和企业采用之间的协作。",
+  "org": "Vector Institute",
+  "orgZh": "向量研究所",
+  "field": "人工智能研究",
+  "hub": "多伦多",
+  "summary": "克里斯普在金融和信息服务企业管理了多年的数据系统。到多伦多的 Vector 研究所后，她面对另一种协作问题。研究团队能做出模型，一家银行或医院还要准备可用的数据、员工技能和足以承担责任的管理制度。",
+  "oids": [
+    335
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Glenda Crisp - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/team/glenda-crisp/"
+    },
+    {
+      "title": "Vector Institute Announces the Appointment of Glenda Crisp as President and CEO - Vector Ins…",
+      "url": "https://vectorinstitute.ai/vector-institute-announces-the-appointment-of-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "The Conference Board · 格伦达·克里斯普履历",
+      "url": "https://www.conference-board.org/bio/pdfbio.cfm?bioid=24528#page=1"
+    },
+    {
+      "title": "Vector Institute 2025-26 Annual Report",
+      "url": "https://annual-report.vectorinstitute.ai/"
+    },
+    {
+      "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+      "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+    },
+    {
+      "title": "News Release: Vector Institute appoints Dr. Garth Gibson as President and CEO - Vector Insti…",
+      "url": "https://vectorinstitute.ai/vector-institute-appoints-dr-garth-gibson-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute · 创办初期年度报告",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/03/vector_annual_11.8.18.pdf#page=17"
+    },
+    {
+      "title": "Congratulations to TD’s Layer 6 on Winning Spotify RecSys Challenge 2018 - Vector Institute…",
+      "url": "https://vectorinstitute.ai/congratulations-to-tds-layer-6-on-winning-spotify-recsys-challenge-2018/"
+    },
+    {
+      "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+      "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+    },
+    {
+      "title": "Vector Institute hires ex-TD, Thomson Reuters leader Glenda Crisp as president and CEO | BetaKit",
+      "url": "https://betakit.com/vector-institute-hires-ex-td-thomson-reuters-leader-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute announces Tony Gaffney as new President and CEO",
+      "url": "https://www.globenewswire.com/en/news-release/2023/01/04/2583178/0/en/Vector-Institute-announces-Tony-Gaffney-as-new-President-and-CEO.html"
+    },
+    {
+      "title": "Jordan Jacobs - Radical Ventures",
+      "url": "https://radical.vc/team/jordan-jacobs/"
+    },
+    {
+      "title": "AI Founders Master Class - Radical Ventures",
+      "url": "https://radical.vc/articles/ai-founders-master-class/"
+    },
+    {
+      "title": "CEO Update - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/"
+    }
+  ],
+  "timeline": [
+    [
+      "银行阶段",
+      "在道明银行集团担任技术管理职务长达 17 年，曾任首席数据官。"
+    ],
+    [
+      "澳大利亚",
+      "在澳大利亚国民银行负责企业数据与架构，组织建设云端数据平台和隐私、数据伦理管理职能。"
+    ],
+    [
+      "其后",
+      "出任汤森路透数据与分析负责人，制定集团的数据分析战略。"
+    ],
+    [
+      "2025.04.21",
+      "接任 Vector Institute 总裁兼 CEO。"
+    ],
+    [
+      "2025–2026",
+      "研究所通过 FastLane 项目为加拿大近 300 家初创企业提供支持。"
+    ]
+  ],
+  "works": [
+    [
+      "数据治理",
+      "在银行建立面向多个部门的数据治理制度，统筹数据架构、分析能力和隐私管理。"
+    ],
+    [
+      "研究与应用",
+      "在 Vector 协调高校研究者、用人企业及公共部门的工作，连接研究成果与企业采用、人才培养。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 年度报告",
+      "title": "Vector Institute 2025–26",
+      "desc": "报告分列研究项目、人才与企业采用情况，同时收录覆盖安大略省的行业指标。",
+      "url": "https://annual-report.vectorinstitute.ai/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "企业数据、人工智能推广",
+  "headline": "Vector Institute 总裁兼 CEO",
+  "direct": 4
+}

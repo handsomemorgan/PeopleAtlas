@@ -1,0 +1,188 @@
+{
+  "slug": "shane-legg",
+  "name": "Shane Legg",
+  "zh": "肖恩·莱格",
+  "role": "联合创始人，研究通用智能的定义、测量与安全。",
+  "org": "Google DeepMind",
+  "orgZh": "谷歌深度思维",
+  "field": "人工智能",
+  "hub": "伦敦",
+  "summary": "在共同创办 DeepMind 前，莱格研究的是一个测量问题。如果两套程序面对的是不同的环境，怎样比较它们学习和完成目标的能力？后来他在 Google DeepMind 牵头讨论通用人工智能系统的风险评估。",
+  "oids": [
+    22
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Shane Legg | Speaker | TED",
+      "url": "https://www.ted.com/speakers/shane_legg"
+    },
+    {
+      "title": "Google DeepMind’s Shane Legg talks AI with Jack Tame – University of Auckland",
+      "url": "https://www.auckland.ac.nz/en/news/2026/12/11/google-deepmind-s-shane-legg-talks-ai-with-jack-tame.html"
+    },
+    {
+      "title": "Universal Intelligence: A Definition of Machine Intelligence",
+      "url": "https://arxiv.org/abs/0712.3329"
+    },
+    {
+      "title": "A Collection of Definitions of Intelligence",
+      "url": "https://arxiv.org/abs/0706.3639"
+    },
+    {
+      "title": "Taking a responsible path to AGI — Google DeepMind",
+      "url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi/"
+    },
+    {
+      "title": "About Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/about/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "AlphaGo — Google DeepMind",
+      "url": "https://deepmind.google/research/alphago/"
+    },
+    {
+      "title": "AlphaFold: Using AI for scientific discovery — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+    },
+    {
+      "title": "AlphaFold — Google DeepMind",
+      "url": "https://deepmind.google/science/alphafold/"
+    },
+    {
+      "title": "The Nobel Prize in Chemistry 2024",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+      "url": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+      "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+    },
+    {
+      "title": "Microsoft names DeepMind co-founder and former Google exec as its new CEO of AI – GeekWire",
+      "url": "https://www.geekwire.com/2024/microsoft-names-deepmind-co-founder-and-former-google-exec-as-its-new-ceo-of-ai/"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Slush",
+      "url": "https://slush.org/past-speakers/arthur-mensch"
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "title": "Gemini Deep Think: Redefining the Future of Scientific Research — Google DeepMind",
+      "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
+    },
+    {
+      "title": "AlphaGenome Atlas: Molecular predictions for 9 Billion human DNA variants — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    },
+    {
+      "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the In…",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+      "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+    },
+    {
+      "title": "Acclaimed Neuroscientist and Google DeepMind founder wins Royal Society Mullard Award | Roya…",
+      "url": "https://royalsociety.org/news/2014/acclaimed-neuroscientist-and-google-deepmind-founder-wins-royal-society-mullard-award/"
+    },
+    {
+      "title": "Introducing Gemini: Google’s most capable AI model yet",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    },
+    {
+      "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+    },
+    {
+      "title": "Gemini 4 Argon - Model Card — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation — Google DeepMind",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "与马库斯·胡特发表关于机器智能定义的研究。"
+    ],
+    [
+      "2010",
+      "与哈萨比斯、苏莱曼在伦敦创办 DeepMind。"
+    ],
+    [
+      "2014",
+      "团队加入 Google。"
+    ],
+    [
+      "2019",
+      "因对人工智能科学与技术的贡献获授 CBE。"
+    ]
+  ],
+  "works": [
+    [
+      "智能测度",
+      "将不同环境下实现目标的能力放入同一数学框架，研究智能的通用性。"
+    ],
+    [
+      "AGI安全委员会",
+      "Google DeepMind 的公开报告将他列为该委员会负责人，工作涉及对前沿系统的风险与缓解措施进行评估。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2007 · 论文",
+      "title": "Universal Intelligence: A Definition of Machine Intelligence",
+      "desc": "与马库斯·胡特从已有定义中提取共同点，提出衡量通用机器智能的一种数学形式。",
+      "url": "https://arxiv.org/abs/0712.3329",
+      "together": []
+    },
+    {
+      "type": "2007 · 文献整理",
+      "title": "A Collection of Definitions of Intelligence",
+      "desc": "把研究者和机构对智能的多种定义放到一起比较，可与同年的形式化论文对读。",
+      "url": "https://arxiv.org/abs/0706.3639",
+      "together": []
+    },
+    {
+      "type": "访谈 · 奥克兰大学",
+      "title": "与 Jack Tame 谈人工智能",
+      "desc": "从个人研究兴趣谈到技术进步对工作及社会的影响。",
+      "url": "https://www.auckland.ac.nz/en/news/2026/12/11/google-deepmind-s-shane-legg-talks-ai-with-jack-tame.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新西兰怀卡托大学校友，在瑞士 IDSIA 从事博士研究。",
+  "headline": "联合创始人、首席通用人工智能科学家",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Shane_Legg.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Libor.burian"
+  },
+  "pic": "portraits/shane-legg.jpg"
+}

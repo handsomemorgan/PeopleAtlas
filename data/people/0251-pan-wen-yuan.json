@@ -1,0 +1,116 @@
+{
+  "slug": "pan-wen-yuan",
+  "name": "Pan Wen-yuan",
+  "zh": "潘文渊",
+  "role": "协助规划集成电路产业发展，参与确定技术引进路线并组织海外专家支持。",
+  "org": "ITRI",
+  "orgZh": "工业技术研究院",
+  "field": "应用研究",
+  "hub": "新竹",
+  "summary": "潘文渊长期在 RCA 普林斯顿实验室研究超高频技术。受邀为台湾电子工业提出建议时，他把技术引进拆成一系列具体任务，从选择合作方、安排工程师受训，到让示范工厂独立生产一片集成电路。",
+  "oids": [
+    40
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "潘文淵博士生平",
+      "url": "https://pan.itri.org.tw/datadetail?MmmID=1310651427173376245&SiteID=1"
+    },
+    {
+      "title": "向RCA取經 發展臺灣積體電路 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/1/"
+    },
+    {
+      "title": "潘文淵先生簡介",
+      "url": "https://pan.itri.org.tw/datadetail?MmmID=1310651427165532614&SiteID=1"
+    },
+    {
+      "title": "大师陨落：萨支唐发明CMOS，中国受益巨大",
+      "url": "https://www.kinghelm.com.cn/famousDetail/17516"
+    },
+    {
+      "title": "Developing Semiconductors From Scratch: Taiwan’s Semiconductor Industry Hall of Fame - 50 Ye…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/2/"
+    },
+    {
+      "title": "Major Milestones - 50 Years of Empowering Industry Through Innovations",
+      "url": "https://50th.itri.org.tw/en/history/"
+    },
+    {
+      "title": "Adopting Technical Knowledge from RCA to Develop Taiwan’s IC Capabilities - 50 Years of Empo…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/1/"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "Oral History Interview: Morris Chang | SEMI",
+      "url": "https://www.semi.org/en/Oral-History-Interview-Morris-Chang"
+    },
+    {
+      "title": "院長 - 行政院珍貴史料展示",
+      "url": "https://history.ey.gov.tw/director/?director=22"
+    },
+    {
+      "title": "臺灣產業發展的推手 工研院的誕生 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/origin/46/"
+    },
+    {
+      "title": "經濟部正式成立智慧機器人研發中心 工研院聚焦醫療照護、物流倉儲、餐飲服務及巡檢救災 壯大機器人核心競爭力",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115052014114581324&MmmID=1036276263153520257&SiteID=1"
+    },
+    {
+      "title": "經濟部布局AI晶片散熱技術落地 工研院攜手一詮精密 成立國內首家AI散熱設計新創",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115090315124382780&MmmID=1036276263153520257&SiteID=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1940",
+      "获得博士学位，随后参与无线电研究。"
+    ],
+    [
+      "1968",
+      "受孙运璿委托组织海外技术顾问。"
+    ],
+    [
+      "1974.02",
+      "在台北的一次早餐会上提出发展集成电路，并在数日内提交计划建议。"
+    ],
+    [
+      "1976",
+      "工研院与 RCA 签署技术转移合约。"
+    ],
+    [
+      "1977",
+      "示范工厂落成，当年制成首片集成电路。"
+    ]
+  ],
+  "works": [
+    [
+      "集成电路计划",
+      "起草技术路线，组织海外专家协助评估合作对象和技术条件。"
+    ],
+    [
+      "工程人才训练",
+      "将设计、光罩、制造、封装、测试和生产管理纳入培训安排。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "年谱 · 工研院",
+      "title": "潘文渊事迹年表",
+      "desc": "可沿日期核查技术顾问团、引进计划草案、工程师受训和示范工厂投产。",
+      "url": "https://pan.itri.org.tw/datadetail?MmmID=1310651427173376245&SiteID=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "上海交通大学电机专业毕业，后赴斯坦福大学深造，1940 年获博士学位。",
+  "headline": "早期半导体产业技术顾问",
+  "direct": 4,
+  "deceased": true
+}

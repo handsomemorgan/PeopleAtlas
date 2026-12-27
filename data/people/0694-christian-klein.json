@@ -1,0 +1,130 @@
+{
+  "slug": "christian-klein",
+  "name": "Christian Klein",
+  "zh": "克里斯蒂安·克莱因",
+  "role": "从公司内部运营岗位升任 CEO，负责云订阅和客户系统迁移。",
+  "org": "SAP",
+  "orgZh": "思爱普",
+  "field": "企业管理软件",
+  "hub": "瓦尔多夫",
+  "summary": "克莱因从 SAP 的学生岗位进入公司，先后负责云端人力资源产品的财务和集团运营。他成为 CEO 时，SAP 面临把长期使用本地系统的企业客户迁到云端的任务。这一变化同时牵涉产品开发、客户实施和收入确认节奏。",
+  "oids": [
+    227
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/investors/en/governance-and-sustainability/executive-board/christian-klein.html"
+    },
+    {
+      "title": "SAP Extends CEO Christian Klein's Contract | SAP News Center",
+      "url": "https://news.sap.com/2024/05/sap-extends-contract-ceo-christian-klein/"
+    },
+    {
+      "title": "SAP Extends Contracts with CEO and CFO | SAP News Center",
+      "url": "https://news.sap.com/2025/05/sap-extends-contracts-with-ceo-christian-klein-and-cfo-dominik-asam/"
+    },
+    {
+      "title": "SAP History | About SAP",
+      "url": "https://www.sap.com/about/company/history.html"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "History | 2011 - 2020 | About SAP",
+      "url": "https://www.sap.com/about/company/history/2011-2020.html"
+    },
+    {
+      "title": "SAP Co-Chief Executive Officer Christian Klein Continues as CEO, Jennifer Morgan Departs - S…",
+      "url": "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"
+    },
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/taiwan/about/company/leadership/christian-klein.html"
+    },
+    {
+      "title": "SAP 2015 Annual Report",
+      "url": "https://www.sap.com/docs/download/investors/2015/sap-2015-annual-report.pdf#page=7"
+    },
+    {
+      "title": "The SAP HANA Revolution - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-hana-revolution/ba-p/13446823"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/"
+    },
+    {
+      "title": "Shai Agassi | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/shai-agassi"
+    },
+    {
+      "title": "SAP · 2026 年第三季度业绩",
+      "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "以学生身份加入 SAP。"
+    ],
+    [
+      "其后",
+      "任 SuccessFactors 财务负责人，随后主管集团管理会计与经营控制。"
+    ],
+    [
+      "2016–2021",
+      "任首席运营官。"
+    ],
+    [
+      "2018",
+      "进入执行董事会，主管智能企业业务。"
+    ],
+    [
+      "2019.10",
+      "与詹妮弗·摩根共同担任 CEO。"
+    ],
+    [
+      "2020.04",
+      "出任唯一 CEO，推动核心企业应用转向云服务。"
+    ]
+  ],
+  "works": [
+    [
+      "云端企业软件",
+      "协调系统迁移、产品更新和订阅服务，使企业资源规划产品持续交付。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "公司档案 · SAP",
+      "title": "Christian Klein",
+      "desc": "查阅他从学生、财务与运营岗位进入执行董事会的经历。",
+      "url": "https://www.sap.com/investors/en/governance-and-sustainability/executive-board/christian-klein.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "德国曼海姆双元制高等教育机构国际工商管理专业文凭。",
+  "headline": "SAP 首席执行官",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Christian_Klein_(born_1980)_at_World_Economic_Forum_Davos_2023.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "World Economic Forum"
+  },
+  "pic": "portraits/christian-klein.png"
+}

@@ -1,0 +1,512 @@
+{
+  "slug": "barret-zoph",
+  "name": "Barret Zoph",
+  "zh": "巴雷特·佐夫",
+  "role": "联合创始人、早期技术负责人，2026 年初离开团队。",
+  "org": "Thinking Machines Lab",
+  "orgZh": "思维机器实验室",
+  "field": "人工智能研究",
+  "hub": "旧金山",
+  "summary": "佐夫早期让模型自己搜索神经网络结构，后来在谷歌研究稀疏语言模型，在 OpenAI 负责模型后训练。他与穆拉蒂等人联合创办 Thinking Machines，出任技术负责人，2026 年初回到 OpenAI。",
+  "oids": [
+    185,
+    14,
+    25
+  ],
+  "other": [
+    "OpenAI",
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "Mira Murati's startup, Thinking Machines Lab, is losing two of its co-founders to OpenAI | T…",
+      "url": "https://techcrunch.com/2026/01/14/mira-muratis-startup-thinking-machines-lab-is-losing-two-of-its-co-founders-to-openai/"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Announcing Tinker - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/announcing-tinker/"
+    },
+    {
+      "title": "Tinker: General Availability and Vision Input - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/tinker-general-availability/"
+    },
+    {
+      "title": "Thinking Machines Lab and NVIDIA Announce Long-Term Gigawatt-Scale Strategic Partnership - T…",
+      "url": "https://thinkingmachines.ai/news/nvidia-partnership/"
+    },
+    {
+      "title": "One Year of Tinker: Turning Your Expertise into Custom Models - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/one-year-of-tinker/"
+    },
+    {
+      "title": "LoRA Without Regret - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/blog/lora/"
+    },
+    {
+      "title": "NVIDIA and Thinking Machines Lab Announce Long-Term Gigawatt-Scale Strategic Partnership | N…",
+      "url": "https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/"
+    },
+    {
+      "title": "Ion Stoica and John Schulman recognized with UC Berkeley Achievement Awards | CDSS at UC Ber…",
+      "url": "https://cdss.berkeley.edu/news/ion-stoica-and-john-schulman-recognized-uc-berkeley-achievement-awards-0"
+    },
+    {
+      "title": "Thinking Machines Lab is ex-OpenAI CTO Mira Murati's new startup | TechCrunch",
+      "url": "https://techcrunch.com/2025/02/18/thinking-machines-lab-is-ex-openai-cto-mira-muratis-new-startup/"
+    },
+    {
+      "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/blog/interaction-models/"
+    },
+    {
+      "title": "Tinker Serving: Public Beta - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/tinker-serving/"
+    },
+    {
+      "title": "Introducing Inkling Interaction - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "2016",
+      "与 Quoc V. Le 发表用强化学习搜索神经网络结构的论文。"
+    ],
+    [
+      "谷歌时期",
+      "在 Google Brain 研究大型稀疏语言模型。"
+    ],
+    [
+      "OpenAI",
+      "担任后训练研究副总裁，名列 GPT-4o 项目研究组织负责人。"
+    ],
+    [
+      "2025",
+      "共同创办 Thinking Machines Lab，任 CTO。"
+    ],
+    [
+      "2026.01",
+      "离开新公司，与卢克·梅茨等人回到 OpenAI。"
+    ]
+  ],
+  "works": [
+    [
+      "网络结构搜索",
+      "用候选模型在验证集上的表现来引导下一轮结构设计。"
+    ],
+    [
+      "后训练",
+      "在基础模型训练完成后继续调整其行为，使输出更符合任务要求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 合著论文",
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "desc": "把网络结构表示成一系列可选择的参数，用反馈自动搜索候选模型。",
+      "url": "https://arxiv.org/abs/1611.01578",
+      "together": []
+    },
+    {
+      "type": "2024 · 团队署名",
+      "title": "GPT-4o contributions",
+      "desc": "按研究、训练、产品和安全等分工列出参与者，佐夫与舒尔曼同列组织负责人。",
+      "url": "https://openai.com/gpt-4o-contributions/",
+      "together": [
+        "john-schulman"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Thinking Machines Lab 联合创始人、前 CTO",
+  "direct": 5
+}

@@ -1,0 +1,221 @@
+{
+  "slug": "marc-tarpenning",
+  "name": "Marc Tarpenning",
+  "zh": "马克·塔彭宁",
+  "role": "联合创始人，参与早期融资、电子系统与公司经营。",
+  "org": "Tesla",
+  "orgZh": "特斯拉",
+  "field": "电动汽车",
+  "hub": "奥斯汀",
+  "summary": "塔彭宁和埃伯哈德先合作做电子书，后来一起测算建立电动车企业所需的资本。特斯拉创办之初，他同时管理电气工程和财务，一边确定车辆需要什么电子系统，一边安排在量产前就要支付的研发费用。",
+  "oids": [
+    113
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "A Technology Talk with Tesla Co-Founder Marc Tarpenning | IndustryWeek",
+      "url": "https://www.industryweek.com/leadership/companies-executives/article/21973170/a-technology-talk-with-tesla-co-founder-marc-tarpenning"
+    },
+    {
+      "title": "Why Starting a Car Company Was a Good Idea | Microsystems Technology Laboratories",
+      "url": "https://www.mtl.mit.edu/events-seminars/seminars/why-starting-car-company-was-good-idea"
+    },
+    {
+      "title": "A. Richard Newton Distinguished Innovator Lecture Series - Marc Tarpenning - YouTube",
+      "url": "https://www.youtube.com/watch?v=YQut6BqlR8c"
+    },
+    {
+      "title": "Tesla, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+    },
+    {
+      "title": "Key events in the history of Tesla Motors",
+      "url": "https://finance.yahoo.com/news/key-events-history-tesla-motors-224901012.html/"
+    },
+    {
+      "title": "特斯拉 · Model S 初期交付与其他车型计划",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001371.pdf#page=116"
+    },
+    {
+      "title": "Tesla Q4 2019 Vehicle Production & Deliveries | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q4-2019-vehicle-production-deliveries"
+    },
+    {
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Andrej Karpathy",
+      "url": "https://karpathy.ai/"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "At the speed of Wright - Insight Magazine - AUT",
+      "url": "https://insight.aut.ac.nz/2018/At-the-speed-of-Wright"
+    },
+    {
+      "title": "特斯拉 · 丹霍姆获任董事长",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018028241/tsla-8k_20181107-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Information Regarding the Board and Director Nominees",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020040039/tsla-defa14a_20200922-gen_0.pdf#page=16"
+    },
+    {
+      "title": "Tom Zhu | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/tom-zhu"
+    },
+    {
+      "title": "Tesla AI at CVPR 2026: Full Self-Driving & Robotics | Tesla Events",
+      "url": "https://www.tesla.com/en_ca/event/tesla-x-cvpr-2026"
+    },
+    {
+      "title": "JB Straubel | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/jb-straubel"
+    },
+    {
+      "title": "Martin Eberhard | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/martin-eberhard"
+    },
+    {
+      "title": "JB STRAUBEL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf#page=29"
+    },
+    {
+      "title": "Corporate Governance | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "European Commission - Brussels Economic Forum 2024 - Peter Carlsson",
+      "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2024/speakers/carlsson.html"
+    },
+    {
+      "title": "Northvolt — Sustainability and Annual report 2023",
+      "url": "https://www.datocms-assets.com/38709/1721213345-sustainability-annual-report-2024.pdf#page=36"
+    },
+    {
+      "title": "Paolo Cerruti - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/paolo-cerruti-northvolt/27969174"
+    },
+    {
+      "title": "特斯拉 · 两位独立董事加入董事会",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018031477/tsla-8k_20181227-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Ian Wright: In the Fast Lane - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ian-wright-in-the-fast-lane"
+    },
+    {
+      "title": "加州能源委员会 · Wrightspeed 数字电驱系统",
+      "url": "https://www.energy.ca.gov/sites/default/files/2022-01/CEC-600-2022-005.pdf#page=11"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "Shanghai plant contributes nearly half of Tesla's global output",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260806/1e889fa44d35465f8fbb61ba72b36da1.html"
+    },
+    {
+      "title": "特斯拉 · 2026 年第三季度产量、交付与储能部署",
+      "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments"
+    },
+    {
+      "title": "Who is Ashok Elluswamy, the Indian-origin engineer lauded by Elon Musk for autopilot success…",
+      "url": "https://indianexpress.com/article/who-is/ashok-elluswamy-tesla-elon-musk-indian-origin-engineer-autopilot-tech-9385612/"
+    },
+    {
+      "title": "卡内基梅隆大学 · 特斯拉自动驾驶技术日议程",
+      "url": "https://www.cs.cmu.edu/afs/cs/project/careers/www/posters/TeslaxCMU-DistLecture-EngBreakout-F24.pdf#page=1"
+    },
+    {
+      "title": "Tesla Cybercab delivery: first buyer gets car in a familiar stunt",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+    },
+    {
+      "title": "Tesla Q3 2017 Vehicle Deliveries and Production | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q3-2017-vehicle-deliveries-and-production"
+    },
+    {
+      "title": "特斯拉 · 2018 年第一季度生产和交付报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018007463/tsla-ex991_6.htm"
+    },
+    {
+      "title": "Tesla Motors Begins Regular Production of 2008 Tesla Roadster | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster"
+    },
+    {
+      "title": "‘Tesla death watch’: How Elon Musk’s EV maker survived its early years despite major glitche…",
+      "url": "https://fortune.com/2024/07/19/tesla-elon-musk-electric-vehicles-automotive-evs/"
+    },
+    {
+      "title": "特斯拉 · 马斯克的董事会及管理职务变动",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925090875/tm252787d3_ars.pdf#page=26"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "与埃伯哈德创建 NuvoMedia。"
+    ],
+    [
+      "1998",
+      "参与推出 Rocket eBook。"
+    ],
+    [
+      "2003",
+      "共同成立特斯拉汽车。"
+    ],
+    [
+      "首三个年度",
+      "负责电气工程团队，同时代理 CFO。"
+    ],
+    [
+      "此后",
+      "在工程和创业课程中分享早期造车的决策过程。"
+    ]
+  ],
+  "works": [
+    [
+      "电气工程",
+      "组织跑车电子系统研发，把电池、电机控制和整车设计联系起来。"
+    ],
+    [
+      "初创财务",
+      "为研发周期长、生产投入高的项目安排早期资金。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "麻省理工学院 · 讲座",
+      "title": "Why Starting a Car Company Was a Good Idea",
+      "desc": "塔彭宁从早期财务和技术角度解释为何创办汽车企业。",
+      "url": "https://www.mtl.mit.edu/events-seminars/seminars/why-starting-car-company-was-good-idea",
+      "together": [
+        "martin-eberhard"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州大学伯克利分校计算机科学学士。",
+  "headline": "特斯拉联合创始人、早期电气工程主管",
+  "direct": 3
+}

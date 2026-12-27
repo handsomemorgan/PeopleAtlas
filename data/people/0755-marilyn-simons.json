@@ -1,0 +1,130 @@
+{
+  "slug": "marilyn-simons",
+  "name": "Marilyn Simons",
+  "zh": "玛丽莲·西蒙斯",
+  "role": "联合创始人，1994 至 2021 年任首任总裁，组织长期资助并推动自闭症研究。",
+  "org": "Simons Foundation",
+  "orgZh": "西蒙斯基金会",
+  "field": "科学资助",
+  "hub": "纽约",
+  "summary": "玛丽莲·西蒙斯接受的是经济学训练。和吉姆·西蒙斯共同创办基金会后，她把基础科学研究与教育列为长期资助方向。基金会既向大学拨款，也设立常驻科学团队，支持需要长时间积累数据的研究。",
+  "oids": [
+    99,
+    98
+  ],
+  "other": [
+    "Stony Brook University"
+  ],
+  "sources": [
+    {
+      "title": "Marilyn Hawrys Simons – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/people/marilyn-simons/"
+    },
+    {
+      "title": "Simons Foundation Co-Founder and Chair Marilyn Simons Elected to the American Academy of Art…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-and-chair-marilyn-simons-elected-to-the-american-academy-of-arts-and-sciences/"
+    },
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/About/Our%20History/"
+    },
+    {
+      "title": "Simons Foundation Announces Historic $500M Gift to Stony Brook University Endowment - SBU News",
+      "url": "https://news.stonybrook.edu/university/simons-foundation-announces-historic-500m-gift-to-stony-brook-university-endowment/"
+    },
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/our-history/"
+    },
+    {
+      "title": "About – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Letter From the President | Simons Foundation 2023 Annual Report",
+      "url": "https://annualreports.simonsfoundation.org/2023/letter-from-the-president/"
+    },
+    {
+      "title": "Now Available: Largest-Ever Whole-Genome Sequencing Dataset for Autism Research – Simons Fou…",
+      "url": "https://www.simonsfoundation.org/news/now-available-largest-ever-whole-genome-sequencing-dataset-for-autism-research/"
+    },
+    {
+      "title": "Simons Foundation Launches $15M Effort To Help Mathematicians Navigate AI Era – Simons Found…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+    },
+    {
+      "title": "Stony Brook University History | From 1957 to Today",
+      "url": "https://www.stonybrook.edu/about/history/"
+    },
+    {
+      "title": "About - BNL History | BNL | Stony Brook University",
+      "url": "https://www.stonybrook.edu/bnl/about/"
+    },
+    {
+      "title": "Past Presidents | Office of the President",
+      "url": "https://www.stonybrook.edu/pres/about/past.html"
+    },
+    {
+      "title": "Jim Simons, the Mathematician",
+      "url": "https://www.math.stonybrook.edu/sites/default/files/JimSimonstheMathematician.pdf#page=1"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "Stony Brook University’s Patented Quantum Memory Technology Makes TIME’s Best Inventions Lis…",
+      "url": "https://news.stonybrook.edu/uncategorized/stony-brook-universitys-patented-quantum-memory-technology-makes-times-best-inventions-list-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "1994",
+      "共同创办西蒙斯基金会，担任首任总裁。"
+    ],
+    [
+      "2006",
+      "基金会启动自闭症科学研究计划。"
+    ],
+    [
+      "2016",
+      "基金会设立熨斗研究所，集中研究科学计算。"
+    ],
+    [
+      "2021",
+      "交出总裁职位，继续参与基金会治理。"
+    ],
+    [
+      "2024",
+      "加入母校石溪大学基金会董事会。"
+    ]
+  ],
+  "works": [
+    [
+      "研究资助",
+      "支持数学、生命科学与物理等基础研究，帮助不同机构的科学家长期合作。"
+    ],
+    [
+      "高等教育",
+      "通过基金会和校董工作支持石溪大学发展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "基金会档案",
+      "title": "西蒙斯基金会历史",
+      "desc": "了解基金会如何逐步拓展基础研究、学科合作和教育项目。",
+      "url": "https://www.simonsfoundation.org/About/Our%20History/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "石溪大学经济学学士、博士。",
+  "headline": "西蒙斯基金会联合创始人、董事长",
+  "direct": 4
+}

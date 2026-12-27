@@ -1,0 +1,307 @@
+{
+  "slug": "daya-guo",
+  "name": "Daya Guo",
+  "zh": "郭达雅",
+  "role": "参与代码模型和推理研究，是 DeepSeek-R1 技术报告的主要作者之一。",
+  "org": "DeepSeek",
+  "orgZh": "深度求索",
+  "field": "人工智能",
+  "hub": "杭州",
+  "summary": "郭达雅在中山大学读书时进入微软亚洲研究院，研究机器怎样理解程序代码。GraphCodeBERT 把变量之间的数据流关系引入预训练。加入 DeepSeek 后，他从面向编程的模型继续做到面向通用推理的强化学习研究。",
+  "oids": [
+    117,
+    51
+  ],
+  "other": [
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Daya Guo",
+      "url": "https://guoday.github.io/index.html"
+    },
+    {
+      "title": "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+      "url": "https://arxiv.org/abs/2401.14196"
+    },
+    {
+      "title": "GraphCodeBERT: Pre-training Code Representations with Data Flow",
+      "url": "https://arxiv.org/abs/2009.08366"
+    },
+    {
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2501.12948"
+    },
+    {
+      "title": "起底DeepSeek公司-电子工程专辑",
+      "url": "https://www.eet-china.com/mp/a379311.html"
+    },
+    {
+      "title": "都市快报-这家杭州科技公司创始人 为何成为总理的“座上宾”？",
+      "url": "https://mdaily.hangzhou.com.cn/dskb/2025/01/22/article_detail_2_20250122A021.html"
+    },
+    {
+      "title": "量化巨头幻方创始人梁文锋参加总理座谈会并发言，他还创办了“AI界拼多多”_牛市点线面_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_29988888"
+    },
+    {
+      "title": "GitHub - deepseek-ai/DeepSeek-R1 · GitHub",
+      "url": "https://github.com/deepseek-ai/deepseek-r1"
+    },
+    {
+      "title": "GitHub - deepseek-ai/DeepSeek-V3 · GitHub",
+      "url": "https://github.com/deepseek-ai/deepseek-v3"
+    },
+    {
+      "title": "Change Log | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "title": "DeepSeek-V4-Pro GA Release | DeepSeek API Docs",
+      "url": "https://api-docs.deepseek.com/news/news260813/"
+    },
+    {
+      "title": "Cracking the code: How Zhejiang University shapes the “Six Little Dragons”",
+      "url": "https://www.zju.edu.cn/english/2025/0313/c75270a3026836/page.htm"
+    },
+    {
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "url": "https://arxiv.org/abs/2405.04434"
+    },
+    {
+      "title": "DeepSeek-V3 Technical Report",
+      "url": "https://arxiv.org/abs/2412.19437"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "timeline": [
+    [
+      "2014.09",
+      "进入中山大学计算机专业。"
+    ],
+    [
+      "本科高年级",
+      "加入中山大学与微软亚洲研究院的联合培养项目。"
+    ],
+    [
+      "2020",
+      "与合作者发表 GraphCodeBERT 预印本。"
+    ],
+    [
+      "2024",
+      "领衔发表 DeepSeek-Coder 论文，参与 V2、V3 的工作。"
+    ],
+    [
+      "2025",
+      "与团队发表 DeepSeek-R1 研究报告。"
+    ]
+  ],
+  "works": [
+    [
+      "代码理解",
+      "研究怎样让模型理解变量的来源与使用关系。"
+    ],
+    [
+      "代码生成",
+      "参与构建面向代码补全与生成的模型。"
+    ],
+    [
+      "推理训练",
+      "在 R1 团队研究强化学习如何改善模型的推理表现。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "母校专访 · 中山大学",
+      "title": "在准备充分的土壤上创造奇迹",
+      "desc": "郭达雅回顾竞赛、科研训练、选择方向和在 DeepSeek 的工作。",
+      "url": "https://sai.sysu.edu.cn/node/545",
+      "together": []
+    },
+    {
+      "type": "2020 · 论文",
+      "title": "GraphCodeBERT: Pre-training Code Representations with Data Flow",
+      "desc": "将程序中变量间的数据流关系引入代码预训练。",
+      "url": "https://arxiv.org/abs/2009.08366",
+      "together": []
+    },
+    {
+      "type": "2024 · 论文",
+      "title": "DeepSeek-Coder",
+      "desc": "研究基于代码语料训练的模型在生成与补全部分程序时的表现。",
+      "url": "https://arxiv.org/abs/2401.14196",
+      "together": []
+    },
+    {
+      "type": "2025 · 技术报告",
+      "title": "DeepSeek-R1",
+      "desc": "报告强化学习和多阶段训练对模型推理能力的影响。",
+      "url": "https://arxiv.org/abs/2501.12948",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "中山大学计算机专业本科，中山大学与微软亚洲研究院联合培养博士，研究方向为自然语言处理。",
+  "headline": "DeepSeek 研究员、代码模型与推理研究",
+  "direct": 6
+}

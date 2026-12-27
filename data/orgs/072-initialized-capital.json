@@ -1,0 +1,137 @@
+{
+  "id": 72,
+  "name": "Initialized Capital",
+  "zh": "初始资本",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把孵化器里看到的项目带入种子投资",
+  "story": "创办团队最初在 YC 接触早期创业者，希望在项目离开孵化期后继续投资。独立运作后，团队减少项目数量，单笔投入更大，并在产品和招聘阶段参与得更深。Coinbase 是这种早期判断能够产生巨大回报的例子。",
+  "refs": [
+    {
+      "title": "Initialized · 新任管理合伙人与职责交接",
+      "url": "https://initialized.com/article/3853"
+    },
+    {
+      "title": "Lessons from Coinbase, My $2 Billion Success – View from Initialized",
+      "url": "https://blog.initialized.com/2021/04/lessons-from-coinbase-my-2-billion-success/"
+    },
+    {
+      "title": "About — Initialized",
+      "url": "https://initialized.com/about"
+    },
+    {
+      "title": "Alexis Ohanian is leaving Initialized Capital | TechCrunch",
+      "url": "https://techcrunch.com/2020/06/26/alexis-ohanian-reddit-co-founder-is-leaving-initialized-capital/"
+    },
+    {
+      "title": "Garry Tan is the next president and CEO of Y Combinator",
+      "url": "https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/"
+    },
+    {
+      "title": "Initializing Fund IV – View from Initialized",
+      "url": "https://blog.initialized.com/2018/10/initializing-fund-iv-were-proud-to-announce-that-were/"
+    },
+    {
+      "title": "Announcing Initialized Fund VI — Initialized",
+      "url": "https://initialized.com/article/announcing-initialized-fund-vi"
+    },
+    {
+      "title": "The AI World Requires New Materials — Initialized",
+      "url": "https://initialized.com/article/the-ai-world-requires-new-materials"
+    }
+  ],
+  "links": [
+    16,
+    73,
+    74
+  ],
+  "metric": "2016 年 · 开始独立运作",
+  "cast": [
+    {
+      "slug": "garry-tan",
+      "kind": "^",
+      "role": "联合创始人，负责 Coinbase 等早期项目，离任后回到 YC 担任总裁兼 CEO。"
+    },
+    {
+      "slug": "alexis-ohanian",
+      "kind": "^",
+      "role": "Reddit 联合创始人，与陈嘉兴合作早期投资，后独立创立 Seven Seven Six。"
+    },
+    {
+      "slug": "jen-wolf",
+      "kind": "*",
+      "role": "从总裁、合伙人转任管理合伙人，负责投资、团队与机构运营。"
+    },
+    {
+      "slug": "brett-gibson",
+      "kind": "*",
+      "role": "以软件工程与创业背景进入投资，出任管理合伙人并负责投资策略。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "陈嘉兴与亚历克西斯·奥哈尼安等开始合作设立早期基金。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "参与 Coinbase 早期融资，日后公开复盘其产品和创始人判断。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "转为独立投资机构，重点领投种子前和种子轮。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2018.10.02",
+      "text": "宣布第四期早期基金完成募集，规模 2.25 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "奥哈尼安离开，另建投资机构。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021.12.14",
+      "text": "公布新募的 7 亿美元。5.3 亿美元主基金寻找新团队，另设 1.7 亿美元机会基金跟投已有项目。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "任命珍·沃尔夫和布雷特·吉布森为管理合伙人。陈嘉兴次年回到 YC。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2026.06.30",
+      "text": "披露投资材料公司 Arcturus。该公司带着 800 万美元种子轮资金公开亮相，开发把碳纳米材料引入铜和铝的工艺，用于改善导电与散热。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

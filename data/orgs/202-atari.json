@@ -1,0 +1,152 @@
+{
+  "id": 202,
+  "name": "Atari",
+  "zh": "雅达利",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "电子游戏",
+  "state": "拆分",
+  "until": "1984",
+  "dead": false,
+  "changed": true,
+  "title": "街机厅里的成功为什么没有保住原公司",
+  "story": "街机每玩一局都能带来收入，家用主机则要先把设备卖进客厅，再持续出售卡带。华纳提供了量产资本，也扩大了对渠道预测的依赖。北美市场遇冷时，大量库存和折价销售反噬利润。消费电子和街机业务分流，名字延续在不同公司手中。",
+  "refs": [
+    {
+      "title": "History – Atari®",
+      "url": "https://atari.com/pages/history"
+    },
+    {
+      "title": "finding aid template",
+      "url": "https://museumofplay.org/app/uploads/2021/09/Finding-Aid-to-the-Atari-design-concept-sketches_053018.pdf#page=2"
+    },
+    {
+      "title": "URD 2025 03 - VEN",
+      "url": "https://atari-investisseurs.fr/wp-content/uploads/2025/07/ATARI-URD-FY2024-25_DEF.pdf#page=8"
+    },
+    {
+      "title": "Atari sold to Warner Communications – Atari®",
+      "url": "https://atari.com/pages/atari-sold-to-warner-communications"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "雅达利 · 品牌收购与授权沿革",
+      "url": "https://atari.com/pages/copy-of-atari-corporation-releases-the-7800-prosystem-more"
+    }
+  ],
+  "links": [
+    46,
+    246,
+    247
+  ],
+  "metric": "1976 年华纳收购价约 2,800 万美元",
+  "cast": [
+    {
+      "slug": "nolan-bushnell",
+      "kind": "^",
+      "role": "联合创始人，组织早期投币游戏业务，随后将公司出售给华纳。"
+    },
+    {
+      "slug": "ted-dabney",
+      "kind": "!",
+      "role": "联合创始人，开发早期视频电路与投币街机硬件。"
+    },
+    {
+      "slug": "allan-alcorn",
+      "kind": "^",
+      "role": "早期工程师，完成 Pong 的电路和原型机设计。"
+    },
+    {
+      "slug": "steve-jobs",
+      "kind": "%",
+      "role": "在工程团队担任技术人员，后来与沃兹尼亚克创办苹果。"
+    },
+    {
+      "slug": "steve-wozniak",
+      "kind": "?",
+      "role": "协助乔布斯完成街机电路设计，属于项目合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "text": "布什内尔与达布尼创办雅达利。奥尔康设计的 Pong 很快验证投币街机需求。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "乔布斯在雅达利担任技术人员，接触了面向消费市场的低成本电路设计。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1976",
+      "text": "华纳以约 2,800 万美元买下公司，提供开发家用系统所需资金。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "可更换卡带的 VCS 上市，后来称为 Atari 2600。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "家用游戏市场急剧下行，滞销卡带和主机库存加重损失。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "华纳出售消费业务，街机业务另行保留。后续持有 Atari 品牌的公司有不同股权沿革。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "经过几次股权变化，孩之宝互动以 500 万美元买下 Atari 品牌与相关知识产权。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2000.12",
+      "text": "法国发行商 Infogrames 接手孩之宝互动，获得 Atari 品牌。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2008.10",
+      "text": "Infogrames 买下 Atari Inc. 剩余股份，将这家美国公司变为全资子公司。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Infogrames 自身改名为 Atari SA。老品牌以新集团名称延续。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

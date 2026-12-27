@@ -1,0 +1,202 @@
+{
+  "slug": "curtis-priem",
+  "name": "Curtis Priem",
+  "zh": "柯蒂斯·普里姆",
+  "role": "联合创始人、首任技术负责人，主导早期图形处理器工程，后来离开英伟达。",
+  "org": "NVIDIA",
+  "orgZh": "英伟达",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "从个人电脑图形适配器到工作站加速器，普里姆一直在解决如何把绘图操作从通用处理器移到专用电路的问题。在英伟达的头十年，他是公司的首席技术官。",
+  "oids": [
+    0,
+    52
+  ],
+  "other": [
+    "Sun Microsystems"
+  ],
+  "sources": [
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "This Nvidia Cofounder Could Have Been Worth $70 Billion. Instead He Lives Off The Grid | Exp…",
+      "url": "https://www.empac.rpi.edu/news/2023/nvidia-cofounder-could-have-been-worth-70-billion-instead-he-lives-grid"
+    },
+    {
+      "title": "SXSW 2025 Schedule | Curtis Priem",
+      "url": "https://schedule.sxsw.com/2025/contributors/2204246"
+    },
+    {
+      "title": "Our History: Innovations Over the Years | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+    },
+    {
+      "title": "NVIDIA Technologies and GPU Architectures | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/technologies/"
+    },
+    {
+      "title": "NVIDIA Completes Acquisition of Mellanox, Creating Major Force Driving Next-Gen Data Centers…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Blackwell-Platform-Arrives-to-Power-a-New-Era-of-Computing/"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Infrastructure for Scalable AI Reasoning | NVIDIA Vera Rubin Platform",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit |…",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "Rene Haas, Author at Arm Newsroom",
+      "url": "https://newsroom.arm.com/author/rene-haas"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVIDI…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership to Build AI Edge to Cloud Computing Pla…",
+      "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms"
+    },
+    {
+      "title": "NVIDIA DGX Spark Arrives for World’s AI Developers | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers"
+    },
+    {
+      "title": "GeForce Trading Cards: Series 1 Celebrates The Generations Of GeForce",
+      "url": "https://www.nvidia.com/en-us/geforce/news/geforce-trading-cards-series-1-summer-of-rtx-giveaways/"
+    },
+    {
+      "title": "AlexNet 原论文 · ImageNet 大规模图像分类",
+      "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf#page=2"
+    },
+    {
+      "title": "OpenAI and NVIDIA Propel AI Innovation With New Open Models Optimized for the World’s Larges…",
+      "url": "https://blogs.nvidia.com/blog/openai-gpt-oss/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips,…",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/"
+    },
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1982",
+      "加入 Vermont Microsystems，参与设计 IBM Professional Graphics Adapter。"
+    ],
+    [
+      "1986",
+      "加入 Sun，负责 GX 图形产品架构。"
+    ],
+    [
+      "1993",
+      "离开 Sun，参与创办英伟达，出任首席技术官。"
+    ],
+    [
+      "2003",
+      "结束英伟达首席技术官任期。"
+    ]
+  ],
+  "works": [
+    [
+      "GX",
+      "加速器 在工作站专用芯片中实现图形用户界面加速。"
+    ],
+    [
+      "EMPAC",
+      "支持母校建设将演出空间、媒体艺术与技术研究放在一起的实验中心。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "1982 年毕业于伦斯勒理工学院，主修计算机系统工程。",
+  "headline": "联合创始人、首任首席技术官",
+  "direct": 3
+}

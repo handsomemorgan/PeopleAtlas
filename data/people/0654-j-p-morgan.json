@@ -1,0 +1,185 @@
+{
+  "slug": "j-p-morgan",
+  "name": "J. P. Morgan",
+  "zh": "约翰·皮尔庞特·摩根",
+  "role": "历史上私人银行体系的关键银行家，参与铁路重组和 1907 年金融危机救援。",
+  "org": "JPMorgan Chase",
+  "orgZh": "摩根大通",
+  "field": "综合银行",
+  "hub": "纽约",
+  "summary": "摩根把欧洲资本引入美国铁路和工业，参与整顿负债沉重的铁路，后来撮合钢铁企业合并。1907 年恐慌期间，他又以私人银行家的身份召集金融机构筹集流动性。",
+  "oids": [
+    3,
+    91
+  ],
+  "other": [
+    "Davis Polk & Wardwell"
+  ],
+  "sources": [
+    {
+      "title": "002. Stop 2. Introducing J. Pierpont Morgan | The Morgan Library & Museum",
+      "url": "https://www.themorgan.org/exhibitions/online/guide/stop-2-introducing-j-pierpont-morgan"
+    },
+    {
+      "title": "023. Stop 23. The Panic of 1907 | The Morgan Library & Museum",
+      "url": "https://www.themorgan.org/exhibitions/online/guide/stop-23-panic-1907"
+    },
+    {
+      "title": "J P Morgan: Biography | Sky HISTORY UK TV Channel",
+      "url": "https://www.history.co.uk/biographies/j-p-morgan"
+    },
+    {
+      "title": "The Panic of 1907",
+      "url": "https://www.federalreservehistory.org/essays/panic-of-1907/"
+    },
+    {
+      "title": "History | JPMorganChase",
+      "url": "https://www.jpmorganchase.com/about/our-history"
+    },
+    {
+      "title": "摩根大通 · 2008 年报及两次危机收购",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=90"
+    },
+    {
+      "title": "JPMorgan Chase acquires substantial majority of assets and assumes certain liabilities of Fi…",
+      "url": "https://www.jpmorganchase.com/ir/news/2023/jpmc-acquires-substantial-majority-of-assets-and-assumes-certain-liabilities-of-first-republic-bank"
+    },
+    {
+      "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+      "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+    },
+    {
+      "title": "The Fed - Bear Stearns, JPMorgan Chase, and Maiden Lane LLC",
+      "url": "https://www.federalreserve.gov/regreform/reform-bearstearns.htm"
+    },
+    {
+      "title": "The Hong Kong Polytechnic University",
+      "url": "https://www.polyu.edu.hk/-/media/department/home/media-release/2023/20231125/20231125_congregation_bio_sc_final.pdf#page=3"
+    },
+    {
+      "title": "Mr Henry S Morgan 1932 - John Quincy Adams",
+      "url": "https://english.jqadams.art/werke/henry-morgan-1932"
+    },
+    {
+      "title": "Our History — Morgan Stanley",
+      "url": "https://ourhistory.morganstanley.com/stories/a-bank-built-on-integrity/story-1935-founding"
+    },
+    {
+      "title": "Our History — Morgan Stanley",
+      "url": "https://ourhistory.morganstanley.com/stories/a-bank-built-on-integrity/story-1935-morgan-and-stanley"
+    },
+    {
+      "title": "Johnson Chapel North Wall | The Johnson Chapel Portraits | Johnson Chapel North Wall | Amher…",
+      "url": "https://www.amherst.edu/about/history/johnson-chapel-portraits/north-wall"
+    },
+    {
+      "title": "顾宏地博士 | Management | XPeng Inc.",
+      "url": "https://ir.xiaopeng.com/zh-hans/management/guhongdeboshi"
+    },
+    {
+      "title": "摩根大通亚太投行主席加盟造车新势力，小鹏汽车引入融资高手_汽车圈_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_2014000"
+    },
+    {
+      "title": "Paul A. Volcker",
+      "url": "https://www.federalreservehistory.org/people/paul-a-volcker"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "StoneCo · 2025 年度 20-F 及 2026 年管理团队调整",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000207097926000170/stne-20251231.htm"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "JPMorgan Chase, Bank One complete merger | JPMorgan Chase & Co.",
+      "url": "https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorgan-chase-bank-one-complete-merger"
+    },
+    {
+      "title": "Jamie Dimon | JPMorganChase",
+      "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+    },
+    {
+      "title": "Chase to become new issuer of Apple Card",
+      "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card"
+    },
+    {
+      "title": "摩根大通 · 2026 年第三季度业绩",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf#page=1"
+    },
+    {
+      "title": "Francis N. Bangs - Historical Society of the New York Courts",
+      "url": "https://history.nycourts.gov/figure/francis-bangs/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Company Overview & News",
+      "url": "https://www.forbes.com/companies/davis-polk-wardwell/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/davis-polk-wardwell"
+    },
+    {
+      "title": "Geekplus HK$2.71 billion IPO and HKEX listing | Davis Polk",
+      "url": "https://www.davispolk.com/experience/geekplus-hk-2-71-billion-ipo-and-hkex-listing"
+    },
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "MiniMax concurrent HK$16.04 billion placement of shares and convertible bonds | Davis Polk",
+      "url": "https://www.davispolk.com/experience/minimax-concurrent-hk-16-04-billion-placement-shares-and-convertible-bonds"
+    },
+    {
+      "title": "Change in Senior Executive",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2019/191011_changese_e.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1857",
+      "在纽约开始银行生涯，与父亲在伦敦的银行合作。"
+    ],
+    [
+      "1901",
+      "参与组建美国钢铁公司，将多家钢铁资产合在一起。"
+    ],
+    [
+      "1907",
+      "以私人图书馆为危机磋商场所之一，和其他银行家协调救援。"
+    ],
+    [
+      "1913",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "铁路重组",
+      "通过重新安排债务、融资和经营权，把投资银行的工作延伸到企业治理。"
+    ],
+    [
+      "摩根图书馆",
+      "他长期收藏手稿、书籍和艺术品。私人藏书楼后来成为纽约摩根图书馆与博物馆的基础。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "银行家、企业重组组织者",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:J.P._Morgan.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Pach Brothers"
+  },
+  "pic": "portraits/j-p-morgan.jpg"
+}

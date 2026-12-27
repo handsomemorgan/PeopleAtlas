@@ -1,0 +1,132 @@
+{
+  "id": 106,
+  "name": "YVentures",
+  "zh": "卡里姆创业投资",
+  "other": [],
+  "hub": "valley",
+  "city": "硅谷",
+  "field": "种子投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把出售视频公司的经验带回校园",
+  "story": "卡里姆在伊利诺伊读书时结识了后来加入 PayPal 的创业者。出售 YouTube 后，他把自己的早期融资经验用在学生创业者身上。投资人提供小额资金、产品反馈和人脉，帮助团队从课堂里的原型走到第一批用户。",
+  "refs": [
+    {
+      "title": "UV: Jawed Karim | The Grainger College of Engineering | Illinois",
+      "url": "https://unvis.it/grainger.illinois.edu/alumni/hall-of-fame/Jawed-Karim"
+    },
+    {
+      "title": "Schooling start-ups at Stanford - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2008-may-26-fi-startup26-story.html"
+    },
+    {
+      "title": "Alumnus Jawed Karim was profiled recently by the LA Times for his Youniversity Ventures proj…",
+      "url": "https://siebelschool.illinois.edu/news/alumnus-jawed-karim-was-profiled-recently-la-times-his-youniversity-ventures-project"
+    },
+    {
+      "title": "YVentures - Jawed Karim",
+      "url": "https://www.yventures.com/"
+    },
+    {
+      "title": "About us - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Airbnb’s Biggest IPO Winners — The Information",
+      "url": "https://www.theinformation.com/articles/airbnbs-biggest-ipo-winners"
+    },
+    {
+      "title": "Uber Technologies, Inc. - Uber Completes Acquisition of Postmates",
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2020/Uber-Completes-Acquisition-of-Postmates/default.aspx"
+    },
+    {
+      "title": "Opendoor Technologies to Trade on Nasdaq as “OPEN” | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-technologies-trade-nasdaq-open"
+    },
+    {
+      "title": "Reddit · 2024 年第二季度财报与首次公开发行记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000171344524000054/rddt-20240630.htm"
+    }
+  ],
+  "links": [
+    105,
+    79,
+    76,
+    173
+  ],
+  "metric": "2009 年 · 参与 Airbnb 种子轮",
+  "cast": [
+    {
+      "slug": "jawed-karim",
+      "kind": "*",
+      "role": "发起人，利用 PayPal 和 YouTube 的经历为新团队提供产品建议和早期资金。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "?",
+      "role": "早期共同发起人之一，参与辅导创业者和引荐资源。"
+    },
+    {
+      "slug": "kevin-hartz",
+      "kind": "?",
+      "role": "Eventbrite 联合创始人，参与早期学生创业项目的发掘与支持。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006",
+      "text": "Google 收购 YouTube，联合创始人卡里姆随后以创业者和早期投资人的双重身份支持新团队。",
+      "refs": [
+        6,
+        3
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "《洛杉矶时报》报道卡里姆、拉博伊斯和哈茨共同发起的 Youniversity Ventures，面向学生创业者。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "YVentures 参与 Airbnb 种子轮投资。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2020.12.01",
+      "text": "YVentures 投资组合中的本地配送平台 Postmates 被 Uber 收购。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2020.12",
+      "text": "同月，投资组合中的 Airbnb 和 Opendoor 先后进入公开市场。这些日期描述企业上市，基金具体何时卖出股份并未披露。",
+      "refs": [
+        4,
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2024.03.21",
+      "text": "投资组合中的 Reddit 在纽交所开始交易。该公司与 Airbnb 一同列在卡里姆公开的投资名单中。",
+      "refs": [
+        4,
+        10
+      ]
+    }
+  ]
+}

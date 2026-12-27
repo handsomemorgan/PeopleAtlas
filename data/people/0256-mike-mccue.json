@@ -1,0 +1,156 @@
+{
+  "slug": "mike-mccue",
+  "name": "Mike McCue",
+  "zh": "迈克·麦丘",
+  "role": "联合创始人兼 CEO，把早期浏览器工程经验带入语音信息服务。",
+  "org": "Tellme Networks",
+  "orgZh": "语音信息服务",
+  "field": "语音技术",
+  "hub": "山景城",
+  "summary": "麦丘从网页浏览器转向语音服务，提出让没有电脑的人也能打电话查询网络信息。Tellme 把语音识别和网上的信息服务接在一起。后来他又创办 Flipboard，在触摸屏上重新组织新闻和阅读体验。",
+  "oids": [
+    170,
+    42
+  ],
+  "other": [
+    "Netscape"
+  ],
+  "sources": [
+    {
+      "title": "Mike McCue | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/mike-mccue"
+    },
+    {
+      "title": "Microsoft Completes Acquisition of Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/05/03/microsoft-completes-acquisition-of-tellme-networks/"
+    },
+    {
+      "title": "Flipboard CEO Mike McCue Launches First Podcast About the Fediverse",
+      "url": "https://about.flipboard.com/press/flipboard-ceo-mike-mccue-launches-first-podcast-about-the-fediverse/"
+    },
+    {
+      "title": "Microsoft to Acquire Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/03/14/microsoft-to-acquire-tellme-networks/"
+    },
+    {
+      "title": "TellMe Offers Info Via Phone",
+      "url": "https://www.sfgate.com/business/article/tellme-offers-info-via-phone-2765019.php"
+    },
+    {
+      "title": "Tellme Makes Friends of Enemies | WIRED",
+      "url": "https://www.wired.com/1999/12/tellme-makes-friends-of-enemies/"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Microsoft and Tellme Deliver Benefits of Voice in the Cloud to Contact Center Customer Servi…",
+      "url": "https://news.microsoft.com/source/2009/04/29/microsoft-and-tellme-deliver-benefits-of-voice-in-the-cloud-to-contact-center-customer-service/"
+    },
+    {
+      "title": "On the Go, Running Errands or Waiting in Line, Study Shows Smartphone Users Prefer Using The…",
+      "url": "https://news.microsoft.com/source/2009/07/29/on-the-go-running-errands-or-waiting-in-line-study-shows-smartphone-users-prefer-using-their-voice-to-typing-or-touching/"
+    },
+    {
+      "title": "April 4: Marc Andreessen Founds Netscape with Jim Clark | This Day in History | Computer His…",
+      "url": "https://www.computerhistory.org/tdih/april/4/"
+    },
+    {
+      "title": "Networking & The Web | Timeline of Computer History | Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "History of the Mozilla Project — Mozilla",
+      "url": "https://www.mozilla.org/en-US/about/history/"
+    },
+    {
+      "title": "Netscape",
+      "url": "https://en.wikipedia.org/wiki/Netscape"
+    },
+    {
+      "title": "COMPUTING CONVERSATIONS",
+      "url": "https://ihts.pr4e.com/columns/2013-01-Mitchell-Copyright-IEEE.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "May 18: US Justice Department Files Antitrust Lawsuit against Microsoft | This Day in Histor…",
+      "url": "https://www.computerhistory.org/tdih/may/18/"
+    },
+    {
+      "title": "AOL completes Netscape purchase",
+      "url": "https://journalrecord.com/1999/03/18/aol-completes-netscape-purchase/"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "RIP: AOL kills Netscape – Computerworld",
+      "url": "https://www.computerworld.com/article/1573224/rip-aol-kills-netscape.html"
+    },
+    {
+      "title": "美国波多黎各破产法院 · 停用 Netscape 浏览器的兼容性通知",
+      "url": "https://www.prb.uscourts.gov/notices/08-02.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1996—1999",
+      "任网景技术副总裁。"
+    ],
+    [
+      "1999.02",
+      "与戴维斯共同创办 Tellme Networks，担任 CEO。"
+    ],
+    [
+      "2000",
+      "团队测试电话查询天气、股票和商户信息。"
+    ],
+    [
+      "2007",
+      "微软完成对 Tellme 的收购。"
+    ],
+    [
+      "此后",
+      "创办 Flipboard，担任 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "电话信息服务",
+      "将自然语音指令接入在线信息与企业客服。"
+    ],
+    [
+      "移动阅读",
+      "以杂志式编排组织不同来源的新闻和订阅内容。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创业教学 · 斯坦福大学",
+      "title": "从 Netscape 到 Tellme",
+      "desc": "回顾技术管理和电话语音服务创业经历。",
+      "url": "https://stvp.stanford.edu/people/mike-mccue",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Tellme 联合创始人、Flipboard CEO",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mike_McCue_2014.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "cellanr"
+  },
+  "pic": "portraits/mike-mccue.jpg"
+}

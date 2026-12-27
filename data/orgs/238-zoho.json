@@ -1,0 +1,158 @@
+{
+  "id": 238,
+  "name": "Zoho",
+  "zh": "卓豪",
+  "other": [],
+  "hub": "india",
+  "city": "金奈",
+  "field": "企业云软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把网络管理工具和在线办公装进同一家企业",
+  "story": "AdventNet 最初向企业销售网络管理软件。浏览器逐渐能承担复杂编辑工作后，团队又开始开发写作、客户管理和协作应用。和单独销售一款工具相比，共享账号、权限、数据和订阅的套件更容易覆盖一家企业的多个部门。",
+  "refs": [
+    {
+      "title": "Zoho | About Us",
+      "url": "https://www.zoho.com/aboutus.html"
+    },
+    {
+      "title": "AdventNet Inc is now ZOHO Corporation - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/adventnet-inc-is-now-zoho-corporation.html"
+    },
+    {
+      "title": "ABOUT ZOHO CORPORATION",
+      "url": "https://www.zoho.com/sites/zweb/images/analytics/tec-product-review-zoho-analytics-6.0-release.pdf#page=14"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Zoho Turns Two - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/zoho-turns-two.html"
+    },
+    {
+      "title": "Introducing Zoho One - Zoho Blog",
+      "url": "https://www.zoho.com/blog/index.php/pinned/introducing-zoho-one.html"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "The Freshdesk Story: Where and How it All Started | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/"
+    },
+    {
+      "title": "Shan Krishnasamy",
+      "url": "https://yourstory.com/people/shan-krishnasamy"
+    },
+    {
+      "title": "Zoho Buzz | Newsletter",
+      "url": "https://www.zoho.com/newsletter.html"
+    }
+  ],
+  "links": [
+    237,
+    278,
+    51,
+    229
+  ],
+  "metric": "2023 年 · 产品用户超过一亿",
+  "cast": [
+    {
+      "slug": "sridhar-vembu",
+      "kind": "*",
+      "role": "联合创始人，长期坚持独立经营和内部研发，2025 年把 CEO 职责交给戴维。"
+    },
+    {
+      "slug": "shailesh-kumar-davey",
+      "kind": "*",
+      "role": "联合创始人，曾负责工程团队及研发，2025 年接任 CEO。"
+    },
+    {
+      "slug": "tony-thomas",
+      "kind": "^",
+      "role": "联合创始人，参与在美国开展网络管理软件业务与组建早期团队。"
+    },
+    {
+      "slug": "girish-mathrubootham",
+      "kind": "-",
+      "role": "2001 年从售前工程师做起，后来担任 ManageEngine 产品管理副总裁，离开后创办 Freshdesk。"
+    },
+    {
+      "slug": "shan-krishnasamy",
+      "kind": "-",
+      "role": "与马特鲁布塔姆在 Zoho 共事近十年，离开后成为 Freshdesk 联合创始人兼 CTO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995",
+      "text": "美国新泽西州和印度金奈各有一支小团队，分别从网络管理软件和电信项目起步。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "两支团队开始合作，形成 AdventNet 的早期业务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "文布与托马斯在展会上卖出网络管理软件，团队把收入投入下一款产品 Web NMS。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "推出线上文字处理工具 Zoho Writer，进入浏览器办公市场。",
+      "refs": [
+        5,
+        1
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "母公司正式更名 Zoho Corporation，反映云端业务的重要性。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "推出 Zoho One，把不同部门使用的应用放进统一订阅。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "公司宣布产品用户超过一亿，该数为平台用户口径。",
+      "refs": [
+        10,
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "斯里达尔·文布改任首席科学家，戴维接任 CEO，研发与公司经营分工调整。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "面向加拿大零售商推出 Zoho POS 收银系统，并为沙特市场加入阿拉伯语界面和增值税功能。",
+      "refs": [
+        1
+      ]
+    }
+  ]
+}

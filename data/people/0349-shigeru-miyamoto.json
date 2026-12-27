@@ -1,0 +1,145 @@
+{
+  "slug": "shigeru-miyamoto",
+  "name": "Shigeru Miyamoto",
+  "zh": "宫本茂",
+  "role": "长期负责游戏设计与制作，参与塑造任天堂的角色、操作方式和软硬件协作方法。",
+  "org": "Nintendo",
+  "orgZh": "任天堂",
+  "field": "游戏与互动娱乐",
+  "hub": "京都",
+  "summary": "宫本茂学的是工业设计，在任天堂从美术岗位进入游戏制作。他参与创作的《大金刚》《超级马力欧》和《塞尔达传说》等作品，让玩家通过动作和场景本身理解规则。担任管理职务后，他也参与电影和主题乐园项目。",
+  "oids": [
+    246
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Proposal No. 2: Election of Nine Directors (Excluding Directors Who Are Audit and Supervisor…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6"
+    },
+    {
+      "title": "Special Awards Details Page",
+      "url": "https://www.interactive.org/special_awards/details.asp?idSpecialAwards=9"
+    },
+    {
+      "title": "2010 Academy Fellow: Shigeru Miyamoto - Bafta",
+      "url": "https://www.bafta.org/stories/2010-academy-fellow-shigeru-miyamoto/"
+    },
+    {
+      "title": "MIYAMOTO Shigeru - 文化庁メディア芸術祭 - JAPAN MEDIA ARTS FESTIVAL",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html"
+    },
+    {
+      "title": "〖お祝い〗宮本 茂 氏（本学卒業生） 文化勲章受章 - INFORMATION｜金沢美術工芸大学",
+      "url": "https://www.kanazawa-bidai.ac.jp/news/47108/"
+    },
+    {
+      "title": "Iwata Asks - New Super Mario Bros: Volume 1 - Page 1",
+      "url": "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/0/"
+    },
+    {
+      "title": "Corporate Information : Company Profile",
+      "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
+    },
+    {
+      "title": "History of Nintendo",
+      "url": "https://www.nintendo.co.jp/kessan/annual0503e.pdf#page=31"
+    },
+    {
+      "title": "Corporate Information : Company History",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html?hl=tr-TR"
+    },
+    {
+      "title": "Nintendo video game pioneer Hiroshi Yamauchi dies at 85",
+      "url": "https://www.yahoo.com/news/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-105422116--finance.html"
+    },
+    {
+      "title": "Corporate Information : Directors/Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html"
+    },
+    {
+      "title": "About Nintendo: Creating smiles for generations",
+      "url": "https://www.nintendo.com/us/about/"
+    },
+    {
+      "title": "News Release : Jun. 11, 2025 \"Nintendo Switch 2 Sells Over 3.5 Million Units Worldwide in Fi…",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2025/250611.html"
+    },
+    {
+      "title": "会社情報：会社の沿革",
+      "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+    },
+    {
+      "title": "任天堂 · 主机和软件累计销量",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1977",
+      "从金泽美术工艺大学毕业，加入任天堂。"
+    ],
+    [
+      "1981",
+      "负责开发的街机游戏《大金刚》推出。"
+    ],
+    [
+      "2000",
+      "进入董事会，主持娱乐开发部门。"
+    ],
+    [
+      "2002",
+      "成为代表董事。"
+    ],
+    [
+      "2010",
+      "获英国电影和电视艺术学院终身成就荣誉。"
+    ],
+    [
+      "2015",
+      "出任代表董事、创意负责人。"
+    ],
+    [
+      "2026",
+      "获日本文化勋章。"
+    ]
+  ],
+  "works": [
+    [
+      "游戏设计",
+      "用可操作的角色、清楚的空间关系和逐层增加的难度让玩家探索规则。"
+    ],
+    [
+      "跨媒介制作",
+      "参与将游戏世界延伸至电影与主题乐园。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创作者访谈 · 日本文化厅",
+      "title": "宫本茂谈工业设计与游戏开发",
+      "desc": "回顾工业设计训练如何影响操作方式、画面和互动体验。",
+      "url": "https://www.bunka.go.jp/tokei_hakusho_shuppan/hakusho_nenjihokokusho/archive/pdf/93999001_03.pdf#page=2",
+      "together": []
+    },
+    {
+      "type": "2010 · 获奖档案",
+      "title": "BAFTA Academy Fellow · Shigeru Miyamoto",
+      "desc": "英国电影和电视艺术学院回顾其早期美术经历和参与制作的游戏。",
+      "url": "https://www.bafta.org/stories/2010-academy-fellow-shigeru-miyamoto/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "金泽美术工艺大学工业设计专业。",
+  "headline": "任天堂代表董事、游戏制作人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20230526.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "文部科学省"
+  },
+  "pic": "portraits/shigeru-miyamoto.jpg"
+}

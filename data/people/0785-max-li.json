@@ -1,0 +1,125 @@
+{
+  "slug": "max-li",
+  "name": "Max Li",
+  "zh": "Max Li",
+  "role": "联合创始人，早年与杰克·张经营咖啡店。凭借建筑与产品设计经验，负责支付产品设计。",
+  "org": "Airwallex",
+  "orgZh": "空中云汇",
+  "field": "跨境支付",
+  "hub": "墨尔本 · 旧金山",
+  "summary": "Max Li 与杰克·张先合做过房地产项目，分工是他画设计、张做运营。两人在墨尔本开咖啡店后，开始为跨国采购的汇款成本发愁。创办 Airwallex 后，他把建筑设计经验用到开户、付款与多币种账户的交互设计上。",
+  "oids": [
+    289
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Airwallex Co-Founder: From Cof… - Unicorn Podcast - Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/airwallex-co-founder-from-coffee-shop-to-5-5-%24billion-max-li/id1625263978?i=1000577773252"
+    },
+    {
+      "title": "Airwallex Co-Founder: From Coffee Shop To 5.5 $BILLION - Max Li - YouTube",
+      "url": "https://www.youtube.com/watch?v=j5GeqizGAwY"
+    },
+    {
+      "title": "Manifesto & Values | Airwallex HK",
+      "url": "https://www.airwallex.com/en-hk/manifesto-and-values"
+    },
+    {
+      "title": "Airwallex Cofounder Lucy Liu Touts Fintech Unicorn’s Prospects Despite Downturn In Tech Sector",
+      "url": "https://www.forbes.com/sites/johnkang/2022/12/06/airwallex-cofounder-lucy-liu-touts-fintech-unicorns-prospects-despite-downturn-in-tech-sector/"
+    },
+    {
+      "title": "The Unrelenting Ambition of Airwallex - by Mario Gabriele",
+      "url": "https://www.generalist.com/p/airwallex"
+    },
+    {
+      "title": "Who We Are | Airwallex",
+      "url": "https://www.airwallex.com/global/who-we-are"
+    },
+    {
+      "title": "就在刚刚，融资3亿美元！4个墨尔本大学校友，干出62亿美元独角兽|美元|跨境支付|墨尔本大学_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-05-22/doc-inexiptz2682650.shtml"
+    },
+    {
+      "title": "Airwallex联合创始人兼总裁刘月婷：说说她真实的创业故事 - 快出海",
+      "url": "https://www.kchuhai.com/report/view-9032.html"
+    },
+    {
+      "title": "Airwallex Confirmed as Latest Fintech Unicorn Following Series C | Airwallex",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-unicorn-series-C-DST-100m"
+    },
+    {
+      "title": "Airwallex raises $300 million at a $6.2 billion valuation to build the future of global banking",
+      "url": "https://www.airwallex.com/newsroom/airwallex-raises-usd300-million-at-a-usd6-2-billion-valuation-to-build-the"
+    },
+    {
+      "title": "The Airwallex Equity Advantage: Growth, Stability, and Upside - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/the-airwallex-equity/"
+    },
+    {
+      "title": "Airwallex secures $320 million in Series H funding, valuation hits $11 billion",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion"
+    },
+    {
+      "title": "Venture capital announcement marks huge strides for Airwallex",
+      "url": "https://eng.unimelb.edu.au/ingenium/venture-capital-announcement-marks-huge-strides-for-airwallex"
+    },
+    {
+      "title": "Why join the Airwallex Engineering Team? - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/why-join-the-airwallex-engineering-team/"
+    },
+    {
+      "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+      "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+    },
+    {
+      "title": "Jack Zhang Net Worth (Live) | Forbes Australia",
+      "url": "https://www.forbes.com.au/profile/jack-zhang/"
+    },
+    {
+      "title": "Airwallex raises $330M Series G at $8B valuation, establishes San Francisco as dual global h…",
+      "url": "https://www.airwallex.com/global/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "取得建筑学硕士学位，从事建筑设计，并与张合作经营房地产项目。"
+    ],
+    [
+      "2014",
+      "两人开设 Tukk & Co. 咖啡店，从海外采购杯子与包装。"
+    ],
+    [
+      "2015",
+      "成为 Airwallex 创始成员，着手设计企业金融产品。"
+    ],
+    [
+      "平台扩展期",
+      "以设计负责人身份带领跨地区团队，面向不同市场开发产品界面。"
+    ]
+  ],
+  "works": [
+    [
+      "付款体验",
+      "企业用户在付款前要判断供应商能收到哪种货币、到账金额和成本。设计工作要把这些选项和汇率变化摆在同一个流程里。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "播客 · 创始人对谈",
+      "title": "从经营咖啡店到设计金融产品",
+      "desc": "Max Li 谈创立公司的经历，以及为不同市场设计产品时的经验。",
+      "url": "https://podcasts.apple.com/us/podcast/airwallex-co-founder-from-coffee-shop-to-5-5-%24billion-max-li/id1625263978?i=1000577773252",
+      "together": [
+        "jack-zhang"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "建筑学硕士。",
+  "headline": "Airwallex 联合创始人、产品设计负责人",
+  "direct": 5
+}

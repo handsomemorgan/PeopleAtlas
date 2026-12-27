@@ -1,0 +1,150 @@
+{
+  "slug": "william-shockley",
+  "name": "William Shockley",
+  "zh": "威廉·肖克利",
+  "role": "领导半导体研究组，随后提出结型晶体管设计。",
+  "org": "Bell Labs",
+  "orgZh": "贝尔实验室",
+  "field": "基础研究",
+  "hub": "新泽西州",
+  "summary": "肖克利领导贝尔实验室的固体物理研究小组，在巴丁和布拉顿展示点接触晶体管后发展结型晶体管理论。他在加州组建的实验室吸引了一批年轻工程师，其中八人后来离职创办仙童。他晚年宣扬优生学和种族偏见，受到广泛批评。",
+  "oids": [
+    59
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "William Bradford Shockley, February 13, 1910—August 12, 1989 | By John L. Moll | Biographica…",
+      "url": "https://nap.nationalacademies.org/resource/biomems/wshockley.html"
+    },
+    {
+      "title": "William Shockley and the Transistor",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3498287/"
+    },
+    {
+      "title": "William Shockley - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/shockley-lecture.pdf#page=1"
+    },
+    {
+      "title": "Mountain View Commemorates Lab of William Shockley, Acclaimed Physicist and Vocal Racist | KQED",
+      "url": "https://www.kqed.org/news/11687943/mountain-view-commemorates-lab-of-william-shockley-acclaimed-physicist-and-vocal-racist"
+    },
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    }
+  ],
+  "timeline": [
+    [
+      "1947",
+      "所在小组展示点接触晶体管。"
+    ],
+    [
+      "随后",
+      "发展结型晶体管的工作原理。"
+    ],
+    [
+      "1950年代中期",
+      "在贝克曼仪器的支持下组建半导体实验室。"
+    ],
+    [
+      "1956",
+      "与巴丁、布拉顿分享诺贝尔物理学奖。"
+    ],
+    [
+      "1957",
+      "八名同事离开实验室，创办仙童半导体。"
+    ],
+    [
+      "1989",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "结型晶体管",
+      "用半导体不同区域之间的结来解释电流控制，为后续器件设计提供理论依据。"
+    ],
+    [
+      "加州实验室",
+      "招募的研究人才后来分布到仙童、英特尔和多家风险投资机构。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1956 · 诺贝尔演讲",
+      "title": "Transistor Technology Evokes New Physics",
+      "desc": "围绕器件技术向固体物理提出的新问题展开，记录晶体管研究的早期视角。",
+      "url": "https://www.nobelprize.org/uploads/2018/06/shockley-lecture.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "贝尔实验室研究主管、晶体管共同发明者",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:William_Shockley,_Stanford_University.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "Chuck Painter / Stanford News Service"
+  },
+  "pic": "portraits/william-shockley.jpg"
+}

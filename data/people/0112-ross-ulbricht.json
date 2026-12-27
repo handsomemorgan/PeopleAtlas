@@ -1,0 +1,114 @@
+{
+  "slug": "ross-ulbricht",
+  "name": "Ross Ulbricht",
+  "zh": "罗斯·乌布利希",
+  "role": "初代平台创办人。2015 年被定罪，2025 年获总统赦免。",
+  "org": "Silk Road",
+  "orgZh": "丝绸之路（初代）",
+  "field": "非法交易平台",
+  "hub": "美国",
+  "summary": "罗斯·乌布利希建立并经营初代 Silk Road。该平台成为非法药物交易场所，2013 年被查封。联邦陪审团随后认定七项罪名成立。十年后，美国总统签署赦免令，他获释。另一个沿用相近名称的平台有独立的经营者和司法案件。",
+  "oids": [
+    258
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Southern District of New York | Ross Ulbricht, A/K/A “Dread Pirate Roberts,” Sentenced In Ma…",
+      "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-aka-dread-pirate-roberts-sentenced-manhattan-federal-court-life-prison"
+    },
+    {
+      "title": "Ross William Ulbricht's Laptop — FBI",
+      "url": "https://www.fbi.gov/history/artifacts/ross-william-ulbrichts-laptop"
+    },
+    {
+      "title": "2025-01-21 Pardon Warrant Ulbricht",
+      "url": "https://www.justice.gov/pardon/media/1386096/dl#page=1"
+    },
+    {
+      "title": "Trump pardons Texas native Ross Ulbricht, creator of dark web marketplace - Texas Standard T…",
+      "url": "https://texasstandard.org/stories/ross-william-ulbricht-pardon-silk-road/"
+    },
+    {
+      "title": "Who is Ross Ulbricht?",
+      "url": "https://freeross.org/meet-ross/"
+    },
+    {
+      "title": "Southern District of New York | Ross Ulbricht, The Creator And Owner Of The “Silk Road” Webs…",
+      "url": "https://www.justice.gov/usao-sdny/pr/ross-ulbricht-creator-and-owner-silk-road-website-found-guilty-manhattan-federal-court"
+    },
+    {
+      "title": "Southern District of New York | Manhattan U.S. Attorney Announces Seizure Of Additional $28…",
+      "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-seizure-additional-28-million-worth-bitcoins-belonging"
+    },
+    {
+      "title": "Notorious 'Silk Road' drug dealer ordered to give up almost £500k in ill-gotten gains | ITV…",
+      "url": "https://www.itv.com/news/granada/2021-11-02/notorious-silk-road-drug-dealer-ordered-to-give-up-ill-gotten-gains"
+    },
+    {
+      "title": "UK man jailed for being 'guiding mind' behind Silk Road drugs site | Silk Road | The Guardian",
+      "url": "https://www.theguardian.com/technology/2019/apr/12/uk-man-jailed-guiding-mind-behind-silk-road-drugs-site-dark-web"
+    },
+    {
+      "title": "Trump pardons founder of Silk Road website",
+      "url": "https://halifax.citynews.ca/2025/01/21/trump-pardons-founder-of-silk-road-website/"
+    },
+    {
+      "title": "United States v. Ulbricht, No. 15-1815 (2d Cir. 2017) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/15-1815/15-1815-2017-05-31.html"
+    },
+    {
+      "title": "美国最高法院 · Ulbricht v. United States 案卷 17-950",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/17-950.html"
+    }
+  ],
+  "timeline": [
+    [
+      "2011",
+      "初代 Silk Road 上线。"
+    ],
+    [
+      "2013.10",
+      "在旧金山被捕，平台被查封。"
+    ],
+    [
+      "2015.02",
+      "纽约联邦陪审团裁定七项罪名成立。"
+    ],
+    [
+      "2015.05",
+      "联邦法院宣布刑期，包括两项并行执行的终身监禁。"
+    ],
+    [
+      "2025.01",
+      "获美国总统完全且无条件赦免。"
+    ]
+  ],
+  "works": [
+    [
+      "判决与赦免",
+      "刑事判决说明指控、证据和裁判结果。总统赦免属于此后的行政决定，与法院撤销定罪的程序不同。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 行政文件",
+      "title": "乌布利希总统赦免令",
+      "desc": "原件列明被赦免人、对应刑事案和刑罚。",
+      "url": "https://www.justice.gov/pardon/media/1386096/dl#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "得克萨斯大学物理学学士，宾夕法尼亚州立大学材料科学硕士。",
+  "headline": "初代 Silk Road 创办人，2025 年获赦",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ross_Ulbricht_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Gage Skidmore"
+  },
+  "pic": "portraits/ross-ulbricht.jpg"
+}

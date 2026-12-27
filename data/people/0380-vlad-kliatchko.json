@@ -1,0 +1,116 @@
+{
+  "slug": "vlad-kliatchko",
+  "name": "Vlad Kliatchko",
+  "zh": "弗拉德·克利亚奇科",
+  "role": "从软件工程和产品管理走到 CEO 岗位，负责金融专业服务与业务运营。",
+  "org": "Bloomberg",
+  "orgZh": "彭博",
+  "field": "金融信息",
+  "hub": "纽约",
+  "summary": "弗拉德·克利亚奇科从彭博内部通信平台起步，接着管理网络、数据库和应用开发工具。负责全球研发后，他的工作逐步覆盖产品和数据，2023 年从产品负责人升任 CEO。",
+  "oids": [
+    312
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Responsible AI: A Bedrock for a Thriving Tech and Financial Industry | Bloomberg Events",
+      "url": "https://go.bloomberg.com/rsvp/invite/responsible-ai-a-bedrock-for-a-thriving-tech-and-financial-industry/"
+    },
+    {
+      "title": "MLTalks: Peter Grauer, Vladimir Kliatchko, and Shawn Edwards — MIT Media Lab",
+      "url": "https://www.media.mit.edu/videos/conversations-2014-04-03/"
+    },
+    {
+      "title": "Bloomberg LP names Vlad Kliatchko CEO amid executive promotions -company memo By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/bloomberg-lp-names-vlad-kliatchko-ceo-in-top-level-overhaul--the-information-3158355"
+    },
+    {
+      "title": "The Next Evolution of ASKB: Your Insights, Bloomberg’s Intelligence, One Conversation | Insi…",
+      "url": "https://professional.content.cirrus.bloomberg.com/professional2023/insights/press-announcement/the-next-evolution-of-askb-your-insights-bloombergs-intelligence-one-conversation/"
+    },
+    {
+      "title": "Michael R. Bloomberg | CityLab",
+      "url": "https://citylab.bloomberg.org/people/michael-r-bloomberg/"
+    },
+    {
+      "title": "彭博 · 创业与国际化大事记（第 27 页）",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0418_Web-Content-PDF-Combined.pdf#page=27"
+    },
+    {
+      "title": "Case study",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0410_Impact-Book_Final.pdf#page=26"
+    },
+    {
+      "title": "Matthew Winkler | UC Berkeley Journalism",
+      "url": "https://journalism.berkeley.edu/person/matthew-winkler/"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "BloombergGPT: A Large Language Model for Finance",
+      "url": "https://arxiv.org/abs/2303.17564"
+    },
+    {
+      "title": "币安 · 公司背景与联合创始人、经营团队",
+      "url": "https://www.binance.com/en/about"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "加入彭博研发部门，开发通信平台。"
+    ],
+    [
+      "2012",
+      "出任全球研发负责人，管理软件和基础设施工程。"
+    ],
+    [
+      "2014",
+      "在麻省理工媒体实验室与同事讨论技术如何改变媒体与金融。"
+    ],
+    [
+      "2018",
+      "加入公司管理委员会。"
+    ],
+    [
+      "2023",
+      "接任彭博 CEO，此前曾任首席产品官和全球工程负责人。"
+    ],
+    [
+      "2025.02",
+      "在彭博的负责任人工智能专题活动中致开幕辞。"
+    ],
+    [
+      "2026.10",
+      "任内，彭博宣布面向金融专业人士全面开放终端内的 ASKB 对话界面。"
+    ]
+  ],
+  "works": [
+    [
+      "基础设施",
+      "在全球研发部门负责过网络、数据库、中间件和应用开发工具，参与设计快速开发与持续部署系统。"
+    ],
+    [
+      "终端产品",
+      "他从支持内部研发的底层工程转到管理用户每天直接操作的产品、数据和服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 公开对谈",
+      "title": "Technology Driving Global Media and Finance",
+      "desc": "克利亚奇科与彼得·格劳尔、肖恩·爱德华兹在麻省理工媒体实验室讨论彭博的技术与业务。",
+      "url": "https://www.media.mit.edu/videos/conversations-2014-04-03/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "圣彼得堡国立大学数学与力学学院，获数学与计算机科学学位。",
+  "focus": "金融软件、研发管理与产品",
+  "headline": "彭博 CEO",
+  "direct": 4
+}

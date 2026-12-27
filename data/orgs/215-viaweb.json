@@ -1,0 +1,117 @@
+{
+  "id": 215,
+  "name": "Viaweb",
+  "zh": "在线商店软件",
+  "other": [],
+  "hub": "valley",
+  "city": "剑桥 · 马萨诸塞州",
+  "field": "企业软件",
+  "state": "并入",
+  "until": "1998",
+  "dead": false,
+  "changed": true,
+  "title": "网店软件为什么不用装在商户电脑里",
+  "story": "Viaweb 把商品目录、店面编辑和订单处理留在服务器上，店主通过浏览器就能修改页面。团队因此能频繁更新同一套软件，也能直接观察用户在哪一步受阻。雅虎买下它之后，将这套开店能力接入门户的商家服务。",
+  "refs": [
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "Viaweb's Last Press Release",
+      "url": "https://www.paulgraham.com/tlbphd.html"
+    },
+    {
+      "title": "Beating the Averages",
+      "url": "https://www.paulgraham.com/avg.html"
+    },
+    {
+      "title": "Yahoo! Media Relations - Press Release",
+      "url": "https://web.cs.wpi.edu/~cs1102/a14/Assignments/Hwk5/cached/Viaweb.html"
+    },
+    {
+      "title": "Yahoo Buys Portal-Puzzle Piece | WIRED",
+      "url": "https://www.wired.com/1998/06/yahoo-buys-portal-puzzle-piece/"
+    },
+    {
+      "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    }
+  ],
+  "links": [
+    104,
+    16,
+    333,
+    341,
+    133
+  ],
+  "metric": "1998 年交易当时估值约 4,900 万美元",
+  "cast": [
+    {
+      "slug": "paul-graham",
+      "kind": "^",
+      "role": "联合创始人，编写网店编辑工具，把早期网络软件的经营经验整理成创业文章。"
+    },
+    {
+      "slug": "robert-tappan-morris",
+      "kind": "^",
+      "role": "联合创始人，负责核心软件和服务器工程，后来在麻省理工学院任教。"
+    },
+    {
+      "slug": "trevor-blackwell",
+      "kind": "^",
+      "role": "参与早期网店软件开发，后来与同事共同启动 Y Combinator。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995",
+      "text": "保罗·格雷厄姆与罗伯特·莫里斯开始开发 Viaweb，选择通过网络交付软件。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "据格雷厄姆回忆，年底约有 70 家店在 Viaweb 营业。把软件集中部署在服务器上，调整功能后所有客户都能直接使用。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "软件得到《PC Magazine》等杂志推荐，年底线上店铺数增加到约 500 家。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "雅虎以股票收购 Viaweb，交易当时估值约 4,900 万美元。格雷厄姆记得交割时已有 1,070 名用户。产品随后成为 Yahoo Store。",
+      "refs": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "Viaweb 团队的格雷厄姆、莫里斯和布莱克韦尔与杰西卡·利文斯顿共同创办 Y Combinator。",
+      "refs": [
+        8,
+        7
+      ]
+    }
+  ]
+}

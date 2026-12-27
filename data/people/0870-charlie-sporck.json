@@ -1,0 +1,151 @@
+{
+  "slug": "charlie-sporck",
+  "name": "Charlie Sporck",
+  "zh": "查理·斯波克",
+  "role": "从仙童进入国家半导体，主持制造扩张与成本管理。",
+  "org": "National Semiconductor",
+  "orgZh": "国家半导体",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "斯波克从机械制造进入半导体生产。他在仙童从工厂管理做到总经理，后来带领一批同事转往财务困难的国家半导体。为了让芯片可以大批量出售，他推动生产扩张、制造成本控制和模拟芯片业务发展。",
+  "oids": [
+    136,
+    135
+  ],
+  "other": [
+    "Fairchild Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "Charles E. Sporck - CHM",
+      "url": "https://computerhistory.org/profile/charles-e-sporck/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Item 2.01 Completion of Acquisition or Disposition of Assets",
+      "url": "https://investor.ti.com/static-files/dbca2f70-a4c6-4c2c-b707-ef26beb3f0c8#page=2"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "计算机历史博物馆人物档案",
+      "url": "https://computerhistory.org/profile/donald-t-valentine/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    },
+    {
+      "title": "National Semi Quits the Field | WIRED",
+      "url": "https://www.wired.com/1999/05/national-semi-quits-the-field/"
+    },
+    {
+      "title": "国家半导体 · 2001 年报与退出通用处理器业务",
+      "url": "https://www.sec.gov/Archives/edgar/data/70530/000007053001500005/form10k_080101.txt"
+    },
+    {
+      "title": "National Semiconductor",
+      "url": "https://en.wikipedia.org/wiki/National_Semiconductor"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "从康奈尔大学毕业后进入通用电气从事制造。"
+    ],
+    [
+      "1959",
+      "以生产经理身份加入仙童，后来成为总经理。"
+    ],
+    [
+      "1967",
+      "离开仙童，领导国家半导体。"
+    ],
+    [
+      "1970—1980年代",
+      "推动国家半导体成长为模拟集成电路供应商。"
+    ],
+    [
+      "2024.10",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "制造管理",
+      "把工厂的产量、良率和成本控制纳入芯片企业经营。"
+    ],
+    [
+      "经营转型",
+      "组织来自仙童的生产和市场团队重建国家半导体。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "计算机历史博物馆",
+      "title": "Charles E. Sporck 的生产管理生涯",
+      "desc": "从通用电气、仙童读到国家半导体的经营转向。",
+      "url": "https://computerhistory.org/profile/charles-e-sporck/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "康奈尔大学机械工程专业。",
+  "headline": "国家半导体前 CEO、仙童前总经理",
+  "direct": 4,
+  "deceased": true
+}

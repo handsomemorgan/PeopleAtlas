@@ -1,0 +1,71 @@
+{
+  "name": "Larry Fink",
+  "zh": "拉里·芬克",
+  "hub": "华尔街",
+  "org": "BlackRock",
+  "orgZh": "贝莱德",
+  "role": "联合创始人、董事长兼首席执行官",
+  "field": "资产管理",
+  "summary": "从固定收益风险分析出发，把资产管理、ETF 和投资技术结合在同一家机构。",
+  "education": "1974 年获加州大学洛杉矶分校学士学位，1976 年在该校获工商管理硕士学位。",
+  "focus": "在第一波士顿担任董事总经理和管理委员会成员后，他与七位合伙人共同创办贝莱德。团队先为自身投资开发统一的风险分析工具，再向其他机构提供技术。2025 年股东信把同一套问题带到公开和非公开市场，讨论如何把两类资产纳入共同的风险视角。",
+  "timeline": [
+    [
+      "1988",
+      "与七位合伙人创办贝莱德。"
+    ],
+    [
+      "2009",
+      "公司收购巴克莱全球投资者，获得 iShares ETF 业务。"
+    ],
+    [
+      "2025",
+      "在股东信中讨论跨市场资产配置及投资技术的扩展。"
+    ]
+  ],
+  "works": [
+    [
+      "Aladdin",
+      "查理·哈拉克等人创建的风险与组合管理系统，从内部工具发展为面向机构的技术业务。"
+    ],
+    [
+      "收购 Barclays Global Investors",
+      "将 iShares 和大规模指数投资业务带入贝莱德，扩展投资产品覆盖面。"
+    ]
+  ],
+  "other": [
+    "First Boston"
+  ],
+  "sources": [
+    {
+      "title": "贝莱德董事长简介",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership/larry-fink"
+    },
+    {
+      "title": "芬克2025年致股东信",
+      "url": "https://www.blackrock.com/corporate/investor-relations/2025-larry-fink-annual-chairmans-letter"
+    }
+  ],
+  "photo": null,
+  "slug": "larry-fink",
+  "credit": {
+    "url": "https://www.blackrock.com/walrus-api/aem-assets/content/dam/brand-assets/Headshots/larry-fink-bio.1785333943374.png.xs.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [
+    {
+      "type": "公开信",
+      "title": "BlackRock 年度董事长信",
+      "desc": "讨论资本市场参与、家庭储蓄与长期资产增值。链接指向贝莱德维护的年度信件页面。",
+      "url": "https://www.blackrock.com/corporate/investor-relations/larry-fink-annual-chairmans-letter",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    20,
+    21,
+    216
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "jonathan-gray",
+  "name": "Jonathan Gray",
+  "zh": "乔纳森·格雷",
+  "role": "曾领导房地产投资，推动包括希尔顿在内的大型交易，现任总裁兼首席运营官。",
+  "org": "Blackstone",
+  "orgZh": "黑石集团",
+  "field": "另类资产管理",
+  "hub": "纽约",
+  "summary": "格雷从黑石并购与私募股权团队起步，随后把房地产发展为集团的主要投资业务。2007 年黑石收购希尔顿，紧接着遇到全球金融危机。他长期担任希尔顿董事长，后来又把管理范围从地产扩大到整个黑石集团。",
+  "oids": [
+    216
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jonathan Gray - Blackstone",
+      "url": "https://www.blackstone.com/people/jonathan-gray/"
+    },
+    {
+      "title": "Leadership & Governance - Blackstone",
+      "url": "https://www.blackstone.com/fund/blackstone-private-markets-fund-bxpm/leadership-governance/"
+    },
+    {
+      "title": "Stephen A. Schwarzman - Blackstone",
+      "url": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+    },
+    {
+      "title": "My Personal History Chapter 13 - Blackstone",
+      "url": "https://www.blackstone.com/insights/article/my-personal-history-chapter-13/"
+    },
+    {
+      "title": "黑石与希尔顿交易公告",
+      "url": "https://www.blackstone.com/news/press/hilton-closes-merger-with-blackstone-investment-funds/"
+    },
+    {
+      "title": "黑石 · 2023 年 12 月业务介绍",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2025/01/Blackstone-Sustainability-Report-2023.pdf#page=4"
+    },
+    {
+      "title": "黑石 · 2025 年第四季度业绩",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/01/Blackstone4Q25EarningsPressRelease.pdf#page=10"
+    },
+    {
+      "title": "History | BlackRock",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/history"
+    },
+    {
+      "title": "WeWork Appoints David Tolley As Chief Executive Officer - WeWork Newsroom",
+      "url": "https://www.wework.com/ideas/newsroom-landing-page/wework-appoints-david-tolley-as-chief-executive-officer"
+    },
+    {
+      "title": "黑石 · 上市与法律结构变更",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k1.pdf#page=161"
+    },
+    {
+      "title": "黑石 · 2023 年第二季度业绩公告",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2023/07/Blackstone2Q23EarningsPressRelease.pdf#page=6"
+    },
+    {
+      "title": "黑石 · 2026 年第三季度财务附表",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/10/Blackstone3Q26SupplementalFinancialData.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "1992",
+      "加入黑石并购与私募股权部门。"
+    ],
+    [
+      "房地产时期",
+      "领导黑石房地产业务，扩大商业地产投资。"
+    ],
+    [
+      "2007",
+      "黑石收购希尔顿，格雷出任希尔顿董事长。"
+    ],
+    [
+      "2012",
+      "与家人支持宾夕法尼亚大学建立 BRCA 研究中心。"
+    ],
+    [
+      "2018",
+      "升任黑石总裁兼首席运营官。"
+    ]
+  ],
+  "works": [
+    [
+      "酒店与地产",
+      "以希尔顿为代表，在收购完成后继续参与被投企业的董事会治理。"
+    ],
+    [
+      "集团管理",
+      "协调多个资产管理业务板块和公司的运营。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "高管履历 · 黑石",
+      "title": "Jonathan Gray",
+      "desc": "集团介绍其在私募股权、商业地产和希尔顿董事会的职责。",
+      "url": "https://www.blackstone.com/people/jonathan-gray/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "宾夕法尼亚大学沃顿商学院经济学学士、文理学院英语学士。",
+  "headline": "黑石总裁兼首席运营官",
+  "direct": 2
+}

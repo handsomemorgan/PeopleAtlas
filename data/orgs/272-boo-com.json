@@ -1,0 +1,144 @@
+{
+  "id": 272,
+  "name": "Boo.com",
+  "zh": "Boo.com",
+  "other": [],
+  "hub": "ashes",
+  "city": "伦敦",
+  "field": "电商物流",
+  "state": "清算",
+  "until": "2000",
+  "dead": true,
+  "changed": false,
+  "title": "拨号上网时代的三维试衣间",
+  "story": "Boo.com 同时挑战三件难事。让低带宽用户流畅浏览三维商品、在多国同步上线、处理跨境服饰退货。网站不断延后推出，办公室、人力和广告费用却已发生。融资人开始要求经营证据时，销售记录还很短。",
+  "refs": [
+    {
+      "title": "Boo is first big dot.com casualty | E-commerce | The Guardian",
+      "url": "https://www.theguardian.com/technology/2000/may/18/efinance.money"
+    },
+    {
+      "title": "Forrester Why did Boo flame out so fast?",
+      "url": "https://www.theregister.com/on-prem/2000/07/12/forrester-why-did-boo-flame-out-so-fast/1004816"
+    },
+    {
+      "title": "Britain's Boo.com Goes Broke - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-may-19-fi-31631-story.html"
+    },
+    {
+      "title": "Boo.com's spectactular bankruptcy | Internetmuseum",
+      "url": "https://internetmuseum.se/tidslinjen/boo-coms-spectactular-bankruptcy/"
+    },
+    {
+      "title": "Boo.com liquidation not bringing big money – Computerworld",
+      "url": "https://www.computerworld.com/article/1375385/boo-com-liquidation-not-bringing-big-money.html"
+    },
+    {
+      "title": "Kajsa Leander: ”Rädslan att misslyckas är en god drivkraft” | Chef och Chefakademin",
+      "url": "https://chef.se/artiklar/kajsa-leander-radslan-att-misslyckas-ar-en-god-drivkraft/"
+    },
+    {
+      "title": "Ernst Malmsten, Kajsa Leander | Internet | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/oct/05/netrich.internet19"
+    },
+    {
+      "title": "Boo hoo : a dot-com story from concept to catastrophe | WorldCat.org",
+      "url": "https://search.worldcat.org/title/Boo-hoo-%3A-a-dot-com-story-from-concept-to-catastrophe/oclc/654682173"
+    },
+    {
+      "title": "High-profile internet companies cut jobs | Money | The Guardian",
+      "url": "https://www.theguardian.com/money/2000/jan/29/personalfinancenews.shopping"
+    },
+    {
+      "title": "Bye, bye Boo Asset pick-up by WebTop | Business | The Guardian",
+      "url": "https://www.theguardian.com/business/2000/jun/15/efinance.internet"
+    },
+    {
+      "title": "Boo.com spent fast and died young but its legacy shaped internet retailing | Technology | Th…",
+      "url": "https://www.theguardian.com/technology/2005/may/16/media.business"
+    },
+    {
+      "title": "Boo Who? It's Fashionmall.com | WIRED",
+      "url": "https://www.wired.com/2000/06/boo-who-its-fashionmall-com/"
+    },
+    {
+      "title": "Boo.com opens its virtual doors",
+      "url": "https://www.marketingweek.com/boo-com-opens-its-virtual-doors/"
+    }
+  ],
+  "links": [
+    266,
+    168,
+    265,
+    351
+  ],
+  "metric": "1999 年 11 月至 2000 年 5 月 · 上线约半年",
+  "cast": [
+    {
+      "slug": "ernst-malmsten",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，推进多国同步销售和外部融资。"
+    },
+    {
+      "slug": "kajsa-leander",
+      "kind": "^",
+      "role": "联合创始人，参与品牌、服装零售和国际营销。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1997",
+      "text": "创业搭档先在瑞典推出网络书店 Bokus。这段经验使他们愿意再试一个商品品类。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "瑞典创业者筹办面向多国的时尚运动用品网站，选择伦敦作为运营基地。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "1999.11",
+      "text": "网站延期后上线。图像密集的交互对当时的网速和浏览器提出较高要求。",
+      "refs": [
+        4,
+        11,
+        13
+      ]
+    },
+    {
+      "date": "2000.01",
+      "text": "网站才上线两个多月，英国媒体已经报道裁员和打折销售。团队一边尝试消化库存，一边压缩支出。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2000.05",
+      "text": "新融资迟迟未能落实，公司请清算人接手。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2000年中",
+      "text": "WebTop 取得电商技术资产，报道的购买价为 25 万英镑。品牌和域名则由 Fashionmall.com 接手，两笔交易各有买家。",
+      "refs": [
+        10,
+        12
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "马尔姆斯滕与合著者出版《Boo Hoo》，回顾不同市场同时开发对资金与组织的要求。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 240,
+  "name": "SK hynix",
+  "zh": "SK 海力士",
+  "other": [],
+  "hub": "asia",
+  "city": "利川",
+  "field": "存储芯片",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把内存叠起来，送到处理器身边",
+  "story": "算力高速增长时，处理器可能花大量时间等数据。高带宽内存把多层 DRAM 用垂直通道连接，再与加速芯片并排封装。研发团队需要同时处理散热、良率和客户验证。多年投入的价值，在大规模训练把带宽推到极限时显现出来。",
+  "refs": [
+    {
+      "title": "HYUNDAI ELECTRONICS SUCCESSFULLY ACQUIRES HYUNDAI SEMICONDUCTOR | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-successfully-acquires-hyundai-semiconductor/"
+    },
+    {
+      "title": "Past 10 Years We Built Together & Next 100 Years We Will Build Together : 10th Anniversary o…",
+      "url": "https://news.skhynix.com/en/past-10-years-we-built-together-next-100-years-we-will-build-together-10th-anniversary-of-sk-hynix/"
+    },
+    {
+      "title": "Hyundai Electronics Name Change to ‘hynix Semiconductor Inc.’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/hyundai-electronics-name-change-to-hynix-semiconductor-inc/"
+    },
+    {
+      "title": "SK hynix Declared its Taking off for ‘World’s Best Semiconductor Company’ | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-declared-its-taking-off-for-worlds-best-semiconductor-company/"
+    },
+    {
+      "title": "SK hynix’s HBM Design Head Myeong-Jae Park: “Unrivalled Tech Prowess Key to Our HBM Success”…",
+      "url": "https://news.skhynix.com/en/hbm-design-head-myeong-jae-park/"
+    },
+    {
+      "title": "Continuing to Make HBM History: The Story of SK hynix’s HBM Development | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/the-story-of-sk-hynixs-hbm-development/"
+    },
+    {
+      "title": "“First Movers on a Path That No-one Has Taken Before” – Meet the Engineers Leading the World…",
+      "url": "https://news.skhynix.com/en/meet-the-engineers-leading-the-worlds-first-mass-production-of-hbm3/"
+    },
+    {
+      "title": "SK hynix to Supply Industry’s First HBM3 DRAM to NVIDIA | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-to-supply-industrys-first-hbm3-dram-to-nvidia/"
+    },
+    {
+      "title": "SK hynix Announces FY25 Financial Results | SK hynix Newsroom",
+      "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/"
+    },
+    {
+      "title": "SK hynix CEO Kwak Noh-Jung’s Commemorative Remarks at the Nasdaq Opening Bell Ceremony in th…",
+      "url": "https://news.skhynix.com/en/fact-09/"
+    },
+    {
+      "title": "SK 海力士 · 2026 年第三季度业绩",
+      "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+    }
+  ],
+  "links": [
+    0,
+    1,
+    239,
+    38
+  ],
+  "metric": "2025 年营收约 97.15 万亿韩元",
+  "cast": [
+    {
+      "slug": "kwak-noh-jung",
+      "kind": "*",
+      "role": "担任首席执行官，负责 AI 存储器扩产和下一代制程的投资决策。"
+    },
+    {
+      "slug": "myeong-jae-park",
+      "kind": "+",
+      "role": "HBM 设计负责人，参与从早期堆叠研发到提升频宽和功耗表现的多代产品设计。"
+    },
+    {
+      "slug": "kwi-wook-kim",
+      "kind": "+",
+      "role": "负责 HBM3 器件开发，让量产团队在设计初期就参与工艺选择与验证。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983",
+      "text": "现代电子成立，成为海力士的前身。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "现代电子与 LG 半导体完成合并，整合韩国两家存储芯片厂商。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "改用 Hynix Semiconductor 名称，逐步脱离现代集团。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "团队开始研发 HBM，当时市场对堆叠内存的成本和用途仍有疑虑。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "加入 SK 集团，启用 SK hynix 品牌。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "12 月推出第一代 HBM，随后同 AMD 开展产品协作。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "HBM3 通过客户验证并投入量产，配套英伟达 H100 加速器。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "推进 HBM3E 量产，带宽与封装能力进一步成为竞争关键。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "全年营收达到 97.15 万亿韩元，高价值内存是主要增长动力。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公司公布第三季度营收约 104.62 万亿韩元、营业利润约 83.33 万亿韩元，并把 AI 存储需求和 HBM4 列为增长动力。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

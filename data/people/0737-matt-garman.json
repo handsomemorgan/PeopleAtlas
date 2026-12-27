@@ -1,0 +1,211 @@
+{
+  "slug": "matt-garman",
+  "name": "Matt Garman",
+  "zh": "马特·加曼",
+  "role": "早期参与 EC2 产品建设，负责过全球销售与市场，2024 年出任 CEO。",
+  "org": "AWS",
+  "orgZh": "亚马逊云科技",
+  "field": "云计算",
+  "hub": "西雅图",
+  "summary": "加曼进入亚马逊时，开发者刚开始在网络上租用计算实例。他从 EC2 产品管理转到云计算业务管理，随后又负责全球销售和市场。接任 AWS 负责人后，他需要把客户提出的部署要求转化为基础设施投资与产品安排。",
+  "oids": [
+    83,
+    82
+  ],
+  "other": [
+    "Amazon"
+  ],
+  "sources": [
+    {
+      "title": "Matt Garman | AWS Security Blog",
+      "url": "https://aws.amazon.com/blogs/security/author/garman/"
+    },
+    {
+      "title": "Matt Garman, CEO of Amazon Web Services",
+      "url": "https://www.aboutamazon.com/author/matt-garman"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "Twenty years of Amazon S3 and building what’s next | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/"
+    },
+    {
+      "title": "Happy 20th Birthday, Amazon EC2 | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/happy-20th-birthday-amazon-ec2/"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon CEO Andy Jassy on his first job and career progression",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-ceo-andy-jassy-first-job-advice"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "Oracle - Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs; S…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "Amazon Simple Queue Service (SQS) – 15 Years and Still Queueing! | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-sqs-15-years-and-still-queueing/"
+    },
+    {
+      "title": "AWS announces next CEO",
+      "url": "https://www.aboutamazon.com/news/company-news/aws-announces-next-ceo"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "AWS builds for more ambitious agents | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "title": "AWS Lambda – Run Code in the Cloud | AWS News Blog",
+      "url": "https://aws.amazon.com/jp/blogs/aws/run-code-cloud/"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    }
+  ],
+  "timeline": [
+    [
+      "2006",
+      "正式加入亚马逊，参与 AWS 计算产品开发。"
+    ],
+    [
+      "此后",
+      "主管计算服务，再转向全球销售与市场。"
+    ],
+    [
+      "2024.06",
+      "接替塞利普斯基担任 AWS CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "弹性计算",
+      "参与 EC2 早期产品建设，让开发者用接口申请和释放计算能力。"
+    ],
+    [
+      "企业市场",
+      "领导销售和市场团队，处理企业采用公有云时的技术与商业需求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 首席执行官来信",
+      "title": "AWS 的领导层交接",
+      "desc": "亚马逊 CEO 安迪·贾西回顾塞利普斯基和加曼各自负责过的业务。",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman",
+      "together": [
+        "adam-selipsky"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "AWS 首席执行官",
+  "direct": 3
+}

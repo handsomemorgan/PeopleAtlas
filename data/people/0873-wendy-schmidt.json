@@ -1,0 +1,113 @@
+{
+  "slug": "wendy-schmidt",
+  "name": "Wendy Schmidt",
+  "zh": "温迪·施密特",
+  "role": "联合创始人，推动跨学科科学、海洋研究和青年培养等公益计划。",
+  "org": "Schmidt Futures",
+  "orgZh": "施密特未来",
+  "field": "科学资助",
+  "hub": "纽约",
+  "summary": "温迪·施密特在海洋研究和科学公益中，关注研究者在拿到经费后能否使用昂贵的设施。施密特海洋研究所把科考船提供给不同机构的科学家，并要求分享研究成果。她也参与了面向青年人才和跨学科研究的资助项目。",
+  "oids": [
+    138
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Wendy Schmidt - Schmidt Ocean Institute",
+      "url": "https://schmidtocean.org/person/wendy-schmidt/"
+    },
+    {
+      "title": "About – Wendy Schmidt",
+      "url": "https://wendyschmidt.com/about/"
+    },
+    {
+      "title": "Schmidt Futures, Rhodes Trust Announce “Rise” Program to Develop Next Generation of Talent b…",
+      "url": "https://www.risefortheworld.org/schmidt-futures-rhodes-trust-announce-rise-program-to-develop-next-generation-of-talent-by-identifying-supporting-young-rising-leaders-around-the-world/"
+    },
+    {
+      "title": "Schmidt Futures and Rhodes Trust Launch Global \"Rise\" Program to Find the Next Generation of…",
+      "url": "https://www.prnewswire.com/news-releases/schmidt-futures-and-rhodes-trust-launch-global-rise-program-to-find-the-next-generation-of-leaders-and-support-them-for-life-301173368.html"
+    },
+    {
+      "title": "Schmidt Futures · 2022 年项目及资助计划",
+      "url": "https://www.schmidtfutures.org/wp-content/uploads/2022/04/SchmidtFutures_FactSheet_20220413-Final_sm.pdf#page=44"
+    },
+    {
+      "title": "Eric and Wendy Schmidt - Schmidt Sciences",
+      "url": "https://www.schmidtsciences.org/person/eric-and-wendy-schmidt/"
+    },
+    {
+      "title": "FAQs - Schmidt Sciences",
+      "url": "https://www.schmidtsciences.org/faq/"
+    },
+    {
+      "title": "Schmidt Futures | LinkedIn",
+      "url": "https://www.linkedin.com/company/schmidtfutures/"
+    },
+    {
+      "title": "Schmidt Futures and Rhodes Trust Recognize 100 Promising Young People as 2023 Cohort of Rise…",
+      "url": "https://www.risefortheworld.org/schmidt-futures-and-rhodes-trust-recognize-100-promising-young-people-as-2023-cohort-of-rise-global-winners-and-open-new-cycle-of-applications/"
+    },
+    {
+      "title": "Schmidt Futures and Rhodes Trust Announce First Cohort of \"Rise\" Global Winners: These One H…",
+      "url": "https://www.risefortheworld.org/schmidt-futures-and-rhodes-trust-announce-first-cohort-of-rise-global-winners-these-one-hundred-15-17-year-olds-represent-hidden-brilliance-working-in-service-of-others/"
+    },
+    {
+      "title": "Second Cohort of AI2050 Early Career Fellows Named By Schmidt Sciences - Schmidt Sciences",
+      "url": "https://www.schmidtsciences.org/ai2050-early-career-fellows-2024/"
+    },
+    {
+      "title": "Schmidt Sciences Names 28 AI2050 Fellows Tackling the Defining AI Challenges of Our Time - S…",
+      "url": "https://www.schmidtsciences.org/ai2050-fellows-2026-announcement/"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "与埃里克·施密特创立施密特海洋研究所。"
+    ],
+    [
+      "2017",
+      "共同发起 Schmidt Futures。"
+    ],
+    [
+      "2019",
+      "与罗德信托基金宣布面向年轻人的 Rise 项目。"
+    ],
+    [
+      "2024",
+      "Schmidt Sciences 成立，进一步整合科学资助项目。"
+    ]
+  ],
+  "works": [
+    [
+      "科考船共享",
+      "为海洋研究团队提供出海调查与共享研究数据的机会。"
+    ],
+    [
+      "科研资助",
+      "通过公益项目支持科学家、工程师和青年人才。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究所资料",
+      "title": "Wendy Schmidt 与海洋科学资助",
+      "desc": "介绍海洋研究所的创办、船时和科研共享模式。",
+      "url": "https://schmidtocean.org/person/wendy-schmidt/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "施密特海洋研究所总裁、Schmidt Futures 联合创始人",
+  "direct": 2,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Wendy_Schmidt.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Ben Gibbs"
+  },
+  "pic": "portraits/wendy-schmidt.jpg"
+}

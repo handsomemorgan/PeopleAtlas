@@ -1,0 +1,98 @@
+{
+  "slug": "dan-cohen",
+  "name": "Dan Cohen",
+  "zh": "丹·科恩",
+  "role": "末期 CEO，在销售和融资目标落空后说明申请清算的原因。",
+  "org": "Better Place",
+  "orgZh": "Better Place",
+  "field": "新能源车",
+  "hub": "以色列与丹麦",
+  "summary": "丹·科恩曾在投资机构工作，后成为 Better Place 战略副总裁。创始人离开后，接任者埃文·索恩利也很快辞职，科恩在有限的现金和低于预期的销量中接手。他把经营重点收回以色列和丹麦，数月后对外解释清算决定。",
+  "oids": [
+    269
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dan Cohen appointed Better Place acting CEO - Globes",
+      "url": "https://en.globes.co.il/en/article-1000816321"
+    },
+    {
+      "title": "Better Place looks to expand to China",
+      "url": "https://www.ynetnews.com/articles/0%2C7340%2CL-4336513%2C00.html"
+    },
+    {
+      "title": "Why did Israel's promising electric car maker fail? - Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2013/06/03/israel/why-did-israels-promising-electric-car-maker-fail"
+    },
+    {
+      "title": "Israeli electric car start-up Better Place files for bankruptcy - Los Angeles Times",
+      "url": "https://www.latimes.com/world/la-xpm-2013-may-26-la-fg-wn-israel-electric-car-bankruptcy-20130526-story.html"
+    },
+    {
+      "title": "Better Place sold for NIS 43M after losing 3B",
+      "url": "https://www.ynetnews.com/business/article/4403479"
+    },
+    {
+      "title": "Better Place (company)",
+      "url": "https://en.wikipedia.org/wiki/Better_Place_%28company%29"
+    },
+    {
+      "title": "Better Place CEO: A missed opportunity - Globes",
+      "url": "https://en.globes.co.il/en/article-1000846696"
+    },
+    {
+      "title": "Renault-Nissan and Project Better Place prepare for first mass marketed electric vehicles",
+      "url": "https://global.nissannews.com/en/releases/080121-02-e"
+    },
+    {
+      "title": "Better Place Board Quietly Removes CEO Shai Agassi, Places Evan Thornley At Helm | TechCrunch",
+      "url": "https://techcrunch.com/2012/10/17/better-place-board-quietly-removes-ceo-shai-agassi-places-evan-thornley-at-helm/"
+    },
+    {
+      "title": "Court approves sale of Better Place to Sunrise - Globes",
+      "url": "https://en.globes.co.il/en/article-1000861018"
+    },
+    {
+      "title": "Better Place again for sale - Globes",
+      "url": "https://en.globes.co.il/en/article-1000886624"
+    },
+    {
+      "title": "Renault-Nissan and Project Better Place pursue their strategyof zero-emission vehicles in De…",
+      "url": "https://global.nissannews.com/en/releases/080327-01-e"
+    }
+  ],
+  "timeline": [
+    [
+      "2009前后",
+      "开始在 Better Place 负责战略，任职约四年。"
+    ],
+    [
+      "2013.01",
+      "接替索恩利出任代理首席执行官，同时负责以色列业务。"
+    ],
+    [
+      "2013.05",
+      "公司未能筹得继续运行所需资金，董事会决定申请清算。"
+    ]
+  ],
+  "works": [
+    [
+      "末期调整",
+      "把有限资源用于已有换电网络的市场。汽车销售、换电次数和单站成本之间的差距仍然过大。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 人事报道",
+      "title": "Better Place 任命代理首席执行官",
+      "desc": "《Globes》记录创始人离任后的第二次管理层更替。",
+      "url": "https://en.globes.co.il/en/article-1000816321",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Better Place 末期代理首席执行官",
+  "direct": 4
+}

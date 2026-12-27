@@ -1,0 +1,66 @@
+{
+  "name": "Andrew Braccia",
+  "zh": "安德鲁·布拉恰",
+  "hub": "硅谷",
+  "org": "Accel",
+  "orgZh": "Accel",
+  "role": "合伙人",
+  "field": "风险投资",
+  "summary": "曾在雅虎担任高管，后支持 Slack、Squarespace 等互联网工具公司。",
+  "education": "毕业于亚利桑那大学。",
+  "focus": "在雅虎任职接近十年后转向风险投资，覆盖移动产品、网络服务和云软件，从早期融资开始陪伴团队。其个人页也收录了对 AI 编程工具 Cursor 的投资文章。",
+  "timeline": [
+    [
+      "2007",
+      "加入 Accel。"
+    ],
+    [
+      "2009",
+      "参与 Slack 团队的种子轮。"
+    ],
+    [
+      "2010",
+      "参与 Squarespace A轮。"
+    ]
+  ],
+  "works": [
+    [
+      "Slack",
+      "从种子期支持团队，产品后来成为企业协作平台并由 Salesforce 收购。"
+    ],
+    [
+      "Squarespace",
+      "参与网站搭建与托管平台的早期机构融资。"
+    ]
+  ],
+  "other": [
+    "Yahoo"
+  ],
+  "sources": [
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Slack项目档案",
+      "url": "https://www.accel.com/companies/slack"
+    },
+    {
+      "title": "Squarespace项目档案",
+      "url": "https://www.accel.com/companies/squarespace"
+    }
+  ],
+  "photo": null,
+  "slug": "andrew-braccia",
+  "credit": {
+    "url": "https://www.accel.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F458oembh%2Fproduction%2F4a82c27d14e2aad5afd4189b01a73ce4700d3bbf-1000x666.jpg%3Fw%3D2000&w=3840&q=75",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    103,
+    104
+  ]
+}

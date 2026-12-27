@@ -1,0 +1,125 @@
+{
+  "id": 15,
+  "name": "Loopt",
+  "zh": "移动定位社交 Loopt",
+  "other": [],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "互联网",
+  "state": "并入",
+  "until": "2012",
+  "dead": false,
+  "changed": true,
+  "title": "手机地图上的朋友圈",
+  "story": "Loopt 在智能手机普及前就希望让朋友自愿分享位置。早期要逐家同运营商协商，智能手机普及后，系统地图和大型社交平台又把定位做成通用功能。最终买家看中的一项能力，是把移动端的地点信息接到消费金融服务上。",
+  "refs": [
+    {
+      "title": "Green Dot to Acquire Loopt | Green Dot Corporation",
+      "url": "https://ir.greendot.com/news-releases/news-release-details/green-dot-acquire-loopt"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Green Dot Completes Acquisition of Loopt",
+      "url": "https://ir.greendot.com/node/7186/pdf#page=1"
+    },
+    {
+      "title": "2014 Proxy Statement",
+      "url": "https://ir.greendot.com/static-files/13372ec9-e13a-46f2-9d5f-d5f5aa2cc8c6#page=16"
+    },
+    {
+      "title": "Loopt Service Coming To Sprint | TechCrunch",
+      "url": "https://techcrunch.com/2007/07/17/loopt-service-coming-to-sprint/"
+    },
+    {
+      "title": "TechCrunch · Loopt 在 iPhone 上尝试新的位置社交功能",
+      "url": "https://techcrunch.com/2008/10/01/got-an-iphone-join-the-techcrunch-loopt-mobile-social-network-and-never-be-lonely-again/"
+    },
+    {
+      "title": "Loopt Snags AT&T, Now Available On Every U.S. Carrier | TechCrunch",
+      "url": "https://techcrunch.com/2008/12/18/loopt-snags-att-now-available-on-every-us-carrier/"
+    },
+    {
+      "title": "Check In App Loopt Introduces Loopt Qs, Location Based Q&A Polls | TechCrunch",
+      "url": "https://techcrunch.com/2011/04/20/check-in-app-loopt-announces-loopt-qs-qa-polls-around-local/"
+    },
+    {
+      "title": "Green Dot 年报 · 收购 Loopt 产生的商誉",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001930.pdf#page=79"
+    }
+  ],
+  "links": [
+    16,
+    14,
+    73
+  ],
+  "metric": "2012 年 · 交易公布总额约 4,340 万美元",
+  "cast": [
+    {
+      "slug": "sam-altman",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，负责早期运营商合作和融资。出售公司后回到 YC 参与投资和管理。"
+    },
+    {
+      "slug": "nick-sivo",
+      "kind": "^",
+      "role": "技术联合创始人，参与在早期移动网络条件下实现位置共享。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "山姆·奥特曼等参加 YC 首批项目，开发移动位置共享服务。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2007.07",
+      "text": "与 Sprint 公布合作。用户可在手机地图上查看自愿共享位置的好友，接入服务仍依赖运营商支持。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2008.10",
+      "text": "推出面向 iPhone 的位置社交产品，除原有好友外，使用者也能认识周边的新朋友。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2008.12.18",
+      "text": "服务在三款 AT&T 手机上线。至此 Loopt 已进入美国当时所有主要移动运营商的网络。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2011.04.20",
+      "text": "推出 Loopt Qs。用户可以针对某个地点发起问题，让到过现场的人补充价格和体验等信息。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2012.03.08",
+      "text": "Green Dot 宣布以约 4,340 万美元收购 Loopt，其中约 980 万美元预留作人员留任激励。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012.03",
+      "text": "当月完成收购。Green Dot 披露交易形成约 1,640 万美元商誉，团队与技术进入移动金融业务。",
+      "refs": [
+        3,
+        9
+      ]
+    }
+  ]
+}

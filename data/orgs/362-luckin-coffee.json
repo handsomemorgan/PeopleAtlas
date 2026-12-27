@@ -1,0 +1,161 @@
+{
+  "id": 362,
+  "name": "Luckin Coffee",
+  "zh": "瑞幸咖啡",
+  "other": [],
+  "hub": "veil",
+  "city": "厦门",
+  "field": "连锁咖啡",
+  "state": "重组",
+  "until": "2022",
+  "dead": false,
+  "changed": true,
+  "title": "重写的财报，仍然开门的咖啡店",
+  "story": "瑞幸的移动点单、门店扩张与资本市场融资同时推进。虚构销售曝光后，财务数据失去可信度，管理层更替，美股停止在纳斯达克交易。但订单、门店和员工并未随上市资格一道消失。此后债务重组和经营扩张各有时间表，应把调查涉及的年度与后来重新披露的数据分开看。",
+  "refs": [
+    {
+      "title": "财新商务频道 · 瑞幸早期内测与门店试营业记录",
+      "url": "https://promote.caixin.com/2019-05-20/101417584.html"
+    },
+    {
+      "title": "瑞幸咖啡 · 2025 财年 20-F 年报中的调查、退市及管理层记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767582/000110465926035712/lk-20251231x20f.htm"
+    },
+    {
+      "title": "Luckin Coffee Inc. Announces Pricing of Initial Public Offering | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-inc-announces-pricing-initial-public-offering/"
+    },
+    {
+      "title": "瑞幸咖啡 · 2020 年 7 月特别委员会调查结果",
+      "url": "https://investor.luckincoffee.com/static-files/2216af79-25a8-4bbd-bb8b-6f27731d30b1#page=4"
+    },
+    {
+      "title": "Luckin Coffee Announces Changes to Board of Directors and Senior Management | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-changes-board-directors-and-senior"
+    },
+    {
+      "title": "​瑞幸咖啡创始人钱治亚卸任瑞幸咖啡（中国）法定代表人",
+      "url": "https://m.bjnews.com.cn/detail/159264520615284.html"
+    },
+    {
+      "title": "Luckin Coffee Announces Withdrawal of its Request for Nasdaq Hearing | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-withdrawal-its-request-nasdaq-hearing/"
+    },
+    {
+      "title": "Luckin Coffee Agrees to Pay $180 Million Penalty to Settle Accounting Fraud Charges",
+      "url": "https://www.sec.gov/newsroom/press-releases/2020-319"
+    },
+    {
+      "title": "Luckin Coffee Successfully Emerges from All Bankruptcy Proceedings | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-successfully-emerges-all-bankruptcy-proceedings/"
+    },
+    {
+      "title": "Luckin Coffee Announces Third Quarter 2026 Financial Results | Luckin Coffee Inc.",
+      "url": "https://investor.luckincoffee.com/news-releases/news-release-details/luckin-coffee-announces-third-quarter-2026-financial-results"
+    }
+  ],
+  "links": [
+    126,
+    314,
+    252,
+    365,
+    364
+  ],
+  "metric": "2026 年第三季度末 · 38,909 家门店，其中 25,402 家为自营",
+  "cast": [
+    {
+      "slug": "guo-jinyi",
+      "kind": "*",
+      "role": "联合创始人。2020 年先任代理 CEO，7 月正式接任，负责重组后的门店经营和业务拓展。"
+    },
+    {
+      "slug": "qian-zhiya",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，参与开店和扩张，2020 年 5 月被解除 CEO 职务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017.10",
+      "text": "在北京进行内部测试和门店试营业，探索手机下单与门店取餐的组合。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2018.01",
+      "text": "在北京、上海试营业，随后在多个城市扩张。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2019.05.17",
+      "text": "首次公开发行定价为每份美国存托股 17 美元，股票以 LK 为代码在纳斯达克交易。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2020.04.02",
+      "text": "对外披露内部调查，先前公布的部分财务和经营数据受到质疑。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2020.05.12",
+      "text": "宣布解除钱治亚与刘剑的 CEO 和 COO 职务，任命郭谨一为代理 CEO，变动自 5 月 11 日生效。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2020.06.29",
+      "text": "美国存托股停止在纳斯达克交易。门店业务继续经营。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2020.07.01",
+      "text": "特别委员会称，2019 年净收入被虚增约 21.2 亿元人民币，成本及费用被虚增约 13.4 亿元。",
+      "refs": [
+        4,
+        2
+      ]
+    },
+    {
+      "date": "2020.07",
+      "text": "郭谨一正式出任 CEO。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020.12.16",
+      "text": "美国 SEC 指控公司在 2019 年 4 月至 2020 年 1 月间虚构逾 3 亿美元零售销售。公司同意支付 1.8 亿美元和解。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2022.04.11",
+      "text": "公司宣布完成金融债务重组，退出美国第 15 章程序，涉及公司境外债务的破产程序告一段落。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.11.03",
+      "text": "公司披露三季度末门店共 38,909 家，包括 25,402 家自营门店和 13,507 家联营门店。季度净收入约 179 亿元人民币。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

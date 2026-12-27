@@ -1,0 +1,122 @@
+{
+  "slug": "john-c-bogle",
+  "name": "John C. Bogle",
+  "zh": "约翰·博格尔",
+  "role": "创始人，设计由基金持有管理公司的结构，长期推动低费率和指数投资。",
+  "org": "Vanguard",
+  "orgZh": "先锋领航",
+  "field": "资产管理",
+  "hub": "宾夕法尼亚州马尔文",
+  "summary": "博格尔在普林斯顿写毕业论文时就注意到，管理和销售费用会削弱共同基金持有人的长期收益。后来，他让先锋旗下的美国基金共同持有管理公司，再用跟踪市场指数的基金检验低成本投资能否服务普通家庭。",
+  "oids": [
+    193
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Mutual Funds: How a Profession with Elements of a Business",
+      "url": "https://boglecenter.net/wp-content/uploads/JCB_BSAS0206.pdf#page=1"
+    },
+    {
+      "title": "50 years. 50 facts. Indexing since 1976. | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html"
+    },
+    {
+      "title": "Vanguard Announces Largest Ever Expense Ratio Reduction | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-announces-largest-ever-expense-ratio-reduction-020325.html"
+    },
+    {
+      "title": "John C. Bogle | American Academy of Arts and Sciences",
+      "url": "https://www.amacad.org/person/john-c-bogle"
+    },
+    {
+      "title": "Vanguard’s history | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-history.html"
+    },
+    {
+      "title": "Vanguard Celebrates 50th Anniversary of Vanguard 500 Index Fund | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-50th-anniversary-vanguard-500-index-fund-083126.html"
+    },
+    {
+      "title": "Salim Ramji Assumes Role of CEO of Vanguard | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-salim-ramji-assumes-role-of-ceo-vanguard-07082024.html"
+    },
+    {
+      "title": "Vanguard Announces CEO Retirement and Appointment of President | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-announces-ceo-retirement-and-appointment-of-president-02292024.html"
+    },
+    {
+      "title": "先锋领航管理团队",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-management-team.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1951",
+      "就共同基金行业完成毕业论文，随后加入惠灵顿管理。"
+    ],
+    [
+      "1967",
+      "升任惠灵顿管理总裁。"
+    ],
+    [
+      "1975",
+      "创建的先锋集团开始运营。"
+    ],
+    [
+      "1976.08",
+      "推出 First Index Investment Trust，后称 Vanguard 500 Index Fund。"
+    ],
+    [
+      "1977",
+      "开始直接销售免佣基金。"
+    ],
+    [
+      "2019",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "共同持有",
+      "通过由基金持有管理公司的安排，把运营规模扩大后的部分节省转化为费率下降。"
+    ],
+    [
+      "指数投资",
+      "把跟踪市场组合的策略放进个人投资者可以买到的共同基金。"
+    ],
+    [
+      "投资写作",
+      "著有《共同基金常识》等书，长期讨论成本、分散风险和长期持有。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "演讲 · 基金业",
+      "title": "从普林斯顿毕业论文到共同基金经营",
+      "desc": "博格尔自述如何在大学论文中研究投资公司，以及自己在惠灵顿的经历。",
+      "url": "https://boglecenter.net/wp-content/uploads/JCB_BSAS0206.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "2026 · 产品史",
+      "title": "50 years, 50 facts. Indexing since 1976",
+      "desc": "先锋回顾面向个人的指数基金从首发至今五十年的演变。",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学 1951 届。",
+  "headline": "先锋集团创始人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Photo_of_a_John_C._Bogle_By_Bill_Cramer.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "BillCramer"
+  },
+  "pic": "portraits/john-c-bogle.jpg"
+}

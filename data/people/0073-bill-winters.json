@@ -1,0 +1,70 @@
+{
+  "name": "Bill Winters",
+  "zh": "温拓思",
+  "hub": "伦敦",
+  "org": "Standard Chartered",
+  "orgZh": "渣打集团",
+  "role": "集团行政总裁",
+  "field": "银行",
+  "summary": "曾共同领导摩根大通投行，参与英国银行体系改革评估，后掌舵渣打。",
+  "education": "科尔盖特大学国际关系学士，宾夕法尼亚大学沃顿商学院工商管理硕士。",
+  "focus": "在摩根大通工作二十六年，经历投资银行业务的扩张和全球金融危机。离开后参与英国银行业政策评估，并接受英格兰银行委托研究流动性操作。2015 年起负责渣打集团经营管理。",
+  "timeline": [
+    [
+      "2004",
+      "出任摩根大通投资银行联席首席执行官，任至2009年。"
+    ],
+    [
+      "2015",
+      "6月出任渣打集团行政总裁。"
+    ],
+    [
+      "2026",
+      "以集团行政总裁身份参与中国发展高层论坛期间的金融业交流。"
+    ]
+  ],
+  "works": [
+    [
+      "英格兰银行流动性操作评估",
+      "接受央行委托独立审视向金融体系提供流动性的操作安排。"
+    ],
+    [
+      "摩根大通投资银行",
+      "在金融危机前后共同管理投行业务。"
+    ]
+  ],
+  "other": [
+    "JPMorgan",
+    "Renshaw Bay"
+  ],
+  "sources": [
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "渣打股东大会董事重选资料",
+      "url": "https://www.sc.com/global/av/hk-e-agm-notice-announcement.pdf#page=8"
+    },
+    {
+      "title": "中国人民银行行长会见金融机构负责人 · 北京日报转载",
+      "url": "https://news.bjd.com.cn/2026/03/26/11653868.shtml"
+    }
+  ],
+  "photo": null,
+  "slug": "bill-winters",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:William_Thomas_Winters_(born_1961)_at_World_Economic_Forum_Davos_2021.png",
+    "license": "CC BY 3.0",
+    "by": "World Economic Forum",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/bill-winters.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    157,
+    3,
+    159
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "warren-packard",
+  "name": "Warren Packard",
+  "zh": "沃伦·帕卡德",
+  "role": "曾任运营合伙人，后以顾问身份参与孵化早期技术企业。",
+  "org": "AI Fund",
+  "orgZh": "吴恩达人工智能基金",
+  "field": "创业孵化",
+  "hub": "帕洛阿尔托",
+  "summary": "帕卡德早年在 DFJ 做创业投资，后来又亲自经营体育视频公司 Thuuz。转到 AI Fund 后，他以这两段经历帮助早期团队判断行业客户愿意为哪些需求付费，再讨论产品开发、公司组建和融资时机。",
+  "oids": [
+    156
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "We welcome Warren Packard as our new Operating Partner - AI Fund",
+      "url": "https://aifund.ai/insights/insights-we-welcome-warren-packard-as-our-new-operating-partner/"
+    },
+    {
+      "title": "Warren Packard - AI Fund",
+      "url": "https://aifund.ai/team-member/warren-packard/"
+    },
+    {
+      "title": "The Current Fundraising Landscape for AI Startups: Tips & Data for Founders - AI Fund",
+      "url": "https://aifund.ai/insights/insights-the-current-fundraising-landscape-for-ai-startups-tips-data-for-founders/"
+    },
+    {
+      "title": "Announcing the AI Fund: Building transformative AI companies | by Andrew Ng | Medium",
+      "url": "https://medium.com/%40andrewng/announcing-the-ai-fund-building-transformative-ai-companies-55c008663072"
+    },
+    {
+      "title": "AI Fund closes oversubscribed $190 million Fund II to co-found AI startups - AI Fund",
+      "url": "https://aifund.ai/insights/ai-fund-closes-oversubscribed-190-million-fund-ii-to-co-found-ai-startups/"
+    },
+    {
+      "title": "Andrew Ng - AI Fund",
+      "url": "https://aifund.ai/team-member/andrew-ng/"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "Exporting knowledge and closing the AI talent gap: A conversation with Israel Niezen, CEO of…",
+      "url": "https://aifund.ai/insights/insights-exporting-knowledge-and-closing-the-ai-talent-gap-a-conversation-with-israel-niezen-ceo-of-factored/"
+    },
+    {
+      "title": "Workhelix Launch: Craft your company's plan for GenAI - AI Fund",
+      "url": "https://aifund.ai/insights/workhelix-launch-craft-your-companys-plan-for-genai/"
+    },
+    {
+      "title": "Feenyx - AI Fund",
+      "url": "https://aifund.ai/portfolio/feenyx/"
+    }
+  ],
+  "timeline": [
+    [
+      "投资阶段",
+      "在 DFJ 担任董事总经理和风险合伙人。"
+    ],
+    [
+      "创业阶段",
+      "创办 Thuuz Sports，担任 CEO 超过十年。"
+    ],
+    [
+      "AI基金时期",
+      "以运营合伙人身份加入 AI Fund，后来以顾问身份支持早期团队。"
+    ]
+  ],
+  "works": [
+    [
+      "体育视频",
+      "组织技术团队识别比赛看点并为不同观众分发内容。"
+    ],
+    [
+      "新公司孵化",
+      "参与评估商业机会、发起公司并辅导早期融资。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创投研究 · AI Fund",
+      "title": "AI 初创企业的融资环境",
+      "desc": "AI Fund 团队结合数据讨论不同阶段的融资节奏与准备事项。",
+      "url": "https://aifund.ai/insights/insights-the-current-fundraising-landscape-for-ai-startups-tips-data-for-founders/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "AI Fund 顾问、Thuuz Sports 创始人",
+  "direct": 3
+}

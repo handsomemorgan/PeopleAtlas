@@ -1,0 +1,102 @@
+{
+  "slug": "nathan-blecharczyk",
+  "name": "Nathan Blecharczyk",
+  "zh": "内森·布莱查齐克",
+  "role": "联合创始人、早期技术负责人，搭建网站、支付和平台技术，后负责战略。",
+  "org": "Airbnb",
+  "orgZh": "爱彼迎",
+  "field": "旅行平台",
+  "hub": "旧金山",
+  "summary": "布莱查齐克负责把创始人亲自接待房客的经历转成在线预订系统。业务扩大后，他陆续建立工程、数据科学与效果营销团队，再以战略负责人的身份处理平台规则、城市治理和数据合作。",
+  "oids": [
+    76
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Investor Relations | Airbnb | Governance - Executive Management - Person Details",
+      "url": "https://investors.airbnb.com/governance/executive-management/executive-person-details/default.aspx?ItemId=52c9b87b-6ccf-4ef5-ab9e-a2842adc21c0"
+    },
+    {
+      "title": "Nathan Blecharczyk | School of Hospitality Administration",
+      "url": "https://www.bu.edu/hospitality/profile/nathan-blecharczyk/"
+    },
+    {
+      "title": "About us - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us"
+    },
+    {
+      "title": "An Important Announcement from Airbnb",
+      "url": "https://news.airbnb.com/an-important-announcement-from-airbnb"
+    },
+    {
+      "title": "2025 Summer Release: Now you can Airbnb more than an Airbnb",
+      "url": "https://news.airbnb.com/airbnb-2025-summer-release"
+    },
+    {
+      "title": "Brian Chesky - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "Airbnb 2026 Summer Release - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/product-releases/airbnb-2026-summer-release"
+    },
+    {
+      "title": "Airbnb Q3 2026 financial results",
+      "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    }
+  ],
+  "timeline": [
+    [
+      "2008",
+      "以技术合伙人身份加入 Airbnb 创始团队。"
+    ],
+    [
+      "早期",
+      "组织网站工程和业务数据团队，支撑在线预订。"
+    ],
+    [
+      "2020",
+      "公司上市，平台与城市之间的数据合作逐渐制度化。"
+    ],
+    [
+      "此后",
+      "以首席战略官身份协调多部门项目。"
+    ]
+  ],
+  "works": [
+    [
+      "平台工程",
+      "参与搭建网站、预订和支付基础设施。"
+    ],
+    [
+      "城市门户",
+      "组织建立 Airbnb City Portal，向城市管理部门提供与短租活动相关的工具。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛大学计算机科学本科。",
+  "headline": "Airbnb 联合创始人、首席战略官",
+  "direct": 2,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:2022_-_Centre_Stage_SM7_8493_(52474319677)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Web Summit"
+  },
+  "pic": "portraits/nathan-blecharczyk.jpg"
+}

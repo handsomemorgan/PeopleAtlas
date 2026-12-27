@@ -1,0 +1,103 @@
+{
+  "slug": "bruce-wasserstein",
+  "name": "Bruce Wasserstein",
+  "zh": "布鲁斯·沃瑟斯坦",
+  "role": "曾主持并购咨询，带领团队参与敌意收购和反收购交易，离职后自行创业。",
+  "org": "First Boston",
+  "orgZh": "第一波士顿",
+  "field": "投资银行",
+  "hub": "纽约",
+  "summary": "沃瑟斯坦从法律与企业融资进入并购咨询。在第一波士顿，他处理敌意收购、竞价和抵御收购等复杂交易。离职后自办精品投行，后来出掌拉扎德，也投资新闻出版业。",
+  "oids": [
+    21
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bruce Wasserstein ’70 (1947 – 2009) - Harvard Law School | Harvard Law School",
+      "url": "https://hls.harvard.edu/today/bruce-wasserstein-70-1947-2009/"
+    },
+    {
+      "title": "Bruce Wasserstein - TIME",
+      "url": "https://content.time.com/time/subscriber/article/0%2C33009%2C1931752%2C00.html"
+    },
+    {
+      "title": "[Table of Contents](#)",
+      "url": "https://lazardltd.gcs-web.com/static-files/54cb6402-aa4b-4a17-b925-48e4c1ecf61d#page=11"
+    },
+    {
+      "title": "First Boston",
+      "url": "https://en.wikipedia.org/wiki/First_Boston"
+    },
+    {
+      "title": "First Boston: Company Profile | On the business",
+      "url": "https://business.otrecord.news/company/first-boston/"
+    },
+    {
+      "title": "CREDIT SUISSE FIRST BOSTON LLC AND SUBSIDIARIES",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0400/04002415.pdf#page=8"
+    },
+    {
+      "title": "More than 160 years. Supporting clients and expanding banking expertise",
+      "url": "https://www.ubs.com/global/en/our-firm/our-history/_jcr_content/root/contentarea/mainpar/toplevelgrid_2100328618/col_1/innergrid/col_1/linklistnewlook/actionbutton.1896932116.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvYWJvdXQtdWJzL2RvYy9tb3JlLXRoYW4tMTYwLXllYXJzLWVuLnBkZg%3D%3D/more-than-160-years-en.pdf#page=14"
+    },
+    {
+      "title": "美国参议院常设调查小组 · 瑞信与第一波士顿持股沿革",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20OFFSHORE%20TAX%20EVASION%20%28Feb%2026%202014%29.pdf#page=49"
+    },
+    {
+      "title": "BlackRock Is Remaking the Capital Markets | Institutional Investor",
+      "url": "https://www.institutionalinvestor.com/article/2bszq4knp0u5ik9o5i58g/portfolio/blackrock-is-remaking-the-capital-markets"
+    },
+    {
+      "title": "FIRST BOSTON DEAL EXPANDS CREDIT SUISSE PRESENCE - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1988/10/11/first-boston-deal-expands-credit-suisse-presence/7d26cbc7-61f0-420f-a57c-dd245d648975/"
+    },
+    {
+      "title": "Money Under the Mattress - by Daehee Park - The Burning Bed",
+      "url": "https://www.burningbed.com/p/money-under-the-mattress"
+    },
+    {
+      "title": "Credit Suisse’s Future Hinges on Overcoming a Fraught Past",
+      "url": "https://www.ndtvprofit.com/personal-finance/credit-suisse-s-future-hinges-on-overcoming-a-fraught-past-10082405"
+    }
+  ],
+  "timeline": [
+    [
+      "1970",
+      "从哈佛法学院毕业，次年从哈佛商学院毕业。"
+    ],
+    [
+      "1988",
+      "与约瑟夫·佩雷拉发起 Wasserstein Perella，组建独立并购顾问团队。"
+    ],
+    [
+      "2001",
+      "自创投行出售给德累斯顿银行。"
+    ],
+    [
+      "2009",
+      "在担任拉扎德掌门人期间去世。"
+    ]
+  ],
+  "works": [
+    [
+      "并购顾问",
+      "在收购双方竞价和谈判的过程中，将交易结构、融资条件与法律策略一起考虑。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛法学院和商学院毕业，后以诺克斯学者身份赴剑桥大学深造。",
+  "headline": "前并购业务负责人",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bruce_Wasserstein.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Lazard Ltd."
+  },
+  "pic": "portraits/bruce-wasserstein.jpg"
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "mike-cannon-brookes",
+  "name": "Mike Cannon-Brookes",
+  "zh": "迈克·坎农-布鲁克斯",
+  "role": "联合创始人，以线上试用和开发者口碑扩大企业软件销售，2024 年起单独担任 CEO。",
+  "org": "Atlassian",
+  "orgZh": "Atlassian 协作软件",
+  "field": "开发者工具",
+  "hub": "悉尼",
+  "summary": "迈克·坎农-布鲁克斯与同学法夸尔把软件定价和购买搬到网上，让最熟悉项目问题的开发者先试用 Jira。两人共同管理公司二十多年。独自担任 CEO 后，他要处理云迁移、企业客户和 AI 产品投入之间的资源分配。",
+  "oids": [
+    290
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Atlassian - Governance - Board of directors",
+      "url": "https://investors.atlassian.com/governance/management-team---board-of-directors/default.aspx"
+    },
+    {
+      "title": "team-20261013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000044/team-20261013.htm"
+    },
+    {
+      "title": "An important update on our team - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/announcements/atlassian-team-update-march-2026"
+    },
+    {
+      "title": "Our Q1 FY27 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27"
+    },
+    {
+      "title": "The journey of a lifetime - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/scott-farquhar-ceo-transition"
+    },
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://www.atlassian.com/company"
+    },
+    {
+      "title": "Atlassian - Resources - Investor FAQs",
+      "url": "https://investors.atlassian.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Attachment A – Atlassian Service Organization's Description of the Boundaries of Its Jira an…",
+      "url": "https://www.atlassian.com/dam/jcr%3A266f49bd-170f-4946-b5d0-790a9b235925/Jira-and-Confluence-Cloud-SOC3_31-Oct-2020.pdf#page=6"
+    },
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://wac-cdn.atlassian.com/company"
+    },
+    {
+      "title": "Trello is being acquired by atlassian - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/atlassian-plus-trello-2"
+    },
+    {
+      "title": "Our Q4 FY24 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q4fy24"
+    },
+    {
+      "title": "Release Notes 1.0 - Confluence 3.3 - Atlassian Documentation",
+      "url": "https://confluence.atlassian.com/spaces/CONF33/pages/224399852/Release%2BNotes%2B1.0"
+    },
+    {
+      "title": "Atlassian · 2017 财年第四季度股东信与 Trello 交割",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000018/teamq42017shareholderlet.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2002.10",
+      "与法夸尔共同创办 Atlassian，任联席 CEO 与董事，首款主力产品是问题追踪工具 Jira。"
+    ],
+    [
+      "2004",
+      "公司推出协作文档产品 Confluence。"
+    ],
+    [
+      "2014.04",
+      "开始在新南威尔士大学计算机科学与工程领域兼任教授。"
+    ],
+    [
+      "2015",
+      "公司以 TEAM 为代码上市。"
+    ],
+    [
+      "2024.09",
+      "法夸尔卸任联席 CEO 后，独立担任首席执行官。"
+    ],
+    [
+      "2026.03",
+      "向员工解释裁减约一成岗位、重组产品线和加大 AI 投入的决定。"
+    ]
+  ],
+  "works": [
+    [
+      "团队采购",
+      "先让小团队通过自助试用和在线付款开始使用，产品再沿着内部协作关系向其他部门扩散。这种销售路径把相当一部分演示工作交给产品本身。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 员工信",
+      "title": "重组 Atlassian 团队的决定",
+      "desc": "这封信同时讨论了增长、盈利目标和技术变化如何影响人员配置。",
+      "url": "https://www.atlassian.com/blog/announcements/atlassian-team-update-march-2026",
+      "together": []
+    },
+    {
+      "type": "2026 · 股东信",
+      "title": "Atlassian 的企业协作与智能代理",
+      "desc": "在 2027 财年首季更新中，管理层介绍产品团队如何把自动化嵌入日常协作。",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新南威尔士大学商学学士，主修信息系统。",
+  "headline": "Atlassian 联合创始人兼 CEO",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mike_Cannon-Brookes_Australian_businessman.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Atlassian"
+  },
+  "pic": "portraits/mike-cannon-brookes.jpg"
+}

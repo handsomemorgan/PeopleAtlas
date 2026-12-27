@@ -1,0 +1,69 @@
+{
+  "name": "Brian Moynihan",
+  "zh": "布赖恩·莫伊尼汉",
+  "hub": "夏洛特",
+  "org": "Bank of America",
+  "orgZh": "美国银行",
+  "role": "董事长兼首席执行官",
+  "field": "银行",
+  "summary": "从法律与银行管理岗位走向综合银行最高管理层，曾统筹全球银行与财富管理业务。",
+  "education": "1984 年毕业于美国圣母大学法学院。",
+  "focus": "在升任首席执行官之前，他曾领导美国银行面向企业和财富客户的业务。接掌集团后管理消费银行、企业融资和资产管理等多类业务，并参与美国银行政策研究所、金融服务论坛等组织的行业讨论。",
+  "timeline": [
+    [
+      "1984",
+      "从圣母大学法学院毕业。"
+    ],
+    [
+      "2009",
+      "董事会宣布选任其为下一任首席执行官。"
+    ],
+    [
+      "2010",
+      "开始担任首席执行官。"
+    ],
+    [
+      "2014",
+      "兼任董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "全球银行与财富管理",
+      "曾任该板块总裁，管理覆盖银行业务与投资服务的团队。"
+    ],
+    [
+      "银行业协作",
+      "参与金融服务论坛等行业组织，关注银行业共同面对的市场与政策议题。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国银行董事长与首席执行官履历",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+    },
+    {
+      "title": "圣母大学法学院校友报道",
+      "url": "https://law.nd.edu/news-events/news/ndls-alumnus-named-ceo-of-bank-of-america/"
+    },
+    {
+      "title": "美国银行2014年董事会公告",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-14-000115/bac-exhibit991100114.htm"
+    }
+  ],
+  "photo": null,
+  "slug": "brian-moynihan",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Moynihan,_official_portrait,_Homeland_Security_Council.jpg",
+    "license": "Public domain",
+    "by": "Benjamin Applebaum",
+    "licenseUrl": ""
+  },
+  "pic": "portraits/brian-moynihan.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    77
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "raymond-peck",
+  "name": "Raymond Peck",
+  "zh": "雷蒙德·佩克",
+  "role": "联合创始人，参与构建早期软件调试工具业务。",
+  "org": "Pure Software",
+  "orgZh": "软件开发工具商",
+  "field": "开发工具",
+  "hub": "帕洛阿尔托",
+  "summary": "佩克在职业生涯早期与哈斯廷斯等人创办 Pure Software。工程师有时要等程序跑很久后才看见崩溃，出错的位置却可能远在此前。公司的 Purify 帮开发者更早定位内存使用问题，也让除错成为可单独购买的软件服务。",
+  "oids": [
+    167
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "career #netflix #reedhastings #pure #purify #genius #inspiration #lifechanging #thankyou #pu…",
+      "url": "https://www.linkedin.com/posts/raymondpeck_career-netflix-reedhastings-activity-7023374348254146560-1TMC"
+    },
+    {
+      "title": "Pure Software",
+      "url": "https://en.wikipedia.org/wiki/Pure_Software"
+    },
+    {
+      "title": "Pure Software | IT History Society",
+      "url": "https://ithistory.org/companies/pure-software"
+    },
+    {
+      "title": "Rational Commits to Pure Atria Merger",
+      "url": "https://www.channelweb.co.uk/news/1871396/rational-commits-pure-atria-merger"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Dr. Dobb’s · 1993 年 9 月的性能分析工具",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9309/9309q/9309q.htm"
+    },
+    {
+      "title": "Dr. Dobb’s · 1994 年 9 月新产品报道",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/CUJ/1994/9409/newprod/newprod.htm"
+    },
+    {
+      "title": "Netflix's 20th Anniversary Is Nice, But It Doesn't Matter | WIRED",
+      "url": "https://www.wired.com/story/netflix-20th-anniversary/"
+    }
+  ],
+  "timeline": [
+    [
+      "1991",
+      "参与创建 Pure Software。"
+    ],
+    [
+      "早期",
+      "参与面向 Unix 和 C 程序开发者的调试工具业务。"
+    ],
+    [
+      "1995",
+      "公司上市。"
+    ],
+    [
+      "1996",
+      "公司与 Atria 合并，产品线扩展到版本管理。"
+    ],
+    [
+      "1997",
+      "合并后的公司被 Rational 收购。"
+    ]
+  ],
+  "works": [
+    [
+      "开发工具",
+      "参与将程序内存错误定位工具推向软件开发团队。"
+    ],
+    [
+      "团队实践",
+      "在回忆中记录早期团队围绕测试组织开发的做法。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人回忆",
+      "title": "Pure Software 早期的开发实践",
+      "desc": "佩克回忆与哈斯廷斯建立公司及团队测试代码的方式。",
+      "url": "https://www.linkedin.com/posts/raymondpeck_career-netflix-reedhastings-activity-7023374348254146560-1TMC",
+      "together": [
+        "reed-hastings"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Pure Software 联合创始人",
+  "direct": 4
+}

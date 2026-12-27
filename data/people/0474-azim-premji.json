@@ -1,0 +1,126 @@
+{
+  "slug": "azim-premji",
+  "name": "Azim Premji",
+  "zh": "阿齐姆·普雷姆吉",
+  "role": "带领家族企业从植物油生产转向技术服务，2019 年交出董事长职务，留任非执行董事。",
+  "org": "Wipro",
+  "orgZh": "威普罗",
+  "field": "技术与咨询服务",
+  "hub": "班加罗尔",
+  "summary": "普雷姆吉接手的是一家生产食用油的小厂。进入计算机行业后，Wipro 开始建立工程团队，随后把研发和客户支持能力用于国际软件服务。卸任董事长之后，他仍保留董事席位，基金会则把公共教育列为长期工作。",
+  "oids": [
+    230
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Leadership and Governance Contributions of Azim Premji at Wipro",
+      "url": "https://www.wipro.com/leadership/azim-h-premji/"
+    },
+    {
+      "title": "ANNEXURE-A",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/Notice-of-annual-general-meeting-for-fy25-26.pdf#page=7"
+    },
+    {
+      "title": "History and Timeline - Azim Premji Foundation",
+      "url": "https://azimpremjifoundation.org/who-we-are/history-and-timeline/"
+    },
+    {
+      "title": "Wipro Group Companies",
+      "url": "https://www.wipro.com/about-us/wipro-group-companies/"
+    },
+    {
+      "title": "Wipro Limited appoints Rishad Premji as Executive Chairman",
+      "url": "https://www.wipro.com/newsroom/press-releases/2019/wipro-limited-appoints-rishad-premji-as-executive-chairman/"
+    },
+    {
+      "title": "Item 4. Information on the Company",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/20-f-fy25-26.pdf#page=33"
+    },
+    {
+      "title": "Wipro Ltd. Announces Demerger of its Consumer Care & Lighting (incl. Furniture Business), In…",
+      "url": "https://www.wipro.com/newsroom/press-releases/archives/wipro-ltd--announces-demerger-of-its-consumer-care---lighting--i/"
+    },
+    {
+      "title": "Form 20F_FY 2019-20",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2019-2020/form-20f-fy-2019-20.pdf#page=33"
+    },
+    {
+      "title": "Wipro Appoints Rishad Premji to its Board",
+      "url": "https://www.wipro.com/newsroom/press-releases/2015/wipro-appoints-rishad-premji-to-its-board/"
+    },
+    {
+      "title": "Wipro Appoints Srini Pallia as CEO & Managing Director",
+      "url": "https://www.wipro.com/newsroom/press-releases/2024/wipro-appoints-srini-pallia-as-ceo-and-managing-director/"
+    },
+    {
+      "title": "Srini Pallia Leads Wipro Limited as CEO & MD",
+      "url": "https://www.wipro.com/leadership/srini-pallia/"
+    },
+    {
+      "title": "Wipro · 2027 财年第二季度业绩",
+      "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-announces-results-for-the-quarter-ended-september-30-2026/"
+    },
+    {
+      "title": "Wipro's non-IT biz finally comes of age",
+      "url": "https://www.business-standard.com/article/technology/wipro-s-non-it-biz-finally-comes-of-age-112120500192_1.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1966",
+      "接手家族企业。"
+    ],
+    [
+      "1980年代",
+      "带领 Wipro 进入计算机和信息技术领域。"
+    ],
+    [
+      "1990年代",
+      "发展面向海外客户的软件服务业务。"
+    ],
+    [
+      "2001",
+      "设立阿齐姆·普雷姆吉基金会。"
+    ],
+    [
+      "2019.07",
+      "将董事长职责交给里沙德，转任非执行董事。"
+    ],
+    [
+      "2024",
+      "再获五年非执行董事任期。"
+    ]
+  ],
+  "works": [
+    [
+      "产业转型",
+      "将传统消费品公司的经营范围扩展到计算机、软件外包和咨询。"
+    ],
+    [
+      "教育公益",
+      "通过基金会支持公立学校、教师培训和大学教育。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "基金会档案",
+      "title": "History and Timeline",
+      "desc": "了解普雷姆吉基金会如何从公立学校支持工作扩展到高等教育。",
+      "url": "https://azimpremjifoundation.org/who-we-are/history-and-timeline/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学电气工程学位。",
+  "headline": "Wipro 创始董事长、非执行董事",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Azim_Premji_-_World_Economic_Forum_Annual_Meeting_Davos_2009_(crop).jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "© Monika Flueckiger / World Economic Forum, swiss-image.ch"
+  },
+  "pic": "portraits/azim-premji.jpg"
+}

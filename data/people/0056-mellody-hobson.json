@@ -1,0 +1,74 @@
+{
+  "name": "Mellody Hobson",
+  "zh": "梅洛迪·霍布森",
+  "hub": "芝加哥",
+  "org": "Ariel Investments",
+  "orgZh": "艾瑞尔投资",
+  "role": "联席首席执行官、Ariel Alternatives创始人",
+  "field": "资产管理",
+  "summary": "长期从事金融教育与资产管理，后来将业务延伸至少数族裔企业的股权投资。",
+  "education": "1991 年获普林斯顿大学公共与国际事务学士学位。",
+  "focus": "早年通过实习加入 Ariel，后担任总裁逾二十年。她长期推动金融知识普及，也曾任星巴克董事长。出任联席首席执行官后，另设私募投资业务，通过控股和治理培育能够承接大企业采购需求的供应商。",
+  "timeline": [
+    [
+      "1991",
+      "从普林斯顿大学毕业。"
+    ],
+    [
+      "2019",
+      "因金融教育及公共服务获母校校友奖。"
+    ],
+    [
+      "2021",
+      "创立 Ariel Alternatives。"
+    ],
+    [
+      "2023",
+      "首只基金完成募集。"
+    ]
+  ],
+  "works": [
+    [
+      "Project Black",
+      "公司报告披露首只基金获得14.5亿美元承诺资本，计划通过控股和运营支持培育规模化的少数族裔企业。"
+    ],
+    [
+      "金融教育",
+      "通过公开演讲和投资者教育活动降低普通人理解金融产品的门槛。"
+    ]
+  ],
+  "other": [
+    "Starbucks",
+    "JPMorgan Chase"
+  ],
+  "sources": [
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "普林斯顿大学校友奖报道",
+      "url": "https://www.princeton.edu/news/2019/02/23/alumni-day-speakers-hobson-quillen-advocate-service-inclusion"
+    },
+    {
+      "title": "Ariel年度报告·ProjectBlack",
+      "url": "https://www.arielinvestments.com/wp-content/uploads/2024/12/Ariel-ESG-Report_2023rev.pdf#page=20"
+    }
+  ],
+  "photo": null,
+  "slug": "mellody-hobson",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Mellody_Hobson_(2007).jpg",
+    "license": "CC BY 2.0",
+    "by": "Joi",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/mellody-hobson.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    125,
+    126,
+    3
+  ]
+}

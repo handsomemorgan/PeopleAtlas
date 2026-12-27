@@ -1,0 +1,175 @@
+{
+  "id": 129,
+  "name": "Founders Fund",
+  "zh": "创始人基金",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "支付公司的创业资金流向太空和工业",
+  "story": "创始团队在出售 PayPal 后开始系统投资其他创业者。相比很快能用销售额衡量的软件业务，火箭、工业制造和研究项目需要更长的技术验证。管理合伙人把创业经验、长期资金与对少数高风险项目的持续支持结合起来。",
+  "refs": [
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "Team - Founders Fund",
+      "url": "https://foundersfund.com/our_team/"
+    },
+    {
+      "title": "Portfolio - Founders Fund",
+      "url": "https://foundersfund.com/portfolio/"
+    },
+    {
+      "title": "A new rival to venture capitalists - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2007-dec-18-fi-founders18-story.html"
+    },
+    {
+      "title": "Founders Fund Raises $250 Million for Third Venture Fund",
+      "url": "https://www.prnewswire.com/news-releases/founders-fund-raises-250-million-for-third-venture-fund-98786414.html"
+    },
+    {
+      "title": "Khosla Ventures - Keith Rabois",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "Howery Kenneth A. - Kingdom of Sweden - February 2019 - United States Department of State",
+      "url": "https://2017-2021.state.gov/howery-kenneth-a-kingdom-of-sweden-february-2019/"
+    },
+    {
+      "title": "Nosek, Luke | Electrical & Computer Engineering | Illinois",
+      "url": "https://ece.illinois.edu/alumni/awards/yaaa/11-nosek"
+    },
+    {
+      "title": "Founders Fund, Andreessen Horowitz, Valor, and the biggest VC winners from SpaceX’s IPO | Fo…",
+      "url": "https://fortune.com/2026/06/12/founders-fund-andreessen-horowitz-valor-and-the-biggest-vc-winners-from-spacexs-ipo/"
+    },
+    {
+      "title": "Why Keith Rabois just left Founders Fund for Khosla Ventures | TechCrunch",
+      "url": "https://techcrunch.com/2024/01/09/keith-rabois-dishes-on-his-surprising-return-to-khosla-ventures-after-leaving-the-firm-in-2019-for-founders-fund/"
+    },
+    {
+      "title": "Founders Fund's new $4.6B fund indicates an era of big VC spending | TechCrunch",
+      "url": "https://techcrunch.com/2025/04/15/founders-funds-new-4-6b-fund-indicates-an-era-of-big-vc-spending/"
+    },
+    {
+      "title": "Founders Fund nears $6B close for latest growth fund, sources say | TechCrunch",
+      "url": "https://techcrunch.com/2026/03/09/founders-fund-nears-6-billion-close-for-latest-growth-fund-sources-say/"
+    },
+    {
+      "title": "Founders Fund Raises $6 Billion to Invest in Later-Stage Startups — The Information",
+      "url": "https://www.theinformation.com/briefings/founders-fund-raises-6-billion-invest-later-stage-startups/"
+    }
+  ],
+  "links": [
+    79,
+    130,
+    160,
+    74,
+    95
+  ],
+  "metric": "2007 年 · 第二期募集 2.2 亿美元",
+  "cast": [
+    {
+      "slug": "peter-thiel",
+      "kind": "*",
+      "role": "联合创始人，推动对航空航天和深度技术项目的长期投资。"
+    },
+    {
+      "slug": "ken-howery",
+      "kind": "^",
+      "role": "PayPal 早期财务负责人之一，参与创办并管理基金。"
+    },
+    {
+      "slug": "luke-nosek",
+      "kind": "^",
+      "role": "联合创始人，早期支持 SpaceX 等技术密集型团队。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "-",
+      "role": "曾任普通合伙人，负责消费和金融科技投资，后来回到科斯拉创投。"
+    },
+    {
+      "slug": "elon-musk",
+      "kind": "?",
+      "role": "作为 SpaceX 创始人与被投企业负责人，与早期支付团队的资本网络再次相遇。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "蒂尔、豪厄里与诺塞克等组建 Founders Fund。",
+      "refs": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "公布 2.2 亿美元第二期融资，扩大机构出资人基础。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "投资 SpaceX 约 2,000 万美元，在早期发射屡次受挫的阶段承担技术风险。",
+      "refs": [
+        3,
+        9
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "宣布第三期基金募资 2.5 亿美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "拉博伊斯加入，随后投资 Ramp、Trade Republic 等金融科技公司。",
+      "refs": [
+        6,
+        10
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "募集约 34 亿美元成长基金。早期被投公司需要更大规模资金时，团队也有能力在后续轮次继续投资。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "拉博伊斯回到科斯拉创投。",
+      "refs": [
+        6,
+        10
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "据 TechCrunch 报道，第三只成长基金完成约 46 亿美元募资。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "《The Information》报道第四只成长基金募得约 60 亿美元。这个数字来自媒体对出资安排的采访。",
+      "refs": [
+        12,
+        13
+      ]
+    }
+  ]
+}

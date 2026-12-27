@@ -1,0 +1,78 @@
+{
+  "name": "Patrick Collison",
+  "zh": "帕特里克·科里森",
+  "hub": "硅谷",
+  "org": "Stripe",
+  "orgZh": "Stripe",
+  "role": "联合创始人兼首席执行官",
+  "field": "金融科技",
+  "summary": "他和弟弟 John Collison 从开发者接入支付的困难出发，把线上收款做成可嵌入网站的软件。",
+  "education": "曾在麻省理工学院就读，离校后继续创业。",
+  "focus": "在 Stripe 之前，他参与创办面向 eBay 卖家的软件公司 Auctomatic。Stripe 发展过程中，团队将业务从银行卡收单扩展到平台分账、订阅计费和跨境经营。他还参与创办科学资助机构 Arc Institute。",
+  "timeline": [
+    [
+      "2008",
+      "Auctomatic 被收购。"
+    ],
+    [
+      "2010",
+      "与 John 共同创办 Stripe。"
+    ],
+    [
+      "2011",
+      "面向公众推出支付服务。"
+    ],
+    [
+      "2021",
+      "共同发起 Arc Institute。"
+    ]
+  ],
+  "works": [
+    [
+      "Stripe Connect",
+      "为平台和多方交易参与者处理收款与分账。"
+    ],
+    [
+      "Fast Grants",
+      "与合作者发起的快速科研资助计划，尝试缩短研究人员等待经费的时间。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "About · Patrick Collison",
+      "url": "https://patrickcollison.com/about"
+    },
+    {
+      "title": "维基百科 · 帕特里克·科里森生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Collison"
+    }
+  ],
+  "other": [
+    "Auctomatic",
+    "Arc Institute"
+  ],
+  "slug": "patrick-collison",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Patrick_Collison.jpg",
+    "license": "CC BY 2.0",
+    "by": "JD Lasica",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/patrick-collison.webp",
+  "reading": [
+    {
+      "type": "2026 · 年度信件",
+      "title": "Stripe 2025 年度信件",
+      "desc": "与 John Collison 共同回顾支付网络、企业收入管理和新兴商业模式。附 Stripe 发布说明和原信入口。",
+      "url": "https://stripe.com/newsroom/news/stripe-2025-update",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    71,
+    133,
+    134
+  ],
+  "photo": null
+}

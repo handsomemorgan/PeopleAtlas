@@ -1,0 +1,161 @@
+{
+  "id": 273,
+  "name": "Pan Am",
+  "zh": "泛美航空",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "航空航天",
+  "state": "停航",
+  "until": "1991",
+  "dead": true,
+  "changed": false,
+  "title": "横跨大洋，却缺少国内支线",
+  "story": "泛美靠跨境邮运和远程客运建立品牌，喷气机和宽体客机推动大众跨洋旅行。美国航空市场放松管制后，有国内航线输送客源的竞争者占了上风。出售优质国际航线虽能补充现金，却也缩小了未来收入来源。",
+  "refs": [
+    {
+      "title": "Pan Am",
+      "url": "https://deltamuseum.org/family-tree/pan-am"
+    },
+    {
+      "title": "Pan Am Ceases Operations After 64 Years in Sky - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-12-05-mn-607-story.html"
+    },
+    {
+      "title": "Pan Am Collections Guide | University of Miami Libraries",
+      "url": "https://guides.library.miami.edu/panam"
+    },
+    {
+      "title": "Pan Am",
+      "url": "https://en.wikipedia.org/wiki/Pan_Am"
+    },
+    {
+      "title": "Realizing the Dream of Flight",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4112.pdf#page=82"
+    },
+    {
+      "title": "The Pan Am Historical Foundation - JTT & the Jet Age/2",
+      "url": "https://www.panam.org/juan-trippe/jtt-the-jet-age-b-747s"
+    },
+    {
+      "title": "The Man Who Tried to Rescue Pan Am : Transportation: Russell Ray was hired to save the troub…",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-01-26-fi-1172-story.html"
+    },
+    {
+      "title": "Airbus A310 1991-1995",
+      "url": "https://www.deltamuseum.org/research/history/aircraft/jets/jets/airbus-a310-1991-1995"
+    },
+    {
+      "title": "The Pan Am Historical Foundation - 1958 Jet Inaugural",
+      "url": "https://www.panam.org/jet-age/1958-first-jet-inaugural-new-york-to-paris-2"
+    },
+    {
+      "title": "United Airlines to Buy Pan Am Pacific Division - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1985-04-22-mn-22005-story.html"
+    },
+    {
+      "title": "Pan Am Profit Sags in Quarter - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1986-11-05-fi-15037-story.html"
+    }
+  ],
+  "links": [
+    348
+  ],
+  "metric": "1991 年 12 月 4 日 · 原航司停航",
+  "cast": [
+    {
+      "slug": "juan-trippe",
+      "kind": "!",
+      "role": "创办人和长期负责人，开拓跨洋航线，并通过大宗订单推动宽体客机商业化。"
+    },
+    {
+      "slug": "russell-ray-jr",
+      "kind": "^",
+      "role": "最后阶段的 CEO，在转让业务后尝试筹集恢复运营所需的资金。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1927",
+      "text": "从基韦斯特到哈瓦那的航空邮运开启业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1958.10",
+      "text": "波音 707 开始执飞纽约至巴黎的跨大西洋航班，民航进入喷气时代。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1966.04",
+      "text": "泛美为 25 架波音 747 签署价值 5.5 亿美元的订单，为这种大型宽体客机的研发提供先期需求。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1970",
+      "text": "泛美投入运营首批波音 747，单航班可容纳更多旅客。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "收购美国国家航空补足国内航线，整合成本和燃料价格给经营带来压力。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "1985.04",
+      "text": "在此前五年累计净亏损约 7.62 亿美元后，宣布以 7.5 亿美元现金向联合航空出售太平洋业务。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "太平洋业务已转到联合航空旗下。卖出航线可以补充现金，也使原本按全球网络运营的航司缩小了覆盖面。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1991.01",
+      "text": "泛美进入破产保护，尝试通过出售资产保留较小的独立航空公司。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1991.10",
+      "text": "拉塞尔·雷出任总裁，试图让剩余航线获得重组所需资金。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1991.11",
+      "text": "11 月 1 日，达美开始运营原泛美的跨大西洋航线。许多航班得以延续，承运方已经改变。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "1991.12",
+      "text": "追加资金落空，12 月 4 日原泛美航空停止飞行。",
+      "refs": [
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": 100,
+  "name": "LoveFrom",
+  "zh": "洛夫弗罗姆设计团队",
+  "other": [],
+  "hub": "pacific",
+  "city": "旧金山／伦敦",
+  "field": "工业设计",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "离开单一品牌后的设计合作",
+  "story": "艾夫与纽森把工业设计、材料、字体和建筑放进一个独立团队，按多年合作的方式参与客户产品。汽车座舱、旅行服务和 AI 硬件对操作方式的要求不同。与 OpenAI 的安排尤其能看出设计工作室和负责工程落地的硬件公司之间的边界。",
+  "refs": [
+    {
+      "title": "Jony Ive to form independent design company with Apple as client - Apple",
+      "url": "https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/"
+    },
+    {
+      "title": "LoveFrom i",
+      "url": "https://www.monclergroup.com/v3/assets/blt61bda6b71f29a239/blt19da39ee707ceac5/68e37e4a7d78f1ed51c1e276/lovefrom-moncler-press-release-eng.pdf#page=3"
+    },
+    {
+      "title": "EXOR, FERRARI AND LOVEFROM ANNOUNCE CREATIVE",
+      "url": "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/exor.ferrari.announce.partnership.with_.lovefrom.pdf#page=1"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Press Release | Sir Jony Ive - 2021 Gala + Honorary Doctorate | final",
+      "url": "https://media.cca.edu/documents/CCA_2021-Gala_Sir-Jony-Ive_04132021_o1qqgzP.pdf#page=3"
+    },
+    {
+      "title": "Designing the Future of Airbnb",
+      "url": "https://news.airbnb.com/designing-the-future-of-airbnb"
+    },
+    {
+      "title": "This official emblem celebrates the coronation of His Majesty King Charles III on 6 May 2023.",
+      "url": "https://www.royal.uk/sites/default/files/documents/2023-05/coronation_2023_emblem_usage_guidelines_0-2.pdf#page=3"
+    },
+    {
+      "title": "Jony Ive on his LoveFrom, Moncler outerwear collection | Wallpaper",
+      "url": "https://www.wallpaper.com/fashion-beauty/moncler-lovefrom-jony-ive-collaboration"
+    },
+    {
+      "title": "First look: the all-electric Ferrari Luce's bespoke and beautiful instrumentation is laid ba…",
+      "url": "https://www.wallpaper.com/transportation/ferrari-luce-ev-first-look-jony-ive-marc-newson"
+    },
+    {
+      "title": "Ferrari Goes Electric: The Luce Is Here!",
+      "url": "https://www.caranddriver.com/news/a71394915/2027-ferrari-luce-revealed/"
+    },
+    {
+      "title": "Exor, Ferrari and LoveFrom announce creative partnership | EXOR",
+      "url": "https://www.exor.com/press-releases/2021-09-27/exor-ferrari-and-lovefrom-announce-creative-partnership"
+    },
+    {
+      "title": "OpenAI recruits legendary iPhone designer Jony Ive to work on AI hardware in $6.5B deal",
+      "url": "https://techxplore.com/news/2025-05-openai-legendary-iphone-jony-ive.html"
+    }
+  ],
+  "links": [
+    46,
+    101,
+    14,
+    76,
+    102
+  ],
+  "metric": "2021 年 · 与法拉利及 Exor 建立长期合作",
+  "cast": [
+    {
+      "slug": "jony-ive",
+      "kind": "*",
+      "role": "共同创办设计团队，协调工业造型、材料和交互，与 OpenAI 合作探索硬件。"
+    },
+    {
+      "slug": "marc-newson",
+      "kind": "*",
+      "role": "联合创始人，长期从事家具、交通工具和产品设计，参与跨行业合作。"
+    },
+    {
+      "slug": "sam-altman",
+      "kind": "?",
+      "role": "作为 OpenAI 负责人参与新硬件与交互项目，合作关系延伸至 io。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2019",
+      "text": "艾夫宣布离开苹果，与马克·纽森成立 LoveFrom。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2020.10.21",
+      "text": "宣布与 Airbnb 达成多年设计合作。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2021.09.27",
+      "text": "法拉利、Exor 与 LoveFrom 宣布长期合作，从汽车设计开始，探索其他创意项目。",
+      "refs": [
+        3,
+        11
+      ]
+    },
+    {
+      "date": "2023.05",
+      "text": "艾夫与团队为英国国王查尔斯三世加冕典礼设计徽记，以四地代表植物的轮廓组成王冠。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "开始与 OpenAI 团队交流 AI 设备的使用场景。",
+      "refs": [
+        4,
+        12
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "与 Moncler 合作重新设计外套连接方式。穿着者可以保留内层夹克，更换不同外层。",
+      "refs": [
+        8,
+        2
+      ]
+    },
+    {
+      "date": "2025.07.09",
+      "text": "io 团队进入 OpenAI，LoveFrom 保持独立并承担设计工作。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "艾夫、纽森与法拉利设计总监曼佐尼共同展示 Luce 座舱和仪表，公开电动车如何保留实体操控件。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.05",
+      "text": "法拉利首款纯电动车 Luce 正式亮相。LoveFrom 参与的工作同时覆盖座舱和车身外形。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

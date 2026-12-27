@@ -1,0 +1,140 @@
+{
+  "slug": "scott-farquhar",
+  "name": "Scott Farquhar",
+  "zh": "斯科特·法夸尔",
+  "role": "联合创始人，长期与迈克共同领导公司，卸任联席 CEO 后留在董事会。",
+  "org": "Atlassian",
+  "orgZh": "Atlassian 协作软件",
+  "field": "开发者工具",
+  "hub": "悉尼",
+  "summary": "斯科特·法夸尔从新南威尔士大学的企业信息技术项目走向创业。与坎农-布鲁克斯共同经营 Atlassian 时，他尝试在线销售企业软件，也推动跨地域办公。交出日常经营后，他继续参与董事会，并通过 Skip Capital 投资科技企业。",
+  "oids": [
+    290
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "The journey of a lifetime - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/scott-farquhar-ceo-transition"
+    },
+    {
+      "title": "Statement from the TCA Chair: Scott Farquhar steps down from Atlassian - Tech Council of Aus…",
+      "url": "https://techcouncil.com.au/newsroom/scott-farquhar-steps-down-from-atlassian/"
+    },
+    {
+      "title": "Atlassian - Governance - Board of directors",
+      "url": "https://investors.atlassian.com/governance/management-team---board-of-directors/default.aspx"
+    },
+    {
+      "title": "UNSW scholarship program celebrates 30 years of support for students",
+      "url": "https://www.unsw.edu.au/newsroom/news/2018/03/unsw-scholarship-program-celebrates-30-years-of-support-for-stud"
+    },
+    {
+      "title": "Stockholders a",
+      "url": "https://materials.proxyvote.com/Approved/049468/20241014/NOMNP_588991.PDF#page=17"
+    },
+    {
+      "title": "Olivia Sioud: Skip Capital’s VC investing for Scott Farquhar",
+      "url": "https://www.forbes.com.au/news/30-under-30/olivia-sioud-skip-capital-scott-farquhar/"
+    },
+    {
+      "title": "team-20261013",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037226000044/team-20261013.htm"
+    },
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://www.atlassian.com/company"
+    },
+    {
+      "title": "Atlassian - Resources - Investor FAQs",
+      "url": "https://investors.atlassian.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Attachment A – Atlassian Service Organization's Description of the Boundaries of Its Jira an…",
+      "url": "https://www.atlassian.com/dam/jcr%3A266f49bd-170f-4946-b5d0-790a9b235925/Jira-and-Confluence-Cloud-SOC3_31-Oct-2020.pdf#page=6"
+    },
+    {
+      "title": "About Us | Atlassian",
+      "url": "https://wac-cdn.atlassian.com/company"
+    },
+    {
+      "title": "Trello is being acquired by atlassian - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/atlassian-plus-trello-2"
+    },
+    {
+      "title": "Our Q4 FY24 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q4fy24"
+    },
+    {
+      "title": "Release Notes 1.0 - Confluence 3.3 - Atlassian Documentation",
+      "url": "https://confluence.atlassian.com/spaces/CONF33/pages/224399852/Release%2BNotes%2B1.0"
+    },
+    {
+      "title": "An important update on our team - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/announcements/atlassian-team-update-march-2026"
+    },
+    {
+      "title": "Our Q1 FY27 letter to shareholders - Inside Atlassian",
+      "url": "https://www.atlassian.com/blog/company-news/shareholder-letter-q1fy27"
+    },
+    {
+      "title": "Atlassian · 2017 财年第四季度股东信与 Trello 交割",
+      "url": "https://www.sec.gov/Archives/edgar/data/1650372/000165037217000018/teamq42017shareholderlet.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "求学时期",
+      "参加新南威尔士大学企业合作奖学金项目，学习商业信息技术。"
+    ],
+    [
+      "2002",
+      "在悉尼共同创办 Atlassian，开始二十余年的联席 CEO 生涯。"
+    ],
+    [
+      "2015",
+      "带领企业软件公司在纳斯达克上市。"
+    ],
+    [
+      "2018",
+      "回母校向新一届奖学金项目学生分享创业经验。"
+    ],
+    [
+      "2024.08",
+      "卸任联席 CEO，保留董事席位。"
+    ],
+    [
+      "2026",
+      "与金·杰克逊共同设立的私人投资机构 Skip Capital 继续拓展风险投资业务。"
+    ]
+  ],
+  "works": [
+    [
+      "远程协作",
+      "在告别信中，他把在线销售和分布式办公列为团队的重要尝试。两者都要求公司把过去依赖当面交流的流程写清楚。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 员工信",
+      "title": "卸任联席 CEO 时给同事的信",
+      "desc": "法夸尔回顾线上销售企业软件与远程工作等尝试，并解释自己下一阶段的安排。",
+      "url": "https://www.atlassian.com/blog/company-news/scott-farquhar-ceo-transition",
+      "together": [
+        "mike-cannon-brookes"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新南威尔士大学商业信息技术理学学士。",
+  "headline": "Atlassian 联合创始人、董事及前联席 CEO",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Scott_Farquhar.png",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Atlassian"
+  },
+  "pic": "portraits/scott-farquhar.png"
+}

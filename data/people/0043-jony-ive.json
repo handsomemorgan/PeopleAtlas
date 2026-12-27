@@ -1,0 +1,82 @@
+{
+  "name": "Jony Ive",
+  "zh": "乔纳森·艾夫",
+  "hub": "硅谷",
+  "org": "LoveFrom",
+  "orgZh": "LoveFrom",
+  "role": "创始人、苹果前首席设计官",
+  "field": "设计",
+  "summary": "他在苹果长期负责工业设计，离开后与 Marc Newson 组建设计公司，并参与新型人工智能硬件的探索。",
+  "education": "毕业于纽卡斯尔理工学院工业设计专业，学校后改名为诺森比亚大学。",
+  "focus": "早年在伦敦设计事务所 Tangerine 工作，后加入苹果。与乔布斯合作期间，他领导的团队探索了半透明塑料、铝合金一体成型和触控交互。成立 LoveFrom 后，合作范围延伸到汽车、品牌与人工智能产品。",
+  "timeline": [
+    [
+      "1992",
+      "加入苹果。"
+    ],
+    [
+      "1998",
+      "初代 iMac 面世。"
+    ],
+    [
+      "2015",
+      "出任苹果首席设计官。"
+    ],
+    [
+      "2019",
+      "离开苹果，创建 LoveFrom。"
+    ],
+    [
+      "2025",
+      "与 Sam Altman 共同宣布 io 与 OpenAI 的合作安排。"
+    ]
+  ],
+  "works": [
+    [
+      "iMac G3",
+      "以彩色半透明外壳和一体化结构改变家用电脑的外观。"
+    ],
+    [
+      "A letter from Sam & Jony",
+      "与奥特曼共同阐述围绕新一代计算设备合作的缘起。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "维基百科 · 乔纳森·艾夫生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Jony_Ive"
+    },
+    {
+      "title": "Press Release | Sir Jony Ive - 2021 Gala + Honorary Doctorate | final",
+      "url": "https://media.cca.edu/documents/CCA_2021-Gala_Sir-Jony-Ive_04132021_o1qqgzP.pdf#page=3"
+    }
+  ],
+  "other": [
+    "Apple",
+    "io",
+    "OpenAI",
+    "Tangerine"
+  ],
+  "slug": "jony-ive",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jonathan_Ive_(OTRS).jpg",
+    "license": "CC BY-SA 3.0",
+    "by": "Marcus Dawes\nhttps://www.marcusdawes.com\n\nmarcus@marcusdawes.com",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "pic": "portraits/jony-ive.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    100,
+    46,
+    101,
+    14,
+    102
+  ],
+  "photo": null
+}

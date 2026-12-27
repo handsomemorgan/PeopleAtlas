@@ -1,0 +1,117 @@
+{
+  "slug": "julia-leung",
+  "name": "Julia Leung",
+  "zh": "梁凤仪",
+  "role": "行政总裁，负责监管工作和市场发展政策的执行。",
+  "org": "Securities and Futures Commission",
+  "orgZh": "香港证监会",
+  "field": "证券监管",
+  "hub": "香港",
+  "summary": "梁凤仪在香港金管局长期参与跨境金融合作，随后进入政府财经部门，又在证监会先后负责投资产品和中介机构监管。接任行政总裁后，她负责协调市场发展政策、日常执行和跨境监管工作。",
+  "oids": [
+    147
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "香港政府新闻网 - 梁凤仪任证监会行政总裁",
+      "url": "https://sc.news.gov.hk/TuniS/www.news.gov.hk/chi/2022/12/20221215/20221215_163756_418.html"
+    },
+    {
+      "title": "行政總裁 | 證監會",
+      "url": "https://www.sfc.hk/TC/About-the-SFC/Our-Structure/Chief-Executive-Officer"
+    },
+    {
+      "title": "證監會歡迎行政總裁獲再度委任",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=25PR193"
+    },
+    {
+      "title": "Our role | Securities & Futures Commission of Hong Kong",
+      "url": "https://www.sfc.hk/en/About-the-SFC/Our-role"
+    },
+    {
+      "title": "Regulators approve launch of Shanghai-Hong Kong Stock Connect | Securities & Futures Commiss…",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/corporate-news/doc?refNo=14PR137"
+    },
+    {
+      "title": "SFC welcomes re-appointment of Chief Executive Officer",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR193"
+    },
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "證監會歡迎主席及非執行董事的任命",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=12PR104"
+    },
+    {
+      "title": "两地证监会 · 启动深港通的联合公告",
+      "url": "https://www.sfc.hk/TC/News-and-announcements/Policy-statements-and-announcements/Joint-Announcement-of-the-China-Securities-Regulatory-Commission-and-20161125"
+    },
+    {
+      "title": "有關專為虛擬資產交易平台而設的全新發牌制度的過渡安排的通函",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?lang=TC&refNo=23EC27"
+    },
+    {
+      "title": "香港证监会 · 2026 年 7 月至 9 月季报",
+      "url": "https://www.sfc.hk/-/media/EN/files/COM/QR-Reports/202607-09/E-SFC-QR7-9.pdf#page=5"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在香港金管局工作十四年，后八年担任助理总裁。"
+    ],
+    [
+      "2008—2013",
+      "任财经事务及库务局副局长。"
+    ],
+    [
+      "2016.06",
+      "出任香港证监会中介机构部执行董事。"
+    ],
+    [
+      "2018.03",
+      "兼任副行政总裁。"
+    ],
+    [
+      "2023.01",
+      "就任行政总裁。"
+    ],
+    [
+      "2026",
+      "续任两年。"
+    ]
+  ],
+  "works": [
+    [
+      "中介监管",
+      "管理证券及期货中介机构的监管工作。"
+    ],
+    [
+      "跨境协作",
+      "参与香港与内地及国际监管机构的金融合作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "香港证监会 · 公告",
+      "title": "行政总裁续任安排",
+      "desc": "说明梁凤仪续任的生效日与任期。",
+      "url": "https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=TC&refNo=25PR193",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "香港证券及期货事务监察委员会行政总裁",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Consensus_2026_-_Julia_Leung_Fung-yee_01_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Xuthoria"
+  },
+  "pic": "portraits/julia-leung.jpg"
+}

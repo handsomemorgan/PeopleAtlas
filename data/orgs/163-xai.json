@@ -1,0 +1,135 @@
+{
+  "id": 163,
+  "name": "xAI",
+  "zh": "马斯克人工智能团队",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山湾区 · 孟菲斯",
+  "field": "人工智能",
+  "state": "并入",
+  "until": "2026",
+  "dead": false,
+  "changed": true,
+  "title": "一边搭超级计算机，一边寻找分发入口",
+  "story": "xAI 需要两种规模。训练模型要大量计算设备同步工作，面向消费者的助手则需要高频入口和反馈。孟菲斯的 Colossus 集群应对前者，Grok 与社交平台 X 的整合应对后者。后来 SpaceX 收购 xAI，集团又加入卫星和发射业务。",
+  "refs": [
+    {
+      "title": "NVIDIA Corporation - NVIDIA Ethernet Networking Accelerates World’s Largest AI Supercomputer…",
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Ethernet-Networking-Accelerates-Worlds-Largest-AI-Supercomputer-Built-by-xAI/"
+    },
+    {
+      "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+      "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+    },
+    {
+      "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "SpaceX Super Intelligence · Grok 121626 训练资料说明",
+      "url": "https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-121626-c15c42d5.pdf#page=1"
+    },
+    {
+      "title": "xAI · 模型训练起始时间及训练资料说明",
+      "url": "https://data.x.ai/2025-12-31-xai-frontier-artificial-intelligence-framework.pdf#page=11"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "title": "Grok 4 Model Card",
+      "url": "https://data.x.ai/2025-08-20-grok-4-model-card.pdf#page=1"
+    },
+    {
+      "title": "Grok 4.1 Model Card",
+      "url": "https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf#page=1"
+    }
+  ],
+  "links": [
+    164,
+    160,
+    0,
+    14,
+    286,
+    113
+  ],
+  "metric": "2024 年公开配置 · 10 万块 GPU",
+  "cast": [
+    {
+      "slug": "elon-musk",
+      "kind": "*",
+      "role": "发起人，推动 Grok、Colossus、X 平台和 SpaceX 的业务整合。"
+    },
+    {
+      "slug": "igor-babuschkin",
+      "kind": "^",
+      "role": "联合创始人，曾带领早期工程团队，2025 年离开公司。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023.03",
+      "text": "xAI 成立。按公司披露，团队在当年 8 月前后启动第一代 Grok 的训练。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "英伟达披露，孟菲斯的 Colossus 已用高速网络连接十万块 Hopper 架构 GPU。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.03.28",
+      "text": "以换股方式收购社交平台 X，双方此前已合作分发 Grok。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "2025.08",
+      "text": "Grok 4 技术报告介绍模型如何在推理时调用工具，并列出上线前的安全评测。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025年8月",
+      "text": "联合创始人巴布施金离开，转向人工智能安全投资。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025.11",
+      "text": "发布 Grok 4.1 模型说明，区分直接回答和先推理再回答两种模式，重点改进多轮对话。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026年2月",
+      "text": "SpaceX 宣布完成对 xAI 的收购，模型业务进入新的集团架构。",
+      "refs": [
+        4,
+        7
+      ]
+    },
+    {
+      "date": "2026.12.17",
+      "text": "SpaceX Super Intelligence 以提供者身份披露 Grok 121626 训练内容，并列明该版本进入欧盟市场的日期。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

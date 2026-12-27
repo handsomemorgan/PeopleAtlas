@@ -1,0 +1,123 @@
+{
+  "slug": "robert-day",
+  "name": "Robert Day",
+  "zh": "罗伯特·戴",
+  "role": "创始人，从服务财富客户的信托公司发展出机构资产管理业务。",
+  "org": "TCW",
+  "orgZh": "信托西部公司",
+  "field": "资产管理",
+  "hub": "洛杉矶",
+  "summary": "罗伯特·戴在洛杉矶创办 TCW，起步时管理的资产约为 200 万美元。信托公司为客户管理资金的模式，后来容纳了独立的股票、债券和特殊信贷团队。他还长期参与母校的治理和金融教育。",
+  "oids": [
+    32
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "In Memoriam: Robert A. Day ’65 P’12, a dedicated leader of CMC for nearly 60 years | Claremo…",
+      "url": "https://cmc.edu/news/memoriam-robert-day-65-p12-dedicated-leader-cmc-nearly-60-years"
+    },
+    {
+      "title": "Alumnus Robert Day Makes $200 Million Gift to Claremont McKenna College | Claremont McKenna…",
+      "url": "https://online.cmc.edu/news/alumnus-robert-daymakes-200-million-gift-toclaremont-mckenna-college"
+    },
+    {
+      "title": "Alumnus Robert Day Makes $200 Million Gift to Claremont McKenna College | Claremont McKenna…",
+      "url": "https://www.cmc.edu/news/alumnus-robert-daymakes-200-million-gift-toclaremont-mckenna-college"
+    },
+    {
+      "title": "Robert Day Scholars take bow at annual Recognition Dinner in L.A. | Claremont McKenna College",
+      "url": "https://www.cmc.edu/news/robert-day-scholars-take-bow-at-annual-recognition-dinner-in-l-a"
+    },
+    {
+      "title": "The Carlyle Group and TCW Management Complete TCW Acquisition | Carlyle",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-group-and-tcw-management-complete-tcw-acquisition"
+    },
+    {
+      "title": "The Carlyle Group and TCW Management to Acquire Asset Manager TCW Group from Société Général…",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/carlyle-group-and-tcw-management-acquire-asset-manager-tcw-group"
+    },
+    {
+      "title": "Carlyle Group leads buyout of TCW from Societe Generale - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2012-aug-10-la-fi-tcw-sales-20120810-story.html"
+    },
+    {
+      "title": "Carlyle Group funds buyout of TCW from Societe Generale - Los Angeles Times",
+      "url": "https://www.latimes.com/business/la-xpm-2012-aug-09-fi-mo-tcw-carlyle-20120809-story.html"
+    },
+    {
+      "title": "Commemorating 25 Years of Mastering the Market Cycle",
+      "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+    },
+    {
+      "title": "Robert Addison Day Passes Away at 79 - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/obituary/robert-addison-day/"
+    },
+    {
+      "title": "Howard Marks",
+      "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+    },
+    {
+      "title": "TCW ousts star fund manager Jeffrey Gundlach - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2009-dec-05-la-fi-tcw5-2009dec05-story.html"
+    },
+    {
+      "title": "Nippon Life Insurance Company to Make Strategic Investment in TCW Group | Carlyle",
+      "url": "https://www.carlyle.com/media-room/news-release-archive/nippon-life-insurance-company-make-strategic-investment-tcw-group"
+    },
+    {
+      "title": "Engine No. 1 Closes Sale of ETF Business to TCW | Engine No. 1",
+      "url": "https://engine1.com/transforming/articles/engine-no-1-closes-sale-of-etf-business-to-tcw/"
+    },
+    {
+      "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
+      "url": "https://www.prnewswire.com/news-releases/tcw-steel-city-serves-as-administrative-agent-on-acquisition-financing-for-epic-piping-llc-302958488.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1965",
+      "毕业于今天的克莱蒙特·麦肯纳学院。"
+    ],
+    [
+      "1970",
+      "进入母校董事会。"
+    ],
+    [
+      "1971",
+      "在洛杉矶创立 Trust Company of the West。"
+    ],
+    [
+      "2007",
+      "承诺向母校捐赠 2 亿美元，用于金融教育和人才培养。"
+    ]
+  ],
+  "works": [
+    [
+      "罗伯特·戴学院",
+      "个人捐赠支持母校发展经济与金融教育，建立奖学金和金融课程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物回顾 · 克莱蒙特·麦肯纳学院",
+      "title": "Robert A. Day 的教育与投资经历",
+      "desc": "校方回顾他从学生、资产管理人到董事会成员的经历。",
+      "url": "https://cmc.edu/news/memoriam-robert-day-65-p12-dedicated-leader-cmc-nearly-60-years",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "克莱蒙特男子学院 1965 届，学校后更名为克莱蒙特·麦肯纳学院。",
+  "headline": "TCW 创始人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Robert_Day.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Oakmont2013"
+  },
+  "pic": "portraits/robert-day.jpg"
+}

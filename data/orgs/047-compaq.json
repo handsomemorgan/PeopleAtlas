@@ -1,0 +1,126 @@
+{
+  "id": 47,
+  "name": "Compaq",
+  "zh": "康柏",
+  "other": [],
+  "hub": "valley",
+  "city": "休斯敦",
+  "field": "计算设备",
+  "state": "并入",
+  "until": "2002",
+  "dead": false,
+  "changed": true,
+  "title": "赶在 IBM 前面更新兼容电脑",
+  "story": "康柏用独立开发的底层软件运行 IBM PC 程序，用户更换机器时可以保留原来的应用。它又率先用上新一代英特尔处理器。后来，低价竞争逼迫公司扩大规模，收购数字设备公司让康柏迅速获得企业客户，也带来沉重的整合成本。",
+  "refs": [
+    {
+      "title": "Compaq Computer Corporation: Introducing portable computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/"
+    },
+    {
+      "title": "The Rise and Fall of Compaq: A Texas Tech Pioneer",
+      "url": "https://www.tshaonline.org/handbook/entries/compaq-computer-corporation"
+    },
+    {
+      "title": "苹果 · 蒂姆·库克在 Intelligent Electronics 的职责",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0000320193/b0b7d71b-26ce-46b6-a84d-30b07944baa9.pdf#page=111"
+    },
+    {
+      "title": "Compaq: Gone But Not Forgotten - TechSpot",
+      "url": "https://www.techspot.com/article/2112-compaq/"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "Ailing Compaq Fires Co-Founder Canion - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-10-26-fi-375-story.html"
+    },
+    {
+      "title": "美联社 · DEC 被康柏收购始末",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/08/102740409-05-01-acc.pdf#page=76"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    }
+  ],
+  "links": [
+    45,
+    88,
+    19,
+    54,
+    48,
+    53,
+    17,
+    161
+  ],
+  "metric": "1986 年 · 推出 Deskpro 386",
+  "cast": [
+    {
+      "slug": "rod-canion",
+      "kind": "^",
+      "role": "联合创始人兼首任 CEO，选择以便携设计和软件兼容性切入 PC 市场。"
+    },
+    {
+      "slug": "jim-harris",
+      "kind": "^",
+      "role": "联合创始人，从德州仪器带来工程与产品开发经验。"
+    },
+    {
+      "slug": "tim-cook",
+      "kind": "-",
+      "role": "曾任负责公司物料采购的副总裁，1998 年转入苹果。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1982",
+      "text": "三名德州仪器旧同事在休斯敦创业，公布便携式兼容机。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "Compaq Portable 开始销售，主打与 IBM 软件兼容。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "推出 Deskpro 386，在采用英特尔 80386 上走到 IBM 前面。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1991.10",
+      "text": "面对兼容机降价压力，董事会解除联合创始人卡尼恩的 CEO 职务，由运营负责人埃克哈德·普法伊费尔接任，推动降低成本和售价。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "以约 96 亿美元收购 DEC，向服务器和技术服务扩张。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2002.05.03",
+      "text": "与惠普完成合并，康柏一度作为个人电脑品牌保留。",
+      "refs": [
+        1,
+        8
+      ]
+    }
+  ]
+}

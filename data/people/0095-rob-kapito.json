@@ -1,0 +1,62 @@
+{
+  "name": "Rob Kapito",
+  "zh": "罗布·卡皮托",
+  "hub": "华尔街",
+  "org": "BlackRock",
+  "orgZh": "贝莱德",
+  "role": "联合创始人、总裁兼董事",
+  "field": "资产管理",
+  "summary": "从管理固收、股票及流动性组合转向统筹贝莱德各主要业务的日常运作。",
+  "education": "宾夕法尼亚大学沃顿商学院经济学学士，哈佛商学院工商管理硕士。",
+  "focus": "曾在第一波士顿抵押贷款产品部门担任副总裁。贝莱德成立后，他管理过不同资产类别的投资组合团队，2007 年转任总裁。其职责延伸至投资策略、客户业务、技术运营和量化风险分析，担任全球运营委员会主席及 iShares 董事。",
+  "timeline": [
+    [
+      "1988",
+      "参与创立贝莱德。"
+    ],
+    [
+      "2007",
+      "从投资组合管理负责人转任总裁。"
+    ],
+    [
+      "2009",
+      "贝莱德收购巴克莱全球投资者，公司的指数产品规模随之扩大。"
+    ]
+  ],
+  "works": [
+    [
+      "投资组合管理团队",
+      "曾统管固收、权益、流动性和另类投资各组，协调不同产品的投资流程。"
+    ],
+    [
+      "全球运营委员会",
+      "参与连接前台投资、客户服务及后台技术与风险管理。"
+    ]
+  ],
+  "other": [
+    "First Boston"
+  ],
+  "sources": [
+    {
+      "title": "贝莱德总裁简介",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/leadership/rob-kapito"
+    },
+    {
+      "title": "贝莱德股东信与业务沿革",
+      "url": "https://www.blackrock.com/corporate/investor-relations/2025-larry-fink-annual-chairmans-letter"
+    }
+  ],
+  "photo": null,
+  "slug": "rob-kapito",
+  "credit": {
+    "url": "https://www.blackrock.com/walrus-api/aem-assets/content/dam/brand-assets/Headshots/rob-kapito.1785333950170.png.xs.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    20,
+    21
+  ]
+}

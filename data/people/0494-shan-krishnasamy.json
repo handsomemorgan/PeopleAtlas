@@ -1,0 +1,147 @@
+{
+  "slug": "shan-krishnasamy",
+  "name": "Shan Krishnasamy",
+  "zh": "尚·克里希纳萨米",
+  "role": "联合创始人、早期技术负责人，负责云端客服软件的产品架构。",
+  "org": "Freshworks",
+  "orgZh": "原 Freshdesk",
+  "field": "企业软件",
+  "hub": "金奈 · 圣马特奥",
+  "summary": "克里希纳萨米在 Zoho 与马特鲁布塔姆共事近十年。两人在金奈租用的会议室启动 Freshdesk，他以联合创始人兼技术负责人的身份，把最初的在线客服产品发展成供不同国家客户使用的软件服务。",
+  "oids": [
+    237,
+    238
+  ],
+  "other": [
+    "Zoho"
+  ],
+  "sources": [
+    {
+      "title": "Shan Krishnasamy",
+      "url": "https://yourstory.com/people/shan-krishnasamy"
+    },
+    {
+      "title": "Freshworks Celebrates Its Golden Birthday | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/freshworks-golden-birthday-13/"
+    },
+    {
+      "title": "Nasdaq-Listed Freshworks’ Cofounder And CTO Shan Krishnasamy Quits",
+      "url": "https://inc42.com/buzz/nasdaq-listed-freshworks-cofounder-and-cto-shan-krishnasamy-quits/"
+    },
+    {
+      "title": "Freshworks ropes in new CTO after two years",
+      "url": "https://www.techcircle.in/2024/09/03/freshworks-ropes-in-new-cto-after-two-years/"
+    },
+    {
+      "title": "Freshworks Announces CEO Transition | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2024/Freshworks-Announces-CEO-Transition-05-01-2024/default.aspx"
+    },
+    {
+      "title": "Announcing Our New Startup: Freshdesk | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/announcing-our-new-startup-freshdesk/"
+    },
+    {
+      "title": "Freshdesk Inc. Is Now Freshworks Inc.",
+      "url": "https://www.freshworks.com/press-releases/freshdesk-is-now-freshworks/"
+    },
+    {
+      "title": "Freshworks Announces Closing of Initial Public Offering and Full Exercise of Underwriters’ O…",
+      "url": "https://www.freshworks.com/press-releases/freshworks-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "frsh-20250903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1544522/000154452225000078/frsh-20250903.htm"
+    },
+    {
+      "title": "Girish Mathrubootham retires from Freshworks to focus on Together Fund | Company News - Busi…",
+      "url": "https://www.business-standard.com/companies/news/girish-mathrubootham-to-exit-freshworks-board-focus-on-together-fund-125090500157_1.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Freshworks · 2026 年第三季度财报",
+      "url": "https://s21.q4cdn.com/987526491/files/doc_earnings/2026/q3/earnings-result/Earnings-Release-Q3-2026.pdf#page=1"
+    },
+    {
+      "title": "Zoho | About Us",
+      "url": "https://www.zoho.com/aboutus.html"
+    },
+    {
+      "title": "AdventNet Inc is now ZOHO Corporation - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/adventnet-inc-is-now-zoho-corporation.html"
+    },
+    {
+      "title": "ABOUT ZOHO CORPORATION",
+      "url": "https://www.zoho.com/sites/zweb/images/analytics/tec-product-review-zoho-analytics-6.0-release.pdf#page=14"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Zoho Turns Two - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/zoho-turns-two.html"
+    },
+    {
+      "title": "Introducing Zoho One - Zoho Blog",
+      "url": "https://www.zoho.com/blog/index.php/pinned/introducing-zoho-one.html"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "The Freshdesk Story: Where and How it All Started | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/"
+    },
+    {
+      "title": "Zoho Buzz | Newsletter",
+      "url": "https://www.zoho.com/newsletter.html"
+    }
+  ],
+  "timeline": [
+    [
+      "创业前",
+      "在 Zoho 与马特鲁布塔姆共事。"
+    ],
+    [
+      "2010.10",
+      "联合创办 Freshdesk，任首席技术官。"
+    ],
+    [
+      "2011.06",
+      "团队赢得微软 BizSpark 创业比赛，澳大利亚的 Atwell College 成为首位客户。"
+    ],
+    [
+      "2017",
+      "随公司改名 Freshworks，技术团队支持更广泛的产品组合。"
+    ],
+    [
+      "2022.09",
+      "离开首席技术官岗位。"
+    ]
+  ],
+  "works": [
+    [
+      "客服产品",
+      "组织在线客服和工单系统的早期工程开发，支持跨地区用户通过浏览器使用软件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 企业史",
+      "title": "Freshworks Celebrates Its Golden Birthday",
+      "desc": "记录金奈会议室、第一次创业比赛与第一位付费客户。",
+      "url": "https://www.freshworks.com/theworks/company-news/freshworks-golden-birthday-13/",
+      "together": [
+        "girish-mathrubootham"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Freshworks 联合创始人、前首席技术官",
+  "direct": 4
+}

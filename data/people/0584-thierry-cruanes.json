@@ -1,0 +1,294 @@
+{
+  "slug": "thierry-cruanes",
+  "name": "Thierry Cruanes",
+  "zh": "蒂埃里·克鲁阿内斯",
+  "role": "联合创始人，曾任技术负责人，早年在甲骨文负责查询优化，将并行数据库经验带入云端。",
+  "org": "Snowflake",
+  "orgZh": "Snowflake 云数据平台",
+  "field": "云数据仓库",
+  "hub": "圣马特奥起家",
+  "summary": "蒂埃里·克鲁阿内斯先在 IBM 研究数据挖掘，随后在甲骨文负责查询优化。他与达热维尔创立 Snowflake 时，面对一个新的设计条件，云端可以临时增加计算资源，数据却不必为每次扩容重新搬家。",
+  "oids": [
+    283,
+    17,
+    277
+  ],
+  "other": [
+    "IBM",
+    "Oracle"
+  ],
+  "sources": [
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "QCon San Francisco 2021 | Thierry Cruanes | Co-founder Snowflake Computing @SnowflakeDB",
+      "url": "https://archive.qconsf.com/sf2019/speakers/thierry-cruanes"
+    },
+    {
+      "title": "The Snowﬂake Elastic Data Warehouse",
+      "url": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p215-dageville-snowflake.pdf#page=1"
+    },
+    {
+      "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/"
+    },
+    {
+      "title": "Continuously Improving Developer Productivity at Snowflake",
+      "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+    },
+    {
+      "title": "Delivering a Single Data Experience Across Multiple Clouds & Regions",
+      "url": "https://www.snowflake.com/en/blog/how-snowflake-delivers-a-single-data-experience-across-multiple-clouds-and-regions/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "How generative AI is ra",
+      "url": "https://www.snowflake.com/wp-content/uploads/2023/10/Data-and-AI-Predictions-2024.pdf#page=24"
+    },
+    {
+      "title": "snow-20201031",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014720000023/snow-20201031.htm"
+    },
+    {
+      "title": "Snowflake Announces Closing of Initial Public Offering",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "Frank Slootman",
+      "url": "https://www.snowflake.com/en/blog/authors/frank-slootman/"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 IBM 欧洲应用数学中心从事约七年的数据挖掘研究。"
+    ],
+    [
+      "约1999至2012",
+      "在甲骨文工作约十三年，研究并行查询并领导优化团队。"
+    ],
+    [
+      "2012",
+      "共同创办 Snowflake。"
+    ],
+    [
+      "2016",
+      "在 SIGMOD 发表介绍弹性数据仓库架构的合著论文。"
+    ],
+    [
+      "2021",
+      "以联合创始人和技术负责人的身份参与 QCon 技术大会。"
+    ]
+  ],
+  "works": [
+    [
+      "查询优化",
+      "同一条 SQL 可以有多种执行顺序。系统需要估计不同路径的数据读取、临时结果及网络传输成本，再决定如何并行执行。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · SIGMOD",
+      "title": "The Snowflake Elastic Data Warehouse",
+      "desc": "解释为什么云端数据仓库可以让不同查询集群读取同一份持久数据，以及如何独立扩缩容。",
+      "url": "https://pages.cs.wisc.edu/~remzi/Classes/739/Fall2018/Papers/p215-dageville-snowflake.pdf#page=1",
+      "together": [
+        "benoit-dageville"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "计算机科学博士，研究方向为数据库系统。",
+  "headline": "Snowflake 联合创始人、前技术负责人",
+  "direct": 4
+}

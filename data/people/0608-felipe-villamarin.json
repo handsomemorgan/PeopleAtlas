@@ -1,0 +1,108 @@
+{
+  "slug": "felipe-villamarin",
+  "name": "Felipe Villamarín",
+  "zh": "费利佩·比利亚马林",
+  "role": "联合创始人，参与最初的产品开发和城市配送体系建设。",
+  "org": "Rappi",
+  "orgZh": "Rappi 即时服务",
+  "field": "配送与金融科技",
+  "hub": "波哥大",
+  "summary": "比利亚马林受过经济学训练，在两家数字服务公司担任过新业务岗位。他和伙伴们从超市线上购物软件转向直接服务消费者，参与搭建波哥大的 Rappi，后来又把一座城市的配送经验带到其他市场。",
+  "oids": [
+    330
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Felipe Villamarin | AS/COA",
+      "url": "https://www.as-coa.org/speakers/felipe-villamarin"
+    },
+    {
+      "title": "Sebastián Mejía deja la presidencia de Rappi - Forbes Colombia",
+      "url": "https://forbes.co/2025/04/12/negocios/sebastian-mejia-cofundador-de-rappi-deja-la-presidencia-de-compania"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Rappi: On-demand delivery and financial services for Latin America.",
+      "url": "https://www.ycombinator.com/companies/rappi"
+    },
+    {
+      "title": "Itaú Corpbanca Relación con Inversionistas",
+      "url": "https://s2.q4cdn.com/476556808/files/doc_news/esp/2021/03/Ita%C3%BA-CorpBanca-21-03-Press-Release-Alianza-Ita%C3%BA-Rappi-%2803-29-2021%29-%28VF_SPAN%29.pdf#page=2"
+    },
+    {
+      "title": "Simon Borrero - Founder at Rappi - Rest of World",
+      "url": "https://restofworld.org/profile/simon-borrero/"
+    },
+    {
+      "title": "Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa | Visa",
+      "url": "https://www.visa.com.mx/acerca-de-visa/sala-de-noticias/notas-de-prensa/rappi-banorte-debuta-con-tarjeta-visa.html"
+    },
+    {
+      "title": "La alianza Rappi-Banorte debuta en el mercado con la tarjeta de crédito RappiCard Visa, ofre…",
+      "url": "https://oscarmariobeteta.com/wp-content/uploads/2021/01/GFNorte-Comunicado-RappiCard-25ENE2021.pdf#page=1"
+    },
+    {
+      "title": "EADA · 西蒙·博雷罗校友访谈",
+      "url": "https://www.eada.edu/sites/default/files/public/pdf/eadaview/eadaview-030.pdf#page=29"
+    },
+    {
+      "title": "Banorte · 拟收购 Rappi 持有的股权及营销安排",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/Evento%20Relevante%2015abr25%20vF%20-L_.pdf#page=1"
+    },
+    {
+      "title": "Banorte · Tarjetas del Futuro 股权收购完成",
+      "url": "https://investors.banorte.com/~/media/Files/B/Banorte-IR/press-release/es/2025/EvRel_%20Adq%20TDF_dic25.pdf#page=1"
+    },
+    {
+      "title": "SoftBank makes a huge bet on Latin America | TechCrunch",
+      "url": "https://techcrunch.com/2019/04/30/softbank-makes-a-huge-bet-on-latin-america/"
+    }
+  ],
+  "timeline": [
+    [
+      "创业前",
+      "在 Imaginamos 和 Grability 从事新业务开拓。"
+    ],
+    [
+      "2015",
+      "与博雷罗和梅希亚共同创办 Rappi。"
+    ],
+    [
+      "2016",
+      "创办团队的项目入选 Y Combinator 冬季班。"
+    ],
+    [
+      "2019",
+      "与另两位创办人一同入选彭博年度五十位有影响力人物。"
+    ]
+  ],
+  "works": [
+    [
+      "新业务开发",
+      "在企业咨询、超市软件和消费端配送三种模式之间积累经验。"
+    ],
+    [
+      "本地市场",
+      "Rappi 的不同品类需要共同使用商家网络和配送能力。缩短交付时间和提高每个地区的有效订单密度是这类业务的难点。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "机构简介",
+      "title": "从零售软件到跨国配送",
+      "desc": "美洲协会介绍比利亚马林在 Imaginamos 和 Grability 的工作及其后的创业。",
+      "url": "https://www.as-coa.org/speakers/felipe-villamarin",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哥伦比亚安第斯大学经济学专业。",
+  "focus": "本地零售、新业务开发",
+  "headline": "Rappi 联合创始人",
+  "direct": 3
+}

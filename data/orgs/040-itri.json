@@ -1,0 +1,150 @@
+{
+  "id": 40,
+  "name": "ITRI",
+  "zh": "工业技术研究院",
+  "other": [],
+  "hub": "asia",
+  "city": "新竹",
+  "field": "应用研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "工厂和工程师怎样一起走出研究院",
+  "story": "工研院先派人引进技术，回到新竹建示范生产线，再把设备、工艺和团队转给新成立的公司。这种做法让工程师在量产前有机会处理良率问题。联电和台积电分别从两次技术转移中起步，走出了不同的经营路径。",
+  "refs": [
+    {
+      "title": "Developing Semiconductors From Scratch: Taiwan’s Semiconductor Industry Hall of Fame - 50 Ye…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/2/"
+    },
+    {
+      "title": "Major Milestones - 50 Years of Empowering Industry Through Innovations",
+      "url": "https://50th.itri.org.tw/en/history/"
+    },
+    {
+      "title": "Adopting Technical Knowledge from RCA to Develop Taiwan’s IC Capabilities - 50 Years of Empo…",
+      "url": "https://50th.itri.org.tw/en/history/semiconductors/1/"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "Oral History Interview: Morris Chang | SEMI",
+      "url": "https://www.semi.org/en/Oral-History-Interview-Morris-Chang"
+    },
+    {
+      "title": "潘文淵博士生平",
+      "url": "https://pan.itri.org.tw/datadetail?MmmID=1310651427173376245&SiteID=1"
+    },
+    {
+      "title": "向RCA取經 發展臺灣積體電路 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/1/"
+    },
+    {
+      "title": "院長 - 行政院珍貴史料展示",
+      "url": "https://history.ey.gov.tw/director/?director=22"
+    },
+    {
+      "title": "臺灣產業發展的推手 工研院的誕生 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/origin/46/"
+    },
+    {
+      "title": "經濟部正式成立智慧機器人研發中心 工研院聚焦醫療照護、物流倉儲、餐飲服務及巡檢救災 壯大機器人核心競爭力",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115052014114581324&MmmID=1036276263153520257&SiteID=1"
+    },
+    {
+      "title": "經濟部布局AI晶片散熱技術落地 工研院攜手一詮精密 成立國內首家AI散熱設計新創",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115090315124382780&MmmID=1036276263153520257&SiteID=1"
+    }
+  ],
+  "links": [
+    38,
+    219,
+    221,
+    19,
+    39,
+    178
+  ],
+  "metric": "1987 年 · 向台积电移转 98 名人员",
+  "cast": [
+    {
+      "slug": "morris-chang",
+      "kind": "^",
+      "role": "以院长身份推动专业晶圆代工计划，随后创办台积电。"
+    },
+    {
+      "slug": "pan-wen-yuan",
+      "kind": "!",
+      "role": "协助规划集成电路产业发展，参与确定技术引进路线并组织海外专家支持。"
+    },
+    {
+      "slug": "sun-yun-suan",
+      "kind": "!",
+      "role": "担任经济主管官员期间推动工研院成立及电子工业技术引进。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1973.07.05",
+      "text": "孙运璿推动将工业、矿业、金属工业三个研究单位合并为工业技术研究院，集中承担产业应用研发。",
+      "refs": [
+        9,
+        8
+      ]
+    },
+    {
+      "date": "1976",
+      "text": "与美国 RCA 合作引进集成电路技术并派工程师赴美学习。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "衍生出联华电子，移转四英寸晶圆技术与研发团队。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "张忠谋接任院长，参与筹划专业代工公司。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "与飞利浦合作的六英寸示范工厂投入运作。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "向新成立的台积电移转厂房、设备、技术和 98 名人员。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.05.19",
+      "text": "参与智慧机器人创新与应用研发中心，负责医疗照护、仓储物流、餐饮和巡检救灾等场景的落地工作。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.09.03",
+      "text": "与一诠精密宣布成立惠智先进，签署技术转移协议。新公司将芯片封装和散热研究用于 AI 芯片热管理设计。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

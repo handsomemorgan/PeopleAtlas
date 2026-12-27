@@ -1,0 +1,80 @@
+{
+  "name": "Howard Marks",
+  "zh": "霍华德·马克斯",
+  "hub": "洛杉矶",
+  "org": "Oaktree Capital Management",
+  "orgZh": "橡树资本",
+  "role": "联合创始人、联席董事长",
+  "field": "信用投资",
+  "summary": "以高收益债券和困境债务研究见长，长期撰写备忘录，讨论市场周期与买入价格。",
+  "education": "宾夕法尼亚大学沃顿商学院金融学本科，芝加哥大学布斯商学院工商管理硕士，主修会计与市场营销。",
+  "focus": "职业早期研究股票，后来转向可转债与高收益债券。担任 TCW 相关业务主管后，他与同事在洛杉矶创办橡树资本。其主要职责是维护公司的投资理念、与客户直接沟通，并参与影响公司方向和投资组合的大额决策。",
+  "timeline": [
+    [
+      "1969",
+      "开始在花旗体系从事股票研究。"
+    ],
+    [
+      "1978",
+      "转向可转债及高收益债券组合。"
+    ],
+    [
+      "1985",
+      "加入 TCW，领导多支信用投资团队。"
+    ],
+    [
+      "1990",
+      "发表首篇投资备忘录。"
+    ],
+    [
+      "1995",
+      "共同创办橡树资本。"
+    ]
+  ],
+  "works": [
+    [
+      "The Route to Performance",
+      "以首篇备忘录讨论持续避免严重失误与长期业绩之间的关系。"
+    ],
+    [
+      "金融危机中的信用投资",
+      "2008年末市场流动性紧张时，橡树团队集中投入资本，实践逆周期的债务投资思路。"
+    ]
+  ],
+  "other": [
+    "TCW",
+    "Citicorp Investment Management"
+  ],
+  "sources": [
+    {
+      "title": "橡树资本联合董事长履历",
+      "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+    },
+    {
+      "title": "橡树资本·投资备忘录与公司沿革",
+      "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+    }
+  ],
+  "photo": null,
+  "slug": "howard-marks",
+  "credit": {
+    "url": "https://www.oaktreecapital.com/images/oaktreecaplibraries/bio/howard-marks_pubweb56b1df96-bb1f-4a6c-b910-cba3ffb60c13.jpg?sfvrsn=d9f95b66_5",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [
+    {
+      "type": "2022 · 投资备忘录",
+      "title": "Sea Change",
+      "desc": "回顾长期利率变化如何影响信用市场，并提出投资者可能要重新审视以往经验。",
+      "url": "https://www.oaktreecapital.com/insights/memo/sea-change",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    31,
+    32,
+    33
+  ]
+}

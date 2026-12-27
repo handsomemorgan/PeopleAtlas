@@ -1,0 +1,270 @@
+{
+  "slug": "chen-hua",
+  "name": "Chen Hua",
+  "zh": "陈华",
+  "role": "联合创始人，开发早期搜索产品，离开后创办唱吧。",
+  "org": "酷讯",
+  "orgZh": "酷讯",
+  "field": "垂直搜索",
+  "hub": "北京",
+  "summary": "陈华早期做文件索引，进入微软后又参与中文、购物和学术搜索。他第一次创业把分散在论坛里的火车票信息集中到一起。后来创办唱吧时，产品重心转向让普通用户在手机上录制和分享作品。",
+  "oids": [
+    56,
+    51
+  ],
+  "other": [
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "课程预告 | 《科技创新实践》陈华：唱吧ToC创业的分享与思考_北京大学创新创业学院",
+      "url": "https://sie.pku.edu.cn/xwgg/tzgg/8d4bf6513c0945cba1290a06a522c216.htm"
+    },
+    {
+      "title": "学院举办“创业创新之路”讲座-北京大学信息科学技术学院",
+      "url": "https://eecs.pku.edu.cn/info/1041/1759.htm"
+    },
+    {
+      "title": "《财经》独家|美团确定以数千万美元全资收购酷讯 | 《财经》客户端",
+      "url": "https://www.mycaijing.com/article/detail/199557"
+    },
+    {
+      "title": "美团整体收购酷讯--IT--人民网",
+      "url": "https://it.people.com.cn/n/2015/0820/c1009-27492278.html"
+    },
+    {
+      "title": "酷讯旅游 | 项目信息-36氪",
+      "url": "https://pitchhub.36kr.com/project/2073722523156742"
+    },
+    {
+      "title": "人脉天使吴世春：重仓聪明的年轻人，用小圈子影响大世界--人民创投--人民网",
+      "url": "https://capital.people.com.cn/n1/2016/0921/c405954-28730551.html"
+    },
+    {
+      "title": "汉坤代表美团就其收购酷讯旅游网境外及境内全部权益等交易提供法律服务",
+      "url": "https://www.hankunlaw.com/portal/article/index/cid/7/id/5593"
+    },
+    {
+      "title": "懂房帝张一鸣|张一鸣|房地产|久久房_新浪科技_新浪网",
+      "url": "https://tech.sina.com.cn/i/2018-10-15/doc-ifxeuwws4437207.shtml"
+    },
+    {
+      "title": "酷讯网再融资1000万美元 _通讯与电讯_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/t/2006-09-19/07051145916.shtml"
+    },
+    {
+      "title": "酷讯网创始人陈华离职_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2008-11-11/13412571332.shtml"
+    },
+    {
+      "title": "TripAdvisor Expands in China With Agreement to Acquire Kuxun.cn - Oct 30, 2009",
+      "url": "https://tripadvisor.mediaroom.com/2009-10-30-TripAdvisor-Expands-in-China-With-Agreement-to-Acquire-Kuxun-cn"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "timeline": [
+    [
+      "2003—2004",
+      "参与设计北大「天网」Maze 网络文件系统。"
+    ],
+    [
+      "2004—2005",
+      "参与微软多个搜索引擎项目。"
+    ],
+    [
+      "2006",
+      "参与创办酷讯，向多种生活信息搜索扩展。"
+    ],
+    [
+      "2011",
+      "再次组建创业团队，开发唱吧。"
+    ]
+  ],
+  "works": [
+    [
+      "Maze",
+      "参与设计面向大量共享文件的索引系统。"
+    ],
+    [
+      "酷讯",
+      "把票务需求转为对分散网页的持续检索和整理。"
+    ],
+    [
+      "唱吧",
+      "将伴奏、录音和分享放进同一个手机应用。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2006 · 北大访谈",
+      "title": "二十八岁创业太晚",
+      "desc": "从学生时期的项目回溯搜索技术团队怎样开始商业化创业。",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "北京大学计算机专业校友。",
+  "headline": "酷讯联合创始人、唱吧创始人",
+  "direct": 3
+}

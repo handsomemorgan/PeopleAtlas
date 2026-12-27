@@ -1,0 +1,110 @@
+{
+  "slug": "zhang-haijun",
+  "name": "Zhang Haijun",
+  "zh": "张海军",
+  "role": "由副总裁、运营负责人升任 CEO，参与旅游业务出售与整合。",
+  "org": "酷讯",
+  "orgZh": "酷讯",
+  "field": "垂直搜索",
+  "hub": "北京",
+  "summary": "张海军从生活信息搜索转入在线旅行。酷讯收缩品类后，管理团队要把酒店和机票的检索量转成可以交给供应商的有效订单。他后来把创业方向转向酒店与旅行社之间的业务。",
+  "oids": [
+    56
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "连续创业者张海军的自白：尽管创业如此反人性，我还是享受操纵感和从无到有的快乐-经济观察网",
+      "url": "https://m.eeo.com.cn/2018/1201/342456.shtml"
+    },
+    {
+      "title": "连续创业者张海军的自白：尽管创业如此反人性，我还是享受操纵感和从无到有的快乐 - 经济观察网 － 专业财经新闻网站",
+      "url": "https://www.eeo.com.cn/2018/1201/342456.shtml"
+    },
+    {
+      "title": "图文：酷讯网CEO张海军演讲_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2009-11-29/15013633629.shtml"
+    },
+    {
+      "title": "酷讯创业帮 - 经济观察网 － 专业财经新闻网站",
+      "url": "https://www.eeo.com.cn/2016/0903/291557.shtml"
+    },
+    {
+      "title": "《财经》独家|美团确定以数千万美元全资收购酷讯 | 《财经》客户端",
+      "url": "https://www.mycaijing.com/article/detail/199557"
+    },
+    {
+      "title": "美团整体收购酷讯--IT--人民网",
+      "url": "https://it.people.com.cn/n/2015/0820/c1009-27492278.html"
+    },
+    {
+      "title": "酷讯旅游 | 项目信息-36氪",
+      "url": "https://pitchhub.36kr.com/project/2073722523156742"
+    },
+    {
+      "title": "人脉天使吴世春：重仓聪明的年轻人，用小圈子影响大世界--人民创投--人民网",
+      "url": "https://capital.people.com.cn/n1/2016/0921/c405954-28730551.html"
+    },
+    {
+      "title": "汉坤代表美团就其收购酷讯旅游网境外及境内全部权益等交易提供法律服务",
+      "url": "https://www.hankunlaw.com/portal/article/index/cid/7/id/5593"
+    },
+    {
+      "title": "懂房帝张一鸣|张一鸣|房地产|久久房_新浪科技_新浪网",
+      "url": "https://tech.sina.com.cn/i/2018-10-15/doc-ifxeuwws4437207.shtml"
+    },
+    {
+      "title": "酷讯网再融资1000万美元 _通讯与电讯_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/t/2006-09-19/07051145916.shtml"
+    },
+    {
+      "title": "酷讯网创始人陈华离职_互联网_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/2008-11-11/13412571332.shtml"
+    },
+    {
+      "title": "TripAdvisor Expands in China With Agreement to Acquire Kuxun.cn - Oct 30, 2009",
+      "url": "https://tripadvisor.mediaroom.com/2009-10-30-TripAdvisor-Expands-in-China-With-Agreement-to-Acquire-Kuxun-cn"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "参与奇虎的生活搜索业务。"
+    ],
+    [
+      "酷讯时期",
+      "经历从多品类搜索向旅游业务的调整，后任 CEO。"
+    ],
+    [
+      "2015",
+      "见证美团收购酷讯，同年创办蘑菇旅行。"
+    ],
+    [
+      "2018",
+      "蘑菇科技与纯粹旅行进行业务整合。"
+    ]
+  ],
+  "works": [
+    [
+      "酷讯旅游",
+      "参与调整搜索产品和业务运营，经历多次股东交接。"
+    ],
+    [
+      "蘑菇旅行",
+      "为酒店和旅行社提供企业间的库存搜索与分销服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "公开演讲 · 酷讯旅游",
+      "title": "张海军谈垂直搜索",
+      "desc": "回顾酷讯在多个品类与单一旅游业务之间的取舍。",
+      "url": "https://tech.sina.com.cn/i/2009-11-29/15013633629.shtml",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "酷讯前 CEO、蘑菇旅行创始人",
+  "direct": 4
+}

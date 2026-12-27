@@ -1,0 +1,114 @@
+{
+  "slug": "mateus-scherer-schwening",
+  "name": "Mateus Scherer Schwening",
+  "zh": "马特乌斯·谢勒",
+  "role": "从财务管理岗位走向 CEO，负责软件资产出售后的经营执行与支付业务发展。",
+  "org": "StoneCo",
+  "orgZh": "Stone 巴西支付",
+  "field": "商户支付",
+  "hub": "圣保罗",
+  "summary": "谢勒从研究股票转向为支付公司分配资本。他加入 StoneCo 后负责过资金管理、并购和融资。集团出售大部分零售软件资产后，他在 2026 年 3 月从财务负责人转任 CEO，面临的任务是把商户收款、银行服务与信贷放到一起经营。",
+  "oids": [
+    331
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "StoneCo · 2025 年度 20-F 及 2026 年管理团队调整",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000207097926000170/stne-20251231.htm"
+    },
+    {
+      "title": "FRE - Formulário de Referência - 31/12/2024 - MNLT S.A.",
+      "url": "https://docs.stone.com.br/wp-content/uploads/2024/09/formulario-de-referencia-2024.pdf#page=96"
+    },
+    {
+      "title": "Executive Officers - Stone CO IR",
+      "url": "https://investors.stone.co/governance/executive-officers/"
+    },
+    {
+      "title": "Key Risk Factors - Stone CO IR",
+      "url": "https://investors.stone.co/about-us/key-risk-factors/"
+    },
+    {
+      "title": "StoneCo · 2021 年度 20-F，收单服务与 Linx 整合",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000162828022011534/stne-20211231.htm"
+    },
+    {
+      "title": "FAQ - Stone CO IR",
+      "url": "https://investors.stone.co/investor-services/faq/"
+    },
+    {
+      "title": "About - Stone CO IR",
+      "url": "https://investors.stone.co/about-us/about/?section=purpose"
+    },
+    {
+      "title": "André Street deixa a Stone, derrubando o papel e ofuscando ‘beat’ no resultado - Brazil Journal",
+      "url": "https://braziljournal.com/andre-street-deixa-a-stone-derrubando-o-papel-e-ofuscando-beat-no-resultado"
+    },
+    {
+      "title": "StoneCo · 2018 年招股书",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000119312518309043/d580263d424b4.htm"
+    },
+    {
+      "title": "StoneCo Announces Successful Closing of Linx Sale | Nasdaq",
+      "url": "https://www.nasdaq.com/press-release/stoneco-announces-successful-closing-linx-sale-2026-02-27"
+    },
+    {
+      "title": "StoneCo Announces Mateus Scherer as new CFO, Change in Role of our President Augusto Lins an…",
+      "url": "https://www.globenewswire.com/fr/news-release/2023/05/26/2677399/0/en/stoneco-announces-mateus-scherer-as-new-cfo-change-in-role-of-our-president-augusto-lins-and-split-of-board-committees.html"
+    }
+  ],
+  "timeline": [
+    [
+      "2013–2015",
+      "在 Nucleo Capital 担任股票分析师。"
+    ],
+    [
+      "2015",
+      "成为 StoneCo 合伙人，参与资金、资本配置和战略投资工作。"
+    ],
+    [
+      "2023.06",
+      "出任首席财务官。"
+    ],
+    [
+      "2023.07",
+      "兼任投资者关系负责人。"
+    ],
+    [
+      "2026.02",
+      "公司完成 Linx 相关资产出售。"
+    ],
+    [
+      "2026.03",
+      "接替佩德罗·津纳任 CEO，萨尔加多接手财务和投资者关系。"
+    ]
+  ],
+  "works": [
+    [
+      "资本配置",
+      "参与公司新增投资、并购与资本募集，在支付业务和软件业务之间安排资金。"
+    ],
+    [
+      "经营交接",
+      "从 CFO 到 CEO 的交接与零售软件处置相邻发生，集团把主要资源重新投向经营商户的金融需求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 年报",
+      "title": "StoneCo 的管理层交接",
+      "desc": "年度报告第六项列出高管任命及财务、司库岗位的详细职责与任职时间。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000207097926000170/stne-20251231.htm",
+      "together": [
+        "diego-ventura-salgado"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "巴西 Insper 学院经济学学士。",
+  "focus": "支付、企业资本配置",
+  "headline": "StoneCo 首席执行官",
+  "direct": 4
+}

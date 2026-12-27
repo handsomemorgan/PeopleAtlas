@@ -1,0 +1,117 @@
+{
+  "slug": "nithin-kamath",
+  "name": "Nithin Kamath",
+  "zh": "尼廷·卡马特",
+  "role": "联合创始人兼 CEO，负责经纪业务、产品定价和客户教育。",
+  "org": "Zerodha",
+  "orgZh": "印度线上券商",
+  "field": "证券经纪",
+  "hub": "班加罗尔",
+  "summary": "尼廷·卡马特做过十多年交易，体会过手续费、交易软件和客户支持给投资者带来的负担。他和弟弟尼基尔用自有资金创办 Zerodha，降低经纪佣金，持续投入交易软件、客户教育和对其他金融科技团队的投资。",
+  "oids": [
+    232
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "[Matrix Moments] From trading at 17 to working at a call centre, Nithin Kamath on how he boo…",
+      "url": "https://yourstory.com/2020/03/matrix-moments-nithin-kamath-zerodha"
+    },
+    {
+      "title": "Nithin Kamath - EOY 2024 Finalist | EY - India",
+      "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/finalists-2024/nithin-kamath"
+    },
+    {
+      "title": "Our company, history, and the people behind it",
+      "url": "https://www.zerodha.com/about/"
+    },
+    {
+      "title": "Nithin Kamath's personal homepage",
+      "url": "https://nithinkamath.me/"
+    },
+    {
+      "title": "Ep #9 | WTF is Venture Capital? Ft. Nikhil, Nithin, Rajan A., Prashanth P. & Karthik R. - Yo…",
+      "url": "https://www.youtube.com/watch?v=zCTm1wHcfkI"
+    },
+    {
+      "title": "Our 10th anniversary and the future – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/our-10th-anniversary-and-the-future"
+    },
+    {
+      "title": "Zerodha going Zero brokerage – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage"
+    },
+    {
+      "title": "Introduction - Pi – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introduction-to-pi"
+    },
+    {
+      "title": "Zerodha brokerage charges, fees & taxes on trading and investing",
+      "url": "https://www.zerodha.com/charges"
+    },
+    {
+      "title": "Kite - Introduction – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/kite/kite-introduction"
+    },
+    {
+      "title": "16 years of Zerodha: Fresh enthusiasm – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/business-updates/16-years-of-zerodha-fresh-enthusiasm"
+    },
+    {
+      "title": "Introducing Zerodha Fund House – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introducing-zerodha-fund-house"
+    },
+    {
+      "title": "Introducing Coin - our Direct Mutual Fund Platform – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/coin/introducing-coin-our-direct-mutual-fund-platform"
+    }
+  ],
+  "timeline": [
+    [
+      "17岁",
+      "开始参与股票交易，后来也曾在呼叫中心工作。"
+    ],
+    [
+      "2010.08",
+      "与弟弟共同创办 Zerodha，担任 CEO。"
+    ],
+    [
+      "2015",
+      "团队上线 Kite 网页交易平台，年底调整股票交割类投资的佣金。"
+    ],
+    [
+      "其后",
+      "通过 Varsity 和 Rainmatter 分别支持投资者教育、金融科技产品开发。"
+    ]
+  ],
+  "works": [
+    [
+      "折扣经纪",
+      "用简明费率和自助交易工具降低经纪服务成本。"
+    ],
+    [
+      "投资者教育",
+      "通过 Varsity 提供交易与市场知识课程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物访谈 · 创业起点",
+      "title": "Matrix Moments · Nithin Kamath",
+      "desc": "从交易和呼叫中心的经历说起，解释为什么坚持用经营收入发展经纪平台。",
+      "url": "https://yourstory.com/2020/03/matrix-moments-nithin-kamath-zerodha",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Zerodha 联合创始人兼 CEO",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nithin_Kamath_(Zerodha_Broking_Limited).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Karthik Rangappa"
+  },
+  "pic": "portraits/nithin-kamath.jpg"
+}

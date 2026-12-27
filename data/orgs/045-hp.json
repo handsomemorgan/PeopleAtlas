@@ -1,0 +1,235 @@
+{
+  "id": 45,
+  "name": "HP",
+  "zh": "惠普",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "计算设备",
+  "state": "拆分",
+  "until": "2015",
+  "dead": false,
+  "changed": true,
+  "title": "从测试仪器到分成两家的计算业务",
+  "story": "惠普靠音频振荡器起家，先把测量能力带进实验室，又进入计算器、打印机和个人电脑市场。收购康柏扩大了硬件规模，却也把面向消费者的标准设备与需要长期服务的企业系统放在同一家公司。两类业务最终分别上市经营。",
+  "refs": [
+    {
+      "title": "HP History and Facts: HP's Garage: Timeline",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/garage/timeline.html"
+    },
+    {
+      "title": "History | HPE",
+      "url": "https://www.hpe.com/us/en/about/history.html?country=international"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "HP Inc. Reports Hewlett-Packard Company Fiscal 2015 Full-Year and Fourth Quarter Results | H…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2015/hp-inc--reports-hewlett-packard-company-fiscal-2015-full-year-an.html"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "HP - HP Introduces Future Boards of Directors for Hewlett Packard Enterprise and HP Inc.",
+      "url": "https://investor.hp.com/news-events/news/news-details/2015/HP-Introduces-Future-Boards-of-Directors-for-Hewlett-Packard-Enterprise-and-HP-Inc/default.aspx"
+    },
+    {
+      "title": "HP - Voting Results: HP 2014 Annual Meeting",
+      "url": "https://investor.hp.com/news-events/news/news-details/2014/Voting-Results-HP-2014-Annual-Meeting/default.aspx"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Thomas Perkins, 84; tech financier funded Google - The Boston Globe",
+      "url": "https://www.bostonglobe.com/metro/obituaries/2016/06/09/thomas-perkins-tech-financier-funded-google/sdroe2rlQwQMAcN6zKkpyJ/story.html"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - Executive Leadership - Executive Leadership",
+      "url": "https://about.pypl.com/who-we-are/executive-leadership/enrique-lores/default.aspx"
+    },
+    {
+      "title": "Palo Alto, CA 94304",
+      "url": "https://www.hp.com/content/dam/sites/garage-press/press/press-releases/2025/executive-bios/HP%20Executive%20Biography%20%20-%20Enrique%20Lores.pdf#page=1"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "HP Virtual Museum: Hewlett-Packard-35 handheld scientific calculator, 1972",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/museum/personalsystems/0023/index.html"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    },
+    {
+      "title": "HP Closes Opsware Acquisition | WebWire",
+      "url": "https://www.webwire.com/ViewPressRel.asp?aId=48419"
+    },
+    {
+      "title": "HP Inc Announces HP Leadership Transition | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-announces-hp-leadership-transition.html"
+    },
+    {
+      "title": "HP Inc. Appoints Emma Walmsley as Chief Executive Officer | HP® Official Site",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-appoints-emma-walmsley-chief-executive-officer.html"
+    },
+    {
+      "title": "HP Inc. Reports Fiscal 2026 Full Year and Fourth Quarter Results; Announces Dividend Increas…",
+      "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results.html"
+    }
+  ],
+  "links": [
+    44,
+    46,
+    0,
+    9,
+    47,
+    88,
+    267
+  ],
+  "metric": "2015 年 11 月 · HP Inc. 与 HPE 分立",
+  "cast": [
+    {
+      "slug": "bill-hewlett",
+      "kind": "!",
+      "role": "创始人之一，早期音频振荡器源于他的工程研究。"
+    },
+    {
+      "slug": "david-packard",
+      "kind": "!",
+      "role": "联合创始人，负责早期生产及组织管理，参与形成惠普的分权经营方式。"
+    },
+    {
+      "slug": "meg-whitman",
+      "kind": "^",
+      "role": "以 CEO 身份领导拆分，之后出任 HPE 首席执行官。"
+    },
+    {
+      "slug": "steve-wozniak",
+      "kind": "-",
+      "role": "曾在计算器团队担任工程师，业余设计早期个人电脑。"
+    },
+    {
+      "slug": "ben-horowitz",
+      "kind": "-",
+      "role": "随 Opsware 加入，任软件业务副总裁兼总经理。"
+    },
+    {
+      "slug": "marc-andreessen",
+      "kind": "-",
+      "role": "曾任惠普董事，参与集团治理。"
+    },
+    {
+      "slug": "chris-malachowsky",
+      "kind": "-",
+      "role": "在创办英伟达之前，曾在惠普担任技术管理职务。"
+    },
+    {
+      "slug": "frederick-terman",
+      "kind": "?",
+      "role": "在斯坦福任教时鼓励学生在当地创办技术企业，为休利特和帕卡德提供支持。"
+    },
+    {
+      "slug": "tom-perkins",
+      "kind": "%",
+      "role": "出任惠普计算机部门早期负责人，随后成立凯鹏华盈。"
+    },
+    {
+      "slug": "enrique-lores",
+      "kind": "^",
+      "role": "负责 2015 年的拆分协调，后担任 HP Inc. 总裁兼 CEO。"
+    },
+    {
+      "slug": "michael-linford",
+      "kind": "-",
+      "role": "在惠普负责并购整合，后来参与分拆业务，在慧与担任软件业务财务负责人。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1939",
+      "text": "休利特和帕卡德在车库创业，音频振荡器成为早期商品。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1972",
+      "text": "推出 HP-35，将科学计算带入手持设备。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "推出 LaserJet，扩大桌面打印业务。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "测试测量等业务分拆成为安捷伦。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2002.05.03",
+      "text": "完成对康柏的收购，增加 PC、服务器和企业客户。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2007.09",
+      "text": "收购 Opsware，扩充自动化管理软件。",
+      "refs": [
+        16,
+        5
+      ]
+    },
+    {
+      "date": "2015.11.01",
+      "text": "个人电脑与打印业务沿用 HP Inc.，企业技术及服务分离为 HPE。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02.03",
+      "text": "恩里克·洛雷斯离开惠普。董事布鲁斯·布鲁萨德即日接任临时 CEO，董事会启动长期人选交接。",
+      "refs": [
+        17
+      ]
+    },
+    {
+      "date": "2026.11.04",
+      "text": "董事会任命葛兰素史克前 CEO 艾玛·沃姆斯利为下一任 CEO，定于 2027 年 1 月 4 日生效。布鲁萨德届时将转任董事长。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2026.11.24",
+      "text": "公布 2026 财年净营收 605 亿美元，同比增长 9.5%。第四季度个人系统业务净营收 118 亿美元，增长 14%。",
+      "refs": [
+        19
+      ]
+    }
+  ]
+}

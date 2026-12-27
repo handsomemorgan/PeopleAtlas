@@ -1,0 +1,114 @@
+{
+  "slug": "bernard-ebbers",
+  "name": "Bernard Ebbers",
+  "zh": "伯纳德·埃伯斯",
+  "role": "前 CEO，借连续并购扩大长途电话网络，2005 年因财务欺诈案获刑。",
+  "org": "WorldCom",
+  "orgZh": "世通",
+  "field": "通信",
+  "hub": "克林顿（密西西比州）",
+  "summary": "伯纳德·埃伯斯在美国长途电话市场开放后共同创立 LDDS，靠收购同行把地方转售商扩展成世界通信。增长放缓后，公司仍向投资人报告高额利润，线路租用成本却被转进资产账户。他在公司申请破产前离任。",
+  "oids": [
+    252
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bernard Ebbers | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/bernard-ebbers/"
+    },
+    {
+      "title": "WorldCom's Ebbers gets 25 years in prison",
+      "url": "https://www.chron.com/business/article/worldcom-s-ebbers-gets-25-years-in-prison-1932767.php"
+    },
+    {
+      "title": "Bernard Ebbers, former CEO convicted in WorldCom scandal, dies at 78 - Los Angeles Times",
+      "url": "https://www.latimes.com/world-nation/story/2020-02-02/bernard-ebbers-ex-ceo-convicted-in-corporate-scandal-dies"
+    },
+    {
+      "title": "Bernard J. Ebbers",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-19301"
+    },
+    {
+      "title": "03022004: Prepared Remarks of Attorney General John Ashcroft Indictment of Bernard J. Ebbers…",
+      "url": "https://www.justice.gov/archive/ag/speeches/2004/030204agweb.htm"
+    },
+    {
+      "title": "WorldCom",
+      "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+    },
+    {
+      "title": "Southern District of New York | United States v. Bernard Ebbers",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-bernard-ebbers"
+    },
+    {
+      "title": "Verizon · 企业史与 MCI 的整合",
+      "url": "https://www.verizon.com/about/sites/default/files/Verizon-History-Brochure-04-2023.pdf#page=25"
+    },
+    {
+      "title": "WorldCom: Revised Statement Pursuant to Section 21(a)(1) ...",
+      "url": "https://www.sec.gov/news/extra/wcresponserev.htm"
+    },
+    {
+      "title": "Complaint: Scott D. Sullivan",
+      "url": "https://www.sec.gov/litigation/complaints/comp18605.htm"
+    },
+    {
+      "title": "Ex-WorldCom CFO Gets 5 Years - CBS News",
+      "url": "https://www.cbsnews.com/news/ex-worldcom-cfo-gets-5-years/"
+    },
+    {
+      "title": "WorldCom · 向 SEC 提交的 MCI 收购记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505099615/ds4a.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1983",
+      "参与创立长途电话折扣服务公司 LDDS。"
+    ],
+    [
+      "1985",
+      "出任首席执行官，随后通过连续并购扩大覆盖面。"
+    ],
+    [
+      "1998",
+      "完成对 MCI 的收购。"
+    ],
+    [
+      "2002",
+      "辞去世界通信首席执行官职务。"
+    ],
+    [
+      "2005",
+      "因证券欺诈、共谋及向监管机构提交虚假文件等罪被判 25 年监禁。"
+    ],
+    [
+      "2019",
+      "因健康原因获准提前出狱。"
+    ],
+    [
+      "2020.02",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "并购扩张",
+      "通过合并分散的长途电话业务提高网络利用率，大幅增加公司规模，也使外部投资者更难比较各期经营表现。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "世界通信联合创始人、前首席执行官",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bernard_Ebbers.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "U.S. National Communications System"
+  },
+  "pic": "portraits/bernard-ebbers.jpg"
+}

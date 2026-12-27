@@ -1,0 +1,136 @@
+{
+  "id": 233,
+  "name": "Razorpay",
+  "zh": "印度企业支付平台",
+  "other": [],
+  "hub": "india",
+  "city": "班加罗尔",
+  "field": "金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从收一笔款到经营一家公司",
+  "story": "两位创始人筹备众筹产品时，发现商户很难同时接入银行卡、网上银行和本地支付工具。于是他们转而为其他开发者解决这个问题。收款之后，商家还要对账、发工资、给供应商付款，这些需求推动平台沿资金流向企业内部延伸。",
+  "refs": [
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Harshil Mathur_CEO & Co-Founder, Razorpay",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/01/Harshil-Mathur_CEO-Co-Founder-Razorpay-9.pdf#page=1"
+    },
+    {
+      "title": "Q&A with Harshil Mathur & Shashank Kumar, Cofounders of Razorpay | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/qa-with-harshil-mathur-shashank-kumar-cofounders-of-razorpay"
+    },
+    {
+      "title": "Funding Announcement 💰 - Razorpay Business",
+      "url": "https://razorpay.com/blog/series-a-funding-2/"
+    },
+    {
+      "title": "3 Clicks, Payroll Fixed: RazorpayX Payroll's First Campaign Feat. Founders",
+      "url": "https://razorpay.com/payroll/3-clicks-payroll-fixed/"
+    },
+    {
+      "title": "Razorpay makes international foray, acquires leading Malaysian fintech startup Curlec - Razo…",
+      "url": "https://razorpay.com/blog/razorpay-acquires-leading-malaysian-fintech-startup-curlec/"
+    },
+    {
+      "title": "Curlec Launches Full-Stack Payment Gateway Through Razorpay India",
+      "url": "https://razorpay.com/my/press/curlec-launches-full-stack-payment-gateway-through-razorpay-india/"
+    },
+    {
+      "title": "Razorpay India Strengthens Presence in Malaysia, Launches its First International Payment Ga…",
+      "url": "https://razorpay.com/newsroom/razorpay-india-strengthens-presence-in-malaysia-launches-its-first-international-payment-gateway-through-curlec/"
+    },
+    {
+      "title": "Razorpay · Vulcan 支付模型与应用",
+      "url": "https://razorpay.com/newsroom/razorpay-launches-vulcan-indias-first-ai-payments-foundation-model-fueled-by-nvidia-and-aws-trained-on-4bn-transactions/"
+    },
+    {
+      "title": "Razorpay Forays Into Offline Payments with the Acquisition of Leading POS Company, Ezetap -…",
+      "url": "https://razorpay.com/newsroom/?p=4094"
+    },
+    {
+      "title": "Razorpay makes international foray, acquires leading Malaysian fintech startup Curlec - Razo…",
+      "url": "https://razorpay.com/blog/razorpay-acquires-leading-malaysian-fintech-startup-curlec"
+    }
+  ],
+  "links": [
+    16,
+    71,
+    187,
+    231,
+    295,
+    232
+  ],
+  "metric": "2015 年披露早期两轮融资 1,150 万美元",
+  "cast": [
+    {
+      "slug": "harshil-mathur",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，早期负责商户问题调研和支付合作，推动区域扩张。"
+    },
+    {
+      "slug": "shashank-kumar",
+      "kind": "*",
+      "role": "联合创始人，带领产品与工程团队把支付、对账和企业付款接成一套平台。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014",
+      "text": "两名印度理工学院鲁尔基分校校友放下众筹设想，创立 Razorpay。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "在 Y Combinator 展示日发布服务，随后披露种子轮与 A 轮合计 1,150 万美元。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "推出 RazorpayX，向企业付款、薪资和账户管理扩展。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2022.02",
+      "text": "宣布收购马来西亚定期支付企业 Curlec 的多数权益，开启国际扩张。",
+      "refs": [
+        6,
+        8
+      ]
+    },
+    {
+      "date": "2022.08",
+      "text": "收购 Ezetap，把网上支付业务延伸至实体店的刷卡终端和收银系统。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Curlec by Razorpay 在马来西亚推出更完整的在线收款服务。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "发布支付模型 Vulcan。公司称训练资料涉及 40 亿笔支付，用于选择支付通道、识别欺诈与降低交易失败率。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 321,
+  "name": "Credit Suisse",
+  "zh": "瑞士信贷",
+  "other": [],
+  "hub": "ashes",
+  "city": "苏黎世",
+  "field": "投资银行",
+  "state": "并入",
+  "until": "2023",
+  "dead": false,
+  "changed": true,
+  "title": "银行危机以紧急合并收场",
+  "story": "从替铁路筹资到经营全球财富管理，瑞信依赖客户对风险控制的长期信任。多次损失和战略调整削弱了这种信任。瑞士监管机构复盘指出，客户资金流出的规模和速度使流动性安排难以维持。",
+  "refs": [
+    {
+      "title": "FINMA publishes report and lessons learned from the Credit Suisse crisis | FINMA",
+      "url": "https://www.finma.ch/en/news/2023/12/20231219-mm-cs-bericht/"
+    },
+    {
+      "title": "FINMA approves merger of UBS and Credit Suisse | FINMA",
+      "url": "https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/"
+    },
+    {
+      "title": "UBS completes merger of UBS AG and Credit Suisse AG | UBS Global",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+    },
+    {
+      "title": "UBS completes Credit Suisse acquisition | UBS Global",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+    },
+    {
+      "title": "More than 160 years. Supporting clients and expanding banking expertise",
+      "url": "https://www.ubs.com/global/en/our-firm/our-history/_jcr_content/root/contentarea/mainpar/toplevelgrid_2100328618/col_1/innergrid/col_1/linklistnewlook/actionbutton.1896932116.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvYWJvdXQtdWJzL2RvYy9tb3JlLXRoYW4tMTYwLXllYXJzLWVuLnBkZg%3D%3D/more-than-160-years-en.pdf#page=14"
+    },
+    {
+      "title": "LSEG Investor Update - 12 June 2017",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/events/presentation/lseg-investor-event-update-presentation-12jun2017.pdf#page=78"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2025",
+      "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+    },
+    {
+      "title": "Vlad Yatsenko - Balderton Capital",
+      "url": "https://www.balderton.com/team/vlad-yatsenko/"
+    },
+    {
+      "title": "Management Team — CME Group - CME Group",
+      "url": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "title": "Schweizer Geschichte - Escher und die Züge für Zürich",
+      "url": "https://blog.nationalmuseum.ch/2019/09/escher-und-die-zuege-fuer-zuerich/"
+    },
+    {
+      "title": "Alfred Escher",
+      "url": "https://www.zb.uzh.ch/en/fokus/beitrag/alfred-escher"
+    },
+    {
+      "title": "UBS successfully completes the client migration in Switzerland – another key milestone in th…",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20260318-client-migration.html"
+    },
+    {
+      "title": "UBS announces changes to Group Executive Board",
+      "url": "https://www.ubs.com/global/en/media/_jcr_content/root/contentarea/mainpar/toplevelgrid_copy/col_1/tabteaser/tabteasersplit/innergrid_copy/col_1/listassets_1482256205.0353083347.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvbWVkaWEvZG9jL21lZGlhLTIwMjQvdWJzLWFubm91bmNlcy1jaGFuZ2VzLXRvLWdyb3VwLWV4ZWN1dGl2ZS1ib2FyZC5wZGY%3D/ubs-announces-changes-to-group-executive-board.pdf#page=1"
+    },
+    {
+      "title": "Axel Lehmann - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Axel%2BLehmann/00/32821"
+    },
+    {
+      "title": "Credit Suisse Group appoints Axel P. Lehmann as new Chairman; António Horta-Osório has resigned",
+      "url": "https://www.ubs.com/global/en/media/_jcr_content/mainpar/toplevelgrid_copy/col1/tabteaser/tabteasersplit/innergrid_copy/xcol1/listassets_111540114.1828918683.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvbWVkaWEvZG9jLzIwMjIvY3JlZGl0LXN1aXNzZS1ncm91cC1hcHBvaW50cy1heGVsLXAtbGVobWFubi1hcy1uZXctY2hhaXJtYW4tYW50b25pby1ob3J0YS1vc29yaW8taGFzLXJlc2lnbmVkLnBkZg%3D%3D/credit-suisse-group-appoints-axel-p-lehmann-as-new-chairman-antonio-horta-osorio-has-resigned.pdf#page=1"
+    },
+    {
+      "title": "How Credit Suisse has evolved over 167 years By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/how-credit-suisse-has-evolved-over-167-years-3032050"
+    },
+    {
+      "title": "FINMA Report",
+      "url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/finma-publikationen/cs-bericht/20231219-finma-bericht-cs.pdf?sc_lang=en#page=29"
+    },
+    {
+      "title": "瑞信集团 · 2022 年年度报告与客户资产净流出情况",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_1343042181/innergrid/col_1/table.616503185.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMi9jc2dhZy1jc2FnLWFyLWVuLTIwMjIucGRm/csgag-csag-ar-en-2022.pdf#page=12"
+    },
+    {
+      "title": "美国证券交易委员会 · 关于国际金融并购的演讲",
+      "url": "https://www.sec.gov/files/news/speech/1988/111088grundfest.pdf#page=8"
+    }
+  ],
+  "links": [
+    179,
+    21,
+    320,
+    180,
+    116,
+    363,
+    291
+  ],
+  "metric": "全球约 120 万名客户迁入瑞银系统",
+  "cast": [
+    {
+      "slug": "alfred-escher",
+      "kind": "!",
+      "role": "推动瑞士铁路与银行体系建设的企业家，发起 Schweizerische Kreditanstalt。"
+    },
+    {
+      "slug": "ulrich-korner",
+      "kind": "^",
+      "role": "末任集团 CEO，任内推进战略重组并经历紧急并购。"
+    },
+    {
+      "slug": "axel-lehmann",
+      "kind": "-",
+      "role": "危机期间的董事长，参与紧急收购谈判。"
+    },
+    {
+      "slug": "xavier-rolet",
+      "kind": "-",
+      "role": "1994 至 1996 年任职于瑞士信贷第一波士顿。"
+    },
+    {
+      "slug": "nik-storonsky",
+      "kind": "-",
+      "role": "任职瑞士信贷期间从事股票衍生品交易，随后在伦敦联合创办 Revolut。"
+    },
+    {
+      "slug": "vlad-yatsenko",
+      "kind": "-",
+      "role": "在瑞信任软件工程师，积累银行系统开发经验，之后参与创办 Revolut。"
+    },
+    {
+      "slug": "lynne-fitzpatrick",
+      "kind": "-",
+      "role": "加入芝商所之前，曾在瑞士信贷从事投资银行业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1853",
+      "text": "埃舍尔推动瑞士东北铁路建设，铁路网的扩张需要融资渠道。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1856",
+      "text": "阿尔弗雷德·埃舍尔发起瑞士信贷银行，为本国铁路和工业建设筹资。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "1988.10",
+      "text": "瑞信与第一波士顿宣布进一步整合，投资银行在集团内的分量增加。",
+      "refs": [
+        16,
+        19
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "Greensill 基金冻结与 Archegos 巨额损失先后发生，风险管理受到审视。",
+      "refs": [
+        17
+      ]
+    },
+    {
+      "date": "2022.01",
+      "text": "莱曼获任董事长，从风险委员会转到董事会的领导岗位。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "银行宣布重组投资银行等业务。第四季度存款和客户资产大量流出，全年客户资产净流出达 1,232 亿瑞士法郎。",
+      "refs": [
+        1,
+        17,
+        18
+      ]
+    },
+    {
+      "date": "2023.03",
+      "text": "瑞士当局协调促成瑞银收购。6 月完成集团层面交割。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2024.05",
+      "text": "Credit Suisse AG 并入 UBS AG，原银行法人的权利义务由存续银行承接。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.03.18",
+      "text": "瑞银宣布所有原瑞信客户已迁至瑞银系统，最后完成的是在瑞士记账的客户账户。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

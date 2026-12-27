@@ -1,0 +1,74 @@
+{
+  "slug": "richard-sanford",
+  "name": "Richard Sanford",
+  "zh": "理查德·桑福德",
+  "role": "创办并经营电脑分销业务，早期尝试与百货商店合作开设销售点。",
+  "org": "Intelligent Electronics",
+  "orgZh": "智能电子公司",
+  "field": "电脑分销",
+  "hub": "宾夕法尼亚州",
+  "summary": "桑福德在 Commodore 负责过财务和公司管理，后来把重点从制造电脑移到连接厂商与经销商。Intelligent Electronics 起初借用百货商店的销售场地，随后扩大分销和服务业务。两部分资产最终交给不同的收购方。",
+  "oids": [
+    48
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Richard Sanford — RPCV Ventures",
+      "url": "https://rpcvventures.com/who-we-are/richard-sanford"
+    },
+    {
+      "title": "Intelligent Electronics, Inc. | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/intelligent-electronics-inc"
+    },
+    {
+      "title": "O.C. Wholesaler Ingram Micro Will Acquire Competing Unit for $78 Million - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1997-05-01-fi-54133-story.html"
+    },
+    {
+      "title": "施乐 · 收购 XLConnect 与 Intelligent Electronics 的报告",
+      "url": "https://investors.xerox.com/static-files/a949277a-f1ff-4180-9628-c0daacd617ac#page=44"
+    },
+    {
+      "title": "苹果 · 蒂姆·库克在 Intelligent Electronics 的职责",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0000320193/b0b7d71b-26ce-46b6-a84d-30b07944baa9.pdf#page=111"
+    },
+    {
+      "title": "SECURITIES AND EX",
+      "url": "https://investors.xerox.com/static-files/a949277a-f1ff-4180-9628-c0daacd617ac#page=9"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在会计咨询行业起步，后在 Commodore 担任财务副总裁及执行副总裁。"
+    ],
+    [
+      "1984",
+      "Intelligent Electronics 注册成立。"
+    ],
+    [
+      "1997",
+      "英迈宣布收购其分销业务。"
+    ],
+    [
+      "1998",
+      "施乐接手母公司与技术服务业务。同年他成立公益基金会。"
+    ]
+  ],
+  "works": [
+    [
+      "电脑分销",
+      "经营面向经销商的微型电脑与相关服务批发网络。"
+    ],
+    [
+      "桑福德基金会",
+      "资助面向弱势儿童的公益项目。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "Intelligent Electronics 创始人",
+  "direct": 3
+}

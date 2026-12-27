@@ -1,0 +1,137 @@
+{
+  "slug": "charles-best",
+  "name": "Charles Best",
+  "zh": "查尔斯·贝斯特",
+  "role": "以学生身份参与早期实验，后继续开展糖尿病研究。",
+  "org": "University of Toronto",
+  "orgZh": "多伦多大学",
+  "field": "高等教育与科研",
+  "hub": "多伦多",
+  "summary": "贝斯特加入班廷的研究时刚从多伦多大学毕业。他参与早期研究，又在大学与制药企业之间协调生产问题。此后他留在多伦多管理生理学研究，并将工作拓展到抗凝药和战时医疗。",
+  "oids": [
+    212
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Biography of Charles Herbert Best (1899-1978) · The Discovery and Early Development of Insul…",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/best"
+    },
+    {
+      "title": "The internal secretion of the pancreas",
+      "url": "https://collections.library.utoronto.ca/view/insulin%3AT10002"
+    },
+    {
+      "title": "Frederick Banting, Charles Best, James Collip, and John Macleod | Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/frederick-banting-charles-best-james-collip-and-john-macleod/"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "1921",
+      "参与班廷的研究。"
+    ],
+    [
+      "1922",
+      "两人发表研究报告，贝斯特也承担康诺特实验室与礼来之间的联络。"
+    ],
+    [
+      "1925",
+      "在多伦多大学医学院毕业。"
+    ],
+    [
+      "1928",
+      "取得伦敦大学科学博士学位，回到多伦多领导生理学系。"
+    ],
+    [
+      "1930年代",
+      "带领团队研究肝素的医学用途。"
+    ],
+    [
+      "1978",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "临床转化",
+      "负责部分学术和工业合作，协助将早期实验室成果转入稳定供应。"
+    ],
+    [
+      "抗凝研究",
+      "在多伦多组织对肝素的研究，扩展到外科应用。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1922 · 合著论文",
+      "title": "The Internal Secretion of the Pancreas",
+      "desc": "贝斯特与班廷首次公开报告共同研究的论文，由多伦多大学图书馆收藏。",
+      "url": "https://collections.library.utoronto.ca/view/insulin%3AT10002",
+      "together": [
+        "frederick-banting"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "多伦多大学医学学位，伦敦大学科学博士。",
+  "headline": "多伦多大学生理学家、胰岛素研究团队成员",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Dr._Charles_H._Best_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Gar Lunney"
+  },
+  "pic": "portraits/charles-best.jpg"
+}

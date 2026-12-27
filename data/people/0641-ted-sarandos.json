@@ -1,0 +1,129 @@
+{
+  "slug": "ted-sarandos",
+  "name": "Ted Sarandos",
+  "zh": "泰德·萨兰多斯",
+  "role": "从内容采购和原创制作走向联席 CEO，主导独家剧集和全球内容布局。",
+  "org": "Netflix",
+  "orgZh": "奈飞",
+  "field": "流媒体娱乐",
+  "hub": "洛斯盖图斯",
+  "summary": "萨兰多斯先为奈飞挑选和采购内容，随后开始直接投入原创剧集。独家节目能让用户有继续订阅的理由，也要求公司在观众出现之前就承担制作成本。出任联席 CEO 后，他继续统筹内容创作和全球发行。",
+  "oids": [
+    166
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Netflix - Environmental, Social & Governance - Leadership & Directors - Person Details",
+      "url": "https://ir.netflix.net/governance/Leadership-and-directors/person-details/default.aspx?ItemId=20b41d5b-2378-440d-821b-ae5ba3fa370b"
+    },
+    {
+      "title": "Ted Sarandos Appointed Co-CEO of Netflix - About Netflix",
+      "url": "https://about.netflix.com/en/news/leadership-update"
+    },
+    {
+      "title": "A Decade of Netflix Series - About Netflix",
+      "url": "https://about.netflix.com/en/news/a-decade-of-netflix-series"
+    },
+    {
+      "title": "Ted Sarandos and Greg Peters Are Now Co-CEOs of Netflix, With Reed Hastings as Executive Cha…",
+      "url": "https://about.netflix.com/en/news/ted-sarandos-greg-peters-co-ceos-netflix"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Reed Hastings | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reed-hastings/"
+    },
+    {
+      "title": "奈飞｜2026 年 4 月披露不参加连任选举",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/made-in-asia-watched-by-the-world"
+    },
+    {
+      "title": "Netflix Is Now Available Around the World - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-is-now-available-around-the-world"
+    },
+    {
+      "title": "About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-dvd-the-final-season"
+    },
+    {
+      "title": "Netflix - Environmental, Social & Governance - Leadership & Directors - Person Details",
+      "url": "https://ir.netflix.net/governance/Leadership-and-directors/person-details/default.aspx?ItemId=f23c3a43-5633-46e9-a77f-a58e28893a50"
+    },
+    {
+      "title": "Netflix Declines to Raise Offer for Warner Bros. - About Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-declines-to-raise-offer-for-warner-bros"
+    },
+    {
+      "title": "Netflix.com Transforms DVD Business Eliminating Late Fees and Due Dates From Movie Rentals -…",
+      "url": "https://about.netflix.com/en/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from"
+    },
+    {
+      "title": "Our Newest Plan - Now Available From $6.99 a Month - About Netflix",
+      "url": "https://about.netflix.com/en/news/our-newest-plan-now-available-us"
+    },
+    {
+      "title": "奈飞 · 2026 年第三季度股东信",
+      "url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "2000",
+      "开始负责奈飞内容业务。"
+    ],
+    [
+      "2013",
+      "推出《纸牌屋》《女子监狱》等原创剧集。"
+    ],
+    [
+      "2016",
+      "随服务覆盖范围扩大，推进多国本地内容投资。"
+    ],
+    [
+      "2020.07",
+      "升任联席 CEO 和董事。"
+    ],
+    [
+      "2023",
+      "与格雷格·彼得斯共同执掌公司。"
+    ]
+  ],
+  "works": [
+    [
+      "原创内容",
+      "带领奈飞从影视版权采购延伸至剧集投资和制作。"
+    ],
+    [
+      "国际发行",
+      "让本地团队制作的作品登上跨语言的订阅平台。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "内容史回顾",
+      "title": "A Decade of Netflix Series",
+      "desc": "从首批原创剧集出发，回顾国际内容如何进入同一个流媒体平台。",
+      "url": "https://about.netflix.com/en/news/a-decade-of-netflix-series",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Netflix 联席 CEO、内容业务负责人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ted_Sarandos_at_TAFFF_2026-4.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "Kevin Paul"
+  },
+  "pic": "portraits/ted-sarandos.jpg"
+}

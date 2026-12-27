@@ -1,0 +1,167 @@
+{
+  "id": 251,
+  "name": "Enron",
+  "zh": "安然",
+  "other": [],
+  "hub": "veil",
+  "city": "休斯敦",
+  "field": "能源交易",
+  "state": "破产",
+  "until": "2001",
+  "dead": true,
+  "changed": false,
+  "title": "被提前确认的利润",
+  "story": "安然从输气管道扩张到天然气和电力交易，试图让能源像金融产品一样交易。远期合约的估值依赖假设，关联实体又让外人更难看清债务。市场开始怀疑报表后，信用和交易对手同时流失，依靠信用运转的交易业务最先受伤。",
+  "refs": [
+    {
+      "title": "美国证交会 · 安然破产重组与资产处置",
+      "url": "https://www.sec.gov/divisions/investment/opur/filing/35-27995.pdf#page=2"
+    },
+    {
+      "title": "Department of Justice | U.S. v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/doj/case/us-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "06-328: 05-25-06 Federal Jury Convicts Former Enron Chief Executives Ken Lay, Jeff Skilling…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/May/06_crm_328.html"
+    },
+    {
+      "title": "Criminal Division | United States v. Jeffrey K. Skilling",
+      "url": "https://www.justice.gov/criminal-vns/case/united-states-v-jeffrey-k-skilling"
+    },
+    {
+      "title": "Andrew S. Fastow, Former Enron Chief Financial Officer, Pleads Guilty, Settles Civil Fraud C…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2004-6-andrew-s-fastow-former-enron-chief-financial-officer-pleads-guilty-settles-civil-fraud-charges"
+    },
+    {
+      "title": "Testimony of Mr. John J. Ray III",
+      "url": "https://www.desilvalawoffices.com/documents/Testimony-of-John-Ray-before-the-House-12.13.22.pdf#page=1"
+    },
+    {
+      "title": "John J. Ray III - FTX | CryptoSlate",
+      "url": "https://cryptoslate.com/people/john-j-ray-iii/"
+    },
+    {
+      "title": "06-647: 09-26-06 Former Enron Chief Financial Officer Andrew Fastow Sentenced to Six Years i…",
+      "url": "https://www.justice.gov/archive/opa/pr/2006/September/06_crm_647.html"
+    },
+    {
+      "title": "019: 01-14-04 FORMER ENRON CHIEF FINANCIAL OFFICER ANDREW FASTOW PLEADS GUILTY TO CONSPIRACY…",
+      "url": "https://www.justice.gov/archive/opa/pr/2004/January/04_crm_019.htm"
+    },
+    {
+      "title": "The Rise and Fall of Enron: A Corporate Scandal",
+      "url": "https://www.tshaonline.org/handbook/entries/enron-corporation"
+    },
+    {
+      "title": "美国财政部档案 · EnronOnline 上线公告",
+      "url": "https://home.treasury.gov/system/files/236/04252002.pdf#page=127"
+    },
+    {
+      "title": "Testimony: Recent Events Relating to Enron Corporation",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/121201tsrkh-testimony-recent-events-relating-enron-corporation"
+    },
+    {
+      "title": "Complaint No. 3: SEC v. Andrew S. Fastow",
+      "url": "https://www.sec.gov/litigation/complaints/comp3lr17270.htm"
+    },
+    {
+      "title": "Office of Public Affairs | Former Enron CEO Jeffrey Skilling Resentenced to 168 Months for F…",
+      "url": "https://www.justice.gov/archives/opa/pr/former-enron-ceo-jeffrey-skilling-resentenced-168-months-fraud-conspiracy-charges"
+    },
+    {
+      "title": "The New New Power Business - Inside Energy Alley | Blackout | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/shows/blackout/traders/inside.html"
+    },
+    {
+      "title": "McNamar · 安然的会计处理和内部控制",
+      "url": "https://www.cato.org/sites/cato.org/files/serials/files/regulation/2003/10/v26n3-14.pdf#page=3"
+    }
+  ],
+  "links": [
+    252,
+    255,
+    49
+  ],
+  "metric": "2001 年 12 月 2 日 · 申请破产保护",
+  "cast": [
+    {
+      "slug": "jeffrey-skilling",
+      "kind": "^",
+      "role": "前首席执行官，推动以交易为核心的业务模式，后因向投资者隐瞒经营实情等罪获刑。"
+    },
+    {
+      "slug": "andrew-fastow",
+      "kind": "^",
+      "role": "前首席财务官，管理与公司交易的合伙企业，2004 年认罪。"
+    },
+    {
+      "slug": "john-j-ray-iii",
+      "kind": "?",
+      "role": "参与安然破产后资产清理与债权执行，后将类似重组经验带到 FTX。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1985",
+      "text": "休斯敦天然气公司与 InterNorth 合并，管道资产构成最初业务。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "杰弗里·斯基林推动能源交易业务，长期合同预计收益影响当期利润。",
+      "refs": [
+        10,
+        15,
+        16
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "公司建立在线交易平台。与此同时，财务负责人管理的关联合伙企业与安然交易，产生利益冲突。",
+      "refs": [
+        11,
+        13
+      ]
+    },
+    {
+      "date": "2001.10",
+      "text": "安然披露亏损及权益调整。随后重述往年收益，融资环境恶化。",
+      "refs": [
+        12,
+        13
+      ]
+    },
+    {
+      "date": "2001.12",
+      "text": "公司申请美国《破产法》第十一章保护，后续处置资产偿付债权人。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2004.01",
+      "text": "前首席财务官法斯托就两项共谋罪认罪，随后配合调查。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "陪审团认定斯基林犯有共谋及证券欺诈等罪。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "上诉和发回重判后，斯基林刑期调整为 168 个月。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

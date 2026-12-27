@@ -1,0 +1,122 @@
+{
+  "slug": "greg-kouri",
+  "name": "Greg Kouri",
+  "zh": "格雷格·库里",
+  "role": "早期创业伙伴及出资人，参与搭建公司，后来又支持 X.com。",
+  "org": "Zip2",
+  "orgZh": "城市信息软件",
+  "field": "本地信息",
+  "hub": "帕洛阿尔托",
+  "summary": "库里是与马斯克兄弟一起创建 Zip2 的早期伙伴。城市目录最初要向一家家商户推介，后来转为让报纸在自己的网站里提供地图和本地信息。库里参与前期商务工作，随后也支持了马斯克的线上金融创业。",
+  "oids": [
+    161,
+    162
+  ],
+  "other": [
+    "X.com"
+  ],
+  "sources": [
+    {
+      "title": "Greg Kouri | Wellfound",
+      "url": "https://wellfound.com/p/greg-kouri"
+    },
+    {
+      "title": "Zip2",
+      "url": "https://en.wikipedia.org/wiki/Zip2"
+    },
+    {
+      "title": "Greg Kouri, PayPal co-founder, dies at 51 | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=4377887"
+    },
+    {
+      "title": "X.com (bank)",
+      "url": "https://en.wikipedia.org/wiki/X.com_%28bank%29"
+    },
+    {
+      "title": "Compaq Buys Software Firm Zip2 - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1999-feb-17-fi-8808-story.html"
+    },
+    {
+      "title": "Compaq Computer Corp.",
+      "url": "https://www.sec.gov/Archives/edgar/data/714154/000091205700008116/0000912057-00-008116-d2.pdf#page=39"
+    },
+    {
+      "title": "Starting Zip2 — The Book of Elon Musk",
+      "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/starting-zip2"
+    },
+    {
+      "title": "New York Times Gets into City Guide Game | WIRED",
+      "url": "https://www.wired.com/1997/10/new-york-times-gets-into-city-guide-game/"
+    },
+    {
+      "title": "CitySearching for Profits | WIRED",
+      "url": "https://www.wired.com/1998/08/citysearching-for-profits/"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=140"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Fast, Simple ... and Vulnerable | WIRED",
+      "url": "https://www.wired.com/2000/01/fast-simple-and-vulnerable/"
+    },
+    {
+      "title": "The Money Shot | WIRED",
+      "url": "https://www.wired.com/2001/09/paypal/"
+    },
+    {
+      "title": "PayPal · 招股文件中的管理层履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1103415/000091205702001968/a2067877zex-3_1.htm"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "参与创建 Global Link Information Network，即后来的 Zip2。"
+    ],
+    [
+      "创业初期",
+      "负责商务拓展和早期资源支持。"
+    ],
+    [
+      "1999",
+      "康柏收购 Zip2，同年他参与支持 X.com。"
+    ],
+    [
+      "2012",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "商务拓展",
+      "参与组织公司和推广早期在线地图服务。"
+    ],
+    [
+      "早期支持",
+      "参与马斯克在本地商业信息和线上金融领域的两次创业。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "Zip2 联合创始人、早期投资人",
+  "direct": 4,
+  "deceased": true
+}

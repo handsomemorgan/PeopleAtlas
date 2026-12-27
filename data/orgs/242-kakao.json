@@ -1,0 +1,162 @@
+{
+  "id": 242,
+  "name": "Kakao",
+  "zh": "Kakao 通讯",
+  "other": [],
+  "hub": "asia",
+  "city": "济州",
+  "field": "即时通信与本地服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从一条消息到叫车和转账",
+  "story": "熟人之间的高频通信给 KakaoTalk 带来了天然的分发渠道。游戏邀请、礼物与转账都能嵌入联系人网络。与门户 Daum 合并后，业务进一步延伸至搜索和地图。叫车、支付和银行服务又各有独立的运营主体与监管要求。",
+  "refs": [
+    {
+      "title": "[Kakao] Kakao Announces Merger with Daum Communications",
+      "url": "https://www.kakaocorp.com/page/detail/7603"
+    },
+    {
+      "title": "Milestone",
+      "url": "https://www.kakaocorp.com/upload_resources/ir/siljeok/siljeok_20160512080734.pdf#page=3"
+    },
+    {
+      "title": "공지사항 상세 | 카카오뱅크",
+      "url": "https://m.kakaobank.com/Notices/view/8498"
+    },
+    {
+      "title": "Kakao Elects Shina Chung as CEO",
+      "url": "https://www.kakaocorp.com/page/detail/11188?lang=ENG"
+    },
+    {
+      "title": "Kakao Reappoints Shina Chung as CEO: “Translating Potential into Tangible Growth”",
+      "url": "https://www.kakaocorp.com/page/detail/11998"
+    },
+    {
+      "title": "(3rd LD) Kakao Corp. to spinoff core biz to strengthen AI capabilities | Yonhap News Agency",
+      "url": "https://en.yna.co.kr/view/AEN20260821004253320?section=k-biz%2Fmna"
+    },
+    {
+      "title": "NHN co-founders clash in mobile arena - The Korea Times",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20120806/nhn-co-founders-clash-in-mobile-arena"
+    },
+    {
+      "title": "Kakao founder's acquittal finalized as prosecutors decide not to appeal | Yonhap News Agency",
+      "url": "https://en.yna.co.kr/view/AEN20261127008800315?section=national%2Fnational"
+    },
+    {
+      "title": "카카오, 정신아 대표이사 연임 확정… ”잠재력이 실질적 성장으로 이어지게 할 것”",
+      "url": "https://www.kakaocorp.com/page/detail/11972"
+    },
+    {
+      "title": "카카오, 2026년 3분기 매출액 2조 867억 원・영업이익 2,403억 원",
+      "url": "https://www.kakaocorp.com/page/detail/12190?lang=KOR"
+    },
+    {
+      "title": "Kakao · 2026 年开发者大会上的智能体服务",
+      "url": "https://www.kakaocorp.com/page/detail/12184"
+    }
+  ],
+  "links": [
+    241,
+    183,
+    206,
+    187
+  ],
+  "metric": "2014 年 10 月与 Daum 合并",
+  "cast": [
+    {
+      "slug": "shina-chung",
+      "kind": "*",
+      "role": "曾负责 Kakao Ventures 投资，后出任公司 CEO，推动业务梳理和 AI 产品开发。"
+    },
+    {
+      "slug": "kim-beom-soo",
+      "kind": "^",
+      "role": "从 Hangame 和 NHN 走出，创办 Kakao 的前身，推动移动消息平台与门户公司合并。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006",
+      "text": "金范洙创办 IWILAB，探索互联网服务。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "3 月上线 KakaoTalk，同年 9 月公司改名 Kakao。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "接连上线 KakaoStory 和游戏平台，社交关系成为内容传播渠道。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "9 月推出 Kakao Pay，10 月与 Daum 正式合并，移动通信与门户业务汇合。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "Kakao Taxi 上线，用户可以直接用手机呼叫出租车。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "KakaoBank 对公众开放，移动金融扩展到持牌银行服务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "郑信雅获任 CEO，承担集团业务调整与治理工作。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "股东大会批准郑信雅续任，人工智能服务与 KakaoTalk 的整合成为重点。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "在开发者大会上展示让用户在电脑上组建智能体团队的 Kanvas，并提出把个人智能体接入 KakaoTalk 的计划。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "11 月 5 日披露第三季度收入 2.0867 万亿韩元、营业利润 2,403 亿韩元，同比分别增长 6% 和 7%。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "涉及收购 SM 娱乐的证券案件二审维持创办人金范洙无罪，检方放弃上诉，判决生效。",
+      "refs": [
+        6,
+        8
+      ]
+    }
+  ]
+}

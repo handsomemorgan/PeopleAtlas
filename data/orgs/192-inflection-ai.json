@@ -1,0 +1,172 @@
+{
+  "id": 192,
+  "name": "Inflection AI",
+  "zh": "拐点人工智能",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "对话式人工智能",
+  "state": "转型",
+  "until": "2024",
+  "dead": false,
+  "changed": true,
+  "title": "核心团队转往微软后，留下的公司做什么",
+  "story": "Inflection 用个人助手 Pi 验证有上下文和情绪回应的对话体验。微软在 2024 年聘走核心人员并获得技术许可，原公司仍独立存在。剩余团队减少与超大模型公司的算力竞赛，更多围绕企业客户的工作流程、推理部署与定制模型做产品。",
+  "refs": [
+    {
+      "title": "Summary of phase 1 decision",
+      "url": "https://assets.publishing.service.gov.uk/media/66d82eaf7a73423428aa2efe/Summary_of_phase_1_decision.pdf#page=1"
+    },
+    {
+      "title": "Inflection AI CEO says it's done trying to make next-generation AI models | TechCrunch",
+      "url": "https://techcrunch.com/2024/11/26/inflection-ceo-says-its-done-competing-to-make-next-generation-ai-models/"
+    },
+    {
+      "title": "Full text decision",
+      "url": "https://assets.publishing.service.gov.uk/media/6719ff5f549f63039436b3c8/__Full_text_decision__.pdf#page=3"
+    },
+    {
+      "title": "Inflection AI | Blog",
+      "url": "https://inflection.ai/blog"
+    },
+    {
+      "title": "Inflection AI | About",
+      "url": "https://inflection.ai/about"
+    },
+    {
+      "title": "微软｜苏莱曼加入并领导人工智能业务",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "Introducing Pi, Your Personal AI",
+      "url": "https://inflection.ai/blog/pi"
+    },
+    {
+      "title": "Bringing Agentic Workflows into Inflection for Enterprise",
+      "url": "https://inflection.ai/blog/agentic"
+    },
+    {
+      "title": "Porting Inflection AI’s Inference Stack to Intel Gaudi: Lessons Learned",
+      "url": "https://inflection.ai/blog/porting-inflection-ai-s-inference-stack-to-intel-gaudi-lessons-learned"
+    },
+    {
+      "title": "Open Safety Data for the Next Generation of Personal Intelligence",
+      "url": "https://inflection.ai/blog/open-safety-data-for-the-next-generation-of-personal-intelligence"
+    },
+    {
+      "title": "Building Inflection AI’s Multi-Speaker Capabilities with NVIDIA Nemotron Speech Open Models",
+      "url": "https://inflection.ai/blog/building-inflection-ais-multi-speaker-capabilities-with-nvidia-nemotron-speech-open-models"
+    },
+    {
+      "title": "Where Synthetic Users Fail: Things the Internet doesn't know and Politics",
+      "url": "https://inflection.ai/blog/where-synthetic-users-fail"
+    },
+    {
+      "title": "Inflection AI Post-Training of NVIDIA Nemotron 3 Super Matches and Exceeds Safety Scores of…",
+      "url": "https://inflection.ai/blog/training-nvidia-nemotron-3-super-safety"
+    }
+  ],
+  "links": [
+    208,
+    51,
+    189,
+    22,
+    54,
+    171
+  ],
+  "metric": "2024 年 3 月 · 人员转移和技术许可",
+  "cast": [
+    {
+      "slug": "mustafa-suleyman",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，负责 Pi 早期方向，2024 年转任 Microsoft AI 负责人。"
+    },
+    {
+      "slug": "karen-simonyan",
+      "kind": "^",
+      "role": "联合创始人、前首席科学家，带领模型研发，后随团队转入微软。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "^",
+      "role": "联合创始人、投资人，为早期团队提供创业经验和资本支持。"
+    },
+    {
+      "slug": "sean-white",
+      "kind": "*",
+      "role": "2024 年接任 CEO，推动产品转向企业部署和定制服务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022.03",
+      "text": "苏莱曼、霍夫曼和西蒙尼扬共同创立 Inflection AI。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2023.05",
+      "text": "发布个人对话助手 Pi，以持续对话和陪伴体验切入。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2024年3月",
+      "text": "微软聘用苏莱曼、西蒙尼扬和多名员工并取得技术许可。英国竞争与市场管理局随后审查这组交易。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2024.10",
+      "text": "在 Inflection for Enterprise 中推出智能工作流，产品从个人对话延伸到替企业执行多步任务。",
+      "refs": [
+        2,
+        9
+      ]
+    },
+    {
+      "date": "2025.03",
+      "text": "团队公开将推理系统迁移至 Intel Gaudi 的工程经验。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.10.21",
+      "text": "与 Alice 联合开放多轮对话安全数据集，供研究者分析用户和助手长期交流时如何积累情绪风险。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.10.28",
+      "text": "公开多说话人语音系统的研发过程，利用英伟达 Nemotron 开放模型区分同一段对话中的不同发言者。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.10.30",
+      "text": "团队把语言模型模拟的问卷答案同真实受访者比较，发现模型在缺乏公开记录的日常行为上会产生系统性偏差。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "发布 Nemotron 3 Super 后训练实验。团队用四项公开基准评估其对过度依赖、儿童安全等问题的应对，并公布自测结果。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

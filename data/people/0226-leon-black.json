@@ -1,0 +1,133 @@
+{
+  "slug": "leon-black",
+  "name": "Leon Black",
+  "zh": "莱昂·布莱克",
+  "role": "联合创始人、前 CEO，带领早期收购与困境资产投资业务。",
+  "org": "Apollo Global Management",
+  "orgZh": "阿波罗全球管理",
+  "field": "另类资产管理",
+  "hub": "纽约",
+  "summary": "布莱克曾在德崇证券负责并购和企业融资。德崇破产后，他与曾经的同事一起创办阿波罗，利用对企业债务和资本结构的了解，寻找因融资困难、债务价格下跌而出现的收购机会。",
+  "oids": [
+    188,
+    198
+  ],
+  "other": [
+    "Drexel Burnham"
+  ],
+  "sources": [
+    {
+      "title": "Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1411494/000119312508077312/ds1.htm"
+    },
+    {
+      "title": "Apollo Announces Review of Significant Governance Enhancements as Part of Continued Evolutio…",
+      "url": "https://www.apollo.com/institutional/insights-news/pressreleases/2021/01/apollo-announces-review-of-significant-governance-enhancements-as-part-of-continued-evolution-and-institutionalization-of-the-firm-and-leadership-transition-211534651"
+    },
+    {
+      "title": "Marc Rowan Assumes Role of CEO of Apollo",
+      "url": "https://ir.apollo.com/_assets/_4a183041ff22f15d5404e90bf1c78608/apollo/news/2021-03-22_Marc_Rowan_Assumes_Role_of_CEO_of_105.pdf#page=1"
+    },
+    {
+      "title": "Apollo History",
+      "url": "https://www.apollo.com/aboutus/apollo-history"
+    },
+    {
+      "title": "Apollo Completes Merger with Athene and Finalizes Key Governance Enhancements | Apollo Globa…",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2022/01/apollo-completes-merger-with-athene-and-finalizes-key-governance-enhancements-120051006"
+    },
+    {
+      "title": "Marc Rowan Assumes Role of CEO of Apollo",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2021/03/marc-rowan-assumes-role-of-ceo-of-apollo-110105826"
+    },
+    {
+      "title": "阿波罗集团领导层履历",
+      "url": "https://www.apollo.com/aboutus/leadership-and-people/marc-rowan"
+    },
+    {
+      "title": "阿波罗管理层公告",
+      "url": "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing"
+    },
+    {
+      "title": "424B5: Prospectus [Rule 424(b)(5)] | Apollo Global Management, Inc. (APO)",
+      "url": "https://ir.apollo.com/sec-filings/content/0001193125-26-122935/d123366d424b5.htm"
+    },
+    {
+      "title": "Apollo · 2026 年第三季度业绩",
+      "url": "https://ir.apollo.com/_assets/_dd49f6fc137e85e84e61416ec83ee7ca/apollo/db/2247/22889/full_earnings_release/AGM_Earnings_Release_3Q%272026.pdf#page=7"
+    },
+    {
+      "title": "Drexel Burnham Lambert",
+      "url": "https://static.moaf.org/docs/Drexel%20Burnham%20Finding%20Aid.pdf#page=2"
+    },
+    {
+      "title": "Managing the Crisis: The FDIC and RTC Experience, Volume 1: History",
+      "url": "https://www.fdic.gov/resources/publications/managing-the-crisis/documents/managing-the-crisis.pdf#page=281"
+    },
+    {
+      "title": "Drexel Burnham Lambert emerges from bankruptcy - UPI Archives",
+      "url": "https://www.upi.com/Archives/1992/04/30/Drexel-Burnham-Lambert-emerges-from-bankruptcy/2736704606400/"
+    },
+    {
+      "title": "美国司法部 · 1989 年 9 月德崇证券案",
+      "url": "https://www.justice.gov/sites/default/files/usao/legacy/2010/10/12/usab3709.pdf#page=11"
+    },
+    {
+      "title": "It's Official: Drexel Burnham Is History - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1992-05-01-fi-1508-story.html"
+    },
+    {
+      "title": "The Private-Equity Diaries - Wharton Magazine",
+      "url": "https://magazine.wharton.upenn.edu/issues/winter-2012/the-private-equity-diaries/"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "DREXEL ENTERS GUILTY PLEAS - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1989/09/12/drexel-enters-guilty-pleas/a09648af-bb97-4e3b-9fe9-a178db95df45/"
+    }
+  ],
+  "timeline": [
+    [
+      "德崇时期",
+      "任董事总经理，主管并购组并共同负责公司融资部门。"
+    ],
+    [
+      "1990",
+      "与马克·罗文、约书亚·哈里斯等人创办阿波罗。"
+    ],
+    [
+      "2011",
+      "作为董事长兼 CEO 带领阿波罗走过上市阶段。"
+    ],
+    [
+      "2021.01",
+      "公司公布 CEO 继任安排。"
+    ],
+    [
+      "2021.03",
+      "罗文正式接任 CEO，布莱克卸下董事长职责。"
+    ]
+  ],
+  "works": [
+    [
+      "困境投资",
+      "在企业经营或债务出现压力时评估债权和股权的相对价值，参与企业重组及收购。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 公司公告",
+      "title": "阿波罗的 CEO 交接",
+      "desc": "对照 1 月公布的计划和 3 月实际生效的继任安排。",
+      "url": "https://ir.apollo.com/_assets/_4a183041ff22f15d5404e90bf1c78608/apollo/news/2021-03-22_Marc_Rowan_Assumes_Role_of_CEO_of_105.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "阿波罗联合创始人、前董事长兼 CEO",
+  "direct": 3
+}

@@ -1,0 +1,115 @@
+{
+  "id": 167,
+  "name": "Pure Software",
+  "zh": "软件开发工具商",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "开发工具",
+  "state": "并入",
+  "until": "1997",
+  "dead": false,
+  "changed": true,
+  "title": "把难以重现的程序错误变成产品",
+  "story": "程序有时运行数小时才会因错误使用内存而崩溃，工程师很难追溯最初的操作。Purify 在程序运行时记录内存访问，帮助团队定位问题。与版本管理公司 Atria 合并后，业务开始覆盖更长的软件开发流程，最终由 Rational 整合。",
+  "refs": [
+    {
+      "title": "Pure Software | IT History Society",
+      "url": "https://ithistory.org/companies/pure-software"
+    },
+    {
+      "title": "Rational Commits to Pure Atria Merger",
+      "url": "https://www.channelweb.co.uk/news/1871396/rational-commits-pure-atria-merger"
+    },
+    {
+      "title": "Pure Software",
+      "url": "https://en.wikipedia.org/wiki/Pure_Software"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Dr. Dobb’s · 1993 年 9 月的性能分析工具",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/DDJ/1993/9309/9309q/9309q.htm"
+    },
+    {
+      "title": "Dr. Dobb’s · 1994 年 9 月新产品报道",
+      "url": "https://jacobfilipp.com/DrDobbs/articles/CUJ/1994/9409/newprod/newprod.htm"
+    },
+    {
+      "title": "Netflix's 20th Anniversary Is Nice, But It Doesn't Matter | WIRED",
+      "url": "https://www.wired.com/story/netflix-20th-anniversary/"
+    }
+  ],
+  "links": [
+    166,
+    17
+  ],
+  "metric": "1996 年 · 与 Atria 合并",
+  "cast": [
+    {
+      "slug": "reed-hastings",
+      "kind": "^",
+      "role": "联合创始人、CEO，管理公司从单一工具起步到上市和两次并购。"
+    },
+    {
+      "slug": "raymond-peck",
+      "kind": "^",
+      "role": "联合创始人，参与构建早期软件调试工具业务。"
+    },
+    {
+      "slug": "mark-box",
+      "kind": "^",
+      "role": "创始团队成员，参与产品和早期公司的建立。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1991.10",
+      "text": "哈斯廷斯与雷蒙德·佩克、马克·博克斯创办 Pure Software，主打内存调试工具。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1993.09",
+      "text": "《Dr. Dobb’s》介绍新工具 Quantify，可以量出程序各部分消耗的时间。开发者既能找内存错误，也能定位哪段程序拖慢了运行。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1994.09",
+      "text": "Quantify 进入惠普的 SoftBench 开发环境，团队尝试把性能分析嵌入工程师已经在使用的工具。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "公司上市，为扩展产品和并购筹集资金。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "与 Atria Software 合并为 Pure Atria，把测试与版本管理放到一个产品组合中。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1997.08",
+      "text": "Rational Software 收购 Pure Atria，哈斯廷斯随后与伦道夫创办奈飞。",
+      "refs": [
+        2,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": 264,
+  "name": "Hansa Market",
+  "zh": "汉萨市场",
+  "other": [],
+  "hub": "abyss",
+  "city": "荷兰与德国",
+  "field": "非法交易平台",
+  "state": "查封",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "两次关闭为何相隔数日",
+  "story": "Hansa 与 AlphaBay 是相互独立的非法市场。荷兰与德国方面在另一平台关停前已经开展调查，因此看到了非法交易随用户迁移的过程。官方材料没有完整公开两名被指经营者的身份，人物图只列具名的公开案件相关人。",
+  "refs": [
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "Ondergrondse Hansa Market overgenomen en neergehaald | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2017/07/20/ondergrondse-hansa-market-overgenomen-en-neergehaald"
+    },
+    {
+      "title": "Tot 20 maanden cel voor verkopers drugs via darkweb | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2019/01/15/tot-20-maanden-cel-voor-verkopers-drugs-via-darkweb"
+    },
+    {
+      "title": "How Dutch Police Took Over Hansa, a Top Dark Web Market | WIRED",
+      "url": "https://www.wired.com/story/hansa-dutch-police-sting-operation/"
+    },
+    {
+      "title": "Straffen tot 5 jaar voor drugshandel via Darkweb | Rechtspraak",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-rotterdam/nieuws/2019/07/straffen-tot-5-jaar-voor-drugshandel-via-darkweb"
+    }
+  ],
+  "links": [
+    259
+  ],
+  "metric": "2017 年 7 月 20 日 · 联合执法方公布关停",
+  "cast": [
+    {
+      "slug": "rob-wainwright",
+      "kind": "?",
+      "role": "欧洲刑警组织时任执行主任，在联合发布会上说明两项行动的协作关系。"
+    },
+    {
+      "slug": "julian-king",
+      "kind": "?",
+      "role": "时任欧盟安全联盟委员，就这次联合执法的跨境协调发表公开说明。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2016",
+      "text": "欧洲刑警组织将有关 Hansa 的线索移交荷兰方面，多国调查展开。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.06",
+      "text": "两名涉嫌管理平台的人员在德国被捕，荷兰司法部门接管市场。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "AlphaBay 下线后，Hansa 出现大量新增用户。7 月 20 日，执法方宣布关闭市场。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2018.04",
+      "text": "荷兰警方在后续调查中逮捕涉嫌通过该平台销售毒品的人员。平台关闭后，个案调查仍在推进。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019.01",
+      "text": "荷兰检方公布兹沃勒法院对三名被告的判罚。该案处理的是卖方的行为。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019.07",
+      "text": "鹿特丹法院另行通报经 Hansa 销售毒品的案件，最高刑期为五年。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

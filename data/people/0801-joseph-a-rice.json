@@ -1,0 +1,92 @@
+{
+  "slug": "joseph-a-rice",
+  "name": "Joseph A. Rice",
+  "zh": "约瑟夫·赖斯",
+  "role": "时任欧文董事长，先抵制纽约银行收购，后同意停止诉讼并接受修订方案。",
+  "org": "Irving Trust",
+  "orgZh": "欧文信托",
+  "field": "商业银行与信托",
+  "hub": "纽约",
+  "summary": "赖斯以欧文银行董事长身份，经历了美国银行业一场罕见的敌意接管。董事会先认为报价过低，诉诸法律和反收购措施。收购方持续施压，又没有更合适的买家出现，他最终宣布撤下防御，董事会接受修订方案。",
+  "oids": [
+    199
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "IRVING TRUST REJECTS BUYOUT BY BANK OF NEW YORK CO. - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1987/10/10/irving-trust-rejects-buyout-by-bank-of-new-york-co/a1fdd069-2bab-4e93-9b6b-5a8a71f01a6e/"
+    },
+    {
+      "title": "Irving Accepts Bank of N.Y. Merger Offer : $1.48-Billion Deal Ends Bitter Yearlong Feud - Lo…",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-10-08-fi-3173-story.html"
+    },
+    {
+      "title": "Irving Bank Corp., which has resisted an... - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-06-14-fi-4323-story.html"
+    },
+    {
+      "title": "1 Wall Street Building (originally Irving Trust Company Building, now The Bank of New York B…",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2029.pdf#page=11"
+    },
+    {
+      "title": "合众国际社 UPI · 纽约银行与欧文信托完成合并",
+      "url": "https://www.upi.com/Archives/1989/10/09/Bank-of-New-York-Irving-merger-completed/2762623908800/"
+    },
+    {
+      "title": "Goldman Sachs’ David Solomon: Taking a “Very Closed, Very Private” Company into the Modern W…",
+      "url": "https://www.gsb.stanford.edu/insights/goldman-sachs-david-solomon-taking-very-closed-very-private-company-modern-world"
+    },
+    {
+      "title": "Obituary — J. Carter Bacot | SGB Media Online",
+      "url": "https://sgbonline.com/obituary-j-carter-bacot/"
+    },
+    {
+      "title": "纽约梅隆银行 · 1988 年的欧文信托交易",
+      "url": "https://www.bny.com/assets/corporate/documents/pdf/240-history-timeline.pdf#page=22"
+    },
+    {
+      "title": "J. Bacot Obituary (2005) - New York, NY - New York Times",
+      "url": "https://www.legacy.com/us/obituaries/nytimes/name/j-bacot-obituary?id=33038033"
+    }
+  ],
+  "timeline": [
+    [
+      "1987",
+      "拒绝纽约银行约 14 亿美元的现金加股票报价。"
+    ],
+    [
+      "1988.06",
+      "在致纽约银行董事长贝科特的信中回应收购争议。"
+    ],
+    [
+      "1988",
+      "当年宣布停止诉讼和反收购措施。"
+    ],
+    [
+      "随后",
+      "董事会通过约 14.8 亿美元的合并方案。"
+    ]
+  ],
+  "works": [
+    [
+      "收购谈判",
+      "对照最初报价、双方通信和最终交易，可以看到董事会如何在独立经营与合并条件之间调整立场。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1988 · 并购报道",
+      "title": "Irving Accepts Bank of N.Y. Merger Offer",
+      "desc": "从董事会最终表决回看持续近一年的争夺与 14.8 亿美元的方案。",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-10-08-fi-3173-story.html",
+      "together": [
+        "j-carter-bacot"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "欧文银行公司前董事长",
+  "direct": 3
+}

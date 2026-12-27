@@ -1,0 +1,160 @@
+{
+  "slug": "ion-stoica",
+  "name": "Ion Stoica",
+  "zh": "伊翁·斯托伊卡",
+  "role": "伯克利分布式系统学者，联合创始人兼执行董事长，连接学术项目和商业团队。",
+  "org": "Databricks",
+  "orgZh": "Databricks 数据平台",
+  "field": "数据与人工智能",
+  "hub": "旧金山",
+  "summary": "伊翁·斯托伊卡长期在加州大学伯克利分校研究分布式系统，参与过 Chord、Mesos、Spark 和 Ray。他也共同创办了三家企业，把视频质量监测、大规模数据处理和人工智能工作负载调度分别带入商业场景。",
+  "oids": [
+    282
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ion Stoica | USENIX",
+      "url": "https://www.usenix.org/conference/icac14/speaker-or-organizer/ion-stoica-university-california-berkeley"
+    },
+    {
+      "title": "Ion Stoica | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/stoica.html"
+    },
+    {
+      "title": "Dominant Resource Fairness: Fair Allocation of Multiple Resource Types",
+      "url": "https://www.usenix.org/conference/nsdi11/dominant-resource-fairness-fair-allocation-multiple-resource-types"
+    },
+    {
+      "title": "Resilient Distributed Datasets: A {Fault-Tolerant} Abstraction for {In-Memory} Cluster Computing",
+      "url": "https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia"
+    },
+    {
+      "title": "Ray: A Distributed Framework for Emerging {AI} Applications",
+      "url": "https://www.usenix.org/conference/osdi18/presentation/moritz"
+    },
+    {
+      "title": "{GraphX}: Graph Processing in a Distributed Dataflow Framework",
+      "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/gonzalez"
+    },
+    {
+      "title": "Databricks Founders - Company Overview | Databricks",
+      "url": "https://www.databricks.com/company/founders"
+    },
+    {
+      "title": "Who invented the lakehouse? | Databricks",
+      "url": "https://answers.databricks.com/who-invented-the-lakehouse"
+    },
+    {
+      "title": "Databricks Unveils Apache Spark-Based Cloud Platform; Announces Series B Funding | Databrick…",
+      "url": "https://www.databricks.com/blog/2014/06/30/databricks-unveils-spark-based-cloud-platform.html"
+    },
+    {
+      "title": "What open-source projects did Databricks create? (Spark, Delta Lake, MLflow, Unity Catalog O…",
+      "url": "https://answers.databricks.com/open-source-projects-databricks-create-spark-delta-lake"
+    },
+    {
+      "title": "Matei Zaharia | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/matei-zaharia"
+    },
+    {
+      "title": "Databricks Open Sources Delta Lake for Data Lake Reliability",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-open-sources-delta-lake-for-data-lake-reliability"
+    },
+    {
+      "title": "Databricks Completes Acquisition of MosaicML - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    },
+    {
+      "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+      "title": "Reynold Xin | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/reynold-xin"
+    },
+    {
+      "title": "Matei Zaharia | Bakar Computational Biomedicine Initiative",
+      "url": "https://bcbi.berkeley.edu/people/matei-zaharia"
+    },
+    {
+      "title": "Matei Zaharia awarded ACM Prize in Computing for contributions to data systems, enabling AI…",
+      "url": "https://cdss.berkeley.edu/news/matei-zaharia-awarded-acm-prize-computing-contributions-data-systems-enabling-ai"
+    }
+  ],
+  "timeline": [
+    [
+      "2000",
+      "获得计算机领域博士学位。"
+    ],
+    [
+      "2006",
+      "共同创立视频数据企业 Conviva。"
+    ],
+    [
+      "2011",
+      "参与发表多资源公平分配研究。"
+    ],
+    [
+      "2012",
+      "与扎哈里亚等发表 Spark 数据抽象的基础论文。"
+    ],
+    [
+      "2013",
+      "联合创办 Databricks。"
+    ],
+    [
+      "2014",
+      "参与 GraphX 研究。"
+    ],
+    [
+      "2018",
+      "与团队在 OSDI 发表 Ray 系统论文。"
+    ],
+    [
+      "2019",
+      "联合创办围绕 Ray 提供服务的 Anyscale。"
+    ]
+  ],
+  "works": [
+    [
+      "Ray",
+      "将计算任务与持续持有状态的执行单元放在同一框架中，适应需要反复交互的人工智能应用。"
+    ],
+    [
+      "实验室研究",
+      "主持伯克利 Sky Lab，研究云平台和人工智能系统如何管理计算资源。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · OSDI",
+      "title": "Ray · 面向新型人工智能应用的分布式框架",
+      "desc": "从动态任务依赖和有状态计算出发，重新安排分布式执行。",
+      "url": "https://www.usenix.org/conference/osdi18/presentation/moritz",
+      "together": []
+    },
+    {
+      "type": "2011 · NSDI",
+      "title": "主导资源公平分配",
+      "desc": "把集群调度问题放到多个资源维度下研究。",
+      "url": "https://www.usenix.org/conference/nsdi11/dominant-resource-fairness-fair-allocation-multiple-resource-types",
+      "together": [
+        "ali-ghodsi",
+        "matei-zaharia"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "卡内基梅隆大学博士。",
+  "headline": "伯克利教授、Databricks 联合创始人兼执行董事长",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ion_Stoica_by_Glenn_Ricart.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "Glenn Ricart"
+  },
+  "pic": "portraits/ion-stoica.jpg"
+}

@@ -1,0 +1,359 @@
+{
+  "id": 17,
+  "name": "IBM",
+  "zh": "国际商业机器公司",
+  "other": [],
+  "hub": "valley",
+  "city": "阿蒙克",
+  "field": "企业软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从出售设备到接管企业计算任务",
+  "story": "打孔卡、计时器和衡器有一个共同客户，都是需要处理大规模记录的组织。IBM 把这批关系延伸到大型机，靠兼容平台保护客户的软件投资。硬件利润被压缩后，它又依靠服务、软件与混合云经营相同的客户群。",
+  "refs": [
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "links": [
+    51,
+    47,
+    280,
+    46,
+    54,
+    190,
+    167,
+    227,
+    59,
+    97,
+    277,
+    5
+  ],
+  "metric": "1964 年 · System/360 发布",
+  "cast": [
+    {
+      "slug": "thomas-j-watson-sr",
+      "kind": "!",
+      "role": "早期领导人，组织销售和服务体系，把制表设备业务发展到全球。"
+    },
+    {
+      "slug": "lou-gerstner",
+      "kind": "!",
+      "role": "1993 年起主持公司转型，以大型企业的整体技术需求重组资源。"
+    },
+    {
+      "slug": "arvind-krishna",
+      "kind": "*",
+      "role": "推动 Red Hat 收购，出任 CEO 后将混合云和人工智能作为重点。"
+    },
+    {
+      "slug": "lisa-su",
+      "kind": "-",
+      "role": "从半导体器件与制程研究做起，后来负责研发管理。"
+    },
+    {
+      "slug": "tim-cook",
+      "kind": "-",
+      "role": "曾在个人电脑业务中负责制造与供应运营，后来转向苹果。"
+    },
+    {
+      "slug": "peter-brown",
+      "kind": "-",
+      "role": "在沃森研究中心从事语音识别与机器翻译研究。"
+    },
+    {
+      "slug": "robert-mercer",
+      "kind": "-",
+      "role": "参与统计语言处理，与布朗等人合著机器翻译论文。"
+    },
+    {
+      "slug": "steven-scheer",
+      "kind": "-",
+      "role": "在菲什基尔从事 90 纳米和 65 纳米芯片图形化技术研发。"
+    },
+    {
+      "slug": "chuck-del-prado",
+      "kind": "-",
+      "role": "在 IBM 荷兰公司从事市场销售与全球客户管理，任职七年多。"
+    },
+    {
+      "slug": "hasso-plattner",
+      "kind": "-",
+      "role": "1968 年加入 IBM 德国曼海姆团队，开发企业应用程序，1972 年参与创办 SAP。"
+    },
+    {
+      "slug": "dietmar-hopp",
+      "kind": "-",
+      "role": "1966 年起任系统顾问，参与化工厂的订单和发货流程改造，在客户项目中形成了通用软件的想法。"
+    },
+    {
+      "slug": "klaus-tschira",
+      "kind": "%",
+      "role": "曾在 IBM 工作，1972 年与四位同事创办 SAP，参与开发实时企业软件。"
+    },
+    {
+      "slug": "hans-werner-hector",
+      "kind": "-",
+      "role": "数学专业毕业后进入 IBM 曼海姆团队，1972 年与四位同事共创 SAP。"
+    },
+    {
+      "slug": "claus-wellenreuther",
+      "kind": "%",
+      "role": "曾任职 IBM，后来参与创办 SAP 与 DCW，长期围绕 IBM 平台开发财务会计软件。"
+    },
+    {
+      "slug": "john-chambers",
+      "kind": "-",
+      "role": "1976 至 1982 年在 IBM 任职，随后进入王安电脑和思科。"
+    },
+    {
+      "slug": "thierry-cruanes",
+      "kind": "-",
+      "role": "曾在 IBM 欧洲应用数学中心从事约七年的数据挖掘研究。"
+    },
+    {
+      "slug": "sualeh-asif",
+      "kind": "-",
+      "role": "曾经在 IBM Watson 机器学习团队参与翻译方向的工作。"
+    },
+    {
+      "slug": "donato-lucia",
+      "kind": "-",
+      "role": "在 IBM 从事工程工作，后来负责 Revolut 的银行系统与全球技术团队。"
+    },
+    {
+      "slug": "lei-chen",
+      "kind": "-",
+      "role": "在美国期间曾在 IBM 实习，后来担任拼多多首席技术官。"
+    },
+    {
+      "slug": "lynn-martin",
+      "kind": "-",
+      "role": "职业生涯从 IBM 全球服务部门开始，随后进入交易、清算和数据服务行业。"
+    },
+    {
+      "slug": "guibert-englebienne",
+      "kind": "-",
+      "role": "创办 Globant 前在 IBM 从事科研工作。"
+    },
+    {
+      "slug": "johny-srouji",
+      "kind": "-",
+      "role": "在进入苹果前担任处理器设计与开发的高级职务。"
+    },
+    {
+      "slug": "jeff-williams",
+      "kind": "-",
+      "role": "在 IBM 担任工程与运营职务，1998 年转至苹果负责全球采购。"
+    },
+    {
+      "slug": "jeff-jaffe",
+      "kind": "-",
+      "role": "从沃森研究中心的研究工作起步，后来担任系统与软件研究副总裁。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1911",
+      "text": "多家设备公司合并成立 CTR。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1924",
+      "text": "在老托马斯·沃森领导下采用 IBM 名称，扩大面向企业的制表业务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1964",
+      "text": "推出 System/360，不同规模的机器可以共享架构和程序。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "IBM PC 面市，开放的配套市场迅速形成兼容机产业。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "郭士纳上任，保留综合公司的结构，加强服务和系统集成。",
+      "refs": [
+        33
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "将个人电脑业务出售给联想，调整硬件重心。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019.07.09",
+      "text": "以约 340 亿美元收购 Red Hat。通过企业开源软件，客户可以把应用部署在自己的机房和不同厂商的云平台。",
+      "refs": [
+        28,
+        29
+      ]
+    },
+    {
+      "date": "2021.11.03",
+      "text": "向股东分配 Kyndryl 股份，拆出托管基础设施服务业务。每持有五股 IBM 股票可获一股 Kyndryl。",
+      "refs": [
+        30
+      ]
+    },
+    {
+      "date": "2026.03.17",
+      "text": "完成收购数据流平台 Confluent。企业应用可以在事件发生时读取更新，减少等待批量同步的时间。",
+      "refs": [
+        31
+      ]
+    },
+    {
+      "date": "2026.10.21",
+      "text": "披露第三季度营收 171 亿美元，同比增长 5%。按报告货币计算，软件收入增长 8%，咨询收入持平。",
+      "refs": [
+        32
+      ]
+    }
+  ]
+}

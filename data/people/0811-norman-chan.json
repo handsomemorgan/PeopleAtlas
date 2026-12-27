@@ -1,0 +1,118 @@
+{
+  "slug": "norman-chan",
+  "name": "Norman Chan",
+  "zh": "陈德霖",
+  "role": "第二任总裁，任内启动转数快，推进人民币业务基础设施。",
+  "org": "Hong Kong Monetary Authority",
+  "orgZh": "香港金融管理局",
+  "field": "货币与银行监管",
+  "hub": "香港",
+  "summary": "陈德霖在金管局成立时参与储备管理与对外联系，后来以总裁身份推动香港的支付基础设施更新。转数快让市民在不同银行和电子钱包之间转账，虚拟银行牌照则让没有传统分行网络的机构进入银行市场。",
+  "oids": [
+    209
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "香港金融服务业的领航者——陈德霖博士 | CUHK in Focus",
+      "url": "https://www.focus.cuhk.edu.hk/sc/20231122/%E9%A6%99%E6%B8%AF%E9%87%91%E8%9E%8D%E6%9C%8D%E5%8A%A1%E4%B8%9A%E7%9A%84%E9%A2%86%E8%88%AA%E8%80%85-%E9%99%88%E5%BE%B7%E9%9C%96%E5%8D%9A%E5%A3%AB/033-sc/"
+    },
+    {
+      "title": "簡達恆先生負責所有銀行政策及監管的事務。簡達",
+      "url": "https://www.hkma.gov.hk/media/gb_chi/publications-and-research/annual-report/2000/ch04.pdf#page=2"
+    },
+    {
+      "title": "香港金融管理局 - 金管局歡迎陳德霖先生獲委任為金管局下任總裁",
+      "url": "https://www.hkma.gov.hk/chi/news-and-media/press-releases/2009/07/20090717-5/"
+    },
+    {
+      "title": "香港金融管理局 - 启动快速支付系统「转数快」",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180917-3/"
+    },
+    {
+      "title": "香港金融管理局 - 常见问题",
+      "url": "https://www.hkma.gov.hk/gb_chi/smart-consumers/frequently-asked-questions/banking/q/1/"
+    },
+    {
+      "title": "Hong Kong Monetary Authority - The HKMA",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/"
+    },
+    {
+      "title": "香港金融管理局总裁履历",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/the-chief-executives-committee/"
+    },
+    {
+      "title": "香港特区政府2019年委任公告",
+      "url": "https://www.info.gov.hk/gia/general/201907/25/P2019072500643.htm"
+    },
+    {
+      "title": "香港特区政府2024年再度委任公告",
+      "url": "https://www.info.gov.hk/gia/general/202407/26/P2024072600197.htm"
+    },
+    {
+      "title": "二零零二年年報摘錄",
+      "url": "https://www.hkma.gov.hk/media/chi/publications-and-research/annual-report/2002/Summary_c.pdf#page=10"
+    },
+    {
+      "title": "香港金融管理局 - 「转数快」开通仪式",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2018/09/20180928-3/"
+    },
+    {
+      "title": "香港金融管理局 - 金管局推进Ensemble项目试行阶段 透过代币化央行货币实现24/7结算",
+      "url": "https://www.hkma.gov.hk/gb_chi/news-and-media/press-releases/2026/11/20261102-5/"
+    }
+  ],
+  "timeline": [
+    [
+      "1976",
+      "从香港中文大学毕业，加入政府任政务主任。"
+    ],
+    [
+      "1993",
+      "加入金管局，任助理总裁。"
+    ],
+    [
+      "1996",
+      "升任副总裁，分管储备管理及对外关系等事务。"
+    ],
+    [
+      "2009",
+      "接任金管局总裁。"
+    ],
+    [
+      "2018",
+      "任内推出快速支付系统转数快。"
+    ],
+    [
+      "2019",
+      "卸任，此后参与金融科技创业。"
+    ]
+  ],
+  "works": [
+    [
+      "智慧银行",
+      "推动跨行实时支付基础设施建设，并在任期内发出八个虚拟银行牌照。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物访谈 · 香港中文大学",
+      "title": "香港金融服务业的领航者",
+      "desc": "陈德霖回顾从政府部门到金管局、再到金融科技创业的经历。",
+      "url": "https://www.focus.cuhk.edu.hk/sc/20231122/%E9%A6%99%E6%B8%AF%E9%87%91%E8%9E%8D%E6%9C%8D%E5%8A%A1%E4%B8%9A%E7%9A%84%E9%A2%86%E8%88%AA%E8%80%85-%E9%99%88%E5%BE%B7%E9%9C%96%E5%8D%9A%E5%A3%AB/033-sc/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "香港中文大学崇基学院社会学专业。",
+  "headline": "香港金融管理局第二任总裁",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Norman_Chan.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "LinePost線報"
+  },
+  "pic": "portraits/norman-chan.jpg"
+}

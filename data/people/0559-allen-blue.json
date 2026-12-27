@@ -1,0 +1,451 @@
+{
+  "slug": "allen-blue",
+  "name": "Allen Blue",
+  "zh": "艾伦·布卢",
+  "role": "联合创始人，参与职业社交产品设计，曾负责产品管理和经济图谱工作。",
+  "org": "LinkedIn",
+  "orgZh": "领英",
+  "field": "职业网络",
+  "hub": "森尼韦尔",
+  "summary": "布卢进入互联网行业前在斯坦福讲授舞台设计。在 SocialNet 和 PayPal 做过产品后，他与老同事共同创办领英。早期设计的重点是如何建立职业联系，后来的经济图谱则把成员、技能和岗位放在一起，研究劳动力需求如何变化。",
+  "oids": [
+    171,
+    9,
+    79,
+    191
+  ],
+  "other": [
+    "Stanford University",
+    "PayPal",
+    "SocialNet"
+  ],
+  "sources": [
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "领英经济图谱 · 艾伦·布卢在达沃斯谈绿色技能",
+      "url": "https://www.linkedin.com/posts/linkedin-economic-graph_greenskills-greeneconomy-davos2023-activity-7023721179592998912-x77j"
+    },
+    {
+      "title": "LinkedIn is the world's largest professi",
+      "url": "https://press.linkedin.com/content/dam/press/docs/linkedin-company-fact-sheet-12-08-16.pdf#page=1"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Reid Hoffman - MIT Initiative on the Digital Economy",
+      "url": "https://ide.mit.edu/people/reid-hoffman/"
+    },
+    {
+      "title": "Ryan Roslansky to become CEO and Jeff Weiner to move into Executive Chairman role on June 1",
+      "url": "https://news.linkedin.com/2020/february/ryan-roslansky-to-become-ceo-june-1"
+    },
+    {
+      "title": "Ryan Roslansky Bio",
+      "url": "https://news.linkedin.com/about-us/ryan-roslansky-bio"
+    },
+    {
+      "title": "Leadership News",
+      "url": "https://news.linkedin.com/2026/leadership-news"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "LinkedIn turns 20: An oral history of an unlikely champion - Fast Company Middle East | The…",
+      "url": "https://fastcompanyme.com/technology/linkedin-turns-20-an-oral-history-of-an-unlikely-champion/"
+    },
+    {
+      "title": "Allen Blue | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue"
+    },
+    {
+      "title": "All Time Speakers -> Jean-Luc Vaillant",
+      "url": "https://jaoo.dk/gotocon-common-content/archives/alltimespeakers/show_speaker.jsp?OID=661"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Microsoft Cloud strength highlights second quarter results - Source",
+      "url": "https://news.microsoft.com/source/2017/01/26/microsoft-cloud-strength-highlights-second-quarter-results-2/"
+    },
+    {
+      "title": "领英 · 2027 财年第一季度业务进展",
+      "url": "https://news.linkedin.com/2026/October/q1-business-highlights"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    },
+    {
+      "title": "PayPal — Milestones",
+      "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/global/shared/global/media-resources/documents/milestones.pdf#page=1"
+    },
+    {
+      "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+    },
+    {
+      "title": "How the 'PayPal Mafia' redefined success in Silicon Valley - TechRepublic",
+      "url": "https://www.techrepublic.com/article/how-the-paypal-mafia-redefined-success-in-silicon-valley/"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    },
+    {
+      "title": "PayPal, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W. Dorman…",
+      "url": "https://about.pypl.com/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Roelof Botha, MBA ’00 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/roelof-botha-mba-00"
+    },
+    {
+      "title": "Russ Simmons | Siebel School of Computing and Data Science | Illinois",
+      "url": "https://siebelschool.illinois.edu/about/awards/alumni-awards/alumni-awards-past-recipients/russ-simmons"
+    },
+    {
+      "title": "PayPal Holdings, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W…",
+      "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Kevin Hartz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/kevin-hartz"
+    },
+    {
+      "title": "Howery Kenneth A. - Kingdom of Sweden - February 2019 - United States Department of State",
+      "url": "https://2017-2021.state.gov/howery-kenneth-a-kingdom-of-sweden-february-2019/"
+    },
+    {
+      "title": "Nosek, Luke | Electrical & Computer Engineering | Illinois",
+      "url": "https://ece.illinois.edu/alumni/awards/yaaa/11-nosek"
+    },
+    {
+      "title": "PayPal · 2026 年第三季度支付总额与活跃账户",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm"
+    },
+    {
+      "title": "David Marcus Stepping Down as Head of eBay Inc.'s PayPal Business - eBay Inc.",
+      "url": "https://investors.ebayinc.com/investor-news/press-release-details/2014/David-Marcus-Stepping-Down-as-Head-of-eBay-Incs-PayPal-Business/default.aspx"
+    },
+    {
+      "title": "Reid Hoffman | Academy of Achievement",
+      "url": "https://achievement.org/achiever/reid-hoffman/"
+    },
+    {
+      "title": "How I Did It: Reid Hoffman of LinkedIn",
+      "url": "https://www.inc.com/magazine/20090501/how-i-did-it-reid-hoffman-of-linkedin.html"
+    },
+    {
+      "title": "Masters of Scale: In a crisis, steer toward the emerging opportunities: Reid’s 2020 Commence…",
+      "url": "https://mastersofscale.com/commencement-2020/"
+    },
+    {
+      "title": "MatchNet.com makes profit pledge | Online dating | The Guardian",
+      "url": "https://www.theguardian.com/media/2001/jan/11/newmedia.internet"
+    },
+    {
+      "title": "Reid Hoffman: The network philosopher | WIRED",
+      "url": "https://www.wired.com/story/reid-hoffman-network-philosopher/"
+    },
+    {
+      "title": "Reid Hoffman | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reid-hoffman/"
+    },
+    {
+      "title": "20140306_rapport_Tariq_KRIM",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/144000190.pdf#page=50"
+    },
+    {
+      "title": "MatchNet · 公司年报中的 SocialNet 换股条款",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/03628907/filing-history/NDU1ODA5ODNhZGlxemtjeA/document#page=16"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "毕业于斯坦福大学，曾在校讲授舞台设计。"
+    ],
+    [
+      "其后",
+      "任 SocialNet 产品设计总监，参与早期线上关系匹配产品。"
+    ],
+    [
+      "创办领英前",
+      "在 PayPal 设计探索性产品和营销项目。"
+    ],
+    [
+      "2002–2003",
+      "与霍夫曼等人筹建 LinkedIn，产品于 2003 年上线。"
+    ],
+    [
+      "其后",
+      "任产品管理副总裁，主管群组、新闻、动态和沟通等功能。"
+    ],
+    [
+      "2023.01",
+      "在达沃斯介绍领英关于绿色技能需求的研究。"
+    ]
+  ],
+  "works": [
+    [
+      "经济图谱",
+      "利用职业档案和招聘数据观察岗位与技能之间的关系。"
+    ],
+    [
+      "绿色技能",
+      "研究可持续发展相关技能在传统行业中的渗透，讨论培训内容和劳动力需求如何衔接。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 会议发言",
+      "title": "绿色技能如何进入传统岗位",
+      "desc": "领英经济图谱团队整理布卢在达沃斯介绍的数据和发言入口。",
+      "url": "https://www.linkedin.com/posts/linkedin-economic-graph_greenskills-greeneconomy-davos2023-activity-7023721179592998912-x77j",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学毕业。",
+  "focus": "职业社交、劳动力数据",
+  "headline": "领英联合创始人、产品负责人",
+  "direct": 3
+}

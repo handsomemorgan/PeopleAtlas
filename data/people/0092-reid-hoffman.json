@@ -1,0 +1,88 @@
+{
+  "name": "Reid Hoffman",
+  "zh": "里德·霍夫曼",
+  "hub": "硅谷",
+  "org": "Greylock",
+  "orgZh": "格雷洛克",
+  "role": "合伙人、LinkedIn 联合创始人",
+  "field": "风险投资",
+  "summary": "他从社交产品创业转向职业网络与早期投资，持续研究人际连接如何加快公司增长。",
+  "education": "斯坦福大学符号系统学士，牛津大学哲学硕士。",
+  "focus": "曾在苹果和富士通工作，随后创办 SocialNet，在 PayPal 负责外部合作。创建 LinkedIn 后，围绕简历、招聘和职业信任建立网络，后来又参与发起 Inflection AI。",
+  "timeline": [
+    [
+      "1997",
+      "创办 SocialNet。"
+    ],
+    [
+      "2002",
+      "共同创办 LinkedIn。"
+    ],
+    [
+      "2009",
+      "加入 Greylock。"
+    ],
+    [
+      "2016",
+      "微软收购 LinkedIn。"
+    ],
+    [
+      "2022",
+      "参与创立 Inflection AI。"
+    ]
+  ],
+  "works": [
+    [
+      "LinkedIn",
+      "将个人履历和职业关系转化为招聘及商务服务。"
+    ],
+    [
+      "《闪电式扩张》",
+      "与 Chris Yeh 合著，讨论何时值得用经营效率换取成长速度。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "Reid Hoffman | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reid-hoffman/"
+    },
+    {
+      "title": "维基百科 · 里德·霍夫曼生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Reid_Hoffman"
+    }
+  ],
+  "other": [
+    "Apple",
+    "Fujitsu",
+    "SocialNet",
+    "PayPal",
+    "LinkedIn",
+    "Inflection AI",
+    "Microsoft"
+  ],
+  "slug": "reid-hoffman",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "U.S. Secretary of Defense",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/reid-hoffman.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    189,
+    46,
+    190,
+    191,
+    79,
+    171,
+    192,
+    51
+  ],
+  "photo": null
+}

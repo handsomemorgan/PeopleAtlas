@@ -1,0 +1,94 @@
+{
+  "name": "Lisa Su",
+  "zh": "苏姿丰",
+  "hub": "硅谷",
+  "org": "AMD",
+  "orgZh": "超威半导体",
+  "role": "董事长兼首席执行官",
+  "field": "半导体",
+  "summary": "她在 AMD 重建高性能处理器产品路线，让公司重新进入大型服务器和高性能计算市场。",
+  "education": "麻省理工学院电气工程学士、硕士和博士。",
+  "focus": "早期在 IBM 从事半导体器件和制造技术研究，后在飞思卡尔负责网络与多媒体业务。进入 AMD 后集中资源开发通用处理器和图形计算产品，并通过并购把可编程计算能力纳入产品线。",
+  "timeline": [
+    [
+      "1995",
+      "加入 IBM，从器件研究逐步转向研发管理。"
+    ],
+    [
+      "2012",
+      "加入 AMD，负责全球业务部门。"
+    ],
+    [
+      "2014",
+      "出任 AMD 首席执行官。"
+    ],
+    [
+      "2017",
+      "基于 Zen 的 Ryzen 和 EPYC 面世。"
+    ],
+    [
+      "2022",
+      "AMD 完成对赛灵思的收购。"
+    ],
+    [
+      "2026.11",
+      "AMD 完成对 World Labs 的收购，引入李飞飞团队的空间智能研究能力。"
+    ]
+  ],
+  "works": [
+    [
+      "Zen",
+      "以共享架构分别服务个人电脑与数据中心，缩短跨产品线研发距离。"
+    ],
+    [
+      "Instinct",
+      "面向科学计算和人工智能的加速器产品，与 ROCm 软件配套。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "AMD｜完成收购 World Labs",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "Dr. Lisa Su - AMD Chair and Chief Executive Officer",
+      "url": "https://www.amd.com/en/corporate/leadership/lisa-su.html"
+    },
+    {
+      "title": "AMD CEO Lisa Su Receives National Medal of Science - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/lisa-su-national-medal-science/"
+    },
+    {
+      "title": "AMD｜苏姿丰出任总裁兼首席执行官",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer"
+    },
+    {
+      "title": "维基百科 · 苏姿丰生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Lisa_Su"
+    }
+  ],
+  "other": [
+    "IBM",
+    "Freescale Semiconductor",
+    "Texas Instruments"
+  ],
+  "slug": "lisa-su",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:SXSW-2024-alih-OB7A0861-Lisa_Su.jpg",
+    "license": "CC BY 4.0",
+    "by": "Fuzheado",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/lisa-su.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    1,
+    17,
+    18,
+    19,
+    38,
+    220
+  ],
+  "photo": null
+}

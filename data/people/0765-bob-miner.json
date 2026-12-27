@@ -1,0 +1,138 @@
+{
+  "slug": "bob-miner",
+  "name": "Bob Miner",
+  "zh": "鲍勃·迈纳",
+  "role": "创始团队中的技术负责人，领导早期关系数据库产品的实现。",
+  "org": "Oracle",
+  "orgZh": "甲骨文",
+  "field": "数据库与云服务",
+  "hub": "奥斯汀 · 硅谷起家",
+  "summary": "鲍勃·迈纳主管甲骨文早期数据库的设计与研发。与负责客户和商业谈判的合伙人搭档，他把关系模型和 SQL 实现为可安装的软件，随后带领工程团队让产品适应更多计算机系统。",
+  "oids": [
+    277
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bob Miner | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/bob-miner/"
+    },
+    {
+      "title": "What Happened to the Co-Founders of Oracle?: DOAG e.V.",
+      "url": "https://www.doag.org/en/home/news/what-happened-to-the-co-founders-of-oracle/"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "1963",
+      "从伊利诺伊大学数学专业毕业。"
+    ],
+    [
+      "1970年代",
+      "在安培公司工作期间与埃里森相识。"
+    ],
+    [
+      "1977",
+      "共同创办软件开发实验室。"
+    ],
+    [
+      "1979",
+      "早期工程团队推出 Oracle V2 商用关系数据库。"
+    ],
+    [
+      "1992",
+      "转向公司内部的前沿技术研发。"
+    ],
+    [
+      "1993",
+      "退出董事会。"
+    ],
+    [
+      "1994",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "关系数据库",
+      "团队需要把抽象的表、关系和查询语言落实到数据存储、检索及面向客户的产品交付。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 行业史",
+      "title": "甲骨文另外两位创始人后来去了哪里",
+      "desc": "德国 Oracle 用户协会回顾迈纳和奥茨在产品研发中的职责。",
+      "url": "https://www.doag.org/en/home/news/what-happened-to-the-co-founders-of-oracle/",
+      "together": [
+        "ed-oates"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "伊利诺伊大学数学学士。",
+  "headline": "甲骨文联合创始人、早期数据库研发负责人",
+  "direct": 4,
+  "deceased": true
+}

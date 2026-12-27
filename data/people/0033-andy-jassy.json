@@ -1,0 +1,76 @@
+{
+  "name": "Andy Jassy",
+  "zh": "安迪·贾西",
+  "hub": "西雅图",
+  "org": "Amazon",
+  "orgZh": "亚马逊",
+  "role": "总裁兼首席执行官",
+  "field": "云计算",
+  "summary": "他从亚马逊的一名市场经理成长为 AWS 的创建者，把公司内部对计算资源的需求转化成一项独立业务。",
+  "education": "哈佛大学本科，哈佛商学院 MBA。",
+  "focus": "加入亚马逊后做过不同品类的经营管理，也担任过贝索斯的技术助理。早期云服务从存储和计算切入，用按需购买取代客户自建机房的部分前期投入。出任集团 CEO 后同时负责零售、配送和云业务。",
+  "timeline": [
+    [
+      "1997",
+      "加入亚马逊。"
+    ],
+    [
+      "2003",
+      "牵头规划 AWS。"
+    ],
+    [
+      "2006",
+      "S3 和 EC2 上线。"
+    ],
+    [
+      "2016",
+      "担任 AWS 首席执行官。"
+    ],
+    [
+      "2021",
+      "接任亚马逊集团 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "Amazon Web Services",
+      "带领团队把基础设施做成面向外部客户的通用服务。"
+    ],
+    [
+      "2025 年致股东信",
+      "结合自己的职业选择讨论创业、试验和公司投入方向。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Amazon CEO Andy Jassy on his first job and career progression",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-ceo-andy-jassy-first-job-advice"
+    },
+    {
+      "title": "Amazon CEO Andy Jassy’s 2025 Letter to Shareholders",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders"
+    },
+    {
+      "title": "维基百科 · 安迪·贾西生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Andy_Jassy"
+    }
+  ],
+  "other": [
+    "AWS"
+  ],
+  "slug": "andy-jassy",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Lisi Mezistrano Wolf",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/andy-jassy.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    82,
+    83
+  ],
+  "photo": null
+}

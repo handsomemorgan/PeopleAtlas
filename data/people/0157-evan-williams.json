@@ -1,0 +1,337 @@
+{
+  "slug": "evan-williams",
+  "name": "Evan Williams",
+  "zh": "埃文·威廉姆斯",
+  "role": "Odeo 联合创始人，支持拆出 Twitter，后任 CEO。",
+  "org": "Twitter",
+  "orgZh": "推特 · 现名 X",
+  "field": "社交网络",
+  "hub": "旧金山 · 奥斯汀",
+  "summary": "威廉姆斯多次尝试缩短写作者从想法到发布之间的距离。Blogger 让人可以不维护服务器就写博客，Twitter 把发布单位缩短为一条消息，Medium 又把长文章和读者订阅放在一起。此后他也通过 Obvious Ventures 参与投资。",
+  "oids": [
+    164,
+    25
+  ],
+  "other": [
+    "Google"
+  ],
+  "sources": [
+    {
+      "title": "Ev Williams - Obvious",
+      "url": "https://obvious.com/team/ev-williams/"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Medium Co-Founder Evan Williams Discusses the Future of Social Publishing - Aspen Institute",
+      "url": "https://www.aspeninstitute.org/blog-posts/medium-co-founder-evan-williams-mccloskey-series/"
+    },
+    {
+      "title": "Twitter, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Twitter%2C_Inc."
+    },
+    {
+      "title": "Twitter · 首次公开发行申报文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418091/000095012313007113/filename1.htm"
+    },
+    {
+      "title": "Twitter · 私有化交易交割公告",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001418091/84881052-8f1d-4857-bda8-2fdb55ebce68.pdf#page=4"
+    },
+    {
+      "title": "X’s tumultuous journey under Elon Musk By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xs-tumultuous-journey-under-elon-musk-4128725"
+    },
+    {
+      "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "Y Combinator",
+      "url": "https://www.ycombinator.com/founders/sachin-agarwal"
+    },
+    {
+      "title": "Today in History: November 7, Twitter becomes public company",
+      "url": "https://apnews.com/article/e99222259c8f253adf17af642408173e"
+    },
+    {
+      "title": "Twitter · 历年季度活跃用户及财务数据",
+      "url": "https://investor.twitterinc.com/files/doc_financials/2015/q1/Q115_Selected_Company_Metrics_and_Financials_FINAL.pdf#page=1"
+    },
+    {
+      "title": "Experimenting to solve cramming",
+      "url": "https://blog.x.com/en/engineering/experimenting-to-solve-cramming"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+      "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+    },
+    {
+      "title": "Colin Kroll, Co-Founder of Vine and HQ Trivia, Found Dead",
+      "url": "https://time.com/5481002/colin-kroll-vine-hq-trivia-found-dead/"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "共同建立 Pyra Labs，推出 Blogger。"
+    ],
+    [
+      "2003.02",
+      "谷歌收购 Pyra Labs。"
+    ],
+    [
+      "2006",
+      "在 Odeo 团队支持 Twitter 项目，成为联合创始人和早期投资人。"
+    ],
+    [
+      "此后",
+      "担任 Twitter CEO，后共同创办长文平台 Medium。"
+    ],
+    [
+      "2014",
+      "共同创办 Obvious Ventures。"
+    ]
+  ],
+  "works": [
+    [
+      "在线写作",
+      "从博客到短消息再到长文，探索不同发布形式与读者关系。"
+    ],
+    [
+      "早期投资",
+      "参与支持技术创业团队，后来设立专门的投资机构。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人回忆",
+      "title": "Bloogleplications",
+      "desc": "威廉姆斯重访 2003 年 Google 收购博客平台时的个人记录。",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Blogger、Twitter、Medium 联合创始人",
+  "direct": 3
+}

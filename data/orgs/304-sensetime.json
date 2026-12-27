@@ -1,0 +1,180 @@
+{
+  "id": 304,
+  "name": "SenseTime",
+  "zh": "商汤科技",
+  "other": [],
+  "hub": "asia",
+  "city": "香港 · 上海",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "计算机视觉实验室走向工业部署",
+  "story": "商汤早期把识别和分析图像的算法应用到手机、汽车和城市管理中。把论文中的效果带到真实设备，要解决不同芯片、光照和时延条件下的稳定性。生成式模型又扩大了对算力和训练基础设施的需求，公司开始同时经营模型、算力和行业应用。",
+  "refs": [
+    {
+      "title": "商汤投资者关系｜业绩、公告与股价信息（HK.00020）",
+      "url": "https://www.sensetime.com/cn/investor"
+    },
+    {
+      "title": "企业管治-投资者关系-SenseTime | 商汤科技",
+      "url": "https://www.sensetime.com/cn/investor_corp_governance"
+    },
+    {
+      "title": "引领AI汽车创新潮流，商汤绝影生成式AI汽车新品亮相上海车展",
+      "url": "https://www.sensetime.com/cn/news/51169486"
+    },
+    {
+      "title": "商汤科技发布SenseAuto绝影，构建共生共赢智能汽车产业新局",
+      "url": "https://www.sensetime.com/cn/news/56821"
+    },
+    {
+      "title": "SenseTime Successfully Listed on the Main Board of the Stock Exchange of Hong Kong",
+      "url": "https://sensetime.com/en/news/41164554"
+    },
+    {
+      "title": "商汤科技推出“日日新SenseNova”大模型体系，为行业提供创新引擎",
+      "url": "https://www.sensetime.com/cn/news/51166399"
+    },
+    {
+      "title": "讣告｜商汤科技创始人、著名人工智能科学家汤晓鸥教授去世",
+      "url": "https://www.sensetime.com/cn/news/51167394"
+    },
+    {
+      "title": "汤晓鸥先生告别仪式举行，各界人士送别",
+      "url": "https://www.sensetime.com/cn/news/51167407"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Single Image Haze Removal Using Dark Channel Prior",
+      "url": "https://mmlab.ie.cuhk.edu.hk/pdf/Single%20Image%20Haze%20Removal%20Using%20Dark%20Channel%20Prior.pdf#page=1"
+    },
+    {
+      "title": "Deep Learning Face Representation from Predicting 10,000 Classes",
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2014/html/Sun_Deep_Learning_Face_2014_CVPR_paper.html"
+    },
+    {
+      "title": "王曉剛博士為本公司的聯合創始人、執行董事、執行委員會成員、首席技術官以及執行副總裁(EVP)，自加入本集團，先後擔任首席科學家與首席技術官，並構建了自主可控的技術體系，為產品與應用提供…",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0904/2025090402174_c.pdf#page=6"
+    },
+    {
+      "title": "香港科创标杆奖项！商汤首席科学家林达华荣获中银香港科创奖",
+      "url": "https://www.sensetime.com/cn/news/51170608"
+    },
+    {
+      "title": "商汤2026上半年首次盈利 “一套模型+一座Token工厂+一套智能体管控系统”开创优质商业价值",
+      "url": "https://www.sensetime.com/cn/news/2026H1-results"
+    },
+    {
+      "title": "商汤集团 · 2021 年年报与行政总裁履历",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2022/0428/2022042802113_c.pdf#page=50"
+    }
+  ],
+  "links": [
+    117,
+    155,
+    183,
+    86,
+    89
+  ],
+  "metric": "2026 年上半年生成式 AI 收入约 23.3 亿元",
+  "cast": [
+    {
+      "slug": "xu-li",
+      "kind": "*",
+      "role": "联合创始人、董事会执行主席兼 CEO，曾在联想从事研究，负责集团战略和日常经营。"
+    },
+    {
+      "slug": "tang-xiaoou",
+      "kind": "!",
+      "role": "香港中文大学教授、商汤创始人，培养计算机视觉研究团队并推动科研成果商业化。"
+    },
+    {
+      "slug": "wang-xiaogang",
+      "kind": "+",
+      "role": "联合创始人、首席技术官，带领绝影团队将视觉感知与生成式技术用于汽车座舱和辅助驾驶。"
+    },
+    {
+      "slug": "lin-dahua",
+      "kind": "+",
+      "role": "联合创始人、首席科学家，负责人工智能基础设施和大模型等方向的技术布局。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2001",
+      "text": "汤晓鸥在香港中文大学建立多媒体实验室，日后多名商汤联合创始人在此合作。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "何恺明、孙剑、汤晓鸥合著的单幅图像去雾论文获 CVPR 最佳论文奖。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "实验室发表 DeepID 人脸特征研究。10 月，汤晓鸥、王晓刚和林达华等人创办商汤。",
+      "refs": [
+        11,
+        9
+      ]
+    },
+    {
+      "date": "2015.12",
+      "text": "曾在联想从事计算成像研究的徐立进入董事会。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2021.07",
+      "text": "设立智能汽车品牌绝影，把智能座舱和辅助驾驶的研发集中起来。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021年12月",
+      "text": "在香港交易所主板上市。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023年4月",
+      "text": "发布日日新 SenseNova 大模型体系，涵盖语言、图像等能力。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023年12月",
+      "text": "创始人汤晓鸥去世。徐立等人继续负责公司的经营和技术方向。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "绝影在上海车展发布驾乘场景世界模型和座舱交互产品。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "公告显示，上半年生成式 AI 贡献约 23.3 亿元，接近总收入的八成。按国际财务报告准则盈利约 6.2 亿元，公司另报经调整净亏损约 3.9 亿元。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

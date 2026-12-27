@@ -1,0 +1,288 @@
+{
+  "slug": "alvy-ray-smith",
+  "name": "Alvy Ray Smith",
+  "zh": "阿尔维·雷·史密斯",
+  "role": "联合创始人，推动数字图像合成与早期计算机动画技术。",
+  "org": "Pixar",
+  "orgZh": "皮克斯动画工作室",
+  "field": "数字动画",
+  "hub": "埃默里维尔",
+  "summary": "史密斯把计算机图形研究、软件开发和电影制作连在一起。他在卢卡斯影业推动数字图像合成，参与创办皮克斯，又创办 Altamira 开发图像编辑工具。后来，他用一本书追溯像素从数学概念到日常媒介的历史。",
+  "oids": [
+    201,
+    51
+  ],
+  "other": [
+    "Microsoft"
+  ],
+  "sources": [
+    {
+      "title": "Alvy Ray Smith - CHM",
+      "url": "https://computerhistory.org/profile/alvy-ray-smith/?alias=Alvy%2CRay"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "5_Sprite.doc",
+      "url": "https://alvyray.com/Memos/CG/Microsoft/5_sprite.pdf#page=4"
+    },
+    {
+      "title": "A Biography of the Pixel",
+      "url": "https://mitpress.mit.edu/9780262542456/a-biography-of-the-pixel/"
+    },
+    {
+      "title": "Our Story — Pixar Animation Studios",
+      "url": "https://www.pixar.com/our-story"
+    },
+    {
+      "title": "How Toy Story Changed Pixar — and Animation | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/toy-story-pixar-history/"
+    },
+    {
+      "title": "Disney Completes Pixar Acquisition | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-completes-pixar-acquisition/"
+    },
+    {
+      "title": "Disney To Acquire Pixar | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/press-releases/disney-to-acquire-pixar/"
+    },
+    {
+      "title": "维基百科 · 史蒂夫·乔布斯生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jobs"
+    },
+    {
+      "title": "美国电影艺术与科学学院 · 第 61 届奥斯卡奖",
+      "url": "https://www.oscars.org/oscars/ceremonies/1989"
+    },
+    {
+      "title": "迪士尼 · 2024 年全球票房回顾",
+      "url": "https://thewaltdisneycompany.com/news/walt-disney-studios-2024-box-office/"
+    },
+    {
+      "title": "How the Power of 'Toy Story' Extends Across The Walt Disney Company | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/news/the-story-of-toy-story/"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    }
+  ],
+  "timeline": [
+    [
+      "1970",
+      "在斯坦福大学完成元胞自动机理论博士论文。"
+    ],
+    [
+      "1975–79",
+      "参与纽约理工学院计算机图形实验室的早期工作。"
+    ],
+    [
+      "1980–86",
+      "在卢卡斯影业任计算机图形负责人。"
+    ],
+    [
+      "1986–91",
+      "共同创办并参与管理皮克斯。"
+    ],
+    [
+      "1991–94",
+      "创办 Altamira，编写图像合成产品原型。"
+    ],
+    [
+      "1994–2000",
+      "公司被微软收购，转任微软首位图形技术研究员。"
+    ]
+  ],
+  "works": [
+    [
+      "数字合成",
+      "推广在颜色以外记录像素透明度的做法，让多个图像图层能自然叠合。"
+    ],
+    [
+      "Altamira",
+      "围绕可编辑的图像元素制作 Composer 原型，随后组织融资和产品开发。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "著作 · MIT Press",
+      "title": "A Biography of the Pixel",
+      "desc": "从数学采样、计算机到数字图像，追溯像素这一基本单位的来历。",
+      "url": "https://mitpress.mit.edu/9780262542456/a-biography-of-the-pixel/",
+      "together": []
+    },
+    {
+      "type": "个人文献 · 作品目录",
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "desc": "按任职年代和论文、影像项目追踪他在卢卡斯影业、皮克斯及微软的工作。",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学硕士、博士。",
+  "headline": "皮克斯联合创始人、计算机图形学研究者",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Alvy_Ray_Smith_Closeup_Portrait.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Alvy Ray Smith"
+  },
+  "pic": "portraits/alvy-ray-smith.jpg"
+}

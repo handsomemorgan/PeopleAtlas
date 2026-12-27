@@ -1,0 +1,135 @@
+{
+  "slug": "jim-harris",
+  "name": "Jim Harris",
+  "zh": "吉姆·哈里斯",
+  "role": "联合创始人，从德州仪器带来工程与产品开发经验。",
+  "org": "Compaq",
+  "orgZh": "康柏",
+  "field": "计算设备",
+  "hub": "休斯敦",
+  "summary": "哈里斯在德州仪器做磁盘驱动器项目时认识了卡尼恩。两人后来与比尔·默托一起讨论新电脑应该是什么样子。把屏幕、键盘和机箱合成可搬走的一体设备，同时让现成软件照常运行，是三人选定的产品方向。",
+  "oids": [
+    47,
+    19
+  ],
+  "other": [
+    "Texas Instruments"
+  ],
+  "sources": [
+    {
+      "title": "0010.tif",
+      "url": "https://newspaper.library.tamu.edu/lccn/sn84009780/1989-11-01/ed-1/seq-10.pdf#page=1"
+    },
+    {
+      "title": "Compaq Computer Corporation: Introducing portable computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/"
+    },
+    {
+      "title": "From Its Beginnings on a Napkin, Compaq Did Nothing but Succeed - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-08-05-fi-8300-story.html"
+    },
+    {
+      "title": "The Rise and Fall of Compaq: A Texas Tech Pioneer",
+      "url": "https://www.tshaonline.org/handbook/entries/compaq-computer-corporation"
+    },
+    {
+      "title": "苹果 · 蒂姆·库克在 Intelligent Electronics 的职责",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0000320193/b0b7d71b-26ce-46b6-a84d-30b07944baa9.pdf#page=111"
+    },
+    {
+      "title": "Compaq: Gone But Not Forgotten - TechSpot",
+      "url": "https://www.techspot.com/article/2112-compaq/"
+    },
+    {
+      "title": "The History of HP | HP® Official Site",
+      "url": "https://www.hp.com/us-en/tech-takes/business/explainer/history-of-hp.html"
+    },
+    {
+      "title": "Ailing Compaq Fires Co-Founder Canion - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1991-10-26-fi-375-story.html"
+    },
+    {
+      "title": "美联社 · DEC 被康柏收购始末",
+      "url": "https://archive.computerhistory.org/resources/access/text/2018/08/102740409-05-01-acc.pdf#page=76"
+    },
+    {
+      "title": "HP History : 2000s",
+      "url": "https://www.hp.com/hpinfo/abouthp/histnfacts/timeline/hist_00s.html"
+    },
+    {
+      "title": "About TI | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti"
+    },
+    {
+      "title": "From idea to invention: The origin story of the tiny chip that | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+    },
+    {
+      "title": "Frequently asked questions | Investor relations | TI.com",
+      "url": "https://investor.ti.com/node/5941"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Gregg Lowe Named President and CEO of Freescale Semiconductor | Rose-Hulman",
+      "url": "https://www.rose-hulman.edu/news/archive/2012/gregg-lowe-named-president-and-ceo-of-freescale-semiconductor.html"
+    },
+    {
+      "title": "Power Integrations, Inc. - Power Integrations Names Gregg Lowe to Its Board of Directors",
+      "url": "https://investors.power.com/news/news-details/2025/Power-Integrations-Names-Gregg-Lowe-to-Its-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "德州仪器 · 2026 年第三季度 10-Q 报告，含拟收购 Silicon Labs 的安排",
+      "url": "https://investor.ti.com/static-files/b862a18d-c3ee-4f08-ba4d-583019cdd4f8#page=16"
+    },
+    {
+      "title": "Texas Instruments to acquire Silicon Labs | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-02-04-texas-instruments-to-acquire-silicon-labs"
+    },
+    {
+      "title": "TI reports third quarter 2026 financial results and shareholder | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns"
+    }
+  ],
+  "timeline": [
+    [
+      "1979",
+      "在德州仪器与卡尼恩共同参与磁盘驱动器项目。"
+    ],
+    [
+      "1982",
+      "三人创办康柏，构思便携式个人电脑。"
+    ],
+    [
+      "1983",
+      "首款 Compaq Portable 开始销售。"
+    ]
+  ],
+  "works": [
+    [
+      "便携式兼容机",
+      "参与把早期产品草图变成可以通过经销商销售的机器，让用户带着原有的 PC 软件工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "投资方回忆 · 凯鹏华盈",
+      "title": "Compaq 如何进入个人电脑市场",
+      "desc": "从早期投资人的视角重访三位创始人的产品取舍和分销安排。",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/",
+      "together": [
+        "rod-canion"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "康柏联合创始人、工程师",
+  "direct": 3
+}

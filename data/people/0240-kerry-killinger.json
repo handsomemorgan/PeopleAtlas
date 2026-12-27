@@ -1,0 +1,146 @@
+{
+  "slug": "kerry-killinger",
+  "name": "Kerry Killinger",
+  "zh": "克里·基林格",
+  "role": "1990 年起担任 CEO，主导并购和房贷扩张，在接管前离职。",
+  "org": "Washington Mutual",
+  "orgZh": "华盛顿互惠银行",
+  "field": "商业银行",
+  "hub": "西雅图",
+  "summary": "基林格从证券分析师成长为银行主管。他通过收购把西雅图地方储蓄机构扩张为全国按揭贷款巨头。房市逆转后，调查人员和他本人对于银行为何倒下有不同解释，两种说法都可以找到书面记录。",
+  "oids": [
+    323
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bank You Kindly - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1997-nov-30-fi-59127-story.html"
+    },
+    {
+      "title": "美国参议院 · 克里·基林格关于华盛顿互惠银行的书面证词",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/STMTKILLINGERKerry.pdf#page=1"
+    },
+    {
+      "title": "WaMu's woes claim CEO Killinger",
+      "url": "https://www.seattlepi.com/business/article/wamu-s-woes-claim-ceo-killinger-1284521.php"
+    },
+    {
+      "title": "美国参议院调查报告 · 华尔街与金融危机",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf#page=68"
+    },
+    {
+      "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+      "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+    },
+    {
+      "title": "RosettaBooks Publishes Nothing is Too Big to Fail by Kerry Killinger, former CEO of Washingt…",
+      "url": "https://www.prnewswire.com/news-releases/rosettabooks-publishes-nothing-is-too-big-to-fail-by-kerry-killinger-former-ceo-of-washington-mutual-bank-301252574.html"
+    },
+    {
+      "title": "FDIC Office of Inspector General's Semiannual Report to the Congress, April 1, 2010 - Septem…",
+      "url": "https://fdicoig.gov/reports/semiannual-reports/fdic-office-inspector-generals-semiannual-report-congress-april-1-2010"
+    },
+    {
+      "title": "Crisis and Response: An FDIC History, 2008­–2013",
+      "url": "https://www.fdic.gov/resources/publications/crisis-response/book/crisis-response.pdf#page=157"
+    },
+    {
+      "title": "美国参议院 · 华盛顿互惠银行调查与听证记录",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf#page=59"
+    },
+    {
+      "title": "Washington Mutual Bank,",
+      "url": "https://www.fdicoig.gov/sites/default/files/reports/2022-08/10-002EV.pdf#page=66"
+    },
+    {
+      "title": "Washington Mutual (WaMu) - HistoryLink.org",
+      "url": "https://www.historylink.org/File/8821"
+    },
+    {
+      "title": "华盛顿互惠银行控股公司 · 第 11 章破产申请及重组程序",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001822.pdf#page=5"
+    }
+  ],
+  "timeline": [
+    [
+      "1969–1976",
+      "在内布拉斯加州一家人寿保险公司做投资分析。"
+    ],
+    [
+      "1976–1982",
+      "在证券公司 Murphey Favre 任副总裁。"
+    ],
+    [
+      "1982",
+      "促成这家券商并入华盛顿互惠银行，随之加入银行。"
+    ],
+    [
+      "1988",
+      "升任总裁。"
+    ],
+    [
+      "1990",
+      "出任 CEO，次年兼任董事长。"
+    ],
+    [
+      "1997",
+      "前后完成多宗西部地区收购，纳入美国储蓄银行和大西部银行等机构。"
+    ],
+    [
+      "1999",
+      "据其国会证词，银行开始经营次级抵押贷款业务。"
+    ],
+    [
+      "2008.09",
+      "月初离任，9 月 25 日银行被关闭。"
+    ],
+    [
+      "2010",
+      "向美国参议院提交书面证词。"
+    ],
+    [
+      "2021",
+      "与琳达·基林格合著金融危机回顾。"
+    ]
+  ],
+  "works": [
+    [
+      "分行并购",
+      "用并购迅速扩大零售存款和住房贷款覆盖范围，整合时要处理客户账户和各行技术系统的迁移。"
+    ],
+    [
+      "关于倒闭的争论",
+      "参议院调查强调高风险贷款战略及内部控制问题。基林格在证词中则强调流动性冲击与监管部门处置时机。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2010 · 国会证词",
+      "title": "华盛顿互惠银行前 CEO 对银行接管的陈述",
+      "desc": "基林格解释银行的放贷政策、现金状况和他对监管处置的异议，是当事人一方的说法。",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/STMTKILLINGERKerry.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "2011 · 调查报告",
+      "title": "Wall Street and the Financial Crisis",
+      "desc": "美国参议院常设调查小组把该行作为高风险放贷案例，分析业务激励和风险管理。",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Financial_Crisis/FinancialCrisisReport.pdf#page=68",
+      "together": []
+    },
+    {
+      "type": "2021 · 著作",
+      "title": "Nothing Is Too Big to Fail",
+      "desc": "基林格与琳达·基林格合著，回顾 2008 年的金融危机及其后的改革，链接为出版公告。",
+      "url": "https://www.prnewswire.com/news-releases/rosettabooks-publishes-nothing-is-too-big-to-fail-by-kerry-killinger-former-ceo-of-washington-mutual-bank-301252574.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "艾奥瓦大学工商管理专业学士、硕士。",
+  "focus": "住房信贷、商业银行",
+  "headline": "华盛顿互惠银行原董事长兼 CEO",
+  "direct": 6
+}

@@ -1,0 +1,115 @@
+{
+  "id": 43,
+  "name": "Loudcloud",
+  "zh": "劳德云",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "云服务",
+  "state": "转型",
+  "until": "2002",
+  "dead": false,
+  "changed": true,
+  "title": "互联网泡沫破裂后，谁来买下服务器",
+  "story": "初创网站需要有人采购设备、配置服务器并保证不停机。Loudcloud 为此提前投入机房和人员，客户却在互联网泡沫破裂后大量失去融资。团队决定把托管合同与设备交给 EDS，把原先用于降低人工成本的内部工具留下。",
+  "refs": [
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "Loudcloud to Sell Main Business to EDS - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2002-jun-18-fi-techbrfs18.3-story.html"
+    },
+    {
+      "title": "Loudcloud · 托管部门出售后的净款估算",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100813/000102140802014587/d10ka.htm"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "2Q VENTURE CAPITAL REPORT / Still Banking on the Net / Venture capitalists target Bay Area W…",
+      "url": "https://www.sfgate.com/business/article/2Q-VENTURE-CAPITAL-REPORT-Still-Banking-on-the-3237842.php"
+    },
+    {
+      "title": "Loudcloud Discounts IPO Again, Puts 34% of Stock in Public Hands - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2001-mar-09-fi-35416-story.html"
+    },
+    {
+      "title": "Loudcloud, Inc | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/encyclopedias-almanacs-transcripts-and-maps/loudcloud-inc"
+    },
+    {
+      "title": "Opsware · 公司更名和出售托管业务的登记文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100813/000101287002004020/ds3a.htm"
+    }
+  ],
+  "links": [
+    42,
+    44,
+    41
+  ],
+  "metric": "2002 年 · 托管业务出售价格 6,350 万美元",
+  "cast": [
+    {
+      "slug": "ben-horowitz",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，在融资收紧时主持业务出售、裁员和公司转向。"
+    },
+    {
+      "slug": "marc-andreessen",
+      "kind": "^",
+      "role": "联合创始人兼董事长，推动自动化托管构想并参与保留软件部门的决策。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "网景旧部成立 Loudcloud，为网站提供托管和自动化运维。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2000.08",
+      "text": "在上市前的融资阶段，霍洛维茨披露新募得 1.2 亿美元。托管商必须提前购买设备，再等客户逐月支付服务费。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2001.03.09",
+      "text": "以每股 6 美元的价格上市，低于最初预期的 12 美元。互联网客户的现金越来越紧张，托管业务仍要承担设备开支。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2002.06",
+      "text": "与 EDS 签约，以 6,350 万美元出售托管服务业务，同时约定软件采购。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2002.08.14",
+      "text": "公司先改名为 Opsware，把原本内部使用的自动化运维工具变成主营产品。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2002.08.15",
+      "text": "完成交割，EDS 接手托管业务并成为软件客户。合同对价为 6,350 万美元，出售方在财报修订文件中估算净收入为 6,120 万美元。",
+      "refs": [
+        3,
+        8
+      ]
+    }
+  ]
+}

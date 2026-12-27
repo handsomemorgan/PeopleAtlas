@@ -1,0 +1,199 @@
+{
+  "id": 299,
+  "name": "Meituan",
+  "zh": "美团",
+  "other": [],
+  "hub": "asia",
+  "city": "北京",
+  "field": "本地生活",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "团购平台为什么要自己调度骑手",
+  "story": "团购只需把顾客带到店里。送餐则要同时知道厨房还有多久出餐、骑手在哪里、用户愿意等多久。把这些实时约束纳入调度后，同一张配送网还能送药品和日用品。平台与大众点评合并，又把消费决策前的评价和下单后的履约放到了一起。",
+  "refs": [
+    {
+      "title": "歷史、重組及企業架構",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2018/0907/ltn20180907012_c.pdf#page=162"
+    },
+    {
+      "title": "美团外卖 2018 社会影响力报告",
+      "url": "https://s3plus.meituan.net/v1/mss_e602b0ee72a245fd9997b7276211d882/waimai-pc/%E7%BE%8E%E5%9B%A2%E5%A4%96%E5%8D%962018%E7%A4%BE%E4%BC%9A%E5%BD%B1%E5%93%8D%E5%8A%9B%E6%8A%A5%E5%91%8A.pdf#page=6"
+    },
+    {
+      "title": "美团技术十年：让我们感动的那些人那些事 | 美团 · 技术团队",
+      "url": "https://tech.meituan.com/2020/03/05/meituan-10-years.html"
+    },
+    {
+      "title": "投资者关系 - 美团",
+      "url": "https://www.meituan.com/investor-relations"
+    },
+    {
+      "title": "关于我们 | 美团 · 技术团队",
+      "url": "https://tech.meituan.com/about.html"
+    },
+    {
+      "title": "美团点评 2018 企业社会责任报告",
+      "url": "https://s3plus.meituan.net/v1/mss_f5ecef526b384cbaa1117230d53b4bd6/smart/%E7%BE%8E%E5%9B%A22018%E4%BC%81%E4%B8%9A%E7%A4%BE%E4%BC%9A%E8%B4%A3%E4%BB%BB%E6%8A%A5%E5%91%8A_w9wbto.pdf#page=5"
+    },
+    {
+      "title": "美团联合创始人王慧文退休 谁能替补“执行中枢”？_财新网_财新网",
+      "url": "https://www.caixin.com/2020-12-18/101640943.html"
+    },
+    {
+      "title": "DIRECTORS AND SENIOR MANAGEMENT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0417/2020041700013.pdf#page=43"
+    },
+    {
+      "title": "美团：深度参与全球产业分工合作，以新科技新业态扩展海外市场",
+      "url": "https://www.meituan.com/news/NN250225065012439"
+    },
+    {
+      "title": "巴西总统卢拉见证美团签署10亿美元投资协议 Keeta宣布进入巴西市场",
+      "url": "https://www.meituan.com/news/NN250513086003785"
+    },
+    {
+      "title": "美团 · 王慧文辞任非执行董事的公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0625/2023062500222_c.pdf#page=1"
+    },
+    {
+      "title": "美团 · 关于收购光年之外全部权益的公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/0629/2023062900829_c.pdf#page=1"
+    },
+    {
+      "title": "83 美團 2023 年度報告",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/0429/2024042900116_c.pdf#page=84"
+    },
+    {
+      "title": "美团CEO王兴发布内部邮件：原联合创始人王慧文以顾问身份回归",
+      "url": "https://www.stcn.com/article/detail/1165307.html"
+    },
+    {
+      "title": "美团2026年三季报：营收增长至1156亿元，季度研发投入同比增长11.3%",
+      "url": "https://www.meituan.com/news/NN261127296001055"
+    },
+    {
+      "title": "“预估送达时间”是怎么算出来的？",
+      "url": "https://www.meituan.com/news/NN250825131002446"
+    },
+    {
+      "title": "38 Meituan 2025 Annual Report",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400179.pdf#page=39"
+    },
+    {
+      "title": "美团国际化再迎里程碑，Keeta正式上线卡塔尔",
+      "url": "https://www.meituan.com/news/NN250820130001243"
+    }
+  ],
+  "links": [
+    63,
+    301,
+    183,
+    206,
+    328,
+    330,
+    89,
+    56,
+    78,
+    155
+  ],
+  "metric": "2026 年第三季度收入 1,156 亿元",
+  "cast": [
+    {
+      "slug": "wang-xing",
+      "kind": "*",
+      "role": "创始人、董事长兼 CEO，从团购切入本地商业，主导与大众点评的整合及配送业务扩张。"
+    },
+    {
+      "slug": "mu-rongjun",
+      "kind": "*",
+      "role": "联合创始人、执行董事兼高级副总裁，参与早期技术团队建设，后负责金融服务与公司事务。"
+    },
+    {
+      "slug": "wang-huiwen",
+      "kind": "^",
+      "role": "联合创始人，曾主持外卖和新业务探索，2020 年交出一线管理职责，2024 年宣布以顾问身份回归。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "王兴、穆荣均等人创办美团网，提供餐饮和娱乐等本地团购。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "11 月美团外卖正式上线，平台走出到店消费，开始处理即时履约。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "与大众点评合并，整合商户、用户评价和本地交易。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "美团点评在香港交易所上市。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "王慧文交接具体管理工作，外卖等业务进入下一阶段。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023.05",
+      "text": "推出 Keeta，在香港旺角和大角咀测试配送，以独立品牌进入新市场。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "王慧文辞任非执行董事。美团签约收购他创办的人工智能公司光年之外，随后在财报中披露完成情况。",
+      "refs": [
+        11,
+        12
+      ]
+    },
+    {
+      "date": "2024.04",
+      "text": "王慧文以兼职顾问身份回归，支持战略、人才与技术创新。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2024.09",
+      "text": "Keeta 进入沙特阿拉伯，次年宣布进军巴西。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2025.08",
+      "text": "公开送达时间计算方式。在模型预估之外，平台还按城市、配送分段和实际距离分别计算保护时间。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "美团披露第三季度营收 1,156 亿元，净利润同比转正。面向商户的 AI 工作台“妙手”服务超过 200 万家商户。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

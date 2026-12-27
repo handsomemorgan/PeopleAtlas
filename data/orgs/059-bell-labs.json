@@ -1,0 +1,206 @@
+{
+  "id": 59,
+  "name": "Bell Labs",
+  "zh": "贝尔实验室",
+  "other": [],
+  "hub": "orbit",
+  "city": "新泽西州",
+  "field": "基础研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一张电话网为什么需要物理学家和程序员",
+  "story": "电话网络要以更少的能耗放大更多信号，也需要可靠的软件控制交换设备。长期的工程难题给材料、信息论和操作系统研究提供了共同场景。贝尔体系拆分后，研究机构几次更换归属，许多成果已成为产业通用工具。",
+  "refs": [
+    {
+      "title": "Nokia Bell-Labs Timeline",
+      "url": "https://www.nokia.com/bell-labs/timeline/"
+    },
+    {
+      "title": "The Creation of the UNIX Operating System: Bell Labs Early Contributions to Computer Science",
+      "url": "https://www.nokia.com/bell-labs/unix-history/blcontributions.html"
+    },
+    {
+      "title": "1947: Invention of the Point-Contact Transistor | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    },
+    {
+      "title": "We are Nokia | Nokia",
+      "url": "https://www.nokia.com/we-are-nokia/"
+    },
+    {
+      "title": "The UNIX Time-Sharing System",
+      "url": "https://www.cs.utexas.edu/~witchel/380L/papers/ritchie74cacm-unix.pdf#page=1"
+    },
+    {
+      "title": "The Development of the C Languageߤ",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.pdf#page=1"
+    },
+    {
+      "title": "香农 · 通信的数学理论",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1"
+    },
+    {
+      "title": "Walter H. Brattain - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/brattain-lecture.pdf#page=1"
+    },
+    {
+      "title": "Elwyn R. Berlekamp | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/berlekamp.html"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Nokia Bell Labs celebrates 100 years of pioneering innovations, shaping the past, present an…",
+      "url": "https://www.nokia.com/newsroom/nokia-bell-labs-celebrates-100-years-of-pioneering-innovations-shaping-the-past-present-and-future/"
+    },
+    {
+      "title": "诺基亚 · 2016 年完成收购阿尔卡特朗讯的公司披露",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/Base_Prospectus_dated_21_February_2017.pdf#page=87"
+    },
+    {
+      "title": "ECOC 2026: Innovations for the AI era | Nokia.com",
+      "url": "https://www.nokia.com/blog/ecoc-2026-innovations-for-the-ai-era/"
+    }
+  ],
+  "links": [
+    58,
+    225,
+    135,
+    17
+  ],
+  "metric": "1947 年 · 点接触晶体管演示成功",
+  "cast": [
+    {
+      "slug": "claude-shannon",
+      "kind": "!",
+      "role": "研究信道能传递多少信息，奠定现代信息论基础。"
+    },
+    {
+      "slug": "john-bardeen",
+      "kind": "!",
+      "role": "参与发明点接触晶体管，解释半导体表面态。"
+    },
+    {
+      "slug": "walter-brattain",
+      "kind": "!",
+      "role": "物理实验负责人之一，和巴丁演示晶体管放大效应。"
+    },
+    {
+      "slug": "william-shockley",
+      "kind": "!",
+      "role": "领导半导体研究组，随后提出结型晶体管设计。"
+    },
+    {
+      "slug": "ken-thompson",
+      "kind": "^",
+      "role": "启动 Unix 操作系统开发，参与文件系统和编程工具设计。"
+    },
+    {
+      "slug": "dennis-ritchie",
+      "kind": "!",
+      "role": "开发 C 语言并与汤普森共同建设 Unix。"
+    },
+    {
+      "slug": "yann-lecun",
+      "kind": "-",
+      "role": "在图像处理团队研究神经网络，参与手写支票识别系统。"
+    },
+    {
+      "slug": "elwyn-berlekamp",
+      "kind": "%",
+      "role": "1967 年转入数学研究中心，后来回到加州大学伯克利分校。"
+    },
+    {
+      "slug": "sridhar-ramaswamy",
+      "kind": "-",
+      "role": "早年在贝尔实验室等通信研究机构任研究岗位。"
+    },
+    {
+      "slug": "jeff-jaffe",
+      "kind": "^",
+      "role": "主管研究及先进技术业务，在爱尔兰和印度设立研究设施。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1925",
+      "text": "贝尔电话实验室成立，整合电信研究与工程团队。",
+      "refs": [
+        5,
+        13
+      ]
+    },
+    {
+      "date": "1947",
+      "text": "巴丁和布拉顿展示点接触晶体管，肖克利随后发展结型晶体管。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1948",
+      "text": "香农发表通信数学理论，为信息量与信道容量提供了统一度量。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "1962",
+      "text": "Telstar 1 进入轨道，演示跨大西洋卫星电视传输。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "肯·汤普森等人开始开发 Unix，随后与里奇等人扩展系统。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "杨立昆加入，将神经网络应用到手写数字识别。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2016.11.02",
+      "text": "诺基亚收购阿尔卡特朗讯剩余证券。实验室成为 Nokia Bell Labs，进入通信设备公司的研究体系。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "研究机构迎来百年。诺基亚梳理了实验室从通信基础研究到晶体管、软件与网络的技术传承。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "在欧洲光通信会议上，贝尔实验室的 Haik Mardoyan 展示了 532 公里空芯光纤无中继传输实验。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

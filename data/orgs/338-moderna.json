@@ -1,0 +1,172 @@
+{
+  "id": 338,
+  "name": "Moderna",
+  "zh": "莫德纳",
+  "other": [],
+  "hub": "orbit",
+  "city": "剑桥 · 马萨诸塞州",
+  "field": "生物医药",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家研究公司的首次大规模商业交付",
+  "story": "Moderna 成立之初就希望用同一类技术支撑不同的药物项目。新冠疫情让公司第一次同时面对大规模临床评估、监管审查和商业交付。随后获批的呼吸道合胞病毒疫苗，给这项平台技术带来了第二个商业应用场景。",
+  "refs": [
+    {
+      "title": "Our Story - Moderna",
+      "url": "https://www.modernatx.com/about-us/our-story"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Moderna | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/companies/moderna"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Investor FAQs - Moderna",
+      "url": "https://investors.modernatx.com/investor-faqs"
+    },
+    {
+      "title": "美国 FDA · Moderna 新冠疫苗紧急使用授权审查",
+      "url": "https://www.fda.gov/media/161554/download#page=5"
+    },
+    {
+      "title": "美国 FDA · Spikevax 首次批准日期",
+      "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125752&event=productdetails"
+    },
+    {
+      "title": "MRESVIA | FDA",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/vaccines/mresvia"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "FDA · 2025 年 5 月 30 日产品批准函",
+      "url": "https://www.fda.gov/media/186740/download#page=1"
+    },
+    {
+      "title": "Quarterly Results - Moderna",
+      "url": "https://investors.modernatx.com/quarterly-results"
+    },
+    {
+      "title": "Moderna · 2026 年第三季度 10-Q 报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm"
+    }
+  ],
+  "links": [
+    339,
+    341,
+    342,
+    234,
+    314,
+    26,
+    165,
+    250
+  ],
+  "metric": "2026 年第三季度营收约 13 亿美元",
+  "cast": [
+    {
+      "slug": "stephane-bancel",
+      "kind": "*",
+      "role": "2011 年加入担任 CEO，负责把研究平台发展成能够组织临床项目和产品交付的企业。"
+    },
+    {
+      "slug": "noubar-afeyan",
+      "kind": "*",
+      "role": "Flagship Pioneering 创办人，参与发起 Moderna 并担任董事长，组织早期资本和研究资源。"
+    },
+    {
+      "slug": "derrick-rossi",
+      "kind": "^",
+      "role": "科学创始人之一，其学术研究促成了创办团队的早期讨论。"
+    },
+    {
+      "slug": "robert-langer",
+      "kind": "+",
+      "role": "麻省理工学院教授，参与科学创立和早期技术评估，连接学术研究与产业开发。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "努巴尔·阿费扬与学术研究者评估新成果，推动创建 Moderna。",
+      "refs": [
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "斯特凡·班塞尔加入担任创始 CEO，组建开发团队。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "参与创立公司的罗西离开日常经营，继续参与其他研究型企业创业。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "12 月 7 日在纳斯达克挂牌，首次发行价每股 23 美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "12 月，美国 FDA 对其新冠疫苗签发紧急使用授权。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "1 月 31 日，Spikevax 获得美国 FDA 正式批准。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "5 月 31 日，美国 FDA 批准呼吸道合胞病毒疫苗 mRESVIA。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025.05.30",
+      "text": "美国 FDA 批准公司另一款新冠疫苗 mNEXSPIKE。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026年三季度",
+      "text": "公司录得约 13 亿美元收入和约 2 亿美元净利润，上一年同期为亏损。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

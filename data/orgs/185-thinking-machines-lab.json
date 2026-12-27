@@ -1,0 +1,172 @@
+{
+  "id": 185,
+  "name": "Thinking Machines Lab",
+  "zh": "思维机器实验室",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "人工智能研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让研究者能改模型，也能看见实验过程",
+  "story": "训练一个基础模型需要庞大团队，研究者改动一次训练方法也常被底层运维拖住。Thinking Machines Lab 把多机训练交给平台，保留研究者编写训练循环、选择数据和分析结果的能力。第一款产品 Tinker 是用来验证这种分工的实验接口。",
+  "refs": [
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Announcing Tinker - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/announcing-tinker/"
+    },
+    {
+      "title": "Tinker: General Availability and Vision Input - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/tinker-general-availability/"
+    },
+    {
+      "title": "Thinking Machines Lab and NVIDIA Announce Long-Term Gigawatt-Scale Strategic Partnership - T…",
+      "url": "https://thinkingmachines.ai/news/nvidia-partnership/"
+    },
+    {
+      "title": "One Year of Tinker: Turning Your Expertise into Custom Models - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/one-year-of-tinker/"
+    },
+    {
+      "title": "LoRA Without Regret - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/blog/lora/"
+    },
+    {
+      "title": "Mira Murati's startup, Thinking Machines Lab, is losing two of its co-founders to OpenAI | T…",
+      "url": "https://techcrunch.com/2026/01/14/mira-muratis-startup-thinking-machines-lab-is-losing-two-of-its-co-founders-to-openai/"
+    },
+    {
+      "title": "NVIDIA and Thinking Machines Lab Announce Long-Term Gigawatt-Scale Strategic Partnership | N…",
+      "url": "https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/"
+    },
+    {
+      "title": "Ion Stoica and John Schulman recognized with UC Berkeley Achievement Awards | CDSS at UC Ber…",
+      "url": "https://cdss.berkeley.edu/news/ion-stoica-and-john-schulman-recognized-uc-berkeley-achievement-awards-0"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "Thinking Machines Lab is ex-OpenAI CTO Mira Murati's new startup | TechCrunch",
+      "url": "https://techcrunch.com/2025/02/18/thinking-machines-lab-is-ex-openai-cto-mira-muratis-new-startup/"
+    },
+    {
+      "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/blog/interaction-models/"
+    },
+    {
+      "title": "Tinker Serving: Public Beta - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/tinker-serving/"
+    },
+    {
+      "title": "Introducing Inkling Interaction - Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    }
+  ],
+  "links": [
+    14,
+    0,
+    112,
+    92,
+    186,
+    113
+  ],
+  "metric": "2026 年 3 月 · 计划部署至少 1 吉瓦",
+  "cast": [
+    {
+      "slug": "mira-murati",
+      "kind": "*",
+      "role": "创始人兼 CEO，曾负责 OpenAI 技术工作，带领实验室研发模型定制平台。"
+    },
+    {
+      "slug": "john-schulman",
+      "kind": "*",
+      "role": "联合创始人、首席科学家，研究强化学习和低秩微调的效果。"
+    },
+    {
+      "slug": "barret-zoph",
+      "kind": "^",
+      "role": "联合创始人、早期技术负责人，2026 年初离开团队。"
+    },
+    {
+      "slug": "jensen-huang",
+      "kind": "?",
+      "role": "作为英伟达负责人参与算力合作，并非实验室管理人员。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025年2月",
+      "text": "穆拉蒂在离开 OpenAI 后公开新团队，目标是让前沿模型更易定制。",
+      "refs": [
+        1,
+        11
+      ]
+    },
+    {
+      "date": "2025年10月",
+      "text": "Tinker 开始邀请测试，开发者可通过接口运行后训练实验。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025年12月",
+      "text": "扩大开放范围，加入视觉输入和兼容既有工具的推理接口。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026年1月",
+      "text": "联合创始人佐夫等人离开，研究领导团队出现调整。",
+      "refs": [
+        7,
+        10
+      ]
+    },
+    {
+      "date": "2026年3月",
+      "text": "与英伟达宣布多年合作，计划部署至少 1 吉瓦 Vera Rubin 系统。该规模为合作目标。",
+      "refs": [
+        4,
+        8
+      ]
+    },
+    {
+      "date": "2026.05.11",
+      "text": "公布交互模型研究预览。对话模型可边听边回应，把耗时的推理任务留给后台模型，并在结果传回时继续解释。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026年10月",
+      "text": "发布 Tinker 一周年回顾，介绍客户如何利用托管训练建立定制模型。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.12.09",
+      "text": "开放 Tinker Serving 公测。用户在 Tinker 训练自定义模型后，可以直接把它部署成供应用调用的接口。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.12.17",
+      "text": "发布 Inkling Interaction，将多人语音、实时视频、工具调用和后台任务接入同一段交互。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

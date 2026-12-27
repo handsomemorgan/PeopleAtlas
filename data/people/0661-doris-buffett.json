@@ -1,0 +1,154 @@
+{
+  "slug": "doris-buffett",
+  "name": "Doris Buffett",
+  "zh": "多丽丝·巴菲特",
+  "role": "1956 年首批合伙人之一，参与出资，后来创办阳光女士基金会从事慈善。",
+  "org": "Buffett Partnership",
+  "orgZh": "巴菲特合伙企业",
+  "field": "资产管理",
+  "hub": "奥马哈",
+  "summary": "多丽丝是沃伦·巴菲特的姐姐，也是他早期投资合伙企业的出资人。继承伯克希尔股票后，她选择逐封阅读求助信，直接资助具体的人。后来她把这套判断方法带进大学课堂，让学生研究本地公益组织并决定真实资金的去向。",
+  "oids": [
+    13,
+    12
+  ],
+  "other": [
+    "Berkshire Hathaway"
+  ],
+  "sources": [
+    {
+      "title": "Doris’ Life – Doris Buffett Legacy Project",
+      "url": "https://dorisbuffettlegacy.com/life/"
+    },
+    {
+      "title": "Doris Buffett - Learning by Giving Foundation",
+      "url": "https://learningbygivingfoundation.org/blogs/lxg-team/doris-buffett"
+    },
+    {
+      "title": "History",
+      "url": "https://www.sunshineladyfoundation.org/history"
+    },
+    {
+      "title": "In Memoriam: Doris Buffett 1928-2020 - HACUSA",
+      "url": "https://hacusa.org/in-memoriam-doris-buffett-1928-2020/"
+    },
+    {
+      "title": "WARREN BUFFETT: Well, I appreciate what you had to say, and I will — I would pay to have thi…",
+      "url": "https://sorfis.com/wp-content/uploads/2021/09/1-Berkshire-Transcripts-1994-2018.pdf#page=1159"
+    },
+    {
+      "title": "BUFFETT PARTNERSHIP. LTD.",
+      "url": "https://www.safalniveshak.com/wp-content/uploads/2013/12/Warren-Buffett-Berkshire-Letters-1957-2012.pdf#page=137"
+    },
+    {
+      "title": "1969 Partnership Letter (1)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1969-Partnership-Letter-%281%29"
+    },
+    {
+      "title": "1969 Partnership Letter (4)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1969-Partnership-Letter-%284%29"
+    },
+    {
+      "title": "1961 Partnership Letter (2)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1961-Partnership-Letter-%282%29"
+    },
+    {
+      "title": "1960 Partnership Letter",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1960-Partnership-Letter"
+    },
+    {
+      "title": "1963 Partnership Letter (3)",
+      "url": "https://buffett-letters.com/en/02-letters/partnership/1963-Partnership-Letter-%283%29"
+    },
+    {
+      "title": "Chairman's Letter - 1977",
+      "url": "https://www.berkshirehathaway.com/letters/1977.html"
+    },
+    {
+      "title": "Chairman's Letter - 1985",
+      "url": "https://berkshirehathaway.com/letters/1985.html"
+    },
+    {
+      "title": "伯克希尔 · BNSF 铁路收购完成与股东选择结果",
+      "url": "https://www.berkshirehathaway.com/news/feb1210.pdf#page=1"
+    },
+    {
+      "title": "Executive Officers of the Registrant",
+      "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf#page=34"
+    },
+    {
+      "title": "伯克希尔 · 董事会宣布沃伦·巴菲特逝世",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
+    },
+    {
+      "title": "伯克希尔 · 1995 年报的 GEICO 收购记录",
+      "url": "https://www.berkshirehathaway.com/1995ar/1995ar.html"
+    },
+    {
+      "title": "伯克希尔 · 沃伦·巴菲特出任荣誉董事长，霍华德·巴菲特当选董事长",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1956",
+      "作为首批合伙人之一参加巴菲特的投资合伙企业。"
+    ],
+    [
+      "1996",
+      "从家族信托继承伯克希尔股票，创立阳光女士基金会。"
+    ],
+    [
+      "1998",
+      "资助克莱姆森大学的 Call Me MISTER 师资培养项目。"
+    ],
+    [
+      "2003",
+      "在戴维森学院开展实践型公益课程。"
+    ],
+    [
+      "2006",
+      "开始处理寄给沃伦的求助信，建立来信资助项目。"
+    ],
+    [
+      "2011",
+      "成立 Learning by Giving 基金会，将课程推广到更多学校。"
+    ],
+    [
+      "2020.08.04",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "阳光女士基金会",
+      "支持受家庭暴力影响的女性、困境儿童，以及服刑人员的高等教育。"
+    ],
+    [
+      "公益课堂",
+      "学生在学期内考察非营利组织，并共同决定一笔真实资助款应交给谁。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "基金会记录",
+      "title": "学生如何参与一笔真实的捐赠",
+      "desc": "从个人资助到大学实践课程，基金会记录了多丽丝的公益项目及其起点。",
+      "url": "https://learningbygivingfoundation.org/blogs/lxg-team/doris-buffett",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "公益教育、直接援助",
+  "headline": "巴菲特早期合伙人、阳光女士基金会创办人",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Doris_Buffett_visits_Gladys_P._Todd_Academy_students,_mentors_(23622779750).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Germanna CC"
+  },
+  "pic": "portraits/doris-buffett.jpg"
+}

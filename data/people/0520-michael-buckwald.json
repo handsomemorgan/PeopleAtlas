@@ -1,0 +1,111 @@
+{
+  "slug": "michael-buckwald",
+  "name": "Michael Buckwald",
+  "zh": "迈克尔·巴克沃尔德",
+  "role": "联合创始人兼早期 CEO，负责将手势感知硬件和软件带到消费市场。",
+  "org": "Leap Motion",
+  "orgZh": "手势追踪技术公司",
+  "field": "空间交互",
+  "hub": "旧金山",
+  "summary": "巴克沃尔德做过在线预约服务，随后与戴维·霍尔茨一起创办 Leap Motion。他要把实验中的手势追踪做成用户买得到的硬件，也要让开发者愿意为一种全新的输入方式编写软件。",
+  "oids": [
+    186
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "About Us — Leap Motion",
+      "url": "https://www.leapmotiontechnology.com/about-us"
+    },
+    {
+      "title": "E49: Michael Buckwald, CEO at Leap Motion – Interview | Flyover Labs",
+      "url": "https://www.flyoverlabs.io/podcasts/michael-buckwald-ceo-at-leap-motion-interview/"
+    },
+    {
+      "title": "Michael Buckwald | Co-founder and CEO | Worth",
+      "url": "https://worth.com/person/michael-buckwald/"
+    },
+    {
+      "title": "Will These Guys Kill The Computer Interface As We Know It?",
+      "url": "https://www.popsci.com/technology/article/2013-07/will-these-guys-kill-computer-interface-we-know-it/"
+    },
+    {
+      "title": "Augmented Reality: Leap Motion officially launches | WIRED",
+      "url": "https://www.wired.com/2013/07/augmented-reality-leap-motion-officially-launches/"
+    },
+    {
+      "title": "Ultraleap launches, ready to redefine interaction – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-09-19c"
+    },
+    {
+      "title": "Ultrahaptics and Leap Motion join forces – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-05-30"
+    },
+    {
+      "title": "Ultraleap is joining ROLI | ROLI | ROLI",
+      "url": "https://roli.com/blog/ultraleap-is-joining-roli"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Ahmad Abbas - Midjourney | LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-abbas-28460662"
+    },
+    {
+      "title": "AI company Midjourney teases hardware product in a new form factor - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Ultraleap launches second generation of iconic hand tracking camera - Leap Motion Controller 2",
+      "url": "https://www.prnewswire.com/news-releases/ultraleap-launches-second-generation-of-iconic-hand-tracking-camera--leap-motion-controller-2-301838782.html"
+    },
+    {
+      "title": "Ultraleap社製ハンドトラッキングセンサー「Leap Motion Controller 2」の取り扱いを開始 | 株式会社 アスクのプレスリリース",
+      "url": "https://prtimes.com/main/html/rd/p/000000539.000008686.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "经营在线商家预约服务 Zazuba，后来该服务被黄页企业收购。"
+    ],
+    [
+      "2010",
+      "参与创办 Leap Motion，出任总裁兼 CEO。"
+    ],
+    [
+      "2013",
+      "团队把手部追踪控制器带到桌面电脑市场。"
+    ],
+    [
+      "后续",
+      "公司与虚拟现实设备厂商合作，将手势追踪用于头显。"
+    ],
+    [
+      "2019",
+      "Ultrahaptics 收购 Leap Motion，业务并入 Ultraleap。"
+    ]
+  ],
+  "works": [
+    [
+      "产品商业化",
+      "把传感器、手势识别软件和应用开发工具一起交给开发者，探索键盘鼠标以外的交互方式。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · 从原型到上市",
+      "title": "Michael Buckwald, CEO at Leap Motion",
+      "desc": "巴克沃尔德回顾从在线预约创业转向手势控制器的过程。",
+      "url": "https://www.flyoverlabs.io/podcasts/michael-buckwald-ceo-at-leap-motion-interview/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "乔治·华盛顿大学哲学和政治学双学士。",
+  "headline": "Leap Motion 联合创始人、早期 CEO",
+  "direct": 5
+}

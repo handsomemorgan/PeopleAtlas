@@ -1,0 +1,99 @@
+{
+  "slug": "gilbert-declerck",
+  "name": "Gilbert Declerck",
+  "zh": "吉尔伯特·德克莱克",
+  "role": "1999 至 2009 年任 CEO，推进国际合作和研究设施建设。",
+  "org": "imec",
+  "orgZh": "比利时微电子研究中心",
+  "field": "半导体联合研发",
+  "hub": "鲁汶",
+  "summary": "德克莱克在大学指导过范登霍夫的硕士论文，两人后来先后掌管 imec。德克莱克从早期芯片工艺研究转向跨国合作，组织设备商和芯片企业在共同的试验平台上验证新技术。",
+  "oids": [
+    221
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ereteken van de Vlaamse Gemeenschap 2017 | Vlaanderen.be",
+      "url": "https://www.vlaanderen.be/vlaamse-regering/ereteken-van-de-vlaamse-gemeenschap-2017"
+    },
+    {
+      "title": "Gilbert Declerck – High Level Forum",
+      "url": "https://hlf-giant-grenoble.org/speaker/prof-dr-gilbert-declerck/"
+    },
+    {
+      "title": "Luc Van den hove reflects on his journey to imec CEO | imec",
+      "url": "https://www.imec-int.com/en/articles/lab-leadership-luc-van-den-hove-reflects-remarkable-journey-researcher-imec-ceo"
+    },
+    {
+      "title": "A look back at imec's forty-year microchip odyssey | imec",
+      "url": "https://www.imec-int.com/en/articles/extremely-small-profoundly-big-imecs-forty-year-microchip-odyssey"
+    },
+    {
+      "title": "History | imec",
+      "url": "https://www.imec-int.com/en/about-imec/history"
+    },
+    {
+      "title": "Infrastructure: semiconductor cleanrooms and labs | imec",
+      "url": "https://www.imec-int.com/en/infrastructure"
+    },
+    {
+      "title": "Imec demonstrates logic and DRAM structures using High NA | imec",
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-logic-and-dram-structures-using-high-na-euv-lithography"
+    },
+    {
+      "title": "Leadership Transition at imec | imec",
+      "url": "https://www.imec-int.com/en/press/leadership-transition-imec-luc-van-den-hove-becomes-chairman-patrick-vandenameele-appointed"
+    },
+    {
+      "title": "imec · 欧洲 NanoIC 试验线启用",
+      "url": "https://www.imec-int.com/en/press/imec-inaugurates-nanoic-pilot-line-accelerating-innovation-sub-2nm-systems-chip"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "获鲁汶大学电气工程博士学位。"
+    ],
+    [
+      "1984",
+      "参与组建 imec。"
+    ],
+    [
+      "1993",
+      "当选 IEEE 会士。"
+    ],
+    [
+      "1999.06",
+      "接任 imec 总裁兼 CEO。"
+    ],
+    [
+      "2008",
+      "因推动国际半导体研发联盟获 IEEE 弗雷德里克·飞利浦奖。"
+    ],
+    [
+      "2009.07",
+      "交棒给范登霍夫。"
+    ]
+  ],
+  "works": [
+    [
+      "研发联盟",
+      "让产业伙伴共同参与前沿制程研究，分摊新设备和试验线的长期投入。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "学术履历 · High Level Forum",
+      "title": "Gilbert Declerck",
+      "desc": "按时间列出科研工作、国际联盟和管理职责。",
+      "url": "https://hlf-giant-grenoble.org/speaker/prof-dr-gilbert-declerck/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "鲁汶大学电气工程博士。",
+  "headline": "imec 前总裁兼 CEO",
+  "direct": 4
+}

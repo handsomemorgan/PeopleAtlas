@@ -1,0 +1,113 @@
+{
+  "id": 214,
+  "name": "William Blair",
+  "zh": "威廉·布莱尔",
+  "other": [],
+  "hub": "street",
+  "city": "芝加哥",
+  "field": "投资银行与资管",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "在华尔街之外为中西部企业融资",
+  "story": "大萧条时期，成长企业很难找到愿意长期跟踪它们的资本。布莱尔在芝加哥把企业研究和证券销售结合起来，向企业提供融资渠道，也帮助私人客户理解所持有的股票。机构投资者加入后，研究团队又把范围扩展到美国以外。",
+  "refs": [
+    {
+      "title": "History | William Blair",
+      "url": "https://www.williamblair.com/Who-We-Are/History"
+    },
+    {
+      "title": "Our History",
+      "url": "https://www.williamblair.com/-/media/downloads/im/william-blair-investment-management-capabilities-brochure.pdf#page=5"
+    },
+    {
+      "title": "John W. Rogers, Jr. - Ariel Investments",
+      "url": "https://www.arielinvestments.com/person/john-w-rogers-jr/"
+    },
+    {
+      "title": "FINANCIAL TIMES",
+      "url": "https://www.arielinvestments.com/wp-content/uploads/2022/12/ft-april2021-john-rogers-taking-a-contrarian-view.pdf#page=1"
+    },
+    {
+      "title": "The HistoryMakers · 约翰·罗杰斯生平档案",
+      "url": "https://thehistorymakers.org/sites/default/files/A1993_003_EAC.pdf#page=1"
+    },
+    {
+      "title": "William Blair Private Wealth Management Opens Dallas Office with New Advisory Team | William…",
+      "url": "https://www.williamblair.com/News/William-Blair-Private-Wealth-Management-Opens-Dallas-Office-with-New-Advisory-Team"
+    }
+  ],
+  "links": [
+    125,
+    90,
+    124
+  ],
+  "metric": "1941 年 · 首位机构客户进入",
+  "cast": [
+    {
+      "slug": "william-mccormick-blair",
+      "kind": "!",
+      "role": "创办人，在芝加哥建立服务企业融资和私人投资者的合伙制机构。"
+    },
+    {
+      "slug": "john-rogers",
+      "kind": "-",
+      "role": "职业起点是股票经纪，随后把中小企业研究发展为独立的价值投资策略。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1935",
+      "text": "威廉·麦考密克·布莱尔在芝加哥创立 Blair, Bonner & Company。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1941",
+      "text": "更名为 William Blair & Company，转为私人合伙制，芝加哥历史学会成为首家机构客户。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "约翰·罗杰斯大学毕业后加入，从证券经纪开始学习企业研究。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "罗杰斯离开后创办 Ariel。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "推出第一只国际股票共同基金，开始通过该产品投资新兴市场。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "投资管理团队在伦敦办公室拓展业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "私人财富管理部门进驻达拉斯。该部门披露，9 月底由 138 名顾问服务的客户资产合计 859 亿美元。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "mark-thomson",
+  "name": "Mark Thomson",
+  "zh": "马克·汤姆森",
+  "role": "实验粒子物理学家，2026 年接掌 CERN，负责研究设施和高亮度升级计划。",
+  "org": "CERN",
+  "orgZh": "欧洲核子研究中心",
+  "field": "粒子物理",
+  "hub": "日内瓦 · 法瑞边境",
+  "summary": "汤姆森在 CERN 的第一项工作是在大型正负电子对撞机上检验电弱理论。后来他转向中微子研究，在美国费米实验室参与多项实验。2026 年接任 CERN 总干事时，他面对的是一轮长达数年的停机改造，要让实验团队、加速器和探测器同时做好准备。",
+  "oids": [
+    344
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Mark Thomson – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/mark-thomson/"
+    },
+    {
+      "title": "Mark Thomson's Home Page",
+      "url": "https://www.hep.phy.cam.ac.uk/~thomson/"
+    },
+    {
+      "title": "Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/science/long-shutdown-3"
+    },
+    {
+      "title": "About – Home | CERN",
+      "url": "https://home.cern/about/"
+    },
+    {
+      "title": "The birth of the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web"
+    },
+    {
+      "title": "World Wide Web at 35 – Home | CERN",
+      "url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "title": "Licensing the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    },
+    {
+      "title": "CERN experiments observe particle consistent with long-sought Higgs boson – Home | CERN",
+      "url": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/"
+    },
+    {
+      "title": "Fabiola Gianotti – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/fabiola-gianotti/"
+    },
+    {
+      "title": "All CERN accelerators now on the road to HiLumi – Home | CERN",
+      "url": "https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/"
+    },
+    {
+      "title": "The Z boson – Home | CERN",
+      "url": "https://home.cern/science/physics/z-boson/"
+    },
+    {
+      "title": "Information Management: A Proposal",
+      "url": "https://www.w3.org/History/1989/proposal-msw.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "CERN releases analysis of LHC incident – Home | CERN",
+      "url": "https://home.cern/cern-releases-analysis-of-lhc-incident/"
+    },
+    {
+      "title": "Large Hadron Collider – Home | CERN",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+    },
+    {
+      "title": "Second anniversary of the Higgs boson discovery! – ATLAS Experiment at CERN",
+      "url": "https://atlas.cern/updates/news/second-anniversary-higgs-boson-discovery/"
+    },
+    {
+      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "CERN celebrates 40th Anniversary – Home | CERN",
+      "url": "https://home.cern/cern-celebrates-40th-anniversary/"
+    }
+  ],
+  "timeline": [
+    [
+      "1991",
+      "获牛津大学实验粒子天体物理学博士学位。"
+    ],
+    [
+      "1994",
+      "加入 CERN，在 OPAL 实验组研究电弱相互作用。"
+    ],
+    [
+      "2000",
+      "到剑桥大学任物理学讲师。"
+    ],
+    [
+      "2008",
+      "出任实验粒子物理学教授。"
+    ],
+    [
+      "2013",
+      "出版教材《现代粒子物理学》。"
+    ],
+    [
+      "2015–2018",
+      "作为首批联合发言人之一，参与组织深地下中微子实验 DUNE。"
+    ],
+    [
+      "2018–2024",
+      "领导英国科学技术设施委员会，代表英国参加 CERN 理事会。"
+    ],
+    [
+      "2026.01",
+      "就任 CERN 总干事。"
+    ]
+  ],
+  "works": [
+    [
+      "中微子实验",
+      "在费米实验室参与 MINOS 与 MicroBooNE，后与国际团队合作设计 DUNE。"
+    ],
+    [
+      "第三次长停机",
+      "负责机构运行和资源统筹，实验室在这一阶段更新设施，为提高碰撞事例产量做准备。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 教材",
+      "title": "Modern Particle Physics",
+      "desc": "用实验现象讲解粒子物理的基本理论，面向高年级本科生和研究生。",
+      "url": "https://www.cambridge.org/pw/titles/modern-particle-physics",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "牛津大学实验粒子天体物理学博士。",
+  "focus": "粒子实验、中微子、大科学设施",
+  "headline": "欧洲核子研究中心总干事、实验粒子物理学家",
+  "direct": 3
+}

@@ -1,0 +1,169 @@
+{
+  "slug": "thomas-kurian",
+  "name": "Thomas Kurian",
+  "zh": "托马斯·库里安",
+  "role": "曾在甲骨文主管产品研发，出任谷歌云 CEO 后推动大型企业客户迁移。",
+  "org": "Google Cloud",
+  "orgZh": "谷歌云",
+  "field": "云计算",
+  "hub": "森尼韦尔",
+  "summary": "库里安在甲骨文做企业软件开发，后来以产品开发总裁身份负责跨产品线的工程管理。进入 Google Cloud 后，他需要把谷歌内部擅长的数据处理、机器学习和基础设施变成企业可以采购和部署的服务。",
+  "oids": [
+    10,
+    277
+  ],
+  "other": [
+    "Oracle"
+  ],
+  "sources": [
+    {
+      "title": "Leadership",
+      "url": "https://www.googlecloudpresscorner.com/thomas-kurian"
+    },
+    {
+      "title": "Thomas Kurian | Milken Institute",
+      "url": "https://milkeninstitute.org/events/global-conference-2024/speakers/thomas-kurian"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Accelerating industry transformation with the power of AI | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/accelerating-industry-transformation-with-the-power-of-ai/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "Google App Engine",
+      "url": "https://en.wikipedia.org/wiki/Google_App_Engine"
+    },
+    {
+      "title": "Google Cloud Next ‘19: Welcome to the future of digital transformation | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next19-welcome-to-the-future-of-digital-transformation"
+    },
+    {
+      "title": "Alphabet · 2023 年报，分部报告与人工智能成本归属",
+      "url": "https://abc.xyz/assets/43/44/675b83d7455885c4615d848d52a4/goog-10-k-2023.pdf#page=87"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Archived release notes | Compute Engine | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/compute/docs/release-notes-archive?hl=en"
+    },
+    {
+      "title": "The rise and future of Kubernetes and open source at Google | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/the-rise-and-future-of-kubernetes-and-open-source-at-google"
+    },
+    {
+      "title": "Welcome to Google Cloud Next26 | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26"
+    },
+    {
+      "title": "Introducing TPU 8tx and TPU 8i Max | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max?hl=en"
+    },
+    {
+      "title": "Official Google Cloud Blog: Google Compute Engine: Computing without limits",
+      "url": "https://cloud.googleblog.com/2012/06/google-compute-engine-computing-without.html"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "2018年11月",
+      "宣布加入 Google Cloud，开始与黛安·格林交接。"
+    ],
+    [
+      "2019年初",
+      "接掌云业务，面向企业推动云迁移和 AI 应用。"
+    ],
+    [
+      "2023年一季度",
+      "Alphabet 按当期分部口径披露 Google Cloud 营业利润转正。"
+    ]
+  ],
+  "works": [
+    [
+      "企业云服务",
+      "面向需要长期运行既有软件的客户，把基础设施、数据库、分析工具及行业应用组合起来。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学电气工程与计算机科学本科，斯坦福大学工商管理硕士。",
+  "headline": "首席执行官",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Thomas_Kurian_Google_Cloud_CEO_2022.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Eric Dietrich"
+  },
+  "pic": "portraits/thomas-kurian.jpg"
+}

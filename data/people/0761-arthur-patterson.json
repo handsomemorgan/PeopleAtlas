@@ -1,0 +1,119 @@
+{
+  "slug": "arthur-patterson",
+  "name": "Arthur Patterson",
+  "zh": "阿瑟·帕特森",
+  "role": "联合创始人，参与建立早期投资策略和国际业务。",
+  "org": "Accel",
+  "orgZh": "阿克塞尔",
+  "field": "风险投资",
+  "hub": "帕洛阿尔托／伦敦",
+  "summary": "帕特森从花旗旗下创投机构起步，与斯沃茨共同建立 Accel。他的投资横跨数据分析、企业软件与通信基础设施。早期投资之后，他会继续与管理层合作，直至企业能够独立扩张或找到收购方。",
+  "oids": [
+    103
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Accel | Arthur Patterson",
+      "url": "https://www.accel.com/team/arthur-patterson"
+    },
+    {
+      "title": "Accel | Jim Swartz",
+      "url": "https://www.accel.com/team/jim-swartz"
+    },
+    {
+      "title": "Accel | Team",
+      "url": "https://www.accel.com/team"
+    },
+    {
+      "title": "Accel | Cursor",
+      "url": "https://www.accel.com/companies/cursor"
+    },
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Slack项目档案",
+      "url": "https://www.accel.com/companies/slack"
+    },
+    {
+      "title": "Accel伦敦团队履历",
+      "url": "https://www.accel.com/team/sonali-de-rycker"
+    },
+    {
+      "title": "布雷耶资本创始人简介",
+      "url": "https://breyercapital.com/jim-breyer/"
+    },
+    {
+      "title": "哈佛大学董事会任命资料",
+      "url": "https://news.harvard.edu/gazette/story/2013/02/breyer_elected/"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Accel | Our commitment to exceptional teams across Europe and Israel",
+      "url": "https://www.accel.com/news/our-commitment-to-exceptional-teams-across-europe-and-israel"
+    },
+    {
+      "title": "Accel | Facebook",
+      "url": "https://www.accel.com/companies/facebook"
+    },
+    {
+      "title": "Accel | Flipkart: Realizing the India Opportunity",
+      "url": "https://www.accel.com/news/flipkart-realizing-the-india-opportunity"
+    },
+    {
+      "title": "Accel | Flipkart: From an Accel-led $800K seed in 2008 to $4B+ in cash in 2017",
+      "url": "https://www.accel.com/news/flipkart-from-an-accel-led-800k-seed-in-2008-to-4b-in-cash-in-2017"
+    },
+    {
+      "title": "Accel | Fueling the Future: Announcing our VIII Fund for India’s Boldest Founders",
+      "url": "https://www.accel.com/news/fueling-the-future-announcing-our-viii-fund-for-indias-boldest-founders"
+    },
+    {
+      "title": "Accel | Our Series D in Cursor: Pushing the Frontier of AI Forward",
+      "url": "https://www.accel.com/news/our-series-d-in-cursor-pushing-the-frontier-of-ai-forward"
+    },
+    {
+      "title": "Accel | Our Enduring Commitment to Investing at the Earliest Stages",
+      "url": "https://www.accel.com/news/our-enduring-commitment-to-investing-at-the-earliest-stages"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 Citicorp Venture Capital 开始投资生涯。"
+    ],
+    [
+      "1983",
+      "与斯沃茨创建 Accel。"
+    ],
+    [
+      "此后",
+      "参与 Coremetrics、Rapt、Krux Digital 等企业的投资与发展。"
+    ],
+    [
+      "后期",
+      "转任 Accel 荣休成员。"
+    ]
+  ],
+  "works": [
+    [
+      "企业软件",
+      "Coremetrics 后由 IBM 收购，Rapt 由微软收购，Krux Digital 进入 Salesforce。"
+    ],
+    [
+      "通信设施",
+      "投资的 NextG 后由通信基础设施运营商 Crown Castle 收购。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "哈佛大学文学学士、工商管理硕士。",
+  "headline": "Accel 联合创始人、荣休合伙人",
+  "direct": 1
+}

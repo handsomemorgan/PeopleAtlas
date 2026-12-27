@@ -1,0 +1,144 @@
+{
+  "slug": "bill-hwang",
+  "name": "Bill Hwang",
+  "zh": "比尔·黄",
+  "role": "创办人和投资负责人，控制组合构建。2024 年联邦陪审团裁定其有罪，后被判 18 年监禁。",
+  "org": "Archegos Capital Management",
+  "orgZh": "阿奇戈斯家族办公室",
+  "field": "投资管理",
+  "hub": "纽约",
+  "summary": "比尔·黄的英文全名是 Sung Kook Hwang。他从老虎基金体系出来，管理过面向外部投资者的 Tiger Asia，后来以家族办公室管理资产。集中持仓令股价波动迅速改变了他能向银行提供的担保。",
+  "oids": [
+    363
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "The rise and fall of Bill Hwang's Archegos Capital Management By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/the-rise-and-fall-of-bill-hwangs-archegos-capital-management-3429425"
+    },
+    {
+      "title": "Hedge Fund Manager to Pay $44 Million for Illegal Trading in Chinese Bank Stocks",
+      "url": "https://www.sec.gov/newsroom/press-releases/2012-264-hedge-fund-manager-pay-44-million-illegal-trading-chinese-bank-stocks"
+    },
+    {
+      "title": "美国 SEC · 关于家族办公室及经济敞口的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-70.pdf#page=6"
+    },
+    {
+      "title": "SEC Charges Archegos and its Founder with Massive Market Manipulation Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2022-70"
+    },
+    {
+      "title": "Southern District of New York | Founder And Head Of Archegos Capital Management Bill Hwang S…",
+      "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+      "title": "Southern District of New York | Statement Of U.S. Attorney Damian Williams On The Conviction…",
+      "url": "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-convictions-bill-hwang-and-patrick-halligan"
+    },
+    {
+      "title": "Archegos hedge fund founder Bill Hwang gets 18 years in prison for massive fraud",
+      "url": "https://apnews.com/article/7dd89f9833e1ec47f74460655378c4e0"
+    },
+    {
+      "title": "United States of America v. Hwang 26-874 | U.S. Court of Appeals, Second Circuit | Justia",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-874"
+    },
+    {
+      "title": "Justia · 美国第二巡回上诉法院第 26-872 号案卷记录",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-872"
+    },
+    {
+      "title": "坑了华尔街百亿！“世纪大爆仓”案主角被判18年监禁_牛市点线面_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_29413458"
+    },
+    {
+      "title": "瑞信董事会特别委员会 · 2021 年 7 月 Archegos 业务调查",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.635508752.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDcyOS02ay1tci1hcmNoZWdvc3JlcG9ydC5wZGY%3D/20210729-6k-mr-archegosreport.pdf#page=36"
+    },
+    {
+      "title": "瑞信专项调查报告 · 融资、保证金与风险管理复盘",
+      "url": "https://www.sec.gov/comments/s7-32-10/s73210-20113776-265983.pdf#page=62"
+    },
+    {
+      "title": "Southern District of New York | Four Charged In Connection With Multi-Billion Dollar Collaps…",
+      "url": "https://www.justice.gov/usao-sdny/pr/four-charged-connection-multi-billion-dollar-collapse-archegos-capital-management"
+    },
+    {
+      "title": "Former Archegos CFO Halligan gets 8-year prison sentence By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/former-archegos-cfo-halligan-gets-8year-prison-sentence-3832711"
+    },
+    {
+      "title": "Ex-Archegos Risk Head Who Testified Against Hwang Avoids Prison",
+      "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison"
+    },
+    {
+      "title": "Archegos Head Trader Who Became Star Witness Avoids Prison (2)",
+      "url": "https://news.bloomberglaw.com/securities-law/ex-archegos-head-trader-who-became-star-witness-avoids-prison"
+    }
+  ],
+  "timeline": [
+    [
+      "1996–2001",
+      "在朱利安·罗伯逊的老虎基金体系工作。"
+    ],
+    [
+      "2012",
+      "美国 SEC 就 Tiger Asia 的交易提起执法行动。"
+    ],
+    [
+      "2013年前后",
+      "业务转为家族办公室 Archegos，由他作投资决定。"
+    ],
+    [
+      "2021.03",
+      "机构未能满足多家银行的追加保证金要求。"
+    ],
+    [
+      "2024.07.10",
+      "联邦陪审团裁定其有罪。"
+    ],
+    [
+      "2024.11.20",
+      "在纽约被判 18 年监禁。"
+    ],
+    [
+      "2026.09",
+      "上诉案卷记载当事人提交的补充书面意见。"
+    ]
+  ],
+  "works": [
+    [
+      "投资决策",
+      "决定家族办公室的持仓方向和规模。"
+    ],
+    [
+      "交易对手",
+      "司法部通报记录了向银行提供不实信息与获得额外交易能力的关系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2012 · 监管记录",
+      "title": "Tiger Asia 的早期案件",
+      "desc": "美国 SEC 关于基金、管理人和相关股票交易的通报。",
+      "url": "https://www.sec.gov/newsroom/press-releases/2012-264-hedge-fund-manager-pay-44-million-illegal-trading-chinese-bank-stocks",
+      "together": []
+    },
+    {
+      "type": "2024 · 判决通报",
+      "title": "持仓、融资与市价的关系",
+      "desc": "检方梳理从建仓到追加保证金的主要环节。",
+      "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison",
+      "together": [
+        "patrick-halligan"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "投资管理、市场风险",
+  "headline": "Archegos 创办人、原投资负责人",
+  "direct": 10
+}

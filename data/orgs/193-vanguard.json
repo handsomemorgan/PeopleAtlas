@@ -1,0 +1,143 @@
+{
+  "id": 193,
+  "name": "Vanguard",
+  "zh": "先锋领航",
+  "other": [],
+  "hub": "street",
+  "city": "宾夕法尼亚州马尔文",
+  "field": "资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让持有人分享基金公司的规模效应",
+  "story": "先锋美国基金持有管理公司，而基金本身由投资者持有。这样的安排让管理规模增长后节省的费用有机会反馈给持有人。面向普通投资者的指数基金把分散持有与低成本结合起来，随后通过券商、退休账户和 ETF 扩大分销。",
+  "refs": [
+    {
+      "title": "Vanguard’s history | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-history.html"
+    },
+    {
+      "title": "50 years. 50 facts. Indexing since 1976. | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/50-years-50-facts-indexing-since-1976.html"
+    },
+    {
+      "title": "Vanguard Celebrates 50th Anniversary of Vanguard 500 Index Fund | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-50th-anniversary-vanguard-500-index-fund-083126.html"
+    },
+    {
+      "title": "Salim Ramji Assumes Role of CEO of Vanguard | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-salim-ramji-assumes-role-of-ceo-vanguard-07082024.html"
+    },
+    {
+      "title": "Vanguard Announces CEO Retirement and Appointment of President | Vanguard",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-vanguard-announces-ceo-retirement-and-appointment-of-president-02292024.html"
+    },
+    {
+      "title": "先锋领航管理团队",
+      "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/why-vanguard/who-we-are/our-management-team.html"
+    }
+  ],
+  "links": [
+    20,
+    318,
+    313,
+    37,
+    28,
+    70,
+    125
+  ],
+  "metric": "1976 年 · 面向个人的指数共同基金推出",
+  "cast": [
+    {
+      "slug": "john-c-bogle",
+      "kind": "!",
+      "role": "创始人，设计由基金持有管理公司的结构，长期推动低费率和指数投资。"
+    },
+    {
+      "slug": "tim-buckley",
+      "kind": "^",
+      "role": "曾任 CEO，参与投资技术、客户服务和数字平台建设，2024 年交棒。"
+    },
+    {
+      "slug": "salim-ramji",
+      "kind": "*",
+      "role": "曾在贝莱德管理 iShares 和指数投资业务，2024 年起领导先锋。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1975",
+      "text": "约翰·博格尔组织的新基金管理平台开始运营。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1976",
+      "text": "首只面向美国个人投资者的广泛市场指数共同基金推出，目标是跟踪大盘。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "采用免销售佣金的直接分销方式，减少购买基金时的前端费用。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "推出低佣金经纪服务，让客户通过同一渠道持有更多产品。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "推出债券指数基金，指数化投资由一篮子股票延伸到固定收益市场。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "推出全市场股票 ETF，采用同一只指数基金下增设交易所交易份额的结构。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "跟踪标普 500 指数的 ETF 份额 VOO 上市。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "萨利姆·拉姆吉接替蒂姆·巴克利出任 CEO，负责投资和客户平台。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "在澳大利亚再推出三只跟踪标普 500 指数的基金。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "Vanguard 500 指数基金满五十年。从最初的美国大盘股出发，公司的指数基金已经覆盖债券、全球股票和不同规模企业。",
+      "refs": [
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": 283,
+  "name": "Snowflake",
+  "zh": "Snowflake 云数据平台",
+  "other": [],
+  "hub": "valley",
+  "city": "圣马特奥起家",
+  "field": "云数据仓库",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让两个分析团队不再争同一台机器",
+  "story": "一组分析师需要大量算力跑年终报表，另一组却只想随时打开仪表盘。Snowflake 把共享数据和独立计算集群分开，让不同负载自行扩缩。平台进一步跨越多家公有云，并将数据共享、应用开发和模型服务叠加在仓库之上。",
+  "refs": [
+    {
+      "title": "Continuously Improving Developer Productivity at Snowflake",
+      "url": "https://www.snowflake.com/en/blog/improving-developer-productivity-snowflake/"
+    },
+    {
+      "title": "Delivering a Single Data Experience Across Multiple Clouds & Regions",
+      "url": "https://www.snowflake.com/en/blog/how-snowflake-delivers-a-single-data-experience-across-multiple-clouds-and-regions/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "How generative AI is ra",
+      "url": "https://www.snowflake.com/wp-content/uploads/2023/10/Data-and-AI-Predictions-2024.pdf#page=24"
+    },
+    {
+      "title": "snow-20201031",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014720000023/snow-20201031.htm"
+    },
+    {
+      "title": "Snowflake Announces Closing of Initial Public Offering",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "Frank Slootman",
+      "url": "https://www.snowflake.com/en/blog/authors/frank-slootman/"
+    },
+    {
+      "title": "Get to Know Snowflake's Leadership Team | Snowflake",
+      "url": "https://www.snowflake.com/en/company/overview/leadership-and-board/"
+    }
+  ],
+  "links": [
+    277,
+    282,
+    83,
+    10,
+    51,
+    313,
+    68,
+    74
+  ],
+  "metric": "2020 年 IPO 每股发行价 120 美元",
+  "cast": [
+    {
+      "slug": "sridhar-ramaswamy",
+      "kind": "*",
+      "role": "曾共同创办 Neeva，进入 Snowflake 后先负责 AI，2024 年接任 CEO。"
+    },
+    {
+      "slug": "benoit-dageville",
+      "kind": "*",
+      "role": "联合创始人、战略顾问，曾负责产品，参与从云端重做数据仓库架构。"
+    },
+    {
+      "slug": "thierry-cruanes",
+      "kind": "*",
+      "role": "联合创始人，曾任技术负责人，早年在甲骨文负责查询优化，将并行数据库经验带入云端。"
+    },
+    {
+      "slug": "frank-slootman",
+      "kind": "*",
+      "role": "前 CEO，负责公司规模扩张和公开上市，2024 年交出首席执行官职位，继续任董事长。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012",
+      "text": "贝努瓦·达热维尔与蒂埃里·克鲁阿内斯创办公司，从云端重新设计数据仓库。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "从最初的 AWS 环境扩展到微软 Azure，降低单一云平台的限制。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "将平台带到 Google Cloud，实现跨三大公有云交付。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020年9月",
+      "text": "完成首次公开发行，每股发行价 120 美元，包含超额配售共发行 3,220 万股。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "收购搜索技术公司 Neeva，拉马斯瓦米加入负责人工智能方向。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "斯洛特曼卸任 CEO，拉马斯瓦米接手，将生成式 AI 带入企业数据工作流。",
+      "refs": [
+        3
+      ]
+    }
+  ]
+}

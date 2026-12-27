@@ -1,0 +1,97 @@
+{
+  "slug": "bram-van-der-kolk",
+  "name": "Bram van der Kolk",
+  "zh": "布拉姆·范德科尔克",
+  "role": "曾主管软件开发及网络基础设施，与奥特曼在新西兰接受审理并获刑。",
+  "org": "Megaupload",
+  "orgZh": "文件寄存平台 Megaupload",
+  "field": "网络存储",
+  "hub": "香港",
+  "summary": "范德科尔克的工作横跨软件开发和网络基础设施管理。2012 年网站被查封后，他的名字出现在美国起诉文件和新西兰引渡案件中。十年后他在新西兰认罪，当地法院随后量刑。",
+  "oids": [
+    366
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Police acknowledge sentencing in MegaUpload case | New Zealand Police",
+      "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case"
+    },
+    {
+      "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+    },
+    {
+      "title": "Megaupload Pair Plead Guilty, Kim Dotcom Turns Anger on Former Friends * TorrentFreak",
+      "url": "https://torrentfreak.com/megaupload-pair-plead-guilty-kim-dotcom-turns-anger-on-former-friends-220622/"
+    },
+    {
+      "title": "4 NOVEMBER 2020",
+      "url": "https://www.courtsofnz.govt.nz/assets/cases/2020/MR-2020-NZSC-120.pdf#page=1"
+    },
+    {
+      "title": "新西兰高等法院 · Dotcom 诉司法部长，2025 年司法审查裁判",
+      "url": "https://www.justice.govt.nz/jdo_documents/workspace___SpacesStore_5c0b7ad6_c95f_4ee2_998d_05b818ac17a3.pdf"
+    },
+    {
+      "title": "Kim Dotcom loses latest appeal against extradition to US from New Zealand By Reuters",
+      "url": "https://www.investing.com/news/world-news/kim-dotcom-loses-latest-appeal-against-extradition-to-us-from-new-zealand-4769520"
+    },
+    {
+      "title": "新西兰律师协会 · 2026 年 7 月上诉法院裁判摘要",
+      "url": "https://www.lawsociety.org.nz/professional-practice/courts-roundup/courts-roundup-2-july-8-july-2026/"
+    },
+    {
+      "title": "新西兰最高法院 · SC 81/2026 民事上诉许可申请",
+      "url": "https://www.courtsofnz.govt.nz/cases/kim-dotcom-v-minister-of-justice-and-commissioner-of-police"
+    }
+  ],
+  "timeline": [
+    [
+      "运营期间",
+      "参与 Megaupload 软件开发及网络基础设施管理。"
+    ],
+    [
+      "2012.01",
+      "在新西兰被捕。"
+    ],
+    [
+      "2020.11",
+      "新西兰最高法院公布多人引渡案的裁判。"
+    ],
+    [
+      "2022.06",
+      "与奥特曼在新西兰认罪。"
+    ],
+    [
+      "2023.06.15",
+      "在奥克兰高等法院被判两年六个月监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "工程管理",
+      "协调平台程序设计和网络服务。"
+    ],
+    [
+      "案件路径",
+      "从跨国引渡程序转到新西兰本地刑事案件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 执法通报",
+      "title": "两名技术负责人的量刑",
+      "desc": "新西兰警方逐一记录两人的刑期。",
+      "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case",
+      "together": [
+        "mathias-ortmann"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "软件工程、网络服务",
+  "headline": "Megaupload 原软件及网络负责人",
+  "direct": 4
+}

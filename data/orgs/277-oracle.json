@@ -1,0 +1,204 @@
+{
+  "id": 277,
+  "name": "Oracle",
+  "zh": "甲骨文",
+  "other": [],
+  "hub": "valley",
+  "city": "奥斯汀 · 硅谷起家",
+  "field": "数据库与云服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从一套数据库向外搭建整座机房",
+  "story": "关系数据库让程序员用 SQL 描述要查什么，数据库负责选择如何执行。甲骨文把同一套软件移植到不同机器，扩大了客户基础。收购 Sun 带来了服务器和 Java，云计算又把交付方式改成按需提供整套基础设施，客户迁移数据和应用的代价因而成为关键。",
+  "refs": [
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "links": [
+    52,
+    17,
+    278,
+    283,
+    83,
+    10,
+    0,
+    227,
+    74,
+    14
+  ],
+  "metric": "2026 财年第四季度云收入 99 亿美元",
+  "cast": [
+    {
+      "slug": "larry-ellison",
+      "kind": "*",
+      "role": "联合创始人、董事长兼首席技术官，领导数据库商业化和此后的软硬件整合。"
+    },
+    {
+      "slug": "clay-magouyrk",
+      "kind": "*",
+      "role": "曾主导 OCI 云基础设施，2025 年升任联席 CEO，推动面向 AI 训练的云服务。"
+    },
+    {
+      "slug": "mike-sicilia",
+      "kind": "*",
+      "role": "从行业应用业务升任联席 CEO，负责包括医疗软件在内的产品现代化。"
+    },
+    {
+      "slug": "safra-catz",
+      "kind": "+",
+      "role": "曾任公司 CEO，2025 年转任董事会执行副主席，继续参与公司治理。"
+    },
+    {
+      "slug": "bob-miner",
+      "kind": "!",
+      "role": "创始团队中的技术负责人，领导早期关系数据库产品的实现。"
+    },
+    {
+      "slug": "ed-oates",
+      "kind": "^",
+      "role": "参与创办软件开发实验室和早期数据库工程。"
+    },
+    {
+      "slug": "marc-benioff",
+      "kind": "-",
+      "role": "在甲骨文度过 13 年并晋升副总裁，离开后创办 Salesforce。"
+    },
+    {
+      "slug": "thierry-cruanes",
+      "kind": "-",
+      "role": "在甲骨文研究数据库优化和并行执行，随后共同创办 Snowflake。"
+    },
+    {
+      "slug": "thomas-kurian",
+      "kind": "^",
+      "role": "曾任产品开发总裁，负责企业软件的产品和工程组织，之后掌管 Google Cloud。"
+    },
+    {
+      "slug": "balaji-thiagarajan",
+      "kind": "-",
+      "role": "曾在甲骨文从事高级技术工作，后来在数字金融和电子商务公司管理产品工程。"
+    },
+    {
+      "slug": "benoit-dageville",
+      "kind": "-",
+      "role": "任职约十五年，参与 Oracle RAC 并行执行以及 SQL 管理架构设计。"
+    },
+    {
+      "slug": "stuart-levey",
+      "kind": "*",
+      "role": "任执行副总裁兼首席法务官，领导全球法务与合规工作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1977",
+      "text": "拉里·埃里森、鲍勃·迈纳和埃德·奥茨成立软件开发实验室。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1979",
+      "text": "以 Oracle V2 推出商用 SQL 关系数据库。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "公司公开上市。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "完成收购 Sun Microsystems，把 Java、数据库、服务器和存储纳入同一集团。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "完成对 Cerner 的收购，进一步进入医疗信息系统。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "云基础设施和行业应用负责人共同出任 CEO，萨弗拉·卡茨转任董事会执行副主席。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026财年第四季度",
+      "text": "云收入达 99 亿美元，基础设施增速显著高于云应用。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

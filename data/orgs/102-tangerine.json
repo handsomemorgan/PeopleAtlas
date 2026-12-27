@@ -1,0 +1,130 @@
+{
+  "id": 102,
+  "name": "Tangerine",
+  "zh": "橘子设计",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "工业设计",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把设计咨询带进飞机客舱",
+  "story": "伦敦的 Tangerine 从日常消费品项目切入，年轻设计师要同时面对造型、模具、预算和使用动作。后来团队把这套观察方法用于航空座椅，商务舱的难题变成如何在有限空间内让乘客平躺，同时保留足够的座位数量。",
+  "refs": [
+    {
+      "title": "About - Tangerine",
+      "url": "https://tangerine.net/about"
+    },
+    {
+      "title": "Martin Darbyshire",
+      "url": "https://www.red-dot.org/design-concept/jury/martin-darbyshire"
+    },
+    {
+      "title": "Martin Darbyshire answers what we can expect from the Jony Ive-OpenAI partnership? - Tangerine",
+      "url": "https://tangerine.net/thoughts/martin-darbyshire-answers-what-we-can-expect-from-the-jony-ive-openai-partnership"
+    },
+    {
+      "title": "A sign of the times – Martin Darbyshire on 40 years in design - Tangerine",
+      "url": "https://tangerine.net/en-us/thoughts/a-sign-of-the-times-martin-darbyshire-on-40-years-in-design"
+    },
+    {
+      "title": "Jonathan Ive - Design Museum",
+      "url": "https://beta.designmuseum.org/designers/jonathan-ive"
+    },
+    {
+      "title": "British Airways - Tangerine",
+      "url": "https://tangerine.net/work/british-airways-club-world"
+    },
+    {
+      "title": "LOT Polish Airlines unveils a new B737 MAX 8 cabin interior designed by tangerine - Tangerine",
+      "url": "https://tangerine.net/thoughts/lot-polish-airlines-unveils-a-new-b737-max-8-cabin-interior-designed-by-tangerine"
+    }
+  ],
+  "links": [
+    100,
+    46
+  ],
+  "metric": "1989 年 · 工作室成立",
+  "cast": [
+    {
+      "slug": "martin-darbyshire",
+      "kind": "*",
+      "role": "联合创始人，招募艾夫，带领工作室从产品设计扩展到客舱与出行。"
+    },
+    {
+      "slug": "clive-grinyer",
+      "kind": "^",
+      "role": "联合创始人，参与工作室早期工业设计业务。"
+    },
+    {
+      "slug": "jony-ive",
+      "kind": "-",
+      "role": "在此参与多类消费产品及苹果委托项目，后来加入苹果。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1989",
+      "text": "马丁·达比希尔与克莱夫·格林耶创建工作室。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "乔纳森·艾夫加入，参与消费电子和家用品设计。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "艾夫在为苹果做项目后转为苹果内部设计师。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "为英国航空设计新商务舱。相邻旅客朝相反方向坐，腿部空间交错，保住波音 747 每排八座的布局。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "新版 Club World 商务舱开始采用可全平躺的座椅方案。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "与中车长春轨道客车开启设计合作，把乘客体验研究扩展至铁路车辆。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "为芬兰航空设计的高端休息室在赫尔辛基机场开放。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.01.02",
+      "text": "波兰航空首架采用新客舱设计的波音 737 MAX 8 投入服务。团队将塔特拉山等当地景观转化成客舱材质和色彩。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

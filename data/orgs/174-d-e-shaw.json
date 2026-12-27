@@ -1,0 +1,167 @@
+{
+  "id": 174,
+  "name": "D. E. Shaw",
+  "zh": "德劭集团",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "量化投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把实验室的研究组织搬上交易桌",
+  "story": "戴维·肖从计算机科学系走向华尔街，把数学建模、软件开发和金融交易组织到一处。研究人员提出可检验的规律，工程团队处理数据和订单，资金分配还要考虑多个组合同时承压的后果。创始人后来把大部分精力转到分子模拟，投资平台由执行委员会日常管理。",
+  "refs": [
+    {
+      "title": "Who We Are – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are"
+    },
+    {
+      "title": "What We Do - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do/entrepreneurship"
+    },
+    {
+      "title": "D.E. Shaw Explains BofA Loss / Fund's plan similar to Long-Term Capital's",
+      "url": "https://www.sfgate.com/business/article/D-E-Shaw-Explains-BofA-Loss-Fund-s-plan-2984441.php"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/core-principles"
+    },
+    {
+      "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+      "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    },
+    {
+      "title": "D. E. Shaw Research: Core Technologies",
+      "url": "https://www.deshawresearch.com/technology.html"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Bezos, Jeff 1964– | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/bezos-jeff-1964"
+    },
+    {
+      "title": "The D. E. Shaw Group Approved for Private Fund Management License in China",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-approved-for-private-fund-management-license-in-china-300832475.html"
+    },
+    {
+      "title": "The D. E. Shaw Group Raises Combined $1.1 Billion for Two New Funds Focused on Private Marke…",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-raises-combined-1-1-billion-for-two-new-funds-focused-on-private-market-opportunities-301746589.html"
+    },
+    {
+      "title": "德劭 · 第六期 Alkali 信贷基金",
+      "url": "https://qa.deshaw.com/assets/articles/D_E_Shaw_Group_Alkali_Fund_VI.pdf#page=1"
+    },
+    {
+      "title": "What We Do – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do"
+    }
+  ],
+  "links": [
+    145,
+    82,
+    97,
+    322,
+    311,
+    49
+  ],
+  "metric": "1988 年 · 在纽约创办",
+  "cast": [
+    {
+      "slug": "david-e-shaw",
+      "kind": "*",
+      "role": "创始人，曾教授计算机科学，后来把日常精力转往计算生物化学，仍参与部分战略决策。"
+    },
+    {
+      "slug": "jeff-bezos",
+      "kind": "-",
+      "role": "早期在此研究技术商业机会，1994 年离职创立亚马逊。"
+    },
+    {
+      "slug": "anne-dinning",
+      "kind": "+",
+      "role": "曾负责投资与业务发展，作为执行委员会成员参与集团经营和战略决策。"
+    },
+    {
+      "slug": "john-overdeck",
+      "kind": "-",
+      "role": "曾任董事总经理，负责日本股票、股权挂钩投资，并管理伦敦的投资业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1988",
+      "text": "戴维·肖在纽约一家小书店楼上创办投资机构。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "贝索斯离开德劭，前往西雅图试验网上书店。",
+      "refs": [
+        5,
+        9
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "长期资本管理公司陷入危机，市场波动也给德劭的自有资本带来损失。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "肖开始投入计算生物化学研究，逐步把日常投资经营交给专业团队。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "肖另设研究公司，独立研制面向分子动力学的专用设备。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2019.04",
+      "text": "取得在中国内地募集人民币基金的资质，开始把境内资金纳入本地投资业务。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023.02",
+      "text": "Voltaic 和 Diopter 两只新基金合计获得 11 亿美元认缴，分别面向非上市公司等股权机会与银行监管资本相关交易。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2024.11",
+      "text": "第六期 Alkali 基金获得 10 亿美元认缴，拟投资企业债务、结构性信贷等资产。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "截至 9 月 1 日，德劭披露投资与承诺资本合计超过 1,150 亿美元。该口径包括投资人承诺的资金。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

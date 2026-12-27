@@ -1,0 +1,157 @@
+{
+  "id": 74,
+  "name": "Palantir",
+  "zh": "帕兰提尔",
+  "other": [],
+  "hub": "valley",
+  "city": "丹佛",
+  "field": "数据软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把不同权限的数据放到一张业务图上",
+  "story": "政府部门的案件记录和企业的供应链数据通常分散在不同系统，使用权限也各不相同。Palantir 先帮助分析人员在权限内追踪人物、地点与事件，再把同一办法用于工厂、医院和物流。大模型接入后，哪些用户能查看数据、批准行动，成为产品的核心问题。",
+  "refs": [
+    {
+      "title": "Palantir · 2025 年年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+    },
+    {
+      "title": "Palantir · 首次上市前的招股文件",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/97b89af1-0ad9-4daf-a411-6ca576744e7e.pdf#page=119"
+    },
+    {
+      "title": "Palantir IR - Governance",
+      "url": "https://investors.palantir.com/governance/board-of-directors/"
+    },
+    {
+      "title": "Palantir · 2023 年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+    },
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "YC总裁履历",
+      "url": "https://www.ycombinator.com/people/garry-tan"
+    },
+    {
+      "title": "Palantir IR - News",
+      "url": "https://investors.palantir.com/news-details/2026/Palantir-Reports-Q4-2025-U-S--Comm-Revenue-Growth-of-137-YY-and-Revenue-Growth-of-70-YY-Issues-FY-2026-Revenue-Guidance-of-61-YY-and-U-S--Comm-Revenue-Guidance-of-115-YY-Crushing-Consensus-Expectations"
+    },
+    {
+      "title": "Palantir · 上市文件中的空中客车合作案例",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520239121/d904406ds1a.htm"
+    },
+    {
+      "title": "Palantir · 上市地点变更通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000219/pltr-20241114.htm"
+    },
+    {
+      "title": "Palantir · 2026 年第三季度投资者报告",
+      "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=4"
+    }
+  ],
+  "links": [
+    79,
+    72,
+    283,
+    282,
+    277,
+    129
+  ],
+  "metric": "2023 年 · AIP 开始部署",
+  "cast": [
+    {
+      "slug": "alex-karp",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，负责政府与大型企业客户策略和业务扩展。"
+    },
+    {
+      "slug": "peter-thiel",
+      "kind": "*",
+      "role": "共同创办并担任董事长，把早期反欺诈经验带入数据分析项目。"
+    },
+    {
+      "slug": "stephen-cohen",
+      "kind": "+",
+      "role": "联合创始人、总裁，参与早期技术产品构建与客户交付。"
+    },
+    {
+      "slug": "garry-tan",
+      "kind": "-",
+      "role": "早期工程师和设计师，参与分析工具的用户界面设计，后创办 Posterous。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2003",
+      "text": "蒂尔、卡普等创办公司，最早为美国情报客户开发数据分析工具。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2000年代",
+      "text": "Gotham 服务政府调查和行动规划，逐步向其他公共部门扩展。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "空中客车采用 Foundry 作为核心数据平台。Palantir 把原来为政府部门搭建的数据整合工具扩展到大型制造企业的生产流程。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "通过直接上市进入纽交所。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "将跨环境部署与更新软件的 Apollo 作为商业产品提供。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "发布 AIP，让客户将大模型接入既有业务数据和权限系统。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2024.11",
+      "text": "公司向监管机构申报，从 11 月 26 日起将 A 类股票交易地点从纽交所转到纳斯达克，沿用代码 PLTR。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "年报显示，政府客户贡献的收入比上年增加约 8.33 亿美元，增长 53%。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026年第三季度",
+      "text": "公司披露当季营收约 23.1 亿美元，同比增长 96%。其中美国商业客户收入为 9.84 亿美元，同比增长 148%。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

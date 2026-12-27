@@ -1,0 +1,257 @@
+{
+  "slug": "peter-beck",
+  "name": "Peter Beck",
+  "zh": "彼得·贝克",
+  "role": "创始人兼 CEO，组织新西兰发射场和 Electron 平台建设，并推动公司进入卫星系统业务。",
+  "org": "Rocket Lab",
+  "orgZh": "火箭实验室",
+  "field": "商业航天",
+  "hub": "奥克兰 · 长滩",
+  "summary": "贝克从家电工厂的精密加工学徒做起，在研究机构接触先进复合材料。创业后，他既要让火箭可靠入轨，也要解决发射场和国际许可问题。新西兰马希亚半岛的发射场使团队能为小卫星客户单独安排发射任务。",
+  "oids": [
+    346,
+    343
+  ],
+  "other": [
+    "NASA"
+  ],
+  "sources": [
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "\"Solve big problems\" | Engineering NZ",
+      "url": "https://www.engineeringnz.org/news-insights/solve-big-problems/"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度业绩与发射合同",
+      "url": "https://investors.rocketlabcorp.com/node/13486/pdf#page=1"
+    },
+    {
+      "title": "Rocket Lab Celebrates Rich Ten-Year History | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/"
+    },
+    {
+      "title": "Rocket Lab successfully reaches orbit and deploys payloads | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/"
+    },
+    {
+      "title": "ROCKET LAB PRESS KIT",
+      "url": "https://rocketlabcorp.com/assets/Uploads/Its-Business-Time-Press-Kit6.pdf#page=5"
+    },
+    {
+      "title": "Rocket Lab Completes Merger with Vector Acquisition Corporation to Become Publicly Traded En…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-merger-vector-acquisition-corporation"
+    },
+    {
+      "title": "Rocket Lab appoints Adam Spice as Chief Financial Officer | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/"
+    },
+    {
+      "title": "Form 10-K/A for Rocket LAB USA INC filed 04/30/2025",
+      "url": "https://investors.rocketlabcorp.com/static-files/4d074799-ba33-4605-8048-18af0223ace6#page=4"
+    },
+    {
+      "title": "Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing | Wed, 10…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
+    },
+    {
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone | Ro…",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度 10-Q 报告",
+      "url": "https://investors.rocketlabcorp.com/static-files/e7184018-2d30-4ec7-afed-7ed8659bd281#page=38"
+    },
+    {
+      "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 | Mon, 1…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and"
+    },
+    {
+      "title": "Rocket Lab USA Poised to Change the Space Industry | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-usa-poised-to-change-the-space-industry/"
+    },
+    {
+      "title": "65 Years Ago: NASA Begins Operations - NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/"
+    },
+    {
+      "title": "Apollo 11 - NASA",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "NASA Announces Memorial Service for Astronaut Neil Armstrong - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-memorial-service-for-astronaut-neil-armstrong/"
+    },
+    {
+      "title": "STS-1 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-1/"
+    },
+    {
+      "title": "STS-88 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-88/"
+    },
+    {
+      "title": "NASA Welcomes 15th Administrator Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/"
+    },
+    {
+      "title": "Artemis II: NASA’s First Crewed Lunar Flyby in 50 Years - NASA",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "title": "Artemis II Flight Day 10: Live Re-Entry Updates - NASA",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "formerchairman",
+      "url": "https://www.isro.gov.in/ISRO_EN/sarabhaiformer.html"
+    },
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/people/jared-isaacman/"
+    },
+    {
+      "title": "Neil A. Armstrong - NASA",
+      "url": "https://www.nasa.gov/people/neil-a-armstrong/"
+    },
+    {
+      "title": "55 Years Ago: Gemini VIII, the First Docking in Space - NASA",
+      "url": "https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/"
+    },
+    {
+      "title": "NASA · 里德·怀斯曼任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf#page=2"
+    },
+    {
+      "title": "NASA · 维克托·格洛弗任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1"
+    },
+    {
+      "title": "Christina Koch - NASA",
+      "url": "https://www.nasa.gov/people/christina-koch-2/"
+    },
+    {
+      "title": "Astronaut Jeremy Hansen's biography | Canadian Space Agency",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/canadian/retired/bio-jeremy-hansen.asp"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "title": "The History of Hubble - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/"
+    },
+    {
+      "title": "Shuttle Fleet Left Mark in Space, Hearts - NASA",
+      "url": "https://www.nasa.gov/history/shuttle-fleet-left-mark-in-space-hearts/"
+    },
+    {
+      "title": "NASA Astronauts Launch from America in Historic Test Flight of SpaceX Crew Dragon - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    }
+  ],
+  "timeline": [
+    [
+      "1993",
+      "在斐雪派克当精密工程学徒，后参与生产设备和产品设计。"
+    ],
+    [
+      "2003",
+      "进入政府研究机构，研究复合材料、风力机和超导技术。"
+    ],
+    [
+      "2006",
+      "创办 Rocket Lab。"
+    ],
+    [
+      "2009",
+      "带队发射 Ātea-1 探空火箭。"
+    ],
+    [
+      "2013",
+      "开始领导 Electron 火箭研发。"
+    ],
+    [
+      "2018",
+      "Electron 首次成功入轨。"
+    ],
+    [
+      "2021.05",
+      "出任公司董事长。"
+    ],
+    [
+      "2022",
+      "公司用 Electron 与 Photon 将 CAPSTONE 探测器送上奔月轨道。"
+    ],
+    [
+      "2024",
+      "因在航天、商业和教育方面的贡献获新西兰功绩勋章爵级荣誉。"
+    ]
+  ],
+  "works": [
+    [
+      "Electron",
+      "把三维打印、电动泵供给发动机和碳纤维复合材料贮箱用于小型轨道火箭。"
+    ],
+    [
+      "发射场",
+      "主持马希亚一号发射场建设，为跨国使用航天设备协调法律和许可条件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "人物访谈",
+      "title": "从工模具学徒到造火箭",
+      "desc": "贝克回顾自己的训练经历，并解释为何需要让工程师参与商业决策。",
+      "url": "https://www.engineeringnz.org/news-insights/solve-big-problems/",
+      "together": []
+    },
+    {
+      "type": "2022 · 任务记录",
+      "title": "CAPSTONE 如何离开地球轨道",
+      "desc": "Rocket Lab 记录 Electron 发射和月球版 Photon 完成地月转移注入的过程。",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在斐雪派克接受精密加工与工模具制造学徒训练。",
+  "focus": "火箭工程、发射服务、航天器平台",
+  "headline": "Rocket Lab 创始人、董事长兼 CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Peter_Beck_2753_(tighter_crop).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "Royal Society Te Apārangi"
+  },
+  "pic": "portraits/peter-beck.jpg"
+}

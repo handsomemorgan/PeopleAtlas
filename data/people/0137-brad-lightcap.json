@@ -1,0 +1,448 @@
+{
+  "slug": "brad-lightcap",
+  "name": "Brad Lightcap",
+  "zh": "布拉德·莱特卡普",
+  "role": "曾管理财务、法务和运营等团队，2022 年起任首席运营官，2026 年 4 月转岗，同年 8 月宣布离开创业。",
+  "org": "OpenAI",
+  "orgZh": "OpenAI",
+  "field": "人工智能",
+  "hub": "旧金山",
+  "summary": "莱特卡普从医疗投资银行和 Dropbox 的企业财务岗位转到 Y Combinator。加入 OpenAI 后，他先管理财务和组织运营，后来负责把模型接入企业客户的业务流程。2026 年 8 月宣布离开，年底媒体报道其新项目关注数据中心电力供应。",
+  "oids": [
+    14,
+    3,
+    16
+  ],
+  "other": [
+    "JPMorgan Chase",
+    "Y Combinator"
+  ],
+  "sources": [
+    {
+      "title": "Brad Lightcap | INSEAD",
+      "url": "https://www.insead.edu/bio/brad-lightcap"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "Brad Lightcap in talks to raise about $300 million for energy startup",
+      "url": "https://qz.com/lightcap-exponential-technologies-data-center-energy-funding-120926"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    },
+    {
+      "title": "History | JPMorganChase",
+      "url": "https://www.jpmorganchase.com/about/our-history"
+    },
+    {
+      "title": "摩根大通 · 2008 年报及两次危机收购",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Complete-AR.pdf#page=90"
+    },
+    {
+      "title": "JPMorgan Chase acquires substantial majority of assets and assumes certain liabilities of Fi…",
+      "url": "https://www.jpmorganchase.com/ir/news/2023/jpmc-acquires-substantial-majority-of-assets-and-assumes-certain-liabilities-of-first-republic-bank"
+    },
+    {
+      "title": "美国联邦存款保险公司 · 华盛顿互惠银行处置公告",
+      "url": "https://archive.fdic.gov/view/fdic/3396/fdic_3396_DS1.pdf#page=1"
+    },
+    {
+      "title": "The Fed - Bear Stearns, JPMorgan Chase, and Maiden Lane LLC",
+      "url": "https://www.federalreserve.gov/regreform/reform-bearstearns.htm"
+    },
+    {
+      "title": "The Hong Kong Polytechnic University",
+      "url": "https://www.polyu.edu.hk/-/media/department/home/media-release/2023/20231125/20231125_congregation_bio_sc_final.pdf#page=3"
+    },
+    {
+      "title": "Mr Henry S Morgan 1932 - John Quincy Adams",
+      "url": "https://english.jqadams.art/werke/henry-morgan-1932"
+    },
+    {
+      "title": "Our History — Morgan Stanley",
+      "url": "https://ourhistory.morganstanley.com/stories/a-bank-built-on-integrity/story-1935-founding"
+    },
+    {
+      "title": "Our History — Morgan Stanley",
+      "url": "https://ourhistory.morganstanley.com/stories/a-bank-built-on-integrity/story-1935-morgan-and-stanley"
+    },
+    {
+      "title": "Johnson Chapel North Wall | The Johnson Chapel Portraits | Johnson Chapel North Wall | Amher…",
+      "url": "https://www.amherst.edu/about/history/johnson-chapel-portraits/north-wall"
+    },
+    {
+      "title": "顾宏地博士 | Management | XPeng Inc.",
+      "url": "https://ir.xiaopeng.com/zh-hans/management/guhongdeboshi"
+    },
+    {
+      "title": "摩根大通亚太投行主席加盟造车新势力，小鹏汽车引入融资高手_汽车圈_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_2014000"
+    },
+    {
+      "title": "Paul A. Volcker",
+      "url": "https://www.federalreservehistory.org/people/paul-a-volcker"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "StoneCo · 2025 年度 20-F 及 2026 年管理团队调整",
+      "url": "https://www.sec.gov/Archives/edgar/data/1745431/000207097926000170/stne-20251231.htm"
+    },
+    {
+      "title": "JPMorgan Chase, Bank One complete merger | JPMorgan Chase & Co.",
+      "url": "https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorgan-chase-bank-one-complete-merger"
+    },
+    {
+      "title": "Jamie Dimon | JPMorganChase",
+      "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+    },
+    {
+      "title": "Chase to become new issuer of Apple Card",
+      "url": "https://www.jpmorganchase.com/newsroom/press-releases/2026/chase-to-become-new-issuer-of-apple-card"
+    },
+    {
+      "title": "摩根大通 · 2026 年第三季度业绩",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf#page=1"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston Shares 9 Things She Learned From Founding YC | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-shares-9-things-she-learned-from-founding-yc"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "Welcome Home, Garry Tan | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes"
+    },
+    {
+      "title": "Sam Altman for President | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/"
+    },
+    {
+      "title": "Two New Partners: Kirsty Nathoo and Carolynn Levy | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-kirsty-nathoo-and-carolyn"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Two New YC Partners: Justin Kan and Aaron Harris | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-justin-kan-and-aaron-harris/"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Harj Taggar: YC Partner",
+      "url": "https://www.ycombinator.com/people/harj-taggar"
+    },
+    {
+      "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+      "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+    },
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Airbnb: Book accommodations around the world.",
+      "url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "title": "Startup School Week 4 Recap - Kat Mañalac and Gustaf Alströmer | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/"
+    },
+    {
+      "title": "YC’s $500,000 Standard Deal | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
+    },
+    {
+      "title": "The Y Combinator Standard Deal",
+      "url": "https://www.ycombinator.com/deal/"
+    },
+    {
+      "title": "2026 Demo Day Dates | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/2026-demo-days"
+    },
+    {
+      "title": "Beeper: One chat app to rule them all",
+      "url": "https://www.ycombinator.com/companies/beeper"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在摩根大通纽约医疗投资银行团队任分析师。"
+    ],
+    [
+      "2013",
+      "加入 Dropbox，从产品和合作数据分析做到企业财务与并购。"
+    ],
+    [
+      "2016.03",
+      "加入 Y Combinator 旗下成长投资团队 YC Continuity。"
+    ],
+    [
+      "2018",
+      "加入 OpenAI，逐步承担财务、法务、人事和运营职责。"
+    ],
+    [
+      "2022.05",
+      "获任首席运营官，扩大商业合作，同时继续参与管理创业基金。"
+    ],
+    [
+      "2026.01",
+      "代表 OpenAI 公布与 ServiceNow 的企业工作流合作。"
+    ],
+    [
+      "2026.04",
+      "转向专项项目，离开 COO 岗位。"
+    ],
+    [
+      "2026.08",
+      "宣布离开 OpenAI 创业。"
+    ],
+    [
+      "2026.12",
+      "据 Quartz 援引彭博报道，Exponential Technologies 正为数据中心供电项目洽谈融资。金额与估值仍属谈判信息。"
+    ]
+  ],
+  "works": [
+    [
+      "企业合作",
+      "与业务软件供应商合作，把模型能力放进客户已有的服务、审批和信息处理流程。"
+    ],
+    [
+      "数据中心供电",
+      "其新项目瞄准计算设施的用电需求，公开报道仍处于融资洽谈阶段。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 人事公告",
+      "title": "出任 OpenAI 首席运营官",
+      "desc": "公司说明原有职能与商业合作、应用团队及创业基金之间的分工。",
+      "url": "https://openai.com/index/leadership-team-update/",
+      "together": []
+    },
+    {
+      "type": "2026 · 创业报道",
+      "title": "Exponential Technologies 的供电项目",
+      "desc": "报道记录融资谈判的背景，尚未确认完成交割。",
+      "url": "https://qz.com/lightcap-exponential-technologies-data-center-energy-funding-120926",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "杜克大学经济学与历史学学位。",
+  "focus": "企业软件、早期投资、数据中心供电",
+  "headline": "OpenAI 原首席运营官、创业者",
+  "direct": 7
+}

@@ -1,0 +1,133 @@
+{
+  "id": 186,
+  "name": "Leap Motion",
+  "zh": "手势追踪技术公司",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "空间交互",
+  "state": "并入",
+  "until": "2019",
+  "dead": false,
+  "changed": true,
+  "title": "让相机成为手指和屏幕之间的接口",
+  "story": "小型光学设备从不同角度观察双手，软件据此推断指尖和关节的位置。把手悬在桌面上未必比鼠标省力，戴上头显后却很难再看到键盘。应用重点转向虚拟现实后，团队与开发空中触觉的 Ultrahaptics 合流。",
+  "refs": [
+    {
+      "title": "Ultraleap launches, ready to redefine interaction – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-09-19c"
+    },
+    {
+      "title": "Ultrahaptics and Leap Motion join forces – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-05-30"
+    },
+    {
+      "title": "About Us — Leap Motion",
+      "url": "https://www.leapmotiontechnology.com/about-us"
+    },
+    {
+      "title": "Augmented Reality: Leap Motion officially launches | WIRED",
+      "url": "https://www.wired.com/2013/07/augmented-reality-leap-motion-officially-launches/"
+    },
+    {
+      "title": "Ultraleap is joining ROLI | ROLI | ROLI",
+      "url": "https://roli.com/blog/ultraleap-is-joining-roli"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Ahmad Abbas - Midjourney | LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-abbas-28460662"
+    },
+    {
+      "title": "AI company Midjourney teases hardware product in a new form factor - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Ultraleap launches second generation of iconic hand tracking camera - Leap Motion Controller 2",
+      "url": "https://www.prnewswire.com/news-releases/ultraleap-launches-second-generation-of-iconic-hand-tracking-camera--leap-motion-controller-2-301838782.html"
+    },
+    {
+      "title": "Ultraleap社製ハンドトラッキングセンサー「Leap Motion Controller 2」の取り扱いを開始 | 株式会社 アスクのプレスリリース",
+      "url": "https://prtimes.com/main/html/rd/p/000000539.000008686.html"
+    }
+  ],
+  "links": [
+    287,
+    185,
+    60,
+    46
+  ],
+  "metric": "2019 年 · 并入 Ultrahaptics",
+  "cast": [
+    {
+      "slug": "david-holz",
+      "kind": "^",
+      "role": "联合创始人，负责技术方向和手部追踪研发，随后创办图像生成公司 Midjourney。"
+    },
+    {
+      "slug": "michael-buckwald",
+      "kind": "^",
+      "role": "联合创始人兼早期 CEO，负责将手势感知硬件和软件带到消费市场。"
+    },
+    {
+      "slug": "mira-murati",
+      "kind": "-",
+      "role": "曾负责产品与工程工作，探索手部追踪在增强现实设备中的应用。"
+    },
+    {
+      "slug": "ahmad-abbas",
+      "kind": "-",
+      "role": "参与手势追踪设备的硬件设计，从元件选型到电路板布局。后来在 Midjourney 再次与霍尔茨合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "迈克尔·巴克沃尔德和戴维·霍尔茨创办 Leap Motion，研究无接触的手部交互。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "第一代桌面控制器开售，让用户用空中动作控制软件。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "发布第四代手部追踪软件，改进头显等场景的识别。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "Ultrahaptics 收购 Leap Motion，合并手势识别与超声触觉能力，启用 Ultraleap 品牌。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Ultraleap 推出第二代 Leap Motion Controller，标称视场角扩展到水平和垂直各 160 度，以捕捉更大范围的手势。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "ROLI 宣布 Ultraleap 团队加入，探索手势与乐器学习、演奏的结合。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "scott-nuttall",
+  "name": "Scott Nuttall",
+  "zh": "斯科特·纳托尔",
+  "role": "联席 CEO，参与扩展资本市场、信贷和保险业务。",
+  "org": "KKR",
+  "orgZh": "科尔伯格·克拉维斯·罗伯茨",
+  "field": "私募股权",
+  "hub": "纽约",
+  "summary": "纳托尔在 KKR 负责过公司上市、资本市场与资产负债表管理。随着 KKR 从私募股权进入信贷和保险，他参与建设了服务不同投资产品的募资团队，后来与约瑟夫·裴共同接班。",
+  "oids": [
+    128
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Scott Nuttall | KKR",
+      "url": "https://www.kkr.com/about/our-people/scott-nuttall"
+    },
+    {
+      "title": "KKR Appoints Joe Bae and Scott Nuttall as Co-Presidents and Co-Chief Operating Officers",
+      "url": "https://media.kkr.com/news-details?news_id=6efb939b-2139-4e7a-87c9-a3e8bb151d4d"
+    },
+    {
+      "title": "Scott Nuttall | Global Atlantic",
+      "url": "https://www.globalatlantic.com/leadership/scott-nuttall"
+    },
+    {
+      "title": "KKR创始人履历",
+      "url": "https://www.kkr.com/about/our-people/henry-kravis"
+    },
+    {
+      "title": "财富杂志·KKR两代管理层",
+      "url": "https://media.kkr.com/app/uploads/2024/09/Fortune-KKRs-co-CEOs-want-to-reach-1-trillion-in-assets-by-2030.-It-will-require-the-PE-firm-to-operate-very-differently-than-its-founders-envisioned.pdf#page=1"
+    },
+    {
+      "title": "KKR Completes Acquisition of Remaining 37% of Global Atlantic",
+      "url": "https://media.kkr.com/news-details?news_id=b7ce0ee4-d0a9-4049-8b75-6a975ae32ea9"
+    },
+    {
+      "title": "KKR Announces CEO Succession",
+      "url": "https://media.kkr.com/news-details?news_id=6259d302-dc47-45a9-bc9d-5d3f8fd0ad00&type=1"
+    },
+    {
+      "title": "KKR 10K 12.31.25",
+      "url": "https://ir.kkr.com/media/document/459cd963-f64a-4d4c-b6e1-e8440675b9d8/assets/KKR_10K_12.31.25.pdf#page=19"
+    },
+    {
+      "title": "KKR联席首席执行官履历",
+      "url": "https://www.kkr.com/about/our-people/joseph-bae"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "Richard Clemmer | Management | NXP Semiconductors",
+      "url": "https://investors.nxp.com/management/richard-clemmer/"
+    },
+    {
+      "title": "Founding KKR | KKR",
+      "url": "https://www.kkr.com/about/history/our-journey/founding-kkr"
+    },
+    {
+      "title": "$24.5-Billion Bid Wins RJR Nabisco : Record Offer From Buyout Specialist Ends Nation's Bigge…",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-12-01-mn-930-story.html"
+    },
+    {
+      "title": "FAQs – KKR & Co. Inc. – Investor Relations",
+      "url": "https://ir.kkr.com/contacts-email-alerts/faqs"
+    },
+    {
+      "title": "KKR · 2026 年第三季度业绩",
+      "url": "https://ir.kkr.com/media/document/39297093-8255-4c8f-aae0-597950d1d2e8/assets/KKR_Q326_Earnings_Release.pdf#page=20"
+    },
+    {
+      "title": "We are a Global Investment Firm Driven by Shared Success | KKR",
+      "url": "https://www.kkr.com/about"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "加入 KKR。"
+    ],
+    [
+      "2010",
+      "参与领导公司在纽约证券交易所挂牌。"
+    ],
+    [
+      "2017",
+      "成为董事，出任联席总裁兼联席首席运营官。"
+    ],
+    [
+      "2021",
+      "与约瑟夫·裴接任联席 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "资本市场",
+      "组织募资和资本市场业务，发展集团的信贷与保险版图。"
+    ],
+    [
+      "资产负债表",
+      "参与决定公司自有资本怎样投入产品和新业务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 公司公告",
+      "title": "KKR 任命两位新联席 CEO",
+      "desc": "公司披露职责交接，以及两位创始人转任执行董事长的安排。",
+      "url": "https://media.kkr.com/news-details?news_id=6efb939b-2139-4e7a-87c9-a3e8bb151d4d",
+      "together": [
+        "george-roberts"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "KKR 联席 CEO、董事",
+  "direct": 3
+}

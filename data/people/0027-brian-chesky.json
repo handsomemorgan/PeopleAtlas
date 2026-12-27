@@ -1,0 +1,72 @@
+{
+  "name": "Brian Chesky",
+  "zh": "布赖恩·切斯基",
+  "hub": "硅谷",
+  "org": "Airbnb",
+  "orgZh": "爱彼迎",
+  "role": "联合创始人兼首席执行官",
+  "field": "互联网",
+  "summary": "他从工业设计切入住宿服务，围绕陌生房东与房客之间的信任问题搭建双边市场。",
+  "education": "罗德岛设计学院工业设计学士。",
+  "focus": "在旧金山与室友 Joe Gebbia 将住处的空位临时租给参会者，随后与 Nathan Blecharczyk 一起创业。公司从拍摄房源照片、设计预订流程做起，逐步完善房东保障、评价与支付。",
+  "timeline": [
+    [
+      "2007",
+      "在旧金山接待首批房客。"
+    ],
+    [
+      "2008",
+      "团队正式推出 AirBed & Breakfast。"
+    ],
+    [
+      "2009",
+      "进入 YC。"
+    ],
+    [
+      "2020",
+      "疫情期间调整业务，同年在纳斯达克上市。"
+    ]
+  ],
+  "works": [
+    [
+      "Airbnb",
+      "把住宿供给从专业酒店扩展至个人房东。"
+    ],
+    [
+      "Airbnb Experiences",
+      "让当地组织者发布和经营旅行体验。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Brian Chesky - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+    },
+    {
+      "title": "Investor Relations | Airbnb | Governance",
+      "url": "https://investors.airbnb.com/governance/default.aspx"
+    },
+    {
+      "title": "维基百科 · 布赖恩·切斯基生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Brian_Chesky"
+    }
+  ],
+  "other": [
+    "Y Combinator"
+  ],
+  "slug": "brian-chesky",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Brian_Chesky_2025.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Celeste Sloman",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/brian-chesky.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    76,
+    16
+  ],
+  "photo": null
+}

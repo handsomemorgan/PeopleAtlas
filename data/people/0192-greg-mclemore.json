@@ -1,0 +1,94 @@
+{
+  "slug": "greg-mclemore",
+  "name": "Greg McLemore",
+  "zh": "格雷格·麦克勒莫尔",
+  "role": "早期网站创办人，先期把宠物用品销售搬到网上。",
+  "org": "Pets.com",
+  "orgZh": "Pets.com",
+  "field": "电商物流",
+  "hub": "旧金山",
+  "summary": "格雷格·麦克勒莫尔在帕萨迪纳经营互联网项目孵化公司 WebMagic。Pets.com 是他与伊娃·伍兹莫尔共同创办的早期项目。网站后来引入机构投资和职业管理团队。他也长期参与投币式娱乐设备的资料整理与收藏。",
+  "oids": [
+    266
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Inc. Technology - WebMagic",
+      "url": "https://www.webmagic.com/inc-technology/"
+    },
+    {
+      "title": "CNET News.com - WebMagic",
+      "url": "https://www.webmagic.com/cnet-news-com/"
+    },
+    {
+      "title": "About Us | International Arcade Museum",
+      "url": "https://www.arcade-museum.com/about-us"
+    },
+    {
+      "title": "Pets.com · 2000 年 11 月董事会清算决定",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581100004383/f66158ex99-1.txt"
+    },
+    {
+      "title": "Julie Wainwright talks of Pets.com, Internet's evolution",
+      "url": "https://www.houstonchronicle.com/tech/article/Julie-Wainwright-talks-of-Pets-com-Internet-s-5565736.php"
+    },
+    {
+      "title": "Pets.com · 2000 年第二季度 10-Q，运费及毛利",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000089161800004394/e10-q.txt"
+    },
+    {
+      "title": "Amazon.com-Announces-Investment-in-Pets.com - US Press Center",
+      "url": "https://press.aboutamazon.com/1999/3/amazon-com-announces-investment-in-pets-com"
+    },
+    {
+      "title": "Pets.com Rolls Over, Prepares to Shut Down - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-nov-08-fi-48684-story.html"
+    },
+    {
+      "title": "Julie Wainwright — Entrepreneur, Author, Speaker",
+      "url": "https://juliewainwright.com/"
+    },
+    {
+      "title": "IPET Holdings（原 Pets.com）· 2000 年 10-K，公司设立、融资和清算",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt"
+    }
+  ],
+  "timeline": [
+    [
+      "1998",
+      "与伊娃·伍兹莫尔创办 Pets.com，当时也在经营 WebMagic。"
+    ],
+    [
+      "1999",
+      "亚马逊宣布入股，宠物用品零售项目进入融资扩张期。"
+    ],
+    [
+      "2000.01",
+      "接手维护街机设备资料库 KLOV。"
+    ]
+  ],
+  "works": [
+    [
+      "项目孵化",
+      "WebMagic 从容易识别的商品类别入手建立垂直零售网站，再为各项目寻找资金。"
+    ],
+    [
+      "设备档案",
+      "KLOV 逐步收集和编目投币式游戏设备及有关资料。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "资料库 · 国际街机博物馆",
+      "title": "街机目录 KLOV 的维护历史",
+      "desc": "回顾互联网项目孵化者如何参与投币式机器档案保存。",
+      "url": "https://www.arcade-museum.com/about-us",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "WebMagic 创业者、Pets.com 联合创始人",
+  "direct": 4
+}

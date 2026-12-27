@@ -1,0 +1,119 @@
+{
+  "slug": "george-shaheen",
+  "name": "George Shaheen",
+  "zh": "乔治·沙欣",
+  "role": "曾执掌安达信咨询，加入 Webvan 后负责全国扩张和上市阶段的管理。",
+  "org": "Webvan",
+  "orgZh": "Webvan",
+  "field": "电商物流",
+  "hub": "旧金山湾区",
+  "summary": "乔治·沙欣从安达信咨询的全球管理岗位转入 Webvan，接手的是一套急于复制到美国多个城市的配送网络。上市融资和并购扩大了覆盖范围，实际订单带来的收入仍不足以覆盖仓储和运输成本。后来他重返企业软件行业。",
+  "oids": [
+    265
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "George Shaheen | Board Member | Green Dot Corporation",
+      "url": "https://greendot.gcs-web.com/board-member/george-shaheen/"
+    },
+    {
+      "title": "股东大会委托书 · 乔治·沙欣任职履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095012310065225/f56301def14a.htm"
+    },
+    {
+      "title": "FY2003 10K DOC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006835/000100683505000007/fm10ka.htm"
+    },
+    {
+      "title": "Online Grocer Webvan Shuts Operations - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2001-jul-10-mn-20432-story.html"
+    },
+    {
+      "title": "Webvan · 技术平台出售方案与破产拍卖程序",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000101287001502127/dex991.txt"
+    },
+    {
+      "title": "Webvan signs deal with Bechtel",
+      "url": "https://www.sfgate.com/business/article/webvan-signs-deal-with-bechtel-3075851.php"
+    },
+    {
+      "title": "Grocery Dot-Com Folds - CBS News",
+      "url": "https://www.cbsnews.com/news/grocery-dot-com-folds/"
+    },
+    {
+      "title": "Start-Up Pioneer Learns to Ease Up on the Pedal - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2003-sep-22-fi-golden22-story.html"
+    },
+    {
+      "title": "Webvan · 2000 年第三季度 10-Q，整合费用及经营结果",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000089161800005126/f67248e10-q.txt"
+    },
+    {
+      "title": "Webvan 与 HomeGrocer 宣布合并方案（2000 年 6 月）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000109581100002075/ex99-1.txt"
+    },
+    {
+      "title": "Webvan · S-4 股份注册与收购文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000109581100002103/s-4.txt"
+    },
+    {
+      "title": "Webvan · 2001 年 7 月《破产法》第十一章重整申请",
+      "url": "https://www.sec.gov/Archives/edgar/data/1092657/000102140801504054/d8k.txt"
+    },
+    {
+      "title": "Webvan Founder Off Board",
+      "url": "https://www.sfgate.com/business/article/webvan-founder-off-board-2951806.php"
+    }
+  ],
+  "timeline": [
+    [
+      "1980年代末",
+      "开始领导安达信咨询，后来这部分业务更名为埃森哲。"
+    ],
+    [
+      "1999.10",
+      "接任 Webvan 董事长兼首席执行官。"
+    ],
+    [
+      "2000",
+      "Webvan 收购 HomeGrocer，着手整合两套配送体系。"
+    ],
+    [
+      "2001.04",
+      "在 Webvan 停业前三个月离职。"
+    ],
+    [
+      "2005.04",
+      "出任客户关系软件企业 Siebel Systems 首席执行官。"
+    ],
+    [
+      "2006.01",
+      "Siebel 出售，结束该职务。"
+    ],
+    [
+      "2013",
+      "加入 Green Dot 董事会。"
+    ]
+  ],
+  "works": [
+    [
+      "跨城扩张",
+      "配送网络的价值取决于当地订单量。把多地开仓排在订单验证之前，意味着部分仓库长期以低利用率运转。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "证券披露 · 董事履历",
+      "title": "从 Webvan 到 Siebel 的任职记录",
+      "desc": "公司委托投票文件列出多段管理职务及起止时间。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1002047/000095012310065225/f56301def14a.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "布拉德利大学商科学士及工商管理硕士。",
+  "headline": "Webvan 前董事长兼首席执行官",
+  "direct": 5
+}

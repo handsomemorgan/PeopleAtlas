@@ -1,0 +1,82 @@
+{
+  "name": "Eric Schmidt",
+  "zh": "埃里克·施密特",
+  "hub": "硅谷",
+  "org": "Google",
+  "orgZh": "谷歌",
+  "role": "Google 前首席执行官、Alphabet 前执行董事长",
+  "field": "互联网",
+  "summary": "他在 Sun 和 Novell 积累的工程管理经验，帮助两位搜索引擎创始人搭建上市公司所需的运营体系。",
+  "education": "普林斯顿大学电气工程学士，加州大学伯克利分校硕士及计算机科学博士。",
+  "focus": "在 Sun 历任技术管理职位，后任 Novell CEO。加入 Google 后与佩奇、布林共同管理公司，任内经历上市、Android 收购与 YouTube 并购。离任后参与创立 Schmidt Futures，支持科学人才和跨学科研究。",
+  "timeline": [
+    [
+      "1997",
+      "执掌 Novell。"
+    ],
+    [
+      "2001",
+      "加入 Google 担任 CEO。"
+    ],
+    [
+      "2004",
+      "推动 Google 上市。"
+    ],
+    [
+      "2011",
+      "转任执行董事长。"
+    ],
+    [
+      "2015",
+      "出任 Alphabet 执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "《重新定义公司》",
+      "与 Jonathan Rosenberg 等合著，讨论 Google 的招聘、组织和产品决策。"
+    ],
+    [
+      "Schmidt Futures",
+      "与 Wendy Schmidt 共同发起，为早期科研人才提供支持。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Eric Schmidt Fast Facts - KESQ",
+      "url": "https://kesq.com/news/national-world/cnn-national/2026/04/07/eric-schmidt-fast-facts-5/"
+    },
+    {
+      "title": "Eric Schmidt - AI2050",
+      "url": "https://ai2050.schmidtsciences.org/leadership/eric-schmidt/"
+    }
+  ],
+  "other": [
+    "Sun Microsystems",
+    "Novell",
+    "Alphabet",
+    "Schmidt Futures"
+  ],
+  "slug": "eric-schmidt",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Eric_Schmidt_at_the_37th_G8_Summit_in_Deauville_037.jpg",
+    "license": "CC BY 3.0",
+    "by": "Guillaume Paumier",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/eric-schmidt.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    25,
+    52,
+    137,
+    29,
+    138
+  ],
+  "photo": null
+}

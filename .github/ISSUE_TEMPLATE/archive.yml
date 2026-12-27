@@ -1,0 +1,24 @@
+name: 档案纠错或新增
+description: 指出具体人物、公司或事件，并附上公开出处
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 人物或机构
+      description: 请提供名称和站内链接。新增条目可只写名称。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 想补充或修正什么
+      description: 写明事件日期、现有表述和建议改法。请勿公开私人联系方式或未核实的传闻。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 可核验的公开来源
+      description: 请给出原始网址和相关章节，尽量附发布日期。
+    validations:
+      required: true

@@ -1,0 +1,147 @@
+{
+  "slug": "ali-ghodsi",
+  "name": "Ali Ghodsi",
+  "zh": "阿里·戈德西",
+  "role": "联合创始人、CEO，将开源系统的研究成果组织成面向企业的数据与 AI 平台。",
+  "org": "Databricks",
+  "orgZh": "Databricks 数据平台",
+  "field": "数据与人工智能",
+  "hub": "旧金山",
+  "summary": "阿里·戈德西研究多个用户如何在同一个计算集群中公平分配资源，后来把调度和缓存研究用于大规模数据处理系统。创办 Databricks 后，他从工程与产品管理转向首席执行官，推动开发者熟悉的开源工具成为企业可以直接使用的托管服务。",
+  "oids": [
+    282
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ali Ghodsi | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/ali-ghodsi"
+    },
+    {
+      "title": "Dominant Resource Fairness: Fair Allocation of Multiple Resource Types",
+      "url": "https://www.usenix.org/conference/nsdi11/dominant-resource-fairness-fair-allocation-multiple-resource-types"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "Databricks Completes Acquisition of MosaicML - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-completes-acquisition-mosaicml"
+    },
+    {
+      "title": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year - Databricks",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+    },
+    {
+      "title": "Who invented the lakehouse? | Databricks",
+      "url": "https://answers.databricks.com/who-invented-the-lakehouse"
+    },
+    {
+      "title": "Databricks Unveils Apache Spark-Based Cloud Platform; Announces Series B Funding | Databrick…",
+      "url": "https://www.databricks.com/blog/2014/06/30/databricks-unveils-spark-based-cloud-platform.html"
+    },
+    {
+      "title": "What open-source projects did Databricks create? (Spark, Delta Lake, MLflow, Unity Catalog O…",
+      "url": "https://answers.databricks.com/open-source-projects-databricks-create-spark-delta-lake"
+    },
+    {
+      "title": "Databricks Founders - Company Overview | Databricks",
+      "url": "https://www.databricks.com/company/founders"
+    },
+    {
+      "title": "Matei Zaharia | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/matei-zaharia"
+    },
+    {
+      "title": "Databricks Open Sources Delta Lake for Data Lake Reliability",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-open-sources-delta-lake-for-data-lake-reliability"
+    },
+    {
+      "title": "Reynold Xin | Databricks",
+      "url": "https://www.databricks.com/dataaisummit/speaker/reynold-xin"
+    },
+    {
+      "title": "Matei Zaharia | Bakar Computational Biomedicine Initiative",
+      "url": "https://bcbi.berkeley.edu/people/matei-zaharia"
+    },
+    {
+      "title": "Matei Zaharia awarded ACM Prize in Computing for contributions to data systems, enabling AI…",
+      "url": "https://cdss.berkeley.edu/news/matei-zaharia-awarded-acm-prize-computing-contributions-data-systems-enabling-ai"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "在瑞典中部大学取得工商管理硕士学位。"
+    ],
+    [
+      "2006",
+      "获瑞典皇家理工学院分布式计算方向博士学位。"
+    ],
+    [
+      "2011",
+      "与合作者发表多资源公平分配研究。"
+    ],
+    [
+      "2013",
+      "参与创办 Databricks，负责工程及产品。"
+    ],
+    [
+      "2016.01",
+      "出任首席执行官。"
+    ],
+    [
+      "2020",
+      "参与发表 Delta Lake 论文。"
+    ],
+    [
+      "2023",
+      "推动 Databricks 收购 MosaicML，将模型训练带入数据平台。"
+    ]
+  ],
+  "works": [
+    [
+      "多资源分配",
+      "有的工作负载需要大量内存，有的特别依赖计算能力。按用户占用比例最大的资源进行比较，能在需求不同的任务之间安排共享集群。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2011 · NSDI",
+      "title": "Dominant Resource Fairness",
+      "desc": "多用户共享 CPU、内存等不同资源时，怎样定义和计算公平份额。",
+      "url": "https://www.usenix.org/conference/nsdi11/dominant-resource-fairness-fair-allocation-multiple-resource-types",
+      "together": [
+        "matei-zaharia",
+        "ion-stoica"
+      ]
+    },
+    {
+      "type": "2015 · SIGMOD",
+      "title": "Spark SQL · 结构化数据在 Spark 中的处理",
+      "desc": "团队把关系查询和程序中直接处理对象的能力连接起来。",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1",
+      "together": [
+        "matei-zaharia",
+        "reynold-xin"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "瑞典中部大学工商管理硕士，瑞典皇家理工学院博士。",
+  "headline": "Databricks 联合创始人兼首席执行官",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Wake_up_People-_AI_is_eating_at_all_of_your_jobs_(39392994925)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Steve Jurvetson from Menlo Park, USA"
+  },
+  "pic": "portraits/ali-ghodsi.jpg"
+}

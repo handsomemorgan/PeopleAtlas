@@ -1,0 +1,127 @@
+{
+  "slug": "yi-he",
+  "name": "Yi He",
+  "zh": "何一",
+  "role": "联合创始人，负责品牌、用户与产品方向，2025 年成为联席 CEO。",
+  "org": "Binance",
+  "orgZh": "币安",
+  "field": "数字资产交易",
+  "hub": "跨国运营",
+  "summary": "何一曾主持旅游节目。她在采访中回忆，帮朋友做的一次广告让她开始了解比特币交易所。离开 OKCoin 后她做过短视频和直播，再回到数字资产领域，负责币安的品牌、市场和业务拓展。",
+  "oids": [
+    308
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Yi He: Binance will take the arrows for industry compliance, security – Forkast",
+      "url": "https://forkast.news/yi-he-binance-industry-compliance-security/"
+    },
+    {
+      "title": "Binance co-founder Yi He to lead VC arm Binance Labs | The Block",
+      "url": "https://www.theblock.co/news/business/2022-08-03-binance-co-founder-yi-he-to-lead-vc-arm-binance-labs-161255"
+    },
+    {
+      "title": "关于我们",
+      "url": "https://www.binance.com/zh-CN/about"
+    },
+    {
+      "title": "Binance Co-Founder Yi He Appointed Co-CEO as Platform Nears 300 Million Users | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/4951765043144430728"
+    },
+    {
+      "title": "币安 · 公司背景与联合创始人、经营团队",
+      "url": "https://www.binance.com/en/about"
+    },
+    {
+      "title": "Criminal Division | United States v. Changpeng Zhao",
+      "url": "https://www.justice.gov/criminal/case/united-states-v-changpeng-zhao"
+    },
+    {
+      "title": "Office of Public Affairs | Binance and CEO Plead Guilty to Federal Charges in $4B Resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "title": "Binance.Information.pdf",
+      "url": "https://www.justice.gov/archives/opa/media/1326911/dl#page=2"
+    },
+    {
+      "title": "Richard Teng, Binance’s New CEO | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/6819833624741779461"
+    },
+    {
+      "title": "Bio: Richard Teng, the new CEO of Binance | Binance Blog on Binance Square",
+      "url": "https://www.binance.com/en/square/post/394295495010"
+    },
+    {
+      "title": "2025-10-21 Pardon CHANGPENG ZHAO",
+      "url": "https://www.justice.gov/pardon/media/1416576/dl#page=1"
+    },
+    {
+      "title": "Issuing of Binance BNB Token | Binance",
+      "url": "https://www.binance.com/en/support/announcement/detail/115000574131"
+    },
+    {
+      "title": "Binance Becomes First Crypto Exchange To Secure a Global License Under ADGM Framework, Setti…",
+      "url": "https://www.adgm.com/media/announcements/binance-becomes-first-crypto-exchange-to-secure-a-global-license-under-adgm-framework-setting-a-new-standard-in-digital-asset-regulation"
+    },
+    {
+      "title": "Binance’s ADGM Launch Update | Binance Announcements ,Binance News,ADGM",
+      "url": "https://www.binance.com/en/support/announcement/detail/a4a7d00e88224224b55293be07724334"
+    },
+    {
+      "title": "Office of the Pardon Attorney | Clemency Grants by President Donald J. Trump (2025-Present)",
+      "url": "https://www.justice.gov/index.php/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    }
+  ],
+  "timeline": [
+    [
+      "2013",
+      "年底为朋友的比特币项目做广告，开始接触交易平台。"
+    ],
+    [
+      "2014",
+      "春季加入 OKCoin，邀请赵长鹏加入团队。"
+    ],
+    [
+      "2015",
+      "离开 OKCoin，之后在一下科技担任副总裁，参与推出一直播。"
+    ],
+    [
+      "2017.07",
+      "同意参加币安创业，次月正式加入。"
+    ],
+    [
+      "2022.08",
+      "受命领导 Binance Labs 的全球投资战略和日常业务。"
+    ],
+    [
+      "2025.12",
+      "与理查德·滕共同担任币安联席 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "短视频到直播",
+      "在一下科技负责品牌和市场运营，产品涉及秒拍、小咖秀和一直播。她在专访中描述了从传统媒体转入互联网的原因。"
+    ],
+    [
+      "早期投资",
+      "接管 Binance Labs 时，投资团队把寻找可长期运营的早期区块链项目作为工作方向之一。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 访谈",
+      "title": "从电视节目主持人到交易平台创始人",
+      "desc": "何一在 Forkast 的访谈中讲述进入 OKCoin、创办直播产品和加入币安的经过。",
+      "url": "https://forkast.news/yi-he-binance-industry-compliance-security/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "互联网产品、品牌与创业投资",
+  "headline": "币安联合创始人、联席 CEO",
+  "direct": 5
+}

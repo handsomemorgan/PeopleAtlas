@@ -1,0 +1,130 @@
+{
+  "id": 311,
+  "name": "Two Sigma",
+  "zh": "双西格玛",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "量化投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "当科学模型开始管理客户资产",
+  "story": "把假设写成程序，可以在成千上万次模拟中排除无效想法。但模型进入真实组合后，谁能改动输入、怎样记录改动、谁来核查结果，都关系到投资人利益。Two Sigma 的发展同时展现出系统研究的规模优势和模型治理的代价。",
+  "refs": [
+    {
+      "title": "Two Sigma Announces Leadership Changes - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-announces-leadership-changes/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Two Sigma Appoints Tom Hill as Chairman of Private Investment Business - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-appoints-tom-hill-as-chairman-of-private-investment-business/"
+    },
+    {
+      "title": "SEC Charges Two Sigma for Failing to Address Known Vulnerabilities in its Investment Models",
+      "url": "https://www.sec.gov/newsroom/press-releases/2025-15"
+    },
+    {
+      "title": "Ventures - Two Sigma",
+      "url": "https://www.twosigma.com/ventures/"
+    },
+    {
+      "title": "Venn · 回顾 Two Sigma 的投资组合因子分析方法",
+      "url": "https://www.venn.twosigma.com/hubfs/Revisiting%20the%20Two%20Sigma%20Factor%20Lens.pdf#page=3"
+    },
+    {
+      "title": "Carter Lyons '97 | Lehigh Business",
+      "url": "https://business.lehigh.edu/spotlight/carter-lyons-97"
+    },
+    {
+      "title": "拉扎德 · 2017 年管理层任命",
+      "url": "https://www.lazard.com/media/3budgyrx/lazard-announces-senior-level-appointments-7-26-17.pdf#page=2"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "John Overdeck - Overdeck Family Foundation",
+      "url": "https://overdeck.org/about/people/john-overdeck/"
+    },
+    {
+      "title": "Two Sigma Ventures Announces the Close of Two Sigma Ventures III, LP, A $288M Venture Capita…",
+      "url": "https://www.prnewswire.com/news-releases/two-sigma-ventures-announces-the-close-of-two-sigma-ventures-iii-lp--a-288m-venture-capital-fund-to-back-data-driven-startups-300991002.html"
+    }
+  ],
+  "links": [
+    97,
+    174,
+    49,
+    310,
+    119
+  ],
+  "metric": "公司披露的计算规模为每天超过 11 万次模拟",
+  "cast": [
+    {
+      "slug": "carter-lyons",
+      "kind": "*",
+      "role": "原首席业务官，2024 年升任联席 CEO，参与投资管理业务和客户运营。"
+    },
+    {
+      "slug": "scott-hoffman",
+      "kind": "*",
+      "role": "曾任拉扎德首席行政官兼总法律顾问，2024 年加入担任联席 CEO。"
+    },
+    {
+      "slug": "david-siegel",
+      "kind": "*",
+      "role": "计算机科学家、联合创始人，交出日常管理职责后担任联席董事长。"
+    },
+    {
+      "slug": "john-overdeck",
+      "kind": "*",
+      "role": "数学家、联合创始人，参与建立数据驱动的投资研究组织，交接后任联席董事长。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2001",
+      "text": "计算机科学家戴维·西格尔与数学家约翰·奥弗德克创立公司，将数据科学用于投资管理。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "创业投资业务 Two Sigma Ventures 起步，投资对象扩展到技术创业公司。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "面向外部机构推出 Venn。管理人可以按共同的风险因子比较股票、债券等不同资产的收益波动。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "创始人从联席 CEO 岗位交棒，保留联席董事长身份。卡特·莱昂斯与斯科特·霍夫曼于 9 月 30 日接任。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "美国证券交易委员会称，部分投资模型被擅自更改，影响客户投资决策。两家顾问未承认也未否认监管认定，同意合计支付 9,000 万美元民事罚款。此前已主动向受影响的基金和账户退还 1.65 亿美元。",
+      "refs": [
+        4
+      ]
+    }
+  ]
+}

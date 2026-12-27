@@ -1,0 +1,139 @@
+{
+  "slug": "frank-wang",
+  "name": "Frank Wang",
+  "zh": "汪滔",
+  "role": "创始人、董事长，从大学阶段的直升机飞控研究出发，推动稳定飞行技术走向一体化航拍产品。",
+  "org": "DJI",
+  "orgZh": "大疆创新",
+  "field": "无人机与影像",
+  "hub": "深圳",
+  "summary": "汪滔小时候喜欢遥控直升机，却总让飞机摔下来。香港科技大学的毕业课题给了他一次机会，试着让飞机自己悬停。第一台样机在航模论坛收到订单。后来他和团队把用户需要自己组装的飞控、相机和机身合到一起，航拍才逐渐走出航模圈。",
+  "oids": [
+    297
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "汪滔",
+      "url": "https://ifr.hkust.edu.hk/cn/advisors/twang"
+    },
+    {
+      "title": "Alumni Profiles | HKUST Alumni",
+      "url": "https://alum.hkust.edu.hk/zh-hans/featured-alumni/alumni-profiles/Frank%20Wang"
+    },
+    {
+      "title": "把“飞翔梦”做到完美——记大疆创新科技有限公司董事长汪滔-中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/ztzl/zmkjry/rwzf/wt/201506/t20150601_119771.html"
+    },
+    {
+      "title": "李泽湘教授_松山湖 XbotPark 机器人基地",
+      "url": "https://xbotpark.com/family/21.html"
+    },
+    {
+      "title": "对话大疆汪滔：求真理、得自由、活成故事_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/roll/2026-04-09/doc-inhtwnwy2127799.shtml"
+    },
+    {
+      "title": "大疆創新科技有限公司",
+      "url": "https://www.investhk.gov.hk/media/52rjuq52/201507-dji-tc_0.pdf#page=1"
+    },
+    {
+      "title": "Mr. Frank WANG | HKUST Distinguished Engineering Alumni Award 2026",
+      "url": "https://seng.hkust.edu.hk/sites/default/files/IMCE/PR/Mr-Frank-Wang-2026.pdf#page=2"
+    },
+    {
+      "title": "DJI releases All-in-One Solution, Read-to-Fly \"Phantom\" Quadcopter",
+      "url": "https://www.dji.com/newsroom/news/dji-releases-all-in-one-solution-read-to-fly-phantom-quadcopter"
+    },
+    {
+      "title": "DJI大疆创新发布MG-1S农业植保机 - DJI 大疆创新",
+      "url": "https://www.dji.com/cn/newsroom/news/mg-1s"
+    },
+    {
+      "title": "DJI 大疆创新发布“御”Mavic Pro随身无人机",
+      "url": "https://u.dji.com/cn/articles/36"
+    },
+    {
+      "title": "关于大疆 - DJI 大疆招聘",
+      "url": "https://careers.dji.com/zh-CN/about"
+    },
+    {
+      "title": "产品发布时间",
+      "url": "https://support.dji.com/help/content?customId=zh-cn03400007799&documentType=artical&lang=zh-CN&paperDocType=paper&spaceId=34"
+    },
+    {
+      "title": "创造无数可能 | 香港科大",
+      "url": "https://hkust.edu.hk/zh-hans/news/making-impossible-possible"
+    },
+    {
+      "title": "大疆创新董事长李泽湘：大疆和汪滔只是一个开始--港澳--人民网",
+      "url": "https://hm.people.com.cn/n1/2017/0619/c42272-29348000.html"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "与队友参加亚太大学生机器人大赛获季军，自选毕业课题研究遥控直升机自动悬停。"
+    ],
+    [
+      "2006.01",
+      "反复试验后做出样机，在航模论坛接到订单。"
+    ],
+    [
+      "2006",
+      "在港科大继续攻读研究生，和两位同学创办大疆。"
+    ],
+    [
+      "2011",
+      "团队开始将积累的控制技术用于多旋翼系统和地面站。"
+    ],
+    [
+      "2013",
+      "推出一体式精灵，把飞行器从零部件组合变成可直接使用的成品。"
+    ],
+    [
+      "2019",
+      "与导师李泽湘共同获 IEEE 机器人与自动化奖。"
+    ],
+    [
+      "2026.04",
+      "在《晚点》访谈中回顾技术专家转向管理岗位时的组织问题。"
+    ]
+  ],
+  "works": [
+    [
+      "从零件到整机",
+      "飞控模块的买家通常懂遥控和装配。把调试工作移到生产阶段，最终用户才更容易把注意力放在拍摄内容和取景上。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2015 · 经济日报访谈",
+      "title": "把飞翔梦做到完美",
+      "desc": "汪滔讲述自动悬停课题第一次失败、样机收到订单以及转向整机产品的过程。",
+      "url": "https://www.most.gov.cn/ztzl/zmkjry/rwzf/wt/201506/t20150601_119771.html",
+      "together": []
+    },
+    {
+      "type": "2026 · 晚点访谈",
+      "title": "对话大疆汪滔",
+      "desc": "创办二十年后，他谈技术专家如何带团队，以及成熟公司与早期自由试错之间的张力。",
+      "url": "https://finance.sina.com.cn/roll/2026-04-09/doc-inhtwnwy2127799.shtml",
+      "together": []
+    },
+    {
+      "type": "2016 · 大学校友档案",
+      "title": "从机器人大赛到飞行控制",
+      "desc": "港科大记录了他在校时的比赛、毕业课题和后来对学生项目的支持。",
+      "url": "https://alum.hkust.edu.hk/zh-hans/featured-alumni/alumni-profiles/Frank%20Wang",
+      "together": [
+        "li-zexiang"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "香港科技大学电子工程学士、电子与计算机工程研究型硕士。",
+  "headline": "大疆创新创始人、董事长",
+  "direct": 5
+}

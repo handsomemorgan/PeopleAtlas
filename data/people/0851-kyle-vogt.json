@@ -1,0 +1,137 @@
+{
+  "slug": "kyle-vogt",
+  "name": "Kyle Vogt",
+  "zh": "凯尔·沃格特",
+  "role": "联合创始人，参与原型设备和直播技术，后来转向自动驾驶。",
+  "org": "Justin.tv",
+  "orgZh": "贾斯汀直播",
+  "field": "直播平台",
+  "hub": "旧金山",
+  "summary": "沃格特早年为 Justin.tv 搭建随身直播系统，随后把注意力转到在真实街道上行驶的汽车。创办 Cruise 后，他带领团队走过被通用汽车收购和运营无人出租车的阶段。离任后的新项目把机器人带到家庭环境。",
+  "oids": [
+    131
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "KC STEM Alliance | Shawnee Mission Northwest grad played key role in online startup Twitch",
+      "url": "https://www.kcstem.org/shawnee-mission-northwest-grad-played-key-role-in-online-startup-twitch/"
+    },
+    {
+      "title": "30 Under 30 2009 - JustinTV Profile - Matt Seibel, Justin Kan, Emmett Shear, Kyle Vogt",
+      "url": "https://www.inc.com/30under30/2009/profile_justintv.html"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Transcript for Kyle Vogt: Cruise Automation | Lex Fridman Podcast #14 - Lex Fridman",
+      "url": "https://lexfridman.com/kyle-vogt-transcript/"
+    },
+    {
+      "title": "Cruise co-founder and CEO Kyle Vogt resigns | TechCrunch",
+      "url": "https://techcrunch.com/2023/11/19/cruise-co-founder-and-ceo-kyle-vogt-resigns/"
+    },
+    {
+      "title": "Cruise founder Kyle Vogt is back with a robot startup | TechCrunch",
+      "url": "https://techcrunch.com/2024/05/13/cruise-founder-kyle-vogt-is-back-with-a-robot-startup/"
+    },
+    {
+      "title": "Justin.tv",
+      "url": "https://en.wikipedia.org/wiki/Justin.tv"
+    },
+    {
+      "title": "Twitch | Bessemer Venture Partners",
+      "url": "https://www.bvp.com/memos/twitch"
+    },
+    {
+      "title": "16 Years Of Twitch",
+      "url": "https://blog.twitch.tv/en/2023/03/16/16-years-of-twitch/"
+    },
+    {
+      "title": "A Letter from the CEO — August 25, 2014",
+      "url": "https://blog.twitch.tv/en/2014/08/25/a-letter-from-the-ceo-august-25-2014-b34c1cfbb099/"
+    },
+    {
+      "title": "After A Hot Start, Justin.tv Spins Off Socialcam, Its 'Instagram for Video' | TechCrunch",
+      "url": "https://techcrunch.com/2011/08/29/after-a-hot-start-justin-tv-spins-off-socialcam-its-instagram-for-video/"
+    },
+    {
+      "title": "YC个人档案",
+      "url": "https://www.ycombinator.com/people/michael-seibel"
+    },
+    {
+      "title": "Justin.TV Teams Up With On2 And Opens Network | TechCrunch",
+      "url": "https://techcrunch.com/2007/10/02/justintv-teams-up-with-on2-and-opens-network-finally/"
+    },
+    {
+      "title": "Justin.TV's Birthday Stats—57 Years Worth of Video and Counting. | TechCrunch",
+      "url": "https://techcrunch.com/2008/03/24/justintvs-birthday-stats%E2%80%9457-years-worth-of-video-and-counting/"
+    },
+    {
+      "title": "Twitch Hits One Million Monthly Active Broadcasters",
+      "url": "https://blog.twitch.tv/en/2014/02/09/twitch-hits-one-million-monthly-active-broadcasters-21dd72942b32/"
+    },
+    {
+      "title": "Amazon.com-to-Acquire-Twitch - US Press Center",
+      "url": "https://press.aboutamazon.com/2014/8/amazon-com-to-acquire-twitch"
+    }
+  ],
+  "timeline": [
+    [
+      "2007",
+      "为 Justin.tv 早期团队开发直播设备。"
+    ],
+    [
+      "2013",
+      "创办自动驾驶公司 Cruise。"
+    ],
+    [
+      "2016",
+      "通用汽车收购 Cruise。"
+    ],
+    [
+      "2023.11",
+      "辞去 Cruise CEO 职务。"
+    ],
+    [
+      "2024",
+      "宣布创办面向家务场景的机器人企业 The Bot Company。"
+    ]
+  ],
+  "works": [
+    [
+      "随身直播",
+      "让摄像设备在移动环境下持续上传音视频。"
+    ],
+    [
+      "自动驾驶",
+      "带队将车辆感知、软件与道路测试结合。"
+    ],
+    [
+      "家庭机器人",
+      "探索自动完成日常家务的机器。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "音频访谈文字稿",
+      "title": "Kyle Vogt 谈自动驾驶与机器人",
+      "desc": "沃格特回忆直播设备创业与自动驾驶系统开发的差异。",
+      "url": "https://lexfridman.com/kyle-vogt-transcript/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Justin.tv 联合创始人、Cruise 与 The Bot Company 创始人",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(29585109667).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "TechCrunch"
+  },
+  "pic": "portraits/kyle-vogt.jpg"
+}

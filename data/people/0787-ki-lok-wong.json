@@ -1,0 +1,112 @@
+{
+  "slug": "ki-lok-wong",
+  "name": "Ki Lok Wong",
+  "zh": "Ki Lok Wong",
+  "role": "早期创始成员，与杰克·张曾是银行同事，参与筹建面向跨境采购的支付服务。",
+  "org": "Airwallex",
+  "orgZh": "空中云汇",
+  "field": "跨境支付",
+  "hub": "墨尔本 · 旧金山",
+  "summary": "Ki Lok Wong 和杰克·张在澳大利亚国民银行共事过。张和 Max Li 遇到咖啡店海外采购的结算难题后，Wong 进入最早筹建支付平台的小团队。张的创业回顾与墨尔本大学都把他列入五人创始班底。",
+  "oids": [
+    289
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "The Unrelenting Ambition of Airwallex - by Mario Gabriele",
+      "url": "https://www.generalist.com/p/airwallex"
+    },
+    {
+      "title": "Venture capital announcement marks huge strides for Airwallex",
+      "url": "https://eng.unimelb.edu.au/ingenium/venture-capital-announcement-marks-huge-strides-for-airwallex"
+    },
+    {
+      "title": "Manifesto & Values | Airwallex HK",
+      "url": "https://www.airwallex.com/en-hk/manifesto-and-values"
+    },
+    {
+      "title": "Jack Zhang Net Worth (Live) | Forbes Australia",
+      "url": "https://www.forbes.com.au/profile/jack-zhang/"
+    },
+    {
+      "title": "Who We Are | Airwallex",
+      "url": "https://www.airwallex.com/global/who-we-are"
+    },
+    {
+      "title": "就在刚刚，融资3亿美元！4个墨尔本大学校友，干出62亿美元独角兽|美元|跨境支付|墨尔本大学_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-05-22/doc-inexiptz2682650.shtml"
+    },
+    {
+      "title": "Airwallex联合创始人兼总裁刘月婷：说说她真实的创业故事 - 快出海",
+      "url": "https://www.kchuhai.com/report/view-9032.html"
+    },
+    {
+      "title": "Airwallex Confirmed as Latest Fintech Unicorn Following Series C | Airwallex",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-unicorn-series-C-DST-100m"
+    },
+    {
+      "title": "Airwallex raises $300 million at a $6.2 billion valuation to build the future of global banking",
+      "url": "https://www.airwallex.com/newsroom/airwallex-raises-usd300-million-at-a-usd6-2-billion-valuation-to-build-the"
+    },
+    {
+      "title": "The Airwallex Equity Advantage: Growth, Stability, and Upside - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/the-airwallex-equity/"
+    },
+    {
+      "title": "Airwallex secures $320 million in Series H funding, valuation hits $11 billion",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion"
+    },
+    {
+      "title": "Airwallex Cofounder Lucy Liu Touts Fintech Unicorn’s Prospects Despite Downturn In Tech Sector",
+      "url": "https://www.forbes.com/sites/johnkang/2022/12/06/airwallex-cofounder-lucy-liu-touts-fintech-unicorns-prospects-despite-downturn-in-tech-sector/"
+    },
+    {
+      "title": "Why join the Airwallex Engineering Team? - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/why-join-the-airwallex-engineering-team/"
+    },
+    {
+      "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+      "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+    },
+    {
+      "title": "Airwallex raises $330M Series G at $8B valuation, establishes San Francisco as dual global h…",
+      "url": "https://www.airwallex.com/global/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "曾就读墨尔本大学，在澳大利亚国民银行与杰克·张共事。"
+    ],
+    [
+      "2015",
+      "参与组建 Airwallex，团队着手解决小企业向海外供应商支付货款的汇兑和到账问题。"
+    ]
+  ],
+  "works": [
+    [
+      "创始班底",
+      "早期报道对创始团队人数的写法有差异。公司创始人回顾与校方档案均点名 Wong，独立采访还追溯了他与张的银行同事关系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创业口述史 · The Generalist",
+      "title": "五个人如何组成空中云汇的早期团队",
+      "desc": "采访追溯创始成员的大学和银行工作经历，记录 Wong 与张的交集。",
+      "url": "https://www.generalist.com/p/airwallex",
+      "together": [
+        "jack-zhang",
+        "lucy-liu",
+        "max-li",
+        "xijing-dai"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "墨尔本大学校友。",
+  "headline": "Airwallex 早期创始成员",
+  "direct": 4
+}

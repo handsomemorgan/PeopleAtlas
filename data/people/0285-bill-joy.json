@@ -1,0 +1,134 @@
+{
+  "slug": "bill-joy",
+  "name": "Bill Joy",
+  "zh": "比尔·乔伊",
+  "role": "联合创始人，带来 Unix 和网络软件经验。",
+  "org": "Sun Microsystems",
+  "orgZh": "太阳微系统",
+  "field": "服务器与软件",
+  "hub": "圣克拉拉",
+  "summary": "乔伊在伯克利参与开发 BSD Unix，后来成为 Sun 四位创始人中的软件专家。当桌面工作站需要共享远端文件、连接其他计算机时，操作系统对网络的支持就成了硬件能否进入实验室和企业的重要条件。",
+  "oids": [
+    52
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/?alias=bio&person=bill-joy"
+    },
+    {
+      "title": "Bill Joy: Co-founder of Sun Microsystems - Berkeley Engineering",
+      "url": "https://engineering.berkeley.edu/bill-joy-co-founder-of-sun-microsystems/"
+    },
+    {
+      "title": "Oral History of Bill Joy",
+      "url": "https://archive.computerhistory.org/resources/access/text/2022/06/102743073-05-01-acc.pdf#page=13"
+    },
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1979",
+      "获加州大学伯克利分校硕士学位。"
+    ],
+    [
+      "伯克利时期",
+      "参与维护和传播 BSD 版本的 Unix。"
+    ],
+    [
+      "1982",
+      "与科斯拉、麦克尼利和贝托尔斯海姆共同创办 Sun。"
+    ]
+  ],
+  "works": [
+    [
+      "BSD",
+      "Unix 在大学研究环境中推动 Unix 工具和网络软件的开发、整理与分发。"
+    ],
+    [
+      "工作站软件",
+      "将研究型操作系统的积累带到 Sun 的商用工作站体系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "口述史 · 计算机历史博物馆",
+      "title": "Bill Joy 访谈",
+      "desc": "回看伯克利的 Unix 研究、软件分发与工作站创业。",
+      "url": "https://archive.computerhistory.org/resources/access/text/2022/06/102743073-05-01-acc.pdf#page=13",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "密歇根大学电气工程学士，加州大学伯克利分校电气工程与计算机科学硕士。",
+  "headline": "Sun 联合创始人、系统软件设计者",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Bill_Joy_at_World_Economic_Forum_(Davos),_2003-01_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "The original uploader was SqueakBox at English Wikipedia."
+  },
+  "pic": "portraits/bill-joy.jpg"
+}

@@ -1,0 +1,162 @@
+{
+  "id": 226,
+  "name": "Ericsson",
+  "zh": "爱立信",
+  "other": [],
+  "hub": "europe",
+  "city": "斯德哥尔摩",
+  "field": "通信设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从修电话到为运营商建设整张网",
+  "story": "爱立信从电话修理和制造开始，真正长期积累的是把成千上万通电话正确连接起来的能力。移动通信标准换代时，运营商还需要在覆盖、容量和旧设备之间取舍。手机业务走向合资后，集团更集中地面向运营商提供无线接入、核心网和服务。",
+  "refs": [
+    {
+      "title": "The Ericsson story - Telecom history from 1876 until today",
+      "url": "https://www.ericsson.com/en/about-us/history"
+    },
+    {
+      "title": "2001 - Sony Ericsson is created - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/timeline-placeholder/timeline-2001-sony-ericsson-is-created"
+    },
+    {
+      "title": "Shaping history - Humble beginnings - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history"
+    },
+    {
+      "title": "Ownership over the years - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/company/ericsson-as-business/ownership-over-the-years"
+    },
+    {
+      "title": "Innovation story - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/history/shaping-history/innovation-story"
+    },
+    {
+      "title": "134 Corporate governance – Corporate governance report Ericsson | Annual Report 2017",
+      "url": "https://www.ericsson.com/4ac637/assets/local/investors/documents/2017/ericsson-annual-report-2017-en.pdf#page=136"
+    },
+    {
+      "title": "爱立信任命裴纳闻出任总裁兼首席执行官 鲍毅康卸任",
+      "url": "https://www.ericsson.com/zh-cn/press-releases/2026/6/per-narvinger-appointed-new-president-and-ceo-of-ericsson-as-borje-ekholm-steps-down"
+    },
+    {
+      "title": "Per Narvinger - Executive Team - Ericsson",
+      "url": "https://www.ericsson.com/en/about-us/corporate-governance/management/per-narvinger"
+    },
+    {
+      "title": "Ericsson reports third quarter results 2026",
+      "url": "https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "爱立信 · AXE 交换系统的开发历程",
+      "url": "https://www.ericsson.com/en/about-us/history/products/the-switches/development-of-the-axe-system"
+    },
+    {
+      "title": "索尼 · 收购索尼爱立信剩余股权",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/201202/12-025E/"
+    }
+  ],
+  "links": [
+    225,
+    86,
+    247,
+    280
+  ],
+  "metric": "2001 年 · 手机业务进入索尼爱立信",
+  "cast": [
+    {
+      "slug": "lars-magnus-ericsson",
+      "kind": "!",
+      "role": "创办人，从维修和自制电话机起步，带领早期设备制造业务。"
+    },
+    {
+      "slug": "borje-ekholm",
+      "kind": "+",
+      "role": "2017 至 2026 年任总裁兼 CEO，2026 年 9 月末交接，随后出任执行顾问。"
+    },
+    {
+      "slug": "per-narvinger",
+      "kind": "*",
+      "role": "1997 年加入公司，曾负责网络业务，2026 年 10 月接任总裁兼 CEO。"
+    },
+    {
+      "slug": "peter-carlsson",
+      "kind": "-",
+      "role": "1996 年加入，任职期间承担采购与供应链管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1876",
+      "text": "拉斯·马格努斯·爱立信在斯德哥尔摩开设小型机械修理铺。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1878",
+      "text": "开始制造自有电话设备，之后拓展交换系统。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1972",
+      "text": "与瑞典电信部门合资的 Ellemtel 集中资源开发 AXE 交换系统，模块化设计便于按各地网络需要扩充设备。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "北欧移动电话系统 NMT 开始商用，网络覆盖越过国界。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "GSM 在欧洲投入使用，数字移动网络成为新的设备市场。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "手机部门与索尼合资组建索尼爱立信。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012.02",
+      "text": "将索尼爱立信余下 50% 股权出售给索尼，结束十年手机合资经营。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "鲍毅康接任 CEO，推动业务聚焦网络设备与 5G。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "网络业务负责人裴纳闻接任总裁兼 CEO，鲍毅康转任执行顾问。",
+      "refs": [
+        7,
+        8
+      ]
+    }
+  ]
+}

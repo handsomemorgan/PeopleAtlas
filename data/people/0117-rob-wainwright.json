@@ -1,0 +1,204 @@
+{
+  "slug": "rob-wainwright",
+  "name": "Rob Wainwright",
+  "zh": "罗布·韦恩赖特",
+  "role": "时任欧洲刑警组织执行主任，代表协作机构公布跨国行动成果。",
+  "org": "AlphaBay",
+  "orgZh": "阿尔法湾（初代）",
+  "field": "非法交易平台",
+  "hub": "跨国案件",
+  "summary": "罗布·韦恩赖特在情报与执法领域工作多年，执掌欧洲刑警组织九年。AlphaBay 和 Hansa 被查封时，他代表协调机构说明多国行动之间的联系。卸任后，他转向企业风险咨询和金融机构信息安全管理。",
+  "oids": [
+    259,
+    179,
+    264
+  ],
+  "other": [
+    "UBS",
+    "Hansa Market"
+  ],
+  "sources": [
+    {
+      "title": "The ascent of the CISO",
+      "url": "https://www.deloitte.com/content/dam/assets-zone2/uk/en/docs/services/risk-advisory/2023/deloitte-the-ascent-of-the-ciso.pdf#page=2"
+    },
+    {
+      "title": "Sir Rob Wainwright KCMG",
+      "url": "https://ag-pssg-sharedservices-ex.objectstore.gov.bc.ca/ag-pssg-cc-exh-prod-bkt-ex/63%20-%20Robert%20Wainwright%20-%20curriculum%20vitae_Redacted.pdf#page=1"
+    },
+    {
+      "title": "Catherine De Bolle takes up her duties as Europol’s new Executive Director | Europol",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/catherine-de-bolle-takes-her-duties-europol%E2%80%99s-new-executive-director"
+    },
+    {
+      "title": "Sir Rob Wainwright KCMG | Royal United Services Institute",
+      "url": "https://www.rusi.org/people/wainwright-kcmg"
+    },
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+      "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Pleads Guilty to Racketeering Charges Related…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-pleads-guilty-racketeering-charges-related-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Sentenced to 11 Years in Prison for Moderating…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Office of Public Affairs | Colorado Man Sentenced to 11 Years in Prison for Moderating Dispu…",
+      "url": "https://www.justice.gov/archives/opa/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "美国司法部 · 跨国犯罪的资产追缴案例，AlphaBay",
+      "url": "https://www.justice.gov/usao/page/file/1106771/dl#page=110"
+    },
+    {
+      "title": "AlphaBay-Cazes Forfeiture Complaint and Exhibits",
+      "url": "https://www.justice.gov/archives/opa/press-release/file/982821/dl#page=17"
+    },
+    {
+      "title": "Our evolution",
+      "url": "https://www.ubs.com/global/en/investor-relations/financial-information/sec-filings/_jcr_content/root/contentarea/mainpar/toplevelgrid/col_1/tabteaser/tabteasersplit_2037369950/innergrid_2025441247/col_1/linklist/link_667226045_copy__685371726.0137500452.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL3F1YXJ0ZXJsaWVzLzIwMjUvNHEyNS8yMGYtYW5udWFsLXJlcG9ydC11YnMtZ3JvdXAtMjAyNS5wZGY%3D/20f-annual-report-ubs-group-2025.pdf#page=38"
+    },
+    {
+      "title": "Roots of UBS | UBS Global",
+      "url": "https://www.ubs.com/global/en/our-firm/our-history/roots-of-ubs.html"
+    },
+    {
+      "title": "UBS completes Credit Suisse acquisition | UBS Global",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+    },
+    {
+      "title": "UBS completes merger of UBS AG and Credit Suisse AG | UBS Global",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+    },
+    {
+      "title": "The Board of Directors of UBS Group AG (UBS) announces today that it has named Sergio P. Erm…",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20230329-change.html"
+    },
+    {
+      "title": "瑞银执行委员会履历",
+      "url": "https://www.ubs.com/global/en/our-firm/governance/ubs-ag/executive-board.html"
+    },
+    {
+      "title": "Andrea Orcel - Group Chief Executive Officer of UniCredit - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/governance/management/andrea-orcel.html"
+    },
+    {
+      "title": "Microsoft Word - Fascicolo Lista 1 eng",
+      "url": "https://www.unicreditgroup.eu/content/dam/unicreditgroup-eu/documents/en/governance/shareholders-meetings/archive/2024/agm-12-april-2024/List-no.1-submitted-by-the-Board-of-Directors.pdf#page=14"
+    },
+    {
+      "title": "Vlad Yatsenko - Balderton Capital",
+      "url": "https://www.balderton.com/team/vlad-yatsenko/"
+    },
+    {
+      "title": "Management Team — CME Group - CME Group",
+      "url": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "title": "UBS successfully completes the client migration in Switzerland – another key milestone in th…",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20260318-client-migration.html"
+    },
+    {
+      "title": "Form 6-K - Credit Suisse Group names Ulrich Körner as CEO Asset Management and a member of t…",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.0016999079.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDMxOC02ay1tci11a2FtLnBkZg%3D%3D/20210318-6k-mr-ukam.pdf#page=4"
+    },
+    {
+      "title": "UBS announces changes to Group Executive Board",
+      "url": "https://www.ubs.com/global/en/media/_jcr_content/root/contentarea/mainpar/toplevelgrid_copy/col_1/tabteaser/tabteasersplit/innergrid_copy/col_1/listassets_1482256205.0353083347.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvbWVkaWEvZG9jL21lZGlhLTIwMjQvdWJzLWFubm91bmNlcy1jaGFuZ2VzLXRvLWdyb3VwLWV4ZWN1dGl2ZS1ib2FyZC5wZGY%3D/ubs-announces-changes-to-group-executive-board.pdf#page=1"
+    },
+    {
+      "title": "Axel Lehmann - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Axel%2BLehmann/00/32821"
+    },
+    {
+      "title": "瑞银 · 瑞信董事会候选人与职业履历",
+      "url": "https://keyinvest-it.ubs.com/filedb/deliver/xuuid/l001d32bce38bf704614be4caebe1ebd6819/name/registration-luxembourg-supplement3-2021.pdf#page=4"
+    },
+    {
+      "title": "瑞银集团 · 莱曼与集团管理团队履历",
+      "url": "https://www.ubs.com/global/en/investor-relations/financial-information/annual-reporting/ar-archive/_jcr_content/mainpar/toplevelgrid/col1/accordionbox/accordionsplit_17662/innergrid_778459529_/xcol1/linklist/link_2001249626_copy.1496654194.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2FubnVhbC1yZXBvcnQvMjAyMC9mdWxsLXJlcG9ydC11YnMtZ3JvdXAtYWctYW5kLXVicy1hZy1jb25zb2xpZGF0ZWQtMjAyMC1lbi5wZGY%3D/full-report-ubs-group-ag-and-ubs-ag-consolidated-2020-en.pdf#page=219"
+    },
+    {
+      "title": "瑞银 · 2026 年第三季度报告",
+      "url": "https://www.ubs.com/content/dam/assets/cc/investor-relations/quarterlies/2026/3q26/full-report-ubs-group-consolidated-3q26.pdf#page=5"
+    },
+    {
+      "title": "瑞银 · 2014 年年报中的埃尔莫蒂任职记录",
+      "url": "https://www.ubs.com/global/en/investor-relations/financial-information/annual-reporting/ar-archive/_jcr_content/root/contentarea/mainpar/toplevelgrid/col_1/accordionbox/accordionsplit_1542675499/innergrid_1024662862/col_1/linklist/link_236003541.1817423701.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2FubnVhbC1yZXBvcnQvMjAxNC9hbm51YWwtcmVwb3J0LWdyb3VwLWFuZC11YnMtYWctMjAxNC1lbi5wZGY%3D/annual-report-group-and-ubs-ag-2014-en.pdf#page=306"
+    },
+    {
+      "title": "Ondergrondse Hansa Market overgenomen en neergehaald | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2017/07/20/ondergrondse-hansa-market-overgenomen-en-neergehaald"
+    },
+    {
+      "title": "Tot 20 maanden cel voor verkopers drugs via darkweb | Openbaar Ministerie",
+      "url": "https://www.om.nl/actueel/nieuws/2019/01/15/tot-20-maanden-cel-voor-verkopers-drugs-via-darkweb"
+    },
+    {
+      "title": "How Dutch Police Took Over Hansa, a Top Dark Web Market | WIRED",
+      "url": "https://www.wired.com/story/hansa-dutch-police-sting-operation/"
+    },
+    {
+      "title": "Straffen tot 5 jaar voor drugshandel via Darkweb | Rechtspraak",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-rotterdam/nieuws/2019/07/straffen-tot-5-jaar-voor-drugshandel-via-darkweb"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "出任欧洲刑警组织执行主任。"
+    ],
+    [
+      "2017.07",
+      "参与发布 AlphaBay 和 Hansa 联合行动成果。"
+    ],
+    [
+      "2018.05",
+      "结束九年任期。"
+    ],
+    [
+      "2018.06",
+      "加入德勤，向企业董事会提供网络和金融犯罪风险咨询。"
+    ],
+    [
+      "2023",
+      "转入瑞银集团，担任集团首席信息安全官。"
+    ]
+  ],
+  "works": [
+    [
+      "跨境执法",
+      "多国执法机构在各自司法权限内办理案件，欧洲刑警组织负责协调信息和行动时序。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2017 · 联合公告",
+      "title": "欧洲刑警组织公布两起跨境执法成果",
+      "desc": "可核对多国行动的时间顺序和不同机构职责。",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation",
+      "together": [
+        "julian-king"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "瑞银集团信息安全主管、欧洲刑警组织前执行主任",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Rob_Wainwright_cropped.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Security and Defence Agenda"
+  },
+  "pic": "portraits/rob-wainwright.jpg"
+}

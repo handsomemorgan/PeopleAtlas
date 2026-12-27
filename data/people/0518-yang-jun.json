@@ -1,0 +1,102 @@
+{
+  "slug": "yang-jun",
+  "name": "Yang Jun",
+  "zh": "杨军",
+  "role": "早期创业团队成员，参与深圳寻呼业务的组建和扩张。",
+  "org": "China Motion Telecom",
+  "orgZh": "润迅通信",
+  "field": "通信基础设施",
+  "hub": "深圳",
+  "summary": "杨军从深圳的寻呼台转到润迅，先靠扩展用户和服务网点扩大寻呼业务。发现手机正取代寻呼机后，他与广东移动合作销售移动通信服务，试着把原来的门店渠道用到新业务上。",
+  "oids": [
+    184
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "虚拟运营商：慢了一步等了十年[图] - 综合\\行业分析\\市场 — C114通信网",
+      "url": "https://www.c114.com.cn/market/220/a753795.html"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2002/0731/00989/f109_c.pdf#page=1"
+    },
+    {
+      "title": "董事及高級管理人員簡介",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2003/0804/00989/f110_c.pdf#page=2"
+    },
+    {
+      "title": "China Motion Telecom International",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0402/ltn20040402060_c.pdf#page=1"
+    },
+    {
+      "title": "企业形象展示：润迅通信集团_会议讲座_新浪财经_新浪网",
+      "url": "https://finance.sina.com.cn/hy/20070726/20363824299.shtml"
+    },
+    {
+      "title": "发展历程 — 关于润迅",
+      "url": "https://www.runxun.com/about/history"
+    },
+    {
+      "title": "马化腾：QQ之父-深大关工委",
+      "url": "https://ggw.szu.edu.cn/info/1016/2161.htm"
+    },
+    {
+      "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+      "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+    },
+    {
+      "title": "《马化腾的腾讯帝国》试读：润讯工程师",
+      "url": "https://book.douban.com/reading/10704711/"
+    },
+    {
+      "title": "侯東迎先生，主席，51歲，為集團創辦人及於一九九四年起出任為本公司執行董事兼主席。作為集",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2005/0729/00989/F110_c.pdf#page=2"
+    },
+    {
+      "title": "CM AR Inside-chi",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2004/0708/00989/f109_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1988",
+      "从深圳无线电管理部门转到龙飞寻呼台。"
+    ],
+    [
+      "1992.03",
+      "与侯东迎等人合作开办润迅的无线寻呼业务。"
+    ],
+    [
+      "1996",
+      "与广东移动合作拓展移动电话业务。"
+    ],
+    [
+      "2002–03",
+      "上市公司年报列其为润迅通信国际副主席、境内润迅通信集团联席行政总裁。"
+    ],
+    [
+      "2004.04",
+      "辞去润迅通信国际非执行董事和副主席职务。"
+    ]
+  ],
+  "works": [
+    [
+      "通信分销",
+      "用原有销售网点承接新号码和移动服务，尝试在自营寻呼网络之外寻找收入。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "行业访谈 · 移动通信",
+      "title": "虚拟运营商，慢了一步等了十年",
+      "desc": "杨军回忆寻呼台的经营、手机普及带来的冲击和号码分销渠道的局限。",
+      "url": "https://www.c114.com.cn/market/220/a753795.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "润迅早期经营者、润迅通信国际前副主席",
+  "direct": 5
+}

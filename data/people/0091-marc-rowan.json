@@ -1,0 +1,67 @@
+{
+  "name": "Marc Rowan",
+  "zh": "马克·罗文",
+  "hub": "华尔街",
+  "org": "Apollo Global Management",
+  "orgZh": "阿波罗全球管理",
+  "role": "联合创始人、董事长兼首席执行官",
+  "field": "另类投资",
+  "summary": "将信贷投资、另类资产管理和保险退休储蓄服务整合在同一机构。",
+  "education": "1984 年、1985 年分别获宾夕法尼亚大学沃顿商学院金融学本科及工商管理硕士学位。",
+  "focus": "他是阿波罗的创始人之一。合并 Athene 后，集团一端为养老金、保险机构等提供长期资本管理，另一端通过退休服务承接长期储蓄需求。他也参与发起宾大沃顿预算模型，为公共政策的财政影响提供量化研究工具。",
+  "timeline": [
+    [
+      "1990",
+      "共同创立阿波罗。"
+    ],
+    [
+      "2022",
+      "作为首席执行官领导与 Athene 合并后的集团。"
+    ],
+    [
+      "2024",
+      "阿波罗与花旗公布合作安排，拓展私人信贷。"
+    ]
+  ],
+  "works": [
+    [
+      "Athene 合并",
+      "将资产管理和退休服务的长期合作转为同一上市集团内部协作。"
+    ],
+    [
+      "Penn Wharton Budget Model",
+      "提供初始资金并参与发展面向公共政策研究的预算模型。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "阿波罗集团领导层履历",
+      "url": "https://www.apollo.com/aboutus/leadership-and-people/marc-rowan"
+    },
+    {
+      "title": "阿波罗公司沿革",
+      "url": "https://www.apollo.com/institutional/aboutus/apollo-history"
+    },
+    {
+      "title": "阿波罗与雅典娜合并公告",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2022/01/apollo-completes-merger-with-athene-and-finalizes-key-governance-enhancements-120051006"
+    },
+    {
+      "title": "阿波罗管理层公告",
+      "url": "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing"
+    }
+  ],
+  "photo": null,
+  "slug": "marc-rowan",
+  "credit": {
+    "url": "https://www.apollo.com/adobe/dynamicmedia/deliver/dm-aid--8a36d9fc-947e-459f-a243-7dbe3a36dd2a/marc-rowan.png?width=767&quality=85",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    188
+  ]
+}

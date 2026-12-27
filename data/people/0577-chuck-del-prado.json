@@ -1,0 +1,292 @@
+{
+  "slug": "chuck-del-prado",
+  "name": "Chuck del Prado",
+  "zh": "查克·德尔普拉多",
+  "role": "2008 至 2020 年任 CEO，负责业务重组和沉积设备商业扩张。",
+  "org": "ASM International",
+  "orgZh": "先域",
+  "field": "薄膜沉积设备",
+  "hub": "阿尔梅勒",
+  "summary": "查克·德尔普拉多从 IBM 的大客户管理转向光刻机销售和制造。接任家族企业 ASM 的 CEO 前，他在美国负责外延设备以及用于晶体管和电容器的原子层沉积产品，从研发到生产、售后都在任内职责之中。",
+  "oids": [
+    222,
+    17,
+    218
+  ],
+  "other": [
+    "IBM",
+    "ASML"
+  ],
+  "sources": [
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "Microsoft Word - E0522.DOC",
+      "url": "https://www.asmpt.com/site/assets/files/60914/29_apr_appointment_of_non-executive_director.pdf#page=1"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "ASM INTERNATIONAL N.V. ANNOUNCES NEW CEO (2004465) | ASM",
+      "url": "https://www.asm.com/press-releases/asm-international-nv-announces-new-ceo-2004465"
+    },
+    {
+      "title": "ASM INTERNATIONAL N.V. ANNOUNCES THE RETIREMENT OF CEO CHUCK DEL PRADO (1922212) | ASM",
+      "url": "https://www.asm.com/press-releases/asm-international-nv-announces-the-retirement-of-ceo-chuck-del-prado-1922212"
+    },
+    {
+      "title": "Our story | ASM",
+      "url": "https://www.asm.com/our-company/our-story"
+    },
+    {
+      "title": "Annual Report 2025 text",
+      "url": "https://www.asm.com/media/3skhiimk/asm-2025-annual-report.pdf#page=12"
+    },
+    {
+      "title": "Annual Report 2024 text",
+      "url": "https://www.asm.com/media/3xuppljv/annual-report-2024-asm-final.pdf#page=10"
+    },
+    {
+      "title": "Hichem M'Saad | ASM",
+      "url": "https://www.asm.com/investors/corporate-governance-principles/hichem-msaad"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "ASM International appoints Frans van Houten as temporary advisor",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312509058245/dex991.htm"
+    },
+    {
+      "title": "Stichting Hanarth Fonds - About Arthur del Prado",
+      "url": "https://www.hanarthfonds.nl/en/about-arthur-del-prado"
+    },
+    {
+      "title": "ASMI Statutory annual report 2016",
+      "url": "https://www.asm.com/media/xeloot2f/2016_statutory_annual_report.pdf#page=5"
+    },
+    {
+      "title": "ASM · 2026 年第三季度报告",
+      "url": "https://www.asm.com/media/bebbzlnv/20261027-asm-reports-third-quarter-2026-results.pdf#page=1"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "Making EUV: from lab to fab – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab"
+    },
+    {
+      "title": "TWINSCAN EXE:5000 - EUV lithography systems | ASML",
+      "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000"
+    },
+    {
+      "title": "Christophe Fouquet, ASML’s new CEO – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "ASML · 2026 年股东大会材料",
+      "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+    },
+    {
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+    },
+    {
+      "title": "Martin van den Brink – ASML Fellows | Shaping the semiconductor industry",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink"
+    },
+    {
+      "title": "Supervisory Board | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/governance/supervisory-board"
+    },
+    {
+      "title": "ASML discloses 2026 AGM results | Wed, 04/22/2026 - 07:00",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-discloses-2026-agm-results"
+    },
+    {
+      "title": "ASML · 2026 年第三季度报告",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+    }
+  ],
+  "timeline": [
+    [
+      "1989–1996",
+      "在 IBM 荷兰公司从事销售和全球客户管理。"
+    ],
+    [
+      "1996–2001",
+      "在阿斯麦荷兰和台湾团队从事销售、制造管理。"
+    ],
+    [
+      "2001",
+      "加入 ASM 欧洲，负责市场、销售与服务。"
+    ],
+    [
+      "2003",
+      "主持 ASM 美国业务，同时承担外延和部分沉积产品的全球管理职责。"
+    ],
+    [
+      "2006",
+      "进入管理委员会。"
+    ],
+    [
+      "2008–2020",
+      "接替父亲任首席执行官，卸任后由本杰明·卢接棒。"
+    ]
+  ],
+  "works": [
+    [
+      "晶圆设备",
+      "将美国客户的制程要求带回设备研发、生产和服务团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2007 · 履历档案",
+      "title": "Chuck del Prado Appointed New CEO of ASM International",
+      "desc": "接班公告列明他负责的美国市场、产品和全球研发范围。",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "荷兰特文特大学理学硕士，学习工业工程、计算机科学与技术管理。",
+  "headline": "ASM 前总裁兼 CEO",
+  "direct": 5
+}

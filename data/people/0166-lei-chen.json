@@ -1,0 +1,582 @@
+{
+  "slug": "lei-chen",
+  "name": "Lei Chen",
+  "zh": "陈磊",
+  "role": "创始团队成员，曾任首席技术官，2020 年接任 CEO，2021 年接任董事长，2025 年底转任联席董事长兼联席 CEO。",
+  "org": "PDD Holdings",
+  "orgZh": "拼多多集团",
+  "field": "电子商务",
+  "hub": "上海 · 都柏林",
+  "summary": "陈磊与黄峥在威斯康星大学麦迪逊分校合作研究数据挖掘，后来又在欧酷网、游戏工作室和拼多多共事。做过多年技术负责人后，他接手 CEO 和董事长职责。赵佳臻加入最高管理层后，两人共同负责公司经营与供应链投资。",
+  "oids": [
+    300,
+    17,
+    25,
+    104
+  ],
+  "other": [
+    "IBM",
+    "Google",
+    "Yahoo"
+  ],
+  "sources": [
+    {
+      "title": "关于我们 - 拼多多",
+      "url": "https://www.yangkeduo.com/home/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Management | PDD Holdings",
+      "url": "https://investor.pddholdings.com/corporate-governance/management"
+    },
+    {
+      "title": "UW-Madison Database Group",
+      "url": "https://database.cs.wisc.edu/people.html"
+    },
+    {
+      "title": "Lei Chen",
+      "url": "https://stats.ioinformatics.org/people/1330"
+    },
+    {
+      "title": "拼多多换帅 黄峥选了个“克隆版”的自己接班？|拼多多|黄峥|陈磊_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/2021-03-18/doc-ikkntiam5034807.shtml"
+    },
+    {
+      "title": "Cost-Based Labeling of Groups of Mass Spectra · SIGMOD 2004",
+      "url": "https://doi.org/10.1145/1007568.1007589"
+    },
+    {
+      "title": "University of Wisconsin – Madison",
+      "url": "https://research.cs.wisc.edu/EDAM/SpectrumTR.pdf#page=1"
+    },
+    {
+      "title": "PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results | PDD Holdings",
+      "url": "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/"
+    },
+    {
+      "title": "PDD Holdings Inc._December 31, 2024",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000141057825000951/pdd-20241231x20f.htm"
+    },
+    {
+      "title": "Exhibit 99.2",
+      "url": "https://investor.pddholdings.com/static-files/9f447dfc-af0a-4f30-a023-21710fd23673#page=20"
+    },
+    {
+      "title": "2021 Letter to Shareholders",
+      "url": "https://investor.pddholdings.com/static-files/30823826-a8c8-4fce-95b0-ee3b2f6e557e#page=1"
+    },
+    {
+      "title": "Jiazhen Zhao | Board Member,Management | PDD Holdings",
+      "url": "https://investor.pddholdings.com/board-member-management/jiazhen-zhao"
+    },
+    {
+      "title": "Notice of Effectiveness",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/999999999518001883/xslEFFECTX01/primary_doc.xml"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "黄峥致公司全员信：拼多多的一小步",
+      "url": "https://www.yangkeduo.com/home/static/pdf/letter-pinduoduo-staff-another-baby-step-pinduoduo.pdf#page=1"
+    },
+    {
+      "title": "Pinduoduo Announces Fourth Quarter 2021 and Fiscal Year 2021 Unaudited Financial Results | P…",
+      "url": "https://investor.pddholdings.com/news-releases/news-release-details/pinduoduo-announces-fourth-quarter-2021-and-fiscal-year-2021/"
+    },
+    {
+      "title": "拼多多赵佳臻：品牌自营业务将长期投入，即时零售与核心业务协同有限 | 每经网",
+      "url": "https://www.nbd.com.cn/articles/2026-08-24/4553345.html"
+    },
+    {
+      "title": "泥土地长出的“冬枣”——拼多多新任联席CEO赵佳臻其人 | 每经网",
+      "url": "https://www.nbd.com.cn/articles/2023-04-04/2746509.html"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    },
+    {
+      "title": "Yahoo! celebrates 20th anniversary",
+      "url": "https://www.yahoo.com/news/20-years-of-yahoo-slideshow.html"
+    },
+    {
+      "title": "Yahoo's evolution from rising to fading internet star",
+      "url": "https://finance.yahoo.com/news/yahoos-evolution-rising-fading-internet-123716562.html"
+    },
+    {
+      "title": "Yahoo",
+      "url": "https://en.wikipedia.org/wiki/Yahoo"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo"
+    },
+    {
+      "title": "第1章 创新融资与创业融资概述",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/089056-01.pdf#page=14"
+    },
+    {
+      "title": "What I Worked On",
+      "url": "https://www.paulgraham.com/worked.html"
+    },
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Spotify - Governance - Board of Directors - Person Details",
+      "url": "https://investors.spotify.com/governance/board-of-directors/person-details/default.aspx?ItemId=269eb6a7-bdf2-464f-a487-da0b23788c32"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Abstract/Bio",
+      "url": "https://web.stanford.edu/class/ee380/Abstracts/090401.html"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people/"
+    },
+    {
+      "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "title": "美国证券交易委员会存档 · 雅虎对阿里巴巴持股及出售营业资产",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312517376583/d467311d4033.pdf#page=4"
+    },
+    {
+      "title": "美国证券交易委员会与雅虎 · 雅虎中国交易会计问询",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000000000006042293/filename1.pdf#page=2"
+    },
+    {
+      "title": "2018 Annual Report",
+      "url": "https://www.verizon.com/about/sites/default/files/2018-Verizon-Annual-Report-Financial-Section.pdf#page=63"
+    },
+    {
+      "title": "Yahoo announces the acquisition of Artifact, the news discovery platform created by Instagra…",
+      "url": "https://unified.www.yahooinc.com/press/yahoo-announces-the-acquisition-of-artifact-the-news-discovery-platform-created-by-instagram-cofounders-kevin-systrom-and-mike-krieger"
+    },
+    {
+      "title": "Introducing Yahoo Scout, a New AI Answer Engine | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo",
+      "url": "https://www.apollo.com/institutional/insights-news/pressreleases/2021/09/apollo-funds-complete-acquisition-of-yahoo-161530593"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "代表中国参加国际信息学奥林匹克竞赛，获得金牌。"
+    ],
+    [
+      "2004",
+      "与黄峥、拉马克里希南合著的质谱数据研究列入 SIGMOD 会议。"
+    ],
+    [
+      "2007",
+      "在威斯康星大学麦迪逊分校完成博士研究，回国加入欧酷网。在美期间曾在谷歌、雅虎与 IBM 实习。"
+    ],
+    [
+      "2011",
+      "任新游地工作室技术负责人。"
+    ],
+    [
+      "2015",
+      "参与创办拼多多，带队建设平台技术体系。"
+    ],
+    [
+      "2016至2020",
+      "按公司向美国证监会披露的任期担任 CTO。"
+    ],
+    [
+      "2020.07",
+      "接任 CEO，次年 3 月接任董事长。"
+    ],
+    [
+      "2023.04",
+      "与赵佳臻共同担任 CEO。"
+    ],
+    [
+      "2025.12",
+      "转为联席董事长兼联席 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "从质谱到数据挖掘",
+      "传感器能在短时间产生大量质谱。研究者需要在存在噪声与未知物质时，为一个或一组样本推测成分，再估计标注结果的可靠程度。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2004 · SIGMOD",
+      "title": "Cost-Based Labeling of Groups of Mass Spectra",
+      "desc": "陈磊、黄峥与拉马克里希南合著的论文，研究如何高效地为成组质谱推断共有成分。",
+      "url": "https://doi.org/10.1145/1007568.1007589",
+      "together": [
+        "colin-huang"
+      ]
+    },
+    {
+      "type": "技术报告 · 威斯康星大学",
+      "title": "Mass Spectrum Labeling · Theory and Practice",
+      "desc": "当样本中含有未知成分和噪声时，怎样衡量不同物质标注方案的质量。",
+      "url": "https://research.cs.wisc.edu/EDAM/SpectrumTR.pdf#page=1",
+      "together": [
+        "colin-huang"
+      ]
+    },
+    {
+      "type": "2026 · 三季报",
+      "title": "拼多多的供应链投入",
+      "desc": "公司在第三季度公告中分别记录两位联席 CEO 对商家支持和供应链投资的说明。",
+      "url": "https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/",
+      "together": [
+        "jiazhen-zhao"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "清华大学计算机科学学士，威斯康星大学麦迪逊分校计算机科学博士，导师为拉古·拉马克里希南。",
+  "headline": "拼多多集团联席董事长兼联席 CEO",
+  "direct": 9
+}

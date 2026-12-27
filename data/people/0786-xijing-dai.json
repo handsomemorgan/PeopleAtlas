@@ -1,0 +1,119 @@
+{
+  "slug": "xijing-dai",
+  "name": "Xijing Dai",
+  "zh": "Xijing Dai",
+  "role": "联合创始人兼技术负责人，又名 Jacob Dai。从早期产品选择到跨境支付平台建设，负责工程团队与技术架构。",
+  "org": "Airwallex",
+  "orgZh": "空中云汇",
+  "field": "跨境支付",
+  "hub": "墨尔本 · 旧金山",
+  "summary": "Xijing Dai 也以 Jacob Dai 的名字出现在公司资料中。他和杰克·张在大学实验室里结识，经常为同一道题尝试不同解法。后来张提议做线下收款设备，戴对方案提出疑问，两人最终把精力转向了跨境付款。",
+  "oids": [
+    289
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jack Zhang – Finding success in the pursuit of happiness",
+      "url": "https://www.unimelb.edu.au/alumni/stay-connected/news-and-stories/jack-zhang-finding-success"
+    },
+    {
+      "title": "Airwallex Cofounder Lucy Liu Touts Fintech Unicorn’s Prospects Despite Downturn In Tech Sector",
+      "url": "https://www.forbes.com/sites/johnkang/2022/12/06/airwallex-cofounder-lucy-liu-touts-fintech-unicorns-prospects-despite-downturn-in-tech-sector/"
+    },
+    {
+      "title": "Why join the Airwallex Engineering Team? - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/why-join-the-airwallex-engineering-team/"
+    },
+    {
+      "title": "The Unrelenting Ambition of Airwallex - by Mario Gabriele",
+      "url": "https://www.generalist.com/p/airwallex"
+    },
+    {
+      "title": "Venture capital announcement marks huge strides for Airwallex",
+      "url": "https://eng.unimelb.edu.au/ingenium/venture-capital-announcement-marks-huge-strides-for-airwallex"
+    },
+    {
+      "title": "Who We Are | Airwallex",
+      "url": "https://www.airwallex.com/global/who-we-are"
+    },
+    {
+      "title": "Manifesto & Values | Airwallex HK",
+      "url": "https://www.airwallex.com/en-hk/manifesto-and-values"
+    },
+    {
+      "title": "就在刚刚，融资3亿美元！4个墨尔本大学校友，干出62亿美元独角兽|美元|跨境支付|墨尔本大学_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2025-05-22/doc-inexiptz2682650.shtml"
+    },
+    {
+      "title": "Airwallex联合创始人兼总裁刘月婷：说说她真实的创业故事 - 快出海",
+      "url": "https://www.kchuhai.com/report/view-9032.html"
+    },
+    {
+      "title": "Airwallex Confirmed as Latest Fintech Unicorn Following Series C | Airwallex",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-unicorn-series-C-DST-100m"
+    },
+    {
+      "title": "Airwallex raises $300 million at a $6.2 billion valuation to build the future of global banking",
+      "url": "https://www.airwallex.com/newsroom/airwallex-raises-usd300-million-at-a-usd6-2-billion-valuation-to-build-the"
+    },
+    {
+      "title": "The Airwallex Equity Advantage: Growth, Stability, and Upside - Airwallex Careers",
+      "url": "https://careers.airwallex.com/blog/the-airwallex-equity/"
+    },
+    {
+      "title": "Airwallex secures $320 million in Series H funding, valuation hits $11 billion",
+      "url": "https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion"
+    },
+    {
+      "title": "Lucy Liu and Airwallex: The Making of a $10 Billion Powerhouse",
+      "url": "https://www.forbes.com.au/covers/magazine/airwallex-lucy-liu-on-building-a-10-billion-powerhouse/"
+    },
+    {
+      "title": "Jack Zhang Net Worth (Live) | Forbes Australia",
+      "url": "https://www.forbes.com.au/profile/jack-zhang/"
+    },
+    {
+      "title": "Airwallex raises $330M Series G at $8B valuation, establishes San Francisco as dual global h…",
+      "url": "https://www.airwallex.com/global/newsroom/awx-raises-usd330m-series-g-at-usd8b-valuation-establishes-sf-as-dual-global-hq"
+    }
+  ],
+  "timeline": [
+    [
+      "求学时期",
+      "在墨尔本大学攻读软件工程，与杰克·张相识。"
+    ],
+    [
+      "早期",
+      "进入在线支付初创企业，后在中国参与人工智能与智能音箱项目。"
+    ],
+    [
+      "2015",
+      "加入空中云汇创始团队，担任首席技术官。"
+    ],
+    [
+      "业务扩展期",
+      "负责金融基础设施和应用开发，团队的本地付款网络逐步覆盖多个国家。"
+    ]
+  ],
+  "works": [
+    [
+      "本地清算网络",
+      "对客户而言，产品是一次付款。对工程团队而言，背后还需要连接不同国家的银行和本地转账网络，维护每笔交易的状态。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工程团队 · Airwallex",
+      "title": "全球付款网络的工程工作",
+      "desc": "戴与同事介绍本地付款网络和多币种管理平台背后的工程任务。",
+      "url": "https://careers.airwallex.com/blog/why-join-the-airwallex-engineering-team/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "墨尔本大学软件工程硕士。",
+  "headline": "Airwallex 联合创始人兼 CTO",
+  "direct": 5
+}

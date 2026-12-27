@@ -1,0 +1,110 @@
+{
+  "slug": "alexis-ohanian",
+  "name": "Alexis Ohanian",
+  "zh": "亚历克西斯·奥哈尼安",
+  "role": "Reddit 联合创始人，与陈嘉兴合作早期投资，后独立创立 Seven Seven Six。",
+  "org": "Initialized Capital",
+  "orgZh": "初始资本",
+  "field": "风险投资",
+  "hub": "旧金山",
+  "summary": "奥哈尼安的第一次创业是 Reddit。他和同伴把新闻及链接的筛选部分交给社区，再用讨论和投票组织用户贡献。转向种子投资后，他又尝试把创始人之间的互助关系组织成基金的长期服务。",
+  "oids": [
+    72
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Alexis Ohanian",
+      "url": "https://members.educause.edu/alexis-ohanian"
+    },
+    {
+      "title": "Reddit Founder Alexis Ohanian to Talk Entrepreneurship, Venture Capital at UVA Darden | Dard…",
+      "url": "https://news.darden.virginia.edu/articles/alexis-ohanian-returns-to-uva"
+    },
+    {
+      "title": "Seven Seven Six — This Is the Starting Line",
+      "url": "https://www.sevensevensix.com/news/this-is-the-starting-line"
+    },
+    {
+      "title": "Initialized · 新任管理合伙人与职责交接",
+      "url": "https://initialized.com/article/3853"
+    },
+    {
+      "title": "Lessons from Coinbase, My $2 Billion Success – View from Initialized",
+      "url": "https://blog.initialized.com/2021/04/lessons-from-coinbase-my-2-billion-success/"
+    },
+    {
+      "title": "About — Initialized",
+      "url": "https://initialized.com/about"
+    },
+    {
+      "title": "Alexis Ohanian is leaving Initialized Capital | TechCrunch",
+      "url": "https://techcrunch.com/2020/06/26/alexis-ohanian-reddit-co-founder-is-leaving-initialized-capital/"
+    },
+    {
+      "title": "Garry Tan is the next president and CEO of Y Combinator",
+      "url": "https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/"
+    },
+    {
+      "title": "Initializing Fund IV – View from Initialized",
+      "url": "https://blog.initialized.com/2018/10/initializing-fund-iv-were-proud-to-announce-that-were/"
+    },
+    {
+      "title": "Announcing Initialized Fund VI — Initialized",
+      "url": "https://initialized.com/article/announcing-initialized-fund-vi"
+    },
+    {
+      "title": "The AI World Requires New Materials — Initialized",
+      "url": "https://initialized.com/article/the-ai-world-requires-new-materials"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "从弗吉尼亚大学毕业，参与创办 Reddit。"
+    ],
+    [
+      "2011",
+      "与陈嘉兴等人合作设立 Initialized。"
+    ],
+    [
+      "2016",
+      "参与第三期基金的筹建。"
+    ],
+    [
+      "2020",
+      "辞去 Reddit 董事职务并离开 Initialized，另建 Seven Seven Six。"
+    ]
+  ],
+  "works": [
+    [
+      "Reddit",
+      "围绕链接分享与讨论建立用户社区。"
+    ],
+    [
+      "Seven",
+      "Seven Six 建立新的早期投资公司，继续为创业团队提供资本和组织支持。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创始人文章 · 776",
+      "title": "从 Reddit 和 Initialized 到新基金",
+      "desc": "本人回顾 2020 年的决定，以及新机构希望如何与创始人合作。",
+      "url": "https://www.sevensevensix.com/news/this-is-the-starting-line",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "弗吉尼亚大学文理学院 2005 届。",
+  "headline": "Reddit 与 Initialized 联合创始人",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2015_-_Day_3_(17205541529).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "TechCrunch"
+  },
+  "pic": "portraits/alexis-ohanian.jpg"
+}

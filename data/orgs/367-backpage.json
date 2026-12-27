@@ -1,0 +1,133 @@
+{
+  "id": 367,
+  "name": "Backpage",
+  "zh": "分类广告平台 Backpage",
+  "other": [],
+  "hub": "abyss",
+  "city": "菲尼克斯",
+  "field": "分类广告",
+  "state": "查封",
+  "until": "2018",
+  "dead": true,
+  "changed": false,
+  "title": "关闭一个广告版块，为什么没能阻止整个平台被查封",
+  "story": "这家分类广告平台与报业有很深的渊源。美国国会调查和刑事案件分别审视了广告审查、违法业务收入和资金流向。网站被查封后，管理者的认罪、部分所有者的陪审团裁决和受害者补偿各有不同的程序，个人罪名不能从整个平台的指控直接推断。",
+  "refs": [
+    {
+      "title": "美国参议院 · 2017 年 Backpage 平台调查报告",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/Backpage%20Report%202017.01.10%20FINAL.pdf#page=46"
+    },
+    {
+      "title": "美国参议院 · 关于 Backpage 广告业务的调查材料",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/PSIActivities115th.pdf#page=89"
+    },
+    {
+      "title": "Office of Public Affairs | Three Owners of Notorious Prostitution Website Backpage Sentenced",
+      "url": "https://www.justice.gov/archives/opa/pr/three-owners-notorious-prostitution-website-backpagecom-sentenced"
+    },
+    {
+      "title": "District of Arizona | Backpage Principals Convicted of $500M Prostitution Enterprises Promot…",
+      "url": "https://www.justice.gov/usao-az/pr/backpage-principals-convicted-500m-prostitution-enterprises-promotion-scheme"
+    },
+    {
+      "title": "美国亚利桑那联邦检察官办公室 · 莱西等人案件进度",
+      "url": "https://www.justice.gov/usao-az/us-v-michael-lacey"
+    },
+    {
+      "title": "Central District of California | Justice Department Agrees to $215 Million Settlement Agreem…",
+      "url": "https://www.justice.gov/usao-cdca/pr/justice-department-agrees-215-million-settlement-agreement-related-assets-internet"
+    },
+    {
+      "title": "美国司法部 · 受害者补偿程序启动公告",
+      "url": "https://www.justice.gov/opa/pr/us-department-justice-announces-compensation-process-victims-trafficked-through-backpagecom"
+    },
+    {
+      "title": "Former Backpage CEO gets three years of probation after testifying at trial about site's sex ads",
+      "url": "https://apnews.com/article/bebc9b7a90154d195ce614c689a70e6c"
+    },
+    {
+      "title": "费勒的代理律所 · 2025 年 9 月量刑记录",
+      "url": "https://hwglaw.com/2025/09/10/hwg-secures-landmark-sentencing-result-in-high-profile-backpage-com-prosecution/"
+    }
+  ],
+  "links": [
+    366,
+    261
+  ],
+  "metric": "2024 年 12 月 · 民事没收和解涉及 2.15 亿美元资产",
+  "cast": [
+    {
+      "slug": "michael-lacey",
+      "kind": "^",
+      "role": "创办人之一。2023 年一项跨境隐匿洗钱罪名被陪审团认定成立，2024 年获刑。"
+    },
+    {
+      "slug": "carl-ferrer",
+      "kind": "^",
+      "role": "原 CEO，2018 年认罪，后来出庭作证，2025 年被判缓刑。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2004",
+      "text": "分类广告网站上线。美国参议院后来在调查报告中追溯了早期业务与纸媒广告之间的联系。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.01",
+      "text": "美国参议院常设调查小组委员会发表调查材料，关注平台处理违法广告的内部流程和外部监督。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2018.04",
+      "text": "美国政府查封网站。原 CEO 卡尔·费勒就合谋便利卖淫活动及洗钱相关事项认罪。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2023.11",
+      "text": "凤凰城联邦陪审团认定迈克尔·莱西一项跨境隐匿洗钱罪名成立。其他被告的定罪内容另有区别。",
+      "refs": [
+        4,
+        3
+      ]
+    },
+    {
+      "date": "2024.08.28",
+      "text": "联邦法院判处莱西五年监禁及三年监督释放。此处列示量刑结果，相关上诉程序另见案件记录。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2024.12.11",
+      "text": "司法部公布涉及 2.15 亿美元资产的民事没收和解协议。没收资产金额与实际发给受害者的金额是不同统计口径。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.07.31",
+      "text": "美国司法部宣布启动补偿申请程序，面向经由该网站广告遭受贩运的受害者。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.09",
+      "text": "对配合调查的原 CEO 费勒，法官判处三年缓刑并要求支付 4 万美元赔偿。",
+      "refs": [
+        8,
+        9
+      ]
+    }
+  ]
+}

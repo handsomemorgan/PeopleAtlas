@@ -1,0 +1,89 @@
+{
+  "slug": "alexandre-cazes",
+  "name": "Alexandre Cazes",
+  "zh": "亚历山大·卡兹",
+  "role": "美国起诉书指称的初代平台经营者。其死亡后案件终止，生前未就此受审。",
+  "org": "AlphaBay",
+  "orgZh": "阿尔法湾（初代）",
+  "field": "非法交易平台",
+  "hub": "跨国案件",
+  "summary": "美国起诉书把亚历山大·卡兹列为初代 AlphaBay 的涉嫌经营者。美国和泰国执法机构在 2017 年采取联合行动。卡兹被捕后在羁押期间死亡，针对他的起诉随后撤销，法庭没有就其个人责任作出定罪判决。",
+  "oids": [
+    259
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+      "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+    },
+    {
+      "title": "Office of Public Affairs | AlphaBay, the Largest Online 'Dark Market,' Shut Down",
+      "url": "https://www.justice.gov/archives/opa/pr/alphabay-largest-online-dark-market-shut-down?type=click"
+    },
+    {
+      "title": "Office of Public Affairs | Colorado Man Sentenced to 11 Years in Prison for Moderating Dispu…",
+      "url": "https://www.justice.gov/archives/opa/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Pleads Guilty to Racketeering Charges Related…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-pleads-guilty-racketeering-charges-related-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Sentenced to 11 Years in Prison for Moderating…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "美国司法部 · 跨国犯罪的资产追缴案例，AlphaBay",
+      "url": "https://www.justice.gov/usao/page/file/1106771/dl#page=110"
+    },
+    {
+      "title": "AlphaBay-Cazes Forfeiture Complaint and Exhibits",
+      "url": "https://www.justice.gov/archives/opa/press-release/file/982821/dl#page=17"
+    }
+  ],
+  "timeline": [
+    [
+      "2014",
+      "据美国检方叙述，初代平台开始运行。"
+    ],
+    [
+      "2017.06",
+      "美国加州东区大陪审团提出起诉。"
+    ],
+    [
+      "2017.07",
+      "泰国警方执行逮捕令。卡兹在羁押期间死亡，美国方面随后撤销对他的指控。"
+    ],
+    [
+      "2020",
+      "另一名被告的量刑公告再次说明卡兹案的撤诉缘由。"
+    ]
+  ],
+  "works": [
+    [
+      "程序终点",
+      "平台查封、资产追缴和被告个人的刑事责任各有独立程序，其他管理人员的认罪无法替代对本人的审判。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 案件说明",
+      "title": "初代 AlphaBay 的不同诉讼结果",
+      "desc": "司法部在赫雷尔案中说明对卡兹撤回起诉的原因。",
+      "url": "https://www.justice.gov/archives/opa/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay",
+      "together": [
+        "bryan-herrell"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "初代 AlphaBay 被指经营者，生前未受审",
+  "direct": 3,
+  "deceased": true
+}

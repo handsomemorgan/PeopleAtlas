@@ -1,0 +1,76 @@
+{
+  "name": "Ren Zhengfei",
+  "zh": "任正非",
+  "hub": "深圳",
+  "org": "Huawei",
+  "orgZh": "华为",
+  "role": "创始人、首席执行官",
+  "field": "通信",
+  "summary": "他在深圳创办华为，从通信交换设备做起，将运营商网络、终端和企业业务推向海外市场。",
+  "education": "就读于重庆建筑工程学院。",
+  "focus": "早年在建筑工程和工程技术岗位工作，后来进入深圳。创业初期面对的是国内交换设备市场，之后通过持续投入研发建立自有通信产品线。公司的管理探索涉及员工持股、研发流程和轮值领导机制。",
+  "timeline": [
+    [
+      "1963",
+      "进入重庆建筑工程学院。"
+    ],
+    [
+      "1974",
+      "加入基建工程兵。"
+    ],
+    [
+      "1987",
+      "在深圳创建华为。"
+    ],
+    [
+      "1988",
+      "开始担任公司总裁。"
+    ],
+    [
+      "1990年代",
+      "推进自研交换机与海外业务。"
+    ]
+  ],
+  "works": [
+    [
+      "C&C08",
+      "华为早期自主研发的大容量数字交换机系列。"
+    ],
+    [
+      "《华为的冬天》",
+      "在快速增长时期提醒组织关注经营风险、人员配置与管理效率。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mr. Ren Zhengfei - Huawei Executives",
+      "url": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei"
+    },
+    {
+      "title": "Company Facts - Huawei",
+      "url": "https://www.huawei.com/en/media-center/company-facts"
+    },
+    {
+      "title": "Huawei 2021 Annual Report",
+      "url": "https://www-file.huawei.com/minisite/media/annual_report/annual_report_2021_en.pdf?version=0401#page=159"
+    }
+  ],
+  "other": [
+    "深圳南油集团"
+  ],
+  "slug": "ren-zhengfei",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ren_Zhengfei_(2016).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/ren-zhengfei.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    86,
+    87
+  ],
+  "photo": null
+}

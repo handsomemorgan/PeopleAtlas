@@ -1,0 +1,106 @@
+{
+  "slug": "koo-in-hwoi",
+  "name": "Koo In-hwoi",
+  "zh": "具仁会",
+  "role": "创办乐喜集团并发展金星社，在家用产品之外开展本土电子制造。",
+  "org": "LG Electronics",
+  "orgZh": "LG 电子",
+  "field": "家电与电子",
+  "hub": "首尔",
+  "summary": "具仁会先从地方商店起步，后来以乐喜乳霜打开化妆品市场。为改善包装和日用品供应，他投资塑料加工。1958 年创办金星社后，集团又从日用品走向收音机、电视等电子产品。",
+  "oids": [
+    244
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "品牌故事 | LG中国官网",
+      "url": "https://www.lg.com/cn/about-lg/brand-story"
+    },
+    {
+      "title": "《英才》杂志：LG三代人的变革_业界_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/it/2010-11-11/15284855206.shtml"
+    },
+    {
+      "title": "2.主要系列会社に関する事項",
+      "url": "https://www.jetro.go.jp/ext_images/world/asia/kr/ip/tab1/20130927.pdf#page=101"
+    },
+    {
+      "title": "LG - Koo In-hwoi",
+      "url": "https://www.chosun.com/english/companies-info-en/2024/02/28/MT3PCQPWR5ASHCMKE6CPLD7OEA/"
+    },
+    {
+      "title": "CI | About LG | LG",
+      "url": "https://m.lg.co.kr/about/ci/story"
+    },
+    {
+      "title": "Company history | LG Global",
+      "url": "https://www.lg.com/global/about-lg/company-history/"
+    },
+    {
+      "title": "LG to Close Mobile Phone Business Worldwide | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-to-close-mobile-phone-business-worldwide/"
+    },
+    {
+      "title": "LG Announces Organizational Changes for 2026 | LG Global",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-announces-organizational-changes-for-2026/"
+    },
+    {
+      "title": "Corporate information | LG Global",
+      "url": "https://www.lg.com/global/about-lg/corporate-information/"
+    },
+    {
+      "title": "LG 电子 · 2026 年第三季度业绩",
+      "url": "https://www.lge.co.kr/story/newsroom/236225"
+    }
+  ],
+  "timeline": [
+    [
+      "1931",
+      "在韩国晋州开办商店。"
+    ],
+    [
+      "1947",
+      "参与创办乐喜化学工业，生产化妆品。"
+    ],
+    [
+      "1958",
+      "创办金星社，即 LG 电子前身。"
+    ],
+    [
+      "1959",
+      "金星社推出韩国国产收音机。"
+    ],
+    [
+      "1966",
+      "金星社生产韩国国产电视机。"
+    ]
+  ],
+  "works": [
+    [
+      "消费品制造",
+      "乐喜与金星两条产品线后来成为 LG 品牌的历史来源。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "品牌档案 · LG",
+      "title": "LG 品牌与名称的起源",
+      "desc": "从乐喜乳霜和金星收音机追溯两条制造业务的起点。",
+      "url": "https://m.lg.co.kr/about/ci/story",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "乐喜化学与金星社创办人",
+  "direct": 6,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Koo_In-Hwoi.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "LG전자"
+  },
+  "pic": "portraits/koo-in-hwoi.jpg"
+}

@@ -1,0 +1,142 @@
+{
+  "id": 232,
+  "name": "Zerodha",
+  "zh": "印度线上券商",
+  "other": [],
+  "hub": "india",
+  "city": "班加罗尔",
+  "field": "证券经纪",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一笔订单的成本和订单金额成正比吗",
+  "story": "卡马特兄弟认为，经纪商处理一笔大订单所需的技术成本不一定按成交金额同步增加。Zerodha 尝试以按单限价的方式收费，再对股票交割类投资免收经纪佣金。要让这种定价成立，公司必须用自建交易终端和后台系统服务更多客户。",
+  "refs": [
+    {
+      "title": "Our company, history, and the people behind it",
+      "url": "https://www.zerodha.com/about/"
+    },
+    {
+      "title": "Our 10th anniversary and the future – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/our-10th-anniversary-and-the-future"
+    },
+    {
+      "title": "Zerodha going Zero brokerage – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage"
+    },
+    {
+      "title": "Introduction - Pi – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introduction-to-pi"
+    },
+    {
+      "title": "Zerodha brokerage charges, fees & taxes on trading and investing",
+      "url": "https://www.zerodha.com/charges"
+    },
+    {
+      "title": "Kite - Introduction – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/kite/kite-introduction"
+    },
+    {
+      "title": "16 years of Zerodha: Fresh enthusiasm – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/business-updates/16-years-of-zerodha-fresh-enthusiasm"
+    },
+    {
+      "title": "Introducing Zerodha Fund House – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introducing-zerodha-fund-house"
+    },
+    {
+      "title": "Introducing Coin - our Direct Mutual Fund Platform – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/coin/introducing-coin-our-direct-mutual-fund-platform"
+    }
+  ],
+  "links": [
+    309,
+    233,
+    315
+  ],
+  "metric": "2015 年 12 月 · 股票交割交易免经纪佣金",
+  "cast": [
+    {
+      "slug": "nithin-kamath",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，负责经纪业务、产品定价和客户教育。"
+    },
+    {
+      "slug": "nikhil-kamath",
+      "kind": "*",
+      "role": "联合创始人，早年从事交易，参与财务、投资和经营管理。"
+    },
+    {
+      "slug": "kailash-nadh",
+      "kind": "+",
+      "role": "技术负责人，参与组织交易、账户及投资工具的内部开发。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "8 月 15 日开始提供交易服务，团队主要依靠经营收入发展。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "团队同时推进桌面软件 Pi 和网页交易平台 Kite 的开发。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2015年9月",
+      "text": "推出浏览器交易界面 Kite 的测试版本，整合图表和账户报告。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2015年12月",
+      "text": "股票交割类投资开始免经纪佣金，其他交易费用仍按类别收取。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017.03",
+      "text": "上线 Coin，让个人客户通过券商账户直接购买共同基金。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "公司在十周年回顾中解释，自建技术和客户教育怎样支撑低佣金模式。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023.10",
+      "text": "与投资平台 smallcase 合资的 Zerodha Fund House 正式推出，业务从销售基金延伸到管理产品。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2024.12",
+      "text": "开办保证金融资业务，客户可向券商借入部分购股资金，按使用期限支付利息。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "卡马特在十六周年回顾中披露，保证金融资业务已占公司收入约一成。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

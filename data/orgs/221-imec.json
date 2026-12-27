@@ -1,0 +1,134 @@
+{
+  "id": 221,
+  "name": "imec",
+  "zh": "比利时微电子研究中心",
+  "other": [],
+  "hub": "europe",
+  "city": "鲁汶",
+  "field": "半导体联合研发",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "竞争对手为什么会共用一条试验线",
+  "story": "先进工艺还没有量产收入时，单独建线验证光刻胶、掩模和刻蚀条件代价高昂。imec 把设备商、材料商和芯片厂带入同一套研究设施，先解决量产前的共性问题。晶圆厂再把实验结果带回自己的生产线，分别优化产品与良率。",
+  "refs": [
+    {
+      "title": "A look back at imec's forty-year microchip odyssey | imec",
+      "url": "https://www.imec-int.com/en/articles/extremely-small-profoundly-big-imecs-forty-year-microchip-odyssey"
+    },
+    {
+      "title": "History | imec",
+      "url": "https://www.imec-int.com/en/about-imec/history"
+    },
+    {
+      "title": "Infrastructure: semiconductor cleanrooms and labs | imec",
+      "url": "https://www.imec-int.com/en/infrastructure"
+    },
+    {
+      "title": "Luc Van den hove reflects on his journey to imec CEO | imec",
+      "url": "https://www.imec-int.com/en/articles/lab-leadership-luc-van-den-hove-reflects-remarkable-journey-researcher-imec-ceo"
+    },
+    {
+      "title": "Imec demonstrates logic and DRAM structures using High NA | imec",
+      "url": "https://www.imec-int.com/en/press/imec-demonstrates-logic-and-dram-structures-using-high-na-euv-lithography"
+    },
+    {
+      "title": "Leadership Transition at imec | imec",
+      "url": "https://www.imec-int.com/en/press/leadership-transition-imec-luc-van-den-hove-becomes-chairman-patrick-vandenameele-appointed"
+    },
+    {
+      "title": "imec · 欧洲 NanoIC 试验线启用",
+      "url": "https://www.imec-int.com/en/press/imec-inaugurates-nanoic-pilot-line-accelerating-innovation-sub-2nm-systems-chip"
+    }
+  ],
+  "links": [
+    218,
+    223,
+    222,
+    38,
+    54,
+    40
+  ],
+  "metric": "高数值孔径试验 · 打印 19 纳米间距逻辑图形",
+  "cast": [
+    {
+      "slug": "roger-van-overstraeten",
+      "kind": "!",
+      "role": "创始人，将大学半导体团队发展为独立的联合研发中心。"
+    },
+    {
+      "slug": "gilbert-declerck",
+      "kind": "^",
+      "role": "1999 至 2009 年任 CEO，推进国际合作和研究设施建设。"
+    },
+    {
+      "slug": "luc-van-den-hove",
+      "kind": "*",
+      "role": "从微图形化研究走向中心管理，长期推动先进工艺联合研发，2026 年由 CEO 转任董事长。"
+    },
+    {
+      "slug": "patrick-vandenameele",
+      "kind": "*",
+      "role": "从技术战略与产业合作岗位接任 CEO，负责新一阶段研究计划。"
+    },
+    {
+      "slug": "steven-scheer",
+      "kind": "+",
+      "role": "负责相关计算系统与工艺微缩研究，参与高数值孔径光刻验证。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1984",
+      "text": "源自鲁汶大学研究团队的独立机构成立，罗杰·范奥弗斯特拉滕担任创始负责人。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "吉尔伯特·德克莱克接任，将研究合作扩展至更广泛的国际半导体企业。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2005",
+      "text": "与荷兰 TNO 在埃因霍温建立 Holst Centre，扩展柔性电子和传感技术。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "吕克·范登霍夫接掌中心，推动更大规模的联合研发。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "与 ASML 等伙伴验证高数值孔径极紫外曝光，在一次曝光中打印逻辑和 DRAM 试验图形。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "在鲁汶启用新增的 2,000 平方米洁净室，推进欧洲 NanoIC 试验线。研究团队可在此使用高数值孔径 EUV 光刻设备。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "4 月，帕特里克·范德纳梅尔接任 CEO，承接下一代试验设施与研发计划。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

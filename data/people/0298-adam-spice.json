@@ -1,0 +1,205 @@
+{
+  "slug": "adam-spice",
+  "name": "Adam Spice",
+  "zh": "亚当·斯派斯",
+  "role": "担任首席财务官，负责发射业务扩张、资本市场和新火箭开发阶段的财务安排。",
+  "org": "Rocket Lab",
+  "orgZh": "火箭实验室",
+  "field": "商业航天",
+  "hub": "奥克兰 · 长滩",
+  "summary": "斯派斯在半导体行业做了二十多年财务和运营工作，从英特尔的财务经理做到上市芯片公司的财务负责人。加入 Rocket Lab 时，Electron 刚实现首次入轨。他面对的支出既有持续发射的生产成本，也有下一代火箭在首飞前多年的研发投入。",
+  "oids": [
+    346,
+    54
+  ],
+  "other": [
+    "Intel"
+  ],
+  "sources": [
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Rocket Lab appoints Adam Spice as Chief Financial Officer | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度业绩与发射合同",
+      "url": "https://investors.rocketlabcorp.com/node/13486/pdf#page=1"
+    },
+    {
+      "title": "Rocket Lab Celebrates Rich Ten-Year History | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/"
+    },
+    {
+      "title": "Rocket Lab successfully reaches orbit and deploys payloads | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/"
+    },
+    {
+      "title": "ROCKET LAB PRESS KIT",
+      "url": "https://rocketlabcorp.com/assets/Uploads/Its-Business-Time-Press-Kit6.pdf#page=5"
+    },
+    {
+      "title": "Rocket Lab Completes Merger with Vector Acquisition Corporation to Become Publicly Traded En…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-merger-vector-acquisition-corporation"
+    },
+    {
+      "title": "Form 10-K/A for Rocket LAB USA INC filed 04/30/2025",
+      "url": "https://investors.rocketlabcorp.com/static-files/4d074799-ba33-4605-8048-18af0223ace6#page=4"
+    },
+    {
+      "title": "Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing | Wed, 10…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
+    },
+    {
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone | Ro…",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度 10-Q 报告",
+      "url": "https://investors.rocketlabcorp.com/static-files/e7184018-2d30-4ec7-afed-7ed8659bd281#page=38"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 | Mon, 1…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and"
+    },
+    {
+      "title": "Rocket Lab USA Poised to Change the Space Industry | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-usa-poised-to-change-the-space-industry/"
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "1996–2000",
+      "在英特尔任财务经理。"
+    ],
+    [
+      "2000–2009",
+      "在博通担任财务、运营和企业发展职务。"
+    ],
+    [
+      "2009–2010",
+      "任无晶圆厂芯片企业 Symwave 首席财务官，直至公司被收购。"
+    ],
+    [
+      "2011–2018",
+      "任 MaxLinear 副总裁兼首席财务官。"
+    ],
+    [
+      "2018.05",
+      "就任 Rocket Lab 首席财务官。"
+    ]
+  ],
+  "works": [
+    [
+      "MaxLinear",
+      "加入前一年公司营收约 7,000 万美元，2017 年已达到 4.21 亿美元。"
+    ],
+    [
+      "航天财务",
+      "Rocket Lab 的季度报告把已确认收入、尚待交付的合同和经营现金流分别列出，可以据此观察新火箭开发期间的资金需求。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 季报",
+      "title": "Rocket Lab 第三季度经营情况",
+      "desc": "结合当季营收、未来发射订单和现金流，区分订单承诺与当期业绩。",
+      "url": "https://investors.rocketlabcorp.com/node/13486/pdf#page=1",
+      "together": [
+        "peter-beck"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "杨百翰大学工商管理学士，得克萨斯大学奥斯汀分校 MBA。",
+  "focus": "半导体与航天企业财务",
+  "headline": "Rocket Lab 首席财务官",
+  "direct": 3
+}

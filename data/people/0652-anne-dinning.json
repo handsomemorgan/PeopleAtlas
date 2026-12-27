@@ -1,0 +1,123 @@
+{
+  "slug": "anne-dinning",
+  "name": "Anne Dinning",
+  "zh": "安妮·丁宁",
+  "role": "曾负责投资与业务发展，作为执行委员会成员参与集团经营和战略决策。",
+  "org": "D. E. Shaw",
+  "orgZh": "德劭集团",
+  "field": "量化投资",
+  "hub": "纽约",
+  "summary": "丁宁读的是计算机科学，加入德劭后先做量化策略研究，再负责资产管理和国际经纪业务。她后来进入执行委员会，与其他负责人共同管理公司，参与资金配置、业务发展和组织决策。",
+  "oids": [
+    174
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Anne Dinning, Managing Director of D. E. Shaw & Co., L.P. - MIT EECS",
+      "url": "https://www.eecs.mit.edu/community-equity/thriving-stars-at-eecs/meet-our-advisory-board/anne-dinning-managing-director-of-d-e-shaw/"
+    },
+    {
+      "title": "Anne Dinning-Michael Wolf Endowed Regental Fellowship",
+      "url": "https://lazowska.cs.washington.edu/CSE_luncheon_2012_FINALa.pdf#page=13"
+    },
+    {
+      "title": "Who We Are – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are"
+    },
+    {
+      "title": "What We Do - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do/entrepreneurship"
+    },
+    {
+      "title": "D.E. Shaw Explains BofA Loss / Fund's plan similar to Long-Term Capital's",
+      "url": "https://www.sfgate.com/business/article/D-E-Shaw-Explains-BofA-Loss-Fund-s-plan-2984441.php"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/core-principles"
+    },
+    {
+      "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+      "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    },
+    {
+      "title": "D. E. Shaw Research: Core Technologies",
+      "url": "https://www.deshawresearch.com/technology.html"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Bezos, Jeff 1964– | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/bezos-jeff-1964"
+    },
+    {
+      "title": "The D. E. Shaw Group Approved for Private Fund Management License in China",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-approved-for-private-fund-management-license-in-china-300832475.html"
+    },
+    {
+      "title": "The D. E. Shaw Group Raises Combined $1.1 Billion for Two New Funds Focused on Private Marke…",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-raises-combined-1-1-billion-for-two-new-funds-focused-on-private-market-opportunities-301746589.html"
+    },
+    {
+      "title": "德劭 · 第六期 Alkali 信贷基金",
+      "url": "https://qa.deshaw.com/assets/articles/D_E_Shaw_Group_Alkali_Fund_VI.pdf#page=1"
+    },
+    {
+      "title": "What We Do – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do"
+    }
+  ],
+  "timeline": [
+    [
+      "1990",
+      "取得博士学位后加入德劭，研究量化投资策略。"
+    ],
+    [
+      "1995—1999",
+      "负责公司全球资产管理业务。"
+    ],
+    [
+      "1996",
+      "同时负责设在伦敦的国际经纪业务。"
+    ],
+    [
+      "2006",
+      "获 100 Women in Hedge Funds 行业领导力奖。"
+    ],
+    [
+      "后续",
+      "担任董事总经理和执行委员会成员。"
+    ]
+  ],
+  "works": [
+    [
+      "投资研究",
+      "早期从事量化模型与策略开发。"
+    ],
+    [
+      "管理职责",
+      "从资产管理业务负责人转向公司层面的联合决策。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "学术讲座 · 麻省理工学院",
+      "title": "Anne Dinning 的研究与管理经历",
+      "desc": "从计算机科学博士项目到量化投资与联合经营的职业路径。",
+      "url": "https://www.eecs.mit.edu/community-equity/thriving-stars-at-eecs/meet-our-advisory-board/anne-dinning-managing-director-of-d-e-shaw/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "华盛顿大学计算机科学学士，纽约大学库朗数学科学研究所计算机科学博士。",
+  "headline": "D. E. Shaw 董事总经理、执行委员会成员",
+  "direct": 2
+}

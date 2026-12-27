@@ -1,0 +1,124 @@
+{
+  "slug": "lee-kuan-yew",
+  "name": "Lee Kuan Yew",
+  "zh": "李光耀",
+  "role": "推动设立 GIC 并出任首任主席，支持国家储备的长期管理。",
+  "org": "GIC",
+  "orgZh": "新加坡政府投资公司",
+  "field": "主权投资",
+  "hub": "新加坡",
+  "summary": "李光耀曾执业为律师，1959 年就任新加坡首任总理。外汇储备增加后，他与吴庆瑞支持成立 GIC，把一部分储备交给专门机构作长期投资。他担任首任主席约三十年，离任后仍以高级顾问身份参与相关工作。",
+  "oids": [
+    141
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Mr LEE Kuan Yew | Prime Minister's Office Singapore",
+      "url": "https://www.pmo.gov.sg/about-us/past-prime-ministers/mr-lee-kuan-yew/"
+    },
+    {
+      "title": "<vis",
+      "url": "https://www.gic.com.sg/uploads/2021/03/GIC_Report_2013.pdf#page=40"
+    },
+    {
+      "title": "Condolence Statement by Lim Siong Guan, Group President | GIC Newsroom",
+      "url": "https://www.gic.com.sg/newsroom/news/condolence-statement-by-lim-siong-guan-group-president/"
+    },
+    {
+      "title": "Lee Kuan Yew | National Library of Singapore Reference Guides",
+      "url": "https://reference.nlb.gov.sg/singapore/people/lee-kuan-yew/"
+    },
+    {
+      "title": "Who We Are | GIC",
+      "url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+      "title": "Report on the",
+      "url": "https://www.gic.com.sg/wp-content/uploads/2021/11/GIC-Annual-Report-202021.pdf#page=4"
+    },
+    {
+      "title": "01 Overview",
+      "url": "https://www.gic.com.sg/uploads/2021/07/GIC_AR_PDF_210723.pdf#page=4"
+    },
+    {
+      "title": "GIC首席执行官履历",
+      "url": "https://www.gic.com.sg/who-we-are/global-leaders/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC年度投资论坛人物介绍",
+      "url": "https://events.gic.com.sg/gicinsights-2021/speakers/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC launches “Report on the Management of the Government’s Portfolio for the Year 2007/08” |…",
+      "url": "https://www.gic.com.sg/newsroom/news/gic-launches-report-on-the-management-of-the-governments-portfolio-for-the-year-2007-08/"
+    },
+    {
+      "title": "GIC’s New Investment Framework | GIC Newsroom",
+      "url": "https://www.gic.com.sg/newsroom/articles/gics-new-investment-framework/"
+    },
+    {
+      "title": "GIC delivers steady long-term returns within its mandate and stays focused on portfolio resi…",
+      "url": "https://www.gic.com.sg/newsroom/all/gic-delivers-steady-long-term-returns-within-its-mandate-and-stays-focused-on-portfolio-resilience-in-a-structurally-changed-world/"
+    }
+  ],
+  "timeline": [
+    [
+      "1923",
+      "生于新加坡。"
+    ],
+    [
+      "1954",
+      "参与创建人民行动党。"
+    ],
+    [
+      "1959—1990",
+      "担任新加坡总理。"
+    ],
+    [
+      "1981",
+      "出任 GIC 首任主席。"
+    ],
+    [
+      "2011.05",
+      "卸任主席，后担任高级顾问和国际咨询委员会主席。"
+    ],
+    [
+      "2015",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "储备管理",
+      "支持建立独立的长期投资管理机构，由专业团队负责资产配置。"
+    ],
+    [
+      "公共治理",
+      "在担任总理和内阁职务期间参与国家长期经济规划。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2015 · 机构纪念",
+      "title": "GIC 回顾首任主席的工作",
+      "desc": "记录李光耀担任主席及卸任后的顾问职责。",
+      "url": "https://www.gic.com.sg/newsroom/news/condolence-statement-by-lim-siong-guan-group-president/",
+      "together": [
+        "goh-keng-swee"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "新加坡首任总理、GIC 创始主席",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Lee_Kuan_Yew.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Robert D. Ward"
+  },
+  "pic": "portraits/lee-kuan-yew.jpg"
+}

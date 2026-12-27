@@ -1,0 +1,329 @@
+{
+  "slug": "liang-mong-song",
+  "name": "Liang Mong-song",
+  "zh": "梁孟松",
+  "role": "联席 CEO，拥有长期半导体技术研发经历，推动晶圆工艺平台迭代。",
+  "org": "SMIC",
+  "orgZh": "中芯国际",
+  "field": "晶圆代工",
+  "hub": "上海",
+  "summary": "梁孟松在伯克利研究半导体器件长期使用后的性能变化。此后他从存储器研发走到晶圆制造，曾任职于 AMD、台积电和三星电子。2017 年，他与赵海军开始共同担任中芯国际联席 CEO。",
+  "oids": [
+    305,
+    1,
+    38,
+    239
+  ],
+  "other": [
+    "AMD",
+    "TSMC",
+    "Samsung Electronics"
+  ],
+  "sources": [
+    {
+      "title": "Ph.D. Dissertations | EECS at UC Berkeley",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Years/1984.html"
+    },
+    {
+      "title": "大陆半导体产业背后的台湾人",
+      "url": "https://m.thepaper.cn/baijiahao_5132709"
+    },
+    {
+      "title": "Low power device technology with SiGe channel, HfSiON, and poly-Si gate",
+      "url": "https://research.tsmc.com/page/logic/102.html"
+    },
+    {
+      "title": "中芯国际 · 年报中的核心技术人员与任职时间",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0427/2021042701322_c.pdf#page=88"
+    },
+    {
+      "title": "中芯国际 · 公司治理、董事及高级管理人员",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0327/2025032701165.pdf#page=46"
+    },
+    {
+      "title": "中芯国际集成电路制造有限公司2025年年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225037057.PDF#page=44"
+    },
+    {
+      "title": "中芯国际 · 2026 年第三季度报告",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200706_c.pdf#page=1"
+    },
+    {
+      "title": "中国银河证券 | CGS",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202509301753272988_1.pdf#page=4"
+    },
+    {
+      "title": "国盛证券-中芯国际系列一：中国“芯”，制造崛起-200629.pdf",
+      "url": "https://stock.tianyancha.com/ResearchReport/eastmoney/75c8dc18c9fc176bad256f7d8ffeebd8.pdf#page=5"
+    },
+    {
+      "title": "中芯国际 · 环境、社会与管治报告，公司发展历史",
+      "url": "https://www.smics.com/uploads/629ef3f0/SMICesgreport-cn.pdf#page=10"
+    },
+    {
+      "title": "中芯国际 · 2019 年企业社会责任报告，工艺量产进展",
+      "url": "https://www.smics.com/uploads/2019%20SMIC%20CSR%20Report%20Final%201.pdf#page=19"
+    },
+    {
+      "title": "2020 年年度报告公司代码：688981公司简称： 中芯国际中芯国际集成电路制造有限公司",
+      "url": "https://www.smics.com/uploads/2.2020%26e5%26b9%26b4%26e5%26b9%26b4%26e5%26ba%26a6%26e6%268a%26a5%26e5%2691%268a-A%20cn.pdf#page=88"
+    },
+    {
+      "title": "ANNUAL REPORT",
+      "url": "https://www.smics.com/uploads/67f6423d/e00981.pdf#page=45"
+    },
+    {
+      "title": "ANNUAL REPORT",
+      "url": "https://www.smics.com/uploads/67f6423d/e00981.pdf#page=42"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "案例中心- 同济大学经济与管理学院 » 张汝京：使命型创业者",
+      "url": "https://sem.tongji.edu.cn/case/?p=1843"
+    },
+    {
+      "title": "TSMC Announces Settlement of SMIC Trade Secret Litigation",
+      "url": "https://pr.tsmc.com/english/news/1586"
+    },
+    {
+      "title": "中芯国际 · 2017 年 5 月管理层交接",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2017/0510/ltn20170510548_c.pdf#page=1"
+    },
+    {
+      "title": "FAQ :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/contacts-faq/faq"
+    },
+    {
+      "title": "AMD at 50: Five Decades of Computing Advancements - Tom's Hardware | Tom's Hardware",
+      "url": "https://www.tomshardware.com/picturestory/872-amd-50th-anniversary-milestones-highlights.html"
+    },
+    {
+      "title": "AMD Ryzen(TM) 7 Desktop Processors Featuring Record-Breaking Overclocking Performance Availa…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/753/amd-ryzentm-7-desktop-processors-featuring-record-breaking-overclocking-performance-available-worldwide-today"
+    },
+    {
+      "title": "AMD Completes Acquisition of Xilinx",
+      "url": "https://www.amd.com/en/newsroom/press-releases/2022-2-14-amd-completes-acquisition-of-xilinx.html"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "AMD · 完成收购 ATI 的公告",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-06-217735/dex991.htm"
+    },
+    {
+      "title": "AMD · 晶圆厂交易与后续供货安排",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0001193125-12-075837/0001193125-12-075837.pdf#page=66"
+    },
+    {
+      "title": "AMD Appoints Dr. Lisa Su as President and Chief Executive Officer :: Advanced Micro Devices,…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/568/amd-appoints-dr-lisa-su-as-president-and-chief-executive-officer"
+    },
+    {
+      "title": "AMD EPYC™ Datacenter Processor Launches with Record-Setting Performance, Optimized Platforms…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/773/amd-epyc-datacenter-processor-launches-with-record-setting-performance-optimized-platforms-and-global-server-ecosystem-support"
+    },
+    {
+      "title": "AMD Completes Acquisition of ZT Systems :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems"
+    },
+    {
+      "title": "AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs :: Advanced…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus"
+    },
+    {
+      "title": "AMD Completes Divestiture of ZT Systems Data Center Infrastructure Manufacturing Business to…",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1263/amd-completes-divestiture-of-zt-systems-data-center-infrastructuremanufacturing-business-to-sanmina"
+    },
+    {
+      "title": "AMD Reports Third Quarter 2026 Financial Results :: Advanced Micro Devices, Inc. (AMD)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Ten Years of Progress at TSMC (1)",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/1996/annual1996.pdf#page=8"
+    },
+    {
+      "title": "Company Info - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/company_profile"
+    },
+    {
+      "title": "30 Years of TSMC",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2016/e_11_0.pdf#page=3"
+    },
+    {
+      "title": "TSMC 2025 Annual Report Website",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html"
+    },
+    {
+      "title": "Executives - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/english/aboutTSMC/executives"
+    },
+    {
+      "title": "TSMC Arizona - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://www.tsmc.com/static/abouttsmcaz/index.htm"
+    },
+    {
+      "title": "從0到1發展半導體 衍生護國神山群 - 工研院50周年 深耕產業 創新未來",
+      "url": "https://50th.itri.org.tw/history/semiconductors/2/"
+    },
+    {
+      "title": "TSMC Annual Report 2018",
+      "url": "https://investor.tsmc.com/static/annualReports/2018/english/pdf/2018_tsmc_ar_e_ch3.pdf#page=11"
+    },
+    {
+      "title": "MediaTek Announces Dr. Lih Shyng (Rick) Tsai as the Co-CEO",
+      "url": "https://www.mediatek.com/press-room/mediatek-announces-dr-lih-shyng-rick-tsai-officially-takes-the-office-of-co-ceo-on-1-june-2017"
+    },
+    {
+      "title": "FAQ - Taiwan Semiconductor Manufacturing Company Limited",
+      "url": "https://investor.tsmc.com/english/faq"
+    },
+    {
+      "title": "TSMC Board of Directors Unanimously Re-elects Dr. Morris Chang as Chairman",
+      "url": "https://pr.tsmc.com/english/news/1555"
+    },
+    {
+      "title": "TSMC Dr. Morris Chang Announces Retirement in June 2018. Future Dual Leadership Will Be Mark…",
+      "url": "https://pr.tsmc.com/english/news/1938"
+    },
+    {
+      "title": "TSMC Shareholders Elect Board of Directors; Board of Directors Unanimously Elects Dr. C.C. W…",
+      "url": "https://pr.tsmc.com/schinese/news/3148"
+    },
+    {
+      "title": "TSMC Debuts A13 Technology at 2026 North America Technology Symposium",
+      "url": "https://pr.tsmc.com/english/news/3302"
+    },
+    {
+      "title": "TSMC Reports Third Quarter EPS of NT$29.43",
+      "url": "https://pr.tsmc.com/english/news/3346"
+    },
+    {
+      "title": "台積公司2026年11月營收報告",
+      "url": "https://pr.tsmc.com/chinese/news/3361"
+    },
+    {
+      "title": "2. Company history",
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_1Q_Interim_Report.pdf#page=17"
+    },
+    {
+      "title": "Leadership & Mission | About Us | Samsung US",
+      "url": "https://www.samsung.com/us/about-us/leadership-and-mission/"
+    },
+    {
+      "title": "The History of Samsung Electronics (1): Paving a New Path (1968~1970) – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970"
+    },
+    {
+      "title": "Jay Y. Lee Appointed Samsung Electronics Executive Chairman – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/jay-y-lee-appointed-samsung-electronics-executive-chairman"
+    },
+    {
+      "title": "Biography timeline of late Samsung head Lee Kun-hee - The Korea Times",
+      "url": "https://www.koreatimes.co.kr/amp/lifestyle/people-events/20201025/biography-timeline-of-late-samsung-head-lee-kun-hee"
+    },
+    {
+      "title": "Lee Kun-hee Has Passed, Leaving Behind a Bright Global Samsung and Dark “Imperial Management…",
+      "url": "https://www.khan.co.kr/en/article/202010261846347"
+    },
+    {
+      "title": "From AMOLED to Space Zoom: Looking Back at the Galaxy S Series’ History of Innovation – Sams…",
+      "url": "https://news.samsung.com/global/from-amoled-to-space-zoom-looking-back-at-the-galaxy-s-series-history-of-innovation"
+    },
+    {
+      "title": "Samsung Electronics Announces New Leadership – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-new-leadership-4"
+    },
+    {
+      "title": "三星電子發佈高管人事任免 兩大部門總裁敲定 | 韓聯社",
+      "url": "https://cb.yna.co.kr/gate/big5/cn.yna.co.kr/view/ACK20251121000800881"
+    },
+    {
+      "title": "(LEAD) Supreme Court finalizes acquittal of Samsung Chairman Lee in 2015 merger case | Yonha…",
+      "url": "https://en.yna.co.kr/view/AEN20250717001151315"
+    },
+    {
+      "title": "[Infographic] 20 Things You Didn’t Know about Samsung – Samsung Global Newsroom",
+      "url": "https://news.samsung.com/global/20-things-you-didnt-know-about-samsung"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "三星电子 · 2026 年 11 月组织与人事调整",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-new-leadership-5"
+    },
+    {
+      "title": "三星电子 · 2026 年第三季度业绩",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "加州大学伯克利分校的博士论文目录收录其器件可靠性研究，导师为胡正明。"
+    ],
+    [
+      "早期",
+      "在 AMD 从事存储器相关工作，后加入台积电，历任工程师和资深研发处长。"
+    ],
+    [
+      "2004",
+      "与合作者发表低功耗器件技术研究，台积电研发资料库收录该成果。"
+    ],
+    [
+      "2009.02",
+      "离开台积电，之后一度任教。"
+    ],
+    [
+      "2011",
+      "加入三星电子从事半导体研发。"
+    ],
+    [
+      "2017.10",
+      "加入中芯国际，与赵海军共同担任联席 CEO。"
+    ],
+    [
+      "2024财年",
+      "中芯国际年报记载，其专利超过 450 项，发表技术论文超过 350 篇，为 IEEE 会士。"
+    ]
+  ],
+  "works": [
+    [
+      "可靠性研究",
+      "晶体管结构缩小时，绝缘层承受的电场和器件长时间通电后的变化会影响芯片寿命。梁孟松的博士论文和后续研究分别涉及器件退化与低功耗设计。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1984 · 博士论文目录",
+      "title": "Current, Field Stress-Induced Degradation in Thin Gate-Oxide MOSFETs",
+      "desc": "伯克利电子工程与计算机科学系收录梁孟松博士论文及导师信息，研究主题为电流和电场作用下的器件退化。",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/Dissertations/Years/1984.html",
+      "together": []
+    },
+    {
+      "type": "2004 · 技术论文",
+      "title": "Low power device technology with SiGe channel, HfSiON, and poly-Si gate",
+      "desc": "台积电研发资料库列出梁孟松、胡正明等作者，摘要说明研究关注如何在低功耗器件中兼顾驱动能力、漏电与可靠性。",
+      "url": "https://research.tsmc.com/page/logic/102.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州大学伯克利分校电气工程博士。",
+  "headline": "中芯国际联席 CEO、半导体器件与工艺研发人员",
+  "direct": 7
+}

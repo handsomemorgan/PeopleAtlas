@@ -1,0 +1,173 @@
+{
+  "id": 253,
+  "name": "FTX",
+  "zh": "FTX 交易所",
+  "other": [],
+  "hub": "veil",
+  "city": "拿骚",
+  "field": "数字资产",
+  "state": "破产",
+  "until": "2022",
+  "dead": true,
+  "changed": false,
+  "title": "交易所和关联交易商之间的缺口",
+  "story": "交易所代客保管资产，关联公司 Alameda Research 则自行承担交易风险。美国刑事案件认定，客户的资金被挪作投资、偿债等用途。当客户集中要求提款时，平台无法按需交付。这也是理解后续清偿金额时必须先厘清的资金边界。",
+  "refs": [
+    {
+      "title": "Southern District of New York | Samuel Bankman-Fried Sentenced To 25 Years In Prison",
+      "url": "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison"
+    },
+    {
+      "title": "Southern District of New York | United States v. Samuel Bankman-Fried, a/k/a “SBF,” 22 Cr. 6…",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-samuel-bankman-fried-aka-sbf-22-cr-673-lak"
+    },
+    {
+      "title": "FTX Announces Effective Date and Record Date of January 3, 2025 for its Chapter 11 Plan of R…",
+      "url": "https://www.prnewswire.com/news-releases/ftx-announces-effective-date-and-record-date-of-january-3-2025-for-its-chapter-11-plan-of-reorganization-302332816.html"
+    },
+    {
+      "title": "FTX Commences Initial Distributions to Convenience Class and Sets Next Distribution",
+      "url": "https://www.prnewswire.com/news-releases/ftx-commences-initial-distributions-to-convenience-class-and-sets-next-distribution-302379212.html"
+    },
+    {
+      "title": "Caroline Ellison and Zixiao \"Gary\" Wang",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25617"
+    },
+    {
+      "title": "Caroline Ellison, FTX founder's ex-girlfriend and key witness in his fraud trial, sentenced…",
+      "url": "https://abcnews.com/US/caroline-ellison-ftx-sentence-federal-case/story?id=113940919"
+    },
+    {
+      "title": "U.S. v. Bankman-Fried, No. 24-961 (2d Cir. 2026) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/24-961/24-961-2026-06-12.html"
+    },
+    {
+      "title": "FTX Announces Fifth Distribution of Approximately $900 Million to Creditors on July 31, 2026",
+      "url": "https://www.prnewswire.com/news-releases/ftx-announces-fifth-distribution-of-approximately-900-million-to-creditors-on-july-31-2026-302828726.html"
+    },
+    {
+      "title": "CFTC Resolves Actions Against Former Alameda CEO, and Alameda and FTX Co-Founder | CFTC",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9285-26"
+    },
+    {
+      "title": "Docket for 26-349",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-349.html"
+    },
+    {
+      "title": "Rise and fall of crypto exchange FTX By Reuters",
+      "url": "https://www.investing.com/news/economy/rise-and-fall-of-crypto-exchange-ftx-2939072"
+    },
+    {
+      "title": "美国证券交易委员会 · 埃利森与王的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-234.pdf#page=33"
+    },
+    {
+      "title": "Testimony of Mr. John J. Ray III",
+      "url": "https://www.desilvalawoffices.com/documents/Testimony-of-John-Ray-before-the-House-12.13.22.pdf#page=1"
+    }
+  ],
+  "links": [
+    308,
+    263,
+    254,
+    310
+  ],
+  "metric": "2024 年量刑 · 前 CEO 获刑 25 年",
+  "cast": [
+    {
+      "slug": "sam-bankman-fried",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，同时持有 FTX 和 Alameda 的权益。挪用客户资金等罪名经陪审团裁定成立。"
+    },
+    {
+      "slug": "gary-wang",
+      "kind": "^",
+      "role": "联合创始人、前技术负责人。就参与欺诈认罪，配合检方作证。"
+    },
+    {
+      "slug": "caroline-ellison",
+      "kind": "?",
+      "role": "关联交易公司 Alameda 的前负责人，认罪并在庭审中作证。"
+    },
+    {
+      "slug": "john-j-ray-iii",
+      "kind": "?",
+      "role": "破产后接任的重组负责人，组织追查资产和债权清偿。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2019",
+      "text": "山姆·班克曼-弗里德与合伙人推出 FTX，业务从加密资产衍生品交易起步。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2022.11",
+      "text": "对关联公司财务状况的质疑引发集中提款。FTX 等实体申请破产保护，原 CEO 辞职。",
+      "refs": [
+        11,
+        13,
+        7
+      ]
+    },
+    {
+      "date": "2023.11",
+      "text": "纽约联邦陪审团裁定班克曼-弗里德七项罪名成立。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2024.03",
+      "text": "法院判处其 25 年监禁，并下令没收相关财产。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "重整计划生效，索赔认定和分配进入执行阶段。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025.02",
+      "text": "破产财产管理方开始向首批符合条件的便利类债权人分配款项。分配不代表交易所恢复运营。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "联邦第二巡回上诉法院维持班克曼-弗里德案原判。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "重整方公布第五轮分配，约 9 亿美元用于向符合资格的债权人付款。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "联邦法院对埃利森和王作出补充同意令，规定交易和注册限制。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "最高法院将班克曼-弗里德的复审申请排入次年一月会议。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

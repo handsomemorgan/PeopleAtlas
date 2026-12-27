@@ -1,0 +1,82 @@
+{
+  "name": "Hiroshi Mikitani",
+  "zh": "三木谷浩史",
+  "hub": "东京",
+  "org": "Rakuten",
+  "orgZh": "乐天集团",
+  "role": "创始人、董事长兼首席执行官",
+  "field": "互联网",
+  "summary": "他从银行业转入电子商务，以日本商家可以自主经营的线上店铺为起点，扩展出金融与移动通信业务。",
+  "education": "日本一桥大学商学部毕业，哈佛商学院 MBA。",
+  "focus": "在日本兴业银行任职期间赴美国进修，离职后成立咨询公司。1997 年推出乐天市场，让实体商户直接面向消费者建设网店。公司通过共通会员与积分体系连接电商、银行卡、旅行和电信业务。",
+  "timeline": [
+    [
+      "1988",
+      "加入日本兴业银行。"
+    ],
+    [
+      "1997",
+      "创立乐天的前身 MDM 并推出乐天市场。"
+    ],
+    [
+      "2000",
+      "公司上市。"
+    ],
+    [
+      "2014",
+      "收购 Viber。"
+    ],
+    [
+      "2020",
+      "在日本推出自有移动通信网络服务。"
+    ]
+  ],
+  "works": [
+    [
+      "Rakuten Ichiba",
+      "以商户自主运营店铺为主要特色的电商平台。"
+    ],
+    [
+      "Rakuten Mobile",
+      "进入运营商市场，将移动套餐与既有会员体系连接。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Rakuten Symphony｜乐天创始人履历",
+      "url": "https://symphony.rakuten.com/leadership/hiroshi-mikitani"
+    },
+    {
+      "title": "乐天集团｜三木谷浩史董事履历",
+      "url": "https://global.rakuten.com/corp/about/team/01.html"
+    },
+    {
+      "title": "三木谷 浩史 | 役員紹介 | 楽天証券ホールディングス株式会社",
+      "url": "https://www.rakuten-sec-hd.co.jp/about/management/mikitani/"
+    },
+    {
+      "title": "Founder’s Profile",
+      "url": "https://global.rakuten.com/corp/investors/assets/doc/documents/GroupIntroduction202306_E.pdf#page=48"
+    }
+  ],
+  "other": [
+    "Industrial Bank of Japan",
+    "Crimson Group"
+  ],
+  "slug": "hiroshi-mikitani",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hiroshi_Mikitani_at_the_37th_G8_Summit_in_Deauville_033.jpg",
+    "license": "CC BY 3.0",
+    "by": "Guillaume Paumier",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/hiroshi-mikitani.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    142,
+    143,
+    144
+  ],
+  "photo": null
+}

@@ -1,0 +1,198 @@
+{
+  "id": 52,
+  "name": "Sun Microsystems",
+  "zh": "太阳微系统",
+  "other": [],
+  "hub": "valley",
+  "city": "圣克拉拉",
+  "field": "服务器与软件",
+  "state": "并入",
+  "until": "2010",
+  "dead": false,
+  "changed": true,
+  "title": "把工作站连成网络，又把程序带出工作站",
+  "story": "Sun 采用现成部件和开放网络协议造工作站，工程师可以在不同机器上共享文件与算力。后来 Java 让程序跨硬件运行，互联网繁荣也拉动了服务器需求。廉价通用服务器与 Linux 普及后，专用硬件利润受到挤压，甲骨文收购了整套技术。",
+  "refs": [
+    {
+      "title": "Oracle Buys Sun",
+      "url": "https://www.oracle.com/corporate/pressrelease/oracle-buys-sun-042009.html"
+    },
+    {
+      "title": "Sun Microsystems",
+      "url": "https://en.wikipedia.org/wiki/Sun_Microsystems"
+    },
+    {
+      "title": "Sun Microsystems: Unleashing the Power of Networked Computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/sun-microsystems/"
+    },
+    {
+      "title": "Bill Joy - CHM",
+      "url": "https://computerhistory.org/profile/bill-joy/"
+    },
+    {
+      "title": "Scott McNealy - CHM",
+      "url": "https://computerhistory.org/profile/scott-mcnealy/"
+    },
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Chris A. Malachowsky | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/chris-a-malachowsky"
+    },
+    {
+      "title": "Curtis R. Priem, B.S. ’82 | Martin A. Schmidt '81, Ph.D.",
+      "url": "https://president.rpi.edu/leadership/curtis-r-priem-bs-82"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "计算机历史博物馆 · 贝托尔斯海姆口述网络文件系统的起源",
+      "url": "https://archive.computerhistory.org/resources/access/text/2016/06/102737929-05-01-acc.pdf#page=18"
+    },
+    {
+      "title": "Timeline | SPARC International, Inc.",
+      "url": "https://sparc.org/timeline/"
+    },
+    {
+      "title": "甲骨文 · Java 发展年表",
+      "url": "https://www.oracle.com/a/ocom/docs/dc/ww-brief-history-java-infographic.pdf#page=1"
+    },
+    {
+      "title": "MySQL Retrospective - The Middle Years",
+      "url": "https://blogs.oracle.com/mysql/mysql-retrospective-the-middle-years"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    }
+  ],
+  "links": [
+    277,
+    51,
+    0,
+    53,
+    25,
+    88,
+    95,
+    96,
+    137,
+    9
+  ],
+  "metric": "1995 年 · 正式发布 Java",
+  "cast": [
+    {
+      "slug": "vinod-khosla",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，推动工作站技术商业化。"
+    },
+    {
+      "slug": "scott-mcnealy",
+      "kind": "^",
+      "role": "1984 年接任 CEO，长期主导网络计算和服务器战略。"
+    },
+    {
+      "slug": "andy-bechtolsheim",
+      "kind": "^",
+      "role": "设计早期工作站并共同创办公司，后来为 Google 提供早期资金。"
+    },
+    {
+      "slug": "bill-joy",
+      "kind": "^",
+      "role": "联合创始人，带来 Unix 和网络软件经验。"
+    },
+    {
+      "slug": "satya-nadella",
+      "kind": "-",
+      "role": "进入微软前在 Sun 从事企业技术工作。"
+    },
+    {
+      "slug": "eric-schmidt",
+      "kind": "-",
+      "role": "历任技术管理职位，参与推动网络计算和 Java。"
+    },
+    {
+      "slug": "james-gosling",
+      "kind": "-",
+      "role": "在 Sun 领导最初的 Java 语言设计，推动跨平台运行环境。"
+    },
+    {
+      "slug": "chris-malachowsky",
+      "kind": "-",
+      "role": "创业前在 Sun 从事技术管理，后来与同在 Sun 工作过的普里姆创办英伟达。"
+    },
+    {
+      "slug": "curtis-priem",
+      "kind": "-",
+      "role": "1986 年至 1993 年初任高级工程师，设计 GX 图形加速产品。"
+    },
+    {
+      "slug": "robyn-denholm",
+      "kind": "-",
+      "role": "1996 年至 2007 年在 Sun 担任多项管理职务，随后转入瞻博网络。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1982",
+      "text": "四名创始人围绕斯坦福大学网络工作站设计成立 Sun。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "推出网络文件系统 NFS，麦克尼利接任 CEO。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "推出首款基于 SPARC 的工作站 Sun-4/260，工作站设计从整机向处理器架构延伸。",
+      "refs": [
+        2,
+        12
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "发布 Java，让应用可在不同操作系统的虚拟机上运行。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2008.02",
+      "text": "收购开源数据库厂商 MySQL。",
+      "refs": [
+        2,
+        14
+      ]
+    },
+    {
+      "date": "2009.04.20",
+      "text": "与甲骨文达成收购协议，公布的交易价值约 74 亿美元，扣除 Sun 现金和债务后的口径约为 56 亿美元。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2010.01.27",
+      "text": "甲骨文完成收购，取得 Java、Solaris、服务器和存储产品。",
+      "refs": [
+        2,
+        15
+      ]
+    }
+  ]
+}

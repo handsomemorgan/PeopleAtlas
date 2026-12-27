@@ -1,0 +1,125 @@
+{
+  "slug": "tony-gaffney",
+  "name": "Tony Gaffney",
+  "zh": "托尼·加夫尼",
+  "role": "曾任总裁兼 CEO，推动企业应用与生产率项目，交接后转任特别顾问。",
+  "org": "Vector Institute",
+  "orgZh": "向量研究所",
+  "field": "人工智能研究",
+  "hub": "多伦多",
+  "summary": "加夫尼先后管理过通信网络、咨询与人力资本服务企业。接手 Vector 后，他将企业应用放在研究所议程的前列，重点是如何让研究能力转化为企业日常工作中的生产率改善。",
+  "oids": [
+    335
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Tony Gaffney : AI Expert - OECD.AI",
+      "url": "https://oecd.ai/en/community/tony-gaffney"
+    },
+    {
+      "title": "Vector Institute announces Tony Gaffney as new President and CEO",
+      "url": "https://www.globenewswire.com/en/news-release/2023/01/04/2583178/0/en/Vector-Institute-announces-Tony-Gaffney-as-new-President-and-CEO.html"
+    },
+    {
+      "title": "CEO Update - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/"
+    },
+    {
+      "title": "Tony Gaffney | Asia Pacific Foundation of Canada",
+      "url": "https://www.asiapacific.ca/about-us/eventconference-speaker/tony-gaffney"
+    },
+    {
+      "title": "Vector Institute - Annual Report 2022-2023",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/08/Vector-Annual-Report-2022-23_accessible-1.pdf#page=3"
+    },
+    {
+      "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+      "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+    },
+    {
+      "title": "News Release: Vector Institute appoints Dr. Garth Gibson as President and CEO - Vector Insti…",
+      "url": "https://vectorinstitute.ai/vector-institute-appoints-dr-garth-gibson-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute · 创办初期年度报告",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/03/vector_annual_11.8.18.pdf#page=17"
+    },
+    {
+      "title": "Congratulations to TD’s Layer 6 on Winning Spotify RecSys Challenge 2018 - Vector Institute…",
+      "url": "https://vectorinstitute.ai/congratulations-to-tds-layer-6-on-winning-spotify-recsys-challenge-2018/"
+    },
+    {
+      "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+      "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+    },
+    {
+      "title": "Vector Institute Announces the Appointment of Glenda Crisp as President and CEO - Vector Ins…",
+      "url": "https://vectorinstitute.ai/vector-institute-announces-the-appointment-of-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute hires ex-TD, Thomson Reuters leader Glenda Crisp as president and CEO | BetaKit",
+      "url": "https://betakit.com/vector-institute-hires-ex-td-thomson-reuters-leader-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Jordan Jacobs - Radical Ventures",
+      "url": "https://radical.vc/team/jordan-jacobs/"
+    },
+    {
+      "title": "AI Founders Master Class - Radical Ventures",
+      "url": "https://radical.vc/articles/ai-founders-master-class/"
+    },
+    {
+      "title": "Vector Institute 2025-26 Annual Report",
+      "url": "https://annual-report.vectorinstitute.ai/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 MCI、SHL Systemhouse 及安达信咨询参与技术与管理业务。"
+    ],
+    [
+      "企业经营",
+      "先后领导 BCE Emergis、Bell Nexxia 等企业，并任埃森哲管理合伙人。"
+    ],
+    [
+      "咨询服务",
+      "出任怡安翰威特加拿大 CEO，参与集团全球执行委员会。"
+    ],
+    [
+      "2023",
+      "接替吉布森，出任 Vector 研究所总裁兼 CEO。"
+    ],
+    [
+      "2025.03.06",
+      "转任研究所董事长特别顾问，继续关注加拿大的人工智能应用与生产率。"
+    ]
+  ],
+  "works": [
+    [
+      "企业协作",
+      "将研究机构与金融、通信等行业的技术团队连接起来，推动应用项目与人才培训。"
+    ],
+    [
+      "公司治理",
+      "在多家企业和非营利组织担任董事，为研究机构带来组织管理和业务评估的经验。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 职务交接",
+      "title": "从研究所 CEO 到董事长特别顾问",
+      "desc": "研究所解释加夫尼在加拿大生产率及人工智能应用方面的后续工作。",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/",
+      "together": [
+        "glenda-crisp"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "企业治理、人工智能应用",
+  "headline": "Vector 原总裁、董事长特别顾问",
+  "direct": 5
+}

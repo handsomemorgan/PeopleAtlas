@@ -1,0 +1,131 @@
+{
+  "id": 141,
+  "name": "GIC",
+  "zh": "新加坡政府投资公司",
+  "other": [],
+  "hub": "pacific",
+  "city": "新加坡",
+  "field": "主权投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把外汇储备放到几十年的时间尺度上",
+  "story": "新加坡将一部分国家储备交给专业团队在全球投资，希望长期维持其国际购买力。政府确定风险边界，GIC 在股票、债券和非上市资产之间配置资金。披露中的滚动二十年实际回报率适合观察长期结果，单年价格变化无法代表完整周期。",
+  "refs": [
+    {
+      "title": "Who We Are | GIC",
+      "url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+      "title": "Report on the",
+      "url": "https://www.gic.com.sg/wp-content/uploads/2021/11/GIC-Annual-Report-202021.pdf#page=4"
+    },
+    {
+      "title": "01 Overview",
+      "url": "https://www.gic.com.sg/uploads/2021/07/GIC_AR_PDF_210723.pdf#page=4"
+    },
+    {
+      "title": "GIC首席执行官履历",
+      "url": "https://www.gic.com.sg/who-we-are/global-leaders/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC年度投资论坛人物介绍",
+      "url": "https://events.gic.com.sg/gicinsights-2021/speakers/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC launches “Report on the Management of the Government’s Portfolio for the Year 2007/08” |…",
+      "url": "https://www.gic.com.sg/newsroom/news/gic-launches-report-on-the-management-of-the-governments-portfolio-for-the-year-2007-08/"
+    },
+    {
+      "title": "GIC’s New Investment Framework | GIC Newsroom",
+      "url": "https://www.gic.com.sg/newsroom/articles/gics-new-investment-framework/"
+    },
+    {
+      "title": "GIC delivers steady long-term returns within its mandate and stays focused on portfolio resi…",
+      "url": "https://www.gic.com.sg/newsroom/all/gic-delivers-steady-long-term-returns-within-its-mandate-and-stays-focused-on-portfolio-resilience-in-a-structurally-changed-world/"
+    }
+  ],
+  "links": [
+    84,
+    115,
+    20
+  ],
+  "metric": "公开报告重点指标 · 滚动 20 年实际回报",
+  "cast": [
+    {
+      "slug": "lee-kuan-yew",
+      "kind": "!",
+      "role": "推动设立 GIC 并出任首任主席，支持国家储备的长期管理。"
+    },
+    {
+      "slug": "goh-keng-swee",
+      "kind": "!",
+      "role": "参与设计储备投资与管理分工，推动专业投资机构成立。"
+    },
+    {
+      "slug": "lim-chow-kiat",
+      "kind": "*",
+      "role": "从组合经理成长为集团 CEO，负责执行长期投资政策和全球组织管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981",
+      "text": "李光耀和吴庆瑞推动成立专门机构，负责新加坡外汇储备的长期投资。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "林昭杰以组合经理身份加入，经历多个资产类别与地区岗位。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "发行首份面向公众的政府组合管理报告。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2013.04",
+      "text": "采用三层框架。由 65% 全球股票和 35% 全球债券组成的参考组合表达风险偏好，政策组合负责长期配置，主动组合争取额外收益。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2017.01",
+      "text": "林昭杰从集团首席投资官升任 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "成立四十周年，回顾组织分工和长期投资目标。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "截至 3 月末的二十年内，投资组合按美元计的年化名义回报率为 5.6%，扣除全球通胀后的年化实际回报率为 3.4%。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "公布投资框架调整。新的战略组合用股票、固定收益和实物资产分别承担增长、收入和抵御通胀的任务。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

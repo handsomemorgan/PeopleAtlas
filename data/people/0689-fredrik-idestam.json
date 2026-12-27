@@ -1,0 +1,114 @@
+{
+  "slug": "fredrik-idestam",
+  "name": "Fredrik Idestam",
+  "zh": "弗雷德里克·伊德斯塔姆",
+  "role": "创办早期纸浆工厂，后来参与建立 Nokia 公司。",
+  "org": "Nokia",
+  "orgZh": "诺基亚",
+  "field": "通信网络",
+  "hub": "埃斯波",
+  "summary": "伊德斯塔姆是芬兰矿业工程师。他把德国的机械磨木制浆技术带回芬兰，先后利用两处河段的水力建设工厂。第二座工厂旁的河流给了公司一个后来因通信设备而闻名的名字。",
+  "oids": [
+    225
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Idestam, Fredrik (1838 - 1916) | SKS Henkilöhistoria",
+      "url": "https://kansallisbiografia.fi/kansallisbiografia/henkilo/4296"
+    },
+    {
+      "title": "6. The pulp-grinding industry / The Verla Mill Museum",
+      "url": "https://verla.fi/en/history/thepulpgrindingindustry"
+    },
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_form_20-f_2014_1.pdf#page=128"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf#page=21"
+    },
+    {
+      "title": "Nokia Annual Report on Form 20-F 2022",
+      "url": "https://www.nokia.com/system/files/2023-03/nokia-form-20-f-2022.pdf#page=16"
+    },
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_annual_accounts_2015.pdf#page=107"
+    },
+    {
+      "title": "Nokia completes acquisition of Infinera to create innovation powerhouse in optical networks,…",
+      "url": "https://www.nokia.com/newsroom/nokia-completes-acquisition-of-infinera-to-create-innovation-powerhouse-in-optical-networks-with-the-scale-to-power-the-data-center-revolution/"
+    },
+    {
+      "title": "Nokia in 2024",
+      "url": "https://www.nokia.com/system/files/2025-04/nokia-annual-report-2024_1.pdf#page=283"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Apple’s Peter Oppenheimer to Retire at the End of September - Apple",
+      "url": "https://www.apple.com/newsroom/2014/03/04Apples-Peter-Oppenheimer-to-Retire-at-the-End-of-September/"
+    },
+    {
+      "title": "诺基亚 · 2006 年报中的公司沿革",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/06-form20-f-08-pdf.pdf#page=29"
+    },
+    {
+      "title": "诺基亚 · 2026 年第三季度财报",
+      "url": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/"
+    }
+  ],
+  "timeline": [
+    [
+      "1865.05",
+      "取得经营许可，在坦佩雷创办磨木浆厂。"
+    ],
+    [
+      "1869",
+      "在诺基亚河畔建设第二座工厂。"
+    ],
+    [
+      "1871",
+      "组建 Nokia Ab，出任董事长兼总经理。"
+    ],
+    [
+      "1896",
+      "结束在诺基亚的管理任期。"
+    ],
+    [
+      "1916",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "机械制浆",
+      "借助水力驱动设备，把木材磨成可供造纸的纤维，推动芬兰木浆生产商业化。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工业史 · 博物馆",
+      "title": "The pulp-grinding industry",
+      "desc": "芬兰维尔拉磨木浆与纸板厂博物馆记录了坦佩雷和诺基亚两家早期工厂。",
+      "url": "https://verla.fi/en/history/thepulpgrindingindustry",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "诺基亚创办人、矿业工程师",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Fredrik_Idestam.png",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Gösta Florman"
+  },
+  "pic": "portraits/fredrik-idestam.png"
+}

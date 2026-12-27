@@ -1,0 +1,98 @@
+{
+  "slug": "james-davis",
+  "name": "James Davis",
+  "zh": "詹姆斯·戴维斯",
+  "role": "斯坦福金融集团前财务负责人，承认参与虚假财务报告等行为。",
+  "org": "Stanford International Bank",
+  "orgZh": "斯坦福国际银行",
+  "field": "离岸银行",
+  "hub": "安提瓜",
+  "summary": "詹姆斯·戴维斯同时担任斯坦福国际银行和关联金融集团的财务负责人。他承认知晓银行资金遭挪用，并参与向外界隐瞒事实。在银行被接管后，他协助调查人员还原会计记录和管理层决策。",
+  "oids": [
+    257
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Office of Public Affairs | Former Chief Financial Officer of Stanford Financial Group Entiti…",
+      "url": "https://www.justice.gov/archives/opa/pr/former-chief-financial-officer-stanford-financial-group-entities-sentenced-prison-role-fraud"
+    },
+    {
+      "title": "Criminal Division | United States v. James M. Davis",
+      "url": "https://www.justice.gov/criminal/criminal-vns/case/united-states-v-james-m-davis"
+    },
+    {
+      "title": "Davis Press Release",
+      "url": "https://www.justice.gov/archive/usao/nyw/2012/Davis3.pdf#page=1"
+    },
+    {
+      "title": "Office of Public Affairs | Allen Stanford Sentenced to 110 Years in Prison for Orchestrating…",
+      "url": "https://www.justice.gov/archives/opa/pr/allen-stanford-sentenced-110-years-prison-orchestrating-7-billion-investment-fraud-scheme"
+    },
+    {
+      "title": "Criminal Division | United States v. Robert Allen Stanford et al.",
+      "url": "https://www.justice.gov/criminal/criminal-vns/case/united-states-v-robert-allen-stanford-et-al"
+    },
+    {
+      "title": "SEC Charges R. Allen Stanford, Stanford International Bank for Multi-Billion Dollar Investme…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2009-26-sec-charges-r-allen-stanford-stanford-international-bank-multi-billion-dollar-investment-scheme"
+    },
+    {
+      "title": "Stanford International Bank, Ltd., et al.",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21092"
+    },
+    {
+      "title": "Southern District of Texas | Former Chief Financial Officer Of Stanford Group Entities Sente…",
+      "url": "https://www.justice.gov/usao-sdtx/pr/former-chief-financial-officer-stanford-group-entities-sentenced-federal-prison-role"
+    },
+    {
+      "title": "安大略省法院 · McDonald and Dickson v. TD Bank，2021 ONSC 3872",
+      "url": "https://www.sibliquidation.com/wp-content/uploads/2021/06/Conway-J.-SIB-v-TD-Judgment.pdf#page=5"
+    },
+    {
+      "title": "美国司法部得州南区 · 斯坦福银行迁址与赎回危机",
+      "url": "https://www.justice.gov/archive/usao/txs/1News/Releases/2012%20June/120614%20Stanford.html"
+    },
+    {
+      "title": "Analysis of Securities Investor Protection Act Coverage for Stanford Group Company",
+      "url": "https://www.sec.gov/files/rules/other/2011/stanford-sipa-analysis.pdf#page=153"
+    }
+  ],
+  "timeline": [
+    [
+      "2009.02",
+      "银行危机后开始配合美国执法机构。"
+    ],
+    [
+      "2009.08",
+      "就参与欺诈和妨碍监管调查等罪认罪。"
+    ],
+    [
+      "2012",
+      "在艾伦·斯坦福等人的审判中作为控方证人出庭。"
+    ],
+    [
+      "2013.01",
+      "被判五年监禁及三年监督释放。法院说明了其协助调查对量刑的影响。"
+    ]
+  ],
+  "works": [
+    [
+      "财务申报",
+      "在银行资产与对外报告之间建立联系。案件记录显示，高管证言和原始账簿可以相互核对。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2013 · 量刑记录",
+      "title": "斯坦福金融集团前财务负责人案",
+      "desc": "法庭说明证人协助调查的范围以及刑事责任。",
+      "url": "https://www.justice.gov/archives/opa/pr/former-chief-financial-officer-stanford-financial-group-entities-sentenced-prison-role-fraud",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "斯坦福金融集团前首席财务官",
+  "direct": 3
+}

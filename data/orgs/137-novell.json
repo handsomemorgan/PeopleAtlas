@@ -1,0 +1,147 @@
+{
+  "id": 137,
+  "name": "Novell",
+  "zh": "诺威尔",
+  "other": [],
+  "hub": "valley",
+  "city": "普罗沃",
+  "field": "企业软件",
+  "state": "并入",
+  "until": "2011",
+  "dead": false,
+  "changed": true,
+  "title": "办公室里的电脑为什么要共用一台服务器",
+  "story": "个人电脑普及后，企业需要共享文件、打印机和身份权限。NetWare 让一批原本独立工作的电脑变成局域网。微软把更多网络能力放进 Windows 后，Novell 试图凭目录服务和 Linux 进入更大的企业系统市场。",
+  "refs": [
+    {
+      "title": "Novell · 企业网络与目录服务大事记",
+      "url": "https://www.novell.com/news/press/pressroom/milestones2001.pdf#page=1"
+    },
+    {
+      "title": "Novell Announces Agreement to Acquire Leading Enterprise Linux Technology Company SUSE Linux…",
+      "url": "https://www.novell.com/news/press/archive/2003/suse_archive/novell_suse.html"
+    },
+    {
+      "title": "The Attachmate Group Completes Acquisition of Novell - Golden Gate Capital",
+      "url": "https://goldengatecap.com/the-attachmate-group-completes-acquisition-of-novell/"
+    },
+    {
+      "title": "About Eric - Eric Schmidt",
+      "url": "https://ericschmidt.com/bio/"
+    },
+    {
+      "title": "Eric Schmidt - AI2050",
+      "url": "https://ai2050.schmidtsciences.org/leadership/eric-schmidt/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "Dr. Eric Schmidt Appointed Chairman of the Board and Chief Executive Officer of Novell, Inc.…",
+      "url": "https://www.novell.com/news/press/archive/1997/03/pr97039.html"
+    },
+    {
+      "title": "Novell schließt Kauf von SUSE Linux ab",
+      "url": "https://www.novell.com/de-de/news/press/archive/2004/suse_archive/novell_closing.html"
+    },
+    {
+      "title": "FAQ for Attachmate Customers",
+      "url": "https://support.microfocus.com/programs/lifecycle/attachmate-faq.html"
+    },
+    {
+      "title": "Open Text Corporation - OpenText Buys Micro Focus",
+      "url": "https://investors.opentext.com/press-releases/press-releases-details/2023/OpenText-Buys-Micro-Focus/default.aspx"
+    }
+  ],
+  "links": [
+    51,
+    52,
+    25
+  ],
+  "metric": "2011 年 4 月 · 并入 Attachmate",
+  "cast": [
+    {
+      "slug": "ray-noorda",
+      "kind": "!",
+      "role": "领导公司转向网络软件，建立通过经销商推广 NetWare 的渠道。"
+    },
+    {
+      "slug": "eric-schmidt",
+      "kind": "^",
+      "role": "1997 至 2001 年担任 CEO，整顿网络软件业务，随后转任 Google CEO。"
+    },
+    {
+      "slug": "jeff-jaffe",
+      "kind": "^",
+      "role": "曾任执行副总裁兼首席技术官，管理技术方向及产品部门。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1979",
+      "text": "前身 Novell Data Systems 成立，早期经营计算机硬件。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "公司重组，雷·诺尔达接手，NetWare 网络软件成为主要产品。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "发布目录服务，统一管理跨服务器的账号和权限。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1997.04",
+      "text": "施密特由 Sun 转任 CEO，推动公司重新集中于网络软件。",
+      "refs": [
+        4,
+        7
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "先收购桌面软件公司 Ximian，随后宣布收购 SUSE Linux，计划把企业网络工具扩展到开源操作系统。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2004.01.13",
+      "text": "以 2.1 亿美元完成 SUSE 收购，在 Novell 内保留独立产品部门。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "Attachmate 集团完成收购，将 Novell 和 SUSE 纳入旗下。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2014.11",
+      "text": "Attachmate 集团与 Micro Focus 完成合并。Novell 的产品和原有客户支持关系进入新的软件集团。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.01",
+      "text": "OpenText 完成对 Micro Focus 的收购。Novell 原有的部分企业软件由此再次变更归属。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": 335,
+  "name": "Vector Institute",
+  "zh": "向量研究所",
+  "other": [],
+  "hub": "orbit",
+  "city": "多伦多",
+  "field": "人工智能研究",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "怎样把学术人才留在多伦多",
+  "story": "大学能培养深度学习研究者，企业能提供问题和部署环境，但双方的研究周期不同。Vector 让多所大学的学者以研究所成员身份协作，再通过实习、培训和联合项目把能力带到企业与公共机构。政府、大学和产业伙伴共同支持这种组织方式。",
+  "refs": [
+    {
+      "title": "News release: New Artificial Intelligence Research Institute Launched in Toronto - Vector In…",
+      "url": "https://vectorinstitute.ai/press-release-new-artificial-intelligence-research-institute-launched-in-toronto/"
+    },
+    {
+      "title": "News Release: Vector Institute appoints Dr. Garth Gibson as President and CEO - Vector Insti…",
+      "url": "https://vectorinstitute.ai/vector-institute-appoints-dr-garth-gibson-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute · 创办初期年度报告",
+      "url": "https://vectorinstitute.ai/wp-content/uploads/2023/03/vector_annual_11.8.18.pdf#page=17"
+    },
+    {
+      "title": "Congratulations to TD’s Layer 6 on Winning Spotify RecSys Challenge 2018 - Vector Institute…",
+      "url": "https://vectorinstitute.ai/congratulations-to-tds-layer-6-on-winning-spotify-recsys-challenge-2018/"
+    },
+    {
+      "title": "Vector co-founder Geoffrey Hinton wins the Nobel Prize in Physics 2024 - Vector Institute fo…",
+      "url": "https://vectorinstitute.ai/vector-co-founder-geoffrey-hinton-wins-the-nobel-prize-in-physics-2024/"
+    },
+    {
+      "title": "Vector Institute Announces the Appointment of Glenda Crisp as President and CEO - Vector Ins…",
+      "url": "https://vectorinstitute.ai/vector-institute-announces-the-appointment-of-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute hires ex-TD, Thomson Reuters leader Glenda Crisp as president and CEO | BetaKit",
+      "url": "https://betakit.com/vector-institute-hires-ex-td-thomson-reuters-leader-glenda-crisp-as-president-and-ceo/"
+    },
+    {
+      "title": "Vector Institute announces Tony Gaffney as new President and CEO",
+      "url": "https://www.globenewswire.com/en/news-release/2023/01/04/2583178/0/en/Vector-Institute-announces-Tony-Gaffney-as-new-President-and-CEO.html"
+    },
+    {
+      "title": "Jordan Jacobs - Radical Ventures",
+      "url": "https://radical.vc/team/jordan-jacobs/"
+    },
+    {
+      "title": "AI Founders Master Class - Radical Ventures",
+      "url": "https://radical.vc/articles/ai-founders-master-class/"
+    },
+    {
+      "title": "CEO Update - Vector Institute for Artificial Intelligence",
+      "url": "https://vectorinstitute.ai/ceo-update-tony/"
+    },
+    {
+      "title": "Vector Institute 2025-26 Annual Report",
+      "url": "https://annual-report.vectorinstitute.ai/"
+    }
+  ],
+  "links": [
+    212,
+    120,
+    93,
+    336,
+    122
+  ],
+  "metric": "2025–26 年度 FastLane 计划支持近 300 家初创企业",
+  "cast": [
+    {
+      "slug": "glenda-crisp",
+      "kind": "*",
+      "role": "曾任汤森路透数据与分析负责人，转入研究所后负责科研、培训和企业采用之间的协作。"
+    },
+    {
+      "slug": "geoffrey-hinton",
+      "kind": "*",
+      "role": "联合创始人兼首席科学顾问，连接多伦多大学的深度学习研究和加拿大产业人才网络。"
+    },
+    {
+      "slug": "garth-gibson",
+      "kind": "^",
+      "role": "计算机系统研究者、首任总裁兼 CEO，参与搭建研究所早期组织。"
+    },
+    {
+      "slug": "tony-gaffney",
+      "kind": "+",
+      "role": "曾任总裁兼 CEO，推动企业应用与生产率项目，交接后转任特别顾问。"
+    },
+    {
+      "slug": "jordan-jacobs",
+      "kind": "^",
+      "role": "参与发起研究所，连接加拿大的技术创业、投资和高校研究团队。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017",
+      "text": "在多伦多宣布成立 Vector Institute，围绕深度学习和机器学习建设研究网络。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "加思·吉布森出任首任总裁兼 CEO，开始组建研究和产业协作团队。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022.10",
+      "text": "与 Radical Ventures 和阿尔伯塔机器智能研究所合办面向人工智能创业者的课程。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "首任总裁吉布森任满，加夫尼接班，产业合作和生产率成为重要议题。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "联合创始人兼首席科学顾问杰弗里·辛顿获诺贝尔物理学奖，研究所回顾其在神经网络研究与人才培养上的贡献。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.03.06",
+      "text": "加夫尼转任董事长特别顾问，重点关注人工智能对生产率的影响。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025.04.21",
+      "text": "曾在银行和汤森路透负责数据业务的克里斯普接任总裁兼 CEO。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "研究所发布 2025–26 年度报告，FastLane 计划支持了近 300 家加拿大初创企业。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

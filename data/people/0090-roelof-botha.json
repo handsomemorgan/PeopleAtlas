@@ -1,0 +1,100 @@
+{
+  "name": "Roelof Botha",
+  "zh": "鲁洛夫·博塔",
+  "hub": "硅谷",
+  "org": "Sequoia Capital",
+  "orgZh": "红杉资本",
+  "role": "前管理合伙人、PayPal 前首席财务官",
+  "field": "风险投资",
+  "summary": "从南非精算师、麦肯锡顾问到 PayPal 财务负责人，他后来投资 YouTube、Square 等公司。",
+  "education": "开普敦大学毕业，斯坦福大学商学院 MBA。",
+  "focus": "在 PayPal 上市前加入公司，一年后担任首席财务官，参与推进公开发行和出售。加入红杉后，他关注支付、消费互联网和开发工具，参与多家公司董事会工作。",
+  "timeline": [
+    [
+      "2000",
+      "加入 PayPal。"
+    ],
+    [
+      "2001",
+      "出任 PayPal CFO。"
+    ],
+    [
+      "2002",
+      "经历上市与 eBay 并购。"
+    ],
+    [
+      "2003",
+      "加入红杉资本。"
+    ],
+    [
+      "2022",
+      "接任红杉管理职务。"
+    ],
+    [
+      "2025",
+      "将管理职责交给 Alfred Lin 和 Pat Grady。"
+    ],
+    [
+      "2026",
+      "离开红杉，加入 SpaceX 董事会。"
+    ]
+  ],
+  "works": [
+    [
+      "YouTube",
+      "作为早期投资人参与支持视频分享平台，后由 Google 收购。"
+    ],
+    [
+      "Sequoia Capital Fund",
+      "参与将固定期限的基金结构调整为可长期持有资产的模式。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch · 红杉管理团队交接及后续变化",
+      "url": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
+    },
+    {
+      "title": "Roelof Botha | Board Member | Ethos",
+      "url": "https://ethos.gcs-web.com/board-member/roelof-botha"
+    },
+    {
+      "title": "Roelof Botha, MBA ’00 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/roelof-botha-mba-00"
+    },
+    {
+      "title": "Seven Questions with Roelof Botha",
+      "url": "https://articles.sequoiacap.com/2018-07-11-roelof-botha"
+    },
+    {
+      "title": "维基百科 · 鲁洛夫·博塔生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Roelof_Botha"
+    }
+  ],
+  "other": [
+    "PayPal",
+    "McKinsey & Company",
+    "Block",
+    "YouTube",
+    "SpaceX"
+  ],
+  "slug": "roelof-botha",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Roelof_Botha.jpg",
+    "license": "CC BY 2.0",
+    "by": "TechCrunch. Photo by Dave Getzschman.",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/roelof-botha.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    68,
+    79,
+    28,
+    187,
+    105,
+    160
+  ],
+  "photo": null
+}

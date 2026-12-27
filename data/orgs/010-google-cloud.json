@@ -1,0 +1,164 @@
+{
+  "id": 10,
+  "name": "Google Cloud",
+  "zh": "谷歌云",
+  "other": [],
+  "hub": "valley",
+  "city": "森尼韦尔",
+  "field": "云计算",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把内部基础设施交给外部开发者",
+  "story": "App Engine 让开发者先写业务代码，把服务器扩缩容交给平台。但企业客户还需要迁移既有系统、满足合规要求并获得长期技术支持。谷歌云逐步补齐虚拟机、容器、分析和行业销售能力，客户从互联网开发者扩至传统企业。",
+  "refs": [
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "Google App Engine",
+      "url": "https://en.wikipedia.org/wiki/Google_App_Engine"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Google Cloud Next ‘19: Welcome to the future of digital transformation | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next19-welcome-to-the-future-of-digital-transformation"
+    },
+    {
+      "title": "Alphabet · 2023 年报，分部报告与人工智能成本归属",
+      "url": "https://abc.xyz/assets/43/44/675b83d7455885c4615d848d52a4/goog-10-k-2023.pdf#page=87"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Archived release notes | Compute Engine | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/compute/docs/release-notes-archive?hl=en"
+    },
+    {
+      "title": "The rise and future of Kubernetes and open source at Google | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/the-rise-and-future-of-kubernetes-and-open-source-at-google"
+    },
+    {
+      "title": "Welcome to Google Cloud Next26 | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26"
+    },
+    {
+      "title": "Introducing TPU 8tx and TPU 8i Max | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max?hl=en"
+    },
+    {
+      "title": "Official Google Cloud Blog: Google Compute Engine: Computing without limits",
+      "url": "https://cloud.googleblog.com/2012/06/google-compute-engine-computing-without.html"
+    }
+  ],
+  "links": [
+    25,
+    83,
+    51,
+    277,
+    29,
+    282,
+    283,
+    112,
+    0
+  ],
+  "metric": "2026 年第三季度云业务营收 307 亿美元",
+  "cast": [
+    {
+      "slug": "thomas-kurian",
+      "kind": "*",
+      "role": "曾在甲骨文主管产品研发，出任谷歌云 CEO 后推动大型企业客户迁移。"
+    },
+    {
+      "slug": "diane-greene",
+      "kind": "^",
+      "role": "VMware 联合创始人，2015 年起统筹谷歌云业务，组织产品与销售团队。"
+    },
+    {
+      "slug": "fei-fei-li",
+      "kind": "-",
+      "role": "曾任 Google Cloud 人工智能和机器学习首席科学家，参与面向企业的视觉与自动化学习服务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2008",
+      "text": "推出 App Engine 预览，开发者不必亲自维护底层机器。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012.06.28",
+      "text": "在 Google I/O 上发布 Compute Engine，允许客户在谷歌基础设施上运行 Linux 虚拟机，自行控制操作系统和工作负载。",
+      "refs": [
+        1,
+        12,
+        8
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "Google 开源 Kubernetes，内部容器调度经验延伸到外部生态。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "托马斯·库里安接掌 Google Cloud，加强面向企业的销售与行业方案。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "第一季度，Alphabet 按当期披露的分部口径报告云业务营业利润转正。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.03.11",
+      "text": "Google 宣布完成收购 Wiz。产品将源代码、云上配置与实际运行情况联系起来，使安全人员可以沿着风险路径找出受影响的应用。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.04.22",
+      "text": "在 Cloud Next 发布企业智能体平台，企业可以统一创建、管理和评估智能体。同期披露第八代 TPU 的训练和推理两种设计。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "Alphabet 在财报会上披露，第三季度 Google Cloud 分部营收 307 亿美元，同比增长 103%。公司将增长归因于 AI 基础设施、AI 解决方案与核心云服务的需求。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11.09",
+      "text": "介绍 TPU 8tx 和 8i Max 两款新系统，进一步区分大规模训练与实时推理所需的计算资源。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

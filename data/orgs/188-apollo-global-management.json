@@ -1,0 +1,138 @@
+{
+  "id": 188,
+  "name": "Apollo Global Management",
+  "zh": "阿波罗全球管理",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "另类资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把保险负债的期限和信贷资产配对",
+  "story": "阿波罗以收购与困境资产投资起家。年金公司 Athene 要为未来的给付义务寻找长期收益，阿波罗则能组织企业融资和资产支持贷款。合并把两项业务放在同一集团，规模增长的同时也要求管理人处理信用质量、流动性和保险资本约束。",
+  "refs": [
+    {
+      "title": "Apollo History",
+      "url": "https://www.apollo.com/aboutus/apollo-history"
+    },
+    {
+      "title": "Apollo Completes Merger with Athene and Finalizes Key Governance Enhancements | Apollo Globa…",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2022/01/apollo-completes-merger-with-athene-and-finalizes-key-governance-enhancements-120051006"
+    },
+    {
+      "title": "Marc Rowan Assumes Role of CEO of Apollo",
+      "url": "https://www.apollo.com/insights-news/pressreleases/2021/03/marc-rowan-assumes-role-of-ceo-of-apollo-110105826"
+    },
+    {
+      "title": "阿波罗集团领导层履历",
+      "url": "https://www.apollo.com/aboutus/leadership-and-people/marc-rowan"
+    },
+    {
+      "title": "阿波罗管理层公告",
+      "url": "https://ir.apollo.com/news-events/press-releases/detail/664/apollo-announces-leadership-appointments-reinforcing"
+    },
+    {
+      "title": "424B5: Prospectus [Rule 424(b)(5)] | Apollo Global Management, Inc. (APO)",
+      "url": "https://ir.apollo.com/sec-filings/content/0001193125-26-122935/d123366d424b5.htm"
+    },
+    {
+      "title": "Apollo · 2026 年第三季度业绩",
+      "url": "https://ir.apollo.com/_assets/_dd49f6fc137e85e84e61416ec83ee7ca/apollo/db/2247/22889/full_earnings_release/AGM_Earnings_Release_3Q%272026.pdf#page=7"
+    }
+  ],
+  "links": [
+    27,
+    128,
+    216,
+    31,
+    198,
+    317,
+    104
+  ],
+  "metric": "2025 年末管理资产 9,384 亿美元",
+  "cast": [
+    {
+      "slug": "marc-rowan",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，主导与 Athene 的合并和私人信贷业务扩张。"
+    },
+    {
+      "slug": "leon-black",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，带领早期收购与困境资产投资业务。"
+    },
+    {
+      "slug": "josh-harris",
+      "kind": "^",
+      "role": "联合创始人，参与建设私募股权与信贷投资平台，后退出日常管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1990",
+      "text": "马克·罗文、莱昂·布莱克和约书亚·哈里斯等人创办阿波罗。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "Athene 成立，围绕年金与退休储蓄建立长期投资组合。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "阿波罗在纽约证券交易所上市。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "罗文接替布莱克出任 CEO，推动公司治理与业务整合。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "完成与 Athene 的合并，形成资产管理和退休服务两大板块。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2024.09",
+      "text": "与花旗宣布规模 250 亿美元的私人信贷计划，让花旗接触的企业可以从银行以外取得直接贷款。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "推出私人信贷交易市场，试图让投资者能在贷款到期前转让原先难以买卖的资产。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "年末披露资产管理规模 9,384 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "业绩公告显示，截至 9 月末管理资产约 1.07 万亿美元，第三季度流入资金 530 亿美元。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

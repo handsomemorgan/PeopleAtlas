@@ -1,0 +1,100 @@
+{
+  "name": "Yann LeCun",
+  "zh": "杨立昆",
+  "hub": "纽约",
+  "org": "New York University",
+  "orgZh": "纽约大学",
+  "role": "纽约大学教授、AMI Labs 执行董事长、Meta 前首席 AI 科学家",
+  "field": "人工智能",
+  "summary": "他在贝尔实验室将卷积神经网络用于手写字符识别，随后在纽约大学和 Facebook 建立视觉学习研究团队。",
+  "education": "巴黎高等电子与电工技术工程师学院工程师文凭，巴黎第六大学计算机科学博士。",
+  "focus": "早期研究面向银行支票识别等实际场景。他在纽约大学任教并参与创建数据科学中心，2013 年受邀组建 Facebook 的人工智能研究实验室。近年的公开研究关注自监督学习与世界模型。2026 年纽约大学的讲者介绍列明他同时担任 AMI Labs 执行董事长。",
+  "timeline": [
+    [
+      "1988",
+      "加入贝尔实验室。"
+    ],
+    [
+      "1998",
+      "与合作者发表文档识别系统论文。"
+    ],
+    [
+      "2003",
+      "加入纽约大学。"
+    ],
+    [
+      "2013",
+      "创建 FAIR。"
+    ],
+    [
+      "2018",
+      "与 Bengio、Hinton 共同获图灵奖。"
+    ],
+    [
+      "2026",
+      "担任 AMI Labs 执行董事长，继续在纽约大学任教。"
+    ]
+  ],
+  "works": [
+    [
+      "Gradient-Based Learning Applied to Document Recognition",
+      "总结卷积网络在文档和数字识别中的应用。"
+    ],
+    [
+      "A Path Towards Autonomous Machine Intelligence",
+      "研究文章提出以环境模型和目标驱动机器学习的路线。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "AI Pioneer Yann LeCun Will Address the Class of 2026 at the NYU",
+      "url": "https://engineering.nyu.edu/news/ai-pioneer-yann-lecun-will-address-class-2026-nyu-tandon-commencement"
+    },
+    {
+      "title": "2026 Lemley Lecture Featuring AI Pioneer Yann LeCun | Lemley Lecture | Brown University",
+      "url": "https://lemley-lecture.brown.edu/past-lecture/2026-lemley-lecture-featuring-ai-pioneer-yann-lecun"
+    },
+    {
+      "title": "法兰西公学院｜杨立昆学术履历与论著",
+      "url": "https://www.college-de-france.fr/en/chair/yann-lecun-computer-sciences-and-digital-technologies-annual-chair/biography"
+    }
+  ],
+  "other": [
+    "Bell Labs",
+    "Meta",
+    "Facebook",
+    "AMI Labs"
+  ],
+  "slug": "yann-lecun",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2025_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "by": "Ecole  polytechnique from Paris",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "pic": "portraits/yann-lecun.webp",
+  "reading": [
+    {
+      "type": "2015 · 综述",
+      "title": "Deep Learning",
+      "desc": "三位作者在《自然》共同梳理深度学习如何让系统从数据中逐层学出表示，涉及图像、语音和语言。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26017442/",
+      "together": [
+        "yoshua-bengio",
+        "geoffrey-hinton"
+      ]
+    }
+  ],
+  "full": true,
+  "oids": [
+    58,
+    59,
+    60,
+    62
+  ],
+  "photo": null
+}

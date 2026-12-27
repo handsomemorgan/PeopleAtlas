@@ -1,0 +1,68 @@
+{
+  "name": "Eddie Yue",
+  "zh": "余伟文",
+  "hub": "香港",
+  "org": "Hong Kong Monetary Authority",
+  "orgZh": "香港金融管理局",
+  "role": "总裁",
+  "field": "金融监管",
+  "summary": "长期负责外汇储备管理、货币政策实施和金融市场发展，参与完善联系汇率制度。",
+  "education": "香港中文大学企业管理学士，伦敦大学法律学士及金融经济学硕士，哈佛大学工商管理硕士。",
+  "focus": "金管局成立时他便加入，先后参与机构发展、货币管理及金融基础设施工作。担任副总裁期间管理储备政策和外事等领域。任总裁后，继续推动离岸人民币市场发展及内地与香港金融市场互联互通。",
+  "timeline": [
+    [
+      "1993",
+      "加入新成立的香港金融管理局。"
+    ],
+    [
+      "2007",
+      "升任副总裁。"
+    ],
+    [
+      "2019",
+      "10月出任总裁。"
+    ],
+    [
+      "2024",
+      "获再度委任，10月起新任期五年。"
+    ]
+  ],
+  "works": [
+    [
+      "联系汇率制度",
+      "参与应对金融危机及完善港元汇率运行机制。"
+    ],
+    [
+      "离岸人民币市场",
+      "推动香港离岸人民币枢纽和跨境市场基础设施建设。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "香港金融管理局总裁履历",
+      "url": "https://www.hkma.gov.hk/eng/about-us/the-hkma/the-chief-executives-committee/"
+    },
+    {
+      "title": "香港特区政府2019年委任公告",
+      "url": "https://www.info.gov.hk/gia/general/201907/25/P2019072500643.htm"
+    },
+    {
+      "title": "香港特区政府2024年再度委任公告",
+      "url": "https://www.info.gov.hk/gia/general/202407/26/P2024072600197.htm"
+    }
+  ],
+  "photo": null,
+  "slug": "eddie-yue",
+  "credit": {
+    "url": "https://www.hkma.gov.hk/media/eng/img/about-the-hkma/the-hkma/advisory-committees/EddieYUE.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    209,
+    89
+  ]
+}

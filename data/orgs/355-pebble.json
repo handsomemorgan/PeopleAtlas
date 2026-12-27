@@ -1,0 +1,133 @@
+{
+  "id": 355,
+  "name": "Pebble",
+  "zh": "Pebble 智能手表",
+  "other": [],
+  "hub": "ashes",
+  "city": "帕洛阿尔托",
+  "field": "可穿戴设备",
+  "state": "停业",
+  "until": "2016",
+  "dead": true,
+  "changed": false,
+  "title": "两次众筹破纪录，为什么还会缺钱",
+  "story": "在众筹网站上，顾客先付款，团队再按订单制造。进入零售渠道后，Pebble 却得在商店卖出第一只新表前，先押注整个购物季的需求。创始人复盘时把现金危机归因于销量低于预测、库存过多、费用翻倍和毛利下降。公司没能延续，购买知识产权的 Fitbit、维护旧表的社区和重做手表的新公司各自保留了一部分成果。",
+  "refs": [
+    {
+      "title": "Success and Failure at Pebble",
+      "url": "https://ericmigi.com/blog/success-and-failure-at-pebble/"
+    },
+    {
+      "title": "Pebble Time smartwatch raised $20.3m in Kickstarter crowdfunding | Smartwatches | The Guardian",
+      "url": "https://www.theguardian.com/technology/2015/mar/30/pebble-time-smartwatch-kickstarter-crowdfunding"
+    },
+    {
+      "title": "Fitbit acquires assets from Pebble",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-acquires-assets-pebble/"
+    },
+    {
+      "title": "See the code that powered the Pebble smartwatches | Google Open Source Blog",
+      "url": "https://opensource.googleblog.com/2025/01/see-code-that-powered-pebble-smartwatches.html?m=1"
+    },
+    {
+      "title": "Why We’re Bringing Pebble Back",
+      "url": "https://ericmigi.com/blog/why-were-bringing-pebble-back/"
+    },
+    {
+      "title": "Pebble is back! // Pebble Developers",
+      "url": "https://developer.repebble.com/weareback/"
+    },
+    {
+      "title": "Pebble Shipping Timelines: Time 2, Round 2 & Index 01 | Pebble Help Center",
+      "url": "https://help.repebble.com/en/articles/14892130-shipping-timelines"
+    }
+  ],
+  "links": [
+    25,
+    46,
+    270,
+    16
+  ],
+  "metric": "2015 年 · 创始人披露销售约 8,200 万美元，低于约 1 亿美元的目标",
+  "cast": [
+    {
+      "slug": "eric-migicovsky",
+      "kind": "^",
+      "role": "创始人兼 CEO，负责早期产品、众筹和零售扩张。后来推动系统开源并另组团队。"
+    },
+    {
+      "slug": "james-park",
+      "kind": "?",
+      "role": "Fitbit 联合创始人兼 CEO，代表买方解释收购软件团队和知识产权的目的。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012.04",
+      "text": "首款 Pebble 在 Kickstarter 上发起众筹，最终筹得约 1,030 万美元。低功耗屏幕与可编程表盘成为早期特色。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "据创始人复盘，全年净利润约 900 万美元。早期众筹订单为首批生产提供现金。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "盈利回落到盈亏平衡，团队继续为下一代产品扩大投入。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2015.03",
+      "text": "Pebble Time 众筹以约 2,030 万美元收尾，几乎是初代的两倍。预订单热度成为团队判断零售需求的依据之一。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "2015全年",
+      "text": "创始人称销售目标约 1 亿美元，实际约 8,200 万美元。同期经营费用翻倍，较低的毛利率和积压库存一起挤压现金。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2016.12.07",
+      "text": "Fitbit 宣布收购与软件和固件开发有关的人员及知识产权，不包含硬件产品。原团队停止独立经营。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "2025.01.27",
+      "text": "Google 公布 PebbleOS 的开源代码。受第三方授权等限制，发布的源码需要补齐部分组件才能在硬件上运行。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "创始人另组 Core Devices，基于开源系统重做手表。新品牌延续同一套技术，原公司并未恢复经营。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026.12.24",
+      "text": "新团队更新多个型号的发货进度，称已经向 93 个国家和地区寄出手表。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

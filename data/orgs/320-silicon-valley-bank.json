@@ -1,0 +1,176 @@
+{
+  "id": 320,
+  "name": "Silicon Valley Bank",
+  "zh": "硅谷银行",
+  "other": [],
+  "hub": "ashes",
+  "city": "圣克拉拉",
+  "field": "商业银行",
+  "state": "接管",
+  "until": "2023",
+  "dead": true,
+  "changed": false,
+  "title": "创业公司的存款同时撤走",
+  "story": "硅谷银行服务于创业企业和风投机构。融资活跃时大量存款涌入，银行配置了期限更长的证券。利率上升压低债券市价，客户融资变慢又开始消耗存款。为补足流动性出售证券时，账面损失转为现实，存款人迅速撤资。",
+  "refs": [
+    {
+      "title": "The Fed - Review of the Federal Reserve’s Supervision and Regulation of Silicon Valley Bank…",
+      "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm"
+    },
+    {
+      "title": "OIG: Material Loss Review of Silicon Valley Bank - Board Report 2023-SR-B-013",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm"
+    },
+    {
+      "title": "The Fed - Evolution of Silicon Valley Bank",
+      "url": "https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm"
+    },
+    {
+      "title": "SILICON VALLEY BRIDGE BANK, N.A.",
+      "url": "https://www.fdic.gov/bank-failures/frequently-asked-questions-silicon-valley-bank-santa-clara-ca-0#page=1"
+    },
+    {
+      "title": "Silicon Valley Bank Celebrates 30 Years of Fueling Innovation Around the World",
+      "url": "https://www.svb.com/news/company-news/silicon-valley-bank-celebrates-30-years-of-fueling-innovation-around-the-world/"
+    },
+    {
+      "title": "SVB Financial Group - Silicon Valley Bank Celebrates 20 Years Of Dedication To Entrepreneurs",
+      "url": "https://ir.svb.com/news-and-research/news/news-details/2003/Silicon-Valley-Bank-Celebrates-20-Years-Of-Dedication-To-Entrepreneurs/default.aspx"
+    },
+    {
+      "title": "硅谷银行 8-K · 贝克尔接任首席执行官",
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000119312511011044/d8k.htm"
+    },
+    {
+      "title": "美国参议院 · 格雷格·贝克尔书面证词，2023 年 5 月",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/Becker%20Testimony%205-16-23.pdf#page=3"
+    },
+    {
+      "title": "计算机历史博物馆 · 硅谷银行创办团队口述史",
+      "url": "https://archive.computerhistory.org/resources/access/text/2015/07/102739977-05-01-acc.pdf#page=3"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Material Loss Review of Silicon Valley Bank",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf#page=9"
+    }
+  ],
+  "links": [
+    323,
+    315,
+    217,
+    321,
+    324
+  ],
+  "metric": "2023 年 3 月 9 日 · 单日存款流出逾 400 亿美元",
+  "cast": [
+    {
+      "slug": "greg-becker",
+      "kind": "^",
+      "role": "原集团 CEO，主导科技银行的扩张，在 2023 年接管时离任。"
+    },
+    {
+      "slug": "bob-medearis",
+      "kind": "!",
+      "role": "联合创办人，从硅谷创业企业的债务融资与银行服务缺口提出创业设想。"
+    },
+    {
+      "slug": "bill-biggerstaff",
+      "kind": "%",
+      "role": "联合创办人，在银行开业后长期负责寻找科技企业客户。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983.10",
+      "text": "比格斯塔夫、梅迪里斯与首任 CEO 罗杰·史密斯在圣何塞开设首间办公室，为当地科技企业提供银行服务。",
+      "refs": [
+        6,
+        9
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "在门洛帕克的沙丘路设办公室，靠近风投资金集中的街区。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "通过波士顿附近的办公室，把客户网络延伸到美国东海岸。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "房地产市场出现问题，银行首次录得年度净亏损，重新调整业务流程。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "开设专门服务高端葡萄酒行业的部门。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2011.04",
+      "text": "负责过风投业务和分行拓展的贝克尔接任 CEO。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2019–2021",
+      "text": "创投繁荣带来存款激增，资产规模迅速上升，风险管理未同步加强。",
+      "refs": [
+        3,
+        1
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "利率上升，长久期证券价值下跌。企业客户开始消耗存款。",
+      "refs": [
+        3,
+        11
+      ]
+    },
+    {
+      "date": "2023.03.08",
+      "text": "银行披露出售证券的损失及筹资计划，市场对流动性的担忧升级。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023.03.09",
+      "text": "单日流出存款超过 400 亿美元，管理层预计次日还将有 1,000 亿美元的提款需求。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2023.03.10",
+      "text": "加州监管机关关闭银行，联邦存款保险公司接管并设过桥安排。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023.03.26",
+      "text": "第一公民银行与监管机构达成承接过桥银行存款和贷款的协议，品牌获得延续。",
+      "refs": [
+        4
+      ]
+    }
+  ]
+}

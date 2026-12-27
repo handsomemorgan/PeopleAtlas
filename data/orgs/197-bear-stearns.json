@@ -1,0 +1,170 @@
+{
+  "id": 197,
+  "name": "Bear Stearns",
+  "zh": "贝尔斯登",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "投资银行",
+  "state": "并入",
+  "until": "2008",
+  "dead": false,
+  "changed": true,
+  "title": "投行的流动性危机",
+  "story": "贝尔斯登的经纪与固定收益业务要求客户、对手和短期资金提供者相信它能按时交收。抵押证券基金出事后，这种信任逐渐瓦解。交易对手撤出时，可用资金在数日内减少，留给管理层处置资产的时间很短。",
+  "refs": [
+    {
+      "title": "The Fed - Bear Stearns, JPMorgan Chase, and Maiden Lane LLC",
+      "url": "https://www.federalreserve.gov/regreform/reform-bearstearns.htm"
+    },
+    {
+      "title": "Financial Crisis Inquiry Commission",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/2010-0831-Governmental-Rescues.pdf#page=22"
+    },
+    {
+      "title": "Support for Specific Institutions",
+      "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+    },
+    {
+      "title": "Newsmaker: Sanford Weill - CBS News",
+      "url": "https://www.cbsnews.com/news/newsmaker-sanford-weill/"
+    },
+    {
+      "title": "George R. Roberts ’62",
+      "url": "https://resources.finalsite.net/images/v1544814259/culverorg/votmazyvn9cutgk1ljoi/Robertsbrochure.pdf#page=7"
+    },
+    {
+      "title": "Private equity pioneer Jerome Kohlberg dies",
+      "url": "https://finance.yahoo.com/news/private-equity-pioneer-jerome-kohlberg-144559888.html"
+    },
+    {
+      "title": "Oral history interview with Jerome Kohlberg, Jr. - OHS Digital Collections",
+      "url": "https://digitalcollections.ohs.org/sr-1254-oral-history-interview-with-jerome-kohlberg-jr"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年 1 月 CEO 交接",
+      "url": "https://www.sec.gov/Archives/edgar/data/777001/000091412108000035/be11616957-ex99_1.txt"
+    },
+    {
+      "title": "Alan Schwartz Joins Guggenheim Partners | Guggenheim Securities",
+      "url": "https://www.guggenheimsecurities.com/about/news/press-release/alan-schwartz-joins-guggenheim-partners-as-executive-chairman"
+    },
+    {
+      "title": "SEC Charges Two Former Bear Stearns Hedge Fund Managers With Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2008-115-sec-charges-two-former-bear-stearns-hedge-fund-managers-fraud"
+    },
+    {
+      "title": "摩根大通 · 对贝尔斯登的并购会计附注",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009AR-Consolidated-Financial-Statements-Notes.pdf#page=10"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年合并交易生效通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000089882208000592/body8k.htm"
+    },
+    {
+      "title": "纽约联储 · Maiden Lane 资产处置",
+      "url": "https://www.newyorkfed.org/markets/maidenlane/"
+    },
+    {
+      "title": "美联储 · 2012 年危机贷款偿付",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monthlyclbsreport201207.pdf#page=24"
+    }
+  ],
+  "links": [
+    3,
+    217,
+    315,
+    198,
+    199,
+    128
+  ],
+  "metric": "2008 年 5 月 · 摩根大通完成收购",
+  "cast": [
+    {
+      "slug": "alan-schwartz",
+      "kind": "^",
+      "role": "危机时期的 CEO，在流动性快速耗尽时参与出售谈判。"
+    },
+    {
+      "slug": "james-cayne",
+      "kind": "!",
+      "role": "长期掌舵者，担任 CEO 直到 2008 年初，见证公司固定收益业务做大。"
+    },
+    {
+      "slug": "david-solomon",
+      "kind": "-",
+      "role": "曾从事高收益债券相关工作，之后转至高盛，任职时间早于危机。"
+    },
+    {
+      "slug": "sanford-weill",
+      "kind": "-",
+      "role": "早期从传递文件的岗位进入证券业，后来在多家金融机构担任领导职务。"
+    },
+    {
+      "slug": "george-roberts",
+      "kind": "-",
+      "role": "1969 年加入公司金融部门，成为合伙人，1976 年与同事另创 KKR。"
+    },
+    {
+      "slug": "jerome-kohlberg-jr",
+      "kind": "%",
+      "role": "1955 年加入，参与早期企业收购融资并指导克拉维斯、罗伯茨。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1923",
+      "text": "公司在纽约创立，经营证券交易，后发展机构经纪与固定收益业务。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2007.06",
+      "text": "两只大量投资次贷相关证券的对冲基金崩溃，抵押证券估值和流动性风险集中暴露。",
+      "refs": [
+        10,
+        2
+      ]
+    },
+    {
+      "date": "2008.01",
+      "text": "凯恩在担任 CEO 近十五年后交棒，施瓦茨接任。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2008.03",
+      "text": "客户和交易对手撤资，纽约联储通过摩根大通提供短期支持，周末达成收购安排。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2008.05",
+      "text": "摩根大通于 5 月 30 日完成收购。股东按换股条款取得摩根大通股票。",
+      "refs": [
+        11,
+        12
+      ]
+    },
+    {
+      "date": "2008.06",
+      "text": "专门设立的 Maiden Lane LLC 购入贝尔斯登约 300 亿美元的资产，让难以立即出售的头寸可以分期处置。",
+      "refs": [
+        3,
+        13
+      ]
+    },
+    {
+      "date": "2012.06",
+      "text": "6 月 14 日，Maiden Lane LLC 全额还清向纽约联储借入的优先贷款。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 318,
+  "name": "Fidelity Investments",
+  "zh": "富达投资",
+  "other": [],
+  "hub": "street",
+  "city": "波士顿",
+  "field": "资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "明星基金经理之外的长期生意",
+  "story": "麦哲伦基金让许多投资者认识主动选股。富达还把账户服务、证券经纪与雇主退休计划连在一起。客户可以更换具体基金，但仍继续使用同一套账户和记录系统。经营重心由少数基金的表现逐步扩展到跨产品的客户服务。",
+  "refs": [
+    {
+      "title": "Fidelity Investments | About Fidelity",
+      "url": "https://about.fidelity.com/"
+    },
+    {
+      "title": "EDWARD C. JOHNSON 3RD",
+      "url": "https://fiasi.org/wp-content/uploads/2024/09/2016-Hall-of-Fame-Journal.pdf#page=4"
+    },
+    {
+      "title": "Abigail Johnson takes the helm of Fidelity - InvestmentNews",
+      "url": "https://www.investmentnews.com/mutual-funds/abigail-johnson-takes-the-helm-of-fidelity/69935"
+    },
+    {
+      "title": "Edward C. Johnson III dies; his leadership of Fidelity helped transform investing - The Bost…",
+      "url": "https://www.bostonglobe.com/2022/03/24/metro/edward-c-johnson-iii-dies-his-leadership-fidelity-helped-transform-investing/"
+    },
+    {
+      "title": "Fidelity Management & Research Company (FMR LLC)",
+      "url": "https://www.fidelity.com/myfidelity/InsideFidelity/NewsCenter/quickFacts/Magellan.html"
+    },
+    {
+      "title": "PETER LYNCH & CHRIS KUIPER:",
+      "url": "https://www.fidelity.com/bin-public/060_www_fidelity_com/documents/learning-center/110322%20rewards%20exclusive_UnderstandtheChange-Transcript_%20F.pdf#page=1"
+    },
+    {
+      "title": "富达 · 受托人与管理人员履历",
+      "url": "https://www.actionsxchangerepository.fidelity.com/ShowDocument/documentPDF.htm?applicationId=FIIS&clientId=Fidelity&collectionId=690229&criticalIndicator=N&docFormat=pdf&docName=1.703529.pdf&docType=ANN&pdfReaderStatus=N&securityId=02740&securityIdType=SASFN#page=36"
+    },
+    {
+      "title": "Peter S. Lynch | Museum of American Finance",
+      "url": "https://www.moaf.org/about/people/peter-lynch"
+    },
+    {
+      "title": "Digital Assets | Fidelity Institutional",
+      "url": "https://institutional.fidelity.com/institutions/institutional-solutions/digital-assets"
+    },
+    {
+      "title": "Fidelity Investments® Launches Spot Bitcoin Exchange-Traded Product, Fidelity® Wise Origin®…",
+      "url": "https://newsroom.fidelity.com/pressreleases/fidelity-investments--launches-spot-bitcoin-exchange-traded-product--fidelity--wise-origin--bitcoin-/s/02f9b68a-de40-41c5-baab-584ef8510471"
+    },
+    {
+      "title": "Q3 2026 Business Update | About Fidelity",
+      "url": "https://about.fidelity.com/data-and-insights/q3-2026-business-update"
+    },
+    {
+      "title": "Ned Johnson, who made Fidelity a fund titan, dies at 91",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-online/2022/03/24/ned-johnson-who-made-fidelity-a-fund-titan-dies-at-91"
+    },
+    {
+      "title": "Explore Fidelity's research-based, individualized money management approach and understand o…",
+      "url": "https://www.fidelity.com/products/funds/content/approach.html"
+    }
+  ],
+  "links": [
+    193,
+    20,
+    125,
+    309
+  ],
+  "metric": "2026 年第三季度管理资产 7.9 万亿美元",
+  "cast": [
+    {
+      "slug": "abigail-johnson",
+      "kind": "*",
+      "role": "2014 年起任 CEO，2016 年起兼任董事长，领导资产管理、经纪和雇主服务。"
+    },
+    {
+      "slug": "edward-c-johnson-ii",
+      "kind": "!",
+      "role": "公司创始人，从管理一只共同基金出发建立研究型资产管理业务。"
+    },
+    {
+      "slug": "edward-c-johnson-iii",
+      "kind": "!",
+      "role": "第二代经营者，担任 CEO 近四十年，推动经纪和退休金服务扩展。"
+    },
+    {
+      "slug": "peter-lynch",
+      "kind": "+",
+      "role": "1977 至 1990 年管理麦哲伦基金，后来任富达管理与研究公司副董事长，继续指导分析师。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1943",
+      "text": "爱德华·约翰逊二世接手 Fidelity Fund 的管理。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "1946",
+      "text": "爱德华·约翰逊二世成立 Fidelity Management & Research，管理富达基金。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1963",
+      "text": "后来称为麦哲伦的基金开始运作，首任基金经理为内德·约翰逊。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "推出免费电话购买基金及从货币市场基金开支票的服务，客户可以直接联系基金公司。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "内德·约翰逊接掌公司，同年彼得·林奇开始管理麦哲伦基金。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "1980年代初",
+      "text": "开始向雇主提供 401(k) 退休储蓄计划，开设第一家面向个人客户的投资者中心。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "推出 FundsNetwork，把其他公司的基金也放进同一个分销平台。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "彼得·林奇卸任基金经理，结束 13 年的管理任期。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "阿比盖尔·约翰逊接任集团 CEO。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "阿比盖尔接任董事长，管理权与董事会领导权完成新一轮交接。",
+      "refs": [
+        4,
+        7
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "通过富达数字资产部门为机构客户提供比特币托管。同一时期集团扩展零费率指数基金。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "推出追踪比特币现货价格的交易所交易产品 FBTC。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "管理资产为 7.9 万亿美元。包括记录维护等服务在内的平台行政管理资产为 20.1 万亿美元，两项统计范围重叠。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

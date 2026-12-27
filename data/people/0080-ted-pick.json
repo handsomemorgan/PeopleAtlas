@@ -1,0 +1,63 @@
+{
+  "name": "Ted Pick",
+  "zh": "泰德·皮克",
+  "hub": "华尔街",
+  "org": "Morgan Stanley",
+  "orgZh": "摩根士丹利",
+  "role": "董事长兼首席执行官",
+  "field": "投资银行",
+  "summary": "领导股票及固定收益交易业务，曾帮助摩根士丹利在金融危机期间筹集资本。",
+  "education": "1990 年毕业于明德学院，1994 年获哈佛商学院工商管理硕士学位。",
+  "focus": "他在摩根士丹利从股权资本市场一路晋升，先后主管机构股票、全球销售与交易。任联席总裁时，他同时统筹投行、股票、固定收益、资本市场及研究团队，并参与集团战略制定，随后接过集团经营权和董事会领导职责。",
+  "timeline": [
+    [
+      "1990",
+      "加入摩根士丹利。"
+    ],
+    [
+      "2002",
+      "晋升董事总经理。"
+    ],
+    [
+      "2024",
+      "1月接任首席执行官。"
+    ],
+    [
+      "2025",
+      "1月兼任董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "危机时期的股权融资",
+      "担任股权资本市场主管期间协助公司从资本市场补充资金。"
+    ],
+    [
+      "固定收益业务调整",
+      "作为全球销售与交易负责人，推动固收部门改善经营表现。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "摩根士丹利管理委员会履历",
+      "url": "https://www.morganstanley.com/about-us-governance/operating-committee/ted-pick"
+    },
+    {
+      "title": "摩根士丹利董事长交接公告",
+      "url": "https://www.morganstanley.com/press-releases/ted-pick-to-become-chairman-on-january-1--2025"
+    }
+  ],
+  "photo": null,
+  "slug": "ted-pick",
+  "credit": {
+    "url": "https://www.morganstanley.com/content/dam/msdotcom/people/profile-hero/ted-pick.jpg/_jcr_content/renditions/square_1x1.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    90
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Don Valentine",
+  "zh": "唐·瓦伦丁",
+  "hub": "硅谷",
+  "org": "Sequoia Capital",
+  "orgZh": "红杉资本",
+  "role": "已故创始人",
+  "field": "风险投资",
+  "summary": "从半导体行业进入创业投资，早期参与雅达利、苹果等公司的发展。",
+  "education": "在福特汉姆大学学习化学。",
+  "focus": "在仙童半导体等公司的经历使他熟悉芯片应用和产业客户。创立红杉后，他关注新技术能否打开大规模消费市场，并通过董事会参与企业发展。",
+  "timeline": [
+    [
+      "1972",
+      "创办红杉资本。"
+    ],
+    [
+      "1970年代",
+      "投资雅达利和苹果并参与董事会。"
+    ],
+    [
+      "2019",
+      "10月逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "Atari",
+      "支持电子游戏硬件走入消费市场。"
+    ],
+    [
+      "Apple",
+      "在个人计算机行业形成早期投资并参与公司治理。"
+    ]
+  ],
+  "other": [
+    "Fairchild Semiconductor",
+    "National Semiconductor"
+  ],
+  "sources": [
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "计算机历史博物馆人物档案",
+      "url": "https://computerhistory.org/profile/donald-t-valentine/"
+    }
+  ],
+  "photo": null,
+  "slug": "don-valentine",
+  "credit": {
+    "url": "https://framerusercontent.com/images/SZYQyYfaTX4R2fAFT1z9oqjtwA.webp?width=1082&height=722",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    68,
+    135,
+    136
+  ],
+  "deceased": true
+}

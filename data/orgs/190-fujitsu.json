@@ -1,0 +1,135 @@
+{
+  "id": 190,
+  "name": "Fujitsu",
+  "zh": "富士通",
+  "other": [],
+  "hub": "asia",
+  "city": "日本川崎",
+  "field": "计算与信息服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "电话交换机里的继电器催生了计算机",
+  "story": "早期电话交换设备与计算机都要精确控制成千上万个开关。富士通的工程师用熟悉的继电器搭建自动计算设备，之后逐步进入大型机、日文文字处理和信息系统集成。银行和企业客户需要系统多年稳定运行，维护与服务成为硬件之外的长期业务。",
+  "refs": [
+    {
+      "title": "Company milestones | Fujitsu Global",
+      "url": "https://global.fujitsu/en-global/about/corporate/museum/history"
+    },
+    {
+      "title": "Fujitsu's History (Chronology) ( - 1960) | Fujitsu Benelux",
+      "url": "https://global.fujitsu/en-benelux/about/corporate/history"
+    },
+    {
+      "title": "History of Fujitsu",
+      "url": "https://www.fujitsu.com/us/imagesgig5/2004report68_e.pdf#page=1"
+    },
+    {
+      "title": "FACOM 100-Computer Museum",
+      "url": "https://museum.ipsj.or.jp/en/computer/dawn/0008.html"
+    },
+    {
+      "title": "Ikeda Toshio-Computer Museum",
+      "url": "https://museum.ipsj.or.jp/en/pioneer/t-ikeda.html"
+    },
+    {
+      "title": "Reid Hoffman | Academy of Achievement",
+      "url": "https://achievement.org/achiever/reid-hoffman/"
+    },
+    {
+      "title": "富士通 · 从“京”到“富岳”的研发与交付",
+      "url": "https://www.fujitsu.com/downloads/SUPER/topics/sc20/supercomputer-fugaku-and-beyond-en-202011.pdf#page=2"
+    },
+    {
+      "title": "理化学研究所 · FugakuNEXT 基本设计报告",
+      "url": "https://www.r-ccs.riken.jp/fugaku-next/fugakunext_basicdesign-technicalreport_en.pdf#page=10"
+    }
+  ],
+  "links": [
+    191,
+    17,
+    239
+  ],
+  "metric": "1954 年 · FACOM 100 约 4,500 个继电器",
+  "cast": [
+    {
+      "slug": "toshio-ikeda",
+      "kind": "!",
+      "role": "计算机工程先驱，领导 FACOM 系列早期机器开发，推动从通信向通用计算拓展。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "-",
+      "role": "曾参与联网产品与虚拟社区相关工作，之后转向独立创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1935",
+      "text": "从富士电机分出通信设备制造业务，设立富士通信机制造株式会社。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1954",
+      "text": "池田敏雄团队完成 FACOM 100，以约 4,500 个继电器实现自动计算。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "公司更名富士通，计算机业务与通信设备共同发展。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "推出 OASYS 100 日文文字处理机，针对本地文字输入和编辑优化。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "霍夫曼在富士通参与在线产品，1997 年离开后创办 SocialNet。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "与日本理化学研究所共同开发的超级计算机“京”登上全球 TOP500 榜首。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2020.05",
+      "text": "完成后继超级计算机“富岳”的交付。团队转入软件调试，为向外部科研用户开放做准备。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.06",
+      "text": "与理化学研究所着手设计“富岳”的后继系统 FugakuNEXT。英伟达于 8 月加入设计。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.05",
+      "text": "理化学研究所公布系统基本设计报告，说明如何在同一平台支持大规模数值模拟和人工智能计算。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "alex-norstrom",
+  "name": "Alex Norström",
+  "zh": "亚历克斯·诺斯特伦",
+  "role": "负责订阅、业务增长和商业合作，2026 年成为联席 CEO。",
+  "org": "Spotify",
+  "orgZh": "声田",
+  "field": "音频平台",
+  "hub": "斯德哥尔摩",
+  "summary": "诺斯特伦在 King 参与社交游戏增长，后来在 Spotify 负责把免费听众转化为付费用户。他管理的业务还包括广告、内容授权与分发，涉及音乐、播客和有声书。2026 年，他与产品技术负责人共同接掌公司。",
+  "oids": [
+    109
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Spotify - Governance - Board of Directors - Person Details",
+      "url": "https://investors.spotify.com/governance/board-of-directors/person-details/default.aspx?ItemId=6d19244f-4bcc-4a0e-8344-7f75b58a8ccc"
+    },
+    {
+      "title": "2025 Alex Norström - Brilliant Minds",
+      "url": "https://brilliantminds.co/moderator/2025-4/"
+    },
+    {
+      "title": "Alex Norström | Gold House",
+      "url": "https://goldhouse.org/people/alex-norstrom/"
+    },
+    {
+      "title": "Spotify Announces Leadership Evolution: Daniel Ek to Become Executive Chairman, Alex Norströ…",
+      "url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    },
+    {
+      "title": "Spotify’s 2026 Investor Day Recap: Raising Ambition for the Next Era of Media — Spotify",
+      "url": "https://newsroom.spotify.com/2026-05-21/investor-day-recap/"
+    },
+    {
+      "title": "Spotify — Spotify: A Visual History",
+      "url": "https://newsroom.spotify.com/spotify-timeline/"
+    },
+    {
+      "title": "Spotify — About Spotify",
+      "url": "https://newsroom.spotify.com/company-info/"
+    },
+    {
+      "title": "Spotify - Governance",
+      "url": "https://investors.spotify.com/governance/"
+    },
+    {
+      "title": "Daniel Ek, Spotify - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+    },
+    {
+      "title": "Lunch with the FT: Daniel Ek",
+      "url": "https://www.euro2day.gr/ftcom_en/article-ft-en/1139430/lunch-with-the-ft-daniel-ek.html"
+    },
+    {
+      "title": "Spotify投资档案",
+      "url": "https://www.accel.com/companies/spotify"
+    },
+    {
+      "title": "Audio-First — Spotify",
+      "url": "https://newsroom.spotify.com/2019-02-06/audio-first/"
+    },
+    {
+      "title": "With Audiobooks Launching in the U.S. Today, Spotify Is the Home for All the Audio You Love…",
+      "url": "https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/"
+    },
+    {
+      "title": "Spotify Reports Third Quarter 2026 Earnings — Spotify",
+      "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在 King.com 推动社交游戏业务扩张。"
+    ],
+    [
+      "2011",
+      "加入 Spotify，出任增长副总裁。"
+    ],
+    [
+      "此后",
+      "担任联席总裁兼首席商务官，负责订阅、广告和内容。"
+    ],
+    [
+      "2026.01",
+      "接任联席 CEO 和董事。"
+    ],
+    [
+      "2026",
+      "与瑟德斯特伦共同主持上任后的首场投资者日。"
+    ]
+  ],
+  "works": [
+    [
+      "订阅增长",
+      "协调定价、市场拓展和付费会员服务。"
+    ],
+    [
+      "内容合作",
+      "参与管理平台授权内容、自有内容与商业分发。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 投资者日",
+      "title": "两位新任联席 CEO 的首场投资者日",
+      "desc": "内容涵盖管理层对订阅、广告和下一阶段产品路线的公开说明。",
+      "url": "https://newsroom.spotify.com/2026-05-21/investor-day-recap/",
+      "together": [
+        "gustav-soderstrom"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯德哥尔摩经济学院商业与经济学硕士，主修金融。",
+  "headline": "Spotify 联席 CEO、董事",
+  "direct": 5
+}

@@ -1,0 +1,172 @@
+{
+  "id": 325,
+  "name": "Nubank",
+  "zh": "Nu 数字银行",
+  "other": [],
+  "hub": "south",
+  "city": "圣保罗",
+  "field": "数字金融",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一张紫色信用卡如何打开银行市场",
+  "story": "传统银行依靠网点、经理和纸质手续服务客户。Nu 从手机管理的信用卡开始，把申请、账单、客服和额度调整集中在一个应用。进入存款和借贷后，团队既要保留简单的用户体验，又要发展本地信用判断和资金管理能力。",
+  "refs": [
+    {
+      "title": "Un viaje de 10 años - Por David Vélez - Nu International",
+      "url": "https://international.nubank.com.br/es/compania/un-viaje-de-10-anos-por-david-velez/"
+    },
+    {
+      "title": "Cristina Junqueira es reconocida en la lista CNBC Changemakers",
+      "url": "https://international.nubank.com.br/es/compania/cristina-junqueira-co-fundadora-de-nu-reconocida-en-la-lista-cnbc-changemakers-de-mujeres-que-transforman-los-negocios-en-2026/"
+    },
+    {
+      "title": "Jag Duggal: Is the Future of Fintech in the South? - Nu International",
+      "url": "https://international.nubank.com.br/company/jag-duggal-is-the-future-of-fintech-in-the-south/"
+    },
+    {
+      "title": "Nu México inaugura nuevas oficinas en la Ciudad de México con visita de su cofundadora, Cris…",
+      "url": "https://international.nubank.com.br/es/compania/nu-mexico-inaugura-nuevas-oficinas-en-la-ciudad-de-mexico-con-visita-de-su-cofundadora-cristina-junqueira/"
+    },
+    {
+      "title": "Nubank celebra dos años de su OPI con un crecimiento destacado y expandiéndose hacia nuevos…",
+      "url": "https://international.nubank.com.br/es/compania/nubank-celebra-dos-anos-de-su-opi-con-un-crecimiento-destacado-y-expandiendose-hacia-nuevos-mercados/"
+    },
+    {
+      "title": "Nu México supera los 13 millones de clientes",
+      "url": "https://international.nubank.com.br/es/compania/nu-mexico-supera-los-13-millones-de-clientes-e-impulsa-la-inclusion-financiera-mas-alla-de-las-grandes-ciudades/"
+    },
+    {
+      "title": "DOUG LEONE",
+      "url": "https://www.niaf.org/wp-content/uploads/2025/06/Doug-Leone-Bio.pdf#page=1"
+    },
+    {
+      "title": "美国货币监理署 · Nubank 初步有条件批准函",
+      "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/ca1362.pdf#page=1"
+    },
+    {
+      "title": "Nu US is here: everyday banking with no fees, all in one app | Nu US Blog",
+      "url": "https://nu.com/us/en/blog/news/nu-launches-in-the-us"
+    },
+    {
+      "title": "What is Nu (Nubank)? Nu US, the Nu Account and Nu Credit Card",
+      "url": "https://nu.com/us/en/blog/news/who-is-nu"
+    },
+    {
+      "title": "Nu Holdings Ltd. Reports Third Quarter 2026 Financial Results",
+      "url": "https://nu.com/en/newsroom/company/nu-holdings-ltd-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "title": "Matt Swann is Nubank's new CTO - Building Nubank",
+      "url": "https://building.nu.com/matt-swann-is-nubanks-new-cto/"
+    },
+    {
+      "title": "Nubank | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/nubank"
+    },
+    {
+      "title": "Fintech all-star Nubank raises a $750M mega round | TechCrunch",
+      "url": "https://techcrunch.com/2021/06/08/fintech-all-star-nubank-raises-a-750m-mega-round/"
+    }
+  ],
+  "links": [
+    332,
+    331,
+    291,
+    326,
+    313,
+    68
+  ],
+  "metric": "2026 年 12 月披露 · 拉美三国客户共 1.43 亿",
+  "cast": [
+    {
+      "slug": "david-velez",
+      "kind": "*",
+      "role": "创始人兼 CEO，将在拉丁美洲接受银行服务的亲身经历转化为数字银行产品。"
+    },
+    {
+      "slug": "cristina-junqueira",
+      "kind": "*",
+      "role": "联合创始人，从传统银行转入创业，参与信用卡与品牌建设，担任美国业务 CEO，2026 年推出当地产品。"
+    },
+    {
+      "slug": "edward-wible",
+      "kind": "^",
+      "role": "联合创始人、首任技术负责人，设计早期银行与信用卡系统的技术基础。"
+    },
+    {
+      "slug": "doug-leone",
+      "kind": "?",
+      "role": "作为投资人参与公司董事会治理，曾领导红杉全球业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2013",
+      "text": "戴维·韦莱斯在巴西与克里斯蒂娜·容凯拉、爱德华·威布尔共同创办 Nubank。",
+      "refs": [
+        1,
+        13
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "在巴西向公众推出可通过应用管理的信用卡。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "推出数字账户，开始提供储蓄等日常服务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "首任技术负责人威布尔转向共用技术平台，马特·斯旺接任 CTO。",
+      "refs": [
+        12,
+        14
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "12 月 9 日，母公司 Nu Holdings 在纽约证券交易所上市。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "墨西哥业务宣布客户数超过 1,300 万，验证了巴西以外市场的需求。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.01.29",
+      "text": "美国货币监理署对拟设全国性银行的申请发出初步有条件批准函。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.09.10",
+      "text": "容凯拉负责的 Nu US 推出美国账户和信用卡，存款由合作机构 Lead Bank 持有。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "Nu 披露在巴西、墨西哥和哥伦比亚合计服务 1.43 亿客户，第三季度净利润 11 亿美元。",
+      "refs": [
+        10,
+        11
+      ]
+    }
+  ]
+}

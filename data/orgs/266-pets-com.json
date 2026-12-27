@@ -1,0 +1,131 @@
+{
+  "id": 266,
+  "name": "Pets.com",
+  "zh": "Pets.com",
+  "other": [],
+  "hub": "ashes",
+  "city": "旧金山",
+  "field": "电商物流",
+  "state": "清算",
+  "until": "2000",
+  "dead": true,
+  "changed": false,
+  "title": "一袋宠物粮的运费",
+  "story": "宠物用品复购率高，但狗粮和猫砂又重又占空间。线上商店用折扣和运费补贴争取用户时，毛利难以承担配送与广告两笔成本。袜子木偶迅速出名，回头客带来的利润却没有及时覆盖开支。",
+  "refs": [
+    {
+      "title": "Pets.com · 2000 年 11 月董事会清算决定",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581100004383/f66158ex99-1.txt"
+    },
+    {
+      "title": "Julie Wainwright talks of Pets.com, Internet's evolution",
+      "url": "https://www.houstonchronicle.com/tech/article/Julie-Wainwright-talks-of-Pets-com-Internet-s-5565736.php"
+    },
+    {
+      "title": "Pets.com · 2000 年第二季度 10-Q，运费及毛利",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000089161800004394/e10-q.txt"
+    },
+    {
+      "title": "Amazon.com-Announces-Investment-in-Pets.com - US Press Center",
+      "url": "https://press.aboutamazon.com/1999/3/amazon-com-announces-investment-in-pets-com"
+    },
+    {
+      "title": "Pets.com Rolls Over, Prepares to Shut Down - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-nov-08-fi-48684-story.html"
+    },
+    {
+      "title": "CNET News.com - WebMagic",
+      "url": "https://www.webmagic.com/cnet-news-com/"
+    },
+    {
+      "title": "Julie Wainwright — Entrepreneur, Author, Speaker",
+      "url": "https://juliewainwright.com/"
+    },
+    {
+      "title": "IPET Holdings（原 Pets.com）· 2000 年 10-K，公司设立、融资和清算",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt"
+    }
+  ],
+  "links": [
+    265,
+    272,
+    82,
+    268,
+    350,
+    351
+  ],
+  "metric": "2000 年第二季度 · 毛利率改善至负 20%",
+  "cast": [
+    {
+      "slug": "julie-wainwright",
+      "kind": "^",
+      "role": "CEO，负责品牌投放、上市及最终收缩。后来创办奢侈品寄售平台 The RealReal。"
+    },
+    {
+      "slug": "greg-mclemore",
+      "kind": "-",
+      "role": "早期网站创办人，先期把宠物用品销售搬到网上。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "格雷格·麦克勒莫尔和伊娃·伍兹莫尔创建宠物用品网站。网站的历史早于后来上市的公司。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1999.02",
+      "text": "新公司在加州注册，温赖特在这一年出任 CEO。4 月融资时，公司从第三方买入 Pets.com 域名等资产。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "亚马逊入股，为新品牌提供线上流量和电商经验。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1999全年",
+      "text": "营收约 580 万美元，净亏损约 6,180 万美元。4 月至年底累计筹得约 9,020 万美元私募股权资金。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2000年初",
+      "text": "袜子木偶登上超级碗广告。2 月，公司首次公开发行 750 万股股票，募集约 7,700 万美元。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2000年第二季度",
+      "text": "仓储布局改善、地面运输范围扩大，毛利率从一季度的负 64% 升到负 20%。扣除商品和运输成本后仍是亏损。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2000.07",
+      "text": "公司聘请美林寻找买家或融资。美林接洽了 50 多个潜在对象，愿意当面谈的不足 8 个。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2000.11",
+      "text": "7 日宣布有序关闭，裁减约 255 个岗位。10 日关闭网上商店，库存、配送设备和吉祥物等资产分别处置。",
+      "refs": [
+        1,
+        8
+      ]
+    }
+  ]
+}

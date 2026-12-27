@@ -1,0 +1,121 @@
+{
+  "slug": "harry-markopolos",
+  "name": "Harry Markopolos",
+  "zh": "哈里·马科波洛斯",
+  "role": "外部分析人士，长期向监管机构质疑策略所报回报能否由市场交易实现。",
+  "org": "Madoff Investment Securities",
+  "orgZh": "麦道夫投资证券",
+  "field": "资产管理",
+  "hub": "纽约",
+  "summary": "哈里·马科波洛斯从事股票衍生品分析时，受命研究麦道夫所称的投资策略。他从可观察的期权成交量和回报波动出发，认为市场难以支持所报交易规模。多次示警未能阻止损失，事后他参与复盘监管失效的原因。",
+  "oids": [
+    254
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Madoff whistleblower to speak at UW Spring Ethics Symposium – UW–Madison News",
+      "url": "https://news.wisc.edu/madoff-whistleblower-to-speak-at-uw-spring-ethics-symposium/"
+    },
+    {
+      "title": "GE Whistleblower Report",
+      "url": "https://media.wbur.org/wp/2019/08/0815_markopolos-report.pdf#page=152"
+    },
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/about/offices/oig/reports/investigations/2009/oig-509.pdf#page=81"
+    },
+    {
+      "title": "No One Would Listen: A True Financial Thriller | Wiley",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/no-one-would-listen-a-true-financial-thriller-p-9780470625767"
+    },
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/files/oig-509.pdf#page=21"
+    },
+    {
+      "title": "SEC Charges Bernard L. Madoff for Multi-Billion Dollar Ponzi Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2008-293-sec-charges-bernard-l-madoff-multi-billion-dollar-ponzi-scheme"
+    },
+    {
+      "title": "Southern District of New York | Justice Department’s Tenth Distribution Provides Over $4 Bil…",
+      "url": "https://www.justice.gov/usao-sdny/pr/justice-departments-tenth-distribution-provides-over-4-billion-nearly-full-recovery"
+    },
+    {
+      "title": "Office of Public Affairs | Justice Department’s 10th Distribution Brings Total Provided to O…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-departments-10th-distribution-brings-total-provided-over-43b-nearly-full-recovery"
+    },
+    {
+      "title": "Bernie Madoff Case — FBI",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/bernie-madoff"
+    },
+    {
+      "title": "Ponzi schemer Bernie Madoff dies in prison at 82 - OPB",
+      "url": "https://www.opb.org/article/2021/04/14/ponzi-schemer-bernie-madoff-dies-in-prison-at-82/"
+    },
+    {
+      "title": "Complaint: Bernard L. Madoff; Bernard L. Madoff Investment Securities LLC",
+      "url": "https://www.sec.gov/litigation/complaints/2008/comp-madoff121108.pdf#page=5"
+    },
+    {
+      "title": "Investigation of Failure of the SEC to Uncover Bernard Madoff’s Ponzi Scheme",
+      "url": "https://www.sec.gov/about/offices/oig/reports/investigations/2009/oig-509.pdf#page=47"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "取得特许金融分析师资格。"
+    ],
+    [
+      "2000",
+      "首次向美国证交会提交有关麦道夫的分析。"
+    ],
+    [
+      "2001",
+      "再次向监管机构提供材料。"
+    ],
+    [
+      "2004",
+      "离开投资管理行业，转做金融欺诈调查。"
+    ],
+    [
+      "2005",
+      "递交更详细的风险信号清单。"
+    ],
+    [
+      "2009",
+      "证交会监察长报告重建了几次线索处理过程。"
+    ],
+    [
+      "2010",
+      "出版《无人倾听》。"
+    ]
+  ],
+  "works": [
+    [
+      "独立核验",
+      "用公开市场的成交容量与投资报告所暗示的交易需求交叉比对，提出可由外部交易记录检验的问题。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2010 · 纪实",
+      "title": "No One Would Listen · 无人倾听",
+      "desc": "回顾分析团队提出质疑并多次向监管机构报告的经历。",
+      "url": "https://www.wiley.com/en-us/shop/general-introductory-business-management/no-one-would-listen-a-true-financial-thriller-p-9780470625767",
+      "together": []
+    },
+    {
+      "type": "2009 · 监察报告",
+      "title": "美国证交会为何未能发现麦道夫骗局",
+      "desc": "对比具体举报内容与监管部门采取的行动。",
+      "url": "https://www.sec.gov/about/offices/oig/reports/investigations/2009/oig-509.pdf#page=81",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "金融调查人员、《无人倾听》作者",
+  "direct": 4
+}

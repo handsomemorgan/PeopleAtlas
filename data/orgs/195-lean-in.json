@@ -1,0 +1,113 @@
+{
+  "id": 195,
+  "name": "Lean In",
+  "zh": "向前一步",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "职业发展与公益",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一本书如何长成同伴互助网络",
+  "story": "桑德伯格用自己的职场经历提出一个问题，个人能怎样争取机会，组织又该如何调整晋升制度。Lean In 把讨论延伸到定期会面的小组。小组提供经验和行动支持，跨企业研究则把招聘、晋升和离职放到同一条职业路径里比较。",
+  "refs": [
+    {
+      "title": "Lean In FAQ: Programs, Circles, and Research | Lean In",
+      "url": "https://leanin.org/frequently-asked-questions/"
+    },
+    {
+      "title": "Lean In Circles: Leadership Groups for Women | Lean In",
+      "url": "https://leanin.org/circles/"
+    },
+    {
+      "title": "What Is Lean In? About the Organization | Lean In",
+      "url": "https://leanin.org/about/"
+    },
+    {
+      "title": "Women in the Workplace 2023",
+      "url": "https://leanin.org/media/documents/Women_in_the_Workplace_2023.pdf#page=43"
+    },
+    {
+      "title": "Women in the Workplace 2024: Print Version",
+      "url": "https://cdn-static.leanin.org/women-in-the-workplace/2024-pdf#page=54"
+    },
+    {
+      "title": "Meet the Lean In Authors: Bios and Backgrounds | Lean In",
+      "url": "https://leanin.org/about/author-biographies/"
+    },
+    {
+      "title": "Lean In 与麦肯锡 · 2024 年职场女性研究",
+      "url": "https://cdn-static.leanin.org/women-in-the-workplace/2024-pdf#page=4"
+    },
+    {
+      "title": "Lean In 与麦肯锡 · 2025 年调查结果",
+      "url": "https://leanin.org/report/women-in-the-workplace/"
+    }
+  ],
+  "links": [
+    60,
+    28,
+    196,
+    25
+  ],
+  "metric": "截至 2026 年 12 月 · 累计 17.3 万个互助圈",
+  "cast": [
+    {
+      "slug": "sheryl-sandberg",
+      "kind": "*",
+      "role": "创办人和同名著作作者，把科技企业管理经历用于倡导女性职业发展。"
+    },
+    {
+      "slug": "rachel-thomas",
+      "kind": "*",
+      "role": "联合创办人，领导研究与教育项目，参与发起年度职场研究。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2013",
+      "text": "桑德伯格出版《向前一步》，同时发起 LeanIn.Org，鼓励女性组成小规模互助圈。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "与麦肯锡共同启动 Women in the Workplace 年度研究，从企业数据追踪女性职业发展。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "研究团队在年度报告中持续分析首次晋升到经理岗位时出现的差距。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "年度报告指出，在样本内，每有 100 名男性首次晋升到经理岗位，对应获得晋升的女性有 81 名。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "新一轮研究覆盖 124 家机构和 9,500 名员工。报告中的首次晋升比例为每 100 名男性对应 93 名女性，部分群体的差距更大。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "官网披露，截至 12 月 1 日，全球 183 个国家累计成立 17.3 万个互助圈。",
+      "refs": [
+        2
+      ]
+    }
+  ]
+}

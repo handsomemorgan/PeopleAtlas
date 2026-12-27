@@ -1,0 +1,84 @@
+{
+  "name": "Jensen Huang",
+  "zh": "黄仁勋",
+  "hub": "硅谷",
+  "org": "NVIDIA",
+  "orgZh": "英伟达",
+  "role": "联合创始人、总裁兼首席执行官",
+  "field": "半导体",
+  "summary": "他把原本面向玩家的图形处理器带进科学计算，随后又把芯片、网络与开发工具组合成数据中心平台。",
+  "education": "俄勒冈州立大学电气工程学士，斯坦福大学电气工程硕士。",
+  "focus": "早期在 AMD 和 LSI Logic 做过芯片设计与业务管理。英伟达押注可编程图形管线时，还要说服游戏以外的开发者投入学习。CUDA 让科研人员可以沿用熟悉的语言调用 GPU，此后深度学习带来了新的需求。",
+  "timeline": [
+    [
+      "1993",
+      "与 Chris Malachowsky、Curtis Priem 共同创办英伟达。"
+    ],
+    [
+      "1999",
+      "推出 GeForce 256，确立消费级 GPU 产品线。"
+    ],
+    [
+      "2006",
+      "公布 CUDA，把并行计算能力开放给更广的开发群体。"
+    ],
+    [
+      "2020",
+      "完成对 Mellanox 的收购，扩展高速网络能力。"
+    ]
+  ],
+  "works": [
+    [
+      "CUDA",
+      "让研究人员直接编写并行计算程序，减少对图形接口的依赖。"
+    ],
+    [
+      "Blackwell",
+      "把处理器、互连和机架级系统一起设计，面向大规模模型训练与推理。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Jensen Huang | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+    },
+    {
+      "title": "Jensen Huang Author Page | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/author/jen-hsun-huang/"
+    },
+    {
+      "title": "NVIDIA in Brief",
+      "url": "https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/corporate-nvidia-in-brief.pdf#page=1"
+    }
+  ],
+  "other": [
+    "AMD",
+    "LSI Logic"
+  ],
+  "slug": "jensen-huang",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Anderseidesvik",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/jensen-huang.webp",
+  "reading": [
+    {
+      "type": "2025 · 主题演讲",
+      "title": "CES 2025 与 Project DIGITS",
+      "desc": "英伟达报道黄仁勋在拉斯维加斯展示个人 AI 超级计算机计划，把模型开发工具带到桌面。",
+      "url": "https://blogs.nvidia.com/blog/ces-2025-jensen-huang/",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    0,
+    1,
+    2,
+    38,
+    185
+  ],
+  "photo": null
+}

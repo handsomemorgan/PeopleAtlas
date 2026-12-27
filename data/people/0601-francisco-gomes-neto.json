@@ -1,0 +1,108 @@
+{
+  "slug": "francisco-gomes-neto",
+  "name": "Francisco Gomes Neto",
+  "zh": "弗朗西斯科·戈梅斯·内托",
+  "role": "有跨国制造企业经营经验，2019 年接任巴航工业 CEO，主持交易终止后的业务调整。",
+  "org": "Embraer",
+  "orgZh": "巴西航空工业",
+  "field": "航空制造",
+  "hub": "圣若泽杜斯坎普斯",
+  "summary": "戈梅斯·内托先在轨道交通、商用车控制系统、过滤设备和客车行业管理工厂与团队，再进入航空业。他接手巴航工业时，商用飞机业务正准备与波音合资。计划终止后，公司需要独立安排销售、产能和供应链。",
+  "oids": [
+    327
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "巴西航空工业公司 · 戈梅斯·内托履历",
+      "url": "https://www.embraer.com/media/5h0bs2lm/biography-francisco-gomes-neto-ceo.pdf#page=1"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年第三季度在手订单",
+      "url": "https://www.embraer.com/media-center/en?detail=33246&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年范堡罗航展发布",
+      "url": "https://embraer.com/media-center/pt?detail=27258&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · E-Jets E2 系列发展",
+      "url": "https://embraer.com/media/ezohn1js/das-2025-company-profile.pdf#page=1"
+    },
+    {
+      "title": "Embraer celebrates 55 years with focus on growth and confidence in the future",
+      "url": "https://embraer.com/media-center/en/?detail=13420&mediatype=NEWS"
+    },
+    {
+      "title": "História da Embraer",
+      "url": "https://embraer.com/centro-historico-historia-embraer/pt/"
+    },
+    {
+      "title": "LOT Polish Airlines Receive First E195-E2",
+      "url": "https://embraer.com/media-center/pt?detail=13437&mediatype=NEWS&page=0"
+    },
+    {
+      "title": "Boeing Company - Boeing Terminates Agreement to Establish Joint Ventures with Embraer",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2020/Boeing-Terminates-Agreement-to-Establish-Joint-Ventures-with-Embraer/default.aspx"
+    },
+    {
+      "title": "Ozires Silva - Aerospace Caltech - Lynn Booth & Kent Kresa Department of Aerospace",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/ozires-silva"
+    },
+    {
+      "title": "Norway’s Widerøe to be the E190-E2 Launch Operator",
+      "url": "https://www.embraer.com/media-center/en?detail=28853&mediatype=NEWS"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在克诺尔集团巴西公司任总裁，随后管理曼胡默尔美洲业务。"
+    ],
+    [
+      "其后",
+      "领导巴西客车制造集团 Marcopolo。"
+    ],
+    [
+      "2019.05",
+      "受任巴西航空工业公司总裁兼 CEO。"
+    ],
+    [
+      "2020",
+      "拟议的波音合资交易终止，商用飞机业务继续独立经营。"
+    ],
+    [
+      "2024",
+      "主持二十国集团工商峰会的贸易与投资工作组。"
+    ],
+    [
+      "2026.07",
+      "在范堡罗航展前介绍公司有关全球市场、生产效率和投资的规划。"
+    ]
+  ],
+  "works": [
+    [
+      "制造业复苏",
+      "保留独立商用飞机业务后，公司的制造计划要协调支线客机、公务机和其他机型的订单及交付能力。"
+    ],
+    [
+      "订单与交付",
+      "公司披露 2026 年三季度末在手订单为 357 亿美元。订单需要经过制造与交付，才能陆续转为销售收入。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 订单公告",
+      "title": "巴航工业第三季度在手订单",
+      "desc": "公司按商用飞机、公务航空和服务等板块披露待履约订单，并列出当季的新签合同。",
+      "url": "https://www.embraer.com/media-center/en?detail=33246&mediatype=NEWS",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "电气工程学位，修读过工商管理课程，拥有财务与控制方向 MBA。",
+  "focus": "航空工业、制造业管理",
+  "headline": "巴西航空工业公司总裁兼 CEO",
+  "direct": 4
+}

@@ -1,0 +1,172 @@
+{
+  "id": 148,
+  "name": "Xiaomi",
+  "zh": "小米集团",
+  "other": [],
+  "hub": "asia",
+  "city": "北京",
+  "field": "消费电子与汽车",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "先让用户试软件，再造手机和汽车",
+  "story": "小米先把手机操作系统交给一小群发烧友试用，从论坛反馈中迭代功能。直销和集中采购支撑了早期手机的定价。生态链公司又把同一个账号和终端扩展到家居产品。汽车沿用互联体验，却要求小米重新学习整车制造、交付和售后。",
+  "refs": [
+    {
+      "title": "Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/corporate-information/management"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "Company Profile | Xiaomi Corporation",
+      "url": "https://ir.mi.com/corporate-information/company-profile"
+    },
+    {
+      "title": "Smart EV, AI and Other New Initiatives",
+      "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/03/24/5-35-03/25Q4%20EN%20AC%20Xiaomi.pdf#page=13"
+    },
+    {
+      "title": "平安证券-小米集团-W(1810.HK)生态优势稳，汽车绘蓝图-250326.pdf",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202503261647822743_1.pdf#page=5"
+    },
+    {
+      "title": "小米大事记（2010年4月6日至今）",
+      "url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=12017942"
+    },
+    {
+      "title": "TikTok Names CEO and COO - Newsroom | TikTok",
+      "url": "https://newsroom.tiktok.com/tiktok-names-ceo-and-coo?lang=en"
+    },
+    {
+      "title": "字节跳动新加坡籍高管周受资 将兼任Tiktok首席执行官 | 联合早报",
+      "url": "https://www.zaobao.com.sg/news/china/story20210502-1143655"
+    },
+    {
+      "title": "许达来，46岁，非执行董事，现任本公司多家附属公司的董事。许达来",
+      "url": "https://cnbj1.fds.api.xiaomi.com/company/financial/zh-CN/IPO_c.pdf#page=406"
+    },
+    {
+      "title": "顺为资本迎来今年第 4 起 IPO：祝贺小米成功上市！ – 顺为资本",
+      "url": "https://shunwei.com/news/100"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "卢伟冰 | Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/management/luweibing"
+    },
+    {
+      "title": "小米手机发布：双核1.5GHz主频 售价1999元_手机_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/mobile/n/2011-08-16/15355936576.shtml"
+    },
+    {
+      "title": "小米集团 · 智能电动汽车业务公告",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0330/2021033000825_c.pdf#page=1"
+    },
+    {
+      "title": "小米集团 · 2026 年第三季度业绩",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf#page=2"
+    }
+  ],
+  "links": [
+    150,
+    151,
+    152,
+    177,
+    298,
+    46,
+    86,
+    297,
+    306,
+    307,
+    239
+  ],
+  "metric": "2025 年汽车交付 411,082 辆",
+  "cast": [
+    {
+      "slug": "lei-jun",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，主导从 MIUI、智能手机到智能汽车的业务决策。"
+    },
+    {
+      "slug": "lin-bin",
+      "kind": "*",
+      "role": "联合创始人，曾任总裁，参与早期团队搭建、手机业务与国际化。"
+    },
+    {
+      "slug": "lu-weibing",
+      "kind": "+",
+      "role": "从 Redmi 品牌和中国区业务走向集团经营，参与手机高端化和销售网络建设。"
+    },
+    {
+      "slug": "shou-zi-chew",
+      "kind": "-",
+      "role": "曾任 CFO 及国际业务负责人，参与上市和海外扩张。"
+    },
+    {
+      "slug": "xu-dalai",
+      "kind": "-",
+      "role": "早期投资人，2018 年小米上市时曾担任董事。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010.04",
+      "text": "雷军与林斌等人创办小米，先发布基于 Android 的 MIUI。",
+      "refs": [
+        3,
+        6,
+        11
+      ]
+    },
+    {
+      "date": "2011.08.16",
+      "text": "雷军发布第一代小米手机，定价 1,999 元。最初围绕 MIUI 聚集的用户有了专属硬件。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2018.07.09",
+      "text": "在香港联交所主板挂牌，智能手机和联网硬件成为两条主要业务线。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021.03",
+      "text": "董事会批准进入智能电动汽车行业。雷军牵头，首期拟投入 100 亿元人民币，十年投资计划为 100 亿美元。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "SU7 上市，汽车业务进入批量交付，全年交付 136,854 辆。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "全年汽车交付量升至 411,082 辆。年末平台连接智能设备约 10.79 亿台，不含手机、平板与笔记本。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "第三季度收入约 1,072 亿元人民币，交付新车 100,975 辆，其中澎湃系列超过一万辆。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

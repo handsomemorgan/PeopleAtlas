@@ -1,0 +1,242 @@
+{
+  "slug": "victor-glover",
+  "name": "Victor Glover",
+  "zh": "维克托·格洛弗",
+  "role": "阿耳忒弥斯二号飞行员，参与猎户座飞船的载人飞行操作，2026 年 9 月转为荣休宇航员。",
+  "org": "NASA",
+  "orgZh": "美国国家航空航天局",
+  "field": "航天与科学",
+  "hub": "华盛顿",
+  "summary": "格洛弗先后担任两类航天器的飞行员。龙飞船 Crew-1 任务要把人员送往近地轨道空间站，阿耳忒弥斯二号则把载人飞船带到月球附近，检验导航、通信和生命保障系统。",
+  "oids": [
+    343,
+    160
+  ],
+  "other": [
+    "SpaceX"
+  ],
+  "sources": [
+    {
+      "title": "NASA · 维克托·格洛弗任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1"
+    },
+    {
+      "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "title": "65 Years Ago: NASA Begins Operations - NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/"
+    },
+    {
+      "title": "Apollo 11 - NASA",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "NASA Announces Memorial Service for Astronaut Neil Armstrong - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-memorial-service-for-astronaut-neil-armstrong/"
+    },
+    {
+      "title": "STS-1 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-1/"
+    },
+    {
+      "title": "STS-88 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-88/"
+    },
+    {
+      "title": "NASA Welcomes 15th Administrator Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/"
+    },
+    {
+      "title": "Artemis II: NASA’s First Crewed Lunar Flyby in 50 Years - NASA",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "title": "Artemis II Flight Day 10: Live Re-Entry Updates - NASA",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "formerchairman",
+      "url": "https://www.isro.gov.in/ISRO_EN/sarabhaiformer.html"
+    },
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/people/jared-isaacman/"
+    },
+    {
+      "title": "Neil A. Armstrong - NASA",
+      "url": "https://www.nasa.gov/people/neil-a-armstrong/"
+    },
+    {
+      "title": "55 Years Ago: Gemini VIII, the First Docking in Space - NASA",
+      "url": "https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/"
+    },
+    {
+      "title": "NASA · 里德·怀斯曼任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf#page=2"
+    },
+    {
+      "title": "Christina Koch - NASA",
+      "url": "https://www.nasa.gov/people/christina-koch-2/"
+    },
+    {
+      "title": "Astronaut Jeremy Hansen's biography | Canadian Space Agency",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/canadian/retired/bio-jeremy-hansen.asp"
+    },
+    {
+      "title": "The History of Hubble - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/"
+    },
+    {
+      "title": "Shuttle Fleet Left Mark in Space, Hearts - NASA",
+      "url": "https://www.nasa.gov/history/shuttle-fleet-left-mark-in-space-hearts/"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "NASA Astronauts Launch from America in Historic Test Flight of SpaceX Crew Dragon - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    },
+    {
+      "title": "Key SpaceX Milestones",
+      "url": "https://www.nasa.gov/wp-content/uploads/2018/07/spacex_nasa_crs-5_presskit-105.pdf#page=24"
+    },
+    {
+      "title": "SpaceX - Mission",
+      "url": "https://new.spacex.com/mission"
+    },
+    {
+      "title": "NASA’s SpaceX Crew-1 Astronauts Headed to International Space Station - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-spacex-crew-1-astronauts-headed-to-international-space-station/"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "SpaceX - Space Exploration Technologies Corp. Announces Pricing of Initial Public Offering",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx"
+    },
+    {
+      "title": "SpaceX - Leadership",
+      "url": "https://ir.spacex.com/leadership/"
+    },
+    {
+      "title": "Roelof Botha | Board Member | Ethos",
+      "url": "https://ethos.gcs-web.com/board-member/roelof-botha"
+    },
+    {
+      "title": "SpaceX · 2026 年 8 月 14 日与 Anysphere 合并",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+    },
+    {
+      "title": "Gigafund",
+      "url": "https://www.gigafund.com/"
+    },
+    {
+      "title": "Elon Musk Says It's 'So Far, So Good' for SpaceX's 1st 60 Starlink Satellites | Space",
+      "url": "https://www.space.com/elon-musk-says-spacex-starlink-satellites-doing-well.html"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "title": "SpaceX · 2026 年第二季度报告及股票发行情况",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm"
+    },
+    {
+      "title": "SpaceX - Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16/"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "取得工程学学士学位，进入海军。"
+    ],
+    [
+      "2007",
+      "获试飞员资格，曾在美国和意大利飞过三十多种飞机。"
+    ],
+    [
+      "2013",
+      "入选 NASA 第 21 批宇航员。"
+    ],
+    [
+      "2018",
+      "获派担任 Crew-1 飞行员。"
+    ],
+    [
+      "2020–2021",
+      "驾乘「坚韧号」前往国际空间站，担任第 64/65 次远征飞行工程师，在轨 168 天。"
+    ],
+    [
+      "2023",
+      "获派担任阿耳忒弥斯二号飞行员。"
+    ],
+    [
+      "2026.04",
+      "与怀斯曼、科赫和汉森完成近十天的绕月试飞。"
+    ],
+    [
+      "2026.09",
+      "转为 NASA 荣休宇航员。"
+    ]
+  ],
+  "works": [
+    [
+      "Crew-1",
+      "这是龙飞船通过载人运输认证后的首次正式轮换飞行。"
+    ],
+    [
+      "猎户座",
+      "参与首次载人绕月试飞，两次太空任务累计约 178 天。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 任务履历",
+      "title": "从龙飞船到猎户座",
+      "desc": "两次载人飞行中，他都坐在飞行员席位上，任务手册分别记录了工作内容。",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "加州州立理工大学（圣路易斯奥比斯波）通用工程学士，后取得试飞工程、系统工程和军事作战艺术与科学三个硕士学位。",
+  "focus": "试飞、载人飞船操作",
+  "headline": "阿耳忒弥斯二号飞行员、NASA 荣休宇航员",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jsc2023e0016433_alt.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Josh Valcarcel"
+  },
+  "pic": "portraits/victor-glover.jpg"
+}

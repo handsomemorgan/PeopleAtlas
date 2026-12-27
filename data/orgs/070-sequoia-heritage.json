@@ -1,0 +1,114 @@
+{
+  "id": 70,
+  "name": "Sequoia Heritage",
+  "zh": "红杉传承基金 · HRTG Partners",
+  "other": [],
+  "hub": "street",
+  "city": "门洛帕克",
+  "field": "财富管理",
+  "state": "独立运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "创业者兑现股权之后，财富交给谁",
+  "story": "创业者出售股份后，往往仍有相当多的财产集中在同一家企业。Heritage 用期限较长的投资合伙结构替家族、创业者和公益机构分散配置。它和早期创投有人员渊源，但服务的客户、资金期限和投资范围都不同。",
+  "refs": [
+    {
+      "title": "Sequoia Capital partner Michael Moritz to exit firm after 38 years By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/sequoia-capital-partner-michael-moritz-to-exit-firm-after-38-years-3129185"
+    },
+    {
+      "title": "BAM - 2022 Management Information Circular",
+      "url": "https://bam.brookfield.com/sites/brookfield-bam-v2/files/brookfield-bam-v2/report-fillings/investor-downloads/shareholder-meeting-materials/bam-management-information-circular-may-9-2023.pdf#page=22"
+    },
+    {
+      "title": "Michael Moritz moves on, book-ending a long chapter at Sequoia Capital | TechCrunch",
+      "url": "https://techcrunch.com/2023/07/19/michael-moritz-moves-on-bookmarking-a-long-chapter-at-sequoia-capital/"
+    },
+    {
+      "title": "Board of Directors | Brookfield Asset Management (BAM)",
+      "url": "https://bam.brookfield.com/governance/board-directors"
+    },
+    {
+      "title": "Home Page - HRTG",
+      "url": "https://hrtg.com/"
+    },
+    {
+      "title": "9AT: HRTG GPE, LLC - Summary",
+      "url": "https://9at.com/Home/FundDetails/801-73343"
+    },
+    {
+      "title": "布鲁克菲尔德 · 董事履历与 HRTG 名称沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/1937926/000162828026013098/bam-20251231.htm"
+    }
+  ],
+  "links": [
+    68,
+    20,
+    193
+  ],
+  "metric": "路透 2023 年报道 · 管理规模约 150 亿美元",
+  "cast": [
+    {
+      "slug": "keith-johnson",
+      "kind": "*",
+      "role": "创始合伙人、CEO，负责为家族、创业者和慈善机构配置长期资金。"
+    },
+    {
+      "slug": "kevin-kelly",
+      "kind": "+",
+      "role": "HRTG 官网列为合伙人兼首席投资官，负责长期投资组合。"
+    },
+    {
+      "slug": "michael-moritz",
+      "kind": "?",
+      "role": "协助发起并曾参与董事会，2023 年以后加深顾问角色。"
+    },
+    {
+      "slug": "doug-leone",
+      "kind": "?",
+      "role": "作为红杉合伙人与莫里茨共同推动平台设立。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "基思·约翰逊等人启动面向创业者、家族和慈善机构的长期投资平台。",
+      "refs": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2010年创立时",
+      "text": "据 TechCrunch 回顾，莫里茨和莱昂内各以个人资金出资 1.5 亿美元，另有外部投资者出资 2.5 亿美元。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "约翰逊以创始合伙人兼 CEO 身份出现在公开公司治理文件中，管理团队与红杉的创业投资业务各有分工。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2023.07",
+      "text": "莫里茨离开红杉资本，转向加强对 Heritage 的顾问工作。同年路透报道其管理规模约为 150 亿美元。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "布鲁克菲尔德董事履历以 HRTG Partners 称呼该机构，注明前称 Sequoia Heritage。",
+      "refs": [
+        4,
+        7
+      ]
+    }
+  ]
+}

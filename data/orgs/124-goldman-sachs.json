@@ -1,0 +1,243 @@
+{
+  "id": 124,
+  "name": "Goldman Sachs",
+  "zh": "高盛",
+  "other": [
+    "高盛"
+  ],
+  "hub": "street",
+  "city": "纽约",
+  "field": "投资银行",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "合伙人资本为什么最终不够用",
+  "story": "高盛最初替商户将短期票据换成现金，随后发展证券承销、并购顾问与交易。合伙人资本在市场压力下可能随人员退出而减少。公司选择上市取得长期资本，又在金融危机时改为银行控股公司，融资来源和监管约束随之变化。",
+  "refs": [
+    {
+      "title": "In a Paradigm Shift, Goldman Sachs Decides to Go Public | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1999-ipo"
+    },
+    {
+      "title": "Commemorating the 25th Anniversary of Our IPO | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/ipo-anniversary"
+    },
+    {
+      "title": "Landmark IPO Helps an American Retailing Icon Achieve the Next Level of Growth | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1906-sears-roebuck-ipo.html"
+    },
+    {
+      "title": "Goldman Sachs Announces It Will Become a Bank Holding Company | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2008-bank-holding-company"
+    },
+    {
+      "title": "Marcus by Goldman Sachs Leverages Technology and Legacy of Financial Expertise in Dynamic Co…",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2016-marcus.html"
+    },
+    {
+      "title": "高盛管理委员会履历",
+      "url": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership/management-committee/david-solomon"
+    },
+    {
+      "title": "高盛大事记·首席执行官任命",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2018-solomon-ceo.html"
+    },
+    {
+      "title": "集团首席执行官任命公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2018/london-stock-exchange-group-appoints-david-schwimmer-chief-executive-officer"
+    },
+    {
+      "title": "LAU Chi Ping (Martin Lau) - Tencent",
+      "url": "https://www.tencent.com/zh-cn/team/lau-chi-ping-martin-lau/"
+    },
+    {
+      "title": "Pablo Salame - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/pablo-salame/"
+    },
+    {
+      "title": "LSEG Investor Update - 12 June 2017",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/events/presentation/lseg-investor-event-update-presentation-12jun2017.pdf#page=78"
+    },
+    {
+      "title": "Announcement Regarding Changes of Representative Directors | Media Room",
+      "url": "https://global.rakuten.com/corp/news/press/2013/1219_04.html"
+    },
+    {
+      "title": "James Mitchell - Tencent",
+      "url": "https://www.tencent.com/team/james-mitchell/"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Berkshire Hathaway to Invest $5 Billion in Goldman Sachs | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2008/berkshire-hathaway-invest"
+    },
+    {
+      "title": "Goldman Sachs Announces Agreement to Transition Apple Card Program to Chase | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/goldman-sachs-announces-agreement-to-transition-apple-card-program-to-chase/"
+    },
+    {
+      "title": "Goldman Sachs Reports 2026 Third Quarter Earnings Per Common Share of $17.01 and Annualized…",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Kozmo.com Reshuffles Top Management - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-jul-20-fi-55662-story.html"
+    },
+    {
+      "title": "A New Partner Joins the Family Business | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1882-samuel-sachs"
+    }
+  ],
+  "links": [
+    123,
+    90,
+    3,
+    12,
+    217,
+    49,
+    313,
+    199,
+    214,
+    127
+  ],
+  "metric": "1999 年 · 合伙制投行公开上市",
+  "cast": [
+    {
+      "slug": "marcus-goldman",
+      "kind": "!",
+      "role": "创始人，为纽约商户提供商业票据融资。"
+    },
+    {
+      "slug": "samuel-sachs",
+      "kind": "!",
+      "role": "早期合伙人，推动业务从家族商号扩展成证券公司。"
+    },
+    {
+      "slug": "lloyd-blankfein",
+      "kind": "^",
+      "role": "金融危机时期领导高盛，参与银行控股公司转型。"
+    },
+    {
+      "slug": "david-solomon",
+      "kind": "*",
+      "role": "长期主管投资银行业务，2018 年起任 CEO，负责集团战略与资源配置。"
+    },
+    {
+      "slug": "david-schwimmer",
+      "kind": "-",
+      "role": "在金融机构客户与交易所业务积累经验，2018 年转任伦交所集团 CEO。"
+    },
+    {
+      "slug": "martin-lau",
+      "kind": "-",
+      "role": "曾在亚洲投行部门参与科技企业融资，2005 年加入腾讯。"
+    },
+    {
+      "slug": "pablo-salame",
+      "kind": "-",
+      "role": "曾任副董事长，担任全球市场业务联席主管十年，2018 年离开。"
+    },
+    {
+      "slug": "xavier-rolet",
+      "kind": "-",
+      "role": "1984 至 1994 年曾在高盛工作，后来转往多个欧洲投行。"
+    },
+    {
+      "slug": "yoshihisa-yamada",
+      "kind": "-",
+      "role": "1999 年加入高盛日本，后来在乐天负责集团财务及移动通信业务。"
+    },
+    {
+      "slug": "james-mitchell",
+      "kind": "-",
+      "role": "曾在纽约任董事总经理，带领通信、媒体和娱乐研究团队追踪全球企业。"
+    },
+    {
+      "slug": "david-velez",
+      "kind": "-",
+      "role": "曾从事投资银行工作，进入风险投资行业后在巴西创办 Nubank。"
+    },
+    {
+      "slug": "joseph-park",
+      "kind": "-",
+      "role": "创办 Kozmo 前曾在高盛企业融资部门担任分析师。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1869",
+      "text": "马库斯·戈德曼在纽约经营商业票据业务。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1882",
+      "text": "塞缪尔·萨克斯成为岳父马库斯·戈德曼的初级合伙人，后来推动公司跟随美国客户进入海外市场。",
+      "refs": [
+        20
+      ]
+    },
+    {
+      "date": "1906",
+      "text": "参与西尔斯首次公开发行，扩展零售企业证券承销。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "高盛自身上市，结束长期私人合伙制。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2008.09",
+      "text": "获准转为银行控股公司。伯克希尔同意认购 50 亿美元永久优先股，在金融危机中为高盛补充资本。",
+      "refs": [
+        4,
+        15
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "推出 Marcus，尝试直接向消费者提供在线信贷等服务。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "所罗门接替布兰克费恩担任 CEO，随后接任董事长。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "与摩根大通旗下 Chase 签署 Apple Card 账户移交协议。高盛预计移交约需两年，过渡期仍负责运营。",
+      "refs": [
+        16
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布第三季度净营收 186.8 亿美元、净利润 52.9 亿美元，稀释后每股收益 17.01 美元。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

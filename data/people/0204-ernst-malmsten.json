@@ -1,0 +1,127 @@
+{
+  "slug": "ernst-malmsten",
+  "name": "Ernst Malmsten",
+  "zh": "恩斯特·马尔姆斯滕",
+  "role": "联合创始人兼 CEO，推进多国同步销售和外部融资。",
+  "org": "Boo.com",
+  "orgZh": "Boo.com",
+  "field": "电商物流",
+  "hub": "伦敦",
+  "summary": "恩斯特·马尔姆斯滕与凯萨·莱安德先做网络书店 Bokus，卖出后又在伦敦筹建 Boo.com。两人希望从第一天起就服务多个国家的时尚消费者。网站迟迟不能上线，筹备阶段的开支不断增加，留给真实销售验证商业模式的时间只剩数月。",
+  "oids": [
+    272
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ernst Malmsten, Kajsa Leander | Internet | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/oct/05/netrich.internet19"
+    },
+    {
+      "title": "Ernst Malmsten - Person - National Portrait Gallery",
+      "url": "https://www.npg.org.uk/collections/search/person/mp19028/ernst-malmsten"
+    },
+    {
+      "title": "Kajsa Leander: ”Rädslan att misslyckas är en god drivkraft” | Chef och Chefakademin",
+      "url": "https://chef.se/artiklar/kajsa-leander-radslan-att-misslyckas-ar-en-god-drivkraft/"
+    },
+    {
+      "title": "Boo hoo : a dot-com story from concept to catastrophe | WorldCat.org",
+      "url": "https://search.worldcat.org/title/Boo-hoo-%3A-a-dot-com-story-from-concept-to-catastrophe/oclc/654682173"
+    },
+    {
+      "title": "Boo Hoo",
+      "url": "https://www.penguin.co.uk/books/356599/boo-hoo-by-ernst-malmsten--erik-portanger-and-charles-drazin/9781448106776"
+    },
+    {
+      "title": "Ernst Malmsten: “E-commerce today’s barriers are the same than 20 years ago” | Modaes Global",
+      "url": "https://www.modaes.com/global/back-stage/ernst-malmsten-e-commerce-todays-barriers-are-the-same-tan-20-years-ago"
+    },
+    {
+      "title": "Boo is first big dot.com casualty | E-commerce | The Guardian",
+      "url": "https://www.theguardian.com/technology/2000/may/18/efinance.money"
+    },
+    {
+      "title": "Forrester Why did Boo flame out so fast?",
+      "url": "https://www.theregister.com/on-prem/2000/07/12/forrester-why-did-boo-flame-out-so-fast/1004816"
+    },
+    {
+      "title": "Britain's Boo.com Goes Broke - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-may-19-fi-31631-story.html"
+    },
+    {
+      "title": "Boo.com's spectactular bankruptcy | Internetmuseum",
+      "url": "https://internetmuseum.se/tidslinjen/boo-coms-spectactular-bankruptcy/"
+    },
+    {
+      "title": "Boo.com liquidation not bringing big money – Computerworld",
+      "url": "https://www.computerworld.com/article/1375385/boo-com-liquidation-not-bringing-big-money.html"
+    },
+    {
+      "title": "High-profile internet companies cut jobs | Money | The Guardian",
+      "url": "https://www.theguardian.com/money/2000/jan/29/personalfinancenews.shopping"
+    },
+    {
+      "title": "Bye, bye Boo Asset pick-up by WebTop | Business | The Guardian",
+      "url": "https://www.theguardian.com/business/2000/jun/15/efinance.internet"
+    },
+    {
+      "title": "Boo.com spent fast and died young but its legacy shaped internet retailing | Technology | Th…",
+      "url": "https://www.theguardian.com/technology/2005/may/16/media.business"
+    },
+    {
+      "title": "Boo Who? It's Fashionmall.com | WIRED",
+      "url": "https://www.wired.com/2000/06/boo-who-its-fashionmall-com/"
+    },
+    {
+      "title": "Boo.com opens its virtual doors",
+      "url": "https://www.marketingweek.com/boo-com-opens-its-virtual-doors/"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "与莱安德推出在线书店 Bokus。"
+    ],
+    [
+      "1998",
+      "筹划一家跨国运动与服饰电商企业。"
+    ],
+    [
+      "1999.11",
+      "Boo.com 在多次延期后上线。"
+    ],
+    [
+      "2000.05",
+      "公司缺少后续融资，进入清算。"
+    ],
+    [
+      "2001",
+      "与合著者出版创业复盘《Boo Hoo》。"
+    ],
+    [
+      "2019",
+      "在时尚零售行业活动上回顾早期电商的技术和运营条件。"
+    ]
+  ],
+  "works": [
+    [
+      "创业复盘",
+      "《Boo Hoo》对照融资速度、团队扩张和网站上线进度，讨论为什么资金并没有给团队留下足够的试错时间。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2001 · 创业回忆录",
+      "title": "Boo Hoo · 从创业构想到崩盘",
+      "desc": "马尔姆斯滕与埃里克·波坦格、查尔斯·德雷津合著，出版社另收录后续电子版。",
+      "url": "https://www.penguin.co.uk/books/356599/boo-hoo-by-ernst-malmsten--erik-portanger-and-charles-drazin/9781448106776",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾修读历史，后离校创业。",
+  "headline": "Boo.com 联合创始人、前首席执行官",
+  "direct": 7
+}

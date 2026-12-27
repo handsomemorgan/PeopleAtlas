@@ -1,0 +1,175 @@
+{
+  "id": 42,
+  "name": "Netscape",
+  "zh": "网景",
+  "other": [],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "互联网",
+  "state": "并入",
+  "until": "1999",
+  "dead": false,
+  "changed": true,
+  "title": "浏览器的第一场商业争夺",
+  "story": "网景把大学里的图形浏览技术带到普通人的桌面，靠下载迅速分发，再向企业出售浏览器和服务器软件。微软随 Windows 分发自家浏览器后，单卖客户端的空间急剧收窄。网景开放源代码，留下一支后来发展出 Firefox 的社区。",
+  "refs": [
+    {
+      "title": "April 4: Marc Andreessen Founds Netscape with Jim Clark | This Day in History | Computer His…",
+      "url": "https://www.computerhistory.org/tdih/april/4/"
+    },
+    {
+      "title": "Networking & The Web | Timeline of Computer History | Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "History of the Mozilla Project — Mozilla",
+      "url": "https://www.mozilla.org/en-US/about/history/"
+    },
+    {
+      "title": "Netscape",
+      "url": "https://en.wikipedia.org/wiki/Netscape"
+    },
+    {
+      "title": "COMPUTING CONVERSATIONS",
+      "url": "https://ihts.pr4e.com/columns/2013-01-Mitchell-Copyright-IEEE.pdf#page=1"
+    },
+    {
+      "title": "Mike McCue | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/mike-mccue"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "May 18: US Justice Department Files Antitrust Lawsuit against Microsoft | This Day in Histor…",
+      "url": "https://www.computerhistory.org/tdih/may/18/"
+    },
+    {
+      "title": "AOL completes Netscape purchase",
+      "url": "https://journalrecord.com/1999/03/18/aol-completes-netscape-purchase/"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "RIP: AOL kills Netscape – Computerworld",
+      "url": "https://www.computerworld.com/article/1573224/rip-aol-kills-netscape.html"
+    },
+    {
+      "title": "美国波多黎各破产法院 · 停用 Netscape 浏览器的兼容性通知",
+      "url": "https://www.prb.uscourts.gov/notices/08-02.pdf#page=1"
+    }
+  ],
+  "links": [
+    43,
+    41,
+    51,
+    25,
+    53,
+    344,
+    170,
+    349
+  ],
+  "metric": "1998 年 · 发布源代码，启动 Mozilla",
+  "cast": [
+    {
+      "slug": "marc-andreessen",
+      "kind": "^",
+      "role": "联合创始人，曾参与 Mosaic 的开发，将图形浏览器推向商业市场。"
+    },
+    {
+      "slug": "jim-clark",
+      "kind": "^",
+      "role": "离开硅图后为新公司提供启动资本，并与安德森组建团队。"
+    },
+    {
+      "slug": "ben-horowitz",
+      "kind": "-",
+      "role": "负责服务器等产品，随后与安德森二次创业。"
+    },
+    {
+      "slug": "brendan-eich",
+      "kind": "-",
+      "role": "在网景设计并实现 JavaScript，后来参与 Mozilla 的组建。"
+    },
+    {
+      "slug": "mike-mccue",
+      "kind": "^",
+      "role": "1996 至 1999 年担任技术副总裁，随后与戴维斯创立 Tellme。"
+    },
+    {
+      "slug": "angus-davis",
+      "kind": "-",
+      "role": "十八岁时加入，参与 Navigator 浏览器的产品管理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "吉姆·克拉克和马克·安德森共同创业，同年发布 Navigator。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "公司上市。浏览器成为访问新闻、邮件和在线商店的共同界面。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "1998.03",
+      "text": "公开浏览器套件源代码，Mozilla 项目由此诞生。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1998.05.18",
+      "text": "美国司法部就微软的竞争行为提起反垄断诉讼，Windows 与浏览器的捆绑对网景等竞争者的影响成为争议焦点。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1998.11",
+      "text": "美国在线宣布收购网景，意在整合门户、浏览器与网络服务。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "1999.03",
+      "text": "美国在线完成收购，网景结束独立运营。安德森、霍洛维茨等人后来共同创办 Loudcloud。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2007.12",
+      "text": "美国在线宣布停止维护 Netscape 浏览器，把开发资源转向其他业务。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2008.03.01",
+      "text": "浏览器各版本结束官方支持。品牌的产品寿命比网景作为独立公司的寿命多出近九年。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

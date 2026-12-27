@@ -1,0 +1,82 @@
+{
+  "name": "Daniel Ek",
+  "zh": "丹尼尔·埃克",
+  "hub": "斯德哥尔摩",
+  "org": "Spotify",
+  "orgZh": "声田",
+  "role": "联合创始人、执行董事长",
+  "field": "互联网",
+  "summary": "他在斯德哥尔摩将音乐授权、广告和付费订阅整合成在线服务，随后将平台扩展到播客与有声书。",
+  "education": "曾在瑞典皇家理工学院短期就读，后转向技术创业。",
+  "focus": "他早年参与广告技术与文件分享服务，出售 Advertigo 后与 Martin Lorentzon 创办 Spotify。为争取用户从非授权下载转向合法服务，公司需要同时处理曲库授权、播放延迟和付费转化。2026 年将日常管理交给两位联席 CEO。",
+  "timeline": [
+    [
+      "2006",
+      "创办 Spotify。"
+    ],
+    [
+      "2008",
+      "在欧洲推出服务。"
+    ],
+    [
+      "2011",
+      "进入美国市场。"
+    ],
+    [
+      "2018",
+      "在纽约证券交易所直接上市。"
+    ],
+    [
+      "2026",
+      "转任执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "Spotify Free 与 Premium",
+      "把有广告的免费服务和按月订阅组合在同一个产品中。"
+    ],
+    [
+      "Discover Weekly",
+      "按用户收听习惯生成每周发现歌单，帮助听众接触新作品。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Spotify｜执行董事长和两位联席首席执行官的交接安排",
+      "url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    },
+    {
+      "title": "Spotify 董事会｜丹尼尔·埃克",
+      "url": "https://investors.spotify.com/governance/"
+    },
+    {
+      "title": "Spotify — About Spotify",
+      "url": "https://newsroom.spotify.com/company-info/"
+    },
+    {
+      "title": "维基百科 · 丹尼尔·埃克生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Ek"
+    }
+  ],
+  "other": [
+    "Advertigo",
+    "µTorrent"
+  ],
+  "slug": "daniel-ek",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Daniel_Ek_EC_2025_(cropped).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/daniel-ek.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    109,
+    110,
+    111
+  ],
+  "photo": null
+}

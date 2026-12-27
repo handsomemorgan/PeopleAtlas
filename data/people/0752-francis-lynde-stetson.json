@@ -1,0 +1,95 @@
+{
+  "slug": "francis-lynde-stetson",
+  "name": "Francis Lynde Stetson",
+  "zh": "弗朗西斯·斯泰森",
+  "role": "曾作为摩根的重要法律顾问，参与铁路与大型控股公司安排。",
+  "org": "Davis Polk & Wardwell",
+  "orgZh": "达维律师事务所",
+  "field": "法律服务",
+  "hub": "纽约",
+  "summary": "斯泰森为美国铁路和金融企业提供重组与合并方面的法律服务。他为摩根参与设计的北方证券公司以控股方式整合多条铁路。随后发生的反垄断诉讼说明，改变持股结构并不能免除交易对市场竞争造成的影响。",
+  "oids": [
+    91
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "o Francis L. Stetson - Stetson House",
+      "url": "https://www.nps.gov/frla/learn/photosmultimedia/upload/Research-notes-for-Olmsted-GIS-April2016.pdf#page=1404"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/davis-polk-wardwell"
+    },
+    {
+      "title": "Francis N. Bangs - Historical Society of the New York Courts",
+      "url": "https://history.nycourts.gov/figure/francis-bangs/"
+    },
+    {
+      "title": "Davis Polk & Wardwell | Company Overview & News",
+      "url": "https://www.forbes.com/companies/davis-polk-wardwell/"
+    },
+    {
+      "title": "Geekplus HK$2.71 billion IPO and HKEX listing | Davis Polk",
+      "url": "https://www.davispolk.com/experience/geekplus-hk-2-71-billion-ipo-and-hkex-listing"
+    },
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "MiniMax concurrent HK$16.04 billion placement of shares and convertible bonds | Davis Polk",
+      "url": "https://www.davispolk.com/experience/minimax-concurrent-hk-16-04-billion-placement-shares-and-convertible-bonds"
+    },
+    {
+      "title": "Change in Senior Executive",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2019/191011_changese_e.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1867",
+      "从威廉姆斯学院毕业。"
+    ],
+    [
+      "1894",
+      "组织 Stetson, Jennings & Russell 律师事务所。"
+    ],
+    [
+      "1901",
+      "为北方证券公司的组建提供法律服务。"
+    ],
+    [
+      "1910—1911",
+      "担任纽约市律师协会主席。"
+    ],
+    [
+      "1920",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "铁路重组",
+      "参与大型铁路企业的公司结构与融资安排。"
+    ],
+    [
+      "北方证券",
+      "参与组建铁路控股公司，该结构随后被法院判定违反反垄断法。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "威廉姆斯学院毕业，后在哥伦比亚法学院学习。",
+  "headline": "企业与铁路重组律师",
+  "direct": 2,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Francis_Lynde_Stetson.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Bain News Service, publisher"
+  },
+  "pic": "portraits/francis-lynde-stetson.jpg"
+}

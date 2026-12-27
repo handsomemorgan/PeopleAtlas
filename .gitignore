@@ -1,0 +1,15 @@
+.DS_Store
+/dist/
+/art/log
+/art/*.rgb
+/art/space
+/tests/*.jpg
+/node_modules/
+__pycache__/
+*.pyc
+.env*
+*.key
+*.pem
+*.log
+*.zip
+*.tar.gz

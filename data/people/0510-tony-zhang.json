@@ -1,0 +1,135 @@
+{
+  "slug": "tony-zhang",
+  "name": "Tony Zhang",
+  "zh": "张志东",
+  "role": "联合创始人、前技术负责人，长期带领 QQ 后台和通信系统的技术建设。",
+  "org": "Tencent",
+  "orgZh": "腾讯",
+  "field": "社交与数字服务",
+  "hub": "深圳",
+  "summary": "张志东负责腾讯创业初期的技术研发和团队组建。随着 QQ 从一对一文字聊天扩展到群聊、语音和文件传输，团队要解决数以千万计的用户同时在线时，消息怎样送到正确的设备。卸任技术负责人后，他把更多时间用在内部教学。",
+  "oids": [
+    183
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "张志东 - Tencent",
+      "url": "https://www.tencent.net.cn/zh-cn/team/zhang-zhidong-tony-zhang/"
+    },
+    {
+      "title": "腾讯核心创始人张志东半年后卸任首席技术官--人民网通信频道--人民网",
+      "url": "https://tc.people.com.cn/n/2014/0320/c183175-24688030.html"
+    },
+    {
+      "title": "中国技术力量：腾讯技术十七年-腾讯云开发者社区-腾讯云",
+      "url": "https://cloud.tencent.com/developer/article/1042591"
+    },
+    {
+      "title": "For Immediate Release",
+      "url": "https://static.www.tencent.com/storage/uploads/2019/11/09/d15b2ee26035f58c4d780e54a12e9100.pdf#page=1"
+    },
+    {
+      "title": "腾讯是一家世界领先的互联网科技公司，始终坚持“用户为本，科技向善”的使命愿景。自 199",
+      "url": "https://static.www.tencent.com/attachments/ssv/2025/tencent-ssv-report-2024.pdf#page=2"
+    },
+    {
+      "title": "MA Huateng (Pony Ma) - Tencent",
+      "url": "https://www.tencent.com/team/ma-huateng-pony-ma/"
+    },
+    {
+      "title": "A Letter from Pony Ma: Tencent is an Enabler - Tencent",
+      "url": "https://www.tencent.com/pony-ma-tencent-is-an-enabler-and-connector-for-tech-for-good/"
+    },
+    {
+      "title": "Pony Ma: Consumer, Business and Society - The CBS Trinity - Tencent",
+      "url": "https://www.tencent.com/zh-cn/pony-ma-consumer-business-and-society-the-cbs-trinity/"
+    },
+    {
+      "title": "ZHANG Xiaolong (Allen Zhang) - Tencent",
+      "url": "https://www.tencent.com/team/zhang-xiaolong-allen-zhang/"
+    },
+    {
+      "title": "张小龙首次全面阐述小程序，定档1月9日上线（内附视频+全文）-腾讯云开发者社区-腾讯云",
+      "url": "https://developer.cloud.tencent.com/article/1049748"
+    },
+    {
+      "title": "腾讯：高交会上掘来“第一桶金”-深圳市档案馆",
+      "url": "https://www.szdag.gov.cn/dawh/tqssn/content/post_98512.html"
+    },
+    {
+      "title": "LAU Chi Ping (Martin Lau) - Tencent",
+      "url": "https://www.tencent.com/zh-cn/team/lau-chi-ping-martin-lau/"
+    },
+    {
+      "title": "Our people - Tencent",
+      "url": "https://www.tencent.com/newsroom/media-resources/our-people/"
+    },
+    {
+      "title": "管理团队 - Tencent",
+      "url": "https://www.tencent.com/zh-cn/newsroom/media-resources/our-people/"
+    },
+    {
+      "title": "腾讯：自己与自己的战争 | 南方周末",
+      "url": "https://www.infzm.com/contents/75474"
+    },
+    {
+      "title": "腾讯 · OICQ 的诞生与 QQ 的演进",
+      "url": "https://static.www.tencent.com/uploads/2019/12/18/bc6ee143861486379b1d78bf1393d3bc.pdf#page=14"
+    },
+    {
+      "title": "Weixin Pay - Tencent",
+      "url": "https://www.tencent.com/products/weixin-pay/"
+    },
+    {
+      "title": "腾讯 · 小程序上线日期与应用场景",
+      "url": "https://static.www.tencent.com/uploads/2019/12/18/775498e42e71f866396d99edfb77cbd9.pdf#page=10"
+    },
+    {
+      "title": "腾讯 · 2018 年组织架构调整公告",
+      "url": "https://static.www.tencent.com/storage/uploads/2019/11/09/06f37108e5174fd8b3fcc88a2041fe0b.pdf#page=1"
+    },
+    {
+      "title": "腾讯 · 2026 年第三季度业绩",
+      "url": "https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1993",
+      "从深圳大学计算机专业毕业。"
+    ],
+    [
+      "1996",
+      "在华南理工大学获得硕士学位。"
+    ],
+    [
+      "1998.11",
+      "参与创办腾讯，担任首席技术官。"
+    ],
+    [
+      "2014",
+      "卸任首席技术官，转向腾讯学院的授课及顾问工作。"
+    ]
+  ],
+  "works": [
+    [
+      "QQ架构",
+      "带队建设客户端与服务器之间的通信系统，团队按业务复杂度拆分连接管理、消息转发和群组服务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "技术回顾 · 通信系统",
+      "title": "中国技术力量，腾讯技术十七年",
+      "desc": "从客户端登录、维持连接到群聊服务，按系统拆解 QQ 的演进过程。",
+      "url": "https://cloud.tencent.com/developer/article/1042591",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "深圳大学计算机学士，华南理工大学计算机应用及系统架构硕士。",
+  "headline": "腾讯联合创始人、前首席技术官",
+  "direct": 3
+}

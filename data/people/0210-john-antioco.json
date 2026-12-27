@@ -1,0 +1,133 @@
+{
+  "slug": "john-antioco",
+  "name": "John Antioco",
+  "zh": "约翰·安蒂奥科",
+  "role": "前 CEO，尝试用线上订阅与线下还片联动，回应邮寄租赁的竞争。",
+  "org": "Blockbuster",
+  "orgZh": "百视达",
+  "field": "影视媒体",
+  "hub": "达拉斯",
+  "summary": "约翰·安蒂奥科曾把便利店连锁 Circle K 带出破产保护。执掌百视达期间，他主张让顾客在线订片、在门店换片，用实体网络抵御 Netflix 的邮寄订阅业务。这项方案能吸引用户，也会给门店带来额外履约成本。",
+  "oids": [
+    274
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Antioco, John F. - The Wall Street Transcript",
+      "url": "https://www.twst.com/bio/john-f-antioco/"
+    },
+    {
+      "title": "Taco Bell Chief Leaving for Blockbuster - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1997-06-04-fi-65422-story.html"
+    },
+    {
+      "title": "Blockbuster CEO to leave in &#0039;07",
+      "url": "https://www.inquirer.com/philly/business/20070321_Blockbuster_CEO_to_leave_in_07.html"
+    },
+    {
+      "title": "Blockbuster names former 7-Eleven chief as its new CEO and chairman - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2007-jul-03-fi-block3-story.html"
+    },
+    {
+      "title": "How I Did It: Blockbuster’s Former CEO on Sparring with an Activist Shareholder",
+      "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder"
+    },
+    {
+      "title": "Who really killed Blockbuster?",
+      "url": "https://www.retaildive.com/news/who-really-killed-blockbuster/564314/"
+    },
+    {
+      "title": "Last Blockbuster Video Store in the U.S.",
+      "url": "https://www.oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/pdf/#page=1"
+    },
+    {
+      "title": "Blockbuster to End Domestic Retail, DVD By Mail Services",
+      "url": "https://newsroom.notified.com/dish-tv/posts/pressreleases/blockbuster-to-end-domestic-retail-dvd-by-mai"
+    },
+    {
+      "title": "A timeline of Blockbuster's ride from megahit to flop",
+      "url": "https://www.retaildive.com/news/a-timeline-of-blockbusters-ride-from-megahit-to-flop/564305/"
+    },
+    {
+      "title": "First Blockbuster store opens | October 19, 1985 | HISTORY",
+      "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+    },
+    {
+      "title": "Academy of Achievement H Wayne Huizenga | SMEI",
+      "url": "https://smei.org/mission/aboutacademy/honoreesacademy/wayne_huizenga/"
+    },
+    {
+      "title": "Blockbuster 向美国证交会提交的在线租赁业务报道",
+      "url": "https://www.sec.gov/Archives/edgar/data/905895/000119312505049476/d425.htm"
+    },
+    {
+      "title": "Blockbuster adds to online rental program - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2006-nov-02-fi-briefs2x.6-story.html"
+    },
+    {
+      "title": "DISH Network Completes Acquisition of Blockbuster Assets",
+      "url": "https://www.prnewswire.com/news-releases/dish-network-completes-acquisition-of-blockbuster-assets-120735549.html"
+    },
+    {
+      "title": "Experience: I manage the last Blockbuster in the world | Life and style | The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2019/may/17/i-manager-the-last-blockbuster-store-in-the-world"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "带领 Circle K 上市。"
+    ],
+    [
+      "1996",
+      "参与完成 Circle K 与 Tosco 的合并，转任塔可贝尔首席执行官。"
+    ],
+    [
+      "1997",
+      "接掌百视达。"
+    ],
+    [
+      "2004",
+      "百视达启动网络租碟服务。"
+    ],
+    [
+      "2006",
+      "推出 Total Access，把邮寄租赁和门店换片结合。"
+    ],
+    [
+      "2007",
+      "在与董事会就薪酬及战略投入存在分歧之际离任。"
+    ],
+    [
+      "2011",
+      "在《哈佛商业评论》撰文回顾与激进股东的争议。"
+    ]
+  ],
+  "works": [
+    [
+      "线上线下换片",
+      "利用门店减少用户等待下一张光碟的时间，也让一次订阅可能产生更多次服务成本。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2011 · 经营者自述",
+      "title": "百视达前 CEO 回顾与激进股东的较量",
+      "desc": "安蒂奥科讲述订阅竞争、转型投入与公司内部对经营计划的分歧。",
+      "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "百视达前首席执行官",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:John_F_Antioco,_February_2022.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Glen E. Ellman geellman@mac.com www.glenellman.com"
+  },
+  "pic": "portraits/john-antioco.jpg"
+}

@@ -1,0 +1,129 @@
+{
+  "id": 145,
+  "name": "D. E. Shaw Research",
+  "zh": "肖氏研究所",
+  "other": [],
+  "hub": "orbit",
+  "city": "纽约",
+  "field": "计算科学",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "为一种科学计算任务设计整台机器",
+  "story": "戴维·肖在计算机和量化投资之外另建研究机构，专注科学计算。团队将大量重复计算放到专用芯片上，再用专门设计的通信网络连接各个处理器。匹兹堡超级计算中心等机构让大学研究者也能申请使用这些设备。",
+  "refs": [
+    {
+      "title": "D. E. Shaw Research: Core Technologies",
+      "url": "https://www.deshawresearch.com/technology.html"
+    },
+    {
+      "title": "D. E. Shaw Research: Drug Discovery",
+      "url": "https://www.deshawresearch.com/drug-discovery.html"
+    },
+    {
+      "title": "Simulation and Embedded Software Development for Anton,",
+      "url": "https://www.deshawresearch.com/publications/Simulation%20and%20Embedded%20Software%20Development%20for%20Anton%2C%20a%20Parallel%20Machine%20with%20Heterogeneous%20Multicore%20ASICs.pdf#page=1"
+    },
+    {
+      "title": "D. E. Shaw Research: Resources",
+      "url": "https://www.deshawresearch.com/resources.html"
+    },
+    {
+      "title": "Anton 3 | PSC",
+      "url": "https://www.psc.edu/resources/anton/"
+    },
+    {
+      "title": "Protein Research Leaps Forward with Anton at Pittsburgh Supercomputing Center | PSC",
+      "url": "https://www.psc.edu/protein-research-leaps-forward-with-anton-at-pittsburgh-supercomputing-center/"
+    },
+    {
+      "title": "诺贝尔奖官网 · 2024 年化学奖",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Who We Are – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are"
+    },
+    {
+      "title": "Hot Chips · Anton 3 专用处理器",
+      "url": "https://www.hc33.hotchips.org/assets/program/conference/day2/HC2021.DESRES.AdamButts.v03.pdf#page=14"
+    },
+    {
+      "title": "Third-Generation Anton Supercomputer Operational | PSC",
+      "url": "https://www.psc.edu/anton-3-operational/"
+    }
+  ],
+  "links": [
+    174,
+    22,
+    341
+  ],
+  "metric": "2021 年 · 公开第三代 Anton 设计成果",
+  "cast": [
+    {
+      "slug": "david-e-shaw",
+      "kind": "*",
+      "role": "创始人、首席科学家，组织计算机架构、软件与基础科学研究。"
+    },
+    {
+      "slug": "john-jumper",
+      "kind": "-",
+      "role": "早期在这里从事计算研究，随后攻读博士并进入 DeepMind。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2002",
+      "text": "戴维·肖组建独立的计算研究团队。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "第一代 Anton 专用计算机进入运行阶段，为长时间尺度的分子运动研究提供设备。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "开始通过匹兹堡超级计算中心向学术界开放计算资源。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "公开介绍第二代 Anton 架构，提高专用计算与通信效率。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "发表第三代 Anton 的系统设计成果，继续优化芯片和网络协作。",
+      "refs": [
+        4,
+        9
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "第三代 Anton 在匹兹堡超级计算中心投入运行。校外研究人员也可以通过申请使用这套专用计算资源。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "超算中心启动新一轮资源申请，随后向研究者介绍机器能力、使用资格与评审流程。",
+      "refs": [
+        5,
+        10
+      ]
+    }
+  ]
+}

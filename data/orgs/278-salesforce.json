@@ -1,0 +1,134 @@
+{
+  "id": 278,
+  "name": "Salesforce",
+  "zh": "赛富时",
+  "other": [
+    "赛富时"
+  ],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "企业软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "取消安装光盘，改变了销售软件的生意",
+  "story": "销售团队过去要购买许可证、配置服务器，再等 IT 部门升级。Salesforce 把客户记录放进浏览器，让企业按使用规模订阅。供应商随之承担持续运维的责任，也得到长期观察工作流程的机会。Tableau 和 Slack 分别补上了数据分析与团队沟通。",
+  "refs": [
+    {
+      "title": "The History of Salesforce - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/the-history-of-salesforce/"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Salesforce's First 25 Years: Blazing a Trail to the #1 AI CRM - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/25th-birthday-feature/"
+    },
+    {
+      "title": "Salesforce.com, Inc. - Governance - Executive Management",
+      "url": "https://investor.salesforce.com/governance/executive-management/"
+    },
+    {
+      "title": "Parker Harris, Co-Founder, Advisor to the CEO - Salesforce",
+      "url": "https://www.salesforce.com/news/parker-harris-headshot-2017/"
+    },
+    {
+      "title": "Salesforce 投资者问答 · 首次公开发行",
+      "url": "https://investor.salesforce.com/resources/investor-faqs/"
+    },
+    {
+      "title": "Salesforce Acquisitions - 2021 - Salesforce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-acquisitions/"
+    },
+    {
+      "title": "Salesforce Delivers Record Fourth Quarter Fiscal 2026 Results - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2026/02/25/fy26-q4-earnings/"
+    },
+    {
+      "title": "Microsoft Word - Bio_HooiLing_v1_1 Feb 2018.docx",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-hooiling.pdf#page=1"
+    },
+    {
+      "title": "Grab co-founder joins NUS Board",
+      "url": "https://news.nus.edu.sg/grab-co-founder-joins-nus-board/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Tableau - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2019/08/01/salesforce-completes-acquisition-of-tableau/"
+    },
+    {
+      "title": "Salesforce Completes Acquisition of Slack - Salesforce",
+      "url": "https://www.salesforce.com/news/press-releases/2021/07/21/salesforce-slack-deal-close/"
+    }
+  ],
+  "links": [
+    277,
+    69,
+    51,
+    237,
+    238,
+    313,
+    227,
+    285
+  ],
+  "metric": "2026 财年营收 415 亿美元",
+  "cast": [
+    {
+      "slug": "marc-benioff",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，从甲骨文离职后推动 CRM 按订阅交付，主导多次大型并购。"
+    },
+    {
+      "slug": "parker-harris",
+      "kind": "*",
+      "role": "联合创始人，曾负责工程、产品、安全和基础设施，持续参与董事会及技术战略。"
+    },
+    {
+      "slug": "tan-hooi-ling",
+      "kind": "-",
+      "role": "在旧金山总部负责重点战略和运营项目，2015 年回到 Grab。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "贝尼奥夫与哈里斯等人在旧金山创办公司，打算把客户关系管理软件通过网络交付。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2004.06.23",
+      "text": "在纽约证券交易所首次公开发行 1,000 万股，代码 CRM，这个股数未计入超额配售选择权。",
+      "refs": [
+        4,
+        6
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "完成收购 Tableau，客户数据可以进一步转为可视化分析。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "收购 Slack，把团队沟通与企业记录放入同一产品组合。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026财年",
+      "text": "截至 1 月 31 日的财年收入为 415 亿美元，公司将 Agentforce 等智能体服务列为重点。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

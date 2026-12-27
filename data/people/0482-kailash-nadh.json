@@ -1,0 +1,129 @@
+{
+  "slug": "kailash-nadh",
+  "name": "Kailash Nadh",
+  "zh": "凯拉什·纳德",
+  "role": "技术负责人，参与组织交易、账户及投资工具的内部开发。",
+  "org": "Zerodha",
+  "orgZh": "印度线上券商",
+  "field": "证券经纪",
+  "hub": "班加罗尔",
+  "summary": "纳德从个人博客程序进入开源软件社区，博士阶段研究计算语言学。2013 年他为 Zerodha 组建内部技术团队，随后开发面向普通投资者的交易工具。他也参与维护印度语言的数字档案和开源软件社区。",
+  "oids": [
+    232
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Kailash Nadh / Personal homepage",
+      "url": "https://nadh.in/"
+    },
+    {
+      "title": "[Techie Tuesday] Meet Kailash Nadh, the self-taught coder who built tech for India’s largest…",
+      "url": "https://yourstory.com/2020/05/techie-tuesday-kailash-nadh-self-taught-coder-zerodha"
+    },
+    {
+      "title": "Kite - Introduction – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/kite/kite-introduction"
+    },
+    {
+      "title": "Our company, history, and the people behind it",
+      "url": "https://www.zerodha.com/about/"
+    },
+    {
+      "title": "Our 10th anniversary and the future – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/our-10th-anniversary-and-the-future"
+    },
+    {
+      "title": "Zerodha going Zero brokerage – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage"
+    },
+    {
+      "title": "Introduction - Pi – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introduction-to-pi"
+    },
+    {
+      "title": "Zerodha brokerage charges, fees & taxes on trading and investing",
+      "url": "https://www.zerodha.com/charges"
+    },
+    {
+      "title": "16 years of Zerodha: Fresh enthusiasm – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/business-updates/16-years-of-zerodha-fresh-enthusiasm"
+    },
+    {
+      "title": "Introducing Zerodha Fund House – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introducing-zerodha-fund-house"
+    },
+    {
+      "title": "Introducing Coin - our Direct Mutual Fund Platform – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/coin/introducing-coin-our-direct-mutual-fund-platform"
+    }
+  ],
+  "timeline": [
+    [
+      "2002",
+      "发布开源博客系统 bMachine。"
+    ],
+    [
+      "2008",
+      "在伦敦取得计算机科学学士学位。"
+    ],
+    [
+      "2011",
+      "获人工智能与计算语言学博士学位。"
+    ],
+    [
+      "2013",
+      "组建 Zerodha 技术团队，任首席技术官。"
+    ],
+    [
+      "2015",
+      "团队推出浏览器交易应用 Kite 的测试版。"
+    ],
+    [
+      "2020",
+      "共同创立 FOSS United 和 Rainmatter 基金会。"
+    ],
+    [
+      "2022",
+      "共同创立印度语言数字档案基金会。"
+    ]
+  ],
+  "works": [
+    [
+      "交易软件",
+      "以浏览器界面连接交易、图表和账户工具。"
+    ],
+    [
+      "数字保存",
+      "通过开源项目和数字档案支持印度语言计算与文化资料保存。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "作者主页 · 技术随笔",
+      "title": "Kailash Nadh",
+      "desc": "个人主页按时间收录技术文章、开源项目和印度语言数字化公益工作。",
+      "url": "https://nadh.in/",
+      "together": []
+    },
+    {
+      "type": "2015 · 产品原档",
+      "title": "Kite — Introduction",
+      "desc": "早期发布记录介绍浏览器交易界面、图表和账户功能。",
+      "url": "https://zerodha.com/z-connect/kite/kite-introduction",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "英国密德萨斯大学计算机科学学士、人工智能与计算语言学博士。",
+  "headline": "Zerodha 首席技术官、开源软件开发者",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Kailash_Nadh_2023_(cropped).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "Biswarup Ganguly"
+  },
+  "pic": "portraits/kailash-nadh.jpg"
+}

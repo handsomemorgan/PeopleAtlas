@@ -1,0 +1,32 @@
+const glyphs={
+ map:'<ellipse cx="12" cy="12" rx="11" ry="4.4" transform="rotate(-36 12 12)"/><path d="M4.2 10a8 8 0 0 1 10.7-5.5M19.8 14A8 8 0 0 1 9 19.5"/><circle cx="12" cy="12" r="1.45" fill="currentColor"/>',
+ list:'<rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/>',
+ users:'<circle cx="9" cy="7.5" r="3.6"/><path d="M2.5 20v-1.4c0-3 2.9-5 6.5-5s6.5 2 6.5 5V20M16 4.3a3.6 3.6 0 0 1 0 6.8m2.2 3C20.5 15 21.5 16.9 21.5 20"/>',
+ mark:'<path d="M6 4a1.6 1.6 0 0 1 1.6-1.6h8.8A1.6 1.6 0 0 1 18 4v17l-6-4.2L6 21Z"/>',
+ star:'<path d="m12 2.6 3.03 6.13 6.77.99-4.9 4.78 1.16 6.75L12 18.06l-6.06 3.19L7.1 14.5 2.2 9.72l6.77-.99Z"/>',
+ lens:'<circle cx="10.6" cy="10.6" r="6.9"/><path d="m16 16 5 5"/>',
+ help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12.2 12.35 12 12.8 12 14M12 17h.01"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/>',
+ plus:'<path d="M5 12h14M12 5v14"/>',minus:'<path d="M5 12h14"/>',
+ expand:'<path d="M3 9V4a1 1 0 0 1 1-1h5m6 0h5a1 1 0 0 1 1 1v5m0 6v5a1 1 0 0 1-1 1h-5m-6 0H4a1 1 0 0 1-1-1v-5"/>',
+ shrink:'<path d="M9 3v6H3m18 0h-6V3M3 15h6v6m6 0v-6h6"/>',
+ target:'<circle cx="12" cy="12" r="7.5"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/>',
+ up:'<path d="m6 15 6-6 6 6"/>',down:'<path d="m6 9 6 6 6-6"/>',right:'<path d="m9 6 6 6-6 6"/>',left:'<path d="m15 6-6 6 6 6"/>',
+ arrow:'<path d="M4 12h16m-6 6 6-6-6-6"/>',back:'<path d="M20 12H4m6 6-6-6 6-6"/>',
+ close:'<path d="m5 5 14 14M5 19 19 5"/>',jump:'<path d="M6 18 18 6H7m11 11V6"/>',
+ trail:'<circle cx="4" cy="17" r="2.3"/><circle cx="20" cy="6" r="2.3"/><circle cx="11" cy="6" r="2.3"/><path d="M5 15 10 8m3.5-2h4"/>',
+ pause:'<path d="M9 5v14m6-14v14" stroke-width="2.6"/>',play:'<path d="m8 4 12 8-12 8Z"/>',
+ share:'<path d="m9 15 6-6M10 6 12 4a5 5 0 1 1 7 7l-2 2m-3 5-2 2a5 5 0 1 1-7-7l2-2"/>',
+ pin:'<path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+ time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ book:'<path d="M12 6Q7 2 2 5v14q5-3 10 1 5-4 10-1V5q-5-3-10 1Zm0 0v14"/>',
+ filter:'<path d="M2 6h5m4 0h11M2 12h11m4 0h5M2 18h5m4 0h11"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="18" r="2"/>',
+ menu:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/>',
+ export:'<path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>',
+ orbit:'<circle cx="12" cy="12" r="3"/><path d="M6 5a9 9 0 1 0 6-2"/><circle cx="9" cy="3.5" r="2"/>',
+ hand:'<path d="M6 11V6a1.5 1.5 0 0 1 3 0v4-6a1.5 1.5 0 0 1 3 0v6-5a1.5 1.5 0 0 1 3 0v5-3a1.5 1.5 0 0 1 3 0v7q0 7-6 7h-1q-3 0-5-3l-3.2-5q-1-3 2-2L6 12Z"/>',
+ mouse:'<rect x="5.5" y="2.5" width="13" height="19" rx="6.5"/><path d="M12 6v4"/>',
+ cursor:'<path d="m4 3 5.2 17.5 3.2-7.7 7.9-2.5Z"/>'
+};
+const icon=(n,w=18)=>'<svg width="'+w+'" height="'+w+'" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">'+glyphs[n]+'</svg>';
+const ib=(id,g,label,extra='',w=18)=>'<button class="iconbtn" data-action="'+id+'" title="'+label+'" aria-label="'+label+'" '+extra+'>'+icon(g,w)+'</button>';

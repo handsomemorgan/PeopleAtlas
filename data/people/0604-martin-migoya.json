@@ -1,0 +1,129 @@
+{
+  "slug": "martin-migoya",
+  "name": "Martín Migoya",
+  "zh": "马丁·米戈亚",
+  "role": "联合创始人、董事长兼 CEO，建立面向海外客户的拉美技术服务网络。",
+  "org": "Globant",
+  "orgZh": "Globant 软件服务",
+  "field": "软件与数字服务",
+  "hub": "布宜诺斯艾利斯",
+  "summary": "米戈亚与三位伙伴在阿根廷开办 Globant，面对的是海外企业的软件项目。公司上市后，业务逐渐从技术开发延伸到设计、品牌服务和人工智能。最近的变化是尝试以订阅形式出售由工程师和 AI 共同提供的服务。",
+  "oids": [
+    329
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Martín Migoya | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3052-martin-migoya"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=2"
+    },
+    {
+      "title": "Martín Migoya, Globant CEO, Received the Konex Award as an Innovative Businessman of the Decade",
+      "url": "https://www.globant.com/news/martin-migoya-globant-ceo-received-konex-award-innovative-businessman-decade"
+    },
+    {
+      "title": "Globant Reports 2026 Third Quarter Financial Results - Nov 19, 2026",
+      "url": "https://investors.globant.com/2026-11-19-Globant-Reports-2026-Third-Quarter-Financial-Results"
+    },
+    {
+      "title": "Globant selected by Harvard as a case study | Globant News",
+      "url": "https://www.globant.com/news/globant-selected-harvard-case-study-second-time-its-history"
+    },
+    {
+      "title": "Globant · 业务沿革和组织架构",
+      "url": "https://statics.globant.com/com/public/2024-02/Sustainability_report_2016.pdf#page=59"
+    },
+    {
+      "title": "Globant Investor Relations - FAQs",
+      "url": "https://investors.globant.com/faq"
+    },
+    {
+      "title": "Globant Shakes the Creative and Tech Industries by acquiring GUT, Cannes Lions 2023's Indepe…",
+      "url": "https://investors.globant.com/2023-11-28-Globant-Shakes-the-Creative-and-Tech-Industries-by-acquiring-GUT%2C-Cannes-Lions-2023s-Independent-Network-of-the-Year"
+    },
+    {
+      "title": "Globant Reports 2024 Fourth Quarter and Full Year Financial Results - Feb 20, 2025",
+      "url": "https://investors.globant.com/2025-02-20-Globant-Reports-2024-Fourth-Quarter-and-Full-Year-Financial-Results"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=3"
+    },
+    {
+      "title": "Néstor Nocetti - ISE 2027",
+      "url": "https://www.iseurope.org/past-speakers/nestor-nocetti"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "在布宜诺斯艾利斯联合创办 Globant。"
+    ],
+    [
+      "2005",
+      "出任董事长兼 CEO，与三位联合创始人入选 Endeavor 创业者计划。"
+    ],
+    [
+      "2008",
+      "获阿根廷科内克斯奖，受到技术创业领域的关注。"
+    ],
+    [
+      "2014",
+      "带领企业赴纽约证券交易所上市。"
+    ],
+    [
+      "2016",
+      "哈佛商学院再次将 Globant 选为案例。"
+    ],
+    [
+      "2026.11",
+      "在季度业绩中介绍 Glob.AI 服务平台和 AI Pods 的商业进展。"
+    ]
+  ],
+  "works": [
+    [
+      "海外交付",
+      "以拉美工程师团队承接海外软件与产品设计项目，再用跨区域布局扩大客户群。"
+    ],
+    [
+      "技术写作",
+      "合著《The Never Ending Digital Journey》和《Embracing the Power of AI》，讨论企业怎样应对数字技术的变化。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 案例介绍",
+      "title": "软件如何从阿根廷出口",
+      "desc": "Globant 介绍哈佛商学院第二次将其选作企业案例的背景。",
+      "url": "https://www.globant.com/news/globant-selected-harvard-case-study-second-time-its-history",
+      "together": [
+        "guibert-englebienne",
+        "martin-umaran",
+        "nestor-nocetti"
+      ]
+    },
+    {
+      "type": "2026 · 财季报告",
+      "title": "从顾问服务走向 AI Pods",
+      "desc": "公司分开披露本季度营收和新业务的年化收入规模，两者采用不同时间口径。",
+      "url": "https://investors.globant.com/2026-11-19-Globant-Reports-2026-Third-Quarter-Financial-Results",
+      "together": [
+        "guibert-englebienne"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "拉普拉塔国立大学电子工程专业，阿根廷宏观经济研究中心大学 MBA。",
+  "focus": "技术服务、软件创业",
+  "headline": "Globant 联合创始人、董事长兼 CEO",
+  "direct": 5
+}

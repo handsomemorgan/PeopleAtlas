@@ -1,0 +1,276 @@
+{
+  "slug": "hasso-plattner",
+  "name": "Hasso Plattner",
+  "zh": "哈索·普拉特纳",
+  "role": "联合创始人、前监事会主席，参与 R/3 和 HANA 技术路线。",
+  "org": "SAP",
+  "orgZh": "思爱普",
+  "field": "企业管理软件",
+  "hub": "瓦尔多夫",
+  "summary": "普拉特纳参与了 SAP 的两次关键技术转型。R/3 让企业软件摆脱单一大型机环境，内存列式数据库则让业务交易和报表分析更接近同一份实时数据。转到监事会后，他仍参与数据库研究与软件工程教育。",
+  "oids": [
+    227,
+    17
+  ],
+  "other": [
+    "IBM"
+  ],
+  "sources": [
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/"
+    },
+    {
+      "title": "A Common Database Approach for OLTP and OLAP Using an In-Memory Column Database",
+      "url": "https://doi.org/10.1145/1559845.1559846"
+    },
+    {
+      "title": "dblp: A common database approach for OLTP and OLAP using an in-memory column database.",
+      "url": "https://dblp.org/rec/conf/sigmod/Plattner09.html"
+    },
+    {
+      "title": "What is SAP HANA?",
+      "url": "https://www.sap.com/products/data-cloud/hana/what-is-sap-hana.html"
+    },
+    {
+      "title": "SAP History | About SAP",
+      "url": "https://www.sap.com/about/company/history.html"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "History | 2011 - 2020 | About SAP",
+      "url": "https://www.sap.com/about/company/history/2011-2020.html"
+    },
+    {
+      "title": "SAP Co-Chief Executive Officer Christian Klein Continues as CEO, Jennifer Morgan Departs - S…",
+      "url": "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"
+    },
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/taiwan/about/company/leadership/christian-klein.html"
+    },
+    {
+      "title": "SAP 2015 Annual Report",
+      "url": "https://www.sap.com/docs/download/investors/2015/sap-2015-annual-report.pdf#page=7"
+    },
+    {
+      "title": "The SAP HANA Revolution - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-hana-revolution/ba-p/13446823"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Shai Agassi | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/shai-agassi"
+    },
+    {
+      "title": "SAP · 2026 年第三季度业绩",
+      "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "timeline": [
+    [
+      "1968",
+      "加入 IBM 德国曼海姆团队，任程序开发人员。"
+    ],
+    [
+      "1972",
+      "与四名同事创办 SAP。"
+    ],
+    [
+      "1988",
+      "公司上市，任执行董事会副主席。"
+    ],
+    [
+      "1992",
+      "向美国客户介绍 R/3 的交付计划。"
+    ],
+    [
+      "1997–2003",
+      "任 CEO。"
+    ],
+    [
+      "1998",
+      "在波茨坦大学创办哈索·普拉特纳研究所。"
+    ],
+    [
+      "2003–2024",
+      "任 SAP 监事会主席。"
+    ],
+    [
+      "2009",
+      "在 SIGMOD 介绍把交易与分析放入同一内存列式数据库的方案。"
+    ]
+  ],
+  "works": [
+    [
+      "SAP R/3",
+      "推动以客户端和服务器为基础的企业应用在全球部署。"
+    ],
+    [
+      "内存数据库",
+      "团队探索如何减少业务数据库与分析系统之间的数据复制，这项研究后来走向 SAP HANA。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2009 · SIGMOD 主题报告",
+      "title": "A Common Database Approach for OLTP and OLAP Using an In-Memory Column Database",
+      "desc": "从交易系统和分析系统分离带来的延迟出发，讨论内存列式存储和统一数据处理。",
+      "url": "https://doi.org/10.1145/1559845.1559846",
+      "together": []
+    },
+    {
+      "type": "2024 · 公司史",
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board",
+      "desc": "回顾 R/3 交付、美国业务扩张和内存数据库研究。",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1968 年毕业于卡尔斯鲁厄理工学院通信工程专业。",
+  "headline": "SAP 联合创始人、前监事会主席",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Hasso_Plattner_HPI_Potsdam.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "by": "mika"
+  },
+  "pic": "portraits/hasso-plattner.jpg"
+}

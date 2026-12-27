@@ -1,0 +1,81 @@
+{
+  "name": "Lei Jun",
+  "zh": "雷军",
+  "hub": "北京",
+  "org": "Xiaomi",
+  "orgZh": "小米集团",
+  "role": "创始人、董事长兼首席执行官",
+  "field": "消费电子",
+  "summary": "他从金山软件的程序员和管理者转为天使投资人，后来与合伙人创建小米，将手机业务拓展至智能家居和汽车。",
+  "education": "武汉大学计算机系学士。",
+  "focus": "在金山长期负责软件业务，也曾参与创办卓越网。创办小米时，团队先推出 MIUI，与早期用户共同试验功能，再进入手机制造和硬件生态链。2021 年宣布进入智能电动汽车行业。",
+  "timeline": [
+    [
+      "1992",
+      "加入金山软件。"
+    ],
+    [
+      "2007",
+      "金山在香港上市。"
+    ],
+    [
+      "2010",
+      "创立小米。"
+    ],
+    [
+      "2018",
+      "小米在港交所上市。"
+    ],
+    [
+      "2024",
+      "小米 SU7 正式上市。"
+    ]
+  ],
+  "works": [
+    [
+      "MIUI",
+      "通过论坛和频繁更新让用户反馈直接进入系统迭代。"
+    ],
+    [
+      "小米汽车",
+      "由他牵头布局智能电动车业务，首款量产产品为 SU7。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/corporate-information/management"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "小米集团 · 公司披露文件",
+      "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf#page=62"
+    }
+  ],
+  "other": [
+    "Kingsoft",
+    "金山软件",
+    "卓越网",
+    "顺为资本"
+  ],
+  "slug": "lei-jun",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:%E9%9B%B7%E5%86%9B_Lei_Jun_20240425_1.jpg",
+    "license": "CC BY 4.0",
+    "by": "中国新闻社",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/lei-jun.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    148,
+    150,
+    151,
+    152
+  ],
+  "photo": null
+}

@@ -1,0 +1,102 @@
+{
+  "id": 62,
+  "name": "AMI Labs",
+  "zh": "先进机器智能实验室",
+  "other": [],
+  "hub": "europe",
+  "city": "巴黎",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "在语言之外学习物理世界",
+  "story": "杨立昆希望模型可以预测某个动作对环境的影响。团队研究如何从视频和传感器信息中抽取有用状态，让机器先在内部比较行动结果。工业和机器人是计划中的应用方向，融资进度与已交付的产品需要分开看。",
+  "refs": [
+    {
+      "title": "Yann LeCun’s Paris-based AI world model startup raises more than $1BN - Tech.eu",
+      "url": "https://tech.eu/2026/03/10/yann-lecun-s-paris-based-ai-world-model-startup-raises-more-than-1bn"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "AMI Labs",
+      "url": "https://hvcapital.com/portfolio/ami-labs"
+    },
+    {
+      "title": "杨立昆首次详谈 AMI 商业化路线：先发论文，再做工业 AI，最终进军机器人",
+      "url": "https://www.tmtpost.com/agent/ai-article/21603"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "Yann LeCun's AMI Labs raises $1.03B to build world models | TechCrunch",
+      "url": "https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/"
+    },
+    {
+      "title": "World model companies are keeping a lot of secrets | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/20/world-model-companies-are-keeping-a-lot-of-secrets/"
+    }
+  ],
+  "links": [
+    60,
+    58,
+    8,
+    293
+  ],
+  "metric": "2026 年 3 月 · 种子轮超 10 亿美元",
+  "cast": [
+    {
+      "slug": "yann-lecun",
+      "kind": "*",
+      "role": "联合创始人、执行董事长，提出以世界模型研究环境预测与规划。"
+    },
+    {
+      "slug": "alex-lebrun",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，负责团队组建和经营，曾创办医疗软件公司 Nabla。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025.12",
+      "text": "杨立昆确认创办 Advanced Machine Intelligence。团队由 Nabla 创始人勒布伦担任 CEO，研究如何用模型预测现实环境里的变化。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "宣布完成约 10.3 亿美元种子轮融资，投前估值 35 亿美元。巴黎总部之外，团队在纽约、蒙特利尔和新加坡布局研发。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "公布首家技术合作方 Nabla。双方拟在真实医疗工作场景中评估早期世界模型，考察模型能否理解持续变化的环境。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "杨立昆在访谈中解释团队的优先顺序，先验证研究路线，再尝试工业环境和机器人。纽约大学资料列其为执行董事长。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "联合创始人、世界模型负责人迈克尔·拉巴特表示团队仍处研究和构建阶段，尚未公开产品推出时间。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

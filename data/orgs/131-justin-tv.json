@@ -1,0 +1,147 @@
+{
+  "id": 131,
+  "name": "Justin.tv",
+  "zh": "贾斯汀直播",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "直播平台",
+  "state": "关停",
+  "until": "2014",
+  "dead": true,
+  "changed": false,
+  "title": "从一个人的日常直播到游戏社区",
+  "story": "金把摄像头对准自己的生活，最初频道的受众有限。团队开放直播工具后发现，游戏频道能持续吸引观众参与聊天，也更容易形成固定节目。公司于是让游戏独立成站，最后把工程与商业资源集中给这一条增长最快的业务。",
+  "refs": [
+    {
+      "title": "Justin.tv",
+      "url": "https://en.wikipedia.org/wiki/Justin.tv"
+    },
+    {
+      "title": "Twitch | Bessemer Venture Partners",
+      "url": "https://www.bvp.com/memos/twitch"
+    },
+    {
+      "title": "16 Years Of Twitch",
+      "url": "https://blog.twitch.tv/en/2023/03/16/16-years-of-twitch/"
+    },
+    {
+      "title": "A Letter from the CEO — August 25, 2014",
+      "url": "https://blog.twitch.tv/en/2014/08/25/a-letter-from-the-ceo-august-25-2014-b34c1cfbb099/"
+    },
+    {
+      "title": "After A Hot Start, Justin.tv Spins Off Socialcam, Its 'Instagram for Video' | TechCrunch",
+      "url": "https://techcrunch.com/2011/08/29/after-a-hot-start-justin-tv-spins-off-socialcam-its-instagram-for-video/"
+    },
+    {
+      "title": "YC个人档案",
+      "url": "https://www.ycombinator.com/people/michael-seibel"
+    },
+    {
+      "title": "Justin.TV Teams Up With On2 And Opens Network | TechCrunch",
+      "url": "https://techcrunch.com/2007/10/02/justintv-teams-up-with-on2-and-opens-network-finally/"
+    },
+    {
+      "title": "Justin.TV's Birthday Stats—57 Years Worth of Video and Counting. | TechCrunch",
+      "url": "https://techcrunch.com/2008/03/24/justintvs-birthday-stats%E2%80%9457-years-worth-of-video-and-counting/"
+    },
+    {
+      "title": "Twitch Hits One Million Monthly Active Broadcasters",
+      "url": "https://blog.twitch.tv/en/2014/02/09/twitch-hits-one-million-monthly-active-broadcasters-21dd72942b32/"
+    },
+    {
+      "title": "Amazon.com-to-Acquire-Twitch - US Press Center",
+      "url": "https://press.aboutamazon.com/2014/8/amazon-com-to-acquire-twitch"
+    }
+  ],
+  "links": [
+    132,
+    82,
+    16,
+    105
+  ],
+  "metric": "2014 年 8 月 · 原站关闭，Twitch 延续",
+  "cast": [
+    {
+      "slug": "justin-kan",
+      "kind": "^",
+      "role": "联合创始人兼首位主播，推动直播从个人实验转向开放平台。"
+    },
+    {
+      "slug": "michael-seibel",
+      "kind": "^",
+      "role": "联合创始人、早期 CEO，组织平台商业化，后创建 Socialcam。"
+    },
+    {
+      "slug": "emmett-shear",
+      "kind": "^",
+      "role": "联合创始人，主导把游戏频道发展成独立的 Twitch。"
+    },
+    {
+      "slug": "kyle-vogt",
+      "kind": "^",
+      "role": "联合创始人，参与原型设备和直播技术，后来转向自动驾驶。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007.03",
+      "text": "贾斯汀·金背着装有电脑和摄像头的设备，连续直播自己的日常生活。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2007.10",
+      "text": "平台开放注册，其他人也能建立自己的直播频道。Justin.tv 同时与视频技术公司 On2 合作。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2008.03",
+      "text": "团队在一周年时披露约有 2.8 万个频道，积累的视频总时长已超过 50 年。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2011.06",
+      "text": "团队年初在内部试验专门的游戏直播服务，6 月以 TwitchTV 名义推出。",
+      "refs": [
+        2,
+        9
+      ]
+    },
+    {
+      "date": "2011.08",
+      "text": "手机视频应用 Socialcam 拆分，迈克尔·塞贝尔转任新公司 CEO。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2014.01",
+      "text": "Twitch 的月活跃主播数达到 100 万。这个数字统计开播的人，与观看人数分开。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2014.02",
+      "text": "公司改用 Twitch Interactive 名称。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2014.08",
+      "text": "原 Justin.tv 网站关闭。8 月 25 日，亚马逊宣布拟以约 9.7 亿美元现金收购延续下来的 Twitch。",
+      "refs": [
+        1,
+        10
+      ]
+    }
+  ]
+}

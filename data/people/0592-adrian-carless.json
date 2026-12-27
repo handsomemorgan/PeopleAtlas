@@ -1,0 +1,111 @@
+{
+  "slug": "adrian-carless",
+  "name": "Adrian Carless",
+  "zh": "阿德里安·卡利斯",
+  "role": "参与《共和国：革命》设计，在制作人员名单中列为联合首席设计师。",
+  "org": "Elixir Studios",
+  "orgZh": "灵药游戏工作室",
+  "field": "游戏",
+  "hub": "伦敦",
+  "summary": "卡利斯的早期署名有美术、地图和角色设计，后来逐渐转向游戏规则与制作管理。到 Elixir 开发《共和国：革命》时，他已做过开放式交易游戏和回合制战术游戏，在新作中与同事共同担任首席设计师。",
+  "oids": [
+    23
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Adrian Carless - Video Game Credits - MobyGames",
+      "url": "https://www.mobygames.com/person/5209/adrian-carless/credits/"
+    },
+    {
+      "title": "Republic: The Revolution credits (Windows, 2003) - MobyGames",
+      "url": "https://www.mobygames.com/game/10168/republic-the-revolution/credits/windows/"
+    },
+    {
+      "title": "Elixir Studios To Close Doors",
+      "url": "https://www.gamedeveloper.com/game-platforms/elixir-studios-to-close-doors"
+    },
+    {
+      "title": "Elixir Studios",
+      "url": "https://en.wikipedia.org/wiki/Elixir_Studios"
+    },
+    {
+      "title": "Elixir Studios - MobyGames",
+      "url": "https://www.mobygames.com/company/4001/elixir-studios/"
+    },
+    {
+      "title": "Elixir Studios Closes | Shacknews",
+      "url": "https://www.shacknews.com/article/36796/elixir-studios-closes"
+    },
+    {
+      "title": "Adrian Carless - MobyGames",
+      "url": "https://www.mobygames.com/person/5209/adrian-carless/"
+    },
+    {
+      "title": "Eidos takes a stake in the Elixir of games | Business | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/aug/13/9"
+    },
+    {
+      "title": "Elixir Studios: Closes Down – Techgage",
+      "url": "https://techgage.com/news/b_elixir_studiosb_closes_down/"
+    },
+    {
+      "title": "Evil Genius 2: World Domination | Rebellion",
+      "url": "https://rebellion.com/games/evil-genius-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "1992",
+      "为《Space Crusade》的 Amiga 和 Atari ST 版本制作画面。"
+    ],
+    [
+      "1993–1994",
+      "先后参与《Zool》的地图设计和《Zool 2》的角色设计。"
+    ],
+    [
+      "1996",
+      "担任《Normality》制作人和《Re-Loaded》创意制作人。"
+    ],
+    [
+      "1998",
+      "负责《Hardwar》的设计与制作。"
+    ],
+    [
+      "2000",
+      "在《Hogs of War》主机和电脑版本中均署名高级设计师。"
+    ],
+    [
+      "2003",
+      "任《共和国：革命》联合首席设计师。"
+    ],
+    [
+      "2007–2008",
+      "以外部设计师身份参与《Geon: Emotions》和《Monster Lab》。"
+    ]
+  ],
+  "works": [
+    [
+      "共和国：革命",
+      "团队尝试在一座虚拟城市中模拟市民关系，玩家通过组织活动与争取支持改变政治格局。"
+    ],
+    [
+      "Hogs of War",
+      "在两个平台版本中参与战术游戏设计，为后来处理群体角色与策略系统积累经验。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "作品年表",
+      "title": "从《Zool》到《共和国：革命》",
+      "desc": "按游戏和平台核对卡利斯在设计、美术与制作中的署名。",
+      "url": "https://www.mobygames.com/person/5209/adrian-carless/credits/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "游戏设计、制作、策略模拟",
+  "headline": "《共和国：革命》联合首席设计师",
+  "direct": 2
+}

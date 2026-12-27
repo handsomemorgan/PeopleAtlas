@@ -1,0 +1,198 @@
+{
+  "id": 34,
+  "name": "SoftBank",
+  "zh": "软银集团",
+  "other": [],
+  "hub": "asia",
+  "city": "东京",
+  "field": "控股投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从软件批发商到芯片与模型的共同股东",
+  "story": "孙正义起初替软件商打通日本零售渠道。互联网兴起后，软银用投资换取对新平台的参与，再用电信业务积累的现金和外部资金收购 Arm、设立愿景基金。到生成式 AI 阶段，芯片设计、模型和算力基础设施成为集团相互关联的三笔押注。",
+  "refs": [
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "Who We Are - SoftBank Group Report 2026 | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/ir/financials/annual_reports/2026/who_we_are"
+    },
+    {
+      "title": "Completion of Additional $22.5 Billion Investment in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20251231"
+    },
+    {
+      "title": "Follow-on Investments in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260227"
+    },
+    {
+      "title": "Announcing The Stargate Project | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20250122"
+    },
+    {
+      "title": "SoftBank Announces Expanded Role for Rene Haas; Continues as Arm CEO | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260421"
+    },
+    {
+      "title": "Mr. Rajeev Misra to Step Down as Corporate Officer | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20220831"
+    },
+    {
+      "title": "阿里巴巴 · 合伙人制度与软银的早期投资",
+      "url": "https://esg.alibabagroup.com/ui/pdfs/Alibaba-ESG-Report-2018.pdf#page=11"
+    },
+    {
+      "title": "The results of the tender offer by BB Mobile and acquisition of subsidiary | SoftBank Group…",
+      "url": "https://group.softbank/en/news/press/20060425"
+    },
+    {
+      "title": "The official history of Arm - Arm Newsroom",
+      "url": "https://newsroom.arm.com/blog/arm-official-history"
+    },
+    {
+      "title": "Form 20-F for ARM Holdings PLC UK filed 05/26/2026",
+      "url": "https://investors.arm.com/static-files/0b97f8e1-ac58-4b25-84d8-9df66807ab19#page=58"
+    },
+    {
+      "title": "SoftBank Vision Fund's First Major Closing | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20170522"
+    },
+    {
+      "title": "Execution of Follow-on Investment (First Tranche) in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260401_0"
+    },
+    {
+      "title": "Execution of Follow-on Investment (Third Tranche) in OpenAI | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20261001"
+    },
+    {
+      "title": "Update on Acquisition of ABB Ltd’s Robotics Business | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20261106"
+    },
+    {
+      "title": "Biography: Yoshimitsu Goto | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/about/officer/goto"
+    }
+  ],
+  "links": [
+    35,
+    36,
+    63,
+    14,
+    324,
+    156,
+    330,
+    142,
+    143,
+    340
+  ],
+  "metric": "2026 年 10 月 · 完成当年对 OpenAI 的 300 亿美元追加投资",
+  "cast": [
+    {
+      "slug": "masayoshi-son",
+      "kind": "*",
+      "role": "创始人，推动移动通信收购、愿景基金和对 Arm、OpenAI 的集中投资。"
+    },
+    {
+      "slug": "yoshimitsu-goto",
+      "kind": "+",
+      "role": "集团财务负责人，主管融资、财务战略和资产负债管理。"
+    },
+    {
+      "slug": "rene-haas",
+      "kind": "+",
+      "role": "集团董事，2026 年 4 月兼任 SoftBank Group International CEO，继续负责 Arm。"
+    },
+    {
+      "slug": "rajeev-misra",
+      "kind": "-",
+      "role": "2014 年起负责集团战略融资，2022 年辞去集团执行职务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981",
+      "text": "孙正义创办日本软件银行，向零售商分销个人电脑软件。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "投资阿里巴巴，持股后来成为集团重要资金来源。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "收购 Vodafone 日本业务，进入移动通信市场。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2016.09.05",
+      "text": "收购英国处理器设计公司 Arm，将低功耗芯片纳入投资组合。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "愿景基金首次大规模交割，引入外部长期资金。",
+      "refs": [
+        2,
+        12
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "参与发起美国 AI 基础设施项目 Stargate，孙正义出任项目董事长，OpenAI 负责运营。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025.12.26",
+      "text": "按美国时间通过愿景基金二期向 OpenAI 支付第二次交割的 225 亿美元资金。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.02.27",
+      "text": "与 OpenAI 签订新一轮合计 300 亿美元的投资协议，约定分批交割。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.04.01",
+      "text": "集团宣布完成这轮投资的首笔 100 亿美元付款。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.10.01",
+      "text": "支付最后一笔 100 亿美元，本轮 300 亿美元全部交割。集团称对 OpenAI 的累计投资达到 646 亿美元，持股约 13%。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.11.06",
+      "text": "披露 11 月 4 日收到的中国外资安全审查通知。禁令涉及 ABB 机器人业务的中国部分，软银表示仍在与 ABB 讨论。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

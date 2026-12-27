@@ -1,0 +1,118 @@
+{
+  "id": 199,
+  "name": "Irving Trust",
+  "zh": "欧文信托",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "商业银行与信托",
+  "state": "并入",
+  "until": "1989",
+  "dead": false,
+  "changed": true,
+  "title": "华尔街一号和一场持续两年的收购",
+  "story": "欧文从纽约商业区的银行发展为提供企业金融、证券处理和信托服务的大行。纽约银行希望合并两套机构业务，欧文董事会则拒绝了最初报价。理解它的终点要看两个时间，控股公司先被买下，银行子公司到次年才合并。",
+  "refs": [
+    {
+      "title": "1 Wall Street Building (originally Irving Trust Company Building, now The Bank of New York B…",
+      "url": "https://s-media.nyc.gov/agencies/lpc/lp/2029.pdf#page=11"
+    },
+    {
+      "title": "IRVING TRUST REJECTS BUYOUT BY BANK OF NEW YORK CO. - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1987/10/10/irving-trust-rejects-buyout-by-bank-of-new-york-co/a1fdd069-2bab-4e93-9b6b-5a8a71f01a6e/"
+    },
+    {
+      "title": "Irving Accepts Bank of N.Y. Merger Offer : $1.48-Billion Deal Ends Bitter Yearlong Feud - Lo…",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-10-08-fi-3173-story.html"
+    },
+    {
+      "title": "合众国际社 UPI · 纽约银行与欧文信托完成合并",
+      "url": "https://www.upi.com/Archives/1989/10/09/Bank-of-New-York-Irving-merger-completed/2762623908800/"
+    },
+    {
+      "title": "Goldman Sachs’ David Solomon: Taking a “Very Closed, Very Private” Company into the Modern W…",
+      "url": "https://www.gsb.stanford.edu/insights/goldman-sachs-david-solomon-taking-very-closed-very-private-company-modern-world"
+    },
+    {
+      "title": "Obituary — J. Carter Bacot | SGB Media Online",
+      "url": "https://sgbonline.com/obituary-j-carter-bacot/"
+    },
+    {
+      "title": "纽约梅隆银行 · 1988 年的欧文信托交易",
+      "url": "https://www.bny.com/assets/corporate/documents/pdf/240-history-timeline.pdf#page=22"
+    },
+    {
+      "title": "J. Bacot Obituary (2005) - New York, NY - New York Times",
+      "url": "https://www.legacy.com/us/obituaries/nytimes/name/j-bacot-obituary?id=33038033"
+    }
+  ],
+  "links": [
+    198,
+    197,
+    124
+  ],
+  "metric": "1989 年 10 月 · 银行子公司合并",
+  "cast": [
+    {
+      "slug": "joseph-a-rice",
+      "kind": "^",
+      "role": "时任欧文董事长，先抵制纽约银行收购，后同意停止诉讼并接受修订方案。"
+    },
+    {
+      "slug": "david-solomon",
+      "kind": "-",
+      "role": "职业早期在华尔街一号参加银行培训，此后转向企业融资和高收益债券业务。"
+    },
+    {
+      "slug": "j-carter-bacot",
+      "kind": "?",
+      "role": "纽约银行董事长兼 CEO，代表收购方推动交易及后续银行法人合并。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1851",
+      "text": "前身 Irving Bank 在曼哈顿开业，以作家华盛顿·欧文命名。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1931",
+      "text": "为欧文信托建造的华尔街一号总部落成，银行进驻金融区核心。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "所罗门在这里接受商业银行训练，随后进入证券业。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "欧文董事会拒绝纽约银行最初的现金加股票报价，收购进入争夺阶段。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "双方接受修订条款，控股公司层面的收购落定。",
+      "refs": [
+        3,
+        7
+      ]
+    },
+    {
+      "date": "1989.10",
+      "text": "纽约银行宣布完成旗下银行子公司与欧文信托的合并。",
+      "refs": [
+        4
+      ]
+    }
+  ]
+}

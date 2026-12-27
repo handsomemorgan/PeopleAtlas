@@ -1,0 +1,130 @@
+{
+  "slug": "charles-dow",
+  "name": "Charles Dow",
+  "zh": "查尔斯·道",
+  "role": "联合创始人、财经记者，参与创立《华尔街日报》和股票平均指数。",
+  "org": "Dow Jones",
+  "orgZh": "道琼斯公司",
+  "field": "财经信息",
+  "hub": "纽约",
+  "summary": "查尔斯·道从记者做起。他在纽约看到，逐条阅读公司新闻仍难回答一个简单的问题，今天整个市场是涨还是跌。于是他一面编辑财经新闻，一面把一组选定股票的价格合成一个便于追踪的数值。",
+  "oids": [
+    211
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dow, Charles Henry | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/dow-charles-henry"
+    },
+    {
+      "title": "Charles Dow | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/charles-dow"
+    },
+    {
+      "title": "Research Guides: This Month in Business History: Dow Jones Industrial Average First Published",
+      "url": "https://guides.loc.gov/this-month-in-business-history/may/djia-first-published"
+    },
+    {
+      "title": "130 Years of Stewardship: The Evolution of The Dow - Education | S&P Dow Jones Indices",
+      "url": "https://www.spglobal.com/spdji/en/education/article/130-years-of-stewardship-the-evolution-of-the-dow/"
+    },
+    {
+      "title": "The Dow and the S&P 500: Where It All Began",
+      "url": "https://www.spglobal.com/spdji/en/documents/education/spdji-where-it-all-began.pdf#page=1"
+    },
+    {
+      "title": "《华尔街日报》· 道琼斯大事记",
+      "url": "https://s.wsj.net/public/resources/documents/info-DJTimeline0706.html"
+    },
+    {
+      "title": "The Dow Turns 120",
+      "url": "https://www.spglobal.com/spdji/en/documents/education/spdji-the-dow-turns-120.pdf#page=1"
+    },
+    {
+      "title": "新闻集团 · 完成收购道琼斯的 8-K 披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000118143107075377/rrd182432.htm"
+    },
+    {
+      "title": "新闻集团 · 2007 年交易成本说明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000119312508019119/dex991.htm"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "标普道琼斯指数公司成立公告",
+      "url": "https://investor.spglobal.com/news-releases/news-details/2012/The-McGraw-Hill-Companies-CME-Group-Announce-the-Launch-of-SP-Dow-Jones-Indices-2012-7-2/default.aspx"
+    },
+    {
+      "title": "新闻集团 · 2027 财年第一季度报告",
+      "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corporation-reports-first-quarter-results-fiscal-2027"
+    }
+  ],
+  "timeline": [
+    [
+      "1879",
+      "前往纽约发展，随后在金融通讯社工作。"
+    ],
+    [
+      "1882",
+      "与琼斯、伯格斯特雷瑟等人创办道琼斯。"
+    ],
+    [
+      "1884",
+      "编制由 11 只股票组成、以铁路股为主的早期平均指数。"
+    ],
+    [
+      "1889",
+      "任《华尔街日报》首任主编。"
+    ],
+    [
+      "1896.05",
+      "首次发布由 12 只工业股构成的道琼斯工业平均指数。"
+    ],
+    [
+      "1902",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "市场指数",
+      "最初直接相加 12 家公司的股价再除以 12，首个指数值为 40.94。"
+    ],
+    [
+      "财经报道",
+      "把面向投资者的快报扩展为按日发行的财经报纸。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 指数史",
+      "title": "130 Years of Stewardship, The Evolution of The Dow",
+      "desc": "指数编制机构回顾最初十二只成分股和后来对编制方法的维护。",
+      "url": "https://www.spglobal.com/spdji/en/education/article/130-years-of-stewardship-the-evolution-of-the-dow/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "道琼斯联合创始人、《华尔街日报》首任主编",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Charles_Henry_Dow.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/charles-dow.jpg"
+}

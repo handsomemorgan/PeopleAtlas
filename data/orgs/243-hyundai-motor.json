@@ -1,0 +1,179 @@
+{
+  "id": 243,
+  "name": "Hyundai Motor",
+  "zh": "现代汽车",
+  "other": [],
+  "hub": "asia",
+  "city": "首尔",
+  "field": "汽车制造",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从代工装配到自主车型",
+  "story": "现代早期靠海外厂商提供的技术装配汽车。Pony 项目把造型、制造与出口组织到自己的品牌之下。收购起亚后，两家厂商能够共同承担开发新平台的成本，设计与销售仍各自竞争。向电动汽车和机器人延伸时，这种集团分工依然重要。",
+  "refs": [
+    {
+      "title": "Euisun Chung Inaugurated as Chairman of Hyundai Motor Group, Opening a New Chapter in History",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000611"
+    },
+    {
+      "title": "Hyundai Motors Technology Acquisition Biography Part 1 The road to securing unique technolog…",
+      "url": "https://www.hyundaimotorgroup.com/en/story/CONT0000000000116111"
+    },
+    {
+      "title": "Vehicle History 1970 PONY | Corporate | Footer - Hyundai Worldwide",
+      "url": "https://www.hyundai.com/worldwide/en/footer/corporate/vehicle-history/1970/pony"
+    },
+    {
+      "title": "Milestones of HMC",
+      "url": "https://www.hyundai.com/content/dam/hyundai/kr/ko/data/company-report/2018/07/16/2018_hyundaipr_en.pdf#page=42"
+    },
+    {
+      "title": "Vehicle History 1980 PONY EXCEL | Corporate | Footer - Hyundai Worldwide",
+      "url": "https://www.hyundai.com/worldwide/en/footer/corporate/vehicle-history/1980/pony-excel"
+    },
+    {
+      "title": "Hyundai Motor Group Executive Chair Euisun Chung and Chung Family Honored with Automotive Ne…",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-executive-chair-euisun-chung-and-chung-family-honored-with-automotive-news-centennial-award-0000000995"
+    },
+    {
+      "title": "Hyundai Motor Group Announces 2024 Second Half Key Executive Appointments",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/0000000866.html"
+    },
+    {
+      "title": "‘Hyundai Motor Way’ Sets Course for Accelerated Electrification and Future Mobility Goals at…",
+      "url": "https://www.hyundaimotorgroup.com/en/news/CONT0000000000097142"
+    },
+    {
+      "title": "Hyundai Pony Coupe Concept Restored After 50 Years, Unveiled at Its Birthplace Italy",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/hyundai-pony-coupe-concept-restored-after-50-years%252C-unveiled-at-its-birthplace-italy-0000000248.html"
+    },
+    {
+      "title": "Hyundai Motor Company Appoints José Muñoz as Chief Executive Officer",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/0000000867.html"
+    },
+    {
+      "title": "Hyundai Motor Group Executive Chair Euisun Chung named as the ‘Visionary of the Year’ at New…",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-group-executive-chair-euisun-chung-named-as-the-%2525E2%252580%2598visionary-of-the-year%2525E2%252580%2599-at-newsweek-worlds-greatest-auto-disruptors-award-0000000046"
+    },
+    {
+      "title": "History 1967-2000 | Information - Hyundai Worldwide",
+      "url": "https://www.hyundai.com/worldwide/en/footer/corporate/history/1967-2000"
+    },
+    {
+      "title": "Hyundai Motor Reports Q3 and YTD 2026 Global Retail Sales Results",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001299"
+    },
+    {
+      "title": "Hyundai IONIQ 5 Sweeps World Car of the Year, World Electric Vehicle of the Year and World C…",
+      "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000048"
+    }
+  ],
+  "links": [
+    340,
+    177,
+    113,
+    248,
+    244,
+    249
+  ],
+  "metric": "1998 年收购起亚",
+  "cast": [
+    {
+      "slug": "jose-munoz",
+      "kind": "*",
+      "role": "曾领导北美业务，2025 年接管现代汽车全球业务，负责生产、销售和产品战略执行。"
+    },
+    {
+      "slug": "euisun-chung",
+      "kind": "*",
+      "role": "曾主持起亚经营改善，后任现代汽车集团会长，推动电动化与机器人投资。"
+    },
+    {
+      "slug": "chung-ju-yung",
+      "kind": "!",
+      "role": "创办现代汽车，坚持开发自主品牌车型，组织早期工厂和出口网络。"
+    },
+    {
+      "slug": "giorgetto-giugiaro",
+      "kind": "?",
+      "role": "外部工业设计师，参与现代首款自主乘用车 Pony 的造型设计。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1967",
+      "text": "郑周永创办现代汽车，早期以装配外国车型积累生产经验。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "Pony 原型在意大利都灵亮相，车身由意大利设计师乔治亚罗参与设计。",
+      "refs": [
+        3,
+        9
+      ]
+    },
+    {
+      "date": "1976",
+      "text": "Pony 进入市场并出口至厄瓜多尔，自有车型开始向海外销售。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "Excel 进入美国市场，以小型车打开销路。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "在亚洲金融危机后的产业重组中收购起亚汽车。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "郑义宣接任现代汽车集团会长。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "集团完成对波士顿动力的控股收购，延伸至机器人研发。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "纯电车型 IONIQ 5 获世界年度车奖。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "何塞·穆尼奥斯就任现代汽车公司总裁兼 CEO。",
+      "refs": [
+        10,
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布前三季度全球零售量合计 2,879,590 辆。混动车型需求带动北美市场第三季度销量同比增长 3%。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 22,
+  "name": "Google DeepMind",
+  "zh": "谷歌深度思维",
+  "other": [
+    "DeepMind"
+  ],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "人工智能",
+  "state": "合并",
+  "until": "2023",
+  "dead": false,
+  "changed": true,
+  "title": "把解题系统带出棋盘",
+  "story": "DeepMind 先让算法在规则清晰、能反复试错的游戏里学习。围棋给了它可见的胜负结果，蛋白质结构预测则要求研究团队接受盲测。Google Brain 合并进来之后，科学研究和大规模通用模型共享工程与算力。",
+  "refs": [
+    {
+      "title": "About Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/about/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "AlphaGo — Google DeepMind",
+      "url": "https://deepmind.google/research/alphago/"
+    },
+    {
+      "title": "AlphaFold: Using AI for scientific discovery — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery/"
+    },
+    {
+      "title": "AlphaFold — Google DeepMind",
+      "url": "https://deepmind.google/science/alphafold/"
+    },
+    {
+      "title": "The Nobel Prize in Chemistry 2024",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+      "url": "https://www.nature.com/articles/s41586-019-1724-z"
+    },
+    {
+      "title": "Co-founder of Elon Musk's xAI departs the company | TechCrunch",
+      "url": "https://techcrunch.com/2025/08/13/co-founder-of-elon-musks-xai-departs-the-company/"
+    },
+    {
+      "title": "Microsoft names DeepMind co-founder and former Google exec as its new CEO of AI – GeekWire",
+      "url": "https://www.geekwire.com/2024/microsoft-names-deepmind-co-founder-and-former-google-exec-as-its-new-ceo-of-ai/"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Slush",
+      "url": "https://slush.org/past-speakers/arthur-mensch"
+    },
+    {
+      "title": "Training Compute-Optimal Large Language Models",
+      "url": "https://arxiv.org/abs/2203.15556"
+    },
+    {
+      "title": "Gemini Deep Think: Redefining the Future of Scientific Research — Google DeepMind",
+      "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/"
+    },
+    {
+      "title": "AlphaGenome Atlas: Molecular predictions for 9 Billion human DNA variants — Google DeepMind",
+      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/"
+    },
+    {
+      "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the In…",
+      "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    },
+    {
+      "title": "Boston Dynamics Unveils New Atlas Robot to Revolutionize Industry | Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/"
+    },
+    {
+      "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind…",
+      "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind/"
+    },
+    {
+      "title": "Acclaimed Neuroscientist and Google DeepMind founder wins Royal Society Mullard Award | Roya…",
+      "url": "https://royalsociety.org/news/2014/acclaimed-neuroscientist-and-google-deepmind-founder-wins-royal-society-mullard-award/"
+    },
+    {
+      "title": "Introducing Gemini: Google’s most capable AI model yet",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
+    },
+    {
+      "title": "AlphaFold 3 predicts the structure and interactions of all of life’s molecules - Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/articles/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules"
+    },
+    {
+      "title": "Gemini 4 Argon - Model Card — Google DeepMind",
+      "url": "https://deepmind.google/models/model-cards/gemini-4-argon/"
+    },
+    {
+      "title": "Genie 4: A new generation of world simulation — Google DeepMind",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    }
+  ],
+  "links": [
+    25,
+    26,
+    192,
+    23,
+    29,
+    293,
+    208,
+    145,
+    340
+  ],
+  "metric": "2022 年 · 公开结构预测超过 2 亿个",
+  "cast": [
+    {
+      "slug": "demis-hassabis",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，先后推动游戏学习、AlphaFold 与 Gemini。"
+    },
+    {
+      "slug": "jeff-dean",
+      "kind": "*",
+      "role": "Google 首席科学家，参与把 Google Brain 与 DeepMind 的基础研究接到同一平台。"
+    },
+    {
+      "slug": "john-jumper",
+      "kind": "+",
+      "role": "领导 AlphaFold 关键技术研发，把多序列信息和结构推理带进蛋白质预测。"
+    },
+    {
+      "slug": "mustafa-suleyman",
+      "kind": "^",
+      "role": "联合创始人，曾负责应用和业务合作，离开后创办 Inflection AI。"
+    },
+    {
+      "slug": "shane-legg",
+      "kind": "+",
+      "role": "联合创始人，研究通用智能的定义、测量与安全。"
+    },
+    {
+      "slug": "igor-babuschkin",
+      "kind": "-",
+      "role": "在 DeepMind 参与 AlphaStar 强化学习研究和工程开发。"
+    },
+    {
+      "slug": "karen-simonyan",
+      "kind": "-",
+      "role": "曾在 DeepMind 参与 AlphaZero、AlphaFold 和 WaveNet 等模型研发。"
+    },
+    {
+      "slug": "arthur-mensch",
+      "kind": "-",
+      "role": "2020 年进入巴黎研究团队，参与 Chinchilla 训练规模研究，2023 年离开并创办 Mistral AI。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "哈萨比斯、肖恩·莱格和苏莱曼在伦敦创办 DeepMind。",
+      "refs": [
+        1,
+        17
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "Google 收购团队，为持续训练提供计算资源。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "AlphaGo 在五番棋中以四比一战胜李世石，让深度网络与树搜索的组合广为人知。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "AlphaFold 2 在 CASP14 盲测中取得突破。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "与欧洲生物信息研究所合作的数据库扩展至超过两亿个结构预测。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2023.04",
+      "text": "Google Brain 与 DeepMind 合并为 Google DeepMind，由哈萨比斯领导。两支团队开始共用研发资源。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023.12.06",
+      "text": "Google 公布 Gemini 1.0 模型家族，分为 Ultra、Pro、Nano 三种规模，分别覆盖大型任务和设备端应用。",
+      "refs": [
+        19
+      ]
+    },
+    {
+      "date": "2024.05",
+      "text": "与 Isomorphic Labs 合作发布 AlphaFold 3，把研究从单个蛋白质结构扩展到分子间相互作用。",
+      "refs": [
+        20
+      ]
+    },
+    {
+      "date": "2024.10",
+      "text": "哈萨比斯与约翰·江珀因蛋白质结构预测共同获得当年诺贝尔化学奖的一半。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "Gemini Deep Think 的研究版本解出国际数学奥林匹克六道题中的五道，得分 35 分，满分 42 分，达到当年的金牌分数线。",
+      "refs": [
+        13,
+        15
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "发布 AlphaGenome Atlas，用图谱呈现模型对人类基因组单个碱基变化影响的预测，供研究者浏览。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.10.13",
+      "text": "发布 Gemini 4 Argon 模型卡，说明多模态推理模型的用途、评估方法和局限。",
+      "refs": [
+        21
+      ]
+    },
+    {
+      "date": "2026.10.27",
+      "text": "开始向受邀测试者提供 Genie 4 研究预览，在互动世界中检验画面能否随着行动保持连贯。",
+      "refs": [
+        22
+      ]
+    }
+  ]
+}

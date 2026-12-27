@@ -1,0 +1,120 @@
+{
+  "slug": "nikhil-kamath",
+  "name": "Nikhil Kamath",
+  "zh": "尼基尔·卡马特",
+  "role": "联合创始人，早年从事交易，参与财务、投资和经营管理。",
+  "org": "Zerodha",
+  "orgZh": "印度线上券商",
+  "field": "证券经纪",
+  "hub": "班加罗尔",
+  "summary": "尼基尔和哥哥尼廷从证券交易起家。两人共同创办 Zerodha 后，尼基尔负责财务规划，并参与创建资产管理机构 True Beacon。他还主持长篇访谈，邀请创业者和投资人拆解具体行业怎样运作。",
+  "oids": [
+    232
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "From dropout to fintech disruptor: Zerodha’s Nikhil Kamath",
+      "url": "https://www.aljazeera.com/economy/2021/9/13/from-dropout-to-fintech-disruptor-zerodhas-nikhil-kamath"
+    },
+    {
+      "title": "SALT — Nikhil Kamath",
+      "url": "https://archive2.salt.org/speakers/nikhil-kamath"
+    },
+    {
+      "title": "Our company, history, and the people behind it",
+      "url": "https://www.zerodha.com/about/"
+    },
+    {
+      "title": "True Beacon",
+      "url": "https://www.truebeacon.com/pdf/compliance/TBIALLPDisclosureDocument.pdf#page=10"
+    },
+    {
+      "title": "Ep #9 | WTF is Venture Capital? Ft. Nikhil, Nithin, Rajan A., Prashanth P. & Karthik R. - Yo…",
+      "url": "https://www.youtube.com/watch?v=zCTm1wHcfkI"
+    },
+    {
+      "title": "Nikhil Kamath - YouTube",
+      "url": "https://www.youtube.com/channel/UCnC8SAZzQiBGYVSKZ_S3y4Q"
+    },
+    {
+      "title": "Our 10th anniversary and the future – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/our-10th-anniversary-and-the-future"
+    },
+    {
+      "title": "Zerodha going Zero brokerage – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/zerodha-going-zero-brokerage"
+    },
+    {
+      "title": "Introduction - Pi – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introduction-to-pi"
+    },
+    {
+      "title": "Zerodha brokerage charges, fees & taxes on trading and investing",
+      "url": "https://www.zerodha.com/charges"
+    },
+    {
+      "title": "Kite - Introduction – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/kite/kite-introduction"
+    },
+    {
+      "title": "16 years of Zerodha: Fresh enthusiasm – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/business-updates/16-years-of-zerodha-fresh-enthusiasm"
+    },
+    {
+      "title": "Introducing Zerodha Fund House – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/general/introducing-zerodha-fund-house"
+    },
+    {
+      "title": "Introducing Coin - our Direct Mutual Fund Platform – Z-Connect by Zerodha",
+      "url": "https://zerodha.com/z-connect/coin/introducing-coin-our-direct-mutual-fund-platform"
+    }
+  ],
+  "timeline": [
+    [
+      "2004–2006",
+      "从事独立交易。"
+    ],
+    [
+      "2007–2010",
+      "任 Kamath Associates 合伙人。"
+    ],
+    [
+      "2010",
+      "与哥哥联合创办 Zerodha。"
+    ],
+    [
+      "2019.03",
+      "出任 Zerodha Broking 董事。"
+    ],
+    [
+      "2019.08",
+      "联合创办 True Beacon。"
+    ]
+  ],
+  "works": [
+    [
+      "资产管理",
+      "除经纪平台外，参与面向投资者的资产管理服务。"
+    ],
+    [
+      "行业访谈",
+      "主持《WTF is》系列节目，话题包括创业投资、消费行业与企业经营。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · WTF is 第 9 期",
+      "title": "WTF is Venture Capital?",
+      "desc": "与尼廷和多位投资人讨论风险投资机构怎样筹资、判断项目与参与企业发展。",
+      "url": "https://www.youtube.com/watch?v=zCTm1wHcfkI",
+      "together": [
+        "nithin-kamath"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Zerodha 与 True Beacon 联合创始人",
+  "direct": 6
+}

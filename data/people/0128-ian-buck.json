@@ -1,0 +1,143 @@
+{
+  "slug": "ian-buck",
+  "name": "Ian Buck",
+  "zh": "伊恩·巴克",
+  "role": "带领 CUDA 的早期研发，将通用计算编程模型带入消费级 GPU。",
+  "org": "NVIDIA",
+  "orgZh": "英伟达",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "巴克读博时研究如何把一批数据交给显卡并行处理。进入英伟达后，他参与把这个想法做成 CUDA，后来转向超大规模计算和高性能计算产品，负责面向大型模型的软硬件组合。",
+  "oids": [
+    0
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ian Buck Author Page | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/author/ian-buck/"
+    },
+    {
+      "title": "Resume: Ian Buck",
+      "url": "https://graphics.stanford.edu/~ianbuck/resumeWeb.html"
+    },
+    {
+      "title": "Brook for GPUs: Stream Computing on Graphics Hardware",
+      "url": "https://graphics.stanford.edu/papers/brookgpu/"
+    },
+    {
+      "title": "Our History: Innovations Over the Years | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+    },
+    {
+      "title": "NVIDIA Technologies and GPU Architectures | NVIDIA",
+      "url": "https://www.nvidia.com/en-us/technologies/"
+    },
+    {
+      "title": "NVIDIA Completes Acquisition of Mellanox, Creating Major Force Driving Next-Gen Data Centers…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-completes-acquisition-of-mellanox-creating-major-force-driving-next-gen-data-centers"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Blackwell Platform Arrives to Power a New Era of Computing",
+      "url": "https://investor.nvidia.com/news/press-release-details/2024/NVIDIA-Blackwell-Platform-Arrives-to-Power-a-New-Era-of-Computing/"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    },
+    {
+      "title": "Infrastructure for Scalable AI Reasoning | NVIDIA Vera Rubin Platform",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/rubin/"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit |…",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+    },
+    {
+      "title": "Rene Haas, Author at Arm Newsroom",
+      "url": "https://newsroom.arm.com/author/rene-haas"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "NVIDIA Blackwell Platform Arrives to Power a New Era of Computing | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX | NVIDI…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership to Build AI Edge to Cloud Computing Pla…",
+      "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms"
+    },
+    {
+      "title": "NVIDIA DGX Spark Arrives for World’s AI Developers | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-dgx-spark-arrives-for-worlds-ai-developers"
+    },
+    {
+      "title": "GeForce Trading Cards: Series 1 Celebrates The Generations Of GeForce",
+      "url": "https://www.nvidia.com/en-us/geforce/news/geforce-trading-cards-series-1-summer-of-rtx-giveaways/"
+    },
+    {
+      "title": "AlexNet 原论文 · ImageNet 大规模图像分类",
+      "url": "https://www.cs.cmu.edu/~jeanoh/16-785/papers/krizhevsky-nips2012-alexnet.pdf#page=2"
+    },
+    {
+      "title": "OpenAI and NVIDIA Propel AI Innovation With New Open Models Optimized for the World’s Larges…",
+      "url": "https://blogs.nvidia.com/blog/openai-gpt-oss/"
+    },
+    {
+      "title": "NVIDIA Corporation - NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips,…",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Kicks-Off-the-Next-Generation-of-AI-With-Rubin--Six-New-Chips-One-Incredible-AI-Supercomputer/"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "在斯坦福完成博士研究，同年加入英伟达。"
+    ],
+    [
+      "2006",
+      "英伟达公布 CUDA 架构，通用任务可以更直接地在 GPU 上表达。"
+    ]
+  ],
+  "works": [
+    [
+      "Brook",
+      "for GPUs 把图形硬件抽象成流处理器，开发者可用数据流表达工作。"
+    ],
+    [
+      "CUDA",
+      "将可编程并行计算带到通用应用中，使程序员能围绕线程和内存组织算法。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2004 · SIGGRAPH 论文",
+      "title": "Brook for GPUs: Stream Computing on Graphics Hardware",
+      "desc": "把图形处理器当作流处理设备，让程序员能在图形 API 之外描述数据并行任务。",
+      "url": "https://graphics.stanford.edu/papers/brookgpu/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学计算机科学博士，导师为帕特·汉拉汉。论文研究图形硬件上的流式计算。",
+  "headline": "高性能计算与超大规模计算负责人",
+  "direct": 3
+}

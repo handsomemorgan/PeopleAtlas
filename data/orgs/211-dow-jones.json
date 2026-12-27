@@ -1,0 +1,153 @@
+{
+  "id": 211,
+  "name": "Dow Jones",
+  "zh": "道琼斯公司",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "财经信息",
+  "state": "并入",
+  "until": "2007",
+  "dead": false,
+  "changed": true,
+  "title": "先卖消息，再给市场做一把尺",
+  "story": "纽交所周围的交易者需要可靠的企业消息，也想知道整个市场在涨还是在跌。道琼斯从盘后快报扩展到报纸和价格平均数。今天新闻出版公司、报纸和指数有共同历史，运营主体与用途已经分开。",
+  "refs": [
+    {
+      "title": "《华尔街日报》· 道琼斯大事记",
+      "url": "https://s.wsj.net/public/resources/documents/info-DJTimeline0706.html"
+    },
+    {
+      "title": "The Dow Turns 120",
+      "url": "https://www.spglobal.com/spdji/en/documents/education/spdji-the-dow-turns-120.pdf#page=1"
+    },
+    {
+      "title": "新闻集团 · 完成收购道琼斯的 8-K 披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000118143107075377/rrd182432.htm"
+    },
+    {
+      "title": "新闻集团 · 2007 年交易成本说明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000119312508019119/dex991.htm"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "标普道琼斯指数公司成立公告",
+      "url": "https://investor.spglobal.com/news-releases/news-details/2012/The-McGraw-Hill-Companies-CME-Group-Announce-the-Launch-of-SP-Dow-Jones-Indices-2012-7-2/default.aspx"
+    },
+    {
+      "title": "新闻集团 · 2027 财年第一季度报告",
+      "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corporation-reports-first-quarter-results-fiscal-2027"
+    }
+  ],
+  "links": [
+    210,
+    155,
+    312,
+    313,
+    69
+  ],
+  "metric": "2007 年交易总成本约 57 亿美元，含净债务",
+  "cast": [
+    {
+      "slug": "charles-dow",
+      "kind": "!",
+      "role": "联合创始人、财经记者，参与创立《华尔街日报》和股票平均指数。"
+    },
+    {
+      "slug": "edward-davis-jones",
+      "kind": "!",
+      "role": "联合创始人，参与早期财经报道与企业信息采集。"
+    },
+    {
+      "slug": "charles-bergstresser",
+      "kind": "!",
+      "role": "联合创始人，在初创阶段提供资本与新闻采集支持。"
+    },
+    {
+      "slug": "robin-li",
+      "kind": "?",
+      "role": "在 IDD 任职期间为《华尔街日报》网络版提供技术支持，后来进入搜索领域。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1882",
+      "text": "查尔斯·道、爱德华·琼斯和查尔斯·伯格斯特雷瑟创办公司。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1883",
+      "text": "出版面向投资者的下午快报，把交易所周围的信息整理后送到客户手中。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1889",
+      "text": "快报发展成《华尔街日报》。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1896",
+      "text": "道琼斯工业平均指数开始按日发表，为观察工业股整体变化提供参照。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "1994–1997",
+      "text": "李彦宏在 IDD Information Services 任顾问期间，参与《华尔街日报》网络版的技术工作。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "推出财经信息服务 Money & Investing Update，成为后来 WSJ.com 的前身。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "新闻集团完成收购，披露交易成本约 57 亿美元，含承接的净债务。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2012.07",
+      "text": "麦格劳希尔与芝商所宣布标普道琼斯指数公司成立，道琼斯指数与标普的指数业务汇合。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "母公司披露，截至 9 月的季度，道琼斯新闻产品的平均订阅量超过 690 万份，同比增长 8%。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

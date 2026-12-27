@@ -1,0 +1,107 @@
+{
+  "slug": "qiu-bojun",
+  "name": "Qiu Bojun",
+  "zh": "求伯君",
+  "role": "早期核心开发者、前董事长，编写 WPS，推动中文办公软件商业化。",
+  "org": "金山软件",
+  "orgZh": "金山软件",
+  "field": "办公软件与游戏",
+  "hub": "北京 · 珠海",
+  "summary": "求伯君最早亲自开发中文文字处理软件 WPS 1.0。个人电脑进入办公室时，用户需要在同一套软件里完成汉字录入、排版和打印。他从程序员转向企业经营，金山后来也发展出游戏和安全软件等产品线。",
+  "oids": [
+    150
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "求伯君 | Board Member | 金山软件有限公司",
+      "url": "https://kingsoftcorporation.gcs-web.com/zh-hans/board-member/pak-kwan-kau"
+    },
+    {
+      "title": "董事会成员 | 金山软件有限公司",
+      "url": "https://kingsoftcorporation.gcs-web.com/zh-hans/corporate-info/board-of-directors/"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司2024年年度报告",
+      "url": "https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2025-03-20/688111_20250320_899M.pdf#page=54"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "投资者常见问题 | 金山软件有限公司",
+      "url": "https://ir.kingsoft.com/zh-hans/financials/investor-faqs/"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/investorNew"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司 招股说明书",
+      "url": "https://static.cninfo.com.cn/finalpage/2019-11-13/1207085616.PDF#page=92"
+    },
+    {
+      "title": "About - Founder | Xiaomi Global",
+      "url": "https://www.mi.com/global/about/founder/"
+    },
+    {
+      "title": "金山软件集团",
+      "url": "https://www.kingsoft.com/iksnet/aboutus"
+    },
+    {
+      "title": "北京金山办公软件股份有限公司2026年半年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225482678.PDF#page=164"
+    },
+    {
+      "title": "金山软件 · 2026 年第三季度业绩",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1125/2026112500559_c.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "从国防科技大学毕业。"
+    ],
+    [
+      "1988",
+      "创办金山软件，负责 WPS 1.0 开发。"
+    ],
+    [
+      "2000",
+      "入选央视年度经济人物。"
+    ],
+    [
+      "2007",
+      "金山软件在香港上市。"
+    ],
+    [
+      "2011.10",
+      "从执行董事转为非执行董事。"
+    ]
+  ],
+  "works": [
+    [
+      "中文办公软件",
+      "开发 WPS 早期版本，面向中文文档编辑、排版与打印需求。"
+    ],
+    [
+      "软件企业经营",
+      "参与金山从单一办公工具向多类软件产品扩展的过程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "金山软件 · 董事履历",
+      "title": "求伯君与 WPS 1.0",
+      "desc": "公司说明早期开发工作与 2011 年董事职务变动。",
+      "url": "https://kingsoftcorporation.gcs-web.com/zh-hans/board-member/pak-kwan-kau",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "国防科技大学信息管理系统学士。",
+  "headline": "金山软件创始人、WPS 早期开发者",
+  "direct": 3
+}

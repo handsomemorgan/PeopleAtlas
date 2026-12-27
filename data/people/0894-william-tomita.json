@@ -1,0 +1,124 @@
+{
+  "slug": "william-tomita",
+  "name": "William Tomita",
+  "zh": "威廉·富田",
+  "role": "原交易主管，负责交易执行。司法部在 2022 年通报其认罪情况。",
+  "org": "Archegos Capital Management",
+  "orgZh": "阿奇戈斯家族办公室",
+  "field": "投资管理",
+  "hub": "纽约",
+  "summary": "富田在 Archegos 的职位是交易主管。按监管文件的分工，持仓取舍由比尔·黄决定，富田负责执行。庭审中的交易记录和他的证词，帮助还原特定股票的买卖指令如何传递。",
+  "oids": [
+    363
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国 SEC · 关于家族办公室及经济敞口的民事诉状",
+      "url": "https://www.sec.gov/files/litigation/complaints/2022/comp-pr2022-70.pdf#page=6"
+    },
+    {
+      "title": "The men who flipped on Bill Hwang were trusted lieutenants - The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/men-who-flipped-bill-hwang-were-trusted-lieutenants"
+    },
+    {
+      "title": "Southern District of New York | Four Charged In Connection With Multi-Billion Dollar Collaps…",
+      "url": "https://www.justice.gov/usao-sdny/pr/four-charged-connection-multi-billion-dollar-collapse-archegos-capital-management"
+    },
+    {
+      "title": "Archegos Head Trader Who Became Star Witness Avoids Prison (2)",
+      "url": "https://news.bloomberglaw.com/securities-law/ex-archegos-head-trader-who-became-star-witness-avoids-prison"
+    },
+    {
+      "title": "Southern District of New York | Founder And Head Of Archegos Capital Management Bill Hwang S…",
+      "url": "https://www.justice.gov/usao-sdny/pr/founder-and-head-archegos-capital-management-bill-hwang-sentenced-18-years-prison"
+    },
+    {
+      "title": "SEC Charges Archegos and its Founder with Massive Market Manipulation Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2022-70"
+    },
+    {
+      "title": "瑞信董事会特别委员会 · 2021 年 7 月 Archegos 业务调查",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_794647952/table_1735174296.635508752.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMS8yMDIxMDcyOS02ay1tci1hcmNoZWdvc3JlcG9ydC5wZGY%3D/20210729-6k-mr-archegosreport.pdf#page=36"
+    },
+    {
+      "title": "瑞信专项调查报告 · 融资、保证金与风险管理复盘",
+      "url": "https://www.sec.gov/comments/s7-32-10/s73210-20113776-265983.pdf#page=62"
+    },
+    {
+      "title": "Southern District of New York | Statement Of U.S. Attorney Damian Williams On The Conviction…",
+      "url": "https://www.justice.gov/usao-sdny/pr/statement-us-attorney-damian-williams-convictions-bill-hwang-and-patrick-halligan"
+    },
+    {
+      "title": "Archegos hedge fund founder Bill Hwang gets 18 years in prison for massive fraud",
+      "url": "https://apnews.com/article/7dd89f9833e1ec47f74460655378c4e0"
+    },
+    {
+      "title": "Former Archegos CFO Halligan gets 8-year prison sentence By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/former-archegos-cfo-halligan-gets-8year-prison-sentence-3832711"
+    },
+    {
+      "title": "Ex-Archegos Risk Head Who Testified Against Hwang Avoids Prison",
+      "url": "https://news.bloomberglaw.com/white-collar-and-criminal-law/ex-archegos-risk-head-who-testified-against-hwang-avoids-prison"
+    },
+    {
+      "title": "Justia · 美国第二巡回上诉法院第 26-872 号案卷记录",
+      "url": "https://dockets.justia.com/docket/circuit-courts/ca2/26-872"
+    }
+  ],
+  "timeline": [
+    [
+      "2020–2021",
+      "作为交易主管直接向比尔·黄汇报。"
+    ],
+    [
+      "2021.03",
+      "机构陷入流动性危机，交易对手开始清仓。"
+    ],
+    [
+      "2022.04.21",
+      "在纽约联邦法院认罪。"
+    ],
+    [
+      "2024",
+      "在原负责人受审期间出庭作证。"
+    ],
+    [
+      "2025.10.21",
+      "被判三年缓刑。"
+    ]
+  ],
+  "works": [
+    [
+      "交易执行",
+      "根据投资负责人的决策处理订单。"
+    ],
+    [
+      "庭审证言",
+      "出庭说明自身职责和集中交易时的决策链条。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 检方通报",
+      "title": "两份独立的认罪记录",
+      "desc": "司法部列明富田和贝克尔的认罪时间及案件进展。",
+      "url": "https://www.justice.gov/usao-sdny/pr/four-charged-connection-multi-billion-dollar-collapse-archegos-capital-management",
+      "together": [
+        "scott-becker"
+      ]
+    },
+    {
+      "type": "2025 · 量刑报道",
+      "title": "原交易主管的判罚",
+      "desc": "报道区分交易指令的来源与执行。",
+      "url": "https://news.bloomberglaw.com/securities-law/ex-archegos-head-trader-who-became-star-witness-avoids-prison",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "证券交易、市场秩序",
+  "headline": "Archegos 原交易主管",
+  "direct": 5
+}

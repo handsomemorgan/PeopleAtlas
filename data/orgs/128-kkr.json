@@ -1,0 +1,181 @@
+{
+  "id": 128,
+  "name": "KKR",
+  "zh": "科尔伯格·克拉维斯·罗伯茨",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "私募股权",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从杠杆收购转向保险资产管理",
+  "story": "早期 KKR 用基金资本搭配借款收购成熟企业，经营现金流要同时支持改造和偿债。大额交易使融资条件变化格外重要。公司后来拓展信贷、房地产和基础设施，再通过 Global Atlantic 接入期限更长的保险资金，也承担相应的长期负债管理责任。",
+  "refs": [
+    {
+      "title": "KKR创始人履历",
+      "url": "https://www.kkr.com/about/our-people/henry-kravis"
+    },
+    {
+      "title": "财富杂志·KKR两代管理层",
+      "url": "https://media.kkr.com/app/uploads/2024/09/Fortune-KKRs-co-CEOs-want-to-reach-1-trillion-in-assets-by-2030.-It-will-require-the-PE-firm-to-operate-very-differently-than-its-founders-envisioned.pdf#page=1"
+    },
+    {
+      "title": "KKR Completes Acquisition of Remaining 37% of Global Atlantic",
+      "url": "https://media.kkr.com/news-details?news_id=b7ce0ee4-d0a9-4049-8b75-6a975ae32ea9"
+    },
+    {
+      "title": "KKR Announces CEO Succession",
+      "url": "https://media.kkr.com/news-details?news_id=6259d302-dc47-45a9-bc9d-5d3f8fd0ad00&type=1"
+    },
+    {
+      "title": "KKR 10K 12.31.25",
+      "url": "https://ir.kkr.com/media/document/459cd963-f64a-4d4c-b6e1-e8440675b9d8/assets/KKR_10K_12.31.25.pdf#page=19"
+    },
+    {
+      "title": "KKR联席首席执行官履历",
+      "url": "https://www.kkr.com/about/our-people/joseph-bae"
+    },
+    {
+      "title": "Michael Linford | Management | Affirm Holdings, Inc.",
+      "url": "https://investors.affirm.com/board-member-management/elouise-walsh/"
+    },
+    {
+      "title": "Richard Clemmer | Management | NXP Semiconductors",
+      "url": "https://investors.nxp.com/management/richard-clemmer/"
+    },
+    {
+      "title": "Founding KKR | KKR",
+      "url": "https://www.kkr.com/about/history/our-journey/founding-kkr"
+    },
+    {
+      "title": "$24.5-Billion Bid Wins RJR Nabisco : Record Offer From Buyout Specialist Ends Nation's Bigge…",
+      "url": "https://www.latimes.com/archives/la-xpm-1988-12-01-mn-930-story.html"
+    },
+    {
+      "title": "FAQs – KKR & Co. Inc. – Investor Relations",
+      "url": "https://ir.kkr.com/contacts-email-alerts/faqs"
+    },
+    {
+      "title": "KKR · 2026 年第三季度业绩",
+      "url": "https://ir.kkr.com/media/document/39297093-8255-4c8f-aae0-597950d1d2e8/assets/KKR_Q326_Earnings_Release.pdf#page=20"
+    },
+    {
+      "title": "We are a Global Investment Firm Driven by Shared Success | KKR",
+      "url": "https://www.kkr.com/about"
+    }
+  ],
+  "links": [
+    197,
+    216,
+    188,
+    317,
+    198
+  ],
+  "metric": "2024 年 1 月 · 全资持有 Global Atlantic",
+  "cast": [
+    {
+      "slug": "henry-kravis",
+      "kind": "*",
+      "role": "联合创始人，主持多起大型企业收购，2021 年交出经营职位后任联席执行董事长。"
+    },
+    {
+      "slug": "george-roberts",
+      "kind": "*",
+      "role": "联合创始人，参与投资决策、募资和治理交接。"
+    },
+    {
+      "slug": "jerome-kohlberg-jr",
+      "kind": "!",
+      "role": "早期管理层收购实践者，联合创办公司，1980 年代离开。"
+    },
+    {
+      "slug": "joseph-bae",
+      "kind": "*",
+      "role": "联席 CEO，曾领导亚洲扩张和私募股权投资。"
+    },
+    {
+      "slug": "scott-nuttall",
+      "kind": "*",
+      "role": "联席 CEO，参与扩展资本市场、信贷和保险业务。"
+    },
+    {
+      "slug": "michael-linford",
+      "kind": "-",
+      "role": "在运营团队工作七年，为被投企业提供经营支持，升任 Principal。"
+    },
+    {
+      "slug": "rick-clemmer",
+      "kind": "-",
+      "role": "曾担任 KKR 高级顾问，同时进入恩智浦监事会，2009 年转任恩智浦 CEO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1976",
+      "text": "科尔伯格、克拉维斯与罗伯茨离开贝尔斯登后共同创业。",
+      "refs": [
+        1,
+        2,
+        13
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "克拉维斯回顾，首只面向机构的基金在这一年筹得 3,500 万美元。此前团队主要为每笔收购分别找钱。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1988.11",
+      "text": "KKR 以约 245 亿美元的报价赢得 RJR Nabisco 竞购。高额举债收购从投行圈内交易变为公众关注的话题。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2009.10",
+      "text": "KKR 业务先在阿姆斯特丹泛欧交易所挂牌，建立公开市场交易渠道。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2010.07.15",
+      "text": "在纽约证券交易所挂牌。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "取得保险公司 Global Atlantic 的多数权益，进入更大规模的保险资产管理。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021.10",
+      "text": "约瑟夫·裴与斯科特·纳托尔接任联席 CEO，两位创始人转任联席执行董事长。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "收购 Global Atlantic 的剩余权益，完成全资持有。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "截至第三季度末，管理资产约 8,040 亿美元，计收管理费的资产约 6,480 亿美元。Global Atlantic 贡献的管理资产约 2,230 亿美元。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

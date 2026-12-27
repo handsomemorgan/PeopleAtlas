@@ -1,0 +1,194 @@
+{
+  "id": 218,
+  "name": "ASML",
+  "zh": "阿斯麦",
+  "other": [
+    "阿斯迈"
+  ],
+  "hub": "europe",
+  "city": "费尔德霍芬",
+  "field": "光刻设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一台光刻机为什么需要数十年的共同投入",
+  "story": "芯片图形要缩小，换更短的光源只是第一步。极紫外光会被空气和大多数材料吸收，整台机器的光学、真空、定位和测量系统都要重新设计。ASML 把蔡司的镜组、光源、运动平台和晶圆厂的工艺要求整合到一起，最终用每小时稳定曝光的晶圆数量检验商业价值。",
+  "refs": [
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "Making EUV: from lab to fab – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab"
+    },
+    {
+      "title": "TWINSCAN EXE:5000 - EUV lithography systems | ASML",
+      "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000"
+    },
+    {
+      "title": "Christophe Fouquet, ASML’s new CEO – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "ASML · 2026 年股东大会材料",
+      "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+    },
+    {
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+    },
+    {
+      "title": "Martin van den Brink – ASML Fellows | Shaping the semiconductor industry",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "Supervisory Board | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/governance/supervisory-board"
+    },
+    {
+      "title": "ASML discloses 2026 AGM results | Wed, 04/22/2026 - 07:00",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-discloses-2026-agm-results"
+    },
+    {
+      "title": "ASML · 2026 年第三季度报告",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+    }
+  ],
+  "links": [
+    219,
+    222,
+    223,
+    221,
+    38,
+    54,
+    239,
+    293,
+    305,
+    30,
+    96
+  ],
+  "metric": "2025 年净销售额 327 亿欧元",
+  "cast": [
+    {
+      "slug": "christophe-fouquet",
+      "kind": "*",
+      "role": "曾负责极紫外产品线，2024 年接掌公司，推动高数值孔径系统进入晶圆厂。"
+    },
+    {
+      "slug": "peter-wennink",
+      "kind": "^",
+      "role": "前 CEO，任内推进 EUV 量产和关键供应商的长期协作。"
+    },
+    {
+      "slug": "martin-van-den-brink",
+      "kind": "^",
+      "role": "早期工程师、前总裁兼 CTO，参与步进扫描、浸没式和极紫外光刻等多代平台。"
+    },
+    {
+      "slug": "arthur-del-prado",
+      "kind": "?",
+      "role": "作为 ASM 创始人参与合资设立光刻设备公司。"
+    },
+    {
+      "slug": "chuck-del-prado",
+      "kind": "-",
+      "role": "加入 ASM 前，曾在阿斯麦的荷兰与台湾团队从事销售和制造管理五年。"
+    },
+    {
+      "slug": "benjamin-loh",
+      "kind": "+",
+      "role": "曾负责 ASM 的经营，2026 年当选阿斯麦监事会成员。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1984",
+      "text": "飞利浦与 ASM International 合资成立 ASM Lithography，团队从埃因霍温一处临时厂房起步。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "推出 PAS 2500 晶圆步进机，形成早期商业产品。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "在阿姆斯特丹和纽约公开上市，获得扩张与研发资本。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "启动客户共同投资计划，英特尔、台积电和三星参与，分担下一代光刻研发成本。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "交付 TWINSCAN NXE:3300，极紫外光刻开始从实验装置走向生产系统。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "取得蔡司半导体光学控股公司 24.9% 权益，深化下一代光学系统合作。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "开始交付首台高数值孔径 EUV 系统，数值孔径提高到 0.55。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "富凯接任 CEO，温宁克和技术负责人范登布林克任期届满。",
+      "refs": [
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "全年净销售额 327 亿欧元，并投资 13 亿欧元与 Mistral AI 建立战略合作。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布第三季度净销售额 117 亿欧元、净利润 50 亿欧元，毛利率 57.5%。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

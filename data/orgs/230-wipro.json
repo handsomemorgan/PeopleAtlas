@@ -1,0 +1,152 @@
+{
+  "id": 230,
+  "name": "Wipro",
+  "zh": "威普罗",
+  "other": [],
+  "hub": "india",
+  "city": "班加罗尔",
+  "field": "技术与咨询服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从食用油工厂走进计算机机房",
+  "story": "Wipro 做植物油和日用消费品起家。印度国内计算机市场出现供应缺口后，公司进入硬件和系统开发，工程团队又开始向海外客户提供软件。消费品与技术服务的客户、资本开支和人才结构差异越来越大，拆分后两条业务分别发展。",
+  "refs": [
+    {
+      "title": "Item 4. Information on the Company",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/20-f-fy25-26.pdf#page=33"
+    },
+    {
+      "title": "Wipro Group Companies",
+      "url": "https://www.wipro.com/about-us/wipro-group-companies/"
+    },
+    {
+      "title": "Wipro Ltd. Announces Demerger of its Consumer Care & Lighting (incl. Furniture Business), In…",
+      "url": "https://www.wipro.com/newsroom/press-releases/archives/wipro-ltd--announces-demerger-of-its-consumer-care---lighting--i/"
+    },
+    {
+      "title": "Form 20F_FY 2019-20",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2019-2020/form-20f-fy-2019-20.pdf#page=33"
+    },
+    {
+      "title": "Wipro Limited appoints Rishad Premji as Executive Chairman",
+      "url": "https://www.wipro.com/newsroom/press-releases/2019/wipro-limited-appoints-rishad-premji-as-executive-chairman/"
+    },
+    {
+      "title": "ANNEXURE-A",
+      "url": "https://www.wipro.com/content/dam/nexus/en/investor/annual-reports/2025-2026/Notice-of-annual-general-meeting-for-fy25-26.pdf#page=7"
+    },
+    {
+      "title": "Leadership and Governance Contributions of Azim Premji at Wipro",
+      "url": "https://www.wipro.com/leadership/azim-h-premji/"
+    },
+    {
+      "title": "Wipro Appoints Rishad Premji to its Board",
+      "url": "https://www.wipro.com/newsroom/press-releases/2015/wipro-appoints-rishad-premji-to-its-board/"
+    },
+    {
+      "title": "Wipro Appoints Srini Pallia as CEO & Managing Director",
+      "url": "https://www.wipro.com/newsroom/press-releases/2024/wipro-appoints-srini-pallia-as-ceo-and-managing-director/"
+    },
+    {
+      "title": "Srini Pallia Leads Wipro Limited as CEO & MD",
+      "url": "https://www.wipro.com/leadership/srini-pallia/"
+    },
+    {
+      "title": "Wipro · 2027 财年第二季度业绩",
+      "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-announces-results-for-the-quarter-ended-september-30-2026/"
+    },
+    {
+      "title": "Wipro's non-IT biz finally comes of age",
+      "url": "https://www.business-standard.com/article/technology/wipro-s-non-it-biz-finally-comes-of-age-112120500192_1.html"
+    }
+  ],
+  "links": [
+    229,
+    235,
+    237,
+    329
+  ],
+  "metric": "2013 年 · 非 IT 业务完成分拆",
+  "cast": [
+    {
+      "slug": "azim-premji",
+      "kind": "+",
+      "role": "带领家族企业从植物油生产转向技术服务，2019 年交出董事长职务，留任非执行董事。"
+    },
+    {
+      "slug": "rishad-premji",
+      "kind": "*",
+      "role": "曾负责战略，2019 年接任执行董事长，关注技术服务、人才和公司治理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1945",
+      "text": "以 Western India Vegetable Products 名义注册，最初生产植物油。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1966",
+      "text": "阿齐姆·普雷姆吉接手家族企业，扩大消费品生产。",
+      "refs": [
+        12,
+        5
+      ]
+    },
+    {
+      "date": "1980年代",
+      "text": "进入计算机与信息技术产业，逐步掌握硬件和系统开发能力。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1990年代",
+      "text": "将工程团队的能力扩展至面向全球客户的软件服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "消费品、照明和基础工程等业务完成分拆，上市公司集中发展信息技术。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "里沙德推动设立 Wipro Ventures，以一亿美元基金投资初创技术企业。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "阿齐姆结束约 53 年的领导任期，里沙德·普雷姆吉接任执行董事长。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2024.04",
+      "text": "斯里尼·帕利亚接任 CEO 兼董事总经理。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "截至 9 月的季度总收入为 2,475 亿卢比，同比增长 9.1%。其中 IT 服务收入按固定汇率计算同比增幅为 0.6%。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": 170,
+  "name": "Tellme Networks",
+  "zh": "语音信息服务",
+  "other": [],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "语音技术",
+  "state": "并入",
+  "until": "2007",
+  "dead": false,
+  "changed": true,
+  "title": "智能手机之前，人们拨一个电话上网",
+  "story": "用户说出餐厅名或城市，电话另一端把语音转成查询，再读出结果。免费的信息热线验证了交互方式，企业呼叫中心和查号服务提供了稳定的使用量。微软收购这支团队后，可以把语音入口从电话延伸到移动搜索和企业软件。",
+  "refs": [
+    {
+      "title": "Microsoft Completes Acquisition of Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/05/03/microsoft-completes-acquisition-of-tellme-networks/"
+    },
+    {
+      "title": "Microsoft to Acquire Tellme Networks - Source",
+      "url": "https://news.microsoft.com/source/2007/03/14/microsoft-to-acquire-tellme-networks/"
+    },
+    {
+      "title": "TellMe Offers Info Via Phone",
+      "url": "https://www.sfgate.com/business/article/tellme-offers-info-via-phone-2765019.php"
+    },
+    {
+      "title": "Tellme Makes Friends of Enemies | WIRED",
+      "url": "https://www.wired.com/1999/12/tellme-makes-friends-of-enemies/"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Microsoft and Tellme Deliver Benefits of Voice in the Cloud to Contact Center Customer Servi…",
+      "url": "https://news.microsoft.com/source/2009/04/29/microsoft-and-tellme-deliver-benefits-of-voice-in-the-cloud-to-contact-center-customer-service/"
+    },
+    {
+      "title": "On the Go, Running Errands or Waiting in Line, Study Shows Smartphone Users Prefer Using The…",
+      "url": "https://news.microsoft.com/source/2009/07/29/on-the-go-running-errands-or-waiting-in-line-study-shows-smartphone-users-prefer-using-their-voice-to-typing-or-touching/"
+    }
+  ],
+  "links": [
+    42,
+    51,
+    168,
+    169
+  ],
+  "metric": "收购完成时 · 超过 320 人",
+  "cast": [
+    {
+      "slug": "mike-mccue",
+      "kind": "^",
+      "role": "联合创始人兼 CEO，把早期浏览器工程经验带入语音信息服务。"
+    },
+    {
+      "slug": "angus-davis",
+      "kind": "^",
+      "role": "联合创始人，参与设计将网络信息转换成电话语音服务的平台。"
+    },
+    {
+      "slug": "alfred-lin",
+      "kind": "-",
+      "role": "曾加入 Tellme 从事经营和财务相关工作，随后转往 Zappos。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1999",
+      "text": "网景出身的迈克·麦丘与安格斯·戴维斯创办 Tellme，获得多位互联网从业者支持。",
+      "refs": [
+        4,
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "试推免费电话服务，用户能语音查询天气、股票和本地商家。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2007年3月",
+      "text": "微软宣布协议收购，强调移动搜索和自动客服能力。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2007年5月",
+      "text": "收购完成，超过 320 人的团队以全资子公司形式在山景城运营。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2009.04",
+      "text": "微软旗下的 Tellme 发表语音平台更新，改进自动客服处理来电和合成语音的能力。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2009.07",
+      "text": "公布面向 Windows Mobile 6.5 手机的应用场景，用户可以用语音写短信、查网页和拨打联系人电话。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

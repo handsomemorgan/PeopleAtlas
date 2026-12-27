@@ -1,0 +1,79 @@
+{
+  "name": "Masayoshi Son",
+  "zh": "孙正义",
+  "hub": "东京",
+  "org": "SoftBank",
+  "orgZh": "软银集团",
+  "role": "创始人、董事长兼首席执行官",
+  "field": "投资",
+  "summary": "他从日本软件分销起家，经历电信运营商并购，再借助愿景基金和 Arm 投资计算平台。",
+  "education": "加州大学伯克利分校经济学学士。",
+  "focus": "早期软银经营个人电脑软件发行与计算机杂志。孙正义随后投资 Yahoo、阿里巴巴，收购 Vodafone 日本业务进入移动通信市场。对 Arm 的收购又使集团在处理器架构授权行业拥有重要资产。",
+  "timeline": [
+    [
+      "1981",
+      "创办日本软件银行。"
+    ],
+    [
+      "2000",
+      "投资阿里巴巴。"
+    ],
+    [
+      "2006",
+      "收购 Vodafone 日本业务。"
+    ],
+    [
+      "2016",
+      "收购 Arm。"
+    ],
+    [
+      "2017",
+      "愿景基金启动大规模投资。"
+    ]
+  ],
+  "works": [
+    [
+      "SoftBank Vision Fund",
+      "与外部出资人共同管理面向科技公司的大规模成长投资。"
+    ],
+    [
+      "Arm",
+      "2016 年主导收购，2023 年该公司在纳斯达克上市。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Biography: Masayoshi Son | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/about/officer/son"
+    },
+    {
+      "title": "CEO Message(Masayoshi Son)—SoftBank Group Report 2025 | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/ir/financials/annual_reports/2025/message/son"
+    },
+    {
+      "title": "Biography Masayoshi Son | About Us | SoftBank",
+      "url": "https://www.softbank.jp/en/corp/aboutus/profile/officer/son/"
+    }
+  ],
+  "other": [
+    "SoftBank Vision Fund",
+    "Arm"
+  ],
+  "slug": "masayoshi-son",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg",
+    "license": "CC BY 4.0",
+    "by": "© European Union, 2026",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/masayoshi-son.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    34,
+    35,
+    36,
+    63
+  ],
+  "photo": null
+}

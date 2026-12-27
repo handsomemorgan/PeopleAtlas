@@ -1,0 +1,274 @@
+{
+  "id": 79,
+  "name": "PayPal",
+  "zh": "贝宝",
+  "other": [
+    "贝宝"
+  ],
+  "hub": "valley",
+  "city": "圣何塞",
+  "field": "金融科技",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从掌上电脑转账到全球商户结算",
+  "story": "最早的团队希望让两台掌上电脑直接转账，真正带来大量用户的却是邮件收款。拍卖网站上的买家和卖家互相带来交易，补贴和欺诈也随之扩大。竞争对手合并后必须先解决风控和资金成本。出售给 eBay 后，工程师、财务负责人和产品经理又带着经验创办多家公司。",
+  "refs": [
+    {
+      "title": "PayPal — Milestones",
+      "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/global/shared/global/media-resources/documents/milestones.pdf#page=1"
+    },
+    {
+      "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+    },
+    {
+      "title": "How the 'PayPal Mafia' redefined success in Silicon Valley - TechRepublic",
+      "url": "https://www.techrepublic.com/article/how-the-paypal-mafia-redefined-success-in-silicon-valley/"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "PayPal, Inc. - Who we are - History & facts",
+      "url": "https://about.pypl.com/who-we-are/history-and-facts/"
+    },
+    {
+      "title": "PayPal, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W. Dorman…",
+      "url": "https://about.pypl.com/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Roelof Botha, MBA ’00 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/roelof-botha-mba-00"
+    },
+    {
+      "title": "Russ Simmons | Siebel School of Computing and Data Science | Illinois",
+      "url": "https://siebelschool.illinois.edu/about/awards/alumni-awards/alumni-awards-past-recipients/russ-simmons"
+    },
+    {
+      "title": "PayPal Holdings, Inc. - PayPal Appoints Enrique Lores as Chief Executive Officer and David W…",
+      "url": "https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Enrique-Lores-as-Chief-Executive-Officer-and-David-W--Dorman-as-Independent-Board-Chair/default.aspx"
+    },
+    {
+      "title": "Kevin Hartz | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/kevin-hartz"
+    },
+    {
+      "title": "Howery Kenneth A. - Kingdom of Sweden - February 2019 - United States Department of State",
+      "url": "https://2017-2021.state.gov/howery-kenneth-a-kingdom-of-sweden-february-2019/"
+    },
+    {
+      "title": "Nosek, Luke | Electrical & Computer Engineering | Illinois",
+      "url": "https://ece.illinois.edu/alumni/awards/yaaa/11-nosek"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "PayPal · 2026 年第三季度支付总额与活跃账户",
+      "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm"
+    },
+    {
+      "title": "David Marcus Stepping Down as Head of eBay Inc.'s PayPal Business - eBay Inc.",
+      "url": "https://investors.ebayinc.com/investor-news/press-release-details/2014/David-Marcus-Stepping-Down-as-Head-of-eBay-Incs-PayPal-Business/default.aspx"
+    }
+  ],
+  "links": [
+    130,
+    162,
+    105,
+    203,
+    171,
+    78,
+    71,
+    108,
+    68,
+    187,
+    191,
+    5,
+    74,
+    76,
+    295,
+    204,
+    205,
+    106,
+    107,
+    129,
+    326,
+    160
+  ],
+  "metric": "2002 年 · 同年完成上市与出售",
+  "cast": [
+    {
+      "slug": "enrique-lores",
+      "kind": "*",
+      "role": "曾任惠普 CEO 和 PayPal 董事长，2026 年 3 月接任总裁兼 CEO。"
+    },
+    {
+      "slug": "peter-thiel",
+      "kind": "^",
+      "role": "康菲尼迪联合创始人，合并后接任 CEO，带领团队上市并出售给 eBay。"
+    },
+    {
+      "slug": "max-levchin",
+      "kind": "^",
+      "role": "联合创始人兼 CTO，负责早期安全工程、欺诈识别和技术团队。"
+    },
+    {
+      "slug": "elon-musk",
+      "kind": "^",
+      "role": "创办 X.com，主导与康菲尼迪的合并，曾任合并企业 CEO。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "^",
+      "role": "早期首席财务官，负责上市和并购过程中的财务工作。"
+    },
+    {
+      "slug": "david-sacks",
+      "kind": "^",
+      "role": "产品与运营负责人，参与支付流程和业务扩张。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "-",
+      "role": "负责外部合作和业务发展，处理与重要平台的关系。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "-",
+      "role": "负责商业拓展、对外事务和公共政策。"
+    },
+    {
+      "slug": "jeremy-stoppelman",
+      "kind": "-",
+      "role": "工程副总裁，离开后创办本地点评网站 Yelp。"
+    },
+    {
+      "slug": "chad-hurley",
+      "kind": "-",
+      "role": "参与用户界面和标志设计，后来成为 YouTube 首任 CEO。"
+    },
+    {
+      "slug": "steve-chen",
+      "kind": "-",
+      "role": "早期工程师，后来与同事共同开发 YouTube。"
+    },
+    {
+      "slug": "jawed-karim",
+      "kind": "-",
+      "role": "参与早期工程和风险识别系统开发，后来共同创办 YouTube。"
+    },
+    {
+      "slug": "russel-simmons",
+      "kind": "-",
+      "role": "1998 年离开研究生项目，参与早期支付技术团队，后来创办 Yelp。"
+    },
+    {
+      "slug": "kevin-hartz",
+      "kind": "?",
+      "role": "早期投资与创业指导关系，后来共同创办的 Xoom 被 PayPal 收购。"
+    },
+    {
+      "slug": "ken-howery",
+      "kind": "^",
+      "role": "担任首任财务负责人，参与融资以及出售给 eBay 的交易。"
+    },
+    {
+      "slug": "luke-nosek",
+      "kind": "^",
+      "role": "联合创始人，担任市场副总裁，参与开发即时转账产品。"
+    },
+    {
+      "slug": "allen-blue",
+      "kind": "-",
+      "role": "曾设计新产品与营销项目，后与霍夫曼等人共同创办领英。"
+    },
+    {
+      "slug": "david-marcus",
+      "kind": "^",
+      "role": "曾任 PayPal 总裁，2014 年离开 eBay 旗下的支付业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "康菲尼迪成立，最初研究掌上设备的安全和支付。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "推出通过电子邮件标识收款人的付款服务，与 X.com 竞争。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2000.03",
+      "text": "两家公司合并。同年蒂尔接替马斯克，逐渐把业务重点收回支付。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "公司改用 PayPal 名称，集中处理线上收付款和欺诈损失。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2002.02",
+      "text": "在纳斯达克上市。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2002.10",
+      "text": "eBay 完成收购，把支付流程嵌入拍卖交易。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "收购 Braintree，获得移动支付平台及 Venmo。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "从 eBay 分拆，再次独立上市，向其他电商平台拓展。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "恩里克·洛雷斯接任总裁兼 CEO。",
+      "refs": [
+        6,
+        9
+      ]
+    },
+    {
+      "date": "2026年第三季度",
+      "text": "季报披露，处理支付总额约 4,871 亿美元，同比增长 6%。其中约 35% 的支付额来自美国以外市场。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

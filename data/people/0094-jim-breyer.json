@@ -1,0 +1,62 @@
+{
+  "name": "Jim Breyer",
+  "zh": "吉姆·布雷耶",
+  "hub": "奥斯汀",
+  "org": "Breyer Capital",
+  "orgZh": "布雷耶资本",
+  "role": "创始人兼首席执行官",
+  "field": "风险投资",
+  "summary": "在 Accel 主导 Facebook 投资，后来聚焦人工智能、量子技术与计算医学。",
+  "education": "1983 年获斯坦福大学理学学士，1987 年毕业于哈佛商学院。",
+  "focus": "长期参与消费互联网和媒体企业投资，并协助 Accel 进入欧洲。自创投资机构后，他将研究重心扩展至计算方法如何改善医疗和生命科学研究。",
+  "timeline": [
+    [
+      "2001",
+      "参与组建 Accel 欧洲业务。"
+    ],
+    [
+      "2005",
+      "主导 Accel 投资 Facebook。"
+    ],
+    [
+      "2020",
+      "布雷耶资本总部设于奥斯汀。"
+    ]
+  ],
+  "works": [
+    [
+      "Facebook",
+      "主导早期融资并在董事会支持企业成长。"
+    ],
+    [
+      "Accel Europe",
+      "与同事在伦敦建立欧洲投资团队。"
+    ]
+  ],
+  "other": [
+    "Accel"
+  ],
+  "sources": [
+    {
+      "title": "布雷耶资本创始人简介",
+      "url": "https://breyercapital.com/jim-breyer/"
+    },
+    {
+      "title": "哈佛大学董事会任命资料",
+      "url": "https://news.harvard.edu/gazette/story/2013/02/breyer_elected/"
+    }
+  ],
+  "photo": null,
+  "slug": "jim-breyer",
+  "credit": {
+    "url": "https://news.harvard.edu/gazette/wp-content/uploads/2013/02/jim-breyer_605.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    194,
+    103
+  ]
+}

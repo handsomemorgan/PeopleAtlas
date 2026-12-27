@@ -1,0 +1,99 @@
+{
+  "slug": "ali-partovi",
+  "name": "Ali Partovi",
+  "zh": "阿里·帕托维",
+  "role": "早期合伙人，参与公司增长与出售，后来转向创业和天使投资。",
+  "org": "LinkExchange",
+  "orgZh": "链接交换网",
+  "field": "互联网广告",
+  "hub": "旧金山",
+  "summary": "帕托维早年参与 LinkExchange，在这个在线推广网络被微软收购后，继续参与消费互联网创业与天使投资。他也是计算机教育项目 Code.org 的共同发起人，后来通过 Neo 把有经验的技术工作者与年轻创业者联系起来。",
+  "oids": [
+    169
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Partovi.org - About Ali",
+      "url": "https://www.partovi.org/about-ali"
+    },
+    {
+      "title": "Ali Partovi: CEO of Neo, Co-Fo… - Trailblazers by Erica Wenger - Apple Podcasts",
+      "url": "https://podcasts.apple.com/us/podcast/ali-partovi-ceo-of-neo-co-founder-of-code-org-angel-investor/id1562612842?i=1000626080271"
+    },
+    {
+      "title": "Microsoft Acquires LinkExchange to Greatly Expand Small-Business Services From MSN - Source",
+      "url": "https://news.microsoft.com/source/1998/11/05/microsoft-acquires-linkexchange-to-greatly-expand-small-business-services-from-msn"
+    },
+    {
+      "title": "LinkExchange | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/linkexchange"
+    },
+    {
+      "title": "MSN LinkExchange: Leading the Way for Small Businesses That Want to Make It Big on the Web -…",
+      "url": "https://news.microsoft.com/source/1999/03/22/msn-linkexchange-leading-the-way-for-small-businesses-that-want-to-make-it-big-on-the-web/"
+    },
+    {
+      "title": "LinkExchange",
+      "url": "https://en.wikipedia.org/wiki/LinkExchange"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "LinkExchange Unveils Revenue Avenue - Largest Hub on the Web For Revenue-Generating Affiliat…",
+      "url": "https://news.microsoft.com/source/1998/12/15/linkexchange-unveils-revenue-avenue-largest-hub-on-the-web-for-revenue-generating-affiliate-programs-for-web-site-owners/"
+    },
+    {
+      "title": "MSN LinkExchange and Network Solutions Team Up To Provide Marketing Services to Small Busine…",
+      "url": "https://news.microsoft.com/source/1999/06/15/msn-linkexchange-and-network-solutions-team-up-to-provide-marketing-services-to-small-businesses/"
+    },
+    {
+      "title": "Microsoft Launches New Web Portal to Help Drive Small Businesses Forward - Source",
+      "url": "https://news.microsoft.com/source/1999/09/23/microsoft-launches-new-web-portal-to-help-drive-small-businesses-forward/"
+    }
+  ],
+  "timeline": [
+    [
+      "1990年代",
+      "加入 LinkExchange 早期团队。"
+    ],
+    [
+      "1998",
+      "微软收购 LinkExchange。"
+    ],
+    [
+      "此后",
+      "参与 Airbnb、Dropbox、Facebook 和 Uber 等企业的早期投资。"
+    ],
+    [
+      "教育与投资",
+      "共同发起 Code.org，担任 Neo 的 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "电脑教育",
+      "通过 Code.org 让更多学生接触编程。"
+    ],
+    [
+      "创业网络",
+      "通过 Neo 组织技术导师与早期创业团队合作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "播客访谈",
+      "title": "Ali Partovi 谈早期投资与计算机教育",
+      "desc": "讲述创业经历如何转化为辅导技术人才和支持教育项目的工作。",
+      "url": "https://podcasts.apple.com/us/podcast/ali-partovi-ceo-of-neo-co-founder-of-code-org-angel-investor/id1562612842?i=1000626080271",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在哈佛大学学习计算机科学。",
+  "headline": "LinkExchange 早期合伙人、Neo CEO",
+  "direct": 4
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "frederick-banting",
+  "name": "Frederick Banting",
+  "zh": "弗雷德里克·班廷",
+  "role": "胰岛素研究发起者之一，将有关胰腺内分泌的设想带入动物实验和临床。",
+  "org": "University of Toronto",
+  "orgZh": "多伦多大学",
+  "field": "高等教育与科研",
+  "hub": "多伦多",
+  "summary": "班廷结束战地医疗工作后，在加拿大开设诊所并到大学授课。为一次讲课准备材料时，他想到胰腺与糖尿病之间的研究问题，并带到多伦多大学。后来的临床突破由外科医生、学生、生理学家和生物化学家共同完成。",
+  "oids": [
+    212
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Frederick Banting | University of Toronto Alumni",
+      "url": "https://alumni.utoronto.ca/news/featured-alumni/frederick-banting"
+    },
+    {
+      "title": "Biography of Sir Frederick Grant Banting (1891-1941) · The Discovery and Early Development o…",
+      "url": "https://collections.library.utoronto.ca/explore/insulin/about/banting"
+    },
+    {
+      "title": "The internal secretion of the pancreas",
+      "url": "https://collections.library.utoronto.ca/view/insulin%3AT10002"
+    },
+    {
+      "title": "Frederick Banting, Charles Best, James Collip, and John Macleod | Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/frederick-banting-charles-best-james-collip-and-john-macleod/"
+    },
+    {
+      "title": "The Nobel Prize of Physiology or Medicine, 1923: controversies on the discovery of the antid…",
+      "url": "https://link.springer.com/article/10.1007/s00592-023-02098-9"
+    },
+    {
+      "title": "About U of T | University of Toronto",
+      "url": "https://www.utoronto.ca/about-u-of-t"
+    },
+    {
+      "title": "UC: The Land and Endowments | University College U of T",
+      "url": "https://www.uc.utoronto.ca/about-our-story-indigenous-uc-uc-land-and-endowments"
+    },
+    {
+      "title": "The Discovery That Changed Medicine | U of T Magazine - U of T Magazine",
+      "url": "https://magazine.utoronto.ca/campus/history/history-of-insulin-banting-best-macleod-collip/"
+    },
+    {
+      "title": "Discovery of Insulin at University of Toronto · Heritage U of T · Explore Collections U of T",
+      "url": "https://collections.library.utoronto.ca/explore/heritage/exhibits/insulin"
+    },
+    {
+      "title": "Chapter 3: The Making of Insulin | Connaught Fund",
+      "url": "https://connaught.research.utoronto.ca/about/history/article3"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Neural net behind Geoffrey Hinton’s Nobel Prize to be preserved by Computer History Museum |…",
+      "url": "https://www.utoronto.ca/news/neural-net-behind-geoffrey-hinton-s-nobel-prize-be-preserved-computer-history-museum"
+    },
+    {
+      "title": "多伦多大学｜辛顿的深度学习研究及所获荣誉",
+      "url": "https://www.utoronto.ca/news/u-t-deep-learning-pioneer-geoffrey-hinton-receives-honorary-degree"
+    },
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "U of T partnership with Cohere sets the stage for responsible AI adoption at scale | Univers…",
+      "url": "https://www.utoronto.ca/news/u-t-partnership-cohere-sets-stage-responsible-ai-adoption-scale"
+    }
+  ],
+  "timeline": [
+    [
+      "1916",
+      "在多伦多大学取得医学学位，随后服军医役。"
+    ],
+    [
+      "1919",
+      "回到多伦多接受外科训练。"
+    ],
+    [
+      "1920",
+      "向生理学教授麦克劳德提出研究设想。"
+    ],
+    [
+      "1921",
+      "与贝斯特在多伦多大学展开胰岛素研究。"
+    ],
+    [
+      "1922",
+      "团队公布研究，成果进入临床。"
+    ],
+    [
+      "1923",
+      "与麦克劳德同获诺贝尔生理学或医学奖，和贝斯特分享自己的奖金。"
+    ],
+    [
+      "1941",
+      "在飞机事故后去世。"
+    ]
+  ],
+  "works": [
+    [
+      "研究协作",
+      "由临床问题出发，与基础研究人员合作，推动胰岛素从实验观察走向临床应用。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1922 · 合著论文",
+      "title": "The Internal Secretion of the Pancreas",
+      "desc": "多伦多大学数字馆藏中的早期论文，记录两人共同发表研究的时间。",
+      "url": "https://collections.library.utoronto.ca/view/insulin%3AT10002",
+      "together": [
+        "charles-best"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "多伦多大学医学学位。",
+  "headline": "胰岛素研究先驱、诺贝尔奖得主",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Fredrick_banting.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Arthur Goss"
+  },
+  "pic": "portraits/frederick-banting.jpg"
+}

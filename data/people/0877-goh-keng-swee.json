@@ -1,0 +1,125 @@
+{
+  "slug": "goh-keng-swee",
+  "name": "Goh Keng Swee",
+  "zh": "吴庆瑞",
+  "role": "参与设计储备投资与管理分工，推动专业投资机构成立。",
+  "org": "GIC",
+  "orgZh": "新加坡政府投资公司",
+  "field": "主权投资",
+  "hub": "新加坡",
+  "summary": "吴庆瑞从社会福利与财政部门进入经济政策工作。外汇储备逐年累积后，他提出让不同机构分担近期流动性管理与长期资产增值的任务。1981 年 GIC 成立时，他兼具副总理和金融管理局主席的决策经验。",
+  "oids": [
+    141
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Goh Keng Swee - LSE",
+      "url": "https://www.lse.ac.uk/alumni-friends-and-partners/LSE-alumni-shaping-the-world/World-leaders-and-politicians/Goh-Keng-Swee?nodeId=e2e64854-5d30-44fa-a289-a5ef76104f3e"
+    },
+    {
+      "title": "Remembering Dr Goh Keng Swee (1918–2010) | BiblioAsia",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-6-issue-3-oct-2010-remembering-goh-keng-swee/"
+    },
+    {
+      "title": "Who We Are | GIC",
+      "url": "https://www.gic.com.sg/Who%20We%20Are/"
+    },
+    {
+      "title": "Chapter 7 – Bold Vision",
+      "url": "https://boldvision.gic.com.sg/chapter-7/"
+    },
+    {
+      "title": "Who We Are | GIC",
+      "url": "https://www.gic.com.sg/who-we-are/"
+    },
+    {
+      "title": "Report on the",
+      "url": "https://www.gic.com.sg/wp-content/uploads/2021/11/GIC-Annual-Report-202021.pdf#page=4"
+    },
+    {
+      "title": "01 Overview",
+      "url": "https://www.gic.com.sg/uploads/2021/07/GIC_AR_PDF_210723.pdf#page=4"
+    },
+    {
+      "title": "GIC首席执行官履历",
+      "url": "https://www.gic.com.sg/who-we-are/global-leaders/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC年度投资论坛人物介绍",
+      "url": "https://events.gic.com.sg/gicinsights-2021/speakers/lim-chow-kiat/"
+    },
+    {
+      "title": "GIC launches “Report on the Management of the Government’s Portfolio for the Year 2007/08” |…",
+      "url": "https://www.gic.com.sg/newsroom/news/gic-launches-report-on-the-management-of-the-governments-portfolio-for-the-year-2007-08/"
+    },
+    {
+      "title": "GIC’s New Investment Framework | GIC Newsroom",
+      "url": "https://www.gic.com.sg/newsroom/articles/gics-new-investment-framework/"
+    },
+    {
+      "title": "GIC delivers steady long-term returns within its mandate and stays focused on portfolio resi…",
+      "url": "https://www.gic.com.sg/newsroom/all/gic-delivers-steady-long-term-returns-within-its-mandate-and-stays-focused-on-portfolio-resilience-in-a-structurally-changed-world/"
+    }
+  ],
+  "timeline": [
+    [
+      "1918",
+      "生于马六甲，幼年迁至新加坡。"
+    ],
+    [
+      "1959",
+      "出任财政部长。"
+    ],
+    [
+      "1973—1984",
+      "担任副总理。"
+    ],
+    [
+      "1981",
+      "倡议设立 GIC，担任副主席。"
+    ],
+    [
+      "1994",
+      "结束 GIC 副主席任期。"
+    ],
+    [
+      "2010",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "长期投资",
+      "提出为外汇储备中的长期资金另设管理机构。"
+    ],
+    [
+      "财政与产业政策",
+      "推动独立前后新加坡的制造业及经济发展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "机构沿革",
+      "title": "GIC 为什么成立",
+      "desc": "介绍创设新加坡政府储备长期管理机构的政策考量。",
+      "url": "https://www.gic.com.sg/Who%20We%20Are/",
+      "together": [
+        "lee-kuan-yew"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在伦敦政治经济学院学习经济学。",
+  "headline": "新加坡前副总理、GIC 创设倡议人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Goh_Keng_Swee,_1967_(3x4_crop).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "J. Crowther of Australian News and Information Bureau, Canberra"
+  },
+  "pic": "portraits/goh-keng-swee.jpg"
+}

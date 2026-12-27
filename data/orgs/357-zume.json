@@ -1,0 +1,124 @@
+{
+  "id": 357,
+  "name": "Zume",
+  "zh": "祖姆披萨与包装",
+  "other": [],
+  "hub": "ashes",
+  "city": "芒廷维尤",
+  "field": "餐饮自动化",
+  "state": "停业",
+  "until": "2023",
+  "dead": true,
+  "changed": false,
+  "title": "烤箱从车上撤下后，机器人改做餐盒",
+  "story": "创业团队想让披萨在离顾客更近的地方出炉。在厨房，机器和人分工备餐。在路上，车载烤箱完成加热。要让这套装备持续运转，配送范围内得有足够密集的订单。关掉披萨业务之后，公司又要向工厂证明，机器人能以合适的成本生产植物纤维包装。第二门生意还在扩张，资金已难以为继。",
+  "refs": [
+    {
+      "title": "Zume, Startup That Tried to Reinvent Pizza Delivery, Shuts Down — The Information",
+      "url": "https://www.theinformation.com/briefings/zume-startup-that-tried-to-reinvent-pizza-delivery-shuts-down"
+    },
+    {
+      "title": "Hungry startup uses robots to grab slice of pizza",
+      "url": "https://www.houstonchronicle.com/business/article/Hungry-startup-uses-robots-to-grab-slice-of-pizza-9223906.php"
+    },
+    {
+      "title": "Zume Pizza Is Baked in the Van on the Way to Your Front Door | Fortune",
+      "url": "https://fortune.com/2016/09/29/this-robot-made-pizza-is-baked-in-the-van-on-the-way-to-your-front-door/"
+    },
+    {
+      "title": "Zume reportedly snags $375 million from SoftBank for its robotic food operations | TechCrunch",
+      "url": "https://techcrunch.com/2018/11/01/zume-reportedly-snags-375-million-from-softbank-for-its-robotic-food-operations/"
+    },
+    {
+      "title": "Zume shuts down its robot-powered pizza business",
+      "url": "https://www.restaurantbusinessonline.com/technology/zume-shuts-down-its-robot-powered-pizza-business"
+    },
+    {
+      "title": "Robot pizza maker Zume to lay off more than half its workforce, stop making pizzas",
+      "url": "https://www.sfchronicle.com/business/article/Robot-pizza-maker-Zume-to-lay-off-over-half-its-14965354.php"
+    },
+    {
+      "title": "ABB and Zume to accelerate transition away from single use plastics | News center",
+      "url": "https://new.abb.com/news/detail/84742/abb-and-zume-to-accelerate-transition-away-from-single-use-plastics"
+    },
+    {
+      "title": "ABB · 2021 年报中的植物纤维包装合作",
+      "url": "https://library.e.abb.com/public/c6dae9af148d4d5fb87efc97bb4b460a/ABB-Group-Annual-Report-2021-English.pdf#page=45"
+    },
+    {
+      "title": "Fallen Pizza Startup Zume Shuts Down After Raising Millions",
+      "url": "https://news.bloomberglaw.com/private-equity/fallen-pizza-startup-zume-shuts-down-after-raising-millions"
+    },
+    {
+      "title": "Fallen pizza startup Zume shuts down after raising millions - The Business Times",
+      "url": "https://www.businesstimes.com.sg/startups-tech/startups/fallen-pizza-startup-zume-shuts-down-after-raising-millions"
+    }
+  ],
+  "links": [
+    350,
+    268,
+    340,
+    51
+  ],
+  "metric": "2020 年 1 月 · 退出披萨外送，约三年后关停",
+  "cast": [
+    {
+      "slug": "alex-garden",
+      "kind": "^",
+      "role": "联合创始人，从游戏及软件行业转向自动化餐饮，后来带领团队开发可持续包装。"
+    },
+    {
+      "slug": "julia-collins",
+      "kind": "^",
+      "role": "联合创始人，负责早期餐饮和运营，把厨房流程拆解成适合人机配合的工序。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "成立，试图用自动化设备改造披萨制作与外送流程。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "在加州芒廷维尤展示人机协作的制餐线，尝试将烘烤过程搬上配送车。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2018.11",
+      "text": "据 TechCrunch 报道，软银为公司投入约 3.75 亿美元，支持自动化餐饮和物流业务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2020.01",
+      "text": "停止披萨业务，裁减部分员工，将重心移向包装材料及面向其他经营者的食品生产与配送系统。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "与 ABB 公布机器人生产单元合作计划，目标是将植物纤维加工为可堆肥包装。公布的是产能计划，无法据此推算实际订单。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "据彭博报道，公司关停，聘请重组顾问出售资产。",
+      "refs": [
+        9,
+        10
+      ]
+    }
+  ]
+}

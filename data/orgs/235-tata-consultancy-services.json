@@ -1,0 +1,172 @@
+{
+  "id": 235,
+  "name": "Tata Consultancy Services",
+  "zh": "塔塔咨询服务",
+  "other": [],
+  "hub": "india",
+  "city": "孟买 · 浦那",
+  "field": "软件服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让大型企业把核心系统交给远程团队",
+  "story": "银行和保险公司既要升级软件，又不能让交易、结算和客户记录中断。TCS 最早从数据处理和系统项目做起，把大型客户的行业知识留在长期团队，再用跨地点开发与维护扩大服务规模。浦那的研发中心让公司有能力为多个客户积累通用工具。",
+  "refs": [
+    {
+      "title": "IR FAQs",
+      "url": "https://www.tcs.com/investor-relations/investor-faqs"
+    },
+    {
+      "title": "Who We Are: Building greater futures through innovation and collective knowledge.",
+      "url": "https://www.tcs.com/who-we-are"
+    },
+    {
+      "title": "Statement on the Passing of Padma Bhushan Shri FC Kohli (1924-2020)",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/statement-on-the-passing-of-padma-bhushan-shri-f-c-kohli"
+    },
+    {
+      "title": "我们是谁： 通过创新和集体知识建设更美好的未来",
+      "url": "https://www.tcs.com/cn-zh/who-we-are"
+    },
+    {
+      "title": "Rajesh Gopinathan appointed as Chief Executive Officer, N G Subramaniam appointed as Chief O…",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/rajesh-gopinathan-appointed-as-chief-executive-officer"
+    },
+    {
+      "title": "N. Chandrasekaran",
+      "url": "https://www.tcs.com/who-we-are/leadership/n-chandrasekaran"
+    },
+    {
+      "title": "K Krithivasan",
+      "url": "https://www.tcs.com/who-we-are/leadership/k-krithivasan"
+    },
+    {
+      "title": "The IT Revolutionary | Tata group",
+      "url": "https://www.tata.com/newsroom/heritage/fc-kohli-tcs-information-technology"
+    },
+    {
+      "title": "Chairman_profile_24July2026",
+      "url": "https://www.tata.com/content/dam/tata/pdf/Chairman_profile_24July2026.pdf#page=1"
+    },
+    {
+      "title": "Board of Directors¹",
+      "url": "https://nsearchives.nseindia.in/annual_reports/AR_29263_TCS_2025_2026_A_17427580_15052026234830.pdf#page=7"
+    },
+    {
+      "title": "TCS appoints Rajesh Gopinathan as CEO; NG Subramaniam as COO",
+      "url": "https://www.tata.com/newsroom/tcs-appoints-rajesh-gopinathan-ceo-ngs-coo"
+    },
+    {
+      "title": "TCS · 早期跨国交付与银行软件项目回顾",
+      "url": "https://www.tcs.com/content/dam/tcs/investor-relations/financial-statements/2008-09/ar/TCS%20Annual%20Report%202008-09.pdf#page=10"
+    },
+    {
+      "title": "TCS · 2027 财年第二季度业绩",
+      "url": "https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2027"
+    },
+    {
+      "title": "F. C. 科利生平与塔塔早期计算服务",
+      "url": "https://www.inae.in/wp-content/uploads/2020/12/INAE-e-Newsletter-Vol.-XI-Issue-10-11-12-October-November-December-7-2020.pdf#page=21"
+    }
+  ],
+  "links": [
+    229,
+    230,
+    329,
+    365
+  ],
+  "metric": "1981 年 · 浦那软件研究中心成立",
+  "cast": [
+    {
+      "slug": "f-c-kohli",
+      "kind": "!",
+      "role": "首任 CEO，组织早期软件人才和数据处理项目，推动印度技术服务出口。"
+    },
+    {
+      "slug": "n-chandrasekaran",
+      "kind": "*",
+      "role": "由 TCS 工程岗位升任 CEO，2017 年转任塔塔集团控股公司董事长，兼任 TCS 董事长。"
+    },
+    {
+      "slug": "rajesh-gopinathan",
+      "kind": "^",
+      "role": "由财务负责人升任 CEO，2017 至 2023 年领导公司。"
+    },
+    {
+      "slug": "k-krithivasan",
+      "kind": "*",
+      "role": "曾领导银行、金融服务与保险业务，2023 年接任 CEO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1968",
+      "text": "作为塔塔集团的一个部门创立。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "在电力业务负责数字调度的科利加入，组织早期计算服务团队。",
+      "refs": [
+        3,
+        14
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "获得印度中央银行（Central Bank of India）的分支行对账合同，计算机开始接手原本由人手核对的跨行账目。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "1970年代",
+      "text": "承接美国金融机构服务商 IGIC 等客户项目，积累跨国交付经验。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "在浦那设立塔塔研究开发与设计中心，开展系统性软件研究。",
+      "refs": [
+        2,
+        12
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "完成首次公开发行，在印度国家证券交易所和孟买证券交易所挂牌。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "钱德拉塞卡兰转任集团控股公司董事长，戈皮纳坦接任 TCS 负责人。",
+      "refs": [
+        6,
+        11
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "克里蒂瓦桑出任 CEO 兼董事总经理，将大型金融客户管理经验带入集团。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公司将截至 9 月季度的 AI 业务收入折算为年收入 31 亿美元，这一口径占整体业务一成以上。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

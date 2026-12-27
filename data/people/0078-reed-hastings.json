@@ -1,0 +1,91 @@
+{
+  "name": "Reed Hastings",
+  "zh": "里德·哈斯廷斯",
+  "hub": "硅谷",
+  "org": "Netflix",
+  "orgZh": "奈飞",
+  "role": "联合创始人、前联席首席执行官",
+  "field": "互联网",
+  "summary": "他带领 Netflix 从邮寄 DVD 转向流媒体订阅，再进入原创内容制作与全球发行。",
+  "education": "鲍登学院数学学士，斯坦福大学计算机科学硕士。",
+  "focus": "创业前曾在斯威士兰担任数学教师。他先创办软件公司 Pure Software，后来与 Marc Randolph 创建 Netflix。流媒体逐步替代邮寄业务后，团队投入原创节目，并将服务扩展到多个国家和地区。2025 年 4 月，他由执行董事长转任非执行董事长。2026 年 4 月，奈飞披露他决定不再竞选连任董事。",
+  "timeline": [
+    [
+      "1991",
+      "创办 Pure Software。"
+    ],
+    [
+      "1997",
+      "共同创立 Netflix。"
+    ],
+    [
+      "2007",
+      "上线流媒体服务。"
+    ],
+    [
+      "2013",
+      "推出《纸牌屋》。"
+    ],
+    [
+      "2023",
+      "卸任联席 CEO。"
+    ],
+    [
+      "2025",
+      "4 月 17 日转任非执行董事长。"
+    ],
+    [
+      "2026",
+      "4 月告知公司不再参加当年董事选举。"
+    ]
+  ],
+  "works": [
+    [
+      "Netflix Culture Deck",
+      "与人力资源团队把用人理念整理成公开文档。"
+    ],
+    [
+      "《不拘一格》",
+      "与 Erin Meyer 合著，讨论高密度人才、反馈机制与授权。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "奈飞｜2026 年 4 月披露不参加连任选举",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "奈飞｜2025 年董事会职务调整",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528025000175/nflx-20250411.htm"
+    },
+    {
+      "title": "耶鲁管理学院｜奈飞联合创始人哈斯廷斯",
+      "url": "https://som.yale.edu/story/2026/netflix-co-founder-and-executive-chairman-reed-hastings-be-honored-yale-legend"
+    },
+    {
+      "title": "Reed Hastings | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/reed-hastings/"
+    },
+    {
+      "title": "Ted Sarandos Appointed Co-CEO of Netflix - About Netflix",
+      "url": "https://about.netflix.com/en/news/leadership-update"
+    }
+  ],
+  "other": [
+    "Pure Software"
+  ],
+  "slug": "reed-hastings",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Reed_Hastings,_Web_2.0_Conference.jpg",
+    "license": "CC BY 2.0",
+    "by": "",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    166,
+    167
+  ],
+  "photo": null
+}

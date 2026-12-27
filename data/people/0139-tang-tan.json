@@ -1,0 +1,456 @@
+{
+  "slug": "tang-tan",
+  "name": "Tang Tan",
+  "zh": "Tang Tan",
+  "role": "前苹果硬件工程高管，带来消费电子产品开发与制造经验。",
+  "org": "io",
+  "orgZh": "硬件团队 io",
+  "field": "智能硬件",
+  "hub": "旧金山",
+  "summary": "Tang Tan 在麻省理工学院学习工业自动化，后来转到半导体和消费硬件。他回忆，参与 iPod 的一批工程师后来又合作开发第一代 iPhone，其中一些人再度参与了 AI 设备创业。几次产品变化贯穿着同一项任务，即让部件组成可量产的整机。",
+  "oids": [
+    101,
+    46,
+    14
+  ],
+  "other": [
+    "Apple",
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "Daring Fireball: Gurman on the Team Jony Ive Has Assembled at io",
+      "url": "https://daringfireball.net/linked/2025/05/22/gurman-io-team"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "OpenAI buys AI hardware startup from famed iPhone designer Jony Ive for nearly $6.5 billion",
+      "url": "https://finance.yahoo.com/news/openai-buys-ai-hardware-startup-173126488.html"
+    },
+    {
+      "title": "Jony Ive to form independent design company with Apple as client - Apple",
+      "url": "https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/"
+    },
+    {
+      "title": "Jony Ive to lead OpenAI's design work following $6.5B acquisition of his company | TechCrunch",
+      "url": "https://techcrunch.com/2025/05/21/jony-ive-to-lead-openais-design-work-following-6-5b-acquisition-of-his-company/"
+    },
+    {
+      "title": "OpenAI Abandons ‘io’ Branding for Its AI Hardware | WIRED",
+      "url": "https://www.wired.com/story/openai-drops-io-branding-hardware-devices/"
+    },
+    {
+      "title": "OpenAI recruits legendary iPhone designer Jony Ive to work on AI hardware in $6.5B deal",
+      "url": "https://techxplore.com/news/2025-05-openai-legendary-iphone-jony-ive.html"
+    },
+    {
+      "title": "Apple Timeline - CHM",
+      "url": "https://computerhistory.org/apple-timeline/"
+    },
+    {
+      "title": "Key dates in Apple history",
+      "url": "https://phys.org/news/2011-08-key-dates-apple-history.pdf#page=1"
+    },
+    {
+      "title": "Apple to celebrate 50 years of thinking different - Apple",
+      "url": "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone - Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+      "title": "iPhone 3G on Sale Tomorrow - Apple",
+      "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+    },
+    {
+      "title": "Apple announces Mac transition to Apple silicon - Apple",
+      "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/"
+    },
+    {
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=8b02746a-cf7a-4d87-b981-e650a0878943"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple (HR)",
+      "url": "https://www.apple.com/hr/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple Leadership - Craig Federighi - Apple",
+      "url": "https://www.apple.com/leadership/craig-federighi/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=32572804-b315-4eb8-9f27-e2f7f700f713"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple",
+      "url": "https://www.apple.com/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Apple Leadership - Sabih Khan - Apple",
+      "url": "https://www.apple.com/leadership/sabih-khan/"
+    },
+    {
+      "title": "John Sculley: Rising to the Challenge of 'Truly Disruptive Innovation' - Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/john-sculley-on-steve-jobs-and-the-future-of-media-marketing-fintech-and-health-care/"
+    },
+    {
+      "title": "Sculley Steps Down as Apple Chairman : Widely Expected Move Is One in Series of Shake-ups at…",
+      "url": "https://www.latimes.com/archives/la-xpm-1993-10-16-fi-46517-story.html"
+    },
+    {
+      "title": "Apple CEO Tim Cook Shakes Up Management Team, iOS Chief Forstall, Retail Leader To Depart",
+      "url": "https://www.forbes.com/sites/connieguglielmo/2012/10/29/apple-says-ios-chief-forstall-retail-chief-browett-to-depart-among-management-shakeup/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (CI)",
+      "url": "https://www.apple.com/ci/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Sachin Agarwal",
+      "url": "https://isachin.com/"
+    },
+    {
+      "title": "Marc Newson | Marc Newson Ltd",
+      "url": "https://marc-newson.com/marc-newson/"
+    },
+    {
+      "title": "Apple Design Chief to Depart Three Years After Replacing Ive (2)",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-design-chief-to-depart-three-years-after-replacing-ive-1"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Avie Tevanian — NextEquity Partners",
+      "url": "https://www.nextequity.com/people/avie-tevanian.html"
+    },
+    {
+      "title": "Avie Tevanian Named Chief Software Technology Officer of Apple - Apple",
+      "url": "https://www.apple.com/newsroom/2003/07/08Avie-Tevanian-Named-Chief-Software-Technology-Officer-of-Apple/"
+    },
+    {
+      "title": "John Warnock - CHM",
+      "url": "https://computerhistory.org/profile/john-warnock/"
+    },
+    {
+      "title": "Charles M. Geschke - CHM",
+      "url": "https://computerhistory.org/profile/charles-m-geschke/"
+    },
+    {
+      "title": "Yucheng Low - Swartz Center for Entrepreneurship - Carnegie Mellon University",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/mentorship-and-programs/project-olympus/advisory-board/yucheng-low.html"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "John Sculley - CHM",
+      "url": "https://computerhistory.org/profile/john-sculley/"
+    },
+    {
+      "title": "计算机历史博物馆 · Newton MessagePad",
+      "url": "https://www.computerhistory.org/revolution/mobile-computing/18/319/1754"
+    },
+    {
+      "title": "Apple Launches the iTunes Music Store - Apple",
+      "url": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    },
+    {
+      "title": "Apple Names Jeff Williams Chief Operating Officer - Apple (JO)",
+      "url": "https://www.apple.com/jo/newsroom/2015/12/17Apple-Names-Jeff-Williams-Chief-Operating-Officer/"
+    },
+    {
+      "title": "Apple Announces Changes to Increase Collaboration Across Hardware, Software & Services - Apple",
+      "url": "https://www.apple.com/newsroom/2012/10/29Apple-Announces-Changes-to-Increase-Collaboration-Across-Hardware-Software-Services/"
+    },
+    {
+      "title": "Introducing Apple Music — All The Ways You Love Music. All in One Place. - Apple",
+      "url": "https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/"
+    },
+    {
+      "title": "Apple unleashes M1 - Apple",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant - Apple",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/"
+    },
+    {
+      "title": "Apple reports fourth quarter results - Apple",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+    },
+    {
+      "title": "Apple Leadership - Kevan Parekh - Apple",
+      "url": "https://www.apple.com/leadership/kevan-parekh/"
+    },
+    {
+      "title": "Apple Leadership - Eddy Cue - Apple",
+      "url": "https://www.apple.com/leadership/eddy-cue/"
+    },
+    {
+      "title": "Ex-Apple CFO Luca Maestri Winding Down His Time at the Company",
+      "url": "https://www.macrumors.com/2026/09/01/luca-maestri-apple-winding-down/"
+    },
+    {
+      "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+      "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+    },
+    {
+      "title": "Overview of OS X",
+      "url": "https://developer.apple.com/library/archive/documentation/Porting/Conceptual/PortingUnix/background/background.html"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "在麻省理工学院取得硕士学位。"
+    ],
+    [
+      "苹果时期",
+      "参与 iPod 和初代 iPhone 开发，后来领导 iPhone 与 Apple Watch 产品设计。"
+    ],
+    [
+      "2024",
+      "离开苹果，与艾夫等人共同创办 io。"
+    ],
+    [
+      "2025",
+      "io 的工程团队进入 OpenAI。"
+    ],
+    [
+      "此后",
+      "以 OpenAI 首席硬件官身份回到母校交流。"
+    ]
+  ],
+  "works": [
+    [
+      "产品工程",
+      "参与从零部件开发、整机集成到生产的工程管理。"
+    ],
+    [
+      "团队建设",
+      "把消费电子产品开发的协作经验带入 AI 设备团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "校园访谈 · The Tech",
+      "title": "从麻省理工到苹果与 OpenAI",
+      "desc": "Tang Tan 回母校讲产品工程经历，以及一支团队从 iPod 到 AI 硬件的迁移。",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "麻省理工学院理学硕士，学习方向包括工业自动化。",
+  "headline": "OpenAI 首席硬件官、io 联合创始人",
+  "direct": 3
+}

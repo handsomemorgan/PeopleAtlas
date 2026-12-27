@@ -1,0 +1,72 @@
+{
+  "name": "Steve Chen",
+  "zh": "陈士骏",
+  "hub": "硅谷",
+  "org": "YouTube",
+  "orgZh": "优兔",
+  "role": "联合创始人、原首席技术官",
+  "field": "互联网",
+  "summary": "参与建立 YouTube 的视频分享技术，并根据用户在个人主页嵌入视频的行为调整产品。",
+  "education": "曾就读伊利诺伊大学厄巴纳－香槟分校计算机科学专业，1999 年离校前往硅谷。",
+  "focus": "在 PayPal 结识共同创业的伙伴。2024 年回到母校时，他谈到团队最初想做视频交友，实际用户却更喜欢上传和转发各类短片。可嵌入播放器让视频进入其他社交网站，也给新平台带来了用户。",
+  "timeline": [
+    [
+      "1999",
+      "离校加入 PayPal。"
+    ],
+    [
+      "2005",
+      "成为 YouTube 联合创始人兼首席技术官，5月推出测试版。"
+    ],
+    [
+      "2006",
+      "谷歌收购 YouTube。"
+    ],
+    [
+      "2024",
+      "回到伊利诺伊大学讲述产品方向调整。"
+    ]
+  ],
+  "works": [
+    [
+      "视频嵌入功能",
+      "让其他网站的用户直接在个人主页展示 YouTube 视频，拓宽站外传播渠道。"
+    ],
+    [
+      "YouTube 早期平台",
+      "在用户量快速增长阶段负责技术工作，支持从测试产品走向正式上线。"
+    ]
+  ],
+  "other": [
+    "PayPal"
+  ],
+  "sources": [
+    {
+      "title": "伊利诺伊大学·陈士骏返校访谈",
+      "url": "https://grainger.illinois.edu/news/magazine/steve-chen-visits"
+    },
+    {
+      "title": "YouTube联合创始人传记",
+      "url": "https://www.encyclopedia.com/journals/culture-magazines/chen-steve-and-hurley-chad"
+    },
+    {
+      "title": "谷歌收购公告",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    }
+  ],
+  "photo": null,
+  "slug": "steve-chen",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Chen_(2022)_03_(cropped).png",
+    "license": "CC BY 3.0",
+    "by": "TaiwanPlus",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "pic": "portraits/steve-chen.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    105,
+    79
+  ]
+}

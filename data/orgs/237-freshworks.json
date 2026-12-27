@@ -1,0 +1,143 @@
+{
+  "id": 237,
+  "name": "Freshworks",
+  "zh": "原 Freshdesk",
+  "other": [],
+  "hub": "india",
+  "city": "金奈 · 圣马特奥",
+  "field": "企业软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从客服工单走向整套企业服务",
+  "story": "创始团队把企业处理客户求助的流程做成在线订阅服务，让小公司不用自己搭建客服系统。技术支持与公司内部 IT 部门都有工单、分派和回复时限等需求。这些共用流程后来催生了第二条产品线，原产品名便不再足以代表公司。",
+  "refs": [
+    {
+      "title": "Freshworks Announces CEO Transition | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2024/Freshworks-Announces-CEO-Transition-05-01-2024/default.aspx"
+    },
+    {
+      "title": "Freshworks Celebrates Its Golden Birthday | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/freshworks-golden-birthday-13/"
+    },
+    {
+      "title": "Announcing Our New Startup: Freshdesk | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/announcing-our-new-startup-freshdesk/"
+    },
+    {
+      "title": "Freshdesk Inc. Is Now Freshworks Inc.",
+      "url": "https://www.freshworks.com/press-releases/freshdesk-is-now-freshworks/"
+    },
+    {
+      "title": "Freshworks Announces Closing of Initial Public Offering and Full Exercise of Underwriters’ O…",
+      "url": "https://www.freshworks.com/press-releases/freshworks-announces-closing-of-initial-public-offering-and-full-exercise-of-underwriters-option-to-purchase-additional-shares/"
+    },
+    {
+      "title": "frsh-20250903",
+      "url": "https://www.sec.gov/Archives/edgar/data/1544522/000154452225000078/frsh-20250903.htm"
+    },
+    {
+      "title": "Girish Mathrubootham retires from Freshworks to focus on Together Fund | Company News - Busi…",
+      "url": "https://www.business-standard.com/companies/news/girish-mathrubootham-to-exit-freshworks-board-focus-on-together-fund-125090500157_1.html"
+    },
+    {
+      "title": "Nasdaq-Listed Freshworks’ Cofounder And CTO Shan Krishnasamy Quits",
+      "url": "https://inc42.com/buzz/nasdaq-listed-freshworks-cofounder-and-cto-shan-krishnasamy-quits/"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Freshworks · 2026 年第三季度财报",
+      "url": "https://s21.q4cdn.com/987526491/files/doc_earnings/2026/q3/earnings-result/Earnings-Release-Q3-2026.pdf#page=1"
+    }
+  ],
+  "links": [
+    238,
+    278,
+    103,
+    230,
+    314
+  ],
+  "metric": "2021 年 9 月 · 纳斯达克上市",
+  "cast": [
+    {
+      "slug": "girish-mathrubootham",
+      "kind": "^",
+      "role": "联合创始人、首任 CEO，带队从客服产品发展到多产品平台和上市，2024 年交出 CEO 职务。"
+    },
+    {
+      "slug": "shan-krishnasamy",
+      "kind": "^",
+      "role": "联合创始人、早期技术负责人，负责云端客服软件的产品架构。"
+    },
+    {
+      "slug": "dennis-woodside",
+      "kind": "*",
+      "role": "从总裁岗位接任 CEO，负责销售、客户服务与多产品业务的经营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "在印度金奈启动 Freshdesk 项目，两位创始人从客户支持软件切入。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "首款在线客服产品推出，面向国际客户销售。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "公司改名 Freshworks，Freshdesk 留作单个产品品牌，产品组合扩展到 IT 服务、客户管理和电话支持。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "9 月在纳斯达克上市，股票代码 FRSH。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "联合创始人兼 CTO 尚·克里希纳萨米离开岗位，伍德赛德出任总裁。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "丹尼斯·伍德赛德接任 CEO，创始人转任执行董事长。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025.12",
+      "text": "马特鲁布塔姆退出董事会，转向风险投资机构 Together Fund。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "披露第三季度收入 2.454 亿美元，同比增长 14%。按公司调整口径，自由现金流为 7,390 万美元。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

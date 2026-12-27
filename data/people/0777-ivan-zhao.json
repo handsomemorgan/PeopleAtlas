@@ -1,0 +1,103 @@
+{
+  "slug": "ivan-zhao",
+  "name": "Ivan Zhao",
+  "zh": "赵伊凡",
+  "role": "联合创始人兼 CEO，把早期的通用编程构想收束为以页面和内容块为核心的工具。",
+  "org": "Notion",
+  "orgZh": "Notion 工作空间",
+  "field": "协作软件",
+  "hub": "旧金山 · 京都",
+  "summary": "赵伊凡曾在数字出版公司 Inkling 做产品。他与西蒙·拉斯特一开始想让普通人自己搭建软件，初版却不稳定且难以理解。两人到京都重新设计，把这个想法缩进用户熟悉的页面里，再让文字、清单、表格等内容块可以自由组合。",
+  "oids": [
+    285
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Notion CEO Ivan Zhao: Augmenting Human Intellect | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/notion-spotlight"
+    },
+    {
+      "title": "Report: Notion Business Breakdown & Founding Story | Contrary Research",
+      "url": "https://research2.contrary.com/company/notion"
+    },
+    {
+      "title": "100 Million of You",
+      "url": "https://www.notion.com/blog/100-million-of-you"
+    },
+    {
+      "title": "February 22, 2023 – Notion 2.21: Notion AI, for everyone",
+      "url": "https://www.notion.com/releases/2023-02-22"
+    },
+    {
+      "title": "How Notion pulled itself back from the brink of failure | Figma Blog",
+      "url": "https://www.figma.com/blog/design-on-a-deadline-how-notion-pulled-itself-back-from-the-brink-of-failure/"
+    },
+    {
+      "title": "Notion is now in Japanese! みなさん、こんにちは！",
+      "url": "https://www.notion.com/blog/notion-launching-in-japanese"
+    },
+    {
+      "title": "Notion: The $10 billion startup wants to build your AI everything app",
+      "url": "https://www.forbes.com.au/news/innovation/notion-wants-to-build-your-ai-everything-app/"
+    },
+    {
+      "title": "The Most Innovative Companies No Longer Rely On Product Roadmaps Due To AI",
+      "url": "https://www.forbes.com/sites/josipamajic/2026/04/22/the-most-innovative-companies-no-longer-rely-on-product-roadmaps-due-to-ai/"
+    },
+    {
+      "title": "Notion、「2022年度グッドデザイン・ベスト100 」を受賞 | Notion Labs Japan合同会社のプレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000088144.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在加拿大读书，毕业后进入 Inkling 从事产品工作。"
+    ],
+    [
+      "2013",
+      "与拉斯特启动创业项目并得到天使投资。"
+    ],
+    [
+      "2015",
+      "到京都缩小团队，重新设计与开发产品。"
+    ],
+    [
+      "2016.03",
+      "重写的 Notion 向外界推出。"
+    ],
+    [
+      "2018",
+      "推出带数据库功能的新版本。"
+    ],
+    [
+      "2023",
+      "Notion AI 对外开放。"
+    ],
+    [
+      "2024.09",
+      "以创始人身份回顾用户数突破一亿的过程。"
+    ]
+  ],
+  "works": [
+    [
+      "内容块",
+      "同一段内容可以被移动、嵌套或转换类型，把编程式的组合能力放进日常写作界面。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 创始人回顾",
+      "title": "100 Million of You",
+      "desc": "赵伊凡回顾在京都重写产品、寻找用户和建设社区的经历。",
+      "url": "https://www.notion.com/blog/100-million-of-you",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在加拿大不列颠哥伦比亚大学学习认知科学和美术。",
+  "headline": "Notion 联合创始人兼首席执行官",
+  "direct": 5
+}

@@ -1,0 +1,130 @@
+{
+  "slug": "liang-rubo",
+  "name": "Liang Rubo",
+  "zh": "梁汝波",
+  "role": "联合创始人，早期负责研发和产品，2021 年接任 CEO。",
+  "org": "ByteDance",
+  "orgZh": "字节跳动",
+  "field": "内容平台",
+  "hub": "北京",
+  "summary": "梁汝波与张一鸣从南开大学同学成为两次共同创业的伙伴。他早期直接参与产品研发，之后把内部沟通和项目协作中反复出现的需求做成飞书。接任集团 CEO 后，他的管理对象从单一工具扩大到多个业务板块。",
+  "oids": [
+    55,
+    57
+  ],
+  "other": [
+    "九九房"
+  ],
+  "sources": [
+    {
+      "title": "张一鸣将规划新十年，老同学兼字节跳动联创梁汝波接任CEO",
+      "url": "https://www.yicai.com/news/101056345.html"
+    },
+    {
+      "title": "字节跳动成立六个业务板块，梁汝波正式接任CEO - 创业",
+      "url": "https://www.forbeschina.com/entrepreneur/58107"
+    },
+    {
+      "title": "关于我们 - 字节跳动",
+      "url": "https://www.bytedance.com/about?locale=zh"
+    },
+    {
+      "title": "接棒字节跳动的梁汝波是谁？原下属：经常教我们写代码",
+      "url": "https://static.cdsb.com/micropub/Articles/202105/e36613300907974c66a3f549147efd0d.html"
+    },
+    {
+      "title": "About Us - ByteDance",
+      "url": "https://www.bytedance.com/about/"
+    },
+    {
+      "title": "musical.ly and TikTok unite to debut new worldwide short-form video platform upgraded app, t…",
+      "url": "https://newsroom.tiktok.com/musical-ly-and?lang=en"
+    },
+    {
+      "title": "维基百科 · 张一鸣生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Yiming"
+    },
+    {
+      "title": "ByteDance - Inspire Creativity, Enrich Life",
+      "url": "https://www.bytedance.com/?lang=pt_BR"
+    },
+    {
+      "title": "字节上线AI对话产品“豆包” - 经济观察网 － 专业财经新闻网站",
+      "url": "https://www.eeo.com.cn/2023/0818/601827.shtml"
+    },
+    {
+      "title": "Announcement from the new TikTok USDS Joint Venture LLC - Newsroom | TikTok",
+      "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en"
+    },
+    {
+      "title": "模型发布公告 - 火山方舟文档",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+    },
+    {
+      "title": "TikTok Names CEO and COO - Newsroom | TikTok",
+      "url": "https://newsroom.tiktok.com/tiktok-names-ceo-and-coo?lang=en"
+    },
+    {
+      "title": "产品与服务 - 字节跳动",
+      "url": "https://www.bytedance.com/products-services?locale=zh"
+    },
+    {
+      "title": "中国文艺网_今日头条：一个内容APP何以估值5亿美元？",
+      "url": "https://www.cflac.org.cn/wywzt/2014/jinritoutiao/beijing/201407/t20140708_262017.html"
+    },
+    {
+      "title": "张一鸣的第四次创业-36氪",
+      "url": "https://www.36kr.com/p/2740302821828873"
+    },
+    {
+      "title": "懂房帝张一鸣|张一鸣|房地产|久久房_新浪科技_新浪网",
+      "url": "https://tech.sina.com.cn/i/2018-10-15/doc-ifxeuwws4437207.shtml"
+    },
+    {
+      "title": "About Us - ByteDance",
+      "url": "https://www.bytedance.com/about"
+    }
+  ],
+  "timeline": [
+    [
+      "2009",
+      "与张一鸣合作开发九九房。"
+    ],
+    [
+      "2012",
+      "共同创办字节跳动，参与早期研发。"
+    ],
+    [
+      "2016",
+      "开始负责飞书和效率工程。"
+    ],
+    [
+      "2021",
+      "接任字节跳动 CEO，公司将业务重新组织为六个板块。"
+    ]
+  ],
+  "works": [
+    [
+      "九九房",
+      "参与将房产搜索和内容服务带到移动设备。"
+    ],
+    [
+      "飞书",
+      "先在公司内部探索沟通与协作，再把产品开放给外部组织。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 交接报道",
+      "title": "张一鸣谈梁汝波接任公司 CEO",
+      "desc": "报道回顾两人共同创业、开发飞书和交接集团经营权的经过。",
+      "url": "https://www.yicai.com/news/101056345.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读于南开大学，与张一鸣是大学同学。",
+  "headline": "字节跳动联合创始人、CEO",
+  "direct": 4
+}

@@ -1,0 +1,162 @@
+{
+  "id": 216,
+  "name": "Blackstone",
+  "zh": "黑石集团",
+  "other": [
+    "黑石集团"
+  ],
+  "hub": "street",
+  "city": "纽约",
+  "field": "另类资产管理",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从并购顾问走向持有资产的管理人",
+  "story": "苏世民和彼得森从雷曼兄弟出来时先用交易顾问收入支持团队，再筹集可以直接收购企业的长期资金。房地产、信贷和其他策略逐步形成独立业务。早期与芬克孵化的固定收益团队后来独立为贝莱德，两家公司今天各自经营。",
+  "refs": [
+    {
+      "title": "Stephen A. Schwarzman - Blackstone",
+      "url": "https://www.blackstone.com/people/stephen-a-schwarzman/"
+    },
+    {
+      "title": "My Personal History Chapter 13 - Blackstone",
+      "url": "https://www.blackstone.com/insights/article/my-personal-history-chapter-13/"
+    },
+    {
+      "title": "黑石与希尔顿交易公告",
+      "url": "https://www.blackstone.com/news/press/hilton-closes-merger-with-blackstone-investment-funds/"
+    },
+    {
+      "title": "Jonathan Gray - Blackstone",
+      "url": "https://www.blackstone.com/people/jonathan-gray/"
+    },
+    {
+      "title": "黑石 · 2023 年 12 月业务介绍",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2025/01/Blackstone-Sustainability-Report-2023.pdf#page=4"
+    },
+    {
+      "title": "黑石 · 2025 年第四季度业绩",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/01/Blackstone4Q25EarningsPressRelease.pdf#page=10"
+    },
+    {
+      "title": "History | BlackRock",
+      "url": "https://www.blackrock.com/corporate/about-us/who-we-are/history"
+    },
+    {
+      "title": "WeWork Appoints David Tolley As Chief Executive Officer - WeWork Newsroom",
+      "url": "https://www.wework.com/ideas/newsroom-landing-page/wework-appoints-david-tolley-as-chief-executive-officer"
+    },
+    {
+      "title": "黑石 · 上市与法律结构变更",
+      "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k1.pdf#page=161"
+    },
+    {
+      "title": "黑石 · 2023 年第二季度业绩公告",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2023/07/Blackstone2Q23EarningsPressRelease.pdf#page=6"
+    },
+    {
+      "title": "黑石 · 2026 年第三季度财务附表",
+      "url": "https://www.blackstone.com/wp-content/uploads/sites/2/2026/10/Blackstone3Q26SupplementalFinancialData.pdf#page=2"
+    }
+  ],
+  "links": [
+    217,
+    20,
+    128,
+    188,
+    317,
+    18
+  ],
+  "metric": "2026 年 9 月末管理资产近 1.4 万亿美元",
+  "cast": [
+    {
+      "slug": "stephen-schwarzman",
+      "kind": "*",
+      "role": "联合创始人、董事长兼 CEO，领导并购咨询、私募股权及多策略资产管理业务扩张。"
+    },
+    {
+      "slug": "peter-g-peterson",
+      "kind": "!",
+      "role": "前雷曼负责人，与苏世民共同创办黑石，参与早期募资与企业客户拓展。"
+    },
+    {
+      "slug": "jonathan-gray",
+      "kind": "*",
+      "role": "曾领导房地产投资，推动包括希尔顿在内的大型交易，现任总裁兼首席运营官。"
+    },
+    {
+      "slug": "larry-fink",
+      "kind": "^",
+      "role": "1988 年领导早期固定收益团队，随后将该业务发展为独立的贝莱德。"
+    },
+    {
+      "slug": "david-tolley",
+      "kind": "-",
+      "role": "2000 至 2011 年任黑石私募股权合伙人，后转入卫星通信企业负责财务和重组。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1985",
+      "text": "两位创始人在纽约设立黑石，最初从企业并购咨询开始。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "引入拉里·芬克等人，组建后来发展成贝莱德的固定收益投资团队。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "集团在纽约挂牌，旗下基金同年完成希尔顿酒店集团收购，面对随后到来的金融危机。",
+      "refs": [
+        3,
+        9
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "长期领导房地产业务的乔纳森·格雷成为总裁兼首席运营官。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2019.07",
+      "text": "7 月 1 日完成法律结构变更，上市主体由有限合伙企业转为特拉华州注册的股份公司。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "季末管理资产首次跨过一万亿美元，业务已涵盖私募股权、房地产、信贷和保险等领域。",
+      "refs": [
+        10,
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "年末管理资产达到 12,749 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "季末管理资产达到约 1.368 万亿美元，统计包含代客户管理的资金。",
+      "refs": [
+        1,
+        11
+      ]
+    }
+  ]
+}

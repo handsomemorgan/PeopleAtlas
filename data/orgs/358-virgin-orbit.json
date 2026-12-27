@@ -1,0 +1,116 @@
+{
+  "id": 358,
+  "name": "Virgin Orbit",
+  "zh": "维珍轨道",
+  "other": [],
+  "hub": "ashes",
+  "city": "长滩",
+  "field": "小卫星发射",
+  "state": "破产",
+  "until": "2023",
+  "dead": true,
+  "changed": false,
+  "title": "飞机、火箭和工厂的不同终点",
+  "story": "一架改造过的波音 747 飞到指定空域，在机翼下投放两级火箭。维珍轨道希望小卫星不必排队等待大火箭的拼车机会。它成功执行过轨道任务，仍需要更多发射来分摊飞机、工厂和团队的开销。英国发射失利后不久，公司进入破产程序。接手工厂的企业继续研制火箭，接手飞机的是另一家空中发射公司。",
+  "refs": [
+    {
+      "title": "美国 SEC · 关于维珍轨道分拆与融资背景的文件",
+      "url": "https://www.sec.gov/files/litigation/complaints/2024/comp26031.pdf#page=4"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Ars Technica · 维珍轨道入轨与布兰森的回应",
+      "url": "https://arstechnica.com/science/2021/01/virgin-orbit-just-earned-the-orbit-part-of-its-name/"
+    },
+    {
+      "title": "Richard Branson’s Virgin Orbit reaches space eight months after first flight | Space | The G…",
+      "url": "https://www.theguardian.com/science/2021/jan/17/richard-branson-virgin-orbit-space"
+    },
+    {
+      "title": "AAIB Statement on LauncherOne launch failure - GOV.UK",
+      "url": "https://www.gov.uk/aaib-reports/aaib-statement-on-launcherone-launch-failure"
+    },
+    {
+      "title": "维珍轨道 · 2023 年 6 月 8-K 报告中的交易价格及交割日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1843388/000162828023020874/vorb-20230602.htm"
+    },
+    {
+      "title": "Rocket Lab · 长滩原厂房的用途与设备采购",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/"
+    }
+  ],
+  "links": [
+    343,
+    346,
+    160,
+    360
+  ],
+  "metric": "2021 年 1 月 · 成功部署 10 颗立方星",
+  "cast": [
+    {
+      "slug": "dan-hart",
+      "kind": "^",
+      "role": "从波音转任维珍轨道 CEO，在任内把空中发射方案从研发推进到入轨任务和商业服务。"
+    },
+    {
+      "slug": "richard-branson",
+      "kind": "?",
+      "role": "维珍集团创始人，支持从载人亚轨道飞行业务中分拆独立的小卫星发射公司。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017",
+      "text": "维珍集团将小卫星发射业务从维珍银河分出。丹·哈特离开波音，成为新公司的 CEO。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2021.01.17",
+      "text": "LauncherOne 从机翼下释放后成功入轨，NASA 的 ELaNa 20 任务部署了 10 颗立方星。",
+      "refs": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2023.01.09",
+      "text": "从英国康沃尔起飞的任务未能入轨。英国航空事故调查机构指出，二级发动机供油管线内的滤芯很可能脱离了原来的位置。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023.04.04",
+      "text": "维珍轨道控股及美国境内子公司申请第 11 章破产保护，随后出售多批资产。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023.06.02",
+      "text": "Rocket Lab 接手长滩厂房租约，以 1,610 万美元购得指定设备和资产。该公司后来将这里用于新火箭的发动机研发和生产。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2023.06.05",
+      "text": "Stratolaunch 以 1,700 万美元买下改装的「宇宙女孩」号波音 747 及部分相关资产，另承担协议列明的负债。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

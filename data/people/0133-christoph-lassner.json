@@ -1,0 +1,225 @@
+{
+  "slug": "christoph-lassner",
+  "name": "Christoph Lassner",
+  "zh": "克里斯托夫·拉斯纳",
+  "role": "联合创始人，从图形学与高效渲染切入三维世界模型。",
+  "org": "World Labs",
+  "orgZh": "世界实验室",
+  "field": "人工智能",
+  "hub": "旧金山湾区",
+  "summary": "拉斯纳关心如何让机器学习模型看见三维场景，也关心算法能否实时运行。他在 Meta Reality Labs 和 Epic Games 领导过研究团队，随后联合创立 World Labs。",
+  "oids": [
+    8,
+    60
+  ],
+  "other": [
+    "Meta"
+  ],
+  "sources": [
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "Pulsar: Efficient Sphere-based Neural Rendering",
+      "url": "https://arxiv.org/abs/2004.07484"
+    },
+    {
+      "title": "About | World Labs",
+      "url": "https://worldlabs.ai/about"
+    },
+    {
+      "title": "Welcome to Marble - Marble",
+      "url": "https://docs.worldlabs.ai/"
+    },
+    {
+      "title": "World Labs Announces New Funding | World Labs",
+      "url": "https://worldlabs.ai/blog/funding-2026"
+    },
+    {
+      "title": "World Labs is Joining AMD | World Labs",
+      "url": "https://worldlabs.ai/blog/amd-announcement"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "Generating Worlds | World Labs",
+      "url": "https://worldlabs.ai/blog/generating-worlds"
+    },
+    {
+      "title": "Research & Insights | World Labs",
+      "url": "https://worldlabs.ai/blog"
+    },
+    {
+      "title": "Atlas: A World Model for Spatial Intelligence | World Labs",
+      "url": "https://worldlabs.ai/blog/atlas"
+    },
+    {
+      "title": "Martel: A Persistent 3D World Generator | World Labs",
+      "url": "https://worldlabs.ai/blog/martel"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "2016",
+      "决策森林开源软件工作在 ACM 多媒体会议的开源竞赛中获荣誉提名。"
+    ],
+    [
+      "2020",
+      "与米夏埃尔·佐尔赫费尔公布基于球体的可微分渲染器 Pulsar。"
+    ],
+    [
+      "2022",
+      "团队的实时辐射场重建与渲染工作在 Meta Connect 展出。"
+    ],
+    [
+      "2024",
+      "联合创立 World Labs。"
+    ]
+  ],
+  "works": [
+    [
+      "Pulsar",
+      "用大量球体近似三维形状，渲染后的图像与目标图像之间的差异可以传回模型，帮助修正参数。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 预印本",
+      "title": "Pulsar: Efficient Sphere-based Neural Rendering",
+      "desc": "提出一种基于球体的可微分渲染方案，能与 PyTorch 的学习流程结合。",
+      "url": "https://arxiv.org/abs/2004.07484",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "联合创始人、图形学研究者",
+  "direct": 2
+}

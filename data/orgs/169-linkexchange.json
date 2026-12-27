@@ -1,0 +1,130 @@
+{
+  "id": 169,
+  "name": "LinkExchange",
+  "zh": "链接交换网",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "互联网广告",
+  "state": "并入",
+  "until": "1998",
+  "dead": false,
+  "changed": true,
+  "title": "在广告预算出现前，先交换版位",
+  "story": "小网站缺少现金买流量，却拥有闲置的横幅位置。LinkExchange 让站长在自己的网站展示其他成员的广告，换取在网络其他位置曝光的机会。加入的站点越多，可匹配的受众就越广，微软看中的正是这批小企业客户。",
+  "refs": [
+    {
+      "title": "Microsoft Acquires LinkExchange to Greatly Expand Small-Business Services From MSN - Source",
+      "url": "https://news.microsoft.com/source/1998/11/05/microsoft-acquires-linkexchange-to-greatly-expand-small-business-services-from-msn"
+    },
+    {
+      "title": "LinkExchange | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/linkexchange"
+    },
+    {
+      "title": "MSN LinkExchange: Leading the Way for Small Businesses That Want to Make It Big on the Web -…",
+      "url": "https://news.microsoft.com/source/1999/03/22/msn-linkexchange-leading-the-way-for-small-businesses-that-want-to-make-it-big-on-the-web/"
+    },
+    {
+      "title": "LinkExchange",
+      "url": "https://en.wikipedia.org/wiki/LinkExchange"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "LinkExchange Unveils Revenue Avenue - Largest Hub on the Web For Revenue-Generating Affiliat…",
+      "url": "https://news.microsoft.com/source/1998/12/15/linkexchange-unveils-revenue-avenue-largest-hub-on-the-web-for-revenue-generating-affiliate-programs-for-web-site-owners/"
+    },
+    {
+      "title": "MSN LinkExchange and Network Solutions Team Up To Provide Marketing Services to Small Busine…",
+      "url": "https://news.microsoft.com/source/1999/06/15/msn-linkexchange-and-network-solutions-team-up-to-provide-marketing-services-to-small-businesses/"
+    },
+    {
+      "title": "Microsoft Launches New Web Portal to Help Drive Small Businesses Forward - Source",
+      "url": "https://news.microsoft.com/source/1999/09/23/microsoft-launches-new-web-portal-to-help-drive-small-businesses-forward/"
+    }
+  ],
+  "links": [
+    168,
+    170,
+    51,
+    68
+  ],
+  "metric": "1999 年披露 · 三个月近 40 万家小企业使用",
+  "cast": [
+    {
+      "slug": "tony-hsieh",
+      "kind": "!",
+      "role": "联合创始人，带领团队把广告位交换做成网站推广网络。"
+    },
+    {
+      "slug": "sanjay-madan",
+      "kind": "^",
+      "role": "联合创始人，与谢家华创建早期横幅交换服务。"
+    },
+    {
+      "slug": "ali-partovi",
+      "kind": "^",
+      "role": "早期合伙人，参与公司增长与出售，后来转向创业和天使投资。"
+    },
+    {
+      "slug": "alfred-lin",
+      "kind": "-",
+      "role": "早期财务和经营团队成员，后与谢家华在 Zappos 再度合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1996",
+      "text": "谢家华与桑杰·马丹创办横幅广告交换服务，阿里·帕托维随后加入。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "获红杉资本投资，开始扩展小网站推广和流量服务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1998.11",
+      "text": "微软宣布收购，准备把网络接入 MSN 的在线营销服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1998.12",
+      "text": "推出 Revenue Avenue，帮网站经营者找到联盟营销项目，通过推荐用户访问或购物获得报酬。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1999.03",
+      "text": "微软披露，前三个月已有接近 40 万家小企业使用相关服务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1999.06",
+      "text": "与 Network Solutions 联手，用户可以在推广网站的同时注册域名。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1999.09",
+      "text": "微软推出小企业门户 bCentral，将 LinkExchange 推广服务与其他小企业工具集中到同一入口。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

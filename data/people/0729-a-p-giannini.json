@@ -1,0 +1,114 @@
+{
+  "slug": "a-p-giannini",
+  "name": "A. P. Giannini",
+  "zh": "阿马迪奥·贾尼尼",
+  "role": "早期零售银行创办人，推动分行网络向普通家庭和小商户延伸。",
+  "org": "Bank of America",
+  "orgZh": "美国银行",
+  "field": "综合银行",
+  "hub": "夏洛特",
+  "summary": "贾尼尼在旧金山创办意大利银行，面向移民、小企业主和普通储户提供服务。1906 年大地震后，许多企业急需现金重开店铺。银行迅速恢复放贷，这段经历成为其零售银行模式的重要例证。",
+  "oids": [
+    77
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bank of America Celebrates America's 250th Anniversary",
+      "url": "https://about.bankofamerica.com/en/our-company/celebrating250"
+    },
+    {
+      "title": "A. P. Giannini: Banker of America | Wiley",
+      "url": "https://www.wiley.com/en-au/a.-p.-giannini-banker-of-america-p-9780520435506"
+    },
+    {
+      "title": "United States of America Before the Board of Governors of the Federal Reserve System, in the…",
+      "url": "https://fraser.stlouisfed.org/files/docs/historical/eccles/022_03_0001.pdf#page=63"
+    },
+    {
+      "title": "March 22, 1999 - 10-K: Annual report pursuant to Section 13 and 15(d) | Bank of America Corp…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950168-99-000782/10-K.txt"
+    },
+    {
+      "title": "November 16, 1998 - 8-K: Current report filing | Bank of America Corporation (BAC) :: Bank o…",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000009672-98-000085/8-K.txt"
+    },
+    {
+      "title": "Form 8-K",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-09-120066/0001193125-09-120066.pdf#page=109"
+    },
+    {
+      "title": "美国银行董事长与首席执行官履历",
+      "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+    },
+    {
+      "title": "Andrea Orcel - Group Chief Executive Officer of UniCredit - UniCredit",
+      "url": "https://www.unicreditgroup.eu/en/governance/management/andrea-orcel.html"
+    },
+    {
+      "title": "美国银行 · 完成收购 Countrywide 的监管披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1427301/000090514808003170/efc8-1044_emailedfm8k.htm"
+    },
+    {
+      "title": "美林 · 被美国银行收购的会计附注",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0905/09056465.pdf#page=9"
+    },
+    {
+      "title": "美国银行 · 莫伊尼汉出任首席执行官",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950123-09-071521/0000950123-09-071521.pdf#page=5"
+    },
+    {
+      "title": "美国银行 · 2026 年第三季度业绩，第 6 页",
+      "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000070858-26-000481/0000070858-26-000481.pdf#page=6"
+    }
+  ],
+  "timeline": [
+    [
+      "1904",
+      "在旧金山创立 Bank of Italy。"
+    ],
+    [
+      "1906",
+      "地震后恢复营业，向当地居民和商户提供重建贷款。"
+    ],
+    [
+      "此后",
+      "扩充加州分行网络，业务进入美洲银行体系。"
+    ],
+    [
+      "1949",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "社区银行",
+      "通过分行吸收小额储蓄并服务地方商业。"
+    ],
+    [
+      "灾后信贷",
+      "在大规模财产损毁后为恢复经营和重建提供资金。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "银行史 · 美国银行",
+      "title": "旧金山地震后的银行业务",
+      "desc": "从意大利银行的早期网点理解社区小额储蓄与重建信贷。",
+      "url": "https://about.bankofamerica.com/en/our-company/celebrating250",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "意大利银行创始人",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:M._A._P._Giannini,_pr%C3%A9sident_de_la_Banque_d%27Italie_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Agence Rol. Agence photographique"
+  },
+  "pic": "portraits/a-p-giannini.jpg"
+}

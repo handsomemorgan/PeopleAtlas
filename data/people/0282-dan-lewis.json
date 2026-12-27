@@ -1,0 +1,391 @@
+{
+  "slug": "dan-lewis",
+  "name": "Dan Lewis",
+  "zh": "丹·刘易斯",
+  "role": "联合创始人兼 CEO，推动货运经纪数字化，并在停业时向员工说明出售谈判和融资困境。",
+  "org": "Convoy",
+  "orgZh": "数字货运平台 Convoy",
+  "field": "公路物流",
+  "hub": "西雅图",
+  "summary": "刘易斯从华盛顿州的短途卡车运输开始，用数据匹配货主、车和返程货物。市场下行让 Convoy 停运之后，他又进入企业人工智能领域，转而研究如何更高效地分配模型运行所需的计算能力。",
+  "oids": [
+    359,
+    51,
+    82
+  ],
+  "other": [
+    "Microsoft",
+    "Amazon"
+  ],
+  "sources": [
+    {
+      "title": "Dan Lewis, CEO of Convoy, on the Future of Freight | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/dan-lewis-ceo-of-convoy-on-the-future-of-freight/"
+    },
+    {
+      "title": "Convoy co-founder Dan Lewis exits Microsoft to launch stealth startup aiming to reinvent AI…",
+      "url": "https://www.geekwire.com/2026/convoy-co-founder-dan-lewis-exits-microsoft-to-launch-stealth-startup-aiming-to-reinvent-ai-supply-chain/"
+    },
+    {
+      "title": "Convoy raises $2.5M from Jeff Bezos, Marc Benioff, others for new on-demand trucking startup…",
+      "url": "https://www.geekwire.com/2015/convoy-raises-2-5m-from-jeff-bezos-marc-benioff-others-for-new-on-demand-trucking-startup/"
+    },
+    {
+      "title": "Convoy valued at $3.8B after raising $260M to hit the gas on digital freight marketplace – G…",
+      "url": "https://www.geekwire.com/2022/convoy-valued-at-3-8b-after-raising-260m-to-hit-the-gas-on-digital-freight-marketplace/"
+    },
+    {
+      "title": "Convoy collapse: Read CEO's memo detailing sudden shutdown of Seattle trucking startup – Gee…",
+      "url": "https://www.geekwire.com/2023/convoy-collapse-read-ceos-memo-detailing-sudden-shutdown-of-seattle-trucking-startup/"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Trucking startup Convoy reaches $1B valuation after huge $185M investment led by Google VC a…",
+      "url": "https://www.geekwire.com/2018/trucking-startup-convoy-reaches-1b-valuation-huge-198m-investment-led-google-vc-arm/"
+    },
+    {
+      "title": "Convoy Shuts Down After Failing to Find Buyer - TT",
+      "url": "https://www.ttnews.com/articles/convoy-stops-orders-cuts-jobs"
+    },
+    {
+      "title": "Update on Flexport’s Trucking Business | Flexport",
+      "url": "https://www.flexport.com/blog/update-on-flexports-trucking-business/"
+    },
+    {
+      "title": "Why We Bought, Built, and Sold the Convoy Platform | Flexport",
+      "url": "https://www.flexport.com/blog/why-we-bought-built-and-sold-the-convoy-platform/"
+    },
+    {
+      "title": "History - DAT",
+      "url": "https://www.dat.com/company/history"
+    },
+    {
+      "title": "Convoy co-founder Grant Goodale to step down from trucking marketplace startup after 8 years…",
+      "url": "https://www.geekwire.com/2023/convoy-co-founder-grant-goodale-to-step-down-from-trucking-marketplace-startup-by-end-of-month/"
+    },
+    {
+      "title": "Facts About Microsoft - Stories",
+      "url": "https://news.microsoft.com/facts-about-microsoft/"
+    },
+    {
+      "title": "The History of Microsoft - 1981 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1981"
+    },
+    {
+      "title": "First version of Windows released - Stories",
+      "url": "https://news.microsoft.com/announcement/first-version-of-windows-announced/"
+    },
+    {
+      "title": "Microsoft Board names Satya Nadella as CEO - Source",
+      "url": "https://news.microsoft.com/source/2014/02/04/microsoft-board-names-satya-nadella-as-ceo/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Microsoft 2025 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar25/index.html"
+    },
+    {
+      "title": "Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot - The…",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "title": "Microsoft announces addition to board and quarterly dividend - Source",
+      "url": "https://news.microsoft.com/source/2017/03/14/microsoft-announces-addition-to-board-and-quarterly-dividend/"
+    },
+    {
+      "title": "走近北大优秀毕业生系列报道之陈华：二十八岁创业太晚-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/790041.htm"
+    },
+    {
+      "title": "Why I left Yammer/Microsoft. As many of you know, I left… | by Adam Pisoni | Medium",
+      "url": "https://medium.com/%40adampisoni/why-i-left-yammer-microsoft-779b064a9f31"
+    },
+    {
+      "title": "在准备充分的土壤上创造奇迹|郭达雅专访 | 中山大学人工智能学院",
+      "url": "https://sai.sysu.edu.cn/node/545"
+    },
+    {
+      "title": "DeepSeek核心研究员，曾获中山大学管理学院李学柔基金奖学金 | 中山大学管理学院",
+      "url": "https://bus.sysu.edu.cn/article/11237"
+    },
+    {
+      "title": "Melinda French Gates - Duke Centennial",
+      "url": "https://100.duke.edu/story/melinda-french-gates/"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/"
+    },
+    {
+      "title": "Microsoft 365 and LinkedIn leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/10/01/microsoft-365-and-linkedin-leadership-update/"
+    },
+    {
+      "title": "Dr Alvy Ray Smith Curriculum Vitae",
+      "url": "https://www.alvyray.com/Bio/BioCV.htm"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Shashank Kumar",
+      "url": "https://d6xcmfyh68wv8.cloudfront.net/newsroom-content/uploads/2025/03/Shashank-Kumar_MD-Co-Founder-Razorpay.docx.pdf#page=1"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Launch of Windows 95 - Stories",
+      "url": "https://news.microsoft.com/announcement/launch-of-windows-95/"
+    },
+    {
+      "title": "Microsoft announces restructuring of phone hardware business - Source",
+      "url": "https://news.microsoft.com/source/2015/07/08/microsoft-announces-restructuring-of-phone-hardware-business/"
+    },
+    {
+      "title": "Microsoft acquires GitHub - Stories",
+      "url": "https://news.microsoft.com/announcement/microsoft-acquires-github/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "Microsoft 2026 Annual Report",
+      "url": "https://www.microsoft.com/investor/reports/ar26/"
+    },
+    {
+      "title": "FY27 Q1 - Press Releases - Investor Relations - Microsoft",
+      "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast"
+    },
+    {
+      "title": "Microsoft completes GitHub acquisition - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+    },
+    {
+      "title": "Welcoming the legendary teams at Activision Blizzard King to Team Xbox - The Official Micros…",
+      "url": "https://blogs.microsoft.com/blog/2023/10/13/welcoming-the-legendary-teams-at-activision-blizzard-king-to-team-xbox/"
+    },
+    {
+      "title": "Microsoft Launches Office 365 Globally - Source",
+      "url": "https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/"
+    },
+    {
+      "title": "The History of Microsoft - 1985 | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/shows/history/history-of-microsoft-1985"
+    },
+    {
+      "title": "Windows Azure General Availability - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2010/02/01/windows-azure-general-availability/"
+    },
+    {
+      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+    },
+    {
+      "title": "Chet Kanojia, CEO and Founder, Aereo, Inc.",
+      "url": "https://www.paleycenter.org/industry-events/mc-chet-kanojia-aereo-may29"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Zynga shuffles the decks: Xbox's Alex Garden named president of studios; Pincus steps down f…",
+      "url": "https://www.geekwire.com/2014/zyngas-shuffles-decks-xboxs-alex-garden-named-president-studios-pincus-steps-product-role/"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在亚马逊工作。"
+    ],
+    [
+      "2015",
+      "与古德尔创办 Convoy，首先在太平洋西北部承接货运。"
+    ],
+    [
+      "2022",
+      "以 CEO 身份推动新融资，扩充数字货运业务。"
+    ],
+    [
+      "2023.10",
+      "向团队说明停业和未能完成出售的原因。"
+    ],
+    [
+      "随后",
+      "Flexport 接收平台技术，他转任技术顾问。"
+    ],
+    [
+      "2025.02",
+      "加入微软，负责企业人工智能产品，后来任公司副总裁。"
+    ],
+    [
+      "2026.06",
+      "据 GeekWire 报道，离开微软创办新公司，探索让 AI 模型更高效运行的计算平台。"
+    ]
+  ],
+  "works": [
+    [
+      "数字货运",
+      "以实时匹配降低承运人的空驶和货主的等待。"
+    ],
+    [
+      "算力管理",
+      "新创业方向指向计算资源与模型运行效率。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创业访谈",
+      "title": "从华盛顿州开始匹配卡车和货物",
+      "desc": "刘易斯向 YC 解释为什么最初刻意限制服务半径。",
+      "url": "https://www.ycombinator.com/blog/dan-lewis-ceo-of-convoy-on-the-future-of-freight/",
+      "together": []
+    },
+    {
+      "type": "2023 · 内部信",
+      "title": "Convoy 停止经营的那一周",
+      "desc": "将货运下行、融资收紧和出售失败放进同一条时间线。",
+      "url": "https://www.geekwire.com/2023/convoy-collapse-read-ceos-memo-detailing-sudden-shutdown-of-seattle-trucking-startup/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "货运平台、企业人工智能",
+  "headline": "Convoy 联合创始人、原 CEO",
+  "direct": 5
+}

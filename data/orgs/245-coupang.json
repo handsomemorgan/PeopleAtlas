@@ -1,0 +1,137 @@
+{
+  "id": 245,
+  "name": "Coupang",
+  "zh": "酷澎",
+  "other": [],
+  "hub": "asia",
+  "city": "首尔 · 西雅图",
+  "field": "电商与物流",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "给次日达建一张自己的网",
+  "story": "快递速度取决于商品离买家有多远。Coupang 直接管理库存、履约中心和配送员，借此控制订单截止时间和送达体验。生鲜、会员和外卖增加了下单频率，也让同一张物流网络面对不同的时效、损耗和成本。",
+  "refs": [
+    {
+      "title": "회사소개",
+      "url": "https://news.coupang.com/company/#page=14"
+    },
+    {
+      "title": "Coupang, a giant, decade-old start-up, prepares for listing",
+      "url": "https://www.koreajoongangdaily.com/business/coupang-a-giant-decadeold-startup-prepares-for-listing/11129482"
+    },
+    {
+      "title": "Investor FAQs | Coupang, Inc. (CPNG) Investor Relations",
+      "url": "https://ir.aboutcoupang.com/resources/faqs/default.aspx"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Completes Acquisition of Farfetch",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2024/Coupang-Completes-Acquisition-of-Farfetch/default.aspx"
+    },
+    {
+      "title": "Management Team | Coupang, Inc. (CPNG) Executive Leadership",
+      "url": "https://ir.aboutcoupang.com/governance/management/"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Announces Results for Fourth Quarter 2025",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2026/Coupang-Announces-Results-for-Fourth-Quarter-2025/default.aspx"
+    },
+    {
+      "title": "개인정보보호위원회",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&nttId=12171"
+    },
+    {
+      "title": "Coupang Inc. - Coupang Announces Results for Third Quarter 2026",
+      "url": "https://ir.aboutcoupang.com/news-events/news/news-details/2026/Coupang-Announces-Results-for-Third-Quarter-2026/default.aspx"
+    },
+    {
+      "title": "COUPANG, INC. FQ3 2026 EARNINGS CALL NOV 03, 2026",
+      "url": "https://s206.q4cdn.com/919117365/files/content_files/Q3-26-Earnings-Call-Script.pdf#page=4"
+    },
+    {
+      "title": "Board of Directors | Coupang, Inc. (CPNG) Governance",
+      "url": "https://ir.aboutcoupang.com/English/governance/board-of-directors/default.aspx"
+    }
+  ],
+  "links": [
+    82,
+    231,
+    301,
+    326,
+    313,
+    35
+  ],
+  "metric": "2026 年第三季度净营收约 100 亿美元",
+  "cast": [
+    {
+      "slug": "bom-kim",
+      "kind": "*",
+      "role": "创始人、董事长兼 CEO，决定投资自建履约网络并拓展会员、生鲜和新市场。"
+    },
+    {
+      "slug": "gaurav-anand",
+      "kind": "+",
+      "role": "担任集团首席财务官，曾负责全球电商财务，向投资者拆解商品零售和新业务的经营表现。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "金范锡创办 Coupang，从韩国电子商务市场起步。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "推出火箭配送，直接雇用配送人员，尝试将仓储与末端交付连起来。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "上线 WOW 会员、生鲜晨配和 Coupang Eats，履约网络开始承担更多消费场景。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "3 月 11 日在纽约证券交易所挂牌。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "完成对全球奢侈品平台 Farfetch 资产的收购，并为其提供最高 5 亿美元的资金支持。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "公司在第四季度披露客户数据被未授权访问的事件，并在业绩公告中报告其对经营的影响。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "韩国个人信息保护委员会就安全措施和不当收集个人信息等问题作出处罚决定，要求公司整改。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公司披露第三季度净营收约 100 亿美元，其中商品电商约 84 亿，新业务约 16 亿。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": 368,
+  "name": "e-gold",
+  "zh": "电子黄金 e-gold",
+  "other": [],
+  "hub": "abyss",
+  "city": "佛罗里达州",
+  "field": "数字支付",
+  "state": "停运",
+  "until": "2009",
+  "dead": true,
+  "changed": false,
+  "title": "有黄金储备，为什么仍然需要支付牌照",
+  "story": "e-gold 把黄金持有量记在网络账户中。用户看到余额以贵金属计量，监管机关关注的则是经营者是否在办理资金转移、是否具备许可和必要的监督措施。刑事认罪后，账户资金又进入独立的民事处置程序。公司、董事与合法账户持有人在这些程序中承担的责任并不相同。",
+  "refs": [
+    {
+      "title": "Bullion and Bandits: The Improbable Rise and Fall of E-Gold | WIRED",
+      "url": "https://www.wired.com/2009/06/e-gold/"
+    },
+    {
+      "title": "Pearson · 电子黄金的运营、关停及支付史背景",
+      "url": "https://ptgmedia.pearsoncmg.com/images/9780789753243/samplepages/9780789753243.pdf#page=15"
+    },
+    {
+      "title": "美国司法部 · 2007 年 e-gold 案起诉公告",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2007/egoldIndict.htm"
+    },
+    {
+      "title": "08-635: Digital Currency Business E-Gold Pleads Guilty to Money Laundering and Illegal Money…",
+      "url": "https://www.justice.gov/archive/opa/pr/2008/July/08-crm-635.html"
+    },
+    {
+      "title": "美国司法部 · 2008 年公司及董事各自认罪的内容",
+      "url": "https://www.justice.gov/archive/criminal/cybercrime/press-releases/2008/egoldPlea.pdf#page=1"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2012 年账户处置裁定",
+      "url": "https://www.justice.gov/archive/usao/md/news/2012/Morethan10.8MillioninE-GoldAccountsTraceabletoCriminalOffensestoBeForfeiteda2012_template.html"
+    },
+    {
+      "title": "美国马里兰州联邦检察官办公室 · 2014 年资产没收与返还",
+      "url": "https://www.justice.gov/archive/usao/md/news/2014/Over56.6MillionForfeitedInE-GoldAccountsInvolvedInCriminalOffenses.html"
+    }
+  ],
+  "links": [
+    261,
+    263,
+    369
+  ],
+  "metric": "2014 年 4 月 · 法院下令向核实权属的持有人返还 295,642 美元",
+  "cast": [
+    {
+      "slug": "douglas-jackson",
+      "kind": "^",
+      "role": "创始人和主要董事，从医学工作转入电子支付，2008 年就两项联邦罪名认罪。"
+    },
+    {
+      "slug": "barry-downey",
+      "kind": "-",
+      "role": "原董事，就与无证经营资金转移业务相关的哥伦比亚特区罪名认罪。"
+    },
+    {
+      "slug": "reid-jackson",
+      "kind": "-",
+      "role": "原董事，2008 年认罪事项涉及无证经营资金转移业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1996",
+      "text": "道格拉斯·杰克逊开始开发以实物黄金为基础的电子账户系统。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2007.04",
+      "text": "美国司法部公布针对企业和相关董事的刑事起诉，涉及洗钱和无证资金转移等指控。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2008.07.21",
+      "text": "公司及三名主要董事认罪。杰克逊承认合谋洗钱及无证经营，另外两名董事承认与无证经营有关的地方罪名。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2008.11",
+      "text": "据《连线》报道，杰克逊被判接受 36 个月监督，其中包括六个月居家限制，并须完成社区服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "原有电子黄金服务停止经营。随后对账户资产的处置仍持续多年。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "美国政府针对所涉账户的价值提起民事没收诉讼，并向登记持有人发出权利告知。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2012.12",
+      "text": "美国马里兰州联邦法院下令没收涉案账户中超过 1,080 万美元的价值。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014.04",
+      "text": "法院进一步处理账户资产，并下令向能够核验权属的善意账户持有人返还 295,642 美元。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

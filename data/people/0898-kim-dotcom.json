@@ -1,0 +1,121 @@
+{
+  "slug": "kim-dotcom",
+  "name": "Kim Dotcom",
+  "zh": "金·多特科姆",
+  "role": "创始人，在美国受到刑事指控。新西兰移交程序与其他经营者的当地判决分别列示。",
+  "org": "Megaupload",
+  "orgZh": "文件寄存平台 Megaupload",
+  "field": "网络存储",
+  "hub": "香港",
+  "summary": "金·多特科姆创办了文件寄存网站 Megaupload。网站在 2012 年停止运营后，美国对他的刑事指控与新西兰审查是否移交的诉讼走上不同程序。新西兰法院的引渡意见不能用来认定美国指控成立。",
+  "oids": [
+    366
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+    },
+    {
+      "title": "Police acknowledge sentencing in MegaUpload case | New Zealand Police",
+      "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case"
+    },
+    {
+      "title": "4 NOVEMBER 2020",
+      "url": "https://www.courtsofnz.govt.nz/assets/cases/2020/MR-2020-NZSC-120.pdf#page=1"
+    },
+    {
+      "title": "Pirated movies, police raids and politics: A timeline of the Kim Dotcom saga | The Spinoff",
+      "url": "https://thespinoff.co.nz/society/16-08-2024/pirated-movies-police-raids-and-politics-a-timeline-of-the-kim-dotcom-saga"
+    },
+    {
+      "title": "新西兰高等法院 · Dotcom 诉司法部长，2025 年司法审查裁判",
+      "url": "https://www.justice.govt.nz/jdo_documents/workspace___SpacesStore_5c0b7ad6_c95f_4ee2_998d_05b818ac17a3.pdf"
+    },
+    {
+      "title": "新西兰律师协会 · 2026 年 7 月上诉法院裁判摘要",
+      "url": "https://www.lawsociety.org.nz/professional-practice/courts-roundup/courts-roundup-2-july-8-july-2026/"
+    },
+    {
+      "title": "新西兰最高法院 · SC 81/2026 民事上诉许可申请",
+      "url": "https://www.courtsofnz.govt.nz/cases/kim-dotcom-v-minister-of-justice-and-commissioner-of-police"
+    },
+    {
+      "title": "Megaupload Pair Plead Guilty, Kim Dotcom Turns Anger on Former Friends * TorrentFreak",
+      "url": "https://torrentfreak.com/megaupload-pair-plead-guilty-kim-dotcom-turns-anger-on-former-friends-220622/"
+    },
+    {
+      "title": "Kim Dotcom loses latest appeal against extradition to US from New Zealand By Reuters",
+      "url": "https://www.investing.com/news/world-news/kim-dotcom-loses-latest-appeal-against-extradition-to-us-from-new-zealand-4769520"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "创办 Megaupload，提供网络文件寄存服务。"
+    ],
+    [
+      "2012.01",
+      "美国司法部公布指控，新西兰执法部门将他逮捕。"
+    ],
+    [
+      "2014",
+      "发起新西兰互联网党并参加大选。"
+    ],
+    [
+      "2020.11",
+      "新西兰最高法院公布有关引渡资格的裁判。"
+    ],
+    [
+      "2024",
+      "新西兰司法部长决定向美国移交，他申请司法审查。"
+    ],
+    [
+      "2026.07.01",
+      "上诉法院驳回针对移交决定的上诉。"
+    ],
+    [
+      "2026",
+      "最高法院案卷列出 SC 81/2026 民事上诉许可申请。"
+    ]
+  ],
+  "works": [
+    [
+      "网络存储",
+      "参与创建面向全球用户的文件托管服务。"
+    ],
+    [
+      "引渡审查",
+      "围绕移交决定在新西兰提出司法审查和上诉。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 法院裁判",
+      "title": "移交决定的司法审查",
+      "desc": "新西兰高等法院的裁判记录列出当事人和主要争点。",
+      "url": "https://www.justice.govt.nz/jdo_documents/workspace___SpacesStore_5c0b7ad6_c95f_4ee2_998d_05b818ac17a3.pdf",
+      "together": []
+    },
+    {
+      "type": "2026 · 最高法院",
+      "title": "SC 81/2026 申请",
+      "desc": "查看案件性质和许可程序进度。",
+      "url": "https://www.courtsofnz.govt.nz/cases/kim-dotcom-v-minister-of-justice-and-commissioner-of-police",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "文件托管、版权诉讼",
+  "headline": "Megaupload 创始人",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Kim_Dotcom-2.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "Robert O'Neill"
+  },
+  "pic": "portraits/kim-dotcom.jpg"
+}

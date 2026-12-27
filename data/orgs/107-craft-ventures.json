@@ -1,0 +1,119 @@
+{
+  "id": 107,
+  "name": "Craft Ventures",
+  "zh": "克拉夫特创投",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "企业软件创始人怎样判断下一家公司",
+  "story": "萨克斯做过收款产品和企业社交软件，关注一款工具如何从少数员工自发使用走向全公司付费。Craft 最初通过早期投资积累客户与经营经验，后来增加成长基金，能在企业进入销售扩张期后继续提供资本。",
+  "refs": [
+    {
+      "title": "David Sacks, Partner | Craft Ventures",
+      "url": "https://www.craftventures.com/team/david-sacks"
+    },
+    {
+      "title": "Bill Lee, Venture Partner | Craft Ventures",
+      "url": "https://www.craftventures.com/team/bill-lee"
+    },
+    {
+      "title": "Brian Murray, Partner & COO | Craft Ventures",
+      "url": "https://www.craftventures.com/team/brian-murray"
+    },
+    {
+      "title": "Announcing Craft III: $1.1 Billion for SaaS and Marketplaces | Craft Ventures",
+      "url": "https://www.craftventures.com/articles/announcing-craft-iii-1-1-billion-for-saas-and-marketplaces"
+    },
+    {
+      "title": "Announcing $1.3 Billion for Craft Ventures IV and Growth II | Craft Ventures",
+      "url": "https://www.craftventures.com/articles/announcing-1-3-billion-for-craft-ventures-iv-and-growth-ii"
+    },
+    {
+      "title": "Announcing Craft II: $500 Million for Founders Backing Founders | Craft Ventures",
+      "url": "https://www.craftventures.com/articles/announcing-craft-ii-500-million-for-founders-backing-founders"
+    },
+    {
+      "title": "TechCrunch职务变动采访",
+      "url": "https://techcrunch.com/2026/03/26/david-sacks-is-done-as-ai-czar-heres-what-hes-doing-instead/"
+    },
+    {
+      "title": "President's Council of Advisors on Science and Technology – OSTP – The White House",
+      "url": "https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/"
+    }
+  ],
+  "links": [
+    108,
+    79,
+    76
+  ],
+  "metric": "2023 年 · 两只基金合计募集 13.2 亿美元",
+  "cast": [
+    {
+      "slug": "david-sacks",
+      "kind": "^",
+      "role": "联合创始人，将 PayPal 与 Yammer 的产品和销售经验引入投资，后承担政府顾问职务。"
+    },
+    {
+      "slug": "bill-lee",
+      "kind": "*",
+      "role": "联合创始人、风险合伙人，长期关注互联网商业模式与技术创业。"
+    },
+    {
+      "slug": "brian-murray",
+      "kind": "*",
+      "role": "参与早期组建，负责投资流程、团队建设与机构运营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017",
+      "text": "萨克斯、比尔·李等组建 Craft Ventures，投资企业软件与线上交易平台。",
+      "refs": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "公布 5 亿美元的第二期基金。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "第三期早期基金与首只成长基金合计募集约 11.2 亿美元。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "第四期与第二只成长基金合计募集 13.2 亿美元。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "萨克斯进入美国政府担任 AI 与加密事务顾问，投资工作和公共职务分别列示。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "白宫公布新一届总统科技顾问委员会成员。萨克斯与迈克尔·克拉齐奥斯共同担任主席，身份由特别顾问转为委员会联合主席。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

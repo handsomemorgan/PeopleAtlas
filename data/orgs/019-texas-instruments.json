@@ -1,0 +1,169 @@
+{
+  "id": 19,
+  "name": "Texas Instruments",
+  "zh": "德州仪器",
+  "other": [],
+  "hub": "pacific",
+  "city": "达拉斯",
+  "field": "半导体",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "地球物理勘探催生的电子公司",
+  "story": "寻找地下油藏需要精密地震记录仪。制造仪器的能力后来被用于军事电子、晶体管和集成电路。数字产品追逐最新制程时，德州仪器把重心放在连接电源、温度和声音等物理信号的模拟器件上。",
+  "refs": [
+    {
+      "title": "About TI | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti"
+    },
+    {
+      "title": "From idea to invention: The origin story of the tiny chip that | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+    },
+    {
+      "title": "Frequently asked questions | Investor relations | TI.com",
+      "url": "https://investor.ti.com/node/5941"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Gregg Lowe Named President and CEO of Freescale Semiconductor | Rose-Hulman",
+      "url": "https://www.rose-hulman.edu/news/archive/2012/gregg-lowe-named-president-and-ceo-of-freescale-semiconductor.html"
+    },
+    {
+      "title": "Power Integrations, Inc. - Power Integrations Names Gregg Lowe to Its Board of Directors",
+      "url": "https://investors.power.com/news/news-details/2025/Power-Integrations-Names-Gregg-Lowe-to-Its-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "0010.tif",
+      "url": "https://newspaper.library.tamu.edu/lccn/sn84009780/1989-11-01/ed-1/seq-10.pdf#page=1"
+    },
+    {
+      "title": "Compaq Computer Corporation: Introducing portable computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "德州仪器 · 2026 年第三季度 10-Q 报告，含拟收购 Silicon Labs 的安排",
+      "url": "https://investor.ti.com/static-files/b862a18d-c3ee-4f08-ba4d-583019cdd4f8#page=16"
+    },
+    {
+      "title": "Texas Instruments to acquire Silicon Labs | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-02-04-texas-instruments-to-acquire-silicon-labs"
+    },
+    {
+      "title": "TI reports third quarter 2026 financial results and shareholder | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns"
+    }
+  ],
+  "links": [
+    136,
+    38,
+    1,
+    18,
+    39,
+    40,
+    47,
+    220,
+    224
+  ],
+  "metric": "1958 年 9 月 · 集成电路原型演示",
+  "cast": [
+    {
+      "slug": "jack-kilby",
+      "kind": "!",
+      "role": "展示早期集成电路原型，并参与手持计算器开发，2000 年获诺贝尔物理学奖。"
+    },
+    {
+      "slug": "morris-chang",
+      "kind": "^",
+      "role": "长期负责半导体生产和运营，把成本、良率与规模结合管理，后来创办台积电。"
+    },
+    {
+      "slug": "lisa-su",
+      "kind": "-",
+      "role": "职业初期在德州仪器的半导体工艺与器件中心工作。"
+    },
+    {
+      "slug": "gregg-lowe",
+      "kind": "-",
+      "role": "历任欧洲汽车客户销售负责人和模拟芯片业务主管，后来出任飞思卡尔 CEO。"
+    },
+    {
+      "slug": "rod-canion",
+      "kind": "-",
+      "role": "离职前参与磁盘驱动器业务，与两位同事共同创办康柏。"
+    },
+    {
+      "slug": "jim-harris",
+      "kind": "-",
+      "role": "1979 年参与公司磁盘驱动器项目，与卡尼恩共事，后与他一同创业。"
+    },
+    {
+      "slug": "richard-chang",
+      "kind": "-",
+      "role": "1977 年进入德州仪器，在多个国家参与晶圆厂建设和运营管理，后创办中芯国际。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1930",
+      "text": "地球物理服务公司成立，为石油行业提供地震勘探。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1951",
+      "text": "采用 Texas Instruments 名称，电子设备成为主业。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1958",
+      "text": "杰克·基尔比展示可工作的集成电路原型。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "团队演示手持电子计算器原型，给芯片找到了消费产品用途。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2011.09.23",
+      "text": "完成对国家半导体的收购，扩大模拟芯片目录和客户渠道。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02.04",
+      "text": "宣布拟以每股 231 美元现金收购 Silicon Labs，企业价值约 75 亿美元。目标是用后者的无线连接技术补充嵌入式处理产品。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2026.10.21",
+      "text": "公布第三季度营收 60.6 亿美元、净利润 24.3 亿美元。季度报告仍将 Silicon Labs 列作待完成的交易，预计在 2027 年上半年交割。",
+      "refs": [
+        12,
+        10
+      ]
+    }
+  ]
+}

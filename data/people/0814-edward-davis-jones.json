@@ -1,0 +1,114 @@
+{
+  "slug": "edward-davis-jones",
+  "name": "Edward Davis Jones",
+  "zh": "爱德华·琼斯",
+  "role": "联合创始人，参与早期财经报道与企业信息采集。",
+  "org": "Dow Jones",
+  "orgZh": "道琼斯公司",
+  "field": "财经信息",
+  "hub": "纽约",
+  "summary": "爱德华·戴维斯·琼斯有统计和新闻采集背景，在普罗维登斯当记者时结识查尔斯·道。他在道琼斯的主要工作发生在报纸成形的前十年。今天最为人熟知的工业平均指数，则是在他卖出合伙份额后发布的。",
+  "oids": [
+    211
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Edward Jones (statistician)",
+      "url": "https://en.wikipedia.org/wiki/Edward_Jones_%28statistician%29"
+    },
+    {
+      "title": "Dow Jones | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/dow-jones"
+    },
+    {
+      "title": "Research Guides: This Month in Business History: Dow Jones Industrial Average First Published",
+      "url": "https://guides.loc.gov/this-month-in-business-history/may/djia-first-published"
+    },
+    {
+      "title": "《华尔街日报》· 道琼斯大事记",
+      "url": "https://s.wsj.net/public/resources/documents/info-DJTimeline0706.html"
+    },
+    {
+      "title": "The Dow Turns 120",
+      "url": "https://www.spglobal.com/spdji/en/documents/education/spdji-the-dow-turns-120.pdf#page=1"
+    },
+    {
+      "title": "新闻集团 · 完成收购道琼斯的 8-K 披露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000118143107075377/rrd182432.htm"
+    },
+    {
+      "title": "新闻集团 · 2007 年交易成本说明",
+      "url": "https://www.sec.gov/Archives/edgar/data/1308161/000119312508019119/dex991.htm"
+    },
+    {
+      "title": "百度转载 · 李彦宏的求学和早期职业经历",
+      "url": "https://home.baidu.com/home/index/news_detail/id/17768"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "百度 · 李彦宏在 IDD 和 Infoseek 的履历",
+      "url": "https://ir.baidu.com/static-files/806b47ae-ddf1-40f6-a2ce-d6a0fa756a97#page=98"
+    },
+    {
+      "title": "标普道琼斯指数公司成立公告",
+      "url": "https://investor.spglobal.com/news-releases/news-details/2012/The-McGraw-Hill-Companies-CME-Group-Announce-the-Launch-of-SP-Dow-Jones-Indices-2012-7-2/default.aspx"
+    },
+    {
+      "title": "新闻集团 · 2027 财年第一季度报告",
+      "url": "https://investors.newscorp.com/news-releases/news-release-details/news-corporation-reports-first-quarter-results-fiscal-2027"
+    }
+  ],
+  "timeline": [
+    [
+      "1856",
+      "生于美国马萨诸塞州伍斯特。"
+    ],
+    [
+      "记者时期",
+      "在普罗维登斯的报社任职，与查尔斯·道成为同行。"
+    ],
+    [
+      "1882",
+      "共同创办道琼斯，向投资者供应金融新闻。"
+    ],
+    [
+      "1889",
+      "公司推出《华尔街日报》。"
+    ],
+    [
+      "1893",
+      "将所持份额出售给两位合伙人。"
+    ],
+    [
+      "1920",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "信息采集",
+      "参与将交易所及公司消息整理成简短报道，帮助小型通讯社建立固定读者群。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "历史档案 · 美国国会图书馆",
+      "title": "道琼斯工业平均指数首次发表",
+      "desc": "区分报道团队成立、铁路股平均指数和工业股平均指数出现的时间。",
+      "url": "https://guides.loc.gov/this-month-in-business-history/may/djia-first-published",
+      "together": [
+        "charles-dow"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在布朗大学就读。",
+  "headline": "道琼斯联合创始人、财经记者",
+  "direct": 3,
+  "deceased": true
+}

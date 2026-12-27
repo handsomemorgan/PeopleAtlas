@@ -1,0 +1,269 @@
+{
+  "slug": "remi-cadene",
+  "name": "Rémi Cadene",
+  "zh": "雷米·卡代纳",
+  "role": "曾在特斯拉从事机器学习，2024 年主持 LeRobot 开源工具开发，后来共同创办机器人公司 UMA。",
+  "org": "Hugging Face",
+  "orgZh": "Hugging Face 模型社区",
+  "field": "开源机器学习",
+  "hub": "纽约 · 巴黎",
+  "summary": "雷米·卡代纳在特斯拉为自动驾驶和人形机器人研究神经网络。转到 Hugging Face 后，他发起 LeRobot，让使用不同机械臂的团队能交换演示数据和训练代码。后来，他在巴黎共同创办 UMA，开始自己设计机器人。",
+  "oids": [
+    288,
+    113
+  ],
+  "other": [
+    "Tesla"
+  ],
+  "sources": [
+    {
+      "title": "Remi Cadene",
+      "url": "https://remicadene.com/"
+    },
+    {
+      "title": "Remi Cadene - Researcher in Artificial Intelligence",
+      "url": "https://www.remicadene.com/cv"
+    },
+    {
+      "title": "Ex-Tesla Optimus scientist unveils European humanoid robot startup | Electrek",
+      "url": "https://electrek.co/2026/07/07/tesla-optimus-scientist-uma-humanoid-robot/"
+    },
+    {
+      "title": "Paper page - SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+      "url": "https://huggingface.co/papers/2506.01844"
+    },
+    {
+      "title": "Fit for purpose: tendon-driven hands | UMA",
+      "url": "https://uma.bot/tendon-driven-hands/"
+    },
+    {
+      "title": "What is Hugging Face? | IBM",
+      "url": "https://www.ibm.com/think/topics/hugging-face"
+    },
+    {
+      "title": "Written Testimony of Clement Delangue",
+      "url": "https://huggingface.co/datasets/huggingface/policy-docs/resolve/refs%2Fpr%2F4/2023_HCSST_CongressionalTestimony.pdf#page=1"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "Introducing The World's Largest Open Multilingual Language Model: BLOOM",
+      "url": "https://huggingface.co/blog/bloom"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "Hugging Face: Open-Sourcing the Future of AI | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/clem-delangue-spotlight"
+    },
+    {
+      "title": "Transformers: State-of-the-Art Natural Language Processing",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "Tesla, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Tesla%2C_Inc."
+    },
+    {
+      "title": "Key events in the history of Tesla Motors",
+      "url": "https://finance.yahoo.com/news/key-events-history-tesla-motors-224901012.html/"
+    },
+    {
+      "title": "特斯拉 · Model S 初期交付与其他车型计划",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/1300/13001371.pdf#page=116"
+    },
+    {
+      "title": "Tesla Q4 2019 Vehicle Production & Deliveries | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q4-2019-vehicle-production-deliveries"
+    },
+    {
+      "title": "Tesla Fourth Quarter 2025 Production, Deliveries & Deployments",
+      "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments"
+    },
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Andrej Karpathy",
+      "url": "https://karpathy.ai/"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "At the speed of Wright - Insight Magazine - AUT",
+      "url": "https://insight.aut.ac.nz/2018/At-the-speed-of-Wright"
+    },
+    {
+      "title": "特斯拉 · 丹霍姆获任董事长",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018028241/tsla-8k_20181107-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Information Regarding the Board and Director Nominees",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459020040039/tsla-defa14a_20200922-gen_0.pdf#page=16"
+    },
+    {
+      "title": "Tom Zhu | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/tom-zhu"
+    },
+    {
+      "title": "Tesla AI at CVPR 2026: Full Self-Driving & Robotics | Tesla Events",
+      "url": "https://www.tesla.com/en_ca/event/tesla-x-cvpr-2026"
+    },
+    {
+      "title": "JB Straubel | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/jb-straubel"
+    },
+    {
+      "title": "Martin Eberhard | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/martin-eberhard"
+    },
+    {
+      "title": "JB STRAUBEL",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf#page=29"
+    },
+    {
+      "title": "Corporate Governance | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate"
+    },
+    {
+      "title": "IVA’s Gold Medal 2022: Peter Carlsson – the visionary who dared to invest",
+      "url": "https://www.iva.se/en/published/ivas-gold-medal-2022-peter-carlsson--the-visionary-who-dared-to-invest/"
+    },
+    {
+      "title": "European Commission - Brussels Economic Forum 2024 - Peter Carlsson",
+      "url": "https://ec.europa.eu/economy_finance/brussels-economic-forum/2024/speakers/carlsson.html"
+    },
+    {
+      "title": "Northvolt — Sustainability and Annual report 2023",
+      "url": "https://www.datocms-assets.com/38709/1721213345-sustainability-annual-report-2024.pdf#page=36"
+    },
+    {
+      "title": "Paolo Cerruti - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/paolo-cerruti-northvolt/27969174"
+    },
+    {
+      "title": "特斯拉 · 两位独立董事加入董事会",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000156459018031477/tsla-8k_20181227-gen_0.pdf#page=3"
+    },
+    {
+      "title": "Ian Wright: In the Fast Lane - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ian-wright-in-the-fast-lane"
+    },
+    {
+      "title": "加州能源委员会 · Wrightspeed 数字电驱系统",
+      "url": "https://www.energy.ca.gov/sites/default/files/2022-01/CEC-600-2022-005.pdf#page=11"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "Shanghai plant contributes nearly half of Tesla's global output",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260806/1e889fa44d35465f8fbb61ba72b36da1.html"
+    },
+    {
+      "title": "特斯拉 · 2026 年第三季度产量、交付与储能部署",
+      "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments"
+    },
+    {
+      "title": "Who is Ashok Elluswamy, the Indian-origin engineer lauded by Elon Musk for autopilot success…",
+      "url": "https://indianexpress.com/article/who-is/ashok-elluswamy-tesla-elon-musk-indian-origin-engineer-autopilot-tech-9385612/"
+    },
+    {
+      "title": "卡内基梅隆大学 · 特斯拉自动驾驶技术日议程",
+      "url": "https://www.cs.cmu.edu/afs/cs/project/careers/www/posters/TeslaxCMU-DistLecture-EngBreakout-F24.pdf#page=1"
+    },
+    {
+      "title": "Tesla Cybercab delivery: first buyer gets car in a familiar stunt",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/"
+    },
+    {
+      "title": "Tesla Q3 2017 Vehicle Deliveries and Production | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-q3-2017-vehicle-deliveries-and-production"
+    },
+    {
+      "title": "特斯拉 · 2018 年第一季度生产和交付报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000156459018007463/tsla-ex991_6.htm"
+    },
+    {
+      "title": "Tesla Motors Begins Regular Production of 2008 Tesla Roadster | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster"
+    },
+    {
+      "title": "‘Tesla death watch’: How Elon Musk’s EV maker survived its early years despite major glitche…",
+      "url": "https://fortune.com/2024/07/19/tesla-elon-musk-electric-vehicles-automotive-evs/"
+    },
+    {
+      "title": "特斯拉 · 马斯克的董事会及管理职务变动",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925090875/tm252787d3_ars.pdf#page=26"
+    }
+  ],
+  "timeline": [
+    [
+      "2016至2020",
+      "在索邦大学攻读机器学习方向博士，随后在布朗大学从事博士后研究。"
+    ],
+    [
+      "此后",
+      "在特斯拉工作约三年，参与 Autopilot 和 Optimus 早期神经网络研发。"
+    ],
+    [
+      "2024",
+      "离开特斯拉，在 Hugging Face 推动 LeRobot 开源项目。"
+    ],
+    [
+      "2025",
+      "参与发表 SmolVLA 研究，探索较低成本的机器人控制模型。"
+    ],
+    [
+      "2025.12",
+      "他和另外三位创始人公开新公司 UMA。"
+    ],
+    [
+      "2026.07",
+      "介绍 Northstar 人形机器人计划，初期目标包括工厂和仓储场景。"
+    ]
+  ],
+  "works": [
+    [
+      "视觉、语言与动作",
+      "模型要把摄像头画面、文字指令变成随时间连续变化的动作。SmolVLA 的团队尝试让预测与动作执行异步进行，减少机器人等待下一步指令的时间。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 论文",
+      "title": "SmolVLA · 面向低成本机器人的视觉语言动作模型",
+      "desc": "研究允许推理与动作执行重叠，测试资源有限的机器人能否更流畅地完成操作。",
+      "url": "https://huggingface.co/papers/2506.01844",
+      "together": []
+    },
+    {
+      "type": "2026 · 团队技术报告",
+      "title": "UMA 为什么选择腱绳驱动的机械手",
+      "desc": "团队对照人手结构，讨论驱动器位置、灵活性、握力与维护成本的取舍。",
+      "url": "https://uma.bot/tendon-driven-hands/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "索邦大学计算机科学与机器学习方向博士，后在布朗大学从事博士后研究。",
+  "headline": "UMA 联合创始人兼 CEO、LeRobot 发起人",
+  "direct": 5
+}

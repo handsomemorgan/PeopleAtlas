@@ -1,0 +1,182 @@
+{
+  "slug": "david-stamm",
+  "name": "David Stamm",
+  "zh": "戴维·斯坦姆",
+  "role": "创始团队成员，参与早期电子设计自动化产品建设。",
+  "org": "Daisy Systems",
+  "orgZh": "黛西系统",
+  "field": "芯片设计工具",
+  "hub": "山景城",
+  "summary": "斯坦姆早年为英特尔工程师开发改进微处理器设计的软件。他在 Daisy 把这类内部工具变成其他工程团队也能购买的产品。下一次创业时，他把注意力转向客户服务人员每天使用的业务软件。",
+  "oids": [
+    96,
+    54
+  ],
+  "other": [
+    "Intel"
+  ],
+  "sources": [
+    {
+      "title": "David Stamm - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/david-stamm/"
+    },
+    {
+      "title": "A Brief and Personal History of EDA, Part 3: Daisy, Valid, and Mentor Graphics – The CAE Era…",
+      "url": "https://www.eejournal.com/article/a-brief-and-personal-history-of-eda-part-3-daisy-valid-and-mentor-graphics-the-cae-era/"
+    },
+    {
+      "title": "Stamm - Our People - Purdue Engineering",
+      "url": "https://engineering.purdue.edu/Engr/People/Awards/Institutional/DEA/DEA_1999/stamm"
+    },
+    {
+      "title": "AMENDMENT #2 TO FORM S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1085621/000095010999002553/0000950109-99-002553-d1.html"
+    },
+    {
+      "title": "Daisy Systems",
+      "url": "https://en.wikipedia.org/wiki/Daisy_Systems"
+    },
+    {
+      "title": "CAD/CAM industry service : research newsletters, 1983-1986",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723438-05-01-acc.pdf#page=397"
+    },
+    {
+      "title": "欧洲信息服务调研 · Intergraph 的收购记录",
+      "url": "https://www.inputicenter.com/wp-content/uploads/2015/12/informationservi22unse.pdf#page=437"
+    },
+    {
+      "title": "Dazix - Semiconductor Engineering",
+      "url": "https://semiengineering.com/entities/dazix/"
+    },
+    {
+      "title": "Khosla Ventures - Vinod Khosla",
+      "url": "https://www.khoslaventures.com/team/vinod-khosla"
+    },
+    {
+      "title": "CHAPTER 1 — Capitalism and the Technology Entrepreneur",
+      "url": "https://web.stanford.edu/group/techventures/1e/book/dor53530_ch01.pdf#page=11"
+    },
+    {
+      "title": "佛罗里达大学与加州大学洛杉矶分校 · Daisy 破产案件档案",
+      "url": "https://www.lopucki.law.ufl.edu/companyinfo.php?name=Daisy+Systems+Corp."
+    },
+    {
+      "title": "Intel Corporation Annual Report 1985",
+      "url": "https://www.intel.com/content/dam/www/central-libraries/us/en/documents/2025-05/history-1985-annual-report.pdf#page=5"
+    },
+    {
+      "title": "The Intel ® 8086 and the IBM PC",
+      "url": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html"
+    },
+    {
+      "title": "50 Years Ago: Celebrating the Influential Intel 8080",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/50-years-ago-the-influential-intel-8080.html"
+    },
+    {
+      "title": "Explore Intel’s history",
+      "url": "https://timeline.intel.com/"
+    },
+    {
+      "title": "Intel Appoints Lip-Bu Tan as Chief Executive Officer",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-appoints-lip-bu-tan-chief-executive-officer.html"
+    },
+    {
+      "title": "Intel Unveils Panther Lake Architecture: First AI PC Platform Built on 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-unveils-panther-lake-architecture-first-ai-pc-platform-built-on-18a.html"
+    },
+    {
+      "title": "Susan Wojcicki, SVP of Ads, Google",
+      "url": "https://www.paleycenter.org/industry-events/susan-wojcicki-svp-of-ads-google"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "Aryeh Finegold - Semiconductor Engineering",
+      "url": "https://semiengineering.com/people/aryeh-finegold/"
+    },
+    {
+      "title": "Rafael Sotomayor",
+      "url": "https://www.nxp.com/company/about-nxp/nxp-leadership/rafael-sotomayor%3ARAFAEL-SOTOMAYOR"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Intel® Microprocessor Quick Reference Guide - Year",
+      "url": "https://www.intel.com/pressroom/kits/quickrefyr.htm"
+    },
+    {
+      "title": "Intel Unveils World's Best Processor",
+      "url": "https://www.intel.com/pressroom/archive/releases/2006/20060727comp.htm"
+    },
+    {
+      "title": "CES 2026: Intel Core Ultra Series 3 Debut as First Built on Intel 18A",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ces-2026-intel-core-ultra-series-3-debut-first-built-on-intel-18a.html"
+    },
+    {
+      "title": "英特尔 · 2026 年第三季度业绩",
+      "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "参与为英特尔的芯片设计团队开发软件。"
+    ],
+    [
+      "1980年代初",
+      "参与创建 Daisy，担任执行副总裁及董事。"
+    ],
+    [
+      "1990",
+      "共同创办客户关系管理软件公司 Clarify，任 CEO 和总裁。"
+    ],
+    [
+      "此后",
+      "领导面向客服与理赔团队的软件公司 Enkata。"
+    ]
+  ],
+  "works": [
+    [
+      "电路设计工具",
+      "帮助工程师用计算机完成电路输入与检查。"
+    ],
+    [
+      "Clarify",
+      "把客服团队面对的重复请求、处理进度和客户资料组织为软件流程。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工程校友访谈 · 普渡大学",
+      "title": "从处理器设计软件到客户服务工具",
+      "desc": "斯坦姆回顾为工程师编写工具与创办企业软件公司的经历。",
+      "url": "https://engineering.purdue.edu/Engr/People/Awards/Institutional/DEA/DEA_1999/stamm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普渡大学工程学院校友。",
+  "headline": "Daisy 与 Clarify 联合创始人",
+  "direct": 4
+}

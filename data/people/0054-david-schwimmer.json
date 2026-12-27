@@ -1,0 +1,62 @@
+{
+  "name": "David Schwimmer",
+  "zh": "戴维·施维默",
+  "hub": "伦敦",
+  "org": "LSEG",
+  "orgZh": "伦敦证券交易所集团",
+  "role": "首席执行官",
+  "field": "证券交易所",
+  "summary": "主导集团并入路孚特，在交易所及清算业务之外扩大金融数据与分析服务。",
+  "education": "耶鲁大学学士，哈佛大学法律博士，弗莱彻法律与外交学院法律与外交硕士。",
+  "focus": "在高盛工作约二十年，做过市场结构、矿业投资银行和地区经营管理。加入伦交所集团后，他推动将金融信息、交易和交易后服务放到同一集团，为机构客户提供从研究到成交的工具。",
+  "timeline": [
+    [
+      "2018",
+      "从高盛转入伦交所集团，出任首席执行官。"
+    ],
+    [
+      "2021",
+      "集团完成全股票方式收购路孚特。"
+    ]
+  ],
+  "works": [
+    [
+      "Refinitiv",
+      "并入市场数据、研究与交易技术业务，改变伦交所集团原有的业务构成。"
+    ],
+    [
+      "市场结构研究",
+      "在高盛曾任全球市场结构主管，研究交易机制及其对机构业务的影响。"
+    ]
+  ],
+  "other": [
+    "Goldman Sachs"
+  ],
+  "sources": [
+    {
+      "title": "伦敦证券交易所集团运营委员会",
+      "url": "https://www.lseg.com/en/about-us/operating-committee"
+    },
+    {
+      "title": "集团首席执行官任命公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2018/london-stock-exchange-group-appoints-david-schwimmer-chief-executive-officer"
+    },
+    {
+      "title": "路孚特收购完成公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2021/lseg-all-share-acquisition-refinitiv-transaction-completion-and-admission-trading"
+    }
+  ],
+  "photo": null,
+  "slug": "david-schwimmer",
+  "credit": {
+    "url": "https://www.lseg.com/content/dam/lseg/en_us/images/photography/people/bespoke/david-schwimmer.jpg.transform/resize-768/q82/image.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    123,
+    124
+  ]
+}

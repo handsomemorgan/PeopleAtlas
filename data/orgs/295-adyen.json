@@ -1,0 +1,177 @@
+{
+  "id": 295,
+  "name": "Adyen",
+  "zh": "Adyen 支付平台",
+  "other": [],
+  "hub": "europe",
+  "city": "阿姆斯特丹",
+  "field": "商户支付",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一张订单穿过多少套付款系统",
+  "story": "跨国零售商往往要分别对接网上支付、门店终端和各国收单机构，退款与对账也各有一套流程。Adyen 试图在同一平台内完成支付处理、风险识别与结算。取得银行牌照后，公司能够直接处理更多环节，减少对中间机构的依赖。",
+  "refs": [
+    {
+      "title": "About Adyen - Adyen",
+      "url": "https://www.adyen.com/about/"
+    },
+    {
+      "title": "Adyen announces intention to list shares on Euronext - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-announces-intention-to-launch-an-offering-and-listing-of-its-shares-on-euronext-amsterdam/"
+    },
+    {
+      "title": "Adyen's Banking License - Adyen",
+      "url": "https://www.adyen.com/knowledge-hub/adyen-banking-license"
+    },
+    {
+      "title": "Adyen’s branch license application approved by US Federal Reserve - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyens-branch-license-application-approved-by-us-federal-reserve"
+    },
+    {
+      "title": "Pieter van der Does to retire as Adyen Co-CEO; Ingo Uytdehaage to become sole CEO - Adyen",
+      "url": "https://www.adyen.com/press-and-media/4fgxvm"
+    },
+    {
+      "title": "Meet the leadership and global team - Adyen",
+      "url": "https://www.adyen.com/about/team"
+    },
+    {
+      "title": "Adyen publishes H2 2025 financial results - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-h2-2025-financial-results-3pgu2"
+    },
+    {
+      "title": "First steps in entrepreneurship and faced difficulties",
+      "url": "https://ec.europa.eu/programmes/erasmus-plus/project-result-content/ae3f5baf-6b8a-4877-b9fb-06d7d5e9035d/IO1-Annex-1-Storybook-of-success-EN.pdf#page=95"
+    },
+    {
+      "title": "Adyen closes Talon.One and Orb Acquisitions: Announces Leadership Updates Across Product and…",
+      "url": "https://www.adyen.com/press-and-media/adyen-closes-talonone-and-orb-acquisitions-announces-leadership-updates"
+    },
+    {
+      "title": "Ingo Uytdehaage to become Adyen’s co-CEO, Ethan Tandowsky to join its Management Board as CF…",
+      "url": "https://www.adyen.com/press-and-media/ingo-uytdehaage-new-co-ceo-ethan-cfo"
+    },
+    {
+      "title": "Co-founder and CTO Arnout Schuijff to step down - Adyen",
+      "url": "https://www.adyen.com/press-and-media/co-founder-and-cto-arnout-schuijff-to-step-down"
+    },
+    {
+      "title": "About Tebi",
+      "url": "https://www.tebi.com/about"
+    },
+    {
+      "title": "Adyen publishes Q3 2026 Business Update - Adyen",
+      "url": "https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0"
+    }
+  ],
+  "links": [
+    71,
+    79,
+    289,
+    291,
+    331,
+    333,
+    233,
+    255
+  ],
+  "metric": "2025 年支付处理额 13,943 亿欧元",
+  "cast": [
+    {
+      "slug": "pieter-van-der-does",
+      "kind": "*",
+      "role": "联合创始人、联席 CEO，领导公司从平台开发走向上市，已公布 2026 年末交接计划。"
+    },
+    {
+      "slug": "ingo-uytdehaage",
+      "kind": "*",
+      "role": "2011 年以 CFO 身份加入，2023 年升任联席 CEO，参与全球银行基础设施和经营体系建设。"
+    },
+    {
+      "slug": "arnout-schuijff",
+      "kind": "^",
+      "role": "联合创始人、原 CTO，招募首批工程师并搭建技术团队，2021 年退出管理委员会，后创办餐饮软件平台 Tebi。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006",
+      "text": "范德杜斯与斯海夫等人在阿姆斯特丹创办 Adyen，从头设计统一支付架构。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "乌特哈赫出任财务负责人，参与扩大跨国经营能力。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "获得首张欧盟银行牌照。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "在阿姆斯特丹证券交易所上市。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2021.01",
+      "text": "联合创始人斯海夫退出管理委员会，新一代工程团队接手日常研发。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "美国分行牌照获批，增加直接服务当地商户的能力。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "原财务负责人英戈·乌特哈赫成为联席 CEO。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "全年支付处理额为 13,943 亿欧元。该数字指经手交易的总额。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "完成收购 Talon.One 与 Orb，将会员奖励和企业计费纳入同一业务体系。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "披露第三季度经手交易额 4,511 亿欧元，净收入 7.381 亿欧元。两者分别衡量商户交易规模与平台收入。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "11 月 23 日公告，范德杜斯计划于 12 月 31 日卸任，届时英戈将任单一 CEO。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

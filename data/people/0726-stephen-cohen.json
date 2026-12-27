@@ -1,0 +1,107 @@
+{
+  "slug": "stephen-cohen",
+  "name": "Stephen Cohen",
+  "zh": "斯蒂芬·科恩",
+  "role": "联合创始人、总裁，参与早期技术产品构建与客户交付。",
+  "org": "Palantir",
+  "orgZh": "帕兰提尔",
+  "field": "数据软件",
+  "hub": "丹佛",
+  "summary": "斯蒂芬·科恩是 Palantir 的技术创业成员之一。他参与从早期原型到客户交付的过程，后来担任总裁及公司秘书。面向大型机构的产品需要将不同系统中的记录对应到同一业务对象，同时保留使用权限和操作记录。",
+  "oids": [
+    74
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Palantir IR - Governance",
+      "url": "https://investors.palantir.com/governance/board-of-directors/"
+    },
+    {
+      "title": "pltr-20230425",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000033/pltr-20230425.htm"
+    },
+    {
+      "title": "pltr-20260423",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+    },
+    {
+      "title": "Palantir · 2025 年年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+    },
+    {
+      "title": "Palantir · 首次上市前的招股文件",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/97b89af1-0ad9-4daf-a411-6ca576744e7e.pdf#page=119"
+    },
+    {
+      "title": "Palantir · 2023 年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+    },
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "YC总裁履历",
+      "url": "https://www.ycombinator.com/people/garry-tan"
+    },
+    {
+      "title": "Palantir IR - News",
+      "url": "https://investors.palantir.com/news-details/2026/Palantir-Reports-Q4-2025-U-S--Comm-Revenue-Growth-of-137-YY-and-Revenue-Growth-of-70-YY-Issues-FY-2026-Revenue-Guidance-of-61-YY-and-U-S--Comm-Revenue-Guidance-of-115-YY-Crushing-Consensus-Expectations"
+    },
+    {
+      "title": "Palantir · 上市文件中的空中客车合作案例",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520239121/d904406ds1a.htm"
+    },
+    {
+      "title": "Palantir · 上市地点变更通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000219/pltr-20241114.htm"
+    },
+    {
+      "title": "Palantir · 2026 年第三季度投资者报告",
+      "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=4"
+    }
+  ],
+  "timeline": [
+    [
+      "创办初期",
+      "加入创始团队，参与软件开发。"
+    ],
+    [
+      "2005",
+      "开始担任公司董事。"
+    ],
+    [
+      "2020",
+      "公司直接上市，团队进入公开市场披露体系。"
+    ],
+    [
+      "2026",
+      "在公司治理披露中列为总裁和董事。"
+    ]
+  ],
+  "works": [
+    [
+      "企业交付",
+      "参与把技术原型变成机构能在日常流程中使用的产品。"
+    ],
+    [
+      "治理分工",
+      "同时承担高管与董事职责，参与经营和董事会工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 监管披露",
+      "title": "Palantir 股东大会委托书",
+      "desc": "高管与董事部分列明科恩的任职、学历及董事会身份。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学计算机科学学士。",
+  "headline": "Palantir 联合创始人、总裁",
+  "direct": 3
+}

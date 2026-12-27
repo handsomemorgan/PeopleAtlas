@@ -1,0 +1,73 @@
+{
+  "name": "Satya Nadella",
+  "zh": "萨提亚·纳德拉",
+  "hub": "西雅图",
+  "org": "Microsoft",
+  "orgZh": "微软",
+  "role": "董事长兼首席执行官",
+  "field": "软件",
+  "summary": "他在微软内部从服务器业务走到 CEO，把企业软件的销售和交付方式转向云服务与订阅。",
+  "education": "印度马尼帕尔理工学院电气工程学士，威斯康星大学密尔沃基分校计算机科学硕士，芝加哥大学 MBA。",
+  "focus": "加入微软前任职于 Sun Microsystems。作为云与企业事业群负责人，他推动服务器和开发工具迁移至云端。接任 CEO 后拓展跨平台软件，先后收购 LinkedIn 和 GitHub，并将 AI 助手接入办公产品。",
+  "timeline": [
+    [
+      "1992",
+      "加入微软。"
+    ],
+    [
+      "2011",
+      "负责服务器与工具业务。"
+    ],
+    [
+      "2014",
+      "接任首席执行官。"
+    ],
+    [
+      "2016",
+      "微软完成 LinkedIn 收购。"
+    ],
+    [
+      "2021",
+      "出任董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "Azure",
+      "把企业原本需要自建的计算资源变为按需获取的云服务。"
+    ],
+    [
+      "《刷新》",
+      "以管理者视角回顾微软的组织转型及个人经历。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Satya Nadella - Source",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/"
+    },
+    {
+      "title": "维基百科 · 萨提亚·纳德拉生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+    }
+  ],
+  "other": [
+    "Sun Microsystems"
+  ],
+  "slug": "satya-nadella",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:MS-Exec-Nadella-Satya-2017-08-31-22_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Brian Smale and Microsoft",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/satya-nadella.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    51,
+    52,
+    208
+  ],
+  "photo": null
+}

@@ -1,0 +1,180 @@
+{
+  "id": 248,
+  "name": "Toyota",
+  "zh": "丰田汽车",
+  "other": [],
+  "hub": "asia",
+  "city": "丰田市",
+  "field": "汽车制造",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把省油技术带上大批量生产线",
+  "story": "卡罗拉让丰田学会如何将一种紧凑车型卖到不同国家。到了普锐斯，难题变成让发动机、电机和电池协同工作，并在普通车主能承受的价格下保证可靠性。将混动系统复制到更多车型，让早期开发投入有机会跨产品分摊。",
+  "refs": [
+    {
+      "title": "FORM 20-F",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202603_final.pdf#page=12"
+    },
+    {
+      "title": "A Partner for Half a Century: Corolla's 50 Year Journey | Toyota Motor Corporation Official…",
+      "url": "https://global.toyota/en/detail/13944261"
+    },
+    {
+      "title": "INTEGRATED REPORT 2025",
+      "url": "https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf#page=15"
+    },
+    {
+      "title": "Toyota Launches the Revolutionary PRIUS Hybrid Passenger Vehicle | Toyota Motor Corporation…",
+      "url": "https://global.toyota/en/detail/7905316/"
+    },
+    {
+      "title": "Akio Toyoda, Chairman of the Board of Directors (Representative Director) | Executives | Pro…",
+      "url": "https://global.toyota/en/company/profile/executives/akio_toyoda.html"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/43951723.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Member of…",
+      "url": "https://global.toyota/en/company/profile/executives/board-of-director/kenta_kon.html"
+    },
+    {
+      "title": "Hyundai Motor Company Appoints José Muñoz as Chief Executive Officer",
+      "url": "https://www.hyundai.com/content/hyundai/worldwide/en/newsroom/detail/0000000867.html"
+    },
+    {
+      "title": "About Kiichiro Toyoda | Toyota Commemorative Museum of Industry and Technology",
+      "url": "https://www.tcmit.org/english/learn/kiichiro-toyoda/"
+    },
+    {
+      "title": "TOYOTA MOTOR CORPORATION GLOBAL WEBSITE | 75 Years of TOYOTA | Part1 Chapter2 Section6 | Ite…",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section6/item6_d.html"
+    },
+    {
+      "title": "Kenta Kon, President, Member of the Board of Directors (Representative Director) | Executive…",
+      "url": "https://global.toyota/en/company/profile/executives/kenta_kon.html"
+    },
+    {
+      "title": "Koji Sato, Vice Chairman | Operating Officers | Executives | Profile | Company | Toyota Moto…",
+      "url": "https://global.toyota/en/company/profile/executives/operating-officer/koji_sato.html"
+    },
+    {
+      "title": "Robyn M. Denholm | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/robyn-m-denholm"
+    },
+    {
+      "title": "TMC Announces Changes to Executive Structure | Corporate | Global Newsroom | Toyota Motor Co…",
+      "url": "https://global.toyota/en/newsroom/corporate/38666519.html"
+    }
+  ],
+  "links": [
+    243,
+    177,
+    113,
+    298,
+    224
+  ],
+  "metric": "截至 2026 年 3 月财年销售收入约 50.68 万亿日元",
+  "cast": [
+    {
+      "slug": "kenta-kon",
+      "kind": "*",
+      "role": "从财务和经营管理岗位走向社长，2026 年接手公司内部经营与执行。"
+    },
+    {
+      "slug": "akio-toyoda",
+      "kind": "*",
+      "role": "前社长、现会长，推动以产品和驾驶体验为中心的经营方式，并参与领导层交接。"
+    },
+    {
+      "slug": "koji-sato",
+      "kind": "+",
+      "role": "曾主持雷克萨斯品牌和丰田汽车经营，2026 年转任副会长，负责跨企业产业事务。"
+    },
+    {
+      "slug": "kiichiro-toyoda",
+      "kind": "!",
+      "role": "带领团队从织机业务跨入汽车制造，推动成立独立的汽车公司。"
+    },
+    {
+      "slug": "jose-munoz",
+      "kind": "-",
+      "role": "在加入日产和现代汽车之前，曾在丰田汽车欧洲公司担任多个管理职务。"
+    },
+    {
+      "slug": "robyn-denholm",
+      "kind": "-",
+      "role": "在丰田澳大利亚公司工作七年，负责财务相关工作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1933",
+      "text": "丰田自动织机制作所设立汽车部，丰田喜一郎带队研制发动机和整车。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1937",
+      "text": "汽车部独立，丰田汽车工业成立。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1938",
+      "text": "举母工厂投产，开始建设批量生产体系，丰田喜一郎提倡准时化生产。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1950",
+      "text": "战后资金紧张和劳资争议促使公司重组，丰田喜一郎辞去社长职务。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "1966",
+      "text": "推出初代卡罗拉，抢占家庭汽车需求快速增长的市场。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "发布普锐斯，将汽油与电力混合动力系统带入批量生产的乘用车。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "丰田章男转任会长，佐藤恒治接任社长。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "截至 3 月底的财年销售收入约 50.68 万亿日元，产品覆盖多种动力路线。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.04",
+      "text": "近健太出任社长兼 CEO，佐藤恒治转任副会长并负责产业协作。",
+      "refs": [
+        6,
+        7,
+        12
+      ]
+    }
+  ]
+}

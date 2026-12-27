@@ -1,0 +1,72 @@
+{
+  "name": "Ray Dalio",
+  "zh": "瑞·达利欧",
+  "hub": "韦斯特波特",
+  "org": "Bridgewater Associates",
+  "orgZh": "桥水基金",
+  "role": "创始人，已完成管理权交接",
+  "field": "宏观投资",
+  "summary": "将增长与通胀变化作为配置线索，区分市场本身带来的回报与主动判断带来的收益。",
+  "education": "1971 年本科毕业，1973 年获哈佛商学院工商管理硕士学位。",
+  "focus": "早年从商品和利率市场入手，先向企业客户提供风险咨询，随后将经济机制研究用于机构资产管理。面对不同资产对增长和通胀的敏感度，他与同事研究怎样让多种宏观环境都对组合有所贡献。交棒后侧重分享经济周期研究与决策方法。",
+  "timeline": [
+    [
+      "1973",
+      "商学院毕业后在华尔街工作。"
+    ],
+    [
+      "1975",
+      "在纽约创办桥水。"
+    ],
+    [
+      "1996",
+      "与同事形成全天候组合的基本框架。"
+    ],
+    [
+      "2022",
+      "历经47年后完成向下一代管理层的交接。"
+    ]
+  ],
+  "works": [
+    [
+      "All Weather",
+      "按资产在经济增长、通胀意外变化时的反应分配风险，降低组合对单一经济环境的依赖。"
+    ],
+    [
+      "《原则》",
+      "将长期积累的个人判断和组织管理经验写成可以讨论、修订的决策规则。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "桥水创始人专页",
+      "url": "https://www.bridgewater.com/our-founder"
+    },
+    {
+      "title": "桥水·全天候策略的起源",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    }
+  ],
+  "photo": null,
+  "slug": "ray-dalio",
+  "credit": {
+    "url": "https://bridgewater.brightspotcdn.com/dims4/default/83e3076/2147483647/strip/true/crop/3150x1654+905+0/resize/1200x630!/quality/90/?url=http%3A%2F%2Fbridgewater-brightspot.s3.us-east-1.amazonaws.com%2F59%2F8f%2Ff9fa5932468bb0b119e1f5741b5a%2F4960x1654-ray-v1.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [
+    {
+      "type": "2018 · 著作",
+      "title": "Principles for Navigating Big Debt Crises",
+      "desc": "比较历史债务危机，按周期阶段整理政策反应、金融机构和借款人之间的相互影响。",
+      "url": "https://www.bridgewater.com/big-debt-crises/principles-for-navigating-big-debt-crises-by-ray-dalio.pdf#page=27",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    37,
+    75
+  ]
+}

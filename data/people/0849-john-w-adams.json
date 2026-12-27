@@ -1,0 +1,96 @@
+{
+  "slug": "john-w-adams",
+  "name": "John W. Adams",
+  "zh": "约翰·亚当斯",
+  "role": "参与创办波士顿投资机构 Adams, Harkness & Hill，经营机构证券研究和经纪业务。",
+  "org": "Adams Harkness",
+  "orgZh": "亚当斯·哈克尼斯",
+  "field": "投资银行",
+  "hub": "波士顿",
+  "summary": "约翰·韦斯顿·亚当斯在波士顿长期经营证券研究与投资银行业务，先后担任研究主管、董事长和 CEO。工作之外，他是钱币史研究者，研究约翰·劳时期的金融危机怎样被当时的纪念章讽刺和记录。",
+  "oids": [
+    127
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "JOHN W. ADAMS RECEIVES HUNTINGTON AWARD HONOR",
+      "url": "https://coinbooks.org/v17/esylum_v17n18a02.html"
+    },
+    {
+      "title": "基金招募文件 · Adams Harkness 历史沿革",
+      "url": "https://www.sec.gov/Archives/edgar/data/315774/000127512505000224/ff05-191.txt"
+    },
+    {
+      "title": "Canaccord Adams Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0600/06008090.pdf#page=7"
+    },
+    {
+      "title": "E-Sylum v29n48, November 30, 2026",
+      "url": "https://www.coinbooks.org/v29/esylum_v29n48.html"
+    },
+    {
+      "title": "CANACCORD CAPITAL INC. TO ACQUIRE",
+      "url": "https://www.canaccordgenuity.com/490a72/globalassets/investor-relations/documents/press-releases-en/2005/13-sep---canaccord-genuity-to-acquire-adams-harkness_sept-13-2005_.pdf#page=1"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston '93 to Deliver Bucknell's 175th Commencement Address",
+      "url": "https://www.bucknell.edu/news/jessica-livingston-93-deliver-bucknells-175th-commencement-address"
+    },
+    {
+      "title": "Canaccord · 2010 财年报告与投行业务更名",
+      "url": "https://www.canaccordgenuity.com/49347c/globalassets/investor-relations/documents/financial-reports-en/2010/2010-annual-report---en.pdf#page=17"
+    }
+  ],
+  "timeline": [
+    [
+      "1957—1959",
+      "先后在普林斯顿和哈佛完成学业。"
+    ],
+    [
+      "1966",
+      "据个人传记记载，在波士顿创业。"
+    ],
+    [
+      "1969",
+      "基金文件以这一年记录合并后机构的形成。"
+    ],
+    [
+      "2006",
+      "Canaccord 完成收购。"
+    ],
+    [
+      "2026",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "证券研究",
+      "在为机构客户服务的投行管理研究与经营团队。"
+    ],
+    [
+      "钱币学",
+      "著述涉及北美早期纪念章、约翰·劳和密西西比金融体系。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究者档案",
+      "title": "商业与钱币史的两条线索",
+      "desc": "记录作者在投资研究、历史学会和钱币出版方面的经历。",
+      "url": "https://coinbooks.org/v17/esylum_v17n18a02.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学文学学士，哈佛大学工商管理硕士。",
+  "headline": "Adams, Harkness & Hill 创办人、钱币史研究者",
+  "direct": 4,
+  "deceased": true
+}

@@ -1,0 +1,110 @@
+{
+  "name": "Yoshua Bengio",
+  "zh": "约书亚·本吉奥",
+  "hub": "蒙特利尔",
+  "org": "Mila",
+  "orgZh": "魁北克人工智能研究院",
+  "role": "Mila 创始人及科学顾问、LawZero 总裁兼科学总监",
+  "field": "人工智能",
+  "summary": "他在蒙特利尔把大学实验室发展为跨校研究机构，并从神经语言模型研究走向 AI 安全研究。",
+  "education": "麦吉尔大学电气工程学士，计算机科学硕士及博士。",
+  "focus": "他在蒙特利尔大学任教，研究表征学习、语言建模与生成模型。Mila 连接魁北克多所大学、学生和企业研究团队。2025 年他推出非营利机构 LawZero，探索以科学理解与可预测性为目标的 AI 系统。他担任 LawZero 总裁兼科学总监，并继续担任 Mila 科学顾问。",
+  "timeline": [
+    [
+      "1993",
+      "加入蒙特利尔大学。"
+    ],
+    [
+      "2003",
+      "发表神经概率语言模型论文。"
+    ],
+    [
+      "2018",
+      "与 Hinton、LeCun 分享图灵奖。"
+    ],
+    [
+      "2025",
+      "发起 LawZero。"
+    ]
+  ],
+  "works": [
+    [
+      "A Neural Probabilistic Language Model",
+      "与合作者研究通过词的分布式表示预测后续词语。"
+    ],
+    [
+      "LawZero",
+      "由他发起的非营利研究团队，关注模型行为、监督与可靠性。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "LawZero｜本吉奥职务及研究方向",
+      "url": "https://lawzero.org/en/team/yoshua-bengio"
+    },
+    {
+      "title": "Mila｜科学总监交接及本吉奥转任科学顾问",
+      "url": "https://mila.quebec/en/news/transition-in-milas-scientific-direction"
+    },
+    {
+      "title": "Yoshua Bengio | Mila",
+      "url": "https://mila.quebec/en/directory/yoshua-bengio?page=0%2C53"
+    },
+    {
+      "title": "维基百科 · 约书亚·本吉奥生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio"
+    }
+  ],
+  "other": [
+    "Université de Montréal",
+    "LawZero"
+  ],
+  "slug": "yoshua-bengio",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Yoshua_Bengio_2019_cropped.jpg",
+    "license": "CC BY 4.0",
+    "by": "Maryse Boyce",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "pic": "portraits/yoshua-bengio.webp",
+  "reading": [
+    {
+      "type": "2015 · 论文",
+      "title": "Show, Attend and Tell",
+      "desc": "展示图像描述模型写出每个词时重点观察的区域，将视觉注意力与语言生成结合。",
+      "url": "https://arxiv.org/abs/1502.03044",
+      "together": []
+    },
+    {
+      "type": "2015 · 综述",
+      "title": "Deep Learning",
+      "desc": "三位作者在《自然》共同梳理深度学习如何让系统从数据中逐层学出表示，涉及图像、语音和语言。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26017442/",
+      "together": [
+        "yann-lecun",
+        "geoffrey-hinton"
+      ]
+    },
+    {
+      "type": "2014 · 预印本",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "desc": "让翻译模型生成每个词时都可以回看原句的不同部分，减少长句压缩成单一向量带来的损失。",
+      "url": "https://arxiv.org/abs/1409.0473",
+      "together": []
+    },
+    {
+      "type": "2012 · 预印本",
+      "title": "Representation Learning: A Review and New Perspectives",
+      "desc": "从特征表达的角度梳理不同学习方法，讨论模型如何分辨观测数据背后的变化因素。",
+      "url": "https://arxiv.org/abs/1206.5538",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    120,
+    121,
+    122
+  ],
+  "photo": null
+}

@@ -1,0 +1,70 @@
+{
+  "name": "David Solomon",
+  "zh": "戴维·所罗门",
+  "hub": "华尔街",
+  "org": "Goldman Sachs",
+  "orgZh": "高盛",
+  "role": "董事长兼首席执行官",
+  "field": "投资银行",
+  "summary": "从企业融资业务起家，历经投行部门、全集团运营和最高管理层三个阶段。",
+  "education": "汉密尔顿学院政治学学士，后担任该校董事会主席。",
+  "focus": "职业早期曾在欧文信托、德崇证券和贝尔斯登工作，以合伙人身份进入高盛。他先管全球融资业务，随后与同事共同领导投资银行部门十余年，负责企业客户的资本需求和交易服务。集团总裁任期结束后接替劳埃德·布兰克费恩。",
+  "timeline": [
+    [
+      "1999",
+      "以合伙人身份加入高盛。"
+    ],
+    [
+      "2006",
+      "开始共同领导投资银行部门，任至2016年底。"
+    ],
+    [
+      "2017",
+      "出任总裁兼首席运营官。"
+    ],
+    [
+      "2018",
+      "接任首席执行官，随后兼任董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "全球融资组",
+      "领导提供融资安排的团队，连接企业筹资需求与资本市场。"
+    ],
+    [
+      "投资银行部门",
+      "从管理一条融资业务线扩大至共同统筹整个投行部门。"
+    ]
+  ],
+  "other": [
+    "Bear Stearns",
+    "Drexel Burnham",
+    "Irving Trust"
+  ],
+  "sources": [
+    {
+      "title": "高盛管理委员会履历",
+      "url": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership/management-committee/david-solomon"
+    },
+    {
+      "title": "高盛大事记·首席执行官任命",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2018-solomon-ceo.html"
+    }
+  ],
+  "photo": null,
+  "slug": "david-solomon",
+  "credit": {
+    "url": "https://www.goldmansachs.com/images/migrated/about-us/people-and-leadership/leadership/management-committee/images/david-solomon-1000x1000.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    124,
+    197,
+    198,
+    199
+  ]
+}

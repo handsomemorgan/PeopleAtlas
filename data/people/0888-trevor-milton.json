@@ -1,0 +1,137 @@
+{
+  "slug": "trevor-milton",
+  "name": "Trevor Milton",
+  "zh": "特雷弗·米尔顿",
+  "role": "创办人、原执行董事长。个人于 2022 年被判有罪，2023 年获刑，2025 年就赦令所列罪名获赦。",
+  "org": "Nikola",
+  "orgZh": "尼古拉汽车",
+  "field": "新能源重卡",
+  "hub": "菲尼克斯",
+  "summary": "米尔顿把重卡、氢气供应和加氢设施放在同一份商业计划里。陪审团审查的是他如何向投资者描述样车、技术和订单。判决后，总统赦令改变了他的个人法律处境，公司的和解及破产资产处置则各按自身程序进行。",
+  "oids": [
+    361
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "美国 SEC · Nikola 创立、公司转换与高管离职时间",
+      "url": "https://www.sec.gov/files/litigation/admin/2021/33-11018.pdf#page=3"
+    },
+    {
+      "title": "Nikola · VectoIQ 合并及重组文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000119312523204013/d515070d424b5.htm"
+    },
+    {
+      "title": "Southern District of New York | Notice To Victims Of The Sentencing Of Former Nikola Motors…",
+      "url": "https://www.justice.gov/usao-sdny/pr/notice-victims-sentencing-former-nikola-motors-ceo-trevor-milton"
+    },
+    {
+      "title": "Southern District of New York | Trevor Milton Sentenced To Four Years In Prison For Securiti…",
+      "url": "https://www.justice.gov/usao-sdny/pr/trevor-milton-sentenced-four-years-prison-securities-fraud-scheme"
+    },
+    {
+      "title": "美国司法部 · 2025 年 3 月 27 日特雷弗·米尔顿赦免令",
+      "url": "https://www.justice.gov/pardon/media/1395001/dl#page=1"
+    },
+    {
+      "title": "Nikola Corporation to Pay $125 Million to Resolve Fraud Charges",
+      "url": "https://www.sec.gov/newsroom/press-releases/2021-267"
+    },
+    {
+      "title": "Nikola · 2023 年 8 月总裁及 CEO 变更",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128923000198/prospectussupplementno6233.htm"
+    },
+    {
+      "title": "Nikola · 2023 年氢燃料电池重卡产量与批发交付量",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128924000002/pressreleaseofnikolacorpor.htm"
+    },
+    {
+      "title": "Nikola · 2024 财年报告及破产申请",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128925000065/nkla-20241231.htm"
+    },
+    {
+      "title": "Office of the Pardon Attorney | Clemency Grants by President Donald J. Trump (2025-Present)",
+      "url": "https://www.justice.gov/index.php/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    },
+    {
+      "title": "Lucid · 2025 年第二季度报告中的亚利桑那州资产收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000181121025000007/lcid-20250630.htm"
+    },
+    {
+      "title": "Nikola 清算信托 · 计划确认与生效日期",
+      "url": "https://document.epiq11.com/document/getdocumentsbydocket/?docketId=1257735&docketNumber=1673&projectCode=NKL&source=DM#page=1"
+    },
+    {
+      "title": "Nikola · 2020 年年报及吉尔斯基任职记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128921000058/nkla-20201231.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2015",
+      "创办 Bluegentech，担任公司负责人。"
+    ],
+    [
+      "2017.07",
+      "公司采用 Nikola 名称。"
+    ],
+    [
+      "2020.06",
+      "业务与 VectoIQ 合并，米尔顿任上市公司执行董事长。"
+    ],
+    [
+      "2020.09.20",
+      "辞去董事职务。"
+    ],
+    [
+      "2022.10",
+      "在联邦刑事案中被判有罪。"
+    ],
+    [
+      "2023.12.18",
+      "获刑四年。"
+    ],
+    [
+      "2025.03.27",
+      "就赦令列明的联邦罪名获总统全面赦免。"
+    ]
+  ],
+  "works": [
+    [
+      "重卡商业计划",
+      "在车辆之外提出建设加氢网络。"
+    ],
+    [
+      "原型车展示",
+      "Nikola One 是否具有实际行驶能力，成为检方举证的一项重点。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 刑事量刑",
+      "title": "原型车展示与投资者陈述",
+      "desc": "纽约南区联邦检察官办公室对庭审证据与刑罚的说明。",
+      "url": "https://www.justice.gov/usao-sdny/pr/trevor-milton-sentenced-four-years-prison-securities-fraud-scheme",
+      "together": []
+    },
+    {
+      "type": "2025 · 赦免文件",
+      "title": "3 月 27 日的赦令",
+      "desc": "按文书核对获得赦免的个人、案号和罪名。",
+      "url": "https://www.justice.gov/pardon/media/1395001/dl#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "新能源重卡、公司披露",
+  "headline": "Nikola 创办人、原执行董事长",
+  "direct": 6,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Trevor_Milton_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Miljøstiftelsen ZERO"
+  },
+  "pic": "portraits/trevor-milton.jpg"
+}

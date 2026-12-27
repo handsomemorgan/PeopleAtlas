@@ -1,0 +1,105 @@
+{
+  "id": 161,
+  "name": "Zip2",
+  "zh": "城市信息软件",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "本地信息",
+  "state": "并入",
+  "until": "1999",
+  "dead": false,
+  "changed": true,
+  "title": "地方报纸第一次把黄页搬进地图",
+  "story": "早期商家并不急于购买自己的网站，报社却已有本地广告客户。Zip2 从逐家拜访商户转向给报社提供城市指南软件，把地址、地图、路线和分类广告做成一个服务。康柏希望用这套内容补齐旗下搜索门户的本地入口。",
+  "refs": [
+    {
+      "title": "Zip2",
+      "url": "https://en.wikipedia.org/wiki/Zip2"
+    },
+    {
+      "title": "Compaq Buys Software Firm Zip2 - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-1999-feb-17-fi-8808-story.html"
+    },
+    {
+      "title": "Compaq Computer Corp.",
+      "url": "https://www.sec.gov/Archives/edgar/data/714154/000091205700008116/0000912057-00-008116-d2.pdf#page=39"
+    },
+    {
+      "title": "Starting Zip2 — The Book of Elon Musk",
+      "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/starting-zip2"
+    },
+    {
+      "title": "New York Times Gets into City Guide Game | WIRED",
+      "url": "https://www.wired.com/1997/10/new-york-times-gets-into-city-guide-game/"
+    },
+    {
+      "title": "CitySearching for Profits | WIRED",
+      "url": "https://www.wired.com/1998/08/citysearching-for-profits/"
+    }
+  ],
+  "links": [
+    47,
+    162,
+    78,
+    210
+  ],
+  "metric": "1999 年收购对价 · 3.41 亿美元",
+  "cast": [
+    {
+      "slug": "elon-musk",
+      "kind": "^",
+      "role": "联合创始人，编写早期目录、地图及网站软件，出售后转向互联网金融。"
+    },
+    {
+      "slug": "kimbal-musk",
+      "kind": "^",
+      "role": "联合创始人，负责早期商户销售与商务拓展。"
+    },
+    {
+      "slug": "greg-kouri",
+      "kind": "!",
+      "role": "早期创业伙伴及出资人，参与搭建公司，后来又支持 X.com。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995.11",
+      "text": "马斯克兄弟和格雷格·库里在帕洛阿尔托创办 Global Link Information Network。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1996",
+      "text": "引入风险投资并使用 Zip2 名称，转向为出版商提供本地目录。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1997.10",
+      "text": "《纽约时报》筹建基于 Zip2 技术的城市指南，计划把报纸上的餐饮评论、当地商户目录、分类广告和实用信息放进同一网站。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "与 CitySearch 讨论合并，双方最终放弃交易。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "康柏完成收购，披露对价合计约 3.41 亿美元，其中 3.07 亿为现金，随后将其纳入 AltaVista 相关业务安排。",
+      "refs": [
+        2,
+        3
+      ]
+    }
+  ]
+}

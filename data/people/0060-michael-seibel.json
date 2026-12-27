@@ -1,0 +1,68 @@
+{
+  "name": "Michael Seibel",
+  "zh": "迈克尔·塞贝尔",
+  "hub": "硅谷",
+  "org": "Y Combinator",
+  "orgZh": "YC",
+  "role": "荣誉合伙人、前加速器负责人",
+  "field": "风险投资",
+  "summary": "从网络直播和移动视频创业转向创业教育，常以最小可行产品讲解如何验证需求。",
+  "education": "2005 年获耶鲁大学政治学学士学位。",
+  "focus": "曾共同创办 Justin.tv 和 Socialcam，均担任首席执行官。前者后来在埃米特·希尔领导下演变为 Twitch。加入 YC 后负责创业辅导及加速器管理。2025 年 YC 专项公告明确其转任荣誉合伙人，退出日常批次管理。",
+  "timeline": [
+    [
+      "2012",
+      "Socialcam 被 Autodesk 收购。"
+    ],
+    [
+      "2014",
+      "加入 YC。"
+    ],
+    [
+      "2025",
+      "3月宣布转任荣誉合伙人。"
+    ]
+  ],
+  "works": [
+    [
+      "Socialcam",
+      "移动视频应用以6000万美元出售给 Autodesk。"
+    ],
+    [
+      "最小可行产品课程",
+      "帮助团队缩小开发范围，通过用户使用情况验证创业设想。"
+    ]
+  ],
+  "other": [
+    "Justin.tv",
+    "Socialcam"
+  ],
+  "sources": [
+    {
+      "title": "YC个人档案",
+      "url": "https://www.ycombinator.com/people/michael-seibel"
+    },
+    {
+      "title": "YC荣誉合伙人交接公告",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus"
+    },
+    {
+      "title": "本人谈加入YC十年",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-group-partner/"
+    }
+  ],
+  "photo": null,
+  "slug": "michael-seibel",
+  "credit": {
+    "url": "https://bookface-images.s3.amazonaws.com/avatars/93d828e318fc0b066b0b8f1d92d381465d9c5e79.jpg?1695927944",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    16,
+    131,
+    132
+  ]
+}

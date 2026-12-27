@@ -1,0 +1,125 @@
+{
+  "id": 261,
+  "name": "Liberty Reserve",
+  "zh": "自由储备",
+  "other": [],
+  "hub": "abyss",
+  "city": "哥斯达黎加",
+  "field": "非法资金转移",
+  "state": "查封",
+  "until": "2013",
+  "dead": true,
+  "changed": false,
+  "title": "支付网络为何被整体关停",
+  "story": "Liberty Reserve 建立跨境数字货币服务。法院材料显示，经营者明知服务被用于转移犯罪所得，仍维持相关业务。美国检方追究经营者的洗钱责任，多国同期查封相关账户及资产。账户数、交易总额和司法认定的犯罪所得各有不同口径。",
+  "refs": [
+    {
+      "title": "Southern District of New York | Liberty Reserve Founder Arthur Budovsky Sentenced In Manhatt…",
+      "url": "https://www.justice.gov/usao-sdny/pr/liberty-reserve-founder-arthur-budovsky-sentenced-manhattan-federal-court-20-years"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Sentenced to 20 Years For Laundering Hund…",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-sentenced-20-years-laundering-hundreds-millions-dollars"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Liberty Reserve Pleads Guilty To Money Launder…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    },
+    {
+      "title": "Digital Currency Firm Co-founder Gets 10 Years in Prison in Cash-Laundering Case",
+      "url": "https://www.entrepreneur.com/business-news/digital-currency-firm-co-founder-gets-10-years-in-prison-in/275803"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Extradited from Spain",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-extradited-spain"
+    },
+    {
+      "title": "Office of Public Affairs | Co-founder of Liberty Reserve Pleads Guilty to Money Laundering i…",
+      "url": "https://www.justice.gov/archives/opa/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    }
+  ],
+  "links": [
+    263,
+    260,
+    367,
+    368
+  ],
+  "metric": "截至 2013 年 5 月 · 逾 550 万个账户",
+  "cast": [
+    {
+      "slug": "arthur-budovsky",
+      "kind": "^",
+      "role": "创始人，主导在哥斯达黎加经营的数字货币服务。2016 年就洗钱共谋认罪并获刑。"
+    },
+    {
+      "slug": "vladimir-kats",
+      "kind": "^",
+      "role": "联合创始人，2013 年就参与洗钱和无牌汇款业务认罪。"
+    },
+    {
+      "slug": "preet-bharara",
+      "kind": "?",
+      "role": "时任纽约南区联邦检察官，其办公室起诉了两位创始人并公布处理结果。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2001前后",
+      "text": "两位创始人在纽约开始筹划该业务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2005年底",
+      "text": "支付系统开始运作。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "阿瑟·布多夫斯基等人在哥斯达黎加发展 Liberty Reserve 数字货币服务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2013.05",
+      "text": "国际执法行动关闭服务，检方公布起诉和资产扣押安排。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2013.10",
+      "text": "美国司法部 10 月 31 日通报，联合创始人弗拉基米尔·卡茨就共谋洗钱及经营无牌汇款业务等认罪。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014.10",
+      "text": "布多夫斯基从西班牙被引渡至美国。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "布多夫斯基在纽约联邦法院认罪，5 月被判 20 年监禁。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2016.05",
+      "text": "卡茨被判十年监禁，并被要求交出 650 万美元。",
+      "refs": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "fusajiro-yamauchi",
+  "name": "Fusajiro Yamauchi",
+  "zh": "山内房治郎",
+  "role": "以京都花札制造和销售开创家业。",
+  "org": "Nintendo",
+  "orgZh": "任天堂",
+  "field": "游戏与互动娱乐",
+  "hub": "京都",
+  "summary": "山内房治郎在京都手工制作花札。市场需求超过一人能完成的数量后，他开始雇用帮手，并把产品扩展到西式扑克牌。如今的任天堂把这家京都纸牌作坊视为企业的起点。",
+  "oids": [
+    246
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Fusajiro Yamauchi",
+      "url": "https://www.japansocietyboston.org/post/fusajiro-yamauchi"
+    },
+    {
+      "title": "会社情報：会社の沿革",
+      "url": "https://www.nintendo.co.jp/corporate/history/index.html"
+    },
+    {
+      "title": "任天堂の歴史と美学が詰まった旧本社ビルがホテルに。“中興の祖”山内溥の孫に聞く、創業家の使命 | Business Insider Japan",
+      "url": "https://www.businessinsider.jp/article/253801/"
+    },
+    {
+      "title": "Corporate Information : Company Profile",
+      "url": "https://www.nintendo.co.jp/corporate/en/outline/index.html"
+    },
+    {
+      "title": "History of Nintendo",
+      "url": "https://www.nintendo.co.jp/kessan/annual0503e.pdf#page=31"
+    },
+    {
+      "title": "Corporate Information : Company History",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html?hl=tr-TR"
+    },
+    {
+      "title": "Nintendo video game pioneer Hiroshi Yamauchi dies at 85",
+      "url": "https://www.yahoo.com/news/nintendo-video-game-pioneer-hiroshi-yamauchi-dies-85-105422116--finance.html"
+    },
+    {
+      "title": "Corporate Information : Directors/Executive Officers",
+      "url": "https://www.nintendo.co.jp/corporate/en/officer/index.html"
+    },
+    {
+      "title": "About Nintendo: Creating smiles for generations",
+      "url": "https://www.nintendo.com/us/about/"
+    },
+    {
+      "title": "News Release : Jun. 11, 2025 \"Nintendo Switch 2 Sells Over 3.5 Million Units Worldwide in Fi…",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2025/250611.html"
+    },
+    {
+      "title": "Proposal No. 2: Election of Nine Directors (Excluding Directors Who Are Audit and Supervisor…",
+      "url": "https://www.nintendo.co.jp/ir/pdf/2026/convocation_notice2606e.pdf#page=6"
+    },
+    {
+      "title": "MIYAMOTO Shigeru - 文化庁メディア芸術祭 - JAPAN MEDIA ARTS FESTIVAL",
+      "url": "https://www.bunka.go.jp/j-mediaarts-festival/award/profile/miyamoto-shigeru/index.html"
+    },
+    {
+      "title": "任天堂 · 主机和软件累计销量",
+      "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1859",
+      "出生于京都。"
+    ],
+    [
+      "1889",
+      "在京都下京区开始制作花札。"
+    ],
+    [
+      "1902",
+      "着手生产西式扑克牌。"
+    ],
+    [
+      "1907",
+      "为应对需求增长扩大制作团队。"
+    ],
+    [
+      "1929",
+      "退出经营，家业交给山内积良。"
+    ],
+    [
+      "1940",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "纸牌制造",
+      "从印刷到裱贴等工序都要适合反复使用和洗牌，商品质量依赖稳定的材料与手工制作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "商业史 · 波士顿日本协会",
+      "title": "Fusajiro Yamauchi",
+      "desc": "从手工纸牌的制作工序读到家业交接。",
+      "url": "https://www.japansocietyboston.org/post/fusajiro-yamauchi",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "任天堂创办人、花札制造者",
+  "direct": 3,
+  "deceased": true
+}

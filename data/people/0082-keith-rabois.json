@@ -1,0 +1,76 @@
+{
+  "name": "Keith Rabois",
+  "zh": "基思·拉博伊斯",
+  "hub": "硅谷",
+  "org": "Khosla Ventures",
+  "orgZh": "科斯拉创投",
+  "role": "董事总经理、Opendoor联合创始人",
+  "field": "风险投资",
+  "summary": "在支付、职业社交和企业服务领域担任运营高管后，主导 DoorDash、Affirm 等公司的早期机构投资。",
+  "education": "斯坦福大学政治学学士，哈佛大学法律博士。",
+  "focus": "早年从事诉讼法律工作，之后在 PayPal 负责业务拓展与公共事务，在 LinkedIn 和 Square 担任高管。投资方面，他曾在 Founders Fund 主导投资 Ramp 等项目，在科斯拉创投参与多家创业公司的首轮机构融资。",
+  "timeline": [
+    [
+      "2012",
+      "开始担任 Reddit 董事，任至2019年。"
+    ],
+    [
+      "2025",
+      "以联合创始人身份重返 Opendoor 董事会。"
+    ],
+    [
+      "2026",
+      "公司股东文件将他列为董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "DoorDash、Affirm 与 Faire",
+      "科斯拉创投将其列为上述公司的首轮机构投资负责人。"
+    ],
+    [
+      "Opendoor",
+      "共同创办线上住宅交易公司，后重新参与董事会治理。"
+    ]
+  ],
+  "other": [
+    "PayPal",
+    "LinkedIn",
+    "Square",
+    "Founders Fund",
+    "Opendoor"
+  ],
+  "sources": [
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "Opendoor创始人重返董事会公告",
+      "url": "https://investor.opendoor.com/news-releases/news-release-details/opendoor-names-kaz-nejatian-ceo-founders-rabois-and-wu-rejoin"
+    },
+    {
+      "title": "Opendoor股东大会委托书",
+      "url": "https://investor.opendoor.com/static-files/9fa693ac-8da7-499d-9313-49691513011b#page=24"
+    }
+  ],
+  "photo": null,
+  "slug": "keith-rabois",
+  "credit": {
+    "url": "https://cdn.prod.website-files.com/675c812bdbda0c0936ed3866/6764c9207aca189b5e169f52_20231211_Khosla510-3-1-scaled.avif",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    95,
+    79,
+    171,
+    187,
+    129,
+    173,
+    203,
+    106
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "brian-farrell",
+  "name": "Brian Farrell",
+  "zh": "布赖恩·法雷尔",
+  "role": "参与二代平台管理，因共谋分销受管制物质在美国获刑。",
+  "org": "Silk Road 2.0",
+  "orgZh": "丝绸之路二代",
+  "field": "非法交易平台",
+  "hub": "英国与美国",
+  "summary": "布赖恩·法雷尔参与 Silk Road 二代平台的日常管理与论坛事务。美国检方针对他在平台经营中的分工提起诉讼。他在西雅图因共谋分销受管制物质获刑，与英国方面针对怀特的案件分别处理。",
+  "oids": [
+    262
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Western District of Washington | Key Player In ‘Silk Road 2.0’ Arrested in Bellevue",
+      "url": "https://www.justice.gov/usao-wdwa/pr/key-player-silk-road-20-arrested-bellevue"
+    },
+    {
+      "title": "Western District of Washington | Key Player in ‘Silk Road 2.0’ Sentenced to Eight Years in P…",
+      "url": "https://www.justice.gov/usao-wdwa/pr/key-player-silk-road-20-sentenced-eight-years-prison"
+    },
+    {
+      "title": "Silk Road 2.0’s ‘DoctorClu’ pleads guilty to drug charge | brief | SC Media",
+      "url": "https://www.scworld.com/brief/silk-road-2-0s-doctorclu-pleads-guilty-to-drug-charge"
+    },
+    {
+      "title": "U.S. Attorney's Office - U.S. Department of Justice",
+      "url": "https://www.justice.gov/archive/usao/nys/pressreleases/November14/BlakeBenthallArrestPR.php"
+    },
+    {
+      "title": "Office of Public Affairs | More than 400 .Onion Addresses, Including Dozens of 'Dark Market'…",
+      "url": "https://www.justice.gov/archives/opa/pr/more-400-onion-addresses-including-dozens-dark-market-sites-targeted-part-global-enforcement"
+    },
+    {
+      "title": "University dropout who was the 'guiding mind' behind Silk Road drugs site is jailed for five…",
+      "url": "https://www.itv.com/news/granada/2019-04-12/university-dropout-who-was-the-guiding-mind-behind-silk-road-drugs-site-is-jailed-for-five-years"
+    },
+    {
+      "title": "UK man jailed for being 'guiding mind' behind Silk Road drugs site | Silk Road | The Guardian",
+      "url": "https://www.theguardian.com/technology/2019/apr/12/uk-man-jailed-guiding-mind-behind-silk-road-drugs-site-dark-web"
+    },
+    {
+      "title": "Notorious 'Silk Road' drug dealer ordered to give up almost £500k in ill-gotten gains | ITV…",
+      "url": "https://www.itv.com/news/granada/2021-11-02/notorious-silk-road-drug-dealer-ordered-to-give-up-ill-gotten-gains"
+    },
+    {
+      "title": "Southern District of New York | Operator Of “Silk Road 2.0” Website Charged In Manhattan Fed…",
+      "url": "https://www.justice.gov/usao-sdny/pr/operator-silk-road-20-website-charged-manhattan-federal-court"
+    },
+    {
+      "title": "英国皇家检控署 · 涉案财产在扣押后被盗的独立案件",
+      "url": "https://www.cps.gov.uk/cps/news/ex-nca-officer-jailed-theft-50-bitcoin-now-worth-ps44m-during-investigation-crime-dark-web"
+    }
+  ],
+  "timeline": [
+    [
+      "2014.07",
+      "美国国土安全调查人员开始关注他在平台中的活动。"
+    ],
+    [
+      "2014.11",
+      "国际联合执法查封平台。"
+    ],
+    [
+      "2015.01",
+      "在美国华盛顿州被捕。"
+    ],
+    [
+      "2016.06",
+      "西雅图联邦法院判处八年监禁，另加四年监督释放。"
+    ]
+  ],
+  "works": [
+    [
+      "案件分工",
+      "美国法院审查具体管理职责和参与交易的证据，认定其承担的刑事责任。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 量刑记录",
+      "title": "美国诉布赖恩·法雷尔",
+      "desc": "美国华盛顿西区联邦检察官办公室说明案件事实和刑罚。",
+      "url": "https://www.justice.gov/usao-wdwa/pr/key-player-silk-road-20-sentenced-eight-years-prison",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Silk Road 二代前管理人员",
+  "direct": 3
+}

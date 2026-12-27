@@ -1,0 +1,149 @@
+{
+  "id": 97,
+  "name": "Renaissance Technologies",
+  "zh": "文艺复兴科技",
+  "other": [],
+  "hub": "street",
+  "city": "东塞托基特",
+  "field": "量化投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让同一套研究流程反复检验判断",
+  "story": "西蒙斯把数学系里合作解题的方式带到金融市场，雇用擅长处理噪声和大规模数据的研究者。团队用历史记录寻找可重复的微小关系，再把执行成本和风险放入检验。策略容量有限，旗舰基金后来主要管理内部资金，不能用其结果代替面向外部客户的产品。",
+  "refs": [
+    {
+      "title": "Renaissance Technologies",
+      "url": "https://en.wikipedia.org/wiki/Renaissance_Technologies"
+    },
+    {
+      "title": "《征服市场的人》· 文艺复兴关键年表",
+      "url": "https://cdn.penguin.co.uk/dam-assets/books/9780241309735/9780241309735-sample.pdf#page=12"
+    },
+    {
+      "title": "The performance of Renaissance Technol",
+      "url": "https://www.cornell-capital.com/uploads/papers/medallion-fund.pdf#page=2"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Simons Foundation Co-Founder, Mathematician and Investor Jim Simons Dies at 86 – Simons Foun…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86/"
+    },
+    {
+      "title": "Abuse of Structured Financial Products: Misusing Basket Options to Avoid Taxes and Leverage…",
+      "url": "https://www.hsgac.senate.gov/subcommittees/investigations/hearings/abuse-of-structured-financial-products-misusing-basket-options-to-avoid-taxes-and-leverage-limits/"
+    },
+    {
+      "title": "Renaissance executives agree to pay around $7 billion to settle tax dispute with IRS -source…",
+      "url": "https://wtaq.com/2021/09/02/renaissance-executives-agree-to-pay-around-7-billion-to-settle-tax-dispute-with-irs-source/"
+    }
+  ],
+  "links": [
+    98,
+    99,
+    17,
+    311,
+    174,
+    322,
+    37,
+    310,
+    342,
+    119
+  ],
+  "metric": "1988 年 · Medallion 基金成立",
+  "cast": [
+    {
+      "slug": "jim-simons",
+      "kind": "!",
+      "role": "创始人，以数学研究和统计建模组织投资团队，离开经营岗位后将精力转向基础科学资助。"
+    },
+    {
+      "slug": "peter-brown",
+      "kind": "*",
+      "role": "从 IBM 语音识别研究转向量化交易，接任投资机构 CEO。"
+    },
+    {
+      "slug": "robert-mercer",
+      "kind": "^",
+      "role": "曾研究统计语言模型，与布朗一起推动自动化交易并任联席 CEO。"
+    },
+    {
+      "slug": "elwyn-berlekamp",
+      "kind": "!",
+      "role": "数学家，在 Medallion 初期推动以更短周期的统计研究调整交易方法。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1978",
+      "text": "西蒙斯离开石溪大学，创办 Monemetrics。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "1982",
+      "text": "更名 Renaissance Technologies。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "推出 Medallion，早期团队研究商品及金融市场价格变化。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "西蒙斯重新接管公司与基金，扩大系统交易研究。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "来自 IBM 的彼得·布朗和罗伯特·默瑟加入，带来统计语言研究经验。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2010",
+      "text": "西蒙斯卸任 CEO，布朗与默瑟共同接班。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "2014.07.22",
+      "text": "美国参议院小组委员会就一篮子期权的税务和杠杆处理举行听证。文艺复兴的财务及合规负责人代表公司出席。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "默瑟宣布卸任联席 CEO，布朗成为主要经营负责人。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2021.09",
+      "text": "路透报道，部分现任和前任高管就 Medallion 在 2005 至 2015 年间若干期权交易的税务处理，与美国国税局达成和解安排。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

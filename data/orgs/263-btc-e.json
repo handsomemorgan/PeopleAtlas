@@ -1,0 +1,122 @@
+{
+  "id": 263,
+  "name": "BTC-e",
+  "zh": "BTC-e 交易平台",
+  "other": [],
+  "hub": "abyss",
+  "city": "跨国案件",
+  "field": "数字资产",
+  "state": "查封",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "跨国清算与个人案件的不同终点",
+  "story": "这家数字资产交易平台在多地拥有用户。美国检方指其缺乏所需的登记和反洗钱控制。平台被关闭多年后，涉案人员的美国诉讼仍在变化。既要保留认罪记录，也要追踪撤案等后续司法处理。",
+  "refs": [
+    {
+      "title": "Office of Public Affairs | BTC-e Operator Pleads Guilty to Money Laundering Conspiracy",
+      "url": "https://www.justice.gov/archives/opa/pr/btc-e-operator-pleads-guilty-money-laundering-conspiracy"
+    },
+    {
+      "title": "Northern District of California | BTC-e Operator Pleads Guilty To Money Laundering Conspiracy",
+      "url": "https://www.justice.gov/usao-ndca/pr/btc-e-operator-pleads-guilty-money-laundering-conspiracy"
+    },
+    {
+      "title": "Case 3:22-cr-00256-SI",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_22-cr-00256/pdf/USCOURTS-cand-3_22-cr-00256-4.pdf#page=1"
+    },
+    {
+      "title": "Northern District of California | Foreign National Charged For International Money Launderin…",
+      "url": "https://www.justice.gov/usao-ndca/pr/foreign-national-charged-international-money-laundering-conspiracy-and-role-operation"
+    },
+    {
+      "title": "Case 3:22-cr-00256-SI",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_22-cr-00256/pdf/USCOURTS-cand-3_22-cr-00256-8.pdf#page=1"
+    },
+    {
+      "title": "US trial of alleged BTC-e operator delayed again, until early 2027 | MLex | Specialist news…",
+      "url": "https://www.law360.com/mlex/data-privacy-security/articles/2543159/us-trial-of-alleged-btc-e-operator-delayed-again-until-early-2027"
+    },
+    {
+      "title": "Office of Public Affairs | Alleged Russian Cryptocurrency Money Launderer Extradited to Unit…",
+      "url": "https://www.justice.gov/archives/opa/pr/alleged-russian-cryptocurrency-money-launderer-extradited-united-states"
+    },
+    {
+      "title": "Northern District of California | Russian National And Bitcoin Exchange Charged In 21-Count…",
+      "url": "https://www.justice.gov/usao-ndca/pr/russian-national-and-bitcoin-exchange-charged-21-count-indictment-operating-alleged"
+    }
+  ],
+  "links": [
+    261,
+    260,
+    308,
+    253,
+    368
+  ],
+  "metric": "2011 至 2017 年 · 美方披露处理交易总额逾 90 亿美元",
+  "cast": [
+    {
+      "slug": "alexander-vinnik",
+      "kind": "^",
+      "role": "曾参与平台经营。2024 年的认罪和 2025 年的撤案应一并阅读。"
+    },
+    {
+      "slug": "aliaksandr-klimenka",
+      "kind": "?",
+      "role": "被美国检方另案起诉。其案件裁定记载了温尼克案的后续程序，二人法律结果分别处理。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2011",
+      "text": "平台开始提供数字资产兑换服务。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "执法机关关停交易平台。亚历山大·温尼克在希腊被捕。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "温尼克被引渡至美国，进入联邦法院程序。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023.12",
+      "text": "另一被告克利缅卡在拉脱维亚被捕，次年在美国首次出庭。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024.05",
+      "text": "美国司法部公布温尼克就共谋洗钱认罪。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "加州北区联邦法院在另一被告的裁定中记载，美国政府为换囚申请撤销温尼克的案件，他被送回俄罗斯。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "据法庭报道，克利缅卡案审判推迟至 2027 年二月。其个人案件尚未有定罪结论。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Greg Jensen",
+  "zh": "格雷格·詹森",
+  "hub": "韦斯特波特",
+  "org": "Bridgewater Associates",
+  "orgZh": "桥水基金",
+  "role": "投资管理负责人，董事",
+  "field": "宏观投资",
+  "summary": "既负责桥水主动宏观策略，也带队研究如何让机器学习参与投资判断。",
+  "education": "1996 年毕业于达特茅斯学院，学习经济学和应用数学。",
+  "focus": "大学毕业后即加入桥水，参与构建用经济研究指导投资的流程。桥水官网将其职衔列为 Managing Chief Investment Officer，分管负责纯阿尔法策略的团队和人工智能研究团队，并参与培养投资人才。",
+  "timeline": [
+    [
+      "1996",
+      "加入桥水，参与早期资产配置研究。"
+    ],
+    [
+      "2010–2012",
+      "连续三年入选《财富》40岁以下商界精英榜。"
+    ],
+    [
+      "2023",
+      "因在投资中研究人工智能入选商业内幕 AI 100。"
+    ]
+  ],
+  "works": [
+    [
+      "Pure Alpha",
+      "统筹将宏观经济研究转为主动交易的团队，力求区分判断带来的回报和被动市场风险。"
+    ],
+    [
+      "AIA Labs",
+      "在桥水内部探索人工智能和机器学习用于市场研究的方法。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "桥水·格雷格·詹森履历",
+      "url": "https://www.bridgewater.com/leadership/greg-jensen/"
+    },
+    {
+      "title": "桥水·全天候策略的起源",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    }
+  ],
+  "photo": null,
+  "slug": "greg-jensen",
+  "credit": {
+    "url": "https://bridgewater.brightspotcdn.com/dims4/default/b476433/2147483647/strip/true/crop/2098x2592+183+0/resize/560x692!/quality/90/?url=http%3A%2F%2Fbridgewater-brightspot.s3.us-east-1.amazonaws.com%2Fdf%2Fed%2F05e3553943bda857d2a6e1deaf34%2Fgreg-1x1-thumb.png",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    37
+  ]
+}

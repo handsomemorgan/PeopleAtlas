@@ -1,0 +1,98 @@
+{
+  "slug": "mathias-ortmann",
+  "name": "Mathias Ortmann",
+  "zh": "马蒂亚斯·奥特曼",
+  "role": "联合创始人及技术负责人，在新西兰认罪并于 2023 年获刑。",
+  "org": "Megaupload",
+  "orgZh": "文件寄存平台 Megaupload",
+  "field": "网络存储",
+  "hub": "香港",
+  "summary": "奥特曼作为联合创始人和技术主管参与了 Megaupload 的运营。他起初与其他被告一同处理美国的引渡请求，后来选择在新西兰受审，承认当地的相关罪名。",
+  "oids": [
+    366
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Police acknowledge sentencing in MegaUpload case | New Zealand Police",
+      "url": "https://www.police.govt.nz/news/release/police-acknowledge-sentencing-megaupload-case"
+    },
+    {
+      "title": "美国司法部 · Megaupload 案起诉及多国执法公告",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-charges-leaders-megaupload-widespread-online-copyright-infringement"
+    },
+    {
+      "title": "Megaupload Pair Plead Guilty, Kim Dotcom Turns Anger on Former Friends * TorrentFreak",
+      "url": "https://torrentfreak.com/megaupload-pair-plead-guilty-kim-dotcom-turns-anger-on-former-friends-220622/"
+    },
+    {
+      "title": "4 NOVEMBER 2020",
+      "url": "https://www.courtsofnz.govt.nz/assets/cases/2020/MR-2020-NZSC-120.pdf#page=1"
+    },
+    {
+      "title": "新西兰高等法院 · Dotcom 诉司法部长，2025 年司法审查裁判",
+      "url": "https://www.justice.govt.nz/jdo_documents/workspace___SpacesStore_5c0b7ad6_c95f_4ee2_998d_05b818ac17a3.pdf"
+    },
+    {
+      "title": "Kim Dotcom loses latest appeal against extradition to US from New Zealand By Reuters",
+      "url": "https://www.investing.com/news/world-news/kim-dotcom-loses-latest-appeal-against-extradition-to-us-from-new-zealand-4769520"
+    },
+    {
+      "title": "新西兰律师协会 · 2026 年 7 月上诉法院裁判摘要",
+      "url": "https://www.lawsociety.org.nz/professional-practice/courts-roundup/courts-roundup-2-july-8-july-2026/"
+    },
+    {
+      "title": "新西兰最高法院 · SC 81/2026 民事上诉许可申请",
+      "url": "https://www.courtsofnz.govt.nz/cases/kim-dotcom-v-minister-of-justice-and-commissioner-of-police"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "参与创建文件寄存业务。"
+    ],
+    [
+      "2012.01",
+      "美国公布起诉文件，他在新西兰被捕。"
+    ],
+    [
+      "2020.11",
+      "新西兰最高法院就引渡资格等问题作出裁判。"
+    ],
+    [
+      "2022.06",
+      "在新西兰认罪。"
+    ],
+    [
+      "2023.06.15",
+      "奥克兰高等法院判处两年七个月监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "技术管理",
+      "作为技术主管负责线上存储业务。"
+    ],
+    [
+      "本地刑事案",
+      "与范德科尔克共同在新西兰受审，两人的刑罚分别裁定。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 司法摘要",
+      "title": "新西兰最高法院对引渡资格的说明",
+      "desc": "追溯多人案件在发生分流前的法律争点。",
+      "url": "https://www.courtsofnz.govt.nz/assets/cases/2020/MR-2020-NZSC-120.pdf#page=1",
+      "together": [
+        "kim-dotcom",
+        "bram-van-der-kolk"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "互联网服务、版权责任",
+  "headline": "Megaupload 联合创始人、原技术主管",
+  "direct": 4
+}

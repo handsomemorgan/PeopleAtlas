@@ -1,0 +1,222 @@
+{
+  "slug": "greg-becker",
+  "name": "Greg Becker",
+  "zh": "格雷格·贝克尔",
+  "role": "原集团 CEO，主导科技银行的扩张，在 2023 年接管时离任。",
+  "org": "Silicon Valley Bank",
+  "orgZh": "硅谷银行",
+  "field": "商业银行",
+  "hub": "圣克拉拉",
+  "summary": "贝克尔从北加州的科技企业信贷做起，带过风投客户团队，2011 年升任硅谷银行 CEO。存款快速增长时，银行把大量资金投向期限较长的证券。美联储事后指出，管理层和董事会没有有效管理利率和流动性风险，监管纠偏也太慢。",
+  "oids": [
+    320,
+    315
+  ],
+  "other": [
+    "Federal Reserve"
+  ],
+  "sources": [
+    {
+      "title": "硅谷银行 8-K · 贝克尔接任首席执行官",
+      "url": "https://www.sec.gov/Archives/edgar/data/719739/000119312511011044/d8k.htm"
+    },
+    {
+      "title": "Leadership and Membership Announcements for the Federal Reserve Bank of San Francisco’s Boar…",
+      "url": "https://www.frbsf.org/news-and-media/news-articles/press-releases/leadership-and-membership-announcements-board-of-directors/"
+    },
+    {
+      "title": "美国参议院 · 格雷格·贝克尔书面证词，2023 年 5 月",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/Becker%20Testimony%205-16-23.pdf#page=3"
+    },
+    {
+      "title": "The Fed - Review of the Federal Reserve’s Supervision and Regulation of Silicon Valley Bank…",
+      "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm"
+    },
+    {
+      "title": "OIG: Material Loss Review of Silicon Valley Bank - Board Report 2023-SR-B-013",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm"
+    },
+    {
+      "title": "The Fed - Evolution of Silicon Valley Bank",
+      "url": "https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm"
+    },
+    {
+      "title": "SILICON VALLEY BRIDGE BANK, N.A.",
+      "url": "https://www.fdic.gov/bank-failures/frequently-asked-questions-silicon-valley-bank-santa-clara-ca-0#page=1"
+    },
+    {
+      "title": "Silicon Valley Bank Celebrates 30 Years of Fueling Innovation Around the World",
+      "url": "https://www.svb.com/news/company-news/silicon-valley-bank-celebrates-30-years-of-fueling-innovation-around-the-world/"
+    },
+    {
+      "title": "SVB Financial Group - Silicon Valley Bank Celebrates 20 Years Of Dedication To Entrepreneurs",
+      "url": "https://ir.svb.com/news-and-research/news/news-details/2003/Silicon-Valley-Bank-Celebrates-20-Years-Of-Dedication-To-Entrepreneurs/default.aspx"
+    },
+    {
+      "title": "计算机历史博物馆 · 硅谷银行创办团队口述史",
+      "url": "https://archive.computerhistory.org/resources/access/text/2015/07/102739977-05-01-acc.pdf#page=3"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Material Loss Review of Silicon Valley Bank",
+      "url": "https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf#page=9"
+    },
+    {
+      "title": "Banking Act of 1935",
+      "url": "https://www.federalreservehistory.org/essays/banking-act-of-1935"
+    },
+    {
+      "title": "Federal Reserve Act Signed into Law",
+      "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    },
+    {
+      "title": "Volcker's Announcement of Anti-Inflation Measures",
+      "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20200303a1.pdf#page=1"
+    },
+    {
+      "title": "Federal Reserve Board - Jerome H. Powell",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh takes oath of office as chairman and a member of the Boa…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Reserve Banks Open for Business",
+      "url": "https://www.federalreservehistory.org/essays/reserve-banks-open"
+    },
+    {
+      "title": "Bank Holiday of 1933",
+      "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
+    },
+    {
+      "title": "The Treasury-Fed Accord",
+      "url": "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+    },
+    {
+      "title": "Federal Reserve Reform Act of 1977",
+      "url": "https://www.federalreservehistory.org/essays/fed-reform-act-of-1977"
+    },
+    {
+      "title": "Recession of 1981-82",
+      "url": "https://www.federalreservehistory.org/essays/recession-of-1981-82"
+    },
+    {
+      "title": "Federal Reserve Board - FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm"
+    },
+    {
+      "title": "美联储 · 2012 年 1 月长期目标和政策框架文件",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20120125.pdf#page=2"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm"
+    },
+    {
+      "title": "Speech by Chair Powell on new economic challenges and the Fed's monetary policy review - Fed…",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20200827a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm?item=48574B24-10EA-44DB-A43C-62AD0094F3AA"
+    },
+    {
+      "title": "Speech by Chair Powell on the economic outlook and framework review - Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+    },
+    {
+      "title": "Transcript of Chairman Warsh’s Press Conference Opening Statement -- December 9, 2026",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1990",
+      "在底特律的 Comerica Bank 开始银行职业生涯。"
+    ],
+    [
+      "1993.05",
+      "加入硅谷银行北加州科技业务部门。"
+    ],
+    [
+      "1996",
+      "在科罗拉多州博尔德开办区域办事处。"
+    ],
+    [
+      "1999–2001",
+      "管理面向风险投资行业的业务。"
+    ],
+    [
+      "2003",
+      "任商业银行业务首席运营官。"
+    ],
+    [
+      "2008",
+      "任硅谷银行行长，2010 年兼任集团总裁。"
+    ],
+    [
+      "2011.04",
+      "接替肯·威尔科克斯出任 CEO。"
+    ],
+    [
+      "2019.01",
+      "旧金山联储公布他当选地区银行 A 类董事。"
+    ],
+    [
+      "2023.03",
+      "硅谷银行被关闭并接管。"
+    ],
+    [
+      "2023.05",
+      "向美国参议院银行委员会提交关于倒闭经过的书面证词。"
+    ]
+  ],
+  "works": [
+    [
+      "存款结构",
+      "创投机构和创业公司的资金需求高度相关。融资环境收紧时，许多企业同时动用银行存款。"
+    ],
+    [
+      "挤兑与问责",
+      "贝克尔在听证材料里回顾了出售证券和补充资本的决策。美联储报告另指出，银行缺少能应付严重压力的实际融资安排。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 国会证词",
+      "title": "硅谷银行前 CEO 的陈述",
+      "desc": "贝克尔按日期回顾银行扩张、证券配置及最后几天内的融资决定。",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/Becker%20Testimony%205-16-23.pdf#page=3",
+      "together": []
+    },
+    {
+      "type": "2023 · 监管复盘",
+      "title": "美联储对硅谷银行监督工作的检讨",
+      "desc": "从存款构成、利率风险和监管升级速度三方面解释银行为何如此脆弱。",
+      "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印第安纳大学金融学学士。",
+  "focus": "科技银行、流动性风险",
+  "headline": "硅谷银行原 CEO",
+  "direct": 5
+}

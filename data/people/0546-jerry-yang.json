@@ -1,0 +1,499 @@
+{
+  "slug": "jerry-yang",
+  "name": "Jerry Yang",
+  "zh": "杨致远",
+  "role": "联合创始人，搭建分类目录并参与与阿里巴巴的战略投资。",
+  "org": "Yahoo",
+  "orgZh": "雅虎",
+  "field": "互联网",
+  "hub": "森尼韦尔／纽约",
+  "summary": "杨致远与费罗在斯坦福整理网页时，试图把零散的网站按主题放进一套可以浏览的目录。雅虎后来做成了门户网站。2005 年与阿里巴巴的交易，让雅虎在搜索和广告之外获得了另一项重要资产。离开后，他把重心转到技术投资和大学治理。",
+  "oids": [
+    104,
+    63,
+    280,
+    9
+  ],
+  "other": [
+    "Alibaba",
+    "Cisco",
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "Jerry Yang, BS, MS | Sino-US Symposium | Stanford Medicine",
+      "url": "https://med.stanford.edu/sino-us/speakers/jerry-yang.html"
+    },
+    {
+      "title": "Q&A with EE alumnus Jerry Yang | Stanford Electrical Engineering",
+      "url": "https://ee.stanford.edu/qa-w-ee-alumnus-jerry-yang"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "Jerry Yang | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/jerry-yang"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Yahoo! celebrates 20th anniversary",
+      "url": "https://www.yahoo.com/news/20-years-of-yahoo-slideshow.html"
+    },
+    {
+      "title": "Yahoo's evolution from rising to fading internet star",
+      "url": "https://finance.yahoo.com/news/yahoos-evolution-rising-fading-internet-123716562.html"
+    },
+    {
+      "title": "Yahoo",
+      "url": "https://en.wikipedia.org/wiki/Yahoo"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo"
+    },
+    {
+      "title": "第1章 创新融资与创业融资概述",
+      "url": "https://www.tup.tsinghua.edu.cn/upload/books/yz/089056-01.pdf#page=14"
+    },
+    {
+      "title": "What I Worked On",
+      "url": "https://www.paulgraham.com/worked.html"
+    },
+    {
+      "title": "Accel合伙人档案",
+      "url": "https://www.accel.com/team/andrew-braccia"
+    },
+    {
+      "title": "Spotify - Governance - Board of Directors - Person Details",
+      "url": "https://investors.spotify.com/governance/board-of-directors/person-details/default.aspx?ItemId=269eb6a7-bdf2-464f-a487-da0b23788c32"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Abstract/Bio",
+      "url": "https://web.stanford.edu/class/ee380/Abstracts/090401.html"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people/"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "雅虎 · 1998 年报告中的 Four11 与 Viaweb 收购附注",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "title": "美国证券交易委员会存档 · 雅虎对阿里巴巴持股及出售营业资产",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000119312517376583/d467311d4033.pdf#page=4"
+    },
+    {
+      "title": "美国证券交易委员会与雅虎 · 雅虎中国交易会计问询",
+      "url": "https://www.sec.gov/Archives/edgar/data/1011006/000000000006042293/filename1.pdf#page=2"
+    },
+    {
+      "title": "2018 Annual Report",
+      "url": "https://www.verizon.com/about/sites/default/files/2018-Verizon-Annual-Report-Financial-Section.pdf#page=63"
+    },
+    {
+      "title": "Yahoo announces the acquisition of Artifact, the news discovery platform created by Instagra…",
+      "url": "https://unified.www.yahooinc.com/press/yahoo-announces-the-acquisition-of-artifact-the-news-discovery-platform-created-by-instagram-cofounders-kevin-systrom-and-mike-krieger"
+    },
+    {
+      "title": "Introducing Yahoo Scout, a New AI Answer Engine | Yahoo Inc.",
+      "url": "https://www.yahooinc.com/press/introducing-yahoo-scout-a-new-ai-answer-engine"
+    },
+    {
+      "title": "Apollo Funds Complete Acquisition of Yahoo",
+      "url": "https://www.apollo.com/institutional/insights-news/pressreleases/2021/09/apollo-funds-complete-acquisition-of-yahoo-161530593"
+    },
+    {
+      "title": "Jack Ma - HKU Business School",
+      "url": "https://www.hkubs.hku.hk/sc/people/jack-ma/"
+    },
+    {
+      "title": "Introduction to Alibaba Group - Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/about-alibaba"
+    },
+    {
+      "title": "Alibaba Group Listed on Main Board of HKEX-Alibaba Group",
+      "url": "https://www.alibabagroup.com/en-US/document-1491198532105797632"
+    },
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "Alibaba Group Announces Chairman and CEO Succession Plan-Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/document-1607836456397570048"
+    },
+    {
+      "title": "Alibaba to Invest RMB380 billion in AI and Cloud Infrastructure Over Next Three Years-Alibab…",
+      "url": "https://home.alibabagroup.com/en-US/document-1830678592242057216"
+    },
+    {
+      "title": "Xiaopeng He | Board Member,Management | XPeng Inc.",
+      "url": "https://ir.xiaopeng.com/board-member-management/xiaopeng-he"
+    },
+    {
+      "title": "阿里巴巴 · 合伙人制度与软银的早期投资",
+      "url": "https://esg.alibabagroup.com/ui/pdfs/Alibaba-ESG-Report-2018.pdf#page=11"
+    },
+    {
+      "title": "阿里巴巴 · 企业发展历史与淘宝创业",
+      "url": "https://data.alibabagroup.com/ecms-files/1513527596/3de29194-0ac4-4e1d-a962-a7db5717e119/Alibaba%20Group%20Corporate%20Overview_20230223_EN.pdf#page=5"
+    },
+    {
+      "title": "Ant Group - Home",
+      "url": "https://www.antgroup.com/en"
+    },
+    {
+      "title": "阿里巴巴 · 云计算业务成立与发展",
+      "url": "https://data.alibabagroup.com/ecms-files/886024452/4f98709d-388f-4dc3-8cb6-fc3b9d54a037.pdf#page=38"
+    },
+    {
+      "title": "Alibaba Group Announces Executive Chairman Succession Plan-Alibaba Group",
+      "url": "https://home.alibabagroup.com/en-US/document-1491240918374678528"
+    },
+    {
+      "title": "Alibaba’s First Dividend and Solid Q2 Results; New Management Team Commits to Investing for…",
+      "url": "https://www.alibabagroup.com/en-US/document-1663636438236790784"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度分业务业绩",
+      "url": "https://data.alibabagroup.com/ecms-files/1532295521/332cda08-6a83-4bf7-86af-2ef3b348596d/Alibaba%20Group%20Announces%20September%20Quarter%202026%20Results%20and%20Interim%20Results%20for%20the%20Six%20Months%20Ended%20September%2030%2C%202026.pdf#page=8"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度 AI 云与算力服务",
+      "url": "https://data.alibabagroup.com/ecms-files/1567773279/72cd036e-23ef-47fe-a49a-12053cfb7ec1/September%20Quarter%202026%20Results.pdf#page=11"
+    },
+    {
+      "title": "阿里巴巴 · 2026 年 9 月季度业绩电话会",
+      "url": "https://data.alibabagroup.com/ecms-files/1508695866/e5b880c7-446b-454b-8371-592fbeeed571/CN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf#page=5"
+    },
+    {
+      "title": "cisco Systems founded – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_founds/"
+    },
+    {
+      "title": "IPO – Cisco Story",
+      "url": "https://heritage.cisco.com/1990_ipo/"
+    },
+    {
+      "title": "2016 Annual Report - Full",
+      "url": "https://www.cisco.com/c/dam/en_us/about/annual-report/2016-annual-report-full.pdf#page=33"
+    },
+    {
+      "title": "Cisco Board Names Chuck Robbins As Next CEO - John Chambers To Become Executive Chairman, Ef…",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2015/m05/cisco-board-names-chuck-robbins-as-next-ceo-john-chambers-to-become-executive-chairman-effective-july-26.html"
+    },
+    {
+      "title": "Cisco Completes Acquisition of Splunk",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+    },
+    {
+      "title": "On Top of the World: Reflections from Mount Kilimanjaro",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m01/on-top-of-the-world-reflections-from-mount-kilimanjaro.html"
+    },
+    {
+      "title": "Cisco Systems Inc. - Governance - Executive Officers",
+      "url": "https://investor.cisco.com/governance/executive-management/default.aspx"
+    },
+    {
+      "title": "Arista Networks Names Jayshree Ullal President and CEO, Andreas Bechtolsheim CDO and Chairma…",
+      "url": "https://www.arista.com/en/company/news/press-release/142-pr-20081023-00"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Direct",
+      "url": "https://www.cisco.com/c/dam/en_us/about/ac79/docs/bio/Grinyer_Clive_Biography_June_2011.pdf#page=1"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "1994",
+      "与费罗共同整理网络指南。"
+    ],
+    [
+      "1995",
+      "共同成立雅虎公司。"
+    ],
+    [
+      "2005",
+      "雅虎把中国业务和现金投入阿里巴巴，取得股权。"
+    ],
+    [
+      "2012",
+      "离开雅虎董事会，创立 AME Cloud Ventures。"
+    ],
+    [
+      "2021",
+      "出任斯坦福大学董事会主席。"
+    ]
+  ],
+  "works": [
+    [
+      "网络导航",
+      "把人工筛选的网页按类别组织起来，让用户沿着主题发现网站。"
+    ],
+    [
+      "技术投资",
+      "在 AME Cloud Ventures 支持从种子期到后期的技术公司。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "斯坦福大学 · 创业档案",
+      "title": "雅虎创始人与早期投资者",
+      "desc": "从两位研究生的互联网导航项目读到早期投资关系。",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10",
+      "together": [
+        "david-filo"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "1990 年取得斯坦福大学电气工程学士和硕士学位。",
+  "headline": "雅虎联合创始人、AME Cloud Ventures 创始人",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jerry_yang_2010(4555102908).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Yahoo from Sunnyvale, California, USA"
+  },
+  "pic": "portraits/jerry-yang.jpg"
+}

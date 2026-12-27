@@ -1,0 +1,126 @@
+{
+  "slug": "peter-wennink",
+  "name": "Peter Wennink",
+  "zh": "彼得·温宁克",
+  "role": "前 CEO，任内推进 EUV 量产和关键供应商的长期协作。",
+  "org": "ASML",
+  "orgZh": "阿斯麦",
+  "field": "光刻设备",
+  "hub": "费尔德霍芬",
+  "summary": "温宁克在德勤服务高科技客户，加入阿斯麦后做了十四年财务总监。光刻设备开发周期长、资本投入大，他在任内见证客户出资参与下一代技术研发，后来以 CEO 身份推动极紫外设备走向规模交付。",
+  "oids": [
+    218
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000119312513158520/d522513dex991.htm"
+    },
+    {
+      "title": "Document",
+      "url": "https://portalvhds1fxb0jchzgjph.blob.core.windows.net/press-releases-attachments/1634645/Report%20of%20foreign%20issuer%20%5BRules%2013a-16%20and%2015d-16%5D.pdf#page=183"
+    },
+    {
+      "title": "Peter Wennink",
+      "url": "https://managementscope.nl/manager/peter-wennink"
+    },
+    {
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+    },
+    {
+      "title": "Christophe Fouquet, ASML’s new CEO – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "Making EUV: from lab to fab – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab"
+    },
+    {
+      "title": "TWINSCAN EXE:5000 - EUV lithography systems | ASML",
+      "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "ASML · 2026 年股东大会材料",
+      "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+    },
+    {
+      "title": "Martin van den Brink – ASML Fellows | Shaping the semiconductor industry",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "Supervisory Board | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/governance/supervisory-board"
+    },
+    {
+      "title": "ASML discloses 2026 AGM results | Wed, 04/22/2026 - 07:00",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-discloses-2026-agm-results"
+    },
+    {
+      "title": "ASML · 2026 年第三季度报告",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+    }
+  ],
+  "timeline": [
+    [
+      "职业早期",
+      "任德勤会计师事务所合伙人，专注高科技行业。"
+    ],
+    [
+      "1999",
+      "出任阿斯麦财务总监并进入管理委员会。"
+    ],
+    [
+      "2012",
+      "公司推出客户共同投资计划，英特尔、台积电和三星先后参加。"
+    ],
+    [
+      "2013",
+      "接任总裁兼 CEO。"
+    ],
+    [
+      "2024.04",
+      "任期结束，交棒给富凯。"
+    ]
+  ],
+  "works": [
+    [
+      "研发融资",
+      "客户、中长期资本和核心零部件供应商共同承担设备开发的时间与资金压力。"
+    ],
+    [
+      "供应链",
+      "任内深化与蔡司的光学合作，推动极紫外光刻系统进入先进晶圆厂。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2012 · 融资机制",
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program",
+      "desc": "阿斯麦公告介绍芯片制造商如何参与光刻设备的研发与资本投入。",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "阿斯麦前 CEO、前财务总监",
+  "direct": 5
+}

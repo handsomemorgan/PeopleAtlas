@@ -1,0 +1,136 @@
+{
+  "id": 85,
+  "name": "WongPartnership",
+  "zh": "王律师事务所",
+  "other": [],
+  "hub": "pacific",
+  "city": "新加坡",
+  "field": "法律服务",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "新加坡并购律师走向跨境交易",
+  "story": "这家律所从十余名律师起步，逐渐形成公司交易、诉讼、仲裁等多条业务线。东南亚企业跨境融资时，需要在不同法域之间协调合同与监管条件。淡马锡后来的负责人狄澜曾在这里主持合伙人团队。",
+  "refs": [
+    {
+      "title": "About Us | Our History | WongPartnership",
+      "url": "https://www.wongpartnership.com/about-us/our-history"
+    },
+    {
+      "title": "WONG Meng Meng, Senior Counsel | WongPartnership",
+      "url": "https://www.wongpartnership.com/people/detail/wong-meng-meng-senior-counsel"
+    },
+    {
+      "title": "YIR2022",
+      "url": "https://www.wongpartnership.com/upload/medias/AboutUsYearInReview/document/19640/YIR2022.pdf#page=38"
+    },
+    {
+      "title": "YIR2022",
+      "url": "https://www.wongpartnership.com/upload/medias/AboutUsYearInReview/document/19644/YIR2022.pdf#page=6"
+    },
+    {
+      "title": "淡马锡控股2021年交接公告",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2021/leadership-transition-at-temasek-holdings"
+    },
+    {
+      "title": "淡马锡法律及教育背景简介",
+      "url": "https://www.temasek.com.sg/content/dam/temasek-corporate/news-and-views/news/files/Panelists%20Bios.pdf#page=1"
+    },
+    {
+      "title": "WongPartnership mourns the passing of its Senior Partner and Co-Founder Alvin Yeo, Senior Co…",
+      "url": "https://www.wongpartnership.com/news/detail/wongpartnership-mourns-the-passing-of-its-senior-partner-and-co-founder-alvin-yeo-senior-counsel"
+    },
+    {
+      "title": "Two New Senior Appointments At Temasek - Temasek",
+      "url": "https://www.temasek.com.sg/en/news-and-resources/news-room/news/2010/two-new-senior-appointments-at-temasek"
+    },
+    {
+      "title": "WongPartnership acted for KKR in the S$6.6 billion acquisition of STT GDC Pte. Ltd. | WongPa…",
+      "url": "https://www.wongpartnership.com/news/detail/wongpartnership-acted-for-kkr-in-the-s66-billion-acquisition-of-stt-gdc-pte-ltd"
+    },
+    {
+      "title": "徐军律师应邀访问新加坡WongPartnership LLP - 资讯中心 - 上海市光大律师事务所",
+      "url": "https://www.everbrightlaw.com/CN/07/16babbbee1d5191d.aspx?M_ID=07"
+    },
+    {
+      "title": "In Loving Memory of our Beloved Senior Partner and Co-Founder Alvin Yeo, Senior Counsel | Wo…",
+      "url": "https://www.wongpartnership.com/In-Loving-Memory-of-our-Beloved-Senior-Partner-and-Co-Founder-Alvin-yeo-Senior-Counsel"
+    }
+  ],
+  "links": [
+    84,
+    91
+  ],
+  "metric": "1992 年 · 开业时 11 位律师",
+  "cast": [
+    {
+      "slug": "wong-meng-meng",
+      "kind": "^",
+      "role": "创办律所，长期从事商业争议解决，退休后以创始顾问身份参与。"
+    },
+    {
+      "slug": "alvin-yeo",
+      "kind": "!",
+      "role": "联合创始人、资深律师，2002 年起任管理合伙人，后来主持争议解决业务。"
+    },
+    {
+      "slug": "dilhan-pillay-sandrasegara",
+      "kind": "^",
+      "role": "曾任管理合伙人，擅长并购、公司治理与公司法，后进入淡马锡。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1992",
+      "text": "以 Wong Meng Meng & Partners 名称开业，创立时有 11 名律师。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "创始合伙人 Wong Meng Meng 入选新加坡首批资深律师。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "联合创始人 Alvin Yeo 出任管理合伙人。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "创始人从合伙人职位退休，继续担任创始顾问。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "Alvin Yeo 从管理合伙人转任资深合伙人。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2010.10.18",
+      "text": "时任管理合伙人的狄澜转入淡马锡，先负责投资组合管理。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "律所披露其担任 KKR 的新加坡法律顾问，为 KKR 与新加坡电信参与的 STT GDC 数据中心收购处理交易架构、监管和用工问题。交易对价 66 亿新元。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "gerard-philips",
+  "name": "Gerard Philips",
+  "zh": "杰拉德·飞利浦",
+  "role": "联合创始人，负责早期灯泡工艺、制造和技术开发。",
+  "org": "Philips",
+  "orgZh": "飞利浦",
+  "field": "医疗科技",
+  "hub": "埃因霍温 · 阿姆斯特丹",
+  "summary": "杰拉德·飞利浦在代尔夫特学习机械工程，又到格拉斯哥研究电气照明。创业时他把精力集中在碳丝灯泡上，向外部购买玻壳和灯座，反复改进决定寿命与成本的核心工序。后来他推动公司设立独立研究实验室。",
+  "oids": [
+    219
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Portret Gerard Philips - Philips",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/portret-gerard-philips"
+    },
+    {
+      "title": "Biography – ERIH",
+      "url": "https://www.erih.net/how-it-started/stories-about-people-biographies/biography/philips"
+    },
+    {
+      "title": "Our history - Philips",
+      "url": "https://www.philips.com/about/who-we-are/our-history"
+    },
+    {
+      "title": "Anton Philips (1874-1951) - Philips",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/anton-philips-1874-1951"
+    },
+    {
+      "title": "Celebrating 135 years of Philips - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/news/135-years-of-philips-an-innovation-diary"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "NXP History",
+      "url": "https://www.nxp.com/company/about-nxp/history%3ANXP-HISTORY"
+    },
+    {
+      "title": "Settlement of Philips Lighting IPO - Philips",
+      "url": "https://www.philips.com/about/news-and-insights/press-release/settlement-of-philips-lighting-ipo"
+    },
+    {
+      "title": "Philips announces CEO succession - News | Philips",
+      "url": "https://www.usa.philips.com/a-w/about/news/archive/standard/news/press/2022/20220816-philips-announces-ceo-succession.html"
+    },
+    {
+      "title": "Explained: Philips Respironics consent decree - Philips",
+      "url": "https://www.philips.com/about/who-we-are/patient-safety-and-quality/explained-philips-respironics-consent-decree"
+    },
+    {
+      "title": "2025 - Philips SEC Form 20-F",
+      "url": "https://www.results.philips.com/app/uploads/2026/04/Philips20F-2025.pdf#page=148"
+    },
+    {
+      "title": "NXP Semiconductors Shareholders Elect Kurt Sievers as Chief Executive Officer",
+      "url": "https://www.nxp.com/company/about-nxp/newsroom/NW-ELECT-KURT-CHIEF-EXECUTIVE"
+    },
+    {
+      "title": "飞利浦家族 · 从灯泡厂到跨国企业",
+      "url": "https://www.philips.com/c-dam/corporate/newscenter/nl/standard/resources/2018/klm-holland-herald/frits-philips-holland-herald.pdf#page=2"
+    },
+    {
+      "title": "飞利浦 · 2018 年报与照明业务分拆",
+      "url": "https://www.philips.com/c-dam/corporate/about-philips/sustainability/downloads/other/philips-full-annual-report-2018.pdf#page=34"
+    },
+    {
+      "title": "美国 FDA · 法院对飞利浦呼吸设备的同意令",
+      "url": "https://www.fda.gov/news-events/press-announcements/federal-court-enters-consent-decree-against-philips-respironics-following-recall-certain-sleep"
+    },
+    {
+      "title": "飞利浦 · 2026 年第三季度业绩",
+      "url": "https://www.philips.com/about/news-and-insights/results-press-release/philips-third-quarter-results-2026"
+    },
+    {
+      "title": "King’s Day 2021 - News | Philips",
+      "url": "https://www.philips.com/a-w/about/news/archive/standard/news/articles/2021/20210429-the-netherlands-royal-family-steps-into-the-future-of-healthcare-during-dutch-kings-day-2021.html"
+    }
+  ],
+  "timeline": [
+    [
+      "求学",
+      "在代尔夫特完成机械工程学业，后赴格拉斯哥大学学习电气照明和电力传输。"
+    ],
+    [
+      "1891",
+      "与父亲弗雷德里克在埃因霍温创办灯泡企业。"
+    ],
+    [
+      "1895",
+      "弟弟安东加入，分担销售工作。"
+    ],
+    [
+      "1914",
+      "推动建立飞利浦物理实验室。"
+    ],
+    [
+      "1922",
+      "退休，安东继续经营公司。"
+    ],
+    [
+      "1942",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "照明制造",
+      "通过集中工艺开发、采购半成品和扩大生产，把单一产品做成可跨国销售的商品。"
+    ],
+    [
+      "工业研究",
+      "为照明以外的电子产品储备研究人员和技术能力。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工业史 · 飞利浦",
+      "title": "Gerard Philips",
+      "desc": "从格拉斯哥的电气课程到公司物理实验室，回顾技术创始人的选择。",
+      "url": "https://www.philips.nl/en-NL/philips-museum/news-and-stories/portret-gerard-philips",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "代尔夫特机械工程专业，后在格拉斯哥大学进修。",
+  "headline": "飞利浦联合创始人、早期技术负责人",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Gerard_philips.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Franz Ziegler"
+  },
+  "pic": "portraits/gerard-philips.jpg"
+}

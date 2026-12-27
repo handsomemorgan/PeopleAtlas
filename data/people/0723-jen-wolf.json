@@ -1,0 +1,94 @@
+{
+  "slug": "jen-wolf",
+  "name": "Jen Wolf",
+  "zh": "珍·沃尔夫",
+  "role": "从总裁、合伙人转任管理合伙人，负责投资、团队与机构运营。",
+  "org": "Initialized Capital",
+  "orgZh": "初始资本",
+  "field": "风险投资",
+  "hub": "旧金山",
+  "summary": "沃尔夫在设计、产品和公司运营岗位积累了经验。她加入 Initialized 后，工作的一部分是判断哪些团队值得投资，另一部分是帮助创始人处理合伙人分歧、岗位分工和困难时期的领导问题。",
+  "oids": [
+    72
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jennifer Wolf | Managing Partner - Initialized Capital | Forbes Business Council",
+      "url": "https://councils.forbes.com/profile/Jennifer-Wolf-Managing-Partner-Initialized-Capital/8a2e4d32-ace7-465e-beee-cc44f06e62e5"
+    },
+    {
+      "title": "Meet Jen Wolf, Initialized’s Newly Appointed President — Initialized",
+      "url": "https://initialized.com/article/2868"
+    },
+    {
+      "title": "Initialized · 新任管理合伙人与职责交接",
+      "url": "https://initialized.com/article/3853"
+    },
+    {
+      "title": "Lessons from Coinbase, My $2 Billion Success – View from Initialized",
+      "url": "https://blog.initialized.com/2021/04/lessons-from-coinbase-my-2-billion-success/"
+    },
+    {
+      "title": "About — Initialized",
+      "url": "https://initialized.com/about"
+    },
+    {
+      "title": "Alexis Ohanian is leaving Initialized Capital | TechCrunch",
+      "url": "https://techcrunch.com/2020/06/26/alexis-ohanian-reddit-co-founder-is-leaving-initialized-capital/"
+    },
+    {
+      "title": "Garry Tan is the next president and CEO of Y Combinator",
+      "url": "https://techcrunch.com/2022/08/29/garry-tan-is-the-next-president-and-ceo-of-y-combinator/"
+    },
+    {
+      "title": "Initializing Fund IV – View from Initialized",
+      "url": "https://blog.initialized.com/2018/10/initializing-fund-iv-were-proud-to-announce-that-were/"
+    },
+    {
+      "title": "Announcing Initialized Fund VI — Initialized",
+      "url": "https://initialized.com/article/announcing-initialized-fund-vi"
+    },
+    {
+      "title": "The AI World Requires New Materials — Initialized",
+      "url": "https://initialized.com/article/the-ai-world-requires-new-materials"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在创业团队和大型技术企业负责设计与业务运营。"
+    ],
+    [
+      "2021",
+      "从合伙人兼运营负责人升任总裁。"
+    ],
+    [
+      "2022",
+      "与布雷特·吉布森共同接任管理合伙人。"
+    ]
+  ],
+  "works": [
+    [
+      "创始人辅导",
+      "通过一对一讨论协助被投企业处理领导与组织问题。"
+    ],
+    [
+      "机构运营",
+      "负责基金团队建设并保持对外投资工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · Initialized",
+      "title": "从运营负责人到基金总裁",
+      "desc": "沃尔夫讲述用户体验、团队管理和投资判断的共同之处。",
+      "url": "https://initialized.com/article/2868",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Initialized 管理合伙人",
+  "direct": 3
+}

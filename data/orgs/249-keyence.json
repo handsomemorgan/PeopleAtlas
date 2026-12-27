@@ -1,0 +1,152 @@
+{
+  "id": 249,
+  "name": "Keyence",
+  "zh": "基恩士",
+  "other": [],
+  "hub": "asia",
+  "city": "大阪",
+  "field": "工业自动化",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "销售工程师如何把产线问题带回研发",
+  "story": "一条产线上的瑕疵可能需要高精度测距，也可能需要视觉检测。基恩士让工程师直接面对工厂，先确认被测物的材料、形状、速度和环境，再推荐设备。跨客户反复出现的需求又能变成标准化产品，扩大传感器、测量和工业视觉的应用范围。",
+  "refs": [
+    {
+      "title": "Corporate Overview | KEYENCE America",
+      "url": "https://www.keyence.com/about-us/corporate/"
+    },
+    {
+      "title": "基恩士 · 公司概要",
+      "url": "https://china.keyence.com/pdf/corporate_profile.pdf#page=3"
+    },
+    {
+      "title": "沿革 | キーエンス",
+      "url": "https://www.keyence.co.jp/company/history.jsp"
+    },
+    {
+      "title": "役員紹介 | キーエンス",
+      "url": "https://www.keyence.co.jp/investor/compliance/officers.jsp"
+    },
+    {
+      "title": "基恩士 · 2026 财年有价证券报告",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=28"
+    },
+    {
+      "title": "基恩士 · 第 57 届股东大会资料",
+      "url": "https://www.keyence.co.jp/pdf/57thGeneralmeetingConvocation_202605_ja.pdf#page=9"
+    },
+    {
+      "title": "基恩士 · 早期企业沿革",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=7"
+    },
+    {
+      "title": "基恩士 · 关于创办人退出董事会的公告",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20260424_01.pdf#page=1"
+    },
+    {
+      "title": "基恩士 · 董事与管理人员履历",
+      "url": "https://www.keyence.co.jp/pdf/information_20250616.pdf#page=27"
+    }
+  ],
+  "links": [
+    340,
+    222,
+    177,
+    243
+  ],
+  "metric": "1987 年在大阪上市",
+  "cast": [
+    {
+      "slug": "tetsuya-nakano",
+      "kind": "*",
+      "role": "2004 年加入基恩士，历任控制系统事业部负责人和海外业务强化部长，2025 年 12 月就任社长。"
+    },
+    {
+      "slug": "yu-nakata",
+      "kind": "+",
+      "role": "曾负责传感器事业，2019 至 2025 年担任社长，交棒后转为董事特别顾问。"
+    },
+    {
+      "slug": "takemitsu-takizaki",
+      "kind": "^",
+      "role": "创业时聚焦工厂自动化传感器，构建以工程师直销为支点的销售体系，2015 年卸任会长，2026 年退出董事会。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "text": "泷崎武光在日本兵库县伊丹市创办 Lead Electric，从自动控制与电子设备起步。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1973",
+      "text": "开始开发和销售工厂自动化传感器。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "改组为股份公司，在尼崎市设立 Lead Electric 株式会社。",
+      "refs": [
+        7,
+        3
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "总部迁至大阪府高槻市。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "设立美国法人，并在日本成立制造子公司。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "公司名称与 KEYENCE 品牌统一。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "在大阪证券交易所第二部挂牌。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "位于大阪市的新总部和研究所落成。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "12 月，中野铁也接任社长，中田有转任董事特别顾问。",
+      "refs": [
+        6,
+        4
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "创办人泷崎武光结束董事任期，保留名誉会长称号。",
+      "refs": [
+        8,
+        4
+      ]
+    }
+  ]
+}

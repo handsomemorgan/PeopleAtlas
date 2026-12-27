@@ -1,0 +1,113 @@
+{
+  "slug": "doug-evans",
+  "name": "Doug Evans",
+  "zh": "道格·埃文斯",
+  "role": "产品创始人，把果汁门店经验转成联网硬件和耗材订阅。",
+  "org": "Juicero",
+  "orgZh": "Juicero",
+  "field": "消费硬件",
+  "hub": "旧金山",
+  "summary": "道格·埃文斯从经营冷压果汁门店转向家庭厨房设备，试图把挑选、切配和冷链工作放在工厂，让用户在家完成最后一步。专用果蔬包被证明可以徒手挤出果汁，消费者由此质疑机器的价值。此后他继续创业，产品转向家庭发芽种植。",
+  "oids": [
+    268
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Doug Evans | Authors | Macmillan",
+      "url": "https://us.macmillan.com/author/dougevans"
+    },
+    {
+      "title": "Interview: Juicero Founder Discusses Launch of Countertop Cold-Pressing System - BevNET.com",
+      "url": "https://www.bevnet.com/news/2016/interview-juicero-founder-discusses-launch-countertop-cold-pressing-system/"
+    },
+    {
+      "title": "The Sprout Book",
+      "url": "https://us.macmillan.com/books/9781250226181/thesproutbook/"
+    },
+    {
+      "title": "His Journey From 'Silicon Valley failure' to Shark Tank Rock Star",
+      "url": "https://www.entrepreneur.com/entrepreneurs/this-founder-went-on-shark-tank-after-his-last-startup-was-publicly-eviscerated-now-hes-on-a-12-million-run-rate"
+    },
+    {
+      "title": "Amidst Accelerating Growth, Juicero Names Jeff Dunn Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/amidst-accelerating-growth-juicero-names-jeff-dunn-chief-executive-officer-300346142.html"
+    },
+    {
+      "title": "High-Priced Juicing Startup Juicero Shutting Down - CBS San Francisco",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/juicing-startup-juicero-shutting-down/"
+    },
+    {
+      "title": "Juicero Closes, Seeks a Buyer as High-Priced Machine Falters (1)",
+      "url": "https://www.mysanantonio.com/business/article/Startup-Juicero-Shutters-Operations-and-Plans-to-12167531.php"
+    },
+    {
+      "title": "Juicero Appoints Jeff Dunn As CEO - BevNET.com",
+      "url": "https://www.bevnet.com/news/2016/juicero-appoints-jeff-dunn-ceo"
+    },
+    {
+      "title": "Juicero Cuts Staff, Evans Steps Back - BevNET.com",
+      "url": "https://www.bevnet.com/news/2017/juicero-cuts-staff-evans-steps-back/"
+    },
+    {
+      "title": "Juicero Under Pressure After Internet Wringing - BevNET.com",
+      "url": "https://www.bevnet.com/news/2017/juicero-pressure-internet-wringing/"
+    },
+    {
+      "title": "Hardware Is Hard - So How Can Consumer Hardware Startups Succeed?",
+      "url": "https://www.cbinsights.com/research/report/hardware-startups-failure-success/"
+    }
+  ],
+  "timeline": [
+    [
+      "2002",
+      "联合创办纽约有机食品和冷压果汁零售商 Organic Avenue。"
+    ],
+    [
+      "2013",
+      "离开门店业务，筹划 Juicero。"
+    ],
+    [
+      "2016",
+      "推出第一代机器，十月将首席执行官职责交给杰夫·邓恩。"
+    ],
+    [
+      "2017.09",
+      "Juicero 停止运营。"
+    ],
+    [
+      "2020",
+      "出版《The Sprout Book》。"
+    ],
+    [
+      "2026",
+      "在访谈中回顾 Juicero 和新企业 The Sprouting Company。"
+    ]
+  ],
+  "works": [
+    [
+      "联网榨汁机",
+      "产品收入同时依赖一次性的机器销售和反复订购的果蔬包，冷链配送也是持续成本。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 著作",
+      "title": "The Sprout Book",
+      "desc": "作者在序言中回顾自己进入有机食品和冷压果汁行业的经历。",
+      "url": "https://us.macmillan.com/books/9781250226181/thesproutbook/",
+      "together": []
+    },
+    {
+      "type": "2016 · 产品访谈",
+      "title": "Juicero 上市初期的产品设想",
+      "desc": "把创始人在开售时的设想与次年出现的使用争议放在一起读。",
+      "url": "https://www.bevnet.com/news/2016/interview-juicero-founder-discusses-launch-countertop-cold-pressing-system/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Juicero 创始人、The Sprouting Company 创业者",
+  "direct": 7
+}

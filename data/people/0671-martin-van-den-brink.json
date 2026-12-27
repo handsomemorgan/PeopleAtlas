@@ -1,0 +1,153 @@
+{
+  "slug": "martin-van-den-brink",
+  "name": "Martin van den Brink",
+  "zh": "马丁·范登布林克",
+  "role": "早期工程师、前总裁兼 CTO，参与步进扫描、浸没式和极紫外光刻等多代平台。",
+  "org": "ASML",
+  "orgZh": "阿斯麦",
+  "field": "光刻设备",
+  "hub": "费尔德霍芬",
+  "summary": "范登布林克在阿斯麦创立当年就加入了工程团队。光刻机每次都要把新一层图形准确对到已有结构上，他先做对准技术，再带队做步进扫描系统，后来参与推动浸没式与极紫外光刻。",
+  "oids": [
+    218,
+    223
+  ],
+  "other": [
+    "Zeiss SMT"
+  ],
+  "sources": [
+    {
+      "title": "Martin van den Brink – ASML Fellows | Shaping the semiconductor industry",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink"
+    },
+    {
+      "title": "Photomask Japan 2025 | Bio_Martin van den Brink",
+      "url": "https://smartconf.jp/content/pmj2025/Bio_Martin_van_den_Brink"
+    },
+    {
+      "title": "Christophe Fouquet, ASML’s new CEO – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "Making EUV: from lab to fab – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab"
+    },
+    {
+      "title": "TWINSCAN EXE:5000 - EUV lithography systems | ASML",
+      "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "ASML · 2026 年股东大会材料",
+      "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+    },
+    {
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "Supervisory Board | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/governance/supervisory-board"
+    },
+    {
+      "title": "ASML discloses 2026 AGM results | Wed, 04/22/2026 - 07:00",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-discloses-2026-agm-results"
+    },
+    {
+      "title": "ASML · 2026 年第三季度报告",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+    },
+    {
+      "title": "About us as company & team | ZEISS Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html"
+    },
+    {
+      "title": "Lithography optics - How it all began | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/lithography-optics.html"
+    },
+    {
+      "title": "History of ZEISS subsidiaries | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/history-of-zeiss-subsidiaries.html"
+    },
+    {
+      "title": "Deutscher Zukunftspreis 2020 won by ZEISS SMT EUV team",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/c/2020-deutscher-zukunftspreis-euv-won-by-zeiss-smt.html"
+    },
+    {
+      "title": "Anniversary 50 Years of Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/anniversary-50-years-smt.html"
+    },
+    {
+      "title": "High-NA-EUV Lithography: the next EUV generation | ZEISS SMT",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/high-na-euv-lithography.html"
+    },
+    {
+      "title": "蔡司 · 光学设备研发与服务基地扩张",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/smt-capacity-expansion.html"
+    },
+    {
+      "title": "蔡司 · EUV 掩模检测设备",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/aims-euv-3-0-global-footprint.html"
+    },
+    {
+      "title": "Winfried Kaiser honored with the SPIE Frits Zernike Award for Microlithography",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/winfried-kaiser-honored-with-the-spie-frits-zernike-award-for-microlithography.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "以工程师身份加入刚成立的阿斯麦。"
+    ],
+    [
+      "早期项目",
+      "负责 PAS 5500 系列的步进扫描项目。"
+    ],
+    [
+      "产品演进",
+      "参与 TWINSCAN 双工件台、浸没式和极紫外光刻技术研发。"
+    ],
+    [
+      "2024.04",
+      "卸任总裁兼 CTO，继续为董事会提供咨询。"
+    ]
+  ],
+  "works": [
+    [
+      "相位光栅",
+      "参与开发掩模与晶圆的对准方案，应对多层图形精确叠加的要求。"
+    ],
+    [
+      "双工件台",
+      "一张晶圆曝光时可以测量另一张，把原先串行的工作并行起来。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "工程档案 · ASML Fellows",
+      "title": "Martin van den Brink",
+      "desc": "阿斯麦列出对准技术、步进扫描和双工件台等具体工程贡献。",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "阿斯麦前总裁兼 CTO、董事会顾问",
+  "direct": 3
+}

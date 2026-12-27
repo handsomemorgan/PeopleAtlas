@@ -1,0 +1,323 @@
+{
+  "slug": "jack-clark",
+  "name": "Jack Clark",
+  "zh": "杰克·克拉克",
+  "role": "联合创始人，负责研究能力评估与政策沟通，长期撰写 AI 研究通讯。",
+  "org": "Anthropic",
+  "orgZh": "安特罗匹克",
+  "field": "人工智能",
+  "hub": "旧金山",
+  "summary": "克拉克从报道超级计算和神经网络的科技记者转入 AI 实验室，先负责 OpenAI 的政策工作，再参与创办 Anthropic。他长期写作《Import AI》，把技术论文里的结果、测评条件及其社会后果讲给政策制定者和行业读者。",
+  "oids": [
+    112,
+    14
+  ],
+  "other": [
+    "OpenAI"
+  ],
+  "sources": [
+    {
+      "title": "Anthropic Investor Relations",
+      "url": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx"
+    },
+    {
+      "title": "Jack Clark",
+      "url": "https://www.oecd-events.org/e/2022-ai-wips/attendee/dc703326-e289-ec11-a507-a04a5e7d20d9"
+    },
+    {
+      "title": "Jack Clark | Schwarzman Centre for the Humanities",
+      "url": "https://www.schwarzmancentre.ox.ac.uk/people/jack-clark-bnrd"
+    },
+    {
+      "title": "Language Models are Few-Shot Learners",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "About - Import AI",
+      "url": "https://importai.substack.com/about"
+    },
+    {
+      "title": "Introducing Claude \\ Anthropic",
+      "url": "https://www.anthropic.com/news/introducing-claude"
+    },
+    {
+      "title": "Anthropic's core views on AI safety \\ Anthropic",
+      "url": "https://www.anthropic.com/news/core-views-on-ai-safety?subjects=claude"
+    },
+    {
+      "title": "Claude 3.7 Sonnet and Claude Code \\ Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
+    },
+    {
+      "title": "Anthropic raises $65B Series H at $965B valuation \\ Anthropic",
+      "url": "https://www.anthropic.com/news/series-h"
+    },
+    {
+      "title": "OpenAI co-founder Andrej Karpathy joins Anthropic's pre-training team | TechCrunch",
+      "url": "https://techcrunch.com/2026/05/19/openai-co-founder-andrej-karpathy-joins-anthropics-pre-training-team/"
+    },
+    {
+      "title": "Leadership at Anthropic \\ Anthropic",
+      "url": "https://www.anthropic.com/company/leadership"
+    },
+    {
+      "title": "斯坦福大学｜丹妮拉·阿莫代伊创业讲座",
+      "url": "https://events.stanford.edu/event/daniela_amodei_entrepreneurial_thought_leader_speaker_series_etl"
+    },
+    {
+      "title": "Anthropic prices initial public offering \\ Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering?hl=en-US"
+    },
+    {
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwrit…",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "title": "OpenAI co-founder Schulman leaves for Anthropic, Brockman takes extended leave | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/05/openai-co-founder-leaves-for-anthropic/"
+    },
+    {
+      "title": "Anthropic raises $124 million Series A \\ Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+    },
+    {
+      "title": "Constitutional AI: Harmlessness from AI feedback \\ Anthropic",
+      "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+    },
+    {
+      "title": "Introducing the next generation of Claude \\ Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-family"
+    },
+    {
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering \\ Anthropic",
+      "url": "https://www.anthropic.com/news/s1-sec"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Introducing OpenAI | OpenAI",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "title": "OpenAI LP | OpenAI",
+      "url": "https://openai.com/index/openai-lp/"
+    },
+    {
+      "title": "OpenAI API | OpenAI",
+      "url": "https://openai.com/index/openai-api/"
+    },
+    {
+      "title": "Introducing ChatGPT | OpenAI",
+      "url": "https://openai.com/index/chatgpt/"
+    },
+    {
+      "title": "GPT-4 | OpenAI",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "title": "OpenAI announces leadership transition | OpenAI",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/"
+    },
+    {
+      "title": "Sam Altman returns as CEO, OpenAI has a new initial board | OpenAI",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/"
+    },
+    {
+      "title": "Built to Benefit Everyone: OpenAI’s Updated Structure | OpenAI",
+      "url": "https://openai.com/index/built-to-benefit-everyone/"
+    },
+    {
+      "title": "The Next Chapter of the Microsoft–OpenAI Partnership | OpenAI",
+      "url": "https://openai.com/index/next-chapter-of-microsoft-openai-partnership/"
+    },
+    {
+      "title": "OpenAI Co-Founder John Schulman Joins Mira Murati’s Startup — The Information",
+      "url": "https://www.theinformation.com/briefings/openai-co-founder-john-schulman-is-joining-mira-muratis-startup"
+    },
+    {
+      "title": "OpenAI leadership team update | OpenAI",
+      "url": "https://openai.com/index/leadership-team-update/"
+    },
+    {
+      "title": "Leadership updates | OpenAI",
+      "url": "https://openai.com/index/leadership-updates-march-2025/"
+    },
+    {
+      "title": "Daniel Levy",
+      "url": "https://ai.stanford.edu/~danilevy/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "A letter from Sam & Jony | OpenAI",
+      "url": "https://openai.com/sam-and-jony/"
+    },
+    {
+      "title": "Jared Kaplan - Hertz Foundation",
+      "url": "https://www.hertzfoundation.org/people/jared-kaplan/"
+    },
+    {
+      "title": "Scaling Laws for Neural Language Models",
+      "url": "https://arxiv.org/abs/2001.08361"
+    },
+    {
+      "title": "Who is OpenAI interim CEO Emmett Shear? By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/who-is-openai-interim-ceo-emmett-shear-3238701"
+    },
+    {
+      "title": "GPT-5 and Agents Breakdown – w/ OpenAI Researchers Isa Fulford & Christina Kim | Andreessen…",
+      "url": "https://a16z.com/podcast/gpt-5-and-agents-breakdown-w-openai-researchers-isa-fulford-christina-kim/"
+    },
+    {
+      "title": "XAI co-founder Babuschkin departs to launch AI safety investment firm By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xai-cofounder-babuschkin-departs-to-launch-ai-safety-investment-firm-4190463"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Two Thinking Machines Lab Cofounders Are Leaving to Rejoin OpenAI | WIRED",
+      "url": "https://www.wired.com/story/thinking-machines-lab-cofounders-leave-for-openai/"
+    },
+    {
+      "title": "GPT-4o contributions | OpenAI",
+      "url": "https://openai.com/gpt-4o-contributions/"
+    },
+    {
+      "title": "DALL·E: Creating images from text | OpenAI",
+      "url": "https://openai.com/index/dall-e/"
+    },
+    {
+      "title": "Announcing The Stargate Project | OpenAI",
+      "url": "https://openai.com/index/announcing-the-stargate-project/"
+    },
+    {
+      "title": "Introducing GPT-5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5/?product=breeze"
+    },
+    {
+      "title": "Introducing GPT-5.5 | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-5-5/"
+    },
+    {
+      "title": "Scaling AI for everyone | OpenAI",
+      "url": "https://openai.com/index/scaling-ai-for-everyone/"
+    },
+    {
+      "title": "The next phase of the Microsoft OpenAI partnership | OpenAI",
+      "url": "https://openai.com/index/next-phase-of-microsoft-partnership/"
+    },
+    {
+      "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+      "url": "https://openai.com/index/gpt-6-astra/"
+    },
+    {
+      "title": "Model Release Notes | OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "title": "Accelerating the next phase of AI | OpenAI",
+      "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+    },
+    {
+      "title": "Confidential submission of draft S-1 to the SEC | OpenAI",
+      "url": "https://openai.com/index/openai-submits-confidential-s-1/"
+    },
+    {
+      "title": "Changelog | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra | OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "title": "ServiceNow powers actionable enterprise AI with OpenAI | OpenAI",
+      "url": "https://openai.com/index/servicenow-powers-actionable-enterprise-ai-with-openai/"
+    },
+    {
+      "title": "彭博 · 莱特卡普宣布离开 OpenAI",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/openai-executive-brad-lightcap-leaves-to-start-something-new"
+    },
+    {
+      "title": "Brad Lightcap, OpenAI's longtime COO, is leaving to 'start something new' | TechCrunch",
+      "url": "https://techcrunch.com/2026/08/11/brad-lightcap-openais-longtime-coo-is-leaving-to-start-something-new/"
+    },
+    {
+      "title": "OpenAI forms exclusive computing partnership with Microsoft to build new Azure AI supercompu…",
+      "url": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/"
+    },
+    {
+      "title": "Former OpenAI tech chief Murati launches AI startup, poaching staff from ChatGPT maker By Re…",
+      "url": "https://www.investing.com/news/stock-market-news/former-openai-technology-chief-mira-muratis-ai-startup-taps-top-researchers-from-competitors-3875339"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "报道超级计算机与机器学习发展。"
+    ],
+    [
+      "OpenAI时期",
+      "担任政策主管，参与语言模型研究。"
+    ],
+    [
+      "2020",
+      "与团队共同发表 GPT-3 少样本学习论文。"
+    ],
+    [
+      "2021",
+      "与阿莫代伊等共同创立 Anthropic。"
+    ],
+    [
+      "此后",
+      "领导 Anthropic Institute，研究前沿模型的社会影响。"
+    ]
+  ],
+  "works": [
+    [
+      "政策研究",
+      "参与 AI Index 和经合组织的 AI 系统分类工作。"
+    ],
+    [
+      "研究通讯",
+      "持续撰写 Import AI，讨论前沿论文及技术政策。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "个人研究通讯",
+      "title": "Import AI",
+      "desc": "作者定期选择前沿研究，分析实验结果、能力边界与政策影响。",
+      "url": "https://importai.substack.com/about",
+      "together": []
+    },
+    {
+      "type": "2020 · 论文",
+      "title": "Language Models are Few-Shot Learners",
+      "desc": "以 GPT-3 为例，比较无示例、一个示例和少量示例情况下的任务表现。",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "together": [
+        "jared-kaplan",
+        "dario-amodei"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Anthropic 联合创始人、Anthropic Institute 负责人",
+  "direct": 5
+}

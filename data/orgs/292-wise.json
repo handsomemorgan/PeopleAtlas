@@ -1,0 +1,135 @@
+{
+  "id": 292,
+  "name": "Wise",
+  "zh": "Wise 跨境汇款",
+  "other": [],
+  "hub": "europe",
+  "city": "伦敦",
+  "field": "跨境支付",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "两笔本地转账如何替代一次跨境汇款",
+  "story": "一个人在英国领工资，需要在爱沙尼亚还房贷，另一个人正好相反。两人参考市场中间价，分别在本地把钱转给对方。将这种做法扩大到成千上万名客户，需要连接各国清算网络，并处理双向资金需求不平衡的问题。",
+  "refs": [
+    {
+      "title": "Microsoft Word - Owl - Prospectus (2 July 2021) No Margin Refs",
+      "url": "https://wise.com/imaginary-v2/images/66edcbaae5e13b596fd612fede0a9482-Wise_Prospectus.pdf#page=48"
+    },
+    {
+      "title": "The Story of Wise",
+      "url": "https://wise.com/us/about/our-story/"
+    },
+    {
+      "title": "WISE 2023 Annual Report and Accounts",
+      "url": "https://wise.com/imaginary-v2/Wise-Annual-Report-Accounts-FY2023.pdf#page=8"
+    },
+    {
+      "title": "Strategic Report — At a glance",
+      "url": "https://wise.com/imaginary-v2/images/2aeb66e27009d06acbd6f46f746feae2-WIS001_Book.pdf#page=4"
+    },
+    {
+      "title": "Governance — Directors’ report continued",
+      "url": "https://wise.com/imaginary-v2/images/2aeb66e27009d06acbd6f46f746feae2-WIS001_Book.pdf#page=116"
+    },
+    {
+      "title": "Wise Group plc H1 FY27 Results | Fri, 11/13/2026 - 02:00",
+      "url": "https://owners.wise.com/news-releases/news-release-details/wise-group-plc-h1-fy27-results"
+    },
+    {
+      "title": "Wise debuts US listing on Nasdaq | Wise Newsroom",
+      "url": "https://newsroom.wise.com/en-NAM/265506-wise-debuts-us-listing-on-nasdaq/"
+    },
+    {
+      "title": "Leadership Team | Wise Plc.",
+      "url": "https://owners.wise.com/governance/leadership-team"
+    },
+    {
+      "title": "The Story of Wise",
+      "url": "https://wise.com/gb/about/our-story/"
+    },
+    {
+      "title": "Taavet Hinrikus hands over CEO reins at TransferWise to cofounder Kristo Kaarmann | TechCrunch",
+      "url": "https://techcrunch.com/2017/07/18/taavet-hinrikus-hands-over-ceo-reins-transferwise-to-cofounder-kristo-kaarmann/"
+    },
+    {
+      "title": "Governance at a glance",
+      "url": "https://owners.wise.com/static-files/2e0235eb-4d10-4e79-8697-58bd53e4abc8#page=57"
+    },
+    {
+      "title": "Wise Group plc H1 FY27 Results",
+      "url": "https://owners.wise.com/node/10416/pdf#page=1"
+    },
+    {
+      "title": "Revealing our 2019 annual report - Wise",
+      "url": "https://wise.com/gb/blog/annualreport2019"
+    }
+  ],
+  "links": [
+    291,
+    289,
+    71,
+    123,
+    314
+  ],
+  "metric": "2026 年 5 月起在纽约和伦敦两地交易",
+  "cast": [
+    {
+      "slug": "kristo-kaarmann",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，参与设计本地支付网络的换汇模式，并负责公司扩展到企业和平台客户。"
+    },
+    {
+      "slug": "taavet-hinrikus",
+      "kind": "^",
+      "role": "早期 Skype 员工，与凯尔曼共同创办汇款平台，历任 CEO 和董事长，上市后退出董事会。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010",
+      "text": "凯尔曼和欣里库斯共同创业，尝试把两人互换工资币种的经验做成汇款服务。",
+      "refs": [
+        8,
+        2
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "在伦敦推出 TransferWise。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "推出多币种账户，用户可以在换汇前后保留不同货币的余额。同年凯尔曼接任 CEO，欣里库斯转任董事长。",
+      "refs": [
+        13,
+        10
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "品牌缩短为 Wise，同年在伦敦证券交易所直接上市。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "5 月 11 日以 WSE 为代码在纳斯达克开始交易，保留伦敦第二上市地。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "公司披露 2027 财年上半年跨境交易量达 1,410 亿美元，较上年同期增加 24%，活跃客户约 1,622 万。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

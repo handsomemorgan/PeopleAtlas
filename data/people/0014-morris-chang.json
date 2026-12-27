@@ -1,0 +1,80 @@
+{
+  "name": "Morris Chang",
+  "zh": "张忠谋",
+  "hub": "新竹",
+  "org": "TSMC",
+  "orgZh": "台积电",
+  "role": "创始人、前董事长",
+  "field": "半导体",
+  "summary": "他将芯片设计和制造拆成由不同企业经营的业务，让没有晶圆厂的设计公司也能获得先进制造能力。",
+  "education": "曾就读哈佛大学，获麻省理工学院机械工程学士及硕士、斯坦福大学电气工程博士。",
+  "focus": "在德州仪器长期负责半导体业务，后任通用仪器总裁。赴新竹出任工业技术研究院院长后，他推动成立专注为客户生产芯片、不销售自有品牌芯片的台积电。",
+  "timeline": [
+    [
+      "1958",
+      "加入德州仪器。"
+    ],
+    [
+      "1985",
+      "出任工研院院长。"
+    ],
+    [
+      "1987",
+      "创办台积电。"
+    ],
+    [
+      "2009",
+      "再任台积电 CEO。"
+    ],
+    [
+      "2018",
+      "退休。"
+    ]
+  ],
+  "works": [
+    [
+      "专业晶圆代工",
+      "让工厂集中投入制程、产能和良率，设计客户保留产品与市场决策。"
+    ],
+    [
+      "《張忠謀自傳》",
+      "回顾在美国求学、半导体从业与创建台积电的经历。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "台积电｜创始人张忠谋",
+      "url": "https://pr.tsmc.com/chinese/news/2244"
+    },
+    {
+      "title": "台积电 · 公司披露文件",
+      "url": "https://investor.tsmc.com/static/secFillings/20F-2011.pdf#page=40"
+    },
+    {
+      "title": "维基百科 · 张忠谋生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Morris_Chang"
+    }
+  ],
+  "other": [
+    "Texas Instruments",
+    "General Instrument",
+    "ITRI"
+  ],
+  "slug": "morris-chang",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Morris_Chang_2021APEC.jpg",
+    "license": "CC BY 2.0",
+    "by": "總統府",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/morris-chang.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    38,
+    19,
+    39,
+    40
+  ],
+  "photo": null
+}

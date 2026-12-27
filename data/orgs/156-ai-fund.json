@@ -1,0 +1,114 @@
+{
+  "id": 156,
+  "name": "AI Fund",
+  "zh": "吴恩达人工智能基金",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "创业孵化",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "为尚未成形的公司寻找首批客户",
+  "story": "AI Fund 先和行业伙伴讨论哪些流程值得用机器学习改造，然后测试原型、寻找创业负责人，最后把验证过的方向独立成公司。最早的企业伙伴可能同时提供数据和试用场景。基金规模衡量能支持多少试验，项目仍需逐家赢得真实订单。",
+  "refs": [
+    {
+      "title": "Announcing the AI Fund: Building transformative AI companies | by Andrew Ng | Medium",
+      "url": "https://medium.com/%40andrewng/announcing-the-ai-fund-building-transformative-ai-companies-55c008663072"
+    },
+    {
+      "title": "AI Fund closes oversubscribed $190 million Fund II to co-found AI startups - AI Fund",
+      "url": "https://aifund.ai/insights/ai-fund-closes-oversubscribed-190-million-fund-ii-to-co-found-ai-startups/"
+    },
+    {
+      "title": "Andrew Ng - AI Fund",
+      "url": "https://aifund.ai/team-member/andrew-ng/"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "Warren Packard - AI Fund",
+      "url": "https://aifund.ai/team-member/warren-packard/"
+    },
+    {
+      "title": "Exporting knowledge and closing the AI talent gap: A conversation with Israel Niezen, CEO of…",
+      "url": "https://aifund.ai/insights/insights-exporting-knowledge-and-closing-the-ai-talent-gap-a-conversation-with-israel-niezen-ceo-of-factored/"
+    },
+    {
+      "title": "Workhelix Launch: Craft your company's plan for GenAI - AI Fund",
+      "url": "https://aifund.ai/insights/workhelix-launch-craft-your-companys-plan-for-genai/"
+    },
+    {
+      "title": "Feenyx - AI Fund",
+      "url": "https://aifund.ai/portfolio/feenyx/"
+    }
+  ],
+  "links": [
+    153,
+    154,
+    68,
+    189,
+    34
+  ],
+  "metric": "第二期基金募资约 1.9 亿美元",
+  "cast": [
+    {
+      "slug": "andrew-ng",
+      "kind": "*",
+      "role": "创始人兼管理合伙人，参与技术评估、产品选择和创始团队招募。"
+    },
+    {
+      "slug": "warren-packard",
+      "kind": "+",
+      "role": "曾任运营合伙人，后以顾问身份参与孵化早期技术企业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017",
+      "text": "吴恩达离开百度并推出 DeepLearning.AI，把精力分给教育与创业。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2018",
+      "text": "宣布成立 AI Fund，首期筹集 1.75 亿美元，出资方包括 NEA、红杉和 Greylock。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2022.08",
+      "text": "公布 Factored 的创业经历。团队在拉丁美洲招聘并培养机器学习工程师，帮助有项目、缺人才的企业组建团队。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024.04",
+      "text": "吴恩达与埃里克·布林约尔松、安迪·麦卡菲等人介绍 Workhelix，让企业从具体岗位和任务入手判断在哪些环节引入生成式 AI。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.05",
+      "text": "公布第二期基金完成约 1.9 亿美元募集，继续与行业伙伴共同发起新公司。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "据 AI Fund 的投资组合记录，提供候选人筛选和面试评估服务的 Feenyx 被 Recruiter.com 收购。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

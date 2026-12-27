@@ -1,0 +1,134 @@
+{
+  "slug": "ludvig-strigeus",
+  "name": "Ludvig Strigeus",
+  "zh": "路德维格·斯特里格斯",
+  "role": "原始开发者，优化程序体积和性能，随后参与开发 Spotify。",
+  "org": "µTorrent",
+  "orgZh": "轻量文件传输客户端",
+  "field": "网络软件",
+  "hub": "瑞典",
+  "summary": "斯特里格斯的早期作品 µTorrent 以程序小、资源占用低著称。转入 Spotify 后，他面对的目标变成让用户点击一首歌就能尽快听到声音。客户端的响应速度和资源管理经验成为流媒体早期技术的一部分。",
+  "oids": [
+    111,
+    109
+  ],
+  "other": [
+    "Spotify"
+  ],
+  "sources": [
+    {
+      "title": "Wall of fame - ett stjärngalleri av alumner | Chalmers",
+      "url": "https://www.chalmers.se/om-chalmers/alumn/wall-of-fame/"
+    },
+    {
+      "title": "uTorrent Inventor Wins Prestigious Technology Innovation Award * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-inventor-wins-prestigious-technology-innovation-award-221114/"
+    },
+    {
+      "title": "BitTorrent Inc Buys uTorrent * TorrentFreak",
+      "url": "https://torrentfreak.com/BitTorrent-inc-buys-%C2%B5torrent/"
+    },
+    {
+      "title": "BitTorrent Inc. acquires uTorrent - AfterDawn",
+      "url": "https://www.afterdawn.com/news/article.cfm/2006/12/07/bittorrent_inc_acquires_utorrent"
+    },
+    {
+      "title": "Spotify Owned uTorrent Before BitTorrent Inc. Acquired It * TorrentFreak",
+      "url": "https://torrentfreak.com/spotify-owned-utorrent-before-bittorrent-acquired-it-180305/"
+    },
+    {
+      "title": "uTorrent Turns 10 Years Old Today * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-turns-10-years-old-today-150918/"
+    },
+    {
+      "title": "Lunch with the FT: Daniel Ek",
+      "url": "https://www.euro2day.gr/ftcom_en/article-ft-en/1139430/lunch-with-the-ft-daniel-ek.html"
+    },
+    {
+      "title": "uTorrent Breaks 100 Million Monthly Users * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-breaks-100-million-monthly-users-110817/"
+    },
+    {
+      "title": "uTorrent Debuts Native Android Client * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-debuts-native-android-client-120905/"
+    },
+    {
+      "title": "BitTorrent launches uTorrent Web to let you download and play files in your browser | Ventur…",
+      "url": "https://venturebeat.com/business/bittorrent-launches-utorrent-web-to-let-you-download-and-play-files-in-your-browser"
+    },
+    {
+      "title": "BitTorrent's uTorrent Web passes 1 million daily active users | VentureBeat",
+      "url": "https://venturebeat.com/business/bittorrents-utorrent-web-passes-1-million-daily-active-users"
+    },
+    {
+      "title": "Spotify — Spotify: A Visual History",
+      "url": "https://newsroom.spotify.com/spotify-timeline/"
+    },
+    {
+      "title": "Spotify — About Spotify",
+      "url": "https://newsroom.spotify.com/company-info/"
+    },
+    {
+      "title": "Spotify - Governance",
+      "url": "https://investors.spotify.com/governance/"
+    },
+    {
+      "title": "Spotify Announces Leadership Evolution: Daniel Ek to Become Executive Chairman, Alex Norströ…",
+      "url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    },
+    {
+      "title": "Daniel Ek, Spotify - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+    },
+    {
+      "title": "Spotify投资档案",
+      "url": "https://www.accel.com/companies/spotify"
+    },
+    {
+      "title": "Audio-First — Spotify",
+      "url": "https://newsroom.spotify.com/2019-02-06/audio-first/"
+    },
+    {
+      "title": "With Audiobooks Launching in the U.S. Today, Spotify Is the Home for All the Audio You Love…",
+      "url": "https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/"
+    },
+    {
+      "title": "Spotify Reports Third Quarter 2026 Earnings — Spotify",
+      "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    }
+  ],
+  "timeline": [
+    [
+      "2005",
+      "发布 µTorrent。"
+    ],
+    [
+      "2006",
+      "转入 Spotify 早期团队，参与流媒体平台开发。"
+    ],
+    [
+      "2015",
+      "获查尔姆斯理工大学荣誉博士学位。"
+    ],
+    [
+      "2020",
+      "获瑞典工程界的波尔海姆奖。"
+    ]
+  ],
+  "works": [
+    [
+      "轻量软件",
+      "开发体积很小的桌面文件传输客户端。"
+    ],
+    [
+      "流媒体架构",
+      "参与 Spotify 核心技术平台的设计和性能优化。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "查尔姆斯理工大学计算机工程专业校友。",
+  "headline": "软件工程师、Spotify 早期架构师",
+  "direct": 2
+}

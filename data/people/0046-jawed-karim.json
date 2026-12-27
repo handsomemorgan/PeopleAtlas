@@ -1,0 +1,68 @@
+{
+  "name": "Jawed Karim",
+  "zh": "贾维德·卡里姆",
+  "hub": "硅谷",
+  "org": "YouTube",
+  "orgZh": "优兔",
+  "role": "联合创始人、早期投资人",
+  "field": "互联网",
+  "summary": "在 PayPal 开发实时反欺诈技术，后来参与创建 YouTube，并以投资人身份支持 Airbnb 的早期团队。",
+  "education": "2004 年获伊利诺伊大学厄巴纳－香槟分校计算机科学学士学位，2008 年获斯坦福大学计算机科学硕士学位。",
+  "focus": "大学期间在美国国家超级计算应用中心工作，毕业前加入 PayPal。与赫尔利和陈士骏共同开发 YouTube 的概念及产品，参与争取红杉首轮融资。后来与基思·拉博伊斯、凯文·哈茨共同组建 YVentures。",
+  "timeline": [
+    [
+      "2005",
+      "共同创办 YouTube，并上传平台第一段视频。"
+    ],
+    [
+      "2008",
+      "取得斯坦福大学硕士学位。"
+    ],
+    [
+      "2009",
+      "YVentures 参与 Airbnb 种子轮投资。"
+    ]
+  ],
+  "works": [
+    [
+      "Me at the zoo",
+      "在动物园录制并上传的短片，留下 YouTube 最早期产品使用记录。"
+    ],
+    [
+      "YVentures",
+      "从工程师和创始人转向为其他初创公司提供资金与创业支持。"
+    ]
+  ],
+  "other": [
+    "PayPal",
+    "YVentures"
+  ],
+  "sources": [
+    {
+      "title": "伊利诺伊大学工程学院校友名人堂",
+      "url": "https://grainger.illinois.edu/alumni/hall-of-fame/Jawed-Karim"
+    },
+    {
+      "title": "YouTube首轮融资公告",
+      "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/"
+    },
+    {
+      "title": "平台首段视频发布页",
+      "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+    }
+  ],
+  "photo": null,
+  "slug": "jawed-karim",
+  "credit": {
+    "url": "https://ws.engr.illinois.edu/sitemanager/viewphoto.aspx?id=71313&s=350",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    105,
+    79,
+    106
+  ]
+}

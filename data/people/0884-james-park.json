@@ -1,0 +1,109 @@
+{
+  "slug": "james-park",
+  "name": "James Park",
+  "zh": "詹姆斯·帕克",
+  "role": "Fitbit 联合创始人兼 CEO，代表买方解释收购软件团队和知识产权的目的。",
+  "org": "Pebble",
+  "orgZh": "Pebble 智能手表",
+  "field": "可穿戴设备",
+  "hub": "帕洛阿尔托",
+  "summary": "帕克和搭档埃里克·弗里德曼看到小型传感器与无线连接的成本降了下来，决定把日常运动记录变成一款大众产品。在接手 Pebble 的部分资产时，他选择的是软件和固件能力，原有的手表系列没有随交易转移。",
+  "oids": [
+    355
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "FITBIT INC",
+      "url": "https://d1lge852tjjqow.cloudfront.net/CIK-0001447599/45372d17-67e7-46fd-ab5a-a8ab90f28421.pdf#page=107"
+    },
+    {
+      "title": "Fitbit CEO to Keynote CES 2016 Leaders in Technology Dinner | SGB Media Online",
+      "url": "https://sgbonline.com/fitbit-ceo-to-keynote-ces-2016-leaders-in-technology-dinner/"
+    },
+    {
+      "title": "Fitbit acquires assets from Pebble",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-acquires-assets-pebble/"
+    },
+    {
+      "title": "Google completes Fitbit acquisition",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit-acquisition/"
+    },
+    {
+      "title": "Success and Failure at Pebble",
+      "url": "https://ericmigi.com/blog/success-and-failure-at-pebble/"
+    },
+    {
+      "title": "Pebble Time smartwatch raised $20.3m in Kickstarter crowdfunding | Smartwatches | The Guardian",
+      "url": "https://www.theguardian.com/technology/2015/mar/30/pebble-time-smartwatch-kickstarter-crowdfunding"
+    },
+    {
+      "title": "See the code that powered the Pebble smartwatches | Google Open Source Blog",
+      "url": "https://opensource.googleblog.com/2025/01/see-code-that-powered-pebble-smartwatches.html?m=1"
+    },
+    {
+      "title": "Why We’re Bringing Pebble Back",
+      "url": "https://ericmigi.com/blog/why-were-bringing-pebble-back/"
+    },
+    {
+      "title": "Pebble is back! // Pebble Developers",
+      "url": "https://developer.repebble.com/weareback/"
+    },
+    {
+      "title": "Pebble Shipping Timelines: Time 2, Round 2 & Index 01 | Pebble Help Center",
+      "url": "https://help.repebble.com/en/articles/14892130-shipping-timelines"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "联合创办软件企业 Epesi Technologies，任技术负责人。"
+    ],
+    [
+      "其后",
+      "在 CNET Networks 负责产品开发。"
+    ],
+    [
+      "2007",
+      "与弗里德曼创办 Fitbit，担任董事、总裁兼 CEO。"
+    ],
+    [
+      "2015.05",
+      "出任 Fitbit 董事长。"
+    ],
+    [
+      "2016.12",
+      "收购 Pebble 的部分人才和技术。"
+    ],
+    [
+      "2021.01",
+      "Google 宣布完成对 Fitbit 的收购。"
+    ]
+  ],
+  "works": [
+    [
+      "活动追踪",
+      "结合传感器和无线同步，记录用户的日常活动。"
+    ],
+    [
+      "手表平台",
+      "通过外部技术团队补充操作系统与应用开发能力。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 收购公告",
+      "title": "Fitbit 接手了什么",
+      "desc": "从买方角度区分软件、固件、人才与旧手表产品。",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-acquires-assets-pebble/",
+      "together": [
+        "eric-migicovsky"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "可穿戴设备、消费产品",
+  "headline": "Fitbit 联合创始人、原 CEO",
+  "direct": 4
+}

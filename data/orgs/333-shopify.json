@@ -1,0 +1,204 @@
+{
+  "id": 333,
+  "name": "Shopify",
+  "zh": "Shopify 独立站",
+  "other": [],
+  "hub": "pacific",
+  "city": "渥太华",
+  "field": "电商软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "卖滑雪板的人把网店系统卖给了同行",
+  "story": "Snow Devil 想做一家有自己品牌的线上雪具店，创始团队却花了许多时间解决建站和结账问题。他们把自用软件拆出来，提供给也想经营独立网店的商家。应用商店让外部开发者接手营销、配送和库存等细分需求，平台不必逐项开发。",
+  "refs": [
+    {
+      "title": "Shopify Founders: Earliest Merchant Stories (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/earliest-businesses"
+    },
+    {
+      "title": "Ecommerce Platform Shopify Is Live and Open for Merchants - Shopify",
+      "url": "https://www.shopify.com/blog/3026632-shopify-is-live"
+    },
+    {
+      "title": "Tobi Lütke: Shopify Founder’s Success Advice (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/shopify-ceo-tobi-lutke-shares-his-secrets-to-entrepreneurial-success"
+    },
+    {
+      "title": "Shopify Launches API Platform and App Store",
+      "url": "https://www.shopify.com/news/shopify-launches-api-platform-and-app-store"
+    },
+    {
+      "title": "The Story of the New Shopify App Store - Shopify Canada",
+      "url": "https://www.shopify.com/ca/partners/blog/story-of-the-new-app-store"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/news/shopify-q4-2025-financial-results"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/investors/press-releases/shopifys-standout-2025-launchpad-new-era-of-commerce-2026"
+    },
+    {
+      "title": "Kaz Nejatian | Management | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/management/kaz-nejatian"
+    },
+    {
+      "title": "Board of Directors - Shopify",
+      "url": "https://www.shopify.com/investors/board-of-directors"
+    },
+    {
+      "title": "Shopify | Trevor Cole",
+      "url": "https://www.trevorcole.com/journalism/shopify.html"
+    },
+    {
+      "title": "Shopify · 2017 年 2 月公司年报及设计团队履历",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001594805/c6f2bbf3-8d32-46dc-a60e-cd8ef1146e5d.pdf#page=64"
+    },
+    {
+      "title": "Shopify Launches Revolutionary Point of Sale System",
+      "url": "https://www.shopify.com/news/shopify-launches-revolutionary-point-of-sale-system"
+    },
+    {
+      "title": "Shopify Launches Shopify Plus",
+      "url": "https://www.shopify.com/news/shopify-launches-shopify-plus"
+    },
+    {
+      "title": "Shopify · 任命首位首席运营官芬克尔斯坦",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480516000012/pressrelease.htm"
+    },
+    {
+      "title": "Shopify Completes Sale of Shopify Logistics to Flexport",
+      "url": "https://www.shopify.com/investors/press-releases/shopify-completes-sale-of-shopify-logistics-flexport"
+    },
+    {
+      "title": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22%",
+      "url": "https://www.shopify.com/news/shopify-q3-2026-financial-results"
+    }
+  ],
+  "links": [
+    82,
+    71,
+    326,
+    295,
+    290,
+    173,
+    215
+  ],
+  "metric": "2026 年第三季度平台成交总额约 1,190 亿美元",
+  "cast": [
+    {
+      "slug": "tobias-lutke",
+      "kind": "*",
+      "role": "创始人兼 CEO，从为自营商店编写软件开始，主导把建站工具变成订阅平台。"
+    },
+    {
+      "slug": "harley-finkelstein",
+      "kind": "+",
+      "role": "担任总裁，负责商家增长、合作伙伴和平台商业化。"
+    },
+    {
+      "slug": "daniel-weinand",
+      "kind": "^",
+      "role": "联合创始人，2005 年加入，参与创办 Shopify 平台，后来负责设计、创意及组织文化。"
+    },
+    {
+      "slug": "scott-lake",
+      "kind": "^",
+      "role": "联合创始人、早期经营负责人，参与把雪具店技术转为对外服务的产品。"
+    },
+    {
+      "slug": "kaz-nejatian",
+      "kind": "^",
+      "role": "担任首席运营官兼产品副总裁，2025 年离开并转往 Opendoor。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2004",
+      "text": "吕特克和莱克在加拿大经营线上滑雪板商店 Snow Devil。吕特克找不到合适的软件，开始自己写程序。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2005.08",
+      "text": "网页设计师韦南德加入团队，参与把自用店铺改造成可以对外销售的产品。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "6 月 2 日正式对外开放 Shopify 电商平台。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "吕特克从技术负责人转任 CEO。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "推出应用商店，第三方可以把工具卖给使用 Shopify 的商户。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2013.08",
+      "text": "推出实体门店收银系统 Shopify POS，让商户能在同一后台管理线上和店内销售。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2014.02",
+      "text": "发布 Shopify Plus，开始针对大型商户提供服务。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "5 月公司公开上市，代码 SHOP。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2016.01",
+      "text": "芬克尔斯坦成为首位 COO，管理面向商家和开发者的多个部门。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2023.06.06",
+      "text": "完成向 Flexport 出售物流业务的交易，获得相当于 Flexport 13% 权益的股份，在已有持股之外增加投资。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "第四季度收入同比增长 31%，管理层开始将 AI 辅助的商品发现和下单纳入下一阶段产品方向。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.11.03",
+      "text": "公司公布第三季度平台成交总额约 1,190 亿美元，平台自身收入同比增长 32%，自由现金流率为 22%。",
+      "refs": [
+        16
+      ]
+    }
+  ]
+}

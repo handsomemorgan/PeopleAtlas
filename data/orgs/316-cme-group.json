@@ -1,0 +1,231 @@
+{
+  "id": 316,
+  "name": "CME Group",
+  "zh": "芝商所集团",
+  "other": [],
+  "hub": "street",
+  "city": "芝加哥",
+  "field": "衍生品交易所",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从鸡蛋和谷物到汇率与利率",
+  "story": "农产品生产者和商人需要提前约定价格。标准化的期货合约把这种风险转给愿意承担波动的参与者。汇率制度变化后，金融市场也有了类似需求。电子交易和清算体系又让各地交易者能在不同时区参与同一个市场。",
+  "refs": [
+    {
+      "title": "CME Group Overview: Advance with Confidence",
+      "url": "https://www.cmegroup.com/company/visit/files/cme-group-overview.pdf#page=2"
+    },
+    {
+      "title": "Form 10-K for CME Group INC filed 02/26/2026",
+      "url": "https://investor.cmegroup.com/static-files/a2aa7030-1c4c-44a5-88b1-1379b9d5276f#page=5"
+    },
+    {
+      "title": "Friday Fun Fact: The Genesis of Currency Futures - CME Group",
+      "url": "https://www.cmegroup.com/en/education/articles-and-reports/the-genesis-of-currency-futures.html"
+    },
+    {
+      "title": "Midwest Grain Trade: History of Futures Exchanges - CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/midwest-grain-trade-history-of-futures-exchanges"
+    },
+    {
+      "title": "芝商所 · 业务结构与并购历史",
+      "url": "https://www.cmegroup.com/investor-relations/annual-review/2017/downloads/CME_Group_2017_Form_10K.pdf#page=5"
+    },
+    {
+      "title": "CME and CBOT Complete Merger Creating the Leading Global Financial Exchange | CME Group Inc.",
+      "url": "https://investor.cmegroup.com/news-releases/news-release-details/cme-and-cbot-complete-merger-creating-leading-global-financial"
+    },
+    {
+      "title": "CME Group Announces Retirement of Leo Melamed - CME Group",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2018/2/08/cme_group_announcesretirementofleomelamed.html"
+    },
+    {
+      "title": "CME Group Terry Duffy Will Step Down as Chief Executive Officer and Transition to Executive…",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2026/6/17/cme_group_terry_duffywillstepdownaschiefexecutiveofficerandtrans.html"
+    },
+    {
+      "title": "Form 8-K for CME Group INC filed 06/17/2026",
+      "url": "https://investor.cmegroup.com/static-files/4a8cc8b0-8c25-4c04-9917-297dbaeede9a#page=39"
+    },
+    {
+      "title": "Terry Duffy | FIA",
+      "url": "https://www.fia.org/hall-fame/articles/terry-duffy"
+    },
+    {
+      "title": "Leo Melamed | Museum of American Finance",
+      "url": "https://www.moaf.org/about/people/leo-melamed"
+    },
+    {
+      "title": "Management Team — CME Group - CME Group",
+      "url": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "title": "CME Group Completes Acquisition of NEX, Creating a Leading Global Markets Company Across Fut…",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2018/11/02/cme-group-completesacquisitionofnexcreatingaleadingglobalmarkets"
+    },
+    {
+      "title": "CME Group Announces Launch of 24/7 Cryptocurrency Futures and Options Trading - CME Group",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2026/6/01/cme-group-announceslaunchof247cryptocurrencyfuturesandoptionstra"
+    },
+    {
+      "title": "CME Group Announces Launch of Bitcoin Futures - CME Group",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2017/10/31/cme_group_announceslaunchofbitcoinfutures.html"
+    },
+    {
+      "title": "Form 8-K for CME Group INC filed 06/17/2026",
+      "url": "https://investor.cmegroup.com/static-files/4a8cc8b0-8c25-4c04-9917-297dbaeede9a#page=2"
+    },
+    {
+      "title": "CME Group Inc. Reports Highest Q3 Revenue on Record for Q3 2026 - CME Group",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2026/10/21/cme-group-inc-reportshighestq3revenueonrecordforq32026"
+    },
+    {
+      "title": "CME Clearing At 100: Why Centralized Clearing Matters More Than Ever - OpenMarkets",
+      "url": "https://www.cmegroup.com/openmarkets/finance/2019/15697-cme-clearing-at-100-why-centralized-clearing-matters-more-than-ever.html"
+    },
+    {
+      "title": "CME Group 2014 Annual Report",
+      "url": "https://www.cmegroup.com/investor-relations/annual-review/2014/downloads/CME_Group_2014_Annual_Report.pdf#page=17"
+    },
+    {
+      "title": "Product Anniversaries - CME Group",
+      "url": "https://www.cmegroup.com/company/product-anniversaries.html"
+    }
+  ],
+  "links": [
+    313,
+    314,
+    123,
+    50,
+    310
+  ],
+  "metric": "2026 年第三季度日均成交 2,940 万份合约",
+  "cast": [
+    {
+      "slug": "terry-duffy",
+      "kind": "*",
+      "role": "2002 年开始担任董事长，2016 年起兼任 CEO，参与整合主要商品和金融期货交易所。"
+    },
+    {
+      "slug": "lynne-fitzpatrick",
+      "kind": "+",
+      "role": "总裁兼首席财务官，按 2026 年公告将在 2027 年接任 CEO。"
+    },
+    {
+      "slug": "leo-melamed",
+      "kind": "^",
+      "role": "推动金融期货和 Globex 电子交易的资深市场组织者，2018 年退出董事会。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1848",
+      "text": "芝加哥期货交易所 CBOT 成立，服务谷物等商品交易。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "1898",
+      "text": "后来发展为 CME 的黄油和鸡蛋交易组织成立，两家交易所当时独立经营。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1972",
+      "text": "浮动汇率时代临近，CME 通过国际货币市场推出外汇期货。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "1981",
+      "text": "推出欧洲美元期货，交易品类扩展到短期利率风险。",
+      "refs": [
+        18
+      ]
+    },
+    {
+      "date": "1982",
+      "text": "推出标普 500 指数期货，投资者可以用一份合约调整整个股票组合的市场风险。",
+      "refs": [
+        1,
+        20
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "梅拉梅德推动筹建 Globex，把交易从芝加哥的喊价场地延伸至电子网络。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "Globex 电子交易平台上线，合约可以在场内交易时段之外撮合。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "芝加哥商业交易所公开上市，席位制市场进一步转向由上市公司经营。",
+      "refs": [
+        19
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "CME 与 CBOT 完成合并，组成芝商所集团。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "与纽约商业交易所控股公司合并，扩大能源和金属产品。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2017.10",
+      "text": "宣布计划推出比特币期货，将交易所产品拓展到数字资产。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2018.11",
+      "text": "收购 NEX，客户得以在同一集团的业务体系内使用期货、现货和场外交易服务。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.05.29",
+      "text": "数字货币期货与期权开始每周七天、每天 24 小时交易。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.06",
+      "text": "公布接班安排。按监管文件，琳恩·菲茨帕特里克将在 2027 年 3 月 1 日与上年年报提交日两者中较晚的一天接任 CEO，特里·达菲转任执行董事长。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "公布第三季度日均成交 2,940 万份合约，其中约 900 万份来自美国以外市场。",
+      "refs": [
+        17
+      ]
+    }
+  ]
+}

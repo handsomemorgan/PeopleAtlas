@@ -1,0 +1,161 @@
+{
+  "slug": "tobias-lutke",
+  "name": "Tobias Lütke",
+  "zh": "托比亚斯·吕特克",
+  "role": "创始人兼 CEO，从为自营商店编写软件开始，主导把建站工具变成订阅平台。",
+  "org": "Shopify",
+  "orgZh": "Shopify 独立站",
+  "field": "电商软件",
+  "hub": "渥太华",
+  "summary": "吕特克在德国学编程，移居加拿大后和朋友开了一家网上滑雪板商店。现成软件很难做出他想要的购物体验，他索性自己动手。后来愿意为软件付钱的商家越来越多，开发工具成了团队的主要生意。",
+  "oids": [
+    333
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Board of Directors - Shopify",
+      "url": "https://www.shopify.com/investors/board-of-directors"
+    },
+    {
+      "title": "Shopify · 2025 年年报与高管履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm"
+    },
+    {
+      "title": "Shopify | Trevor Cole",
+      "url": "https://www.trevorcole.com/journalism/shopify.html"
+    },
+    {
+      "title": "Tobi Lütke: Shopify Founder’s Success Advice (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/shopify-ceo-tobi-lutke-shares-his-secrets-to-entrepreneurial-success"
+    },
+    {
+      "title": "Shopify Launches API Platform and App Store",
+      "url": "https://www.shopify.com/news/shopify-launches-api-platform-and-app-store"
+    },
+    {
+      "title": "Shopify Completes Sale of Shopify Logistics to Flexport",
+      "url": "https://www.shopify.com/investors/press-releases/shopify-completes-sale-of-shopify-logistics-flexport"
+    },
+    {
+      "title": "Shopify Sustains Rapid Growth with Revenue Up 32% and Free Cash Flow Margin of 22%",
+      "url": "https://www.shopify.com/news/shopify-q3-2026-financial-results"
+    },
+    {
+      "title": "Shopify Founders: Earliest Merchant Stories (2026) - Shopify",
+      "url": "https://www.shopify.com/blog/earliest-businesses"
+    },
+    {
+      "title": "Ecommerce Platform Shopify Is Live and Open for Merchants - Shopify",
+      "url": "https://www.shopify.com/blog/3026632-shopify-is-live"
+    },
+    {
+      "title": "The Story of the New Shopify App Store - Shopify Canada",
+      "url": "https://www.shopify.com/ca/partners/blog/story-of-the-new-app-store"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/news/shopify-q4-2025-financial-results"
+    },
+    {
+      "title": "Shopify’s Standout 2025: The Launchpad for a New Era of Commerce in 2026",
+      "url": "https://www.shopify.com/investors/press-releases/shopifys-standout-2025-launchpad-new-era-of-commerce-2026"
+    },
+    {
+      "title": "Kaz Nejatian | Management | Opendoor Technologies Inc.",
+      "url": "https://investor.opendoor.com/management/kaz-nejatian"
+    },
+    {
+      "title": "Shopify · 2017 年 2 月公司年报及设计团队履历",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001594805/c6f2bbf3-8d32-46dc-a60e-cd8ef1146e5d.pdf#page=64"
+    },
+    {
+      "title": "Shopify Launches Revolutionary Point of Sale System",
+      "url": "https://www.shopify.com/news/shopify-launches-revolutionary-point-of-sale-system"
+    },
+    {
+      "title": "Shopify Launches Shopify Plus",
+      "url": "https://www.shopify.com/news/shopify-launches-shopify-plus"
+    },
+    {
+      "title": "Shopify · 任命首位首席运营官芬克尔斯坦",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480516000012/pressrelease.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在德国接受程序员学徒训练，曾在西门子实习，后来移居加拿大。"
+    ],
+    [
+      "2004.09",
+      "与斯科特·莱克合作经营 Snow Devil，负责软件开发。"
+    ],
+    [
+      "2006.06",
+      "将内部使用的网店程序做成对外服务的平台 Shopify。"
+    ],
+    [
+      "2008.04",
+      "从 CTO 转任 CEO。"
+    ],
+    [
+      "2009.06",
+      "推出应用商店，外部开发者开始直接服务平台商家。"
+    ],
+    [
+      "2015.05",
+      "Shopify 上市。"
+    ],
+    [
+      "2023.06",
+      "将物流业务出售给 Flexport，回到以商业软件为主的经营方式。"
+    ],
+    [
+      "2026.11",
+      "公司公布第三季度平台成交额约 1,190 亿美元。"
+    ]
+  ],
+  "works": [
+    [
+      "开源软件",
+      "参加 Ruby on Rails 核心团队，创建 Active Merchant 等开源软件库，为开发者提供接入支付服务的工具。"
+    ],
+    [
+      "网店基础设施",
+      "把自用店铺的功能拆成商户可配置的工具，再开放接口让开发者提供扩展。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 创业访谈",
+      "title": "从滑雪板商店学到什么",
+      "desc": "在创业二十年之际，吕特克向 Shopify Masters 回顾如何发现其他店主对软件的需求。",
+      "url": "https://www.shopify.com/blog/shopify-ceo-tobi-lutke-shares-his-secrets-to-entrepreneurial-success",
+      "together": []
+    },
+    {
+      "type": "2014 · 人物特写",
+      "title": "从产品开发到公司经营",
+      "desc": "记者特雷弗·科尔访问早期合伙人，记录雪具店的来历和 2008 年前后的管理交接。",
+      "url": "https://www.trevorcole.com/journalism/shopify.html",
+      "together": [
+        "daniel-weinand",
+        "scott-lake"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在德国完成以实践为主的程序员学徒训练。",
+  "focus": "电子商务、开源软件",
+  "headline": "Shopify 联合创始人兼 CEO",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Tobias_L%C3%BCtke,_Shopify.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Union Eleven"
+  },
+  "pic": "portraits/tobias-lutke.jpg"
+}

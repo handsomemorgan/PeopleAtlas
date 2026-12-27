@@ -1,0 +1,135 @@
+{
+  "id": 99,
+  "name": "Simons Foundation",
+  "zh": "西蒙斯基金会",
+  "other": [],
+  "hub": "orbit",
+  "city": "纽约",
+  "field": "科学资助",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "基金会既发研究经费，也自己建研究所",
+  "story": "西蒙斯夫妇先通过资助大学和科学家支持长期基础研究。天文学、生命科学和数学都越来越需要专门的软件与计算团队，单个课题组很难长期保留这些岗位。基金会于是建立内部研究所，让算法、程序和仪器产生的数据得到持续维护与复用。",
+  "refs": [
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/our-history/"
+    },
+    {
+      "title": "Our History – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/About/Our%20History/"
+    },
+    {
+      "title": "About – Simons Foundation",
+      "url": "https://www.simonsfoundation.org/about/"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Simons Foundation Announces Historic $500M Gift to Stony Brook University Endowment - SBU News",
+      "url": "https://news.stonybrook.edu/university/simons-foundation-announces-historic-500m-gift-to-stony-brook-university-endowment/"
+    },
+    {
+      "title": "Letter From the President | Simons Foundation 2023 Annual Report",
+      "url": "https://annualreports.simonsfoundation.org/2023/letter-from-the-president/"
+    },
+    {
+      "title": "Now Available: Largest-Ever Whole-Genome Sequencing Dataset for Autism Research – Simons Fou…",
+      "url": "https://www.simonsfoundation.org/news/now-available-largest-ever-whole-genome-sequencing-dataset-for-autism-research/"
+    },
+    {
+      "title": "Simons Foundation Launches $15M Effort To Help Mathematicians Navigate AI Era – Simons Found…",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+    }
+  ],
+  "links": [
+    97,
+    98,
+    134,
+    139,
+    138
+  ],
+  "metric": "2016 年 · 熨斗研究所成立",
+  "cast": [
+    {
+      "slug": "jim-simons",
+      "kind": "!",
+      "role": "联合创始人，将数学研究与投资积累转入基础科学、教育和科研机构建设。"
+    },
+    {
+      "slug": "marilyn-simons",
+      "kind": "*",
+      "role": "联合创始人，1994 至 2021 年任首任总裁，组织长期资助并推动自闭症研究。"
+    },
+    {
+      "slug": "david-spergel",
+      "kind": "*",
+      "role": "天体物理学家，创建计算天体物理中心，2021 年接任基金会总裁。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "吉姆和玛丽莲·西蒙斯共同创办基金会。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "开始系统考察自闭症基础科学研究的资助需求。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "启动自闭症研究计划 SFARI，促进跨团队共享研究资源。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "熨斗研究所成立，在基金会内部组织计算科学研究。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "玛丽莲结束首任总裁任期，天体物理学家戴维·斯佩格尔接任总裁并继续科学项目。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2023.06",
+      "text": "宣布向石溪大学提供 5 亿美元捐赠基金。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.09.08",
+      "text": "向合资格研究者提供 SPARK 研究超过 4.5 万名参与者的全基因组测序资料，支持跨机构的自闭症研究。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.10.15",
+      "text": "与 Anthropic 和 OpenAI 合计承诺提供 1,500 万美元的资金与资源。由基金会管理资助，支持数学家研究如何使用 AI 工具。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

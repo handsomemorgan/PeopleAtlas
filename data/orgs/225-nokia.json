@@ -1,0 +1,164 @@
+{
+  "id": 225,
+  "name": "Nokia",
+  "zh": "诺基亚",
+  "other": [],
+  "hub": "europe",
+  "city": "埃斯波",
+  "field": "通信网络",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "卖掉手机后，诺基亚留下了什么",
+  "story": "诺基亚曾靠手机设计、供应链和运营商渠道占据优势。智能手机竞争转向操作系统和应用生态后，它先与微软合作，再出售终端业务。网络设备、专利和工业研发继续留在集团，随后通过收购阿尔卡特朗讯与 Infinera 补齐固定接入和光传输。",
+  "refs": [
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_form_20-f_2014_1.pdf#page=128"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf#page=21"
+    },
+    {
+      "title": "Nokia Annual Report on Form 20-F 2022",
+      "url": "https://www.nokia.com/system/files/2023-03/nokia-form-20-f-2022.pdf#page=16"
+    },
+    {
+      "title": "General facts on Nokia",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/nokia_annual_accounts_2015.pdf#page=107"
+    },
+    {
+      "title": "Nokia completes acquisition of Infinera to create innovation powerhouse in optical networks,…",
+      "url": "https://www.nokia.com/newsroom/nokia-completes-acquisition-of-infinera-to-create-innovation-powerhouse-in-optical-networks-with-the-scale-to-power-the-data-center-revolution/"
+    },
+    {
+      "title": "Nokia in 2024",
+      "url": "https://www.nokia.com/system/files/2025-04/nokia-annual-report-2024_1.pdf#page=283"
+    },
+    {
+      "title": "Inside information: Nokia announces a leadership transition – Justin Hotard appointed as suc…",
+      "url": "https://www.nokia.com/newsroom/inside-information-nokia-announces-a-leadership-transition---justin-hotard-appointed-as-successor-to-pekka-lundmark/"
+    },
+    {
+      "title": "Apple’s Peter Oppenheimer to Retire at the End of September - Apple",
+      "url": "https://www.apple.com/newsroom/2014/03/04Apples-Peter-Oppenheimer-to-Retire-at-the-End-of-September/"
+    },
+    {
+      "title": "诺基亚 · 2006 年报中的公司沿革",
+      "url": "https://www.nokia.com/sites/default/files/2018-11/06-form20-f-08-pdf.pdf#page=29"
+    },
+    {
+      "title": "诺基亚 · 2026 年第三季度财报",
+      "url": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/"
+    }
+  ],
+  "links": [
+    51,
+    59,
+    226,
+    86,
+    244,
+    280
+  ],
+  "metric": "2014 年 · 终端业务出售，网络业务保留",
+  "cast": [
+    {
+      "slug": "fredrik-idestam",
+      "kind": "!",
+      "role": "创办早期纸浆工厂，后来参与建立 Nokia 公司。"
+    },
+    {
+      "slug": "pekka-lundmark",
+      "kind": "^",
+      "role": "前 CEO，任内推进网络基础设施业务和光通信收购。"
+    },
+    {
+      "slug": "justin-hotard",
+      "kind": "*",
+      "role": "曾在企业计算与数据中心领域任职，2025 年接掌诺基亚。"
+    },
+    {
+      "slug": "luca-maestri",
+      "kind": "?",
+      "role": "曾任合资企业诺基亚西门子通信的首席财务官。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1865",
+      "text": "弗雷德里克·伊德斯塔姆在芬兰建立纸浆厂。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1871",
+      "text": "第二家浆厂所在的河流给 Nokia Ab 带来名字。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "造纸、橡胶和电缆业务合并，形成多元化诺基亚公司。",
+      "refs": [
+        1,
+        9
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "芬兰首通 GSM 电话使用诺基亚设备，数字移动通信进入商业时代。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "与西门子合并双方移动和固定网络设备业务，建立合资公司诺基亚西门子通信。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "买下西门子持有的合资公司股份，把网络设备业务全部收归旗下。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "手机及服务业务出售给微软，诺基亚保留通信基础设施与技术授权等业务。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "收购阿尔卡特朗讯，贝尔实验室成为诺基亚研究体系的一部分。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "完成光网络企业 Infinera 收购，同年贾斯廷·霍塔德接任 CEO。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "三季度网络基础设施销售额按固定汇率同比增长 15%。其中 IP 网络增长 43%，光网络增长 18%。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

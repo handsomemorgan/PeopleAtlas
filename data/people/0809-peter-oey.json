@@ -1,0 +1,94 @@
+{
+  "slug": "peter-oey",
+  "name": "Peter Oey",
+  "zh": "彼得·奥伊",
+  "role": "首席财务官，负责资本规划、成本管理和上市后的财务披露。",
+  "org": "Grab",
+  "orgZh": "Grab 集团",
+  "field": "出行与配送",
+  "hub": "新加坡",
+  "summary": "奥伊曾为电子游戏、消费互联网和在线法律服务公司管理财务。到 Grab 后，他负责集团的财务运营和资金管理。原本以出行为主的公司同时经营外卖和金融服务，上市后还需要向投资者分开说明各项业务的成本与增长。",
+  "oids": [
+    206
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Grab Hires Peter Oey as Chief Financial Officer | Grab SG",
+      "url": "https://www.grab.com/sg/press/business/grab-hires-peter-oey-as-chief-financial-officer/"
+    },
+    {
+      "title": "Grab Holdings Limited - Corporate Governance - Executive Management",
+      "url": "https://investors.grab.com/corporate-governance/executive-management/default.aspx"
+    },
+    {
+      "title": "Grab Holdings Limited - Grab Reports Fourth Quarter and Full Year 2024 Results",
+      "url": "https://investors.grab.com/news-and-events/news-details/2025/Grab-Reports-Fourth-Quarter-and-Full-Year-2024-Results-2025-v9rBPVmWY5/"
+    },
+    {
+      "title": "Grab Merges with Uber in Southeast Asia | Grab SG",
+      "url": "https://www.grab.com/sg/press/business/grab-merges-with-uber-in-southeast-asia/"
+    },
+    {
+      "title": "GrabTaxi Rebrands To Grab To Reflect Market Dominance in Southeast Asia",
+      "url": "https://www.grab.com/sg/press/business/grabtaxi-rebrands-to-grab-to-reflect-market-dominance-in-southeast-asia/"
+    },
+    {
+      "title": "Grab Holdings Limited - Grab to Trade on Nasdaq Following Successful Business Combination wi…",
+      "url": "https://investors.grab.com/news-and-events/news-details/2021/Grab-to-Trade-on-Nasdaq-Following-Successful-Business-Combination-with-Altimeter/default.aspx"
+    },
+    {
+      "title": "Grab co-founder Tan Hooi Ling to step down from official Grab positions by year end | Grab SG",
+      "url": "https://www.grab.com/sg/press/others/grab-co-founder-tan-hooi-ling-to-step-down-from-official-grab-positions-by-year-end/"
+    },
+    {
+      "title": "Grab Reports Fourth Quarter and 2025 Results with First Full Year Net Profit | Grab SG",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-fourth-quarter-and-2025-results-with-first-full-year-net-profit/"
+    },
+    {
+      "title": "Grab · Anthony Tan 个人履历",
+      "url": "https://www.grab.com/sg/wp-content/uploads/media/docs/bio-anthony.pdf#page=1"
+    },
+    {
+      "title": "Grab · 2026 年第三季度报告",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/"
+    }
+  ],
+  "timeline": [
+    [
+      "职业早期",
+      "在动视暴雪工作超过十二年，曾任财务控制副总裁。"
+    ],
+    [
+      "互联网服务",
+      "先后出任 MyLife 和 LegalZoom 的 CFO，在后者工作五年多。"
+    ],
+    [
+      "2020.04",
+      "加入 Grab，担任 CFO。"
+    ],
+    [
+      "2021",
+      "Grab 完成合并上市，进入公开市场定期披露阶段。"
+    ]
+  ],
+  "works": [
+    [
+      "财务运营",
+      "接手资金、税务、采购和设施等职能，协助多业务集团安排资本和控制成本。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 任命公告",
+      "title": "Grab Hires Peter Oey as Chief Financial Officer",
+      "desc": "公告列出他接手的财务职能、此前的公司与汇报关系。",
+      "url": "https://www.grab.com/sg/press/business/grab-hires-peter-oey-as-chief-financial-officer/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Grab 首席财务官",
+  "direct": 3
+}

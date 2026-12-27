@@ -1,0 +1,63 @@
+{
+  "name": "Joseph Bae",
+  "zh": "约瑟夫·裴",
+  "hub": "华尔街",
+  "org": "KKR",
+  "orgZh": "KKR集团",
+  "role": "联席首席执行官",
+  "field": "私募股权",
+  "summary": "牵头建立 KKR 亚太投资业务，随后参与管理全球非公开市场投资。",
+  "education": "1994 年毕业于哈佛学院。",
+  "focus": "从研究公司收购机会起步，逐步建立亚洲各地投资团队。他还推动以长期产业主题组织项目研究，并通过投资委员会参与多个业务的决策。2021 年与斯科特·纳托尔一起接替创始人团队。",
+  "timeline": [
+    [
+      "1996",
+      "加入 KKR。"
+    ],
+    [
+      "2017",
+      "出任联席总裁及联席首席运营官，进入董事会。"
+    ],
+    [
+      "2021",
+      "升任联席首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "亚太业务建设",
+      "在亚洲组建地区性投资团队，拓宽美国以外的项目来源。"
+    ],
+    [
+      "主题投资",
+      "推动研究团队以长期行业变迁为线索筛选非上市企业。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "KKR联席首席执行官履历",
+      "url": "https://www.kkr.com/about/our-people/joseph-bae"
+    },
+    {
+      "title": "公司管理权交接公告",
+      "url": "https://media.kkr.com/news-details?news_id=6259d302-dc47-45a9-bc9d-5d3f8fd0ad00&type=1"
+    },
+    {
+      "title": "哈佛大学校务委员会人物介绍",
+      "url": "https://www.harvard.edu/president/news/2024/new-members-of-harvard-corporation/"
+    }
+  ],
+  "photo": null,
+  "slug": "joseph-bae",
+  "credit": {
+    "url": "https://www.kkr.com/content/dam/kkr/bio/headshots/Joseph%20Y.%20Bae.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    128
+  ]
+}

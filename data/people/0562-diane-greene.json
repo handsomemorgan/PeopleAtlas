@@ -1,0 +1,114 @@
+{
+  "slug": "diane-greene",
+  "name": "Diane Greene",
+  "zh": "黛安·格林",
+  "role": "VMware 联合创始人，2015 年起统筹谷歌云业务，组织产品与销售团队。",
+  "org": "Google Cloud",
+  "orgZh": "谷歌云",
+  "field": "云计算",
+  "hub": "森尼韦尔",
+  "summary": "格林先从机械工程转向软件，后来创办 VMware。虚拟化让多套操作系统能共用服务器，改变了企业使用硬件的方式。进入谷歌后，她又参与将计算能力通过云平台交付给企业。",
+  "oids": [
+    10
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Diane Greene - CHM",
+      "url": "https://computerhistory.org/profile/diane-greene/"
+    },
+    {
+      "title": "Diane Greene SM ’78 elected chair of the MIT Corporation | MIT Department of Mechanical Engi…",
+      "url": "https://meche.mit.edu/node/2655"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "Google App Engine",
+      "url": "https://en.wikipedia.org/wiki/Google_App_Engine"
+    },
+    {
+      "title": "Google Cloud Next ‘19: Welcome to the future of digital transformation | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next19-welcome-to-the-future-of-digital-transformation"
+    },
+    {
+      "title": "Alphabet · 2023 年报，分部报告与人工智能成本归属",
+      "url": "https://abc.xyz/assets/43/44/675b83d7455885c4615d848d52a4/goog-10-k-2023.pdf#page=87"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Archived release notes | Compute Engine | Google Cloud Documentation",
+      "url": "https://docs.cloud.google.com/compute/docs/release-notes-archive?hl=en"
+    },
+    {
+      "title": "The rise and future of Kubernetes and open source at Google | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/the-rise-and-future-of-kubernetes-and-open-source-at-google"
+    },
+    {
+      "title": "Welcome to Google Cloud Next26 | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26"
+    },
+    {
+      "title": "Introducing TPU 8tx and TPU 8i Max | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max?hl=en"
+    },
+    {
+      "title": "Official Google Cloud Blog: Google Compute Engine: Computing without limits",
+      "url": "https://cloud.googleblog.com/2012/06/google-compute-engine-computing-without.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1988",
+      "获加州大学伯克利分校计算机科学硕士学位。"
+    ],
+    [
+      "1998",
+      "与合作者创办 VMware，出任 CEO。"
+    ],
+    [
+      "2007",
+      "带领 VMware 上市，次年结束 CEO 任期。"
+    ],
+    [
+      "2015",
+      "年底全职加入谷歌并掌管云业务。"
+    ],
+    [
+      "2019",
+      "向托马斯·库里安交棒。"
+    ]
+  ],
+  "works": [
+    [
+      "VMware",
+      "将服务器的物理硬件抽象成可独立配置和运行的虚拟机。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "曾学习机械工程，后获加州大学伯克利分校计算机科学硕士学位。",
+  "headline": "前首席执行官、VMware 联合创始人",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Diane_Greene_-_TechCrunch_Disrupt_SF_2016_-_Day_2_(29036999614).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "TechCrunch"
+  },
+  "pic": "portraits/diane-greene.jpg"
+}

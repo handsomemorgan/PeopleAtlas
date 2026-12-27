@@ -1,0 +1,102 @@
+{
+  "slug": "nick-swinmurn",
+  "name": "Nick Swinmurn",
+  "zh": "尼克·斯温默恩",
+  "role": "创始人，通过实地拍照、接单再采购验证网上卖鞋需求。",
+  "org": "Zappos",
+  "orgZh": "美捷步",
+  "field": "鞋服电商",
+  "hub": "拉斯维加斯",
+  "summary": "斯温默恩在线下买鞋时，很难在一家店里同时找到合适的鞋款、颜色和尺码。创办 Zappos 前后，他先在实体店拍照，再等用户下单后买货发出。这样不用先铺设全国仓库，就能观察人们是否愿意在网上买鞋。",
+  "oids": [
+    168
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Undergraduate Accounting Society of UC Santa Barbara",
+      "url": "https://www.ucsbaccounting.com/uploads/4/4/1/7/44178497/%5B2.9.21%5D_nick_swinmurn.pdf#page=1"
+    },
+    {
+      "title": "e-business, business - Sole Proprietor - Sole Proprietor",
+      "url": "https://www.entrepreneur.com/business-news/e-business-business-sole-proprietor/34220"
+    },
+    {
+      "title": "Nick Swinmurn: Zappos’ silent founder | Fortune",
+      "url": "https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder/"
+    },
+    {
+      "title": "Nick Swinmurn | Sequoia Capital",
+      "url": "https://sequoiacap.com/founder/nick-swinmurn"
+    },
+    {
+      "title": "Amazon.com-Acquires-Zappos.com - US Press Center",
+      "url": "https://press.aboutamazon.com/2009/11/amazon-com-acquires-zappos-com"
+    },
+    {
+      "title": "Amazon.com-to-Acquire-Zappos.com - US Press Center",
+      "url": "https://press.aboutamazon.com/2009/7/amazon-com-to-acquire-zappos-com"
+    },
+    {
+      "title": "Zappos Finds the Perfect Fit",
+      "url": "https://www.harbert.auburn.edu/binaries/documents/center-for-ethical-organizational-cultures/cases/zappos.pdf#page=1"
+    },
+    {
+      "title": "Tony Hsieh, founder of Zappos, online shoe retailer, dies at 46 - The Washington Post",
+      "url": "https://www.washingtonpost.com/local/obituaries/tony-hsieh-dead/2020/11/28/9669a22a-3197-11eb-bae0-50bb17126614_story.html"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "哈佛创新实验室对谈",
+      "url": "https://innovationlabs.harvard.edu/articles/alfred-lin"
+    },
+    {
+      "title": "Zappos.com Launches Zappos Adaptive, a Shopping Experience with Functional and Fashionable P…",
+      "url": "https://www.prnewswire.com/news-releases/zapposcom-launches-zappos-adaptive-a-shopping-experience-with-functional-and-fashionable-products-to-make-life-easier-300447009.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "以 ShoeSite.com 试验线上鞋类零售，后更名 Zappos。"
+    ],
+    [
+      "创业初期",
+      "说服谢家华投资，将业务从接单采购逐步扩大。"
+    ],
+    [
+      "之后",
+      "由谢家华长期负责公司经营。"
+    ],
+    [
+      "2009",
+      "亚马逊收购这家由他创办的企业。"
+    ]
+  ],
+  "works": [
+    [
+      "需求验证",
+      "借用线下商店的现货测试线上选购和付费意愿。"
+    ],
+    [
+      "鞋类零售",
+      "把不同品牌、颜色和尺码组织到同一网站，扩大用户选择。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "创始人访谈 · Fortune",
+      "title": "Zappos’ silent founder",
+      "desc": "斯温默恩回顾如何找到网上卖鞋的商机，又如何说服早期投资人。",
+      "url": "https://fortune.com/2012/09/05/nick-swinmurn-zappos-silent-founder/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Zappos 创始人、早期 CEO",
+  "direct": 4
+}

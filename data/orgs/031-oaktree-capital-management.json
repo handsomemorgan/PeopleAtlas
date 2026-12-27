@@ -1,0 +1,108 @@
+{
+  "id": 31,
+  "name": "Oaktree Capital Management",
+  "zh": "橡树资本",
+  "other": [],
+  "hub": "pacific",
+  "city": "洛杉矶",
+  "field": "资产管理",
+  "state": "并入",
+  "until": "2026",
+  "dead": false,
+  "changed": true,
+  "title": "先估计损失，再谈收益",
+  "story": "橡树团队常在债券因信用问题被抛售时研究企业。能否收回本金要看债权顺序、抵押和重整后的现金流。这个过程要求资本能等到重组完成，因而长期机构客户和专门基金格外重要。",
+  "refs": [
+    {
+      "title": "About",
+      "url": "https://www.oaktreecapital.com/about"
+    },
+    {
+      "title": "Commemorating 25 Years of Mastering the Market Cycle",
+      "url": "https://www.oaktreecapital.com/insights/insight-commentary/education/commemorating-25-years-of-mastering-the-market-cycle"
+    },
+    {
+      "title": "Howard Marks",
+      "url": "https://www.oaktreecapital.com/about/leadership/bio/howard-marks"
+    },
+    {
+      "title": "2026 - Q3 Press Release - BAM",
+      "url": "https://bam.brookfield.com/sites/brookfield-bam-v2/files/BAM-IR-Master/Press-Releases/2026/2026-q3-press-release-bam.pdf#page=4"
+    },
+    {
+      "title": "2026 - Q3 BN Interim Report",
+      "url": "https://bn.brookfield.com/sites/brookfield-bn-v2/files/Brookfield-BN-IR-V2/2026/Q3/2026-q3-bn-interim-report.pdf#page=83"
+    },
+    {
+      "title": "Oaktree Closes Opportunities Fund XII at $16 Billion - Brookfield Oaktree Holdings, LLC",
+      "url": "https://www.brookfieldoaktreeholdings.com/news-releases/news-release-details/oaktree-closes-opportunities-fund-xii-16-billion"
+    }
+  ],
+  "links": [
+    32,
+    33,
+    188,
+    317,
+    159
+  ],
+  "metric": "2026 年 7 月 · 布鲁克菲尔德完成收购",
+  "cast": [
+    {
+      "slug": "howard-marks",
+      "kind": "*",
+      "role": "联合创始人及联席董事长，以投资备忘录解释市场周期与风险控制。"
+    },
+    {
+      "slug": "bruce-karsh",
+      "kind": "*",
+      "role": "联合创始人，负责困境债务和机会投资策略的建立与执行。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995",
+      "text": "霍华德·马克斯、布鲁斯·卡什等人离开 TCW，在洛杉矶创立橡树。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "信用市场出现大规模抛售。按公司事后回顾，团队在当年最后 15 周平均每周投入约 6 亿美元，动用了此前募集的资金。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "管理公司在纽交所上市。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "布鲁克菲尔德取得橡树 61% 权益，扩大面向机构客户的信用产品组合。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2025.02.11",
+      "text": "第十二期机会基金宣布完成募集。计入共同投资和关联工具，承诺出资约 160 亿美元。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026.07.31",
+      "text": "布鲁克菲尔德买下剩余 26% 权益，完成对橡树资本管理公司及关联机构的收购。",
+      "refs": [
+        4,
+        5
+      ]
+    }
+  ]
+}

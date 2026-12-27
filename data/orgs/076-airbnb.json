@@ -1,0 +1,165 @@
+{
+  "id": 76,
+  "name": "Airbnb",
+  "zh": "爱彼迎",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "旅行平台",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让陌生人放心住进另一户人家",
+  "story": "最早的三名客人睡在创始人公寓的充气床上。要把临时住宿发展成日常生意，平台必须处理照片真假、付款时点、双方评价和突发取消。疫情让跨境旅行骤停，团队收缩投入，转向本地与长住需求，随后再次尝试扩展到住宿以外。",
+  "refs": [
+    {
+      "title": "About us - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us"
+    },
+    {
+      "title": "An Important Announcement from Airbnb",
+      "url": "https://news.airbnb.com/an-important-announcement-from-airbnb"
+    },
+    {
+      "title": "2025 Summer Release: Now you can Airbnb more than an Airbnb",
+      "url": "https://news.airbnb.com/airbnb-2025-summer-release"
+    },
+    {
+      "title": "Brian Chesky - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+    },
+    {
+      "title": "红杉个人履历",
+      "url": "https://sequoiacap.com/people/alfred-lin"
+    },
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "Airbnb 2026 Summer Release - Airbnb Newsroom",
+      "url": "https://news.airbnb.com/product-releases/airbnb-2026-summer-release"
+    },
+    {
+      "title": "Airbnb Q3 2026 financial results",
+      "url": "https://news.airbnb.com/airbnb-q3-2026-financial-results"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    }
+  ],
+  "links": [
+    16,
+    68,
+    66,
+    79,
+    41,
+    189,
+    100,
+    106,
+    107,
+    353
+  ],
+  "metric": "2007 年 · 最早接待 3 位客人",
+  "cast": [
+    {
+      "slug": "brian-chesky",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，从房源体验与设计入手，主导疫情期间收缩和产品重构。"
+    },
+    {
+      "slug": "joe-gebbia",
+      "kind": "^",
+      "role": "联合创始人，参与最早的房源和品牌设计，后来退出日常运营。"
+    },
+    {
+      "slug": "nathan-blecharczyk",
+      "kind": "*",
+      "role": "联合创始人、早期技术负责人，搭建网站、支付和平台技术，后负责战略。"
+    },
+    {
+      "slug": "alfred-lin",
+      "kind": "?",
+      "role": "作为红杉投资人参与公司董事会和成长决策。"
+    },
+    {
+      "slug": "paul-graham",
+      "kind": "?",
+      "role": "作为 YC 合伙人辅导创始人直接拜访房东并改进房源。"
+    },
+    {
+      "slug": "scott-raymond",
+      "kind": "-",
+      "role": "在 Airbnb 移动应用团队担任工程经理，2014 年接受团队访谈。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007",
+      "text": "切斯基与格比亚在设计大会期间接待首批三位客人。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "三名创始人共同推出 AirBed & Breakfast，逐步建立预订和收款系统。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "参加 YC，缩短名称为 Airbnb，尝试改进房源照片和页面。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "推出由当地人提供的体验项目。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2020.05",
+      "text": "疫情使预订骤降，切斯基致信员工，宣布裁员、收缩投资，把资源集中到房东和住客的核心需求。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020.12",
+      "text": "在纳斯达克上市，股票代码为 ABNB。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "重新设计应用，增加上门服务并重做体验预订。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.05.20",
+      "text": "夏季产品更新把租车、杂货配送、接机和精品酒店等选项放入旅行预订流程。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11.05",
+      "text": "三季度营收 49 亿美元，同比增长 19%。同期预订总额为 277 亿美元，同比增长 21%。两项数字分别反映平台收入和预订规模。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Jeff Bezos",
+  "zh": "杰夫·贝索斯",
+  "hub": "西雅图",
+  "org": "Amazon",
+  "orgZh": "亚马逊",
+  "role": "亚马逊创始人、执行董事长，Project Prometheus 联合创始人兼联席首席执行官",
+  "field": "互联网",
+  "summary": "他以网上书店起家，随后把自建的电商基础设施变成面向第三方商家与开发者的服务。",
+  "education": "普林斯顿大学电气工程与计算机科学学士。",
+  "focus": "在华尔街的 D. E. Shaw 任职后，贝索斯前往西雅图创业。亚马逊从图书品类逐步扩展到第三方市场、会员订阅、仓配网络和云计算。他还创办 Blue Origin，长期投入商业航天。根据亚马逊 2026 年股东大会文件，他还与合伙人创办了人工智能公司 Project Prometheus，并从 2025 年 11 月起担任联席首席执行官。",
+  "timeline": [
+    [
+      "1994",
+      "创办亚马逊。"
+    ],
+    [
+      "1997",
+      "亚马逊上市，首次以股东信阐述长期经营逻辑。"
+    ],
+    [
+      "2000",
+      "成立 Blue Origin。"
+    ],
+    [
+      "2005",
+      "推出 Prime。"
+    ],
+    [
+      "2021",
+      "将 CEO 职务交给 Andy Jassy，转任执行董事长。"
+    ],
+    [
+      "2025",
+      "2 月共同创办 Project Prometheus，11 月起担任联席首席执行官。"
+    ]
+  ],
+  "works": [
+    [
+      "致股东信",
+      "多次讨论顾客体验、决策速度、试验失败的代价与长期现金流。"
+    ],
+    [
+      "Amazon Prime",
+      "用年度订阅改变用户计算单次配送成本的方式。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Statement by Jeff Bezos to the U.S. House Committee on the Judiciary",
+      "url": "https://www.aboutamazon.com/news/policy-news-views/statement-by-jeff-bezos-to-the-u-s-house-committee-on-the-judiciary"
+    },
+    {
+      "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+      "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    }
+  ],
+  "other": [
+    "D. E. Shaw",
+    "Blue Origin",
+    "Project Prometheus"
+  ],
+  "slug": "jeff-bezos",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jeff_Bezos_at_Amazon_Spheres_Grand_Opening_in_Seattle_-_2018_(39074799225)_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "Seattle City Council from Seattle",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/jeff-bezos.webp",
+  "reading": [
+    {
+      "type": "1997 · 股东信",
+      "title": "Amazon 1997 年致股东信",
+      "desc": "亚马逊上市当年，贝索斯用客户数量、复购和品牌等指标解释经营重点与长期投入。",
+      "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    82,
+    174,
+    175,
+    176,
+    151,
+    168,
+    359
+  ],
+  "photo": null
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "vladimir-kats",
+  "name": "Vladimir Kats",
+  "zh": "弗拉基米尔·卡茨",
+  "role": "联合创始人，2013 年就参与洗钱和无牌汇款业务认罪。",
+  "org": "Liberty Reserve",
+  "orgZh": "自由储备",
+  "field": "非法资金转移",
+  "hub": "哥斯达黎加",
+  "summary": "弗拉基米尔·卡茨与布多夫斯基共同筹划 Liberty Reserve，并参与早期运营。两人分开经营后，平台继续扩张。卡茨在纽约被捕，承认共谋洗钱及无牌汇款相关罪名，后来向检方提供协助。",
+  "oids": [
+    261
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Office of Public Affairs | Co-founder of Liberty Reserve Pleads Guilty to Money Laundering i…",
+      "url": "https://www.justice.gov/archives/opa/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    },
+    {
+      "title": "Southern District of New York | Co-Founder Of Liberty Reserve Pleads Guilty To Money Launder…",
+      "url": "https://www.justice.gov/usao-sdny/pr/co-founder-liberty-reserve-pleads-guilty-money-laundering-manhattan-federal-court"
+    },
+    {
+      "title": "Southern District of New York | Liberty Reserve Founder Arthur Budovsky Sentenced In Manhatt…",
+      "url": "https://www.justice.gov/usao-sdny/pr/liberty-reserve-founder-arthur-budovsky-sentenced-manhattan-federal-court-20-years"
+    },
+    {
+      "title": "Digital Currency Firm Co-founder Gets 10 Years in Prison in Cash-Laundering Case",
+      "url": "https://www.entrepreneur.com/business-news/digital-currency-firm-co-founder-gets-10-years-in-prison-in/275803"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Sentenced to 20 Years For Laundering Hund…",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-sentenced-20-years-laundering-hundreds-millions-dollars"
+    },
+    {
+      "title": "Office of Public Affairs | Liberty Reserve Founder Extradited from Spain",
+      "url": "https://www.justice.gov/archives/opa/pr/liberty-reserve-founder-extradited-spain"
+    }
+  ],
+  "timeline": [
+    [
+      "2001前后",
+      "和合伙人开始筹划 Liberty Reserve。"
+    ],
+    [
+      "2005年底",
+      "支付业务启动。"
+    ],
+    [
+      "2006",
+      "因早期兑换业务 GoldAge 涉无牌汇款被捕。"
+    ],
+    [
+      "2008至2009",
+      "退出 Liberty Reserve 日常管理。不同司法公告分别记载控制权变动和停止参与运营的时间。"
+    ],
+    [
+      "2013.05",
+      "在纽约被捕。"
+    ],
+    [
+      "2013",
+      "就洗钱及无牌汇款相关罪名认罪。"
+    ],
+    [
+      "2016.05",
+      "被判十年监禁并被责令没收 650 万美元。"
+    ]
+  ],
+  "works": [
+    [
+      "个人责任",
+      "联合创办公司的两人有不同的经营期限、认罪时间和刑期，判决需对应到个人。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2016 · 路透社",
+      "title": "Liberty Reserve 联合创始人卡茨被判十年",
+      "desc": "报道说明认罪合作和法院没收安排。",
+      "url": "https://www.entrepreneur.com/business-news/digital-currency-firm-co-founder-gets-10-years-in-prison-in/275803",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Liberty Reserve 联合创始人",
+  "direct": 4
+}

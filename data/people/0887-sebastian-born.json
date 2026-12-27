@@ -1,0 +1,100 @@
+{
+  "slug": "sebastian-born",
+  "name": "Sebastian Born",
+  "zh": "塞巴斯蒂安·博恩",
+  "role": "联合创始人，参与最初飞行器的工程研发与机械设计。",
+  "org": "Lilium",
+  "orgZh": "电动航空 Lilium",
+  "field": "电动航空",
+  "hub": "慕尼黑",
+  "summary": "博恩在大学和研究所学习机械结构设计，与三位伙伴共同创办 Lilium。他负责的结构工作要把机翼、机体和推进设备连成能够承受实际载荷的飞行器。公司早期的技术验证机为这些工程选择提供了飞行测试平台。",
+  "oids": [
+    360
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Sebastian Born – Co-Founder at Lilium",
+      "url": "https://sebastianborn.de/"
+    },
+    {
+      "title": "Lilium · 证券申报文件中的创业团队与验证机",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855756/000110465921130300/tm2128480-8_424b3.htm"
+    },
+    {
+      "title": "Lilium · 合并上市与 Phoenix 原型机试飞记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855756/000110465922044855/tm2210543-3_424b3.htm"
+    },
+    {
+      "title": "Daniel Wiegand - TUM Community",
+      "url": "https://www.community.tum.de/en/daniel-wiegand/"
+    },
+    {
+      "title": "Archer Aviation - Archer Wins Competitive Bid Process to Acquire Lilium's Patent Portfolio",
+      "url": "https://www.investors.archer.com/news/news-details/2025/Archer-Wins-Competitive-Bid-Process-to-Acquire-Liliums-Patent-Portfolio/default.aspx"
+    },
+    {
+      "title": "Lilium · 年报中的首席执行官任职与空客经历",
+      "url": "https://www.bayern.landtag.de/fileadmin/lobbyregister/DEBYLT015C/0001410578-24-000206.pdf#page=77"
+    },
+    {
+      "title": "Airbus Executive To Take Over As CEO Of EVTOL Startup Lilium | Aviation Week",
+      "url": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-executive-take-over-ceo-evtol-startup-lilium"
+    },
+    {
+      "title": "eVTOL developer Lilium Aerospace - successor company files for insolvency | GÖRG",
+      "url": "https://www.goerg.de/en/insights/publications/24-02-2025/evtol-developer-lilium-aerospace-successor-company-files-for-insolvency"
+    },
+    {
+      "title": "Archer · 2025 年第三季度业绩及 Lilium 专利交易完成公告",
+      "url": "https://investors.archer.com/news/news-details/2025/Archer-To-Acquire-Los-Angeles-Airport-As-Strategic-Air-Taxi-Network-Hub-and-AI-Testbed/default.aspx"
+    }
+  ],
+  "timeline": [
+    [
+      "本科阶段",
+      "在柏林工业大学学习，同时在弗劳恩霍夫研究所参与研究。"
+    ],
+    [
+      "硕士阶段",
+      "在慕尼黑工业大学学习产品开发和结构设计，后来在机械元件研究所任研究助理。"
+    ],
+    [
+      "2015",
+      "与维甘德等三人创立 Lilium。"
+    ],
+    [
+      "2019.05",
+      "团队的 Phoenix 验证机完成无系留飞行。"
+    ],
+    [
+      "此后",
+      "据个人履历，在公司承担过多种工程职务，包括结构总工程师。"
+    ]
+  ],
+  "works": [
+    [
+      "结构工程",
+      "负责飞行器机械结构的研发和工程整合。"
+    ],
+    [
+      "试验机",
+      "将原型设计与飞行载荷、结构验证联系起来。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "个人主页",
+      "title": "结构总工程师的履历",
+      "desc": "博恩介绍柏林、慕尼黑的求学过程和创建 Lilium 的经过。",
+      "url": "https://sebastianborn.de/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "柏林工业大学学士，慕尼黑工业大学产品开发与设计方向硕士。",
+  "focus": "机械制造、航空结构",
+  "headline": "Lilium 联合创始人、原结构总工程师",
+  "direct": 4
+}

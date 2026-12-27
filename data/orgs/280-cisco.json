@@ -1,0 +1,145 @@
+{
+  "id": 280,
+  "name": "Cisco",
+  "zh": "思科",
+  "other": [],
+  "hub": "valley",
+  "city": "圣何塞",
+  "field": "网络设备",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "连接网络之后，还要知道网络出了什么问题",
+  "story": "校园中的不同计算机网络使用不同协议，多协议路由器让它们能够交换信息。企业和运营商开始大规模铺设互联网后，思科把产品扩展到交换、安全与协作。收购 Splunk 又让设备产生的日志、性能数据和安全事件可以一起分析。",
+  "refs": [
+    {
+      "title": "cisco Systems founded – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_founds/"
+    },
+    {
+      "title": "IPO – Cisco Story",
+      "url": "https://heritage.cisco.com/1990_ipo/"
+    },
+    {
+      "title": "2016 Annual Report - Full",
+      "url": "https://www.cisco.com/c/dam/en_us/about/annual-report/2016-annual-report-full.pdf#page=33"
+    },
+    {
+      "title": "Cisco Board Names Chuck Robbins As Next CEO - John Chambers To Become Executive Chairman, Ef…",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2015/m05/cisco-board-names-chuck-robbins-as-next-ceo-john-chambers-to-become-executive-chairman-effective-july-26.html"
+    },
+    {
+      "title": "Cisco Completes Acquisition of Splunk",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+    },
+    {
+      "title": "On Top of the World: Reflections from Mount Kilimanjaro",
+      "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m01/on-top-of-the-world-reflections-from-mount-kilimanjaro.html"
+    },
+    {
+      "title": "Cisco Systems Inc. - Governance - Executive Officers",
+      "url": "https://investor.cisco.com/governance/executive-management/default.aspx"
+    },
+    {
+      "title": "Arista Networks Names Jayshree Ullal President and CEO, Andreas Bechtolsheim CDO and Chairma…",
+      "url": "https://www.arista.com/en/company/news/press-release/142-pr-20081023-00"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Direct",
+      "url": "https://www.cisco.com/c/dam/en_us/about/ac79/docs/bio/Grinyer_Clive_Biography_June_2011.pdf#page=1"
+    },
+    {
+      "title": "Jerry Yang, BS, MS | Sino-US Symposium | Stanford Medicine",
+      "url": "https://med.stanford.edu/sino-us/speakers/jerry-yang.html"
+    }
+  ],
+  "links": [
+    9,
+    86,
+    226,
+    225,
+    314,
+    17,
+    68
+  ],
+  "metric": "2024 年收购 Splunk，股权价值约 280 亿美元",
+  "cast": [
+    {
+      "slug": "chuck-robbins",
+      "kind": "*",
+      "role": "2015 年接掌思科，推动软件服务和 Splunk 收购。"
+    },
+    {
+      "slug": "john-chambers",
+      "kind": "^",
+      "role": "1995 至 2015 年任 CEO，领导公司在互联网建设时期扩张产品和销售网络。"
+    },
+    {
+      "slug": "sandy-lerner",
+      "kind": "^",
+      "role": "联合创始人，斯坦福校园的异构网络通信需求是早期产品的出发点。"
+    },
+    {
+      "slug": "leonard-bosack",
+      "kind": "^",
+      "role": "联合创始人，参与早期路由器技术开发和商业化。"
+    },
+    {
+      "slug": "andy-bechtolsheim",
+      "kind": "-",
+      "role": "1996 年思科收购 Granite Systems 后，负责高速交换机相关产品。"
+    },
+    {
+      "slug": "clive-grinyer",
+      "kind": "-",
+      "role": "在欧洲与新兴市场业务中负责数字服务与客户体验设计。"
+    },
+    {
+      "slug": "jerry-yang",
+      "kind": "-",
+      "role": "曾任思科董事，同时长期参与互联网企业的经营和投资。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1984",
+      "text": "桑迪·勒纳和伦纳德·博萨克创立思科，以多协议网络互联为切入点。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "2 月以 CSCO 为代码在纳斯达克上市。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "约翰·钱伯斯出任 CEO，在互联网基础设施扩张期推动产品线并购。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "查克·罗宾斯接任 CEO，增加对软件、安全和经常性服务的投入。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "3 月完成对 Splunk 的收购，股权价值约 280 亿美元，把可观测性和安全分析纳入网络业务。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

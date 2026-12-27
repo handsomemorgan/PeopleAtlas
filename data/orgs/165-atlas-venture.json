@@ -1,0 +1,147 @@
+{
+  "id": 165,
+  "name": "Atlas Venture",
+  "zh": "阿特拉斯创投",
+  "other": [],
+  "hub": "orbit",
+  "city": "剑桥 · 马萨诸塞州",
+  "field": "生物技术创投",
+  "state": "拆分",
+  "until": "2015",
+  "dead": false,
+  "changed": true,
+  "title": "药物研发和软件投资为什么分家",
+  "story": "一家软件公司能用上线后的用户数据迅速修正产品。新药却要依次跨过靶点验证、临床和监管关口。Atlas 一度让两支团队共用一个基金品牌，最终按研究方法与资金周期分开。原名由生命科学团队沿用，技术投资团队后来采用 Accomplice 名称。",
+  "refs": [
+    {
+      "title": "Atlas Venture: The Next Chapter - LifeSciVCLifeSciVC",
+      "url": "https://lifescivc.com/2014/10/atlas-venture-the-next-chapter/"
+    },
+    {
+      "title": "Scoop: VC firm Accomplice raises its last-ever fund",
+      "url": "https://www.axios.com/2022/04/13/vc-firm-accomplice-last-ever-fund"
+    },
+    {
+      "title": "Atlas Venture",
+      "url": "https://en.wikipedia.org/wiki/Atlas_Venture"
+    },
+    {
+      "title": "Bruce Booth, DPhil - Atlas Venture",
+      "url": "https://atlasventure.com/team/bruce-booth-dphil/"
+    },
+    {
+      "title": "Atlas Venture Announces $450 Million Fund XIV - Atlas Venture",
+      "url": "https://atlasventure.com/2024/12/05/atlas-venture-announces-450-million-fund-xiv/"
+    },
+    {
+      "title": "Accel伦敦团队履历",
+      "url": "https://www.accel.com/team/sonali-de-rycker"
+    },
+    {
+      "title": "In Memoriam Michiel de Haan (1947-2023)",
+      "url": "https://mena.nl/venture-capital/in-memoriam-michiel-de-haan-1947-2023"
+    },
+    {
+      "title": "Proskauer Advises Atlas Venture on Closing of Fund XIV with $450 Million in Commitments - In…",
+      "url": "https://www.proskauer.com/release/proskauer-advises-atlas-venture-on-closing-of-fund-xiv-with-450-million-in-commitments"
+    },
+    {
+      "title": "Caldera · 公司成立、融资与临床项目",
+      "url": "https://static1.squarespace.com/static/696036c07c1c3b78e8a219ad/t/6966e3b527a3687a29ca5449/1768350645271/Caldera%2Brelease_011226.pdf#page=1"
+    },
+    {
+      "title": "Atlas Venture Announces $400 Million Third Opportunity Fund - Atlas Venture",
+      "url": "https://atlasventure.com/2025/09/04/atlas-venture-announces-400-million-third-opportunity-fund/"
+    },
+    {
+      "title": "Atlas Venture Announces $400 Million Third Opportunity Fund",
+      "url": "https://finance.yahoo.com/news/atlas-venture-announces-400-million-110000012.html"
+    }
+  ],
+  "links": [
+    103,
+    338,
+    339
+  ],
+  "metric": "2024 年第十四期基金 · 4.5 亿美元",
+  "cast": [
+    {
+      "slug": "bruce-booth",
+      "kind": "*",
+      "role": "生命科学合伙人，参与拆分决策，曾任 Kymera 和 Nimbus 的创始 CEO。"
+    },
+    {
+      "slug": "michiel-de-haan",
+      "kind": "!",
+      "role": "创办人，参与早期欧洲风险投资平台建设。"
+    },
+    {
+      "slug": "sonali-de-rycker",
+      "kind": "-",
+      "role": "曾在技术投资团队工作，2008 年转往 Accel，继续投资消费互联网和软件。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1980",
+      "text": "在阿姆斯特丹起步，随后向欧洲和美国多个市场扩展。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "此前在 Atlas 从事技术投资的德里克转到 Accel 伦敦团队。",
+      "refs": [
+        6,
+        3
+      ]
+    },
+    {
+      "date": "2014.10",
+      "text": "管理团队公布拆分计划，将技术与生命科学投资分为两个独立平台。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "Atlas 名称留给早期生命科学业务，团队更直接参与创建药物研发企业。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2024.12",
+      "text": "宣布第十四期基金募得 4.5 亿美元。",
+      "refs": [
+        5,
+        8
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "与礼来亚洲基金、venBio 一起投资 Caldera 的 7,500 万美元 A 轮。新团队瞄准炎症性肠病治疗。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2025.09",
+      "text": "第三只机会基金募得 4 亿美元。随着早期项目进入成本更高的开发阶段，Atlas 可以继续参与后续融资。",
+      "refs": [
+        10,
+        11
+      ]
+    },
+    {
+      "date": "2026.01",
+      "text": "Caldera 披露追加 3,750 万美元 A-1 轮融资，资金将用于推进候选药物的临床开发。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

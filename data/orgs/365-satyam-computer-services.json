@@ -1,0 +1,145 @@
+{
+  "id": 365,
+  "name": "Satyam Computer Services",
+  "zh": "萨蒂扬计算机服务",
+  "other": [],
+  "hub": "veil",
+  "city": "海得拉巴",
+  "field": "软件外包",
+  "state": "并入",
+  "until": "2013",
+  "dead": false,
+  "changed": true,
+  "title": "能否在重做账本时留住工程师和客户",
+  "story": "一家软件外包公司的资产不只在报表上，也在工程师每天给海外客户维护的系统里。董事长披露报表失实后，印度政府更换董事会，接手者通过认购股份取得经营主导权。独立公司的品牌随后消失，服务团队和客户合同则进入 Tech Mahindra。原管理层刑案与接手企业的整合分别进行。",
+  "refs": [
+    {
+      "title": "Satyam · 公司早期注册与业务记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1106056/000095010901502818/d8053120f1.pdf#page=107"
+    },
+    {
+      "title": "The Satyam Chronology - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/software/the-satyam-chronology/articleshow/3964357.cms"
+    },
+    {
+      "title": "印度证券交易委员会 · 关于萨蒂扬及董事长披露的监管文件",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1441894262377.pdf#page=1"
+    },
+    {
+      "title": "SEC Charges Satyam Computer Services With Financial Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2011-81-sec-charges-satyam-computer-services-financial-fraud"
+    },
+    {
+      "title": "Tech Mahindra · 收购萨蒂扬时的股份配发",
+      "url": "https://insights.techmahindra.com/investors/2009.pdf#page=8"
+    },
+    {
+      "title": "Tech Mahindra · 古尔纳尼与纳亚尔的任职记录",
+      "url": "https://insights.techmahindra.com/investors/mahindra-satyam-annual-report-2008-09-and-2009-10.pdf#page=12"
+    },
+    {
+      "title": "Microsoft Word - call_transcript.doc",
+      "url": "https://insights.techmahindra.com/investors/TechM_Q1_F10_Calltranscripts.pdf#page=2"
+    },
+    {
+      "title": "Tech Mahindra · 2013–14 年报中的合并生效和股份上市日期",
+      "url": "https://insights.techmahindra.com/investors/Annual-Report-FY13-14.pdf#page=24"
+    },
+    {
+      "title": "Satyam scam: Ramalinga Raju, 9 others get bail, sentence suspended | India News - The Indian…",
+      "url": "https://indianexpress.com/article/india/india-others/satyam-fraud-case-ramalinga-raju-9-other-get-bail-sentence-suspended/"
+    }
+  ],
+  "links": [
+    229,
+    235,
+    252,
+    362
+  ],
+  "metric": "2013 年 6 月 · 合并生效，业务纳入 Tech Mahindra",
+  "cast": [
+    {
+      "slug": "b-ramalinga-raju",
+      "kind": "^",
+      "role": "创办人、原董事长，2009 年致信披露公司账目失实。个人刑事案的裁判和保释节点详见年表。"
+    },
+    {
+      "slug": "c-p-gurnani",
+      "kind": "^",
+      "role": "危机后接任 CEO，负责经营修复，推动与 Tech Mahindra 的整合。"
+    },
+    {
+      "slug": "vineet-nayyar",
+      "kind": "!",
+      "role": "来自 Tech Mahindra 的接管团队成员，负责重组后的董事会与经营协调。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1987.06.24",
+      "text": "公司在海得拉巴注册，拉朱创办的软件服务业务从这里起步。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "在孟买证券交易所上市，软件外包业务逐渐面向海外客户。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2009.01.07",
+      "text": "时任董事长拉朱在信中披露财务数据失实。印度政府随后撤换董事会，任命新董事维持经营。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2009.05.05",
+      "text": "向 Tech Mahindra 的子公司 Venturbay 配发股份，约占扩大后股本的 31%，为进一步接管奠定基础。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2009.06.23",
+      "text": "古尔纳尼接任执行董事兼 CEO，负责恢复客户信心和日常经营。公司以 Mahindra Satyam 品牌继续提供服务。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2011.04.05",
+      "text": "美国 SEC 指控公司以虚假发票和伪造银行对账单虚增金额。公司同意支付 1,000 万美元和解并强化内部控制。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2013.06.24",
+      "text": "与 Tech Mahindra 的合并生效。合并主体沿用 Tech Mahindra 名称，新股于 7 月 12 日挂牌。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2015.04",
+      "text": "印度一审法院判处拉朱等人七年监禁。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2015.05.11",
+      "text": "上诉期间，法院准予拉朱等人保释并暂停执行原判刑罚。此处记录该程序节点。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

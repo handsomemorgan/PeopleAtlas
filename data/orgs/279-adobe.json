@@ -1,0 +1,138 @@
+{
+  "id": 279,
+  "name": "Adobe",
+  "zh": "奥多比",
+  "other": [],
+  "hub": "valley",
+  "city": "圣何塞",
+  "field": "创意软件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从打印机里的语言到按月更新的软件",
+  "story": "PostScript 让排版程序能准确告诉打印机一页纸上有什么。PDF 进一步把版面变成能跨设备阅读的文件。等到 Photoshop 等工具成为创作者日常工作的一部分，Adobe 又把版本升级改成订阅服务，收入开始取决于用户能否持续从更新中获益。",
+  "refs": [
+    {
+      "title": "Co-founder and former",
+      "url": "https://www.adobe.com/cc-shared/assets/pdf/leaders/geschke.pdf#page=1"
+    },
+    {
+      "title": "Public relations contact",
+      "url": "https://news.adobe.com/assets/downloads/pdfs/2023/08/082023adobeco-founderdrjohnwarnockpassesat82.pdf#page=1"
+    },
+    {
+      "title": "Über Adobe",
+      "url": "https://www.adobe.com/de/about-adobe.html"
+    },
+    {
+      "title": "Acrobat Studio Delivers New AI-Powered Home for Productivity and Creativity with PDF Spaces,…",
+      "url": "https://news.adobe.com/news/2025/08/acrobat-studio-delivers-new-ai-powered-home-for-productivity-creativity"
+    },
+    {
+      "title": "ADBE 10K FY13 - FINAL",
+      "url": "https://www.adobe.com/content/dam/cc/en/investor-relations/pdfs/ADBE-10K-FY13-FINAL.pdf#page=39"
+    },
+    {
+      "title": "Adobe and Figma Mutually Agree to Terminate Merger Agreement",
+      "url": "https://news.adobe.com/news/news-details/2023/adobe-and-figma-mutually-agree-to-terminate-merger-agreement"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Shantanu Narayen Announces Decision to Transition as Adobe’s CEO Once Successor is Named",
+      "url": "https://news.adobe.com/news/2026/03/leadership-update"
+    }
+  ],
+  "links": [
+    284,
+    66,
+    46,
+    287,
+    285
+  ],
+  "metric": "2013 年确立创意产品订阅路线",
+  "cast": [
+    {
+      "slug": "anil-chakravarthy",
+      "kind": "*",
+      "role": "曾领导客户体验业务和全球销售体系，2026 年接任首席执行官。"
+    },
+    {
+      "slug": "shantanu-narayen",
+      "kind": "*",
+      "role": "主持创意工具订阅转型，结束长达 18 年的 CEO 任期后转任执行董事长。"
+    },
+    {
+      "slug": "john-warnock",
+      "kind": "!",
+      "role": "联合创始人，推动 PostScript 页面描述和跨平台文档格式 PDF 的设计。"
+    },
+    {
+      "slug": "charles-geschke",
+      "kind": "!",
+      "role": "联合创始人，负责把页面描述技术商业化，并共同领导公司进入专业出版市场。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1982",
+      "text": "约翰·沃诺克与查尔斯·格施克创办 Adobe，以 PostScript 推动桌面出版。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "Photoshop 推向市场，位图编辑成为专业创作工具的一部分。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "发布 Acrobat 和 PDF，让文档在不同系统上保持版式。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "推出按订阅提供的 Creative Cloud。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "宣布今后创意软件的主要新版本将通过 Creative Cloud 交付。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "与 Figma 签订拟议收购协议，试图扩展网页端协作设计。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "双方评估监管审批前景后终止交易，Figma 保持独立。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "12 月 1 日，阿尼尔·查克拉瓦蒂接任总裁兼 CEO，纳拉延转任执行董事长。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

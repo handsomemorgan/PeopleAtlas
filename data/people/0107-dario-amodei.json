@@ -1,0 +1,98 @@
+{
+  "name": "Dario Amodei",
+  "zh": "达里奥·阿莫代伊",
+  "hub": "硅谷",
+  "org": "Anthropic",
+  "orgZh": "Anthropic",
+  "role": "联合创始人兼首席执行官",
+  "field": "人工智能",
+  "summary": "从物理学走向大模型研究，围绕模型的规模、可靠性和社会影响撰写文章，并带领 Anthropic 开发 Claude。",
+  "education": "斯坦福大学物理学学士，普林斯顿大学生物物理相关方向博士。",
+  "focus": "曾在百度、Google 和 OpenAI 从事语音识别与深度学习研究，在 OpenAI 任研究副总裁。共同创办 Anthropic 后，他把大模型研发与模型行为评估放在同一机构内，既发表技术论文，也撰写关于技术扩散的长文。",
+  "timeline": [
+    [
+      "2016",
+      "与同事发表《Concrete Problems in AI Safety》。"
+    ],
+    [
+      "2020",
+      "参与 GPT-3 的研究与发表。"
+    ],
+    [
+      "2021",
+      "与 Daniela Amodei 等创办 Anthropic。"
+    ],
+    [
+      "2023",
+      "推出 Claude。"
+    ]
+  ],
+  "works": [
+    [
+      "Machines of Loving Grace",
+      "讨论人工智能可能怎样改变健康、教育及经济发展。"
+    ],
+    [
+      "The Adolescence of Technology",
+      "讨论能力快速增长带来的社会风险和治理问题。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Leadership at Anthropic \\ Anthropic",
+      "url": "https://www.anthropic.com/company/leadership"
+    },
+    {
+      "title": "维基百科 · 达里奥·阿莫代伊生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Dario_Amodei"
+    },
+    {
+      "title": "Dario Amodei",
+      "url": "https://darioamodei.com/"
+    }
+  ],
+  "other": [
+    "OpenAI",
+    "Google",
+    "Baidu"
+  ],
+  "slug": "dario-amodei",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "TechCrunch",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/dario-amodei.webp",
+  "reading": [
+    {
+      "type": "2026 · 文章",
+      "title": "The Adolescence of Technology",
+      "desc": "讨论先进 AI 在滥用、集中控制和经济转型中的风险，以及应对这些挑战的制度选择。",
+      "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+      "together": []
+    },
+    {
+      "type": "2024 · 文章",
+      "title": "Machines of Loving Grace",
+      "desc": "从生物医学、经济发展和公共制度等角度讨论先进人工智能可能产生的正面影响。",
+      "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+      "together": []
+    },
+    {
+      "type": "2022 · 团队论文",
+      "title": "Constitutional AI",
+      "desc": "Anthropic 团队研究如何给模型一组明确原则，让模型依据这些原则评议并修订答案。",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    112,
+    14,
+    25,
+    155
+  ],
+  "photo": null
+}

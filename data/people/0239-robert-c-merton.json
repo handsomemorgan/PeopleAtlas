@@ -1,0 +1,462 @@
+{
+  "slug": "robert-c-merton",
+  "name": "Robert C. Merton",
+  "zh": "罗伯特·默顿",
+  "role": "合伙人，连续时间金融理论研究者，与斯科尔斯分享当年奖项。",
+  "org": "Long-Term Capital Management",
+  "orgZh": "长期资本管理公司",
+  "field": "对冲基金",
+  "hub": "格林尼治",
+  "summary": "默顿把消费、投资和风险管理放进同一个随时间变化的模型。他用期权理论研究公司债务，也研究普通家庭退休后的生活。对养老金，他尤其看重一笔资产究竟能支持多少年、多少金额的持续收入。",
+  "oids": [
+    322,
+    341,
+    342
+  ],
+  "other": [
+    "MIT",
+    "Harvard University"
+  ],
+  "sources": [
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Resident Scientist Robert Merton Receives PSCA Lifetime Achievement Award",
+      "url": "https://www.dimensional.com/us-en/newsroom/resident-scientist-robert-merton-receives-psca-lifetime-achievement-award"
+    },
+    {
+      "title": "Robert C. Merton - Nobel Lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/merton-lecture.pdf#page=1"
+    },
+    {
+      "title": "Optimum consumption and portfolio rules in a continuous-time model",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/002205317190038X"
+    },
+    {
+      "title": "ON THE PRICING OF CORPORATE DEBT: THE RISK STRUCTURE OF INTEREST RATES",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1974.tb03058.x/full"
+    },
+    {
+      "title": "Risk without Reward | Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2001/01/risk-without-reward-html"
+    },
+    {
+      "title": "Near Failure of Long-Term Capital Management",
+      "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure"
+    },
+    {
+      "title": "by Michael Fleming and Weiling Liu",
+      "url": "https://www.federalreservehistory.org/-/media/Project/FedHistory/FedHistory/Documents/essaysPDFs/Near-Failure-of-Long-Term-Capital-Management-_-Federal-Reserve-History.pdf#page=2"
+    },
+    {
+      "title": "Testimony: Hedge Fund Activities in the U.S. Financial Markets",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/tsty1498-testimony-hedge-fund-activities-us-financial-markets"
+    },
+    {
+      "title": "The Research Foundation of",
+      "url": "https://rpc.cfainstitute.org/-/media/documents/book/rf-lit-review/2009/rflr-v4-n1-1-pdf.pdf#page=5"
+    },
+    {
+      "title": "哈佛商学院案例 · 长期资本管理公司的资本决策",
+      "url": "https://www.sfu.ca/~rjones/econ410/readings/Perold_1999_LTCM.pdf#page=1"
+    },
+    {
+      "title": "美国审计总署 · 长期资本管理公司的处置进展",
+      "url": "https://www.gao.gov/assets/ggd-00-67r.pdf#page=3"
+    },
+    {
+      "title": "MIT In Brief 1999 | MIT News | Massachusetts Institute of Technology",
+      "url": "https://news.mit.edu/1999/factsmit"
+    },
+    {
+      "title": "History | MIT School of Engineering",
+      "url": "https://engineering.mit.edu/about/history"
+    },
+    {
+      "title": "About Us | Boston Dynamics",
+      "url": "https://bostondynamics.com/about"
+    },
+    {
+      "title": "About Us | MIT OpenCourseWare | Free Online Course Materials",
+      "url": "https://ocw.mit.edu/about/"
+    },
+    {
+      "title": "Robert S. Langer – MIT ChemE",
+      "url": "https://cheme.mit.edu/profile/robert-s-langer/"
+    },
+    {
+      "title": "Moderna Timeline | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/timelines/moderna-timeline"
+    },
+    {
+      "title": "Sally Kornbluth is named as MIT’s 18th president | MIT News | Massachusetts Institute of Tec…",
+      "url": "https://news.mit.edu/2022/sally-kornbluth-named-MIT-president-1020"
+    },
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "巴克莱2025年报董事履历",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/reports-and-events/annual-reports/2025/Barclays-PLC-Annual-Report-2025.pdf#page=115"
+    },
+    {
+      "title": "Professor Emeritus Claude Shannon, founder of digital communications, dies at 84 | MIT News…",
+      "url": "https://news.mit.edu/2001/shannon"
+    },
+    {
+      "title": "Ken Olsen - CHM",
+      "url": "https://computerhistory.org/profile/ken-olsen/"
+    },
+    {
+      "title": "Kenneth Olsen, MIT Corporation life member emeritus, dies at 84 | MIT News | Massachusetts I…",
+      "url": "https://news.mit.edu/2011/obit-olsen"
+    },
+    {
+      "title": "Harlan E. Anderson | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/distinguished/Harlan-Anderson"
+    },
+    {
+      "title": "Harlan Anderson | PDP-1 Restoration Project | Computer History Museum",
+      "url": "https://www.computerhistory.org/pdp-1/harlan-anderson/"
+    },
+    {
+      "title": "Robert Morris | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/person/robert-morris"
+    },
+    {
+      "title": "Morris Awarded for Efforts in Operating Systems Research | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/morris-awarded-efforts-operating-systems-research"
+    },
+    {
+      "title": "Sam Bankman-Fried and FTX",
+      "url": "https://mitsloan.mit.edu/sites/default/files/2024-06/Sam%20Bankman-Fried%27s%20FTX.pdf#page=2"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Louis Borders - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/louis-borders-hds-global/24332620"
+    },
+    {
+      "title": "Adobe Announces Anil Chakravarthy to Become President and CEO and Shantanu Narayen to Become…",
+      "url": "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo"
+    },
+    {
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2015/sigmod_spark_sql.pdf#page=1"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "An AI pioneer’s unbreakable bond with CUHK - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/an-ai-pioneers-unbreakable-bond-with-cuhk/"
+    },
+    {
+      "title": "Department of Electronic Engineering - CUHK",
+      "url": "https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-xiaogang-wang.asp"
+    },
+    {
+      "title": "LIN Dahua - IE WEB",
+      "url": "https://www.ie.cuhk.edu.hk/faculty/LIN-Dahua/"
+    },
+    {
+      "title": "Jonathan Levin, Clark Medalist 2011",
+      "url": "https://www.aeaweb.org/about-aea/honors-awards/bates-clark/jonathan-levin"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Noubar Afeyan | Flagship Pioneering",
+      "url": "https://www.flagshippioneering.com/people/noubar-afeyan"
+    },
+    {
+      "title": "Passive dynamics in the control of gymnastic maneuvers",
+      "url": "https://dspace.mit.edu/entities/publication/e80589ab-458c-4a35-9712-264473d6a4cd"
+    },
+    {
+      "title": "William Barton Rogers | Special Collections Knowledgebase",
+      "url": "https://scrc-kb.libraries.wm.edu/william-barton-rogers"
+    },
+    {
+      "title": "MIT President Sally Kornbluth | MIT Office of the President | MIT - Massachusetts Institute…",
+      "url": "https://president.mit.edu/about"
+    },
+    {
+      "title": "MIT Lincoln Laboratory Timeline | MIT Lincoln Laboratory",
+      "url": "https://www.ll.mit.edu/about/timeline"
+    },
+    {
+      "title": "Leadership – MIT Facts",
+      "url": "https://facts.mit.edu/leadership/"
+    },
+    {
+      "title": "Longer Bio for Tim Berners-Lee",
+      "url": "https://www.w3.org/People/Berners-Lee/Longer.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "Dominique Hazaël-Massieux, W3C Staff",
+      "url": "https://www.w3.org/People/Dom/"
+    },
+    {
+      "title": "Overview ‹ Håkon Wium Lie — MIT Media Lab",
+      "url": "https://www.media.mit.edu/people/howcome/overview/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    },
+    {
+      "title": "The history of Harvard University",
+      "url": "https://www.harvard.edu/about/history/"
+    },
+    {
+      "title": "History timeline - Harvard University",
+      "url": "https://www.harvard.edu/about/history/timeline/"
+    },
+    {
+      "title": "History of Harvard Medicine | Medical Education",
+      "url": "https://medstudenthandbook.hms.harvard.edu/history-harvard-medicine"
+    },
+    {
+      "title": "These Entrepreneurs Take a Pragmatic Approach to Solving Social Problems | Working Knowledge",
+      "url": "https://www.library.hbs.edu/working-knowledge/these-entrepreneurs-take-a-pragmatic-approach-to-solving-social-problems"
+    },
+    {
+      "title": "Facebook, 10 years after — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2014/02/facebook-10-years-after/"
+    },
+    {
+      "title": "History of the Presidency - Harvard University",
+      "url": "https://www.harvard.edu/president/history/"
+    },
+    {
+      "title": "Biography - Harvard University President",
+      "url": "https://www.harvard.edu/president/biography/"
+    },
+    {
+      "title": "Gates recalls Harvard past, sees problem-solving future — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/04/gates-recalls-harvard-past-sees-problem-solving-future/"
+    },
+    {
+      "title": "Two appointed to HMC Board of Directors — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/newsplus/two-appointed-to-hmc-board-of-directors/"
+    },
+    {
+      "title": "Commencement | Preet Bharara | Pace University New York",
+      "url": "https://www.pace.edu/law/academics/registrar/commencement/preet-bharara"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Paul A. Volcker - FEDERAL RESERVE BANK of NEW YORK",
+      "url": "https://www.newyorkfed.org/aboutthefed/PVolckerbio"
+    },
+    {
+      "title": "John Connaughton | Bain Capital",
+      "url": "https://www.baincapital.com/people/john-connaughton"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "274 — Congressional Directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2022-10-26/pdf/CDIR-2022-10-26-UT.pdf#page=1"
+    },
+    {
+      "title": "Johnson, Abigail | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/culture-magazines/johnson-abigail"
+    },
+    {
+      "title": "Edward C. Johnson II",
+      "url": "https://en.wikipedia.org/wiki/Edward_C._Johnson_II"
+    },
+    {
+      "title": "EDWARD C. JOHNSON 3RD",
+      "url": "https://fiasi.org/wp-content/uploads/2024/09/2016-Hall-of-Fame-Journal.pdf#page=4"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Andre Street - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/andre-street-stoneco-ltd/28469501"
+    },
+    {
+      "title": "Pedro Moreira Salles | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/pedro-moreira-salles"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "Who was the first woman to graduate from Harvard College? - Ask an Archivist",
+      "url": "https://askarc.hul.harvard.edu/faq/367683"
+    },
+    {
+      "title": "Garber to lead Harvard beyond 2026-27 academic year — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2025/12/garber-to-lead-harvard-beyond-2026-27-academic-year/"
+    },
+    {
+      "title": "Drew Faust | Department of History",
+      "url": "https://history.fas.harvard.edu/people/drew-faust"
+    },
+    {
+      "title": "Where is the John Harvard Statue? - Ask a Librarian",
+      "url": "https://ask.library.harvard.edu/faq/81910"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Lenk - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/lenk-2/"
+    },
+    {
+      "title": "LA500 2022: Dan Hart - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/special-editions/la500/2022-la500/manufacturing-2022/la500-2022-dan-hart/"
+    },
+    {
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312516551530/d151116dex991.htm"
+    },
+    {
+      "title": "Mission North Star as Satyam&#8217;s road map",
+      "url": "https://www.livemint.com/Industry/OIIFKHMxBxwn5ASxvmjkgK/Mission-North-Star-as-Satyam8217s-road-map.html"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "1970",
+      "在麻省理工学院取得经济学博士学位，留在斯隆管理学院任教。"
+    ],
+    [
+      "1971",
+      "发表连续时间下的消费与投资组合选择研究。"
+    ],
+    [
+      "1974",
+      "把期权定价思路用于公司债务和利率风险结构。"
+    ],
+    [
+      "1988",
+      "转到哈佛商学院任教。"
+    ],
+    [
+      "1990年代",
+      "参与长期资本管理公司，担任合伙人。"
+    ],
+    [
+      "1997",
+      "与迈伦·斯科尔斯分享诺贝尔经济学奖。"
+    ],
+    [
+      "1998–2010",
+      "在哈佛任麦克阿瑟大学教授。"
+    ],
+    [
+      "其后",
+      "回到麻省理工学院任教，在 Dimensional 担任驻院科学家，重点研究退休收入及系统性风险。"
+    ]
+  ],
+  "works": [
+    [
+      "公司债务",
+      "研究企业资产价值变化如何影响债权人最终能收回的钱，用于解释公司债与低风险债券的利差。"
+    ],
+    [
+      "退休收入",
+      "设计 Target Retirement Solution，把终身收入目标纳入资产配置，关注未来生活支出能否获得保障。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1971 · 论文",
+      "title": "Optimum Consumption and Portfolio Rules in a Continuous-Time Model",
+      "desc": "研究当财富与投资回报随时间变化时，家庭应怎样协调当期消费和未来投资。",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/002205317190038X",
+      "together": []
+    },
+    {
+      "type": "1974 · 论文",
+      "title": "On the Pricing of Corporate Debt",
+      "desc": "把贷款违约风险与公司资产价值联系起来，研究不同风险公司债务之间的利差。",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1974.tb03058.x/full",
+      "together": []
+    },
+    {
+      "type": "1997 · 获奖演讲",
+      "title": "期权定价理论在金融之外的应用",
+      "desc": "讨论期权方法如何用于研究公司项目、担保和其他带条件的决策。",
+      "url": "https://www.nobelprize.org/uploads/2018/06/merton-lecture.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哥伦比亚大学工程数学学士，加州理工学院应用数学硕士，麻省理工学院经济学博士。",
+  "focus": "连续时间金融、养老金",
+  "headline": "麻省理工学院金融学教授、诺贝尔经济学奖得主",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Robert_C._Merton.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Digarnick at en.wikipedia"
+  },
+  "pic": "portraits/robert-c-merton.jpg"
+}

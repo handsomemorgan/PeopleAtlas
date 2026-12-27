@@ -1,0 +1,546 @@
+{
+  "id": 46,
+  "name": "Apple",
+  "zh": "苹果",
+  "other": [
+    "苹果公司",
+    "AAPL"
+  ],
+  "hub": "valley",
+  "city": "库比蒂诺",
+  "field": "消费硬件",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从一块主板到完整的计算生态",
+  "story": "沃兹尼亚克最初在一块电路板上压缩家用电脑的成本。乔布斯后来把设计、操作系统和销售渠道放在一起，库克又把这种整合扩展到制造与芯片。应用商店使购买设备成为进入持续服务关系的第一步。",
+  "refs": [
+    {
+      "title": "Apple Timeline - CHM",
+      "url": "https://computerhistory.org/apple-timeline/"
+    },
+    {
+      "title": "Key dates in Apple history",
+      "url": "https://phys.org/news/2011-08-key-dates-apple-history.pdf#page=1"
+    },
+    {
+      "title": "Apple to celebrate 50 years of thinking different - Apple",
+      "url": "https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"
+    },
+    {
+      "title": "Apple Reinvents the Phone with iPhone - Apple",
+      "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone.html"
+    },
+    {
+      "title": "iPhone 3G on Sale Tomorrow - Apple",
+      "url": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+    },
+    {
+      "title": "Apple announces Mac transition to Apple silicon - Apple",
+      "url": "https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/"
+    },
+    {
+      "title": "Tim Cook to become Apple Executive Chairman John Ternus to become Apple CEO - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=8b02746a-cf7a-4d87-b981-e650a0878943"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple (HR)",
+      "url": "https://www.apple.com/hr/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple Leadership - Craig Federighi - Apple",
+      "url": "https://www.apple.com/leadership/craig-federighi/"
+    },
+    {
+      "title": "Leadership and Governance - Person Details - Apple",
+      "url": "https://investor.apple.com/leadership-and-governance/person-details/default.aspx?ItemId=32572804-b315-4eb8-9f27-e2f7f700f713"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple",
+      "url": "https://www.apple.com/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Apple Leadership - Sabih Khan - Apple",
+      "url": "https://www.apple.com/leadership/sabih-khan/"
+    },
+    {
+      "title": "John Sculley: Rising to the Challenge of 'Truly Disruptive Innovation' - Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/john-sculley-on-steve-jobs-and-the-future-of-media-marketing-fintech-and-health-care/"
+    },
+    {
+      "title": "Sculley Steps Down as Apple Chairman : Widely Expected Move Is One in Series of Shake-ups at…",
+      "url": "https://www.latimes.com/archives/la-xpm-1993-10-16-fi-46517-story.html"
+    },
+    {
+      "title": "Apple CEO Tim Cook Shakes Up Management Team, iOS Chief Forstall, Retail Leader To Depart",
+      "url": "https://www.forbes.com/sites/connieguglielmo/2012/10/29/apple-says-ios-chief-forstall-retail-chief-browett-to-depart-among-management-shakeup/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (CI)",
+      "url": "https://www.apple.com/ci/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Sachin Agarwal",
+      "url": "https://isachin.com/"
+    },
+    {
+      "title": "Marc Newson | Marc Newson Ltd",
+      "url": "https://marc-newson.com/marc-newson/"
+    },
+    {
+      "title": "Daring Fireball: Gurman on the Team Jony Ive Has Assembled at io",
+      "url": "https://daringfireball.net/linked/2025/05/22/gurman-io-team"
+    },
+    {
+      "title": "Apple Design Chief to Depart Three Years After Replacing Ive (2)",
+      "url": "https://news.bloomberglaw.com/tech-and-telecom-law/apple-design-chief-to-depart-three-years-after-replacing-ive-1"
+    },
+    {
+      "title": "Tang Tan discusses his path from MIT to Apple and OpenAI executive | The Tech",
+      "url": "https://www.thetech.com/2025/10/30/tang-tan-openai"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Avie Tevanian — NextEquity Partners",
+      "url": "https://www.nextequity.com/people/avie-tevanian.html"
+    },
+    {
+      "title": "Avie Tevanian Named Chief Software Technology Officer of Apple - Apple",
+      "url": "https://www.apple.com/newsroom/2003/07/08Avie-Tevanian-Named-Chief-Software-Technology-Officer-of-Apple/"
+    },
+    {
+      "title": "John Warnock - CHM",
+      "url": "https://computerhistory.org/profile/john-warnock/"
+    },
+    {
+      "title": "Charles M. Geschke - CHM",
+      "url": "https://computerhistory.org/profile/charles-m-geschke/"
+    },
+    {
+      "title": "Yucheng Low - Swartz Center for Entrepreneurship - Carnegie Mellon University",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/mentorship-and-programs/project-olympus/advisory-board/yucheng-low.html"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "John Sculley - CHM",
+      "url": "https://computerhistory.org/profile/john-sculley/"
+    },
+    {
+      "title": "计算机历史博物馆 · Newton MessagePad",
+      "url": "https://www.computerhistory.org/revolution/mobile-computing/18/319/1754"
+    },
+    {
+      "title": "Apple Launches the iTunes Music Store - Apple",
+      "url": "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    },
+    {
+      "title": "Apple Names Jeff Williams Chief Operating Officer - Apple (JO)",
+      "url": "https://www.apple.com/jo/newsroom/2015/12/17Apple-Names-Jeff-Williams-Chief-Operating-Officer/"
+    },
+    {
+      "title": "Apple Announces Changes to Increase Collaboration Across Hardware, Software & Services - Apple",
+      "url": "https://www.apple.com/newsroom/2012/10/29Apple-Announces-Changes-to-Increase-Collaboration-Across-Hardware-Software-Services/"
+    },
+    {
+      "title": "Introducing Apple Music — All The Ways You Love Music. All in One Place. - Apple",
+      "url": "https://www.apple.com/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/"
+    },
+    {
+      "title": "Apple unleashes M1 - Apple",
+      "url": "https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/"
+    },
+    {
+      "title": "Apple announces Chief Financial Officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+    },
+    {
+      "title": "Apple announces chief operating officer transition - Apple (UK)",
+      "url": "https://www.apple.com/uk/newsroom/2025/07/apple-announces-chief-operating-officer-transition/"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Apple introduces Siri AI, a profoundly more capable and personal assistant - Apple",
+      "url": "https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/"
+    },
+    {
+      "title": "Apple reports fourth quarter results - Apple",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+    },
+    {
+      "title": "Apple Leadership - Kevan Parekh - Apple",
+      "url": "https://www.apple.com/leadership/kevan-parekh/"
+    },
+    {
+      "title": "Apple Leadership - Eddy Cue - Apple",
+      "url": "https://www.apple.com/leadership/eddy-cue/"
+    },
+    {
+      "title": "Ex-Apple CFO Luca Maestri Winding Down His Time at the Company",
+      "url": "https://www.macrumors.com/2026/09/01/luca-maestri-apple-winding-down/"
+    },
+    {
+      "title": "Apple Computer, Inc. Agrees to Acquire NeXT Software Inc.",
+      "url": "https://media.512pixels.net/wp-content/uploads/S3/public/Apple-Next-PR.pdf#page=1"
+    },
+    {
+      "title": "Overview of OS X",
+      "url": "https://developer.apple.com/library/archive/documentation/Porting/Conceptual/PortingUnix/background/background.html"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    }
+  ],
+  "links": [
+    200,
+    201,
+    54,
+    38,
+    100,
+    270,
+    36,
+    45,
+    48,
+    307,
+    239,
+    314,
+    186,
+    148,
+    17,
+    68,
+    69,
+    101,
+    102,
+    279,
+    287,
+    202,
+    355
+  ],
+  "metric": "2008 年 7 月 · App Store 首发约 500 款应用",
+  "cast": [
+    {
+      "slug": "tim-cook",
+      "kind": "*",
+      "role": "长期管理供应链，2011 年接任 CEO，2026 年转任执行董事长。"
+    },
+    {
+      "slug": "john-ternus",
+      "kind": "*",
+      "role": "从硬件工程团队成长为负责人，参与 Mac 自研芯片过渡，2026 年接任 CEO。"
+    },
+    {
+      "slug": "steve-jobs",
+      "kind": "!",
+      "role": "联合创始人，两度领导公司，重整产品线并推出 iPod、iPhone 和 iPad。"
+    },
+    {
+      "slug": "steve-wozniak",
+      "kind": "^",
+      "role": "联合创始人，设计 Apple I 和 Apple II 的电路，后淡出日常经营。"
+    },
+    {
+      "slug": "jony-ive",
+      "kind": "^",
+      "role": "前首席设计官，影响 iMac、iPod 和 iPhone 的工业设计，离任后创办 LoveFrom。"
+    },
+    {
+      "slug": "reid-hoffman",
+      "kind": "-",
+      "role": "职业早期在苹果参与 eWorld 等在线服务，后来创业探索社交网络。"
+    },
+    {
+      "slug": "ahmad-abbas",
+      "kind": "-",
+      "role": "曾负责 Vision Pro 硬件工程，后来加入 Midjourney。"
+    },
+    {
+      "slug": "johny-srouji",
+      "kind": "+",
+      "role": "主导自研芯片与硬件技术，2026 年出任首席硬件官，统筹硅片设计与整机工程。"
+    },
+    {
+      "slug": "craig-federighi",
+      "kind": "+",
+      "role": "软件工程负责人，组织 iOS、macOS 和其他设备操作系统的开发。"
+    },
+    {
+      "slug": "eddy-cue",
+      "kind": "+",
+      "role": "服务与健康业务负责人，工作范围包括媒体、订阅服务、健康与健身。"
+    },
+    {
+      "slug": "sabih-khan",
+      "kind": "+",
+      "role": "从运营体系成长起来的首席运营官，负责全球供应链和制造合作。"
+    },
+    {
+      "slug": "jeff-williams",
+      "kind": "^",
+      "role": "曾任首席运营官，2025 年将运营职责移交给汗。"
+    },
+    {
+      "slug": "john-sculley",
+      "kind": "^",
+      "role": "从百事可乐转任苹果 CEO，任内发生乔布斯离开公司的管理层变动。"
+    },
+    {
+      "slug": "scott-forstall",
+      "kind": "^",
+      "role": "曾负责 iPhone 软件与 iOS 开发，2012 年公司调整软件领导团队。"
+    },
+    {
+      "slug": "kevan-parekh",
+      "kind": "+",
+      "role": "长期负责财务规划和分析，2025 年接任首席财务官，后来兼管企业服务。"
+    },
+    {
+      "slug": "luca-maestri",
+      "kind": "^",
+      "role": "2014 至 2025 年初任首席财务官，先后将财务与企业服务移交给帕雷克。"
+    },
+    {
+      "slug": "sachin-agarwal",
+      "kind": "-",
+      "role": "离开斯坦福后在苹果从事软件开发，后来创办 Posterous。"
+    },
+    {
+      "slug": "marc-newson",
+      "kind": "-",
+      "role": "以特别项目设计师身份参与 Apple Watch 的设计。"
+    },
+    {
+      "slug": "scott-cannon",
+      "kind": "-",
+      "role": "开发 Mailbox 前曾在苹果工作，后来与艾夫等人共同创办 io。"
+    },
+    {
+      "slug": "evans-hankey",
+      "kind": "^",
+      "role": "2019 年接管硬件工业设计团队，2023 年离开。"
+    },
+    {
+      "slug": "tang-tan",
+      "kind": "^",
+      "role": "参与 iPod 和初代 iPhone 的研发，后来负责 iPhone 与手表产品工程。"
+    },
+    {
+      "slug": "dave-limp",
+      "kind": "-",
+      "role": "早年在苹果担任管理职务，其后经营消费设备和服务团队。"
+    },
+    {
+      "slug": "avie-tevanian",
+      "kind": "^",
+      "role": "从 NeXT 进入苹果，领导 Mac OS X 的软件工程团队，2003 年任首席软件技术官。"
+    },
+    {
+      "slug": "john-warnock",
+      "kind": "?",
+      "role": "作为 Adobe 联合创始人参与打印技术合作，PostScript 随苹果激光打印机进入桌面出版市场。"
+    },
+    {
+      "slug": "charles-geschke",
+      "kind": "?",
+      "role": "以 Adobe 联合创始人身份推进 PostScript 与苹果打印机的合作。"
+    },
+    {
+      "slug": "yucheng-low",
+      "kind": "-",
+      "role": "Turi 被收购后在苹果参与机器学习平台的存储与推理工程。2021 年离开，与同事组建 XetHub。"
+    },
+    {
+      "slug": "anthony-bay",
+      "kind": "-",
+      "role": "在苹果从事数字媒体业务，后任音乐流媒体公司 Rdio 的 CEO。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1976",
+      "text": "史蒂夫·乔布斯、史蒂夫·沃兹尼亚克与罗纳德·韦恩共同创业，推出 Apple I。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "Apple II 把一体化外壳、彩色图形和扩展能力带入家庭与学校。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "乔布斯从百事请来约翰·斯卡利担任 CEO，希望加强个人电脑的消费品营销能力。",
+      "refs": [
+        32
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "Macintosh 将图形界面和鼠标推向大众市场。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1985",
+      "text": "董事会在经营方向争议中支持斯卡利，乔布斯离开并创办 NeXT。",
+      "refs": [
+        16,
+        2
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "上市的 Newton MessagePad 主打手写输入，高价和早期识别误差限制了推广。斯卡利年内离任。",
+      "refs": [
+        33,
+        17
+      ]
+    },
+    {
+      "date": "1996–1997",
+      "text": "收购 NeXT，乔布斯回归，NeXT 的系统技术后来成为 Mac OS X 的重要基础。",
+      "refs": [
+        47,
+        48
+      ]
+    },
+    {
+      "date": "2003.04.28",
+      "text": "iTunes 音乐商店上线，把单曲购买、下载和随身播放器放进同一个使用流程。",
+      "refs": [
+        34
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "iPhone 将触屏电话、音乐播放器与移动上网合为一体。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "App Store 上线，独立开发者有了统一的分发和结算入口。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "斯鲁吉加入苹果并领导 A4 研发，自研系统级芯片逐步成为产品设计的一部分。",
+      "refs": [
+        41
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "蒂姆·库克接任 CEO，随后推动可穿戴设备与服务业务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2012.10",
+      "text": "宣布调整软件团队，费德里吉在主管 Mac 系统之外接手 iOS。",
+      "refs": [
+        36
+      ]
+    },
+    {
+      "date": "2015.06",
+      "text": "苹果公布流媒体订阅服务 Apple Music，音乐业务从单曲零售进一步扩展到订阅。",
+      "refs": [
+        37
+      ]
+    },
+    {
+      "date": "2015.12",
+      "text": "威廉姆斯任 COO，斯鲁吉同时进入执行团队，负责硬件技术。",
+      "refs": [
+        35
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "宣布 Mac 从英特尔处理器转向自研 Apple 芯片，软硬件进一步统一。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2020.11",
+      "text": "首款为 Mac 设计的 M1 发布，统一内存架构让多个计算单元共享数据。",
+      "refs": [
+        38
+      ]
+    },
+    {
+      "date": "2025.01.01",
+      "text": "帕雷克接任 CFO，梅斯特里暂时保留企业服务职责。",
+      "refs": [
+        39
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "公布运营岗位交接，原供应链负责人萨比赫·汗接替威廉姆斯出任 COO。",
+      "refs": [
+        40
+      ]
+    },
+    {
+      "date": "2026.04.20",
+      "text": "斯鲁吉出任首席硬件官，整机工程与芯片等硬件技术由同一位负责人统筹。",
+      "refs": [
+        41
+      ]
+    },
+    {
+      "date": "2026.06.08",
+      "text": "介绍新版 Siri AI，加入跨应用操作和个人设备端索引。",
+      "refs": [
+        42
+      ]
+    },
+    {
+      "date": "2026.09.01",
+      "text": "约翰·特努斯接任 CEO，库克转任执行董事长。帕雷克的职责扩大到企业服务。",
+      "refs": [
+        7,
+        44
+      ]
+    },
+    {
+      "date": "2026.11.02",
+      "text": "披露截至 9 月 26 日的第四财季收入 1,145 亿美元，同比增长 12%，全年收入约 4,790 亿美元。",
+      "refs": [
+        43
+      ]
+    }
+  ]
+}

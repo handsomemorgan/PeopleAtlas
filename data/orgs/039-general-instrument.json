@@ -1,0 +1,121 @@
+{
+  "id": 39,
+  "name": "General Instrument",
+  "zh": "通用仪器",
+  "other": [],
+  "hub": "valley",
+  "city": "芝加哥／纽约",
+  "field": "电子设备",
+  "state": "并入",
+  "until": "2000",
+  "dead": false,
+  "changed": true,
+  "title": "从分立器件到有线电视机顶盒",
+  "story": "通用仪器曾同时经营芯片和电视设备。收购 Jerrold 后，有线网络成为主要客户。集团先拆出芯片业务，又把宽带通信和其他部门分开。最终并入摩托罗拉的是以机顶盒及网络设备为主的业务，芯片支线则另有去向。",
+  "refs": [
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Morris Chang: Foundry Father - IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/morris-chang-foundry-father"
+    },
+    {
+      "title": "General Instrument",
+      "url": "https://en.wikipedia.org/wiki/General_Instrument"
+    },
+    {
+      "title": "摩托罗拉 · 1999 年报及期后合并事项",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/docs/en-xw/static_files/1999_Motorola_Annual_Report.pdf#page=32"
+    },
+    {
+      "title": "Jerrold Electronics",
+      "url": "https://en.wikipedia.org/wiki/Jerrold_Electronics"
+    },
+    {
+      "title": "General Instrument Corporation ; New York manufacturer in US | Radiomuseum.org",
+      "url": "https://www.radiomuseum.org/dsp_hersteller_detail.cfm"
+    },
+    {
+      "title": "摩托罗拉 · 2000 年报的通用仪器合并及换股记录",
+      "url": "https://www.motorolasolutions.com/content/dam/msi/docs/en-xw/static_files/2000_Motorola_Annual_Report.pdf#page=27"
+    }
+  ],
+  "links": [
+    19,
+    40,
+    18
+  ],
+  "metric": "2000 年 1 月 · 宽带业务并入摩托罗拉",
+  "cast": [
+    {
+      "slug": "morris-chang",
+      "kind": "^",
+      "role": "在德州仪器与工研院之间，曾任通用仪器总裁兼 COO，接触半导体和电视设备两类业务。"
+    },
+    {
+      "slug": "milton-shapp",
+      "kind": "!",
+      "role": "创办被通用仪器收购的 Jerrold，推动早期有线电视放大设备的商业化。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1939",
+      "text": "计算机历史博物馆将公司起点记为 1939 年芝加哥。无线电博物馆资料则追溯到 1923 年纽约。两处记载有分歧，后面的沿革以收购和拆分记录为主。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1960",
+      "text": "收购 General Transistor，扩充二极管和晶体管制造。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1967",
+      "text": "收购有线电视设备商 Jerrold Electronics。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "张忠谋出任总裁兼运营负责人，次年离开。",
+      "refs": [
+        2,
+        5
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "集成电路业务分离，成为 Microchip Technology 的前身。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "集团拆分为三部分，宽带通信业务后来沿用通用仪器名称。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2000.01",
+      "text": "与摩托罗拉完成合并，组成宽带通信部门。",
+      "refs": [
+        3,
+        4,
+        7
+      ]
+    }
+  ]
+}

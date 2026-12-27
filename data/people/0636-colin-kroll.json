@@ -1,0 +1,155 @@
+{
+  "slug": "colin-kroll",
+  "name": "Colin Kroll",
+  "zh": "科林·克罗尔",
+  "role": "联合创始人，参与创建短视频应用和工程团队，后来与尤苏波夫再次创业。",
+  "org": "Vine",
+  "orgZh": "六秒视频 Vine",
+  "field": "短视频",
+  "hub": "纽约",
+  "summary": "克罗尔先和伙伴们做人人都能发布的短片，后来又做所有人必须同时上线的直播答题。他在 HQ Trivia 负责技术，再接过公司经营，面对的是同时涌入直播间的观众和必须准时发出的题目。",
+  "oids": [
+    356,
+    164
+  ],
+  "other": [
+    "Twitter"
+  ],
+  "sources": [
+    {
+      "title": "Remembering Colin Kroll, the big thinker behind Vine and HQ trivia - Digiday",
+      "url": "https://digiday.com/media/remembering-colin-kroll/"
+    },
+    {
+      "title": "Colin Kroll, co-founder of Vine and HQ Trivia, found dead in New York City apartment - ABC News",
+      "url": "https://abcnews.com/GMA/News/colin-kroll-founder-vine-hq-trivia-found-dead/story?id=59851224"
+    },
+    {
+      "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+      "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+    },
+    {
+      "title": "HQ Trivia: the gameshow app that's an online smash | Apps | The Guardian",
+      "url": "https://www.theguardian.com/technology/2018/may/04/name-gameshow-app-thats-an-online-smash-hq-trivia"
+    },
+    {
+      "title": "Colin Kroll, Co-Founder of Vine and HQ Trivia, Found Dead",
+      "url": "https://time.com/5481002/colin-kroll-vine-hq-trivia-found-dead/"
+    },
+    {
+      "title": "Vine (service) | Communication and Mass Media | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/communication-and-mass-media/vine-service/"
+    },
+    {
+      "title": "Vine: A new way to share video",
+      "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+    },
+    {
+      "title": "Vine Update. Community and Creators, | by Vine | Medium",
+      "url": "https://medium.com/%40vine/vine-update-59426a5adfab"
+    },
+    {
+      "title": "Vine stars mourn the app that brought them their six seconds of fame | Vine | The Guardian",
+      "url": "https://www.theguardian.com/technology/2016/oct/28/vine-stars-fame-app-shut-down-twitter"
+    },
+    {
+      "title": "Vine shuts off sharing, launches Vine Camera | TechCrunch",
+      "url": "https://techcrunch.com/2017/01/17/download-vine-camera/"
+    },
+    {
+      "title": "The Vine Camera & Archive. Thank you to the hundreds of millions… | by Vine | Medium",
+      "url": "https://medium.com/%40vine/the-vine-camera-archive-d58d65b05024"
+    },
+    {
+      "title": "Twitter, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Twitter%2C_Inc."
+    },
+    {
+      "title": "Twitter · 首次公开发行申报文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418091/000095012313007113/filename1.htm"
+    },
+    {
+      "title": "Twitter · 私有化交易交割公告",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001418091/84881052-8f1d-4857-bda8-2fdb55ebce68.pdf#page=4"
+    },
+    {
+      "title": "X’s tumultuous journey under Elon Musk By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xs-tumultuous-journey-under-elon-musk-4128725"
+    },
+    {
+      "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "Y Combinator",
+      "url": "https://www.ycombinator.com/founders/sachin-agarwal"
+    },
+    {
+      "title": "Today in History: November 7, Twitter becomes public company",
+      "url": "https://apnews.com/article/e99222259c8f253adf17af642408173e"
+    },
+    {
+      "title": "Twitter · 历年季度活跃用户及财务数据",
+      "url": "https://investor.twitterinc.com/files/doc_financials/2015/q1/Q115_Selected_Company_Metrics_and_Financials_FINAL.pdf#page=1"
+    },
+    {
+      "title": "Experimenting to solve cramming",
+      "url": "https://blog.x.com/en/engineering/experimenting-to-solve-cramming"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2012",
+      "与霍夫曼、尤苏波夫共同创办 Vine，产品发布前加入 Twitter。"
+    ],
+    [
+      "2013",
+      "团队上线六秒循环视频应用。"
+    ],
+    [
+      "2014.04",
+      "离开 Twitter。"
+    ],
+    [
+      "2017.08",
+      "与尤苏波夫创办的 HQ Trivia 在美国推出。"
+    ],
+    [
+      "2018",
+      "从首席技术官转任 CEO，同年 12 月去世。"
+    ]
+  ],
+  "works": [
+    [
+      "Vine",
+      "联合创建手机端拍摄和循环播放工具。"
+    ],
+    [
+      "HQ",
+      "Trivia 负责实时答题应用技术与经营，把电视问答节目的定时播出搬上手机。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2018 · 人物报道",
+      "title": "Remembering Colin Kroll",
+      "desc": "同事回顾克罗尔在 Vine 和直播问答团队的技术与产品工作。",
+      "url": "https://digiday.com/media/remembering-colin-kroll/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "社交视频、直播技术",
+  "headline": "Vine 与 HQ Trivia 联合创始人",
+  "direct": 5,
+  "deceased": true
+}

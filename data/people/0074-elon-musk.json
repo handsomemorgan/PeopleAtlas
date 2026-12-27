@@ -1,0 +1,97 @@
+{
+  "name": "Elon Musk",
+  "zh": "埃隆·马斯克",
+  "hub": "奥斯汀",
+  "org": "Tesla",
+  "orgZh": "特斯拉",
+  "role": "首席执行官、SpaceX 创始人",
+  "field": "智能制造",
+  "summary": "从在线支付转向电动车与航天，他在两条业务线上都直接参与了工程目标和量产节奏的制定。",
+  "education": "在加拿大女王大学就读后转入宾夕法尼亚大学，获得物理和经济学学位。",
+  "focus": "早期创业项目包括城市商业目录 Zip2 与在线金融服务 X.com。2002 年成立 SpaceX，随后作为早期投资人和董事长进入特斯拉，2008 年接任 CEO。两家公司分别面对可重复使用火箭与电动车大规模制造的成本约束。",
+  "timeline": [
+    [
+      "1999",
+      "出售 Zip2 后创办 X.com。"
+    ],
+    [
+      "2002",
+      "创建 SpaceX。"
+    ],
+    [
+      "2004",
+      "领投特斯拉早期融资。"
+    ],
+    [
+      "2008",
+      "接任特斯拉 CEO。"
+    ],
+    [
+      "2022",
+      "完成对 Twitter 的收购。"
+    ]
+  ],
+  "works": [
+    [
+      "Model 3",
+      "推动特斯拉从高端车型走向规模化生产。"
+    ],
+    [
+      "Falcon 9",
+      "SpaceX 的运载火箭项目，重点推进一级回收和重复使用。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Elon Musk | Tesla",
+      "url": "https://www.tesla.com/elon-musk"
+    },
+    {
+      "title": "Elon Musk | Tesla Investor Relations",
+      "url": "https://ir.tesla.com/corporate/elon-musk"
+    },
+    {
+      "title": "Elon Musk: Biography, Entrepreneur, SpaceX and Tesla Founder",
+      "url": "https://www.biography.com/business-leaders/elon-musk"
+    }
+  ],
+  "other": [
+    "SpaceX",
+    "Zip2",
+    "X.com",
+    "PayPal",
+    "xAI",
+    "Twitter"
+  ],
+  "slug": "elon-musk",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(54816836217)_(cropped_2)_(b).jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Gage Skidmore",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/elon-musk.webp",
+  "reading": [
+    {
+      "type": "2006 · 战略文章",
+      "title": "The Secret Tesla Motors Master Plan",
+      "desc": "早期产品规划从高价跑车切入，再将收入投入价格更低、销量更大的车型。",
+      "url": "https://www.tesla.com/secret-master-plan",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    113,
+    160,
+    161,
+    162,
+    79,
+    163,
+    164,
+    14,
+    129,
+    130
+  ],
+  "photo": null
+}

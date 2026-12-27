@@ -1,0 +1,210 @@
+{
+  "slug": "dustin-moskovitz",
+  "name": "Dustin Moskovitz",
+  "zh": "达斯廷·莫斯科维茨",
+  "role": "联合创始人，参与早期网站工程与跨校园扩展，后创办 Asana。",
+  "org": "Meta",
+  "orgZh": "脸书母公司",
+  "field": "社交网络",
+  "hub": "门洛帕克",
+  "summary": "莫斯科维茨是 Facebook 最早的技术负责人之一，工作从写网站代码延伸到组织工程团队。创业团队在扩张后要追踪谁负责哪件事，他后来与贾斯廷·罗森斯坦把这类协调需求做成团队协作软件 Asana。",
+  "oids": [
+    60
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dustin Moskovitz • Asana",
+      "url": "https://asana.com/leadership/dustin-moskovitz"
+    },
+    {
+      "title": "Asana Names Dan Rogers as Chief Executive Officer • Asana, Inc.",
+      "url": "https://investors.asana.com/news-releases/news-release-details/asana-names-dan-rogers-chief-executive-officer"
+    },
+    {
+      "title": "asan-20260925",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026063720/asan-20260925.htm"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "2004",
+      "参与创办 Facebook，先后负责技术和工程管理。"
+    ],
+    [
+      "2008",
+      "共同创办 Asana，进入董事会。"
+    ],
+    [
+      "2019.12",
+      "起任 Asana 董事会主席。"
+    ],
+    [
+      "2025",
+      "Asana 宣布丹·罗杰斯接任 CEO。"
+    ],
+    [
+      "2026.09",
+      "罗杰斯接任董事会主席。"
+    ]
+  ],
+  "works": [
+    [
+      "Facebook",
+      "早期网站 为跨校园的用户增长扩展工程团队与技术基础。"
+    ],
+    [
+      "Asana",
+      "通过任务、项目、负责人和截止日期组织团队协作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 监管披露",
+      "title": "Asana 董事会主席交接",
+      "desc": "公司提交给美国证券交易委员会的文件列明交接日期与董事会任命。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026063720/asan-20260925.htm",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在哈佛大学学习经济学。",
+  "headline": "Facebook 与 Asana 联合创始人",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Centre_Stage_Day_2_DF2_5495_(24396886968).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Web Summit"
+  },
+  "pic": "portraits/dustin-moskovitz.jpg"
+}

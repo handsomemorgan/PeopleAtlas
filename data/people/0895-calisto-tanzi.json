@@ -1,0 +1,111 @@
+{
+  "slug": "calisto-tanzi",
+  "name": "Calisto Tanzi",
+  "zh": "卡利斯托·坦齐",
+  "role": "创办人，主导乳业扩张。因欺诈性破产案被定罪，2022 年去世。",
+  "org": "Parmalat",
+  "orgZh": "帕玛拉特",
+  "field": "乳制品",
+  "hub": "科莱基奥",
+  "summary": "坦齐让一家意大利家庭乳品企业成长为跨国食品公司。延长牛奶保质期改变了运输半径，上市融资又加快了并购。当子公司声称持有的海外银行资产无法核实时，扩张多年形成的集团不得不进入非常管理程序。",
+  "oids": [
+    364
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Calisto Tanzi, Parmalat founder convicted over huge 2003 bankruptcy, dies at 83 | Euronews",
+      "url": "https://www.euronews.com/2022/01/01/italy-tanzi"
+    },
+    {
+      "title": "意大利特雷卡尼百科 · 帕玛拉特的产品与扩张",
+      "url": "https://www.treccani.it/enciclopedia/parmalat_%28Lessico-del-XXI-Secolo%29/"
+    },
+    {
+      "title": "Parmalat Finanziaria S.p.A.",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+    },
+    {
+      "title": "Parmalat, Cassazione conferma condanne. Lieve sconto a Tanzi | Sky TG24",
+      "url": "https://tg24.sky.it/cronaca/2014/03/07/parmalat_cassazione_conferma_condanne_sconto_calisto_tanzi"
+    },
+    {
+      "title": "Agreement signed on industrial relations as Parmalat restructures",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/agreement-signed-industrial-relations-parmalat-restructures"
+    },
+    {
+      "title": "Parmalat shares make confident return – The Irish Times",
+      "url": "https://www.irishtimes.com/business/parmalat-shares-make-confident-return-1.502361"
+    },
+    {
+      "title": "Annual Report at December 31, 2005 - merger and acquisition",
+      "url": "https://doczz.net/doc/4971972/annual-report-at-december-31--2005"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.lactalis.com/en/our-history"
+    },
+    {
+      "title": "意大利证券交易所 · 2019 年摘牌名单",
+      "url": "https://www.borsaitaliana.it/borsaitaliana/statistiche/statistiche-storiche/revoche.en.pdf#page=10"
+    },
+    {
+      "title": "Ex Parmalat chief Tanzi buried in Parma - Business - Ansa.it",
+      "url": "https://www.ansa.it/english/news/business/2022/01/03/ex-parmalat-chief-tanzi-buried-in-parma_a74e8921-abeb-4e64-b8d6-332f4b4049ad.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1961",
+      "在意大利创办乳品企业。"
+    ],
+    [
+      "1990",
+      "帕玛拉特在米兰挂牌，加快海外并购。"
+    ],
+    [
+      "2003.12",
+      "账目危机公开，公司进入非常管理。"
+    ],
+    [
+      "2014.03",
+      "意大利最高法院维持欺诈性破产案定罪，调整刑期。"
+    ],
+    [
+      "2022.01",
+      "在帕尔马去世，享年 83 岁。"
+    ]
+  ],
+  "works": [
+    [
+      "乳品工业",
+      "推动常温奶在传统鲜奶配送半径之外销售。"
+    ],
+    [
+      "多元经营",
+      "曾把业务延伸到食品、旅游及职业足球。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2022 · 人物回顾",
+      "title": "一家乳企的崛起和破产",
+      "desc": "路透社回顾坦齐创办企业、扩张和获刑的过程。",
+      "url": "https://www.euronews.com/2022/01/01/italy-tanzi",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "乳品、公司治理",
+  "headline": "帕玛拉特创办人",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Calisto_Tanzi.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unknown authorUnknown author"
+  },
+  "pic": "portraits/calisto-tanzi.jpg"
+}

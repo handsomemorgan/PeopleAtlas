@@ -1,0 +1,161 @@
+{
+  "id": 317,
+  "name": "Bain Capital",
+  "zh": "贝恩资本",
+  "other": [],
+  "hub": "street",
+  "city": "波士顿",
+  "field": "私募投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把管理咨询的研究方法带进投资",
+  "story": "早期合伙人希望亲自持有那些接受经营改善的企业。零售连锁投资需要验证单店能否盈利、库存怎样周转、一个城市能否容纳多家门店。把这些经营问题放在收购前研究，随后参与执行，成为公司从股权走向信贷和特殊机会投资的基础。",
+  "refs": [
+    {
+      "title": "About us | Bain Capital",
+      "url": "https://www.baincapital.com/about-us"
+    },
+    {
+      "title": "The FRONTLINE Interview: Geoff Rehnert | The Choice 2012 | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/government-elections-politics/choice-2012/the-frontline-interview-geoff-rehnert/"
+    },
+    {
+      "title": "Bain | The Choice 2012 | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/frontline/wgbh/pages/frontline/oral-history/choice-2012/bain/"
+    },
+    {
+      "title": "Bain | The Choice 2012 | FRONTLINE | PBS",
+      "url": "https://www.pbs.org/wgbh/pages/frontline/oral-history/choice-2012/bain/"
+    },
+    {
+      "title": "John Connaughton | Bain Capital",
+      "url": "https://www.baincapital.com/people/john-connaughton"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "Bain Capital Announces Final Close of Asia Fund VI, Raising $10.5 Billion in Total Capital |…",
+      "url": "https://www.baincapital.com/news/bain-capital-announces-final-close-asia-fund-vi-raising-105-billion-total-capital"
+    },
+    {
+      "title": "BMC Software Completes Privatization Transaction | Bain Capital",
+      "url": "https://www.baincapital.com/news/bmc-software-completes-privatization-transaction"
+    },
+    {
+      "title": "HCA Healthcare - HCA Completes Merger With Private Investor Group",
+      "url": "https://investor.hcahealthcare.com/news/news-details/2006/HCA-Completes-Merger-With-Private-Investor-Group/default.aspx"
+    },
+    {
+      "title": "Page 45 Bain Capital Healthcare",
+      "url": "https://www.baincapital.com/healthcare/print-report/files/basic-html/page45.html"
+    },
+    {
+      "title": "274 — Congressional Directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2022-10-26/pdf/CDIR-2022-10-26-UT.pdf#page=1"
+    }
+  ],
+  "links": [
+    128,
+    216,
+    188,
+    31,
+    28
+  ],
+  "metric": "2026 年亚洲第六期基金募集总额 105 亿美元",
+  "cast": [
+    {
+      "slug": "john-connaughton",
+      "kind": "*",
+      "role": "1989 年加入，曾主管全球私募股权投资，历任联席管理合伙人与董事长。"
+    },
+    {
+      "slug": "jonathan-lavine",
+      "kind": "+",
+      "role": "创立信贷与特殊机会业务，做过联席管理合伙人和董事长，2026 年转为高级顾问合伙人。"
+    },
+    {
+      "slug": "mitt-romney",
+      "kind": "^",
+      "role": "参与发起独立投资团队，带领早期消费、零售和收购项目，后离开经营一线。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1984",
+      "text": "米特·罗姆尼等人在波士顿组建贝恩资本，早期团队有管理咨询背景。",
+      "refs": [
+        1,
+        11
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "支持办公用品连锁 Staples 的早期融资，研究门店扩张能否复制。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "乔纳森·拉文创立信贷和特殊机会业务，将投资范围拓展到债权和复杂交易。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2006.11",
+      "text": "与医院集团 HCA 创始人家族及其他投资方完成私有化交易。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "HCA 重新上市，贝恩资本在交易回顾中披露此次发行筹资 37.9 亿美元。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2013.09",
+      "text": "与金门资本等完成 BMC Software 私有化，投资进入企业软件维护与 IT 管理场景。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2016",
+      "text": "约翰·康诺顿与乔纳森·拉文开始共同担任管理合伙人。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "拉文结束管理合伙人任期，转任董事长。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026",
+      "text": "康诺顿担任董事长，拉文任高级顾问合伙人。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026.05",
+      "text": "亚洲第六期基金完成募集，总额 105 亿美元，约 91 亿美元来自外部投资人，其余由合伙人、员工等认缴。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

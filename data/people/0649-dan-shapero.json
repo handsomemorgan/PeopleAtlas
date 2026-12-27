@@ -1,0 +1,140 @@
+{
+  "slug": "dan-shapero",
+  "name": "Dan Shapero",
+  "zh": "丹·沙佩罗",
+  "role": "从销售与运营岗位成长为 CEO，2026 年 4 月接任。",
+  "org": "LinkedIn",
+  "orgZh": "领英",
+  "field": "职业网络",
+  "hub": "森尼韦尔",
+  "summary": "沙佩罗在 LinkedIn 先后带领销售、产品和运营团队。销售人员接触的是企业采购者，产品人员需要理解普通会员如何找工作和建立连接。他在两边都工作过，2026 年从 COO 升任 CEO，开始直接管理公司的领导团队。",
+  "oids": [
+    171
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dan Shapero Bio",
+      "url": "https://news.linkedin.com/about-us/dan-shapero-bio"
+    },
+    {
+      "title": "Dan Shapero Bio",
+      "url": "https://news.linkedin.com/about-us/dan-shapero-bio1"
+    },
+    {
+      "title": "Leadership News",
+      "url": "https://news.linkedin.com/2026/leadership-news"
+    },
+    {
+      "title": "LinkedIn is the world's largest professi",
+      "url": "https://press.linkedin.com/content/dam/press/docs/linkedin-company-fact-sheet-12-08-16.pdf#page=1"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Reid Hoffman - MIT Initiative on the Digital Economy",
+      "url": "https://ide.mit.edu/people/reid-hoffman/"
+    },
+    {
+      "title": "Ryan Roslansky to become CEO and Jeff Weiner to move into Executive Chairman role on June 1",
+      "url": "https://news.linkedin.com/2020/february/ryan-roslansky-to-become-ceo-june-1"
+    },
+    {
+      "title": "Ryan Roslansky Bio",
+      "url": "https://news.linkedin.com/about-us/ryan-roslansky-bio"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "LinkedIn turns 20: An oral history of an unlikely champion - Fast Company Middle East | The…",
+      "url": "https://fastcompanyme.com/technology/linkedin-turns-20-an-oral-history-of-an-unlikely-champion/"
+    },
+    {
+      "title": "Allen Blue | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue"
+    },
+    {
+      "title": "All Time Speakers -> Jean-Luc Vaillant",
+      "url": "https://jaoo.dk/gotocon-common-content/archives/alltimespeakers/show_speaker.jsp?OID=661"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "领英经济图谱 · 艾伦·布卢在达沃斯谈绿色技能",
+      "url": "https://www.linkedin.com/posts/linkedin-economic-graph_greenskills-greeneconomy-davos2023-activity-7023721179592998912-x77j"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Microsoft Cloud strength highlights second quarter results - Source",
+      "url": "https://news.microsoft.com/source/2017/01/26/microsoft-cloud-strength-highlights-second-quarter-results-2/"
+    },
+    {
+      "title": "领英 · 2027 财年第一季度业务进展",
+      "url": "https://news.linkedin.com/2026/October/q1-business-highlights"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "做过创业者和贝恩咨询顾问。"
+    ],
+    [
+      "2008",
+      "加入 LinkedIn。"
+    ],
+    [
+      "此后",
+      "先后负责销售、产品及商业业务。"
+    ],
+    [
+      "运营阶段",
+      "出任 COO，管理全球销售、客户支持、运营与市场。"
+    ],
+    [
+      "2026.04.21",
+      "公司宣布由他接任 CEO，即日生效。"
+    ]
+  ],
+  "works": [
+    [
+      "企业服务",
+      "负责面向企业的销售与客户支持。"
+    ],
+    [
+      "产品运营",
+      "将普通用户的产品需求和付费客户的采购需求带到同一个管理团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 公司公告",
+      "title": "LinkedIn 新任 CEO 的职责",
+      "desc": "明确履职日期、负责范围及公告发布时的汇报关系。",
+      "url": "https://news.linkedin.com/2026/leadership-news",
+      "together": [
+        "ryan-roslansky"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "LinkedIn CEO",
+  "direct": 3
+}

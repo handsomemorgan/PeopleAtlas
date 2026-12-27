@@ -1,0 +1,166 @@
+{
+  "slug": "dom-hofmann",
+  "name": "Dom Hofmann",
+  "zh": "多姆·霍夫曼",
+  "role": "共同创办 Vine，参与最早的剪辑交互与短循环视频产品。",
+  "org": "Vine",
+  "orgZh": "六秒视频 Vine",
+  "field": "短视频",
+  "hub": "纽约",
+  "summary": "霍夫曼反复试验一个问题，能否用很少的动作完成表达。Vine 把拍摄和剪辑合在一个按住松开的动作中，Peach 把功能藏在简短的输入指令里。原平台停止服务后，他又试着让循环短片重新成为独立产品。",
+  "oids": [
+    356,
+    164
+  ],
+  "other": [
+    "Twitter"
+  ],
+  "sources": [
+    {
+      "title": "Vine Co-Founder Dom Hofmann Is Developing A “Follow-Up” App - Tubefilter",
+      "url": "https://www.tubefilter.com/2017/11/30/vine-co-founder-follow-up-app/"
+    },
+    {
+      "title": "Vine (service) | Communication and Mass Media | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/communication-and-mass-media/vine-service/"
+    },
+    {
+      "title": "Vine: A new way to share video",
+      "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+    },
+    {
+      "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+      "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+    },
+    {
+      "title": "Peach Is A Slick New Messaging App From The Founder Of Vine | TechCrunch",
+      "url": "https://techcrunch.com/2016/01/08/peach-is-a-slick-new-messaging-app-from-the-founder-of-vine/"
+    },
+    {
+      "title": "Vine reboot Byte officially launches | TechCrunch",
+      "url": "https://techcrunch.com/2020/01/24/vine-byte/"
+    },
+    {
+      "title": "Vine Update. Community and Creators, | by Vine | Medium",
+      "url": "https://medium.com/%40vine/vine-update-59426a5adfab"
+    },
+    {
+      "title": "Vine stars mourn the app that brought them their six seconds of fame | Vine | The Guardian",
+      "url": "https://www.theguardian.com/technology/2016/oct/28/vine-stars-fame-app-shut-down-twitter"
+    },
+    {
+      "title": "Vine shuts off sharing, launches Vine Camera | TechCrunch",
+      "url": "https://techcrunch.com/2017/01/17/download-vine-camera/"
+    },
+    {
+      "title": "The Vine Camera & Archive. Thank you to the hundreds of millions… | by Vine | Medium",
+      "url": "https://medium.com/%40vine/the-vine-camera-archive-d58d65b05024"
+    },
+    {
+      "title": "Colin Kroll, Co-Founder of Vine and HQ Trivia, Found Dead",
+      "url": "https://time.com/5481002/colin-kroll-vine-hq-trivia-found-dead/"
+    },
+    {
+      "title": "HQ Trivia: the gameshow app that's an online smash | Apps | The Guardian",
+      "url": "https://www.theguardian.com/technology/2018/may/04/name-gameshow-app-thats-an-online-smash-hq-trivia"
+    },
+    {
+      "title": "Twitter, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Twitter%2C_Inc."
+    },
+    {
+      "title": "Twitter · 首次公开发行申报文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418091/000095012313007113/filename1.htm"
+    },
+    {
+      "title": "Twitter · 私有化交易交割公告",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001418091/84881052-8f1d-4857-bda8-2fdb55ebce68.pdf#page=4"
+    },
+    {
+      "title": "X’s tumultuous journey under Elon Musk By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xs-tumultuous-journey-under-elon-musk-4128725"
+    },
+    {
+      "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "Y Combinator",
+      "url": "https://www.ycombinator.com/founders/sachin-agarwal"
+    },
+    {
+      "title": "Today in History: November 7, Twitter becomes public company",
+      "url": "https://apnews.com/article/e99222259c8f253adf17af642408173e"
+    },
+    {
+      "title": "Twitter · 历年季度活跃用户及财务数据",
+      "url": "https://investor.twitterinc.com/files/doc_financials/2015/q1/Q115_Selected_Company_Metrics_and_Financials_FINAL.pdf#page=1"
+    },
+    {
+      "title": "Experimenting to solve cramming",
+      "url": "https://blog.x.com/en/engineering/experimenting-to-solve-cramming"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "2012",
+      "与克罗尔、尤苏波夫开发 Vine，同年被 Twitter 收购。"
+    ],
+    [
+      "2013.01",
+      "团队公开发布六秒循环短视频服务。"
+    ],
+    [
+      "2014.01",
+      "离开 Twitter。"
+    ],
+    [
+      "2016",
+      "推出社交消息应用 Peach。"
+    ],
+    [
+      "2017.11",
+      "表示开始着手开发 Vine 的后续产品。"
+    ],
+    [
+      "2020.01",
+      "短视频应用 Byte 公开上线。"
+    ]
+  ],
+  "works": [
+    [
+      "短视频剪辑",
+      "用触摸控制录制与停顿，让拍摄本身完成多段拼接。"
+    ],
+    [
+      "Peach",
+      "通过输入特定词语调出互动功能。"
+    ],
+    [
+      "Byte",
+      "在独立应用上重试短循环视频。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 产品报道",
+      "title": "Byte 重新尝试短循环视频",
+      "desc": "从 Vine 到另一款独立的短视频应用。",
+      "url": "https://techcrunch.com/2020/01/24/vine-byte/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "社交软件、视频创作",
+  "headline": "Vine 联合创始人、Byte 创建者",
+  "direct": 6
+}

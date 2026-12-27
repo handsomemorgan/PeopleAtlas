@@ -1,0 +1,94 @@
+{
+  "name": "Paul Graham",
+  "zh": "保罗·格雷厄姆",
+  "hub": "硅谷",
+  "org": "Y Combinator",
+  "orgZh": "YC",
+  "role": "联合创始人、作者",
+  "field": "风险投资",
+  "summary": "他从网络商店软件 Viaweb 的开发者转为创始人导师，把写作和早期投资结合在一起。",
+  "education": "康奈尔大学哲学学士、哈佛大学计算机科学博士，也曾在美国和意大利学习绘画。",
+  "focus": "1995 年与 Robert Morris 创办 Viaweb，在浏览器中提供开店工具。被 Yahoo 收购后开始系统写作。2005 年与 Jessica Livingston 等人创立 YC，通过小额投资、同批创业团队和集中展示改变早期融资流程。",
+  "timeline": [
+    [
+      "1995",
+      "创办 Viaweb。"
+    ],
+    [
+      "1998",
+      "Yahoo 收购 Viaweb。"
+    ],
+    [
+      "2004",
+      "出版 Hackers & Painters。"
+    ],
+    [
+      "2005",
+      "创办 YC。"
+    ],
+    [
+      "2014",
+      "把 YC 日常领导工作交给 Sam Altman。"
+    ]
+  ],
+  "works": [
+    [
+      "《黑客与画家》",
+      "文集涉及编程、设计、创业与创造力。"
+    ],
+    [
+      "Do Things that Don't Scale",
+      "以手工招募用户等例子说明创业早期怎样找到真实需求。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bio",
+      "url": "https://www.paulgraham.com/bio.html"
+    },
+    {
+      "title": "What I Worked On",
+      "url": "https://www.paulgraham.com/worked.html"
+    },
+    {
+      "title": "维基百科 · 保罗·格雷厄姆生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Paul_Graham_%28programmer%29"
+    }
+  ],
+  "other": [
+    "Viaweb",
+    "Yahoo"
+  ],
+  "slug": "paul-graham",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Paulgraham_240x320.jpg",
+    "license": "Public domain",
+    "by": "Crédit photo: Sarah Harlin",
+    "licenseUrl": ""
+  },
+  "pic": "portraits/paul-graham.webp",
+  "reading": [
+    {
+      "type": "2013 · 创业随笔",
+      "title": "Do Things That Don’t Scale",
+      "desc": "给早期创业者的建议之一是亲自寻找并服务最初一批用户，从高投入的接触中发现产品问题。",
+      "url": "https://www.paulgraham.com/ds.html",
+      "together": []
+    },
+    {
+      "type": "2012 · 创业随笔",
+      "title": "How to Get Startup Ideas",
+      "desc": "讨论怎样从自己经常遇到的问题中发现创业方向，以及如何判断是否有迫切需求。",
+      "url": "https://www.paulgraham.com/startupideas.html",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    16,
+    215,
+    104,
+    76
+  ],
+  "photo": null
+}

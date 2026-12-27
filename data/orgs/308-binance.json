@@ -1,0 +1,154 @@
+{
+  "id": 308,
+  "name": "Binance",
+  "zh": "币安",
+  "other": [],
+  "hub": "pacific",
+  "city": "跨国运营",
+  "field": "数字资产交易",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "高速扩张之后的合规重组",
+  "story": "交易平台靠集中买卖双方获得流动性，但不同市场对客户身份、资金监测和受限交易各有要求。美国司法部公布的认罪协议揭示出增长与合规投入之间的冲突。此后的公司治理调整、个人刑事责任和对个人的赦免，需要分开理解。",
+  "refs": [
+    {
+      "title": "Criminal Division | United States v. Changpeng Zhao",
+      "url": "https://www.justice.gov/criminal/case/united-states-v-changpeng-zhao"
+    },
+    {
+      "title": "Office of Public Affairs | Binance and CEO Plead Guilty to Federal Charges in $4B Resolution",
+      "url": "https://www.justice.gov/archives/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+    },
+    {
+      "title": "Binance.Information.pdf",
+      "url": "https://www.justice.gov/archives/opa/media/1326911/dl#page=2"
+    },
+    {
+      "title": "Richard Teng, Binance’s New CEO | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/6819833624741779461"
+    },
+    {
+      "title": "Bio: Richard Teng, the new CEO of Binance | Binance Blog on Binance Square",
+      "url": "https://www.binance.com/en/square/post/394295495010"
+    },
+    {
+      "title": "2025-10-21 Pardon CHANGPENG ZHAO",
+      "url": "https://www.justice.gov/pardon/media/1416576/dl#page=1"
+    },
+    {
+      "title": "Binance Co-Founder Yi He Appointed Co-CEO as Platform Nears 300 Million Users | Binance Blog",
+      "url": "https://www.binance.com/en/blog/leadership/4951765043144430728"
+    },
+    {
+      "title": "Issuing of Binance BNB Token | Binance",
+      "url": "https://www.binance.com/en/support/announcement/detail/115000574131"
+    },
+    {
+      "title": "Yi He: Binance will take the arrows for industry compliance, security – Forkast",
+      "url": "https://forkast.news/yi-he-binance-industry-compliance-security/"
+    },
+    {
+      "title": "Binance co-founder Yi He to lead VC arm Binance Labs | The Block",
+      "url": "https://www.theblock.co/news/business/2022-08-03-binance-co-founder-yi-he-to-lead-vc-arm-binance-labs-161255"
+    },
+    {
+      "title": "Binance Becomes First Crypto Exchange To Secure a Global License Under ADGM Framework, Setti…",
+      "url": "https://www.adgm.com/media/announcements/binance-becomes-first-crypto-exchange-to-secure-a-global-license-under-adgm-framework-setting-a-new-standard-in-digital-asset-regulation"
+    },
+    {
+      "title": "Binance’s ADGM Launch Update | Binance Announcements ,Binance News,ADGM",
+      "url": "https://www.binance.com/en/support/announcement/detail/a4a7d00e88224224b55293be07724334"
+    },
+    {
+      "title": "Office of the Pardon Attorney | Clemency Grants by President Donald J. Trump (2025-Present)",
+      "url": "https://www.justice.gov/index.php/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    }
+  ],
+  "links": [
+    309,
+    253,
+    263,
+    369
+  ],
+  "metric": "2023 年公司认罪协议涉及超过 40 亿美元",
+  "cast": [
+    {
+      "slug": "richard-teng",
+      "kind": "*",
+      "role": "来自金融监管和交易市场管理领域，2023 年接任 CEO，随后与何一共同领导平台。"
+    },
+    {
+      "slug": "yi-he",
+      "kind": "*",
+      "role": "联合创始人，负责品牌、用户与产品方向，2025 年成为联席 CEO。"
+    },
+    {
+      "slug": "changpeng-zhao",
+      "kind": "^",
+      "role": "联合创始人、前 CEO，2023 年在美国认罪并卸任，2025 年获得总统个人赦免。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017.07",
+      "text": "平台公布 BNB 首次发行完成的消息。同月赵长鹏推出币安交易平台，何一次月正式加入。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2021.08",
+      "text": "前阿布扎比全球市场金融服务监管局负责人理查德·滕出任币安新加坡 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022.08",
+      "text": "何一接管投资部门 Binance Labs，业务从运营交易平台延伸到筛选和支持早期项目。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023.11.21",
+      "text": "币安就违反美国反洗钱、无牌汇款及制裁相关规定认罪，同意支付超过 40 亿美元解决相关调查。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2023年11月",
+      "text": "赵长鹏就未能有效落实反洗钱制度的相关罪名认罪并辞去 CEO，理查德·滕接任。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2025年10月",
+      "text": "美国总统签发对赵长鹏个人的赦免令。该文件的受赦对象为个人，公司此前达成的协议另列。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025年12月",
+      "text": "币安宣布何一与理查德·滕共同担任 CEO。同月，阿布扎比全球市场宣布批准三个业务实体分别开展交易、清算托管和经纪业务。",
+      "refs": [
+        7,
+        11
+      ]
+    },
+    {
+      "date": "2026.01.05",
+      "text": "新的业务架构生效。交易、客户资产托管和场外经纪由不同的持牌实体承接。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 306,
+  "name": "MediaTek",
+  "zh": "联发科技",
+  "other": [],
+  "hub": "asia",
+  "city": "新竹",
+  "field": "芯片设计",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从光盘驱动器跨进手机主板",
+  "story": "联发科早期把光盘读取和数字影音功能集成到芯片里。进入手机市场后，它继续把多项功能整合成参考平台，让终端厂商缩短开发时间。到了 5G 时代，平台价值转向如何在有限的电池和散热预算内，协调通信、图形、影像与 AI 运算。",
+  "refs": [
+    {
+      "title": "II. Company Profile",
+      "url": "https://www.mediatek.com/hubfs/728015/MediaTek%20Assets/Pdfs/Annual%20Reports/2007-English-Annual-Report.pdf#page=7"
+    },
+    {
+      "title": "About MediaTek | Empowering a Connected World",
+      "url": "https://www.mediatek.com/company/discover"
+    },
+    {
+      "title": "II. Company Profile",
+      "url": "https://cdn-www.mediatek.com/page/2006-Annual-Report-en.pdf#page=7"
+    },
+    {
+      "title": "MediaTek Announces Dr. Lih Shyng (Rick) Tsai as the Co-CEO",
+      "url": "https://www.mediatek.com/press-room/mediatek-announces-dr-lih-shyng-rick-tsai-officially-takes-the-office-of-co-ceo-on-1-june-2017"
+    },
+    {
+      "title": "联发科技宣布蔡力行博士于六月一日正式就任共同执行长",
+      "url": "https://www.mediatek.com/zh-cn/press-room/mediatek-announces-dr-lih-shyng-rick-tsai-officially-takes-the-office-of-co-ceo-on-1-june-2017"
+    },
+    {
+      "title": "MediaTek Dimensity 1000 5G | Advanced 5G Chipset Family",
+      "url": "https://www.mediatek.com/press-room/mediatek-announces-dimensity-worlds-most-advanced-5g-chipset-family-dimensity-1000-5g-soc"
+    },
+    {
+      "title": "Our vision for the future is AI for everyone, from edge to cloud",
+      "url": "https://www.mediatek.com/tek-talk-blogs/our-vision-for-the-future-ai-for-everyone-from-edge-to-cloud-at-computex-2025"
+    },
+    {
+      "title": "MediaTek | NVLink Fusion | Custom AI ASIC Innovation",
+      "url": "https://www.mediatek.com/tek-talk-blogs/mediateks-nvlink-fusion-partnership-pioneering-ai-innovation-with-custom-asic"
+    },
+    {
+      "title": "经营团队 - Andes Technology",
+      "url": "https://www.andestech.com/cn/%E5%85%B3%E4%BA%8E%E6%99%B6%E5%BF%83/%E7%BB%8F%E8%90%A5%E5%9B%A2%E9%98%9F/"
+    },
+    {
+      "title": "國立清華大學數位校史館-蔡明介先生",
+      "url": "https://archives.lib.nthu.edu.tw/history/people/hd_022.html"
+    },
+    {
+      "title": "蔡力行院士",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1130030465041125331&MmmID=1036234671167627651&SiteID=1"
+    },
+    {
+      "title": "联发科技董事会决议，延聘蔡力行博士担任共同执行长并同时提名联发科技董事",
+      "url": "https://www.mediatek.com/zh-cn/press-room/mediatek-announced-board-of-directors-approval-on-the-appointment-of-dr.-lih-shyng-tsai-as-the-co-chief-executive-officer"
+    },
+    {
+      "title": "联发科技 · 2014 年度报告",
+      "url": "https://cdn-www.mediatek.com/page/2014-Annual-Report-tw.pdf#page=161"
+    },
+    {
+      "title": "联发科技 · 与晨星半导体合并的进展报告",
+      "url": "https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Shareholder%20Meetings/Meeting-Minutes/Meeting-Minutes_2014.pdf#page=2"
+    },
+    {
+      "title": "NVIDIA and MediaTek Deepen Long-Standing Partnership to Build AI Edge to Cloud Computing Pla…",
+      "url": "https://www.mediatek.com/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms"
+    },
+    {
+      "title": "MediaTek Dimensity 9600 Pro Sets New Standard for Flagship Smartphone Chips",
+      "url": "https://www.mediatek.com/press-room/mediatek-dimensity-9600-pro-sets-new-standard-for-flagship-smartphone-chips"
+    }
+  ],
+  "links": [
+    38,
+    36,
+    0,
+    148,
+    239
+  ],
+  "metric": "2026 年 9 月发布天玑 9600 Pro",
+  "cast": [
+    {
+      "slug": "ming-kai-tsai",
+      "kind": "*",
+      "role": "董事长，主持从光储存和数字影音芯片向移动通信平台扩张。"
+    },
+    {
+      "slug": "rick-tsai",
+      "kind": "*",
+      "role": "曾任台积电总经理与 CEO，2017 年加入联发科，此后以副董事长兼执行长身份主导平台业务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1994",
+      "text": "蔡明介接掌联华电子第二事业群，负责消费电子与多媒体芯片组。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "1997",
+      "text": "第二事业群独立，在新竹成立联发科技，早期聚焦光储存和影音芯片。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "在台湾证券交易所上市。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "推出 GSM 手机芯片组，进入移动通信市场。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "与新竹清华大学共建嵌入式系统设计实验室。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2014.02",
+      "text": "与晨星半导体的合并正式生效，联发科技为存续公司。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "蔡力行加入担任共同执行长，负责全球销售、研发和制造运营等工作。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "推出天玑 1000，将 5G 调制解调器和应用处理能力集成在单颗系统芯片内。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "披露与英伟达合作开发 GB10，用于紧凑型 AI 计算设备。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.08",
+      "text": "与英伟达宣布深化合作，涵盖云端 AI 基础设施、个人电脑和汽车计算平台。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "发布新一代旗舰手机芯片天玑 9600 Pro。",
+      "refs": [
+        16
+      ]
+    }
+  ]
+}

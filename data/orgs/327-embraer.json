@@ -1,0 +1,162 @@
+{
+  "id": 327,
+  "name": "Embraer",
+  "zh": "巴西航空工业",
+  "other": [],
+  "hub": "south",
+  "city": "圣若泽杜斯坎普斯",
+  "field": "航空制造",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把一架原型机变成能交付的支线客机",
+  "story": "巴西航空技术中心已经造出了原型机，距离商业运营还差适航认证、生产线和长期维护。政府为此设立航空制造企业。私有化后，公司利用既有的工程能力专注支线市场，抓住大型干线客机与小型飞机之间的座位需求。",
+  "refs": [
+    {
+      "title": "Embraer celebrates 55 years with focus on growth and confidence in the future",
+      "url": "https://embraer.com/media-center/en/?detail=13420&mediatype=NEWS"
+    },
+    {
+      "title": "História da Embraer",
+      "url": "https://embraer.com/centro-historico-historia-embraer/pt/"
+    },
+    {
+      "title": "LOT Polish Airlines Receive First E195-E2",
+      "url": "https://embraer.com/media-center/pt?detail=13437&mediatype=NEWS&page=0"
+    },
+    {
+      "title": "巴西航空工业公司 · 戈梅斯·内托履历",
+      "url": "https://www.embraer.com/media/5h0bs2lm/biography-francisco-gomes-neto-ceo.pdf#page=1"
+    },
+    {
+      "title": "Boeing Company - Boeing Terminates Agreement to Establish Joint Ventures with Embraer",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2020/Boeing-Terminates-Agreement-to-Establish-Joint-Ventures-with-Embraer/default.aspx"
+    },
+    {
+      "title": "Ozires Silva - Aerospace Caltech - Lynn Booth & Kent Kresa Department of Aerospace",
+      "url": "https://aerospace.caltech.edu/about/legends-of-galcit/ozires-silva"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年第三季度在手订单",
+      "url": "https://www.embraer.com/media-center/en?detail=33246&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · E-Jets E2 系列发展",
+      "url": "https://embraer.com/media/ezohn1js/das-2025-company-profile.pdf#page=1"
+    },
+    {
+      "title": "Norway’s Widerøe to be the E190-E2 Launch Operator",
+      "url": "https://www.embraer.com/media-center/en?detail=28853&mediatype=NEWS"
+    },
+    {
+      "title": "巴西航空工业公司 · 2026 年范堡罗航展发布",
+      "url": "https://embraer.com/media-center/pt?detail=27258&mediatype=NEWS"
+    }
+  ],
+  "links": [
+    348,
+    160,
+    346
+  ],
+  "metric": "2026 年第三季度末在手订单 357 亿美元",
+  "cast": [
+    {
+      "slug": "francisco-gomes-neto",
+      "kind": "*",
+      "role": "有跨国制造企业经营经验，2019 年接任巴航工业 CEO，主持交易终止后的业务调整。"
+    },
+    {
+      "slug": "ozires-silva",
+      "kind": "^",
+      "role": "工程师、创办人，领导先锋号飞机研发，推动建立能够批量制造和销售飞机的公司。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1968.10",
+      "text": "由席尔瓦带队研制的先锋号原型机首飞，本土厂商却没有接下批量生产。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "巴西政府颁布法令设立 Embraer，首要任务是改进、认证并批量生产先锋号飞机。",
+      "refs": [
+        1,
+        6
+      ]
+    },
+    {
+      "date": "1970",
+      "text": "公司正式运营，组织 EMB-110 项目的工业化。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "席尔瓦转任巴西国家石油公司总裁。巴航工业已能在国际市场销售多种机型。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1991",
+      "text": "席尔瓦重返公司，开始领导私有化进程。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1994",
+      "text": "12 月 7 日完成私有化，经营和融资方式改变。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "波兰航空以 E170 执行新一代 E-Jets 系列的首趟商业航班。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "推出第二代 E-Jets E2 计划，以 E190-E2 和 E195-E2 更新产品线。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2017.02",
+      "text": "巴航工业宣布挪威的威德罗航空将成为 E190-E2 的首家接收客户。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2019.05",
+      "text": "弗朗西斯科·戈梅斯·内托出任总裁兼 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "波音宣布终止拟议的合资交易，巴航工业保留独立的商用飞机业务。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.10.23",
+      "text": "公司披露第三季度末在手订单总额为 357 亿美元，较上年同期增加 14%，其中商用飞机占 158 亿美元。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

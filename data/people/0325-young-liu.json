@@ -1,0 +1,148 @@
+{
+  "slug": "young-liu",
+  "name": "Young Liu",
+  "zh": "刘扬伟",
+  "role": "从计算机系统和芯片设计创业起步，2007 年进入鸿海，接掌集团后推进电动车与服务器转型。",
+  "org": "Foxconn",
+  "orgZh": "鸿海精密 · 富士康",
+  "field": "电子制造",
+  "hub": "新北 · 深圳",
+  "summary": "刘扬伟与鸿海的合作始于创业公司并入。他在美国创办的主板品牌 Young Micro 于 1994 年并入鸿海，之后又在硅谷创办芯片公司。十多年后他才以董事长特别助理身份进入集团，最终接替郭台铭。",
+  "oids": [
+    307
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "董事長 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/chairman-of-the-board"
+    },
+    {
+      "title": "Hon Hai Debuts Three Self-Developed Electric Vehicle Models - Hon Hai Technology Group",
+      "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/694"
+    },
+    {
+      "title": "Foxconn Builds AI Factory in Partnership With Taiwan and NVIDIA | NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/foxconn-ai-factory-tsmc-taiwan-nvidia"
+    },
+    {
+      "title": "鴻海2026年第三季與前九月累計營收、毛利、營業利益及淨利均創同期新高！ 展望第四季與全年皆強勁成長！AI需求強勁 ICT審慎樂觀 看好2027年！ - Grupo de tecnol…",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153"
+    },
+    {
+      "title": "郭台铭接班人尘埃落定 刘扬伟接任富士康董事长-经济观察网",
+      "url": "https://m.eeo.com.cn/2019/0621/359204.shtml"
+    },
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "2011SER年报中文版7.9.indd",
+      "url": "https://www.honhai.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E7%B9%81%E4%B8%AD%E7%89%88/2011CSR%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf#page=7"
+    },
+    {
+      "title": "2011SER年报英文版9.20.indd",
+      "url": "https://www.foxconn.com/s3/reports/CSR%E5%A0%B1%E5%91%8A%E6%9B%B8/%E8%8B%B1%E6%96%87%E7%89%88/2011%20CSR%20report.pdf#page=7"
+    },
+    {
+      "title": "Notice Regarding Executive Personnel Change (PDF:145KB)",
+      "url": "https://global.sharp/corporate/ir/topics/pdf/160813-2.pdf#page=1"
+    },
+    {
+      "title": "創辦人 - 鴻海科技集團",
+      "url": "https://www.foxconn.com/zh-tw/about/group-profile/founder"
+    },
+    {
+      "title": "鴻海科技集團聲明 - 鴻海科技集團",
+      "url": "https://www.honhai.com/zh-tw/press-center/events/csr-events/1105"
+    },
+    {
+      "title": "关于富士康工业互联网股份有限公司人民币普通股股票上市交易的公告 | 上海证券交易所",
+      "url": "https://www.sse.com.cn/disclosure/announcement/listing/c/c_20180606_4567850.shtml"
+    }
+  ],
+  "timeline": [
+    [
+      "1978",
+      "新竹交通大学电子物理系毕业。"
+    ],
+    [
+      "1986",
+      "取得美国南加州大学电子工程与计算机科学硕士学位。"
+    ],
+    [
+      "1988",
+      "在美国创办 Young Micro，1994 年并入鸿海。"
+    ],
+    [
+      "1995至1997",
+      "先后创办 ITE Tech 和 ITeX，分别聚焦个人电脑和宽带芯片。"
+    ],
+    [
+      "2001",
+      "ITeX 在纳斯达克上市。"
+    ],
+    [
+      "2007",
+      "应郭台铭邀请加入鸿海，担任董事长特别助理。"
+    ],
+    [
+      "2010",
+      "出任 B 事业群总经理，2014 年兼任虹晶科技董事长。"
+    ],
+    [
+      "2016",
+      "当选夏普董事，10 月成立鸿海半导体事业群并任总经理。"
+    ],
+    [
+      "2019.07",
+      "接任鸿海董事长。"
+    ],
+    [
+      "2021.10",
+      "鸿海展示三款以开放平台为基础开发的电动车。"
+    ],
+    [
+      "2024.06",
+      "兼任夏普会长。"
+    ],
+    [
+      "2025.05",
+      "鸿海与英伟达等宣布合作建设使用一万颗 Blackwell GPU 的超级计算机。"
+    ]
+  ],
+  "works": [
+    [
+      "汽车平台",
+      "在 2021 年科技日，鸿海通过 Model C、Model E 与 Model T 展示休旅车、轿车与电动巴士三种整车设计。"
+    ],
+    [
+      "从机柜到云服务",
+      "2025 年公布的超级计算机项目由子公司 Big Innovation Company 提供 AI 基础设施。集团在这项合作中同时涉及硬件整合与计算资源供应。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 鸿海科技日",
+      "title": "鸿海展示三种电动车型",
+      "desc": "集团展示三种车型的定位、开发伙伴及开放平台的适用场景。",
+      "url": "https://www.honhai.com/en-us/press-center/press-releases/latest-news/694",
+      "together": [
+        "terry-gou"
+      ]
+    },
+    {
+      "type": "2025 · 合作公告",
+      "title": "鸿海与英伟达在台湾建设 AI 基础设施的计划",
+      "desc": "英伟达说明子公司分工、计划使用的 GPU 数量及台积电拟用这些算力开展的研发。",
+      "url": "https://nvidianews.nvidia.com/news/foxconn-ai-factory-tsmc-taiwan-nvidia",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新竹交通大学电子物理系，美国南加州大学电子工程与计算机科学硕士。2023 年获阳明交通大学名誉博士。",
+  "headline": "鸿海科技集团董事长、芯片企业创业者",
+  "direct": 5
+}

@@ -1,0 +1,199 @@
+{
+  "id": 68,
+  "name": "Sequoia Capital",
+  "zh": "红杉资本",
+  "other": [],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一家早期基金怎样陪公司走过上市",
+  "story": "唐·瓦伦丁把半导体行业的销售经验带进风险投资，先考察市场有多大，再为创业者补团队。早期投资苹果、思科和 Google 带来的回报也提出新问题，上市后是否必须分掉股票。红杉为此重做基金结构，又将跨地区业务拆成独立机构。",
+  "refs": [
+    {
+      "title": "Our History | Sequoia Capital",
+      "url": "https://sequoiacap.com/our-history"
+    },
+    {
+      "title": "Remembering Don Valentine | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "The Sequoia Capital Fund: Patient Capital for Building Enduring Companies | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/the-sequoia-fund-patient-capital-for-building-enduring-companies"
+    },
+    {
+      "title": "Google | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/google"
+    },
+    {
+      "title": "Doug Leone | Sequoia Capital",
+      "url": "https://sequoiacap.com/people/doug-leone"
+    },
+    {
+      "title": "Sequoia Capital splits into 3 firms, separating China operations from the US, amid rising ge…",
+      "url": "https://www.scmp.com/tech/article/3223176/sequoia-capital-splits-three-firms-separating-china-operations-us-amid-rising-geopolitical-tensions"
+    },
+    {
+      "title": "Sequoia Capital’s Botha steps down as top boss By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/sequoia-capitals-botha-steps-down-as-top-boss-4332018"
+    },
+    {
+      "title": "Sequoia hits rewind, undoing 20 years of expansion | TechCrunch",
+      "url": "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Nubank | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/nubank"
+    },
+    {
+      "title": "Donald T. Valentine - CHM",
+      "url": "https://computerhistory.org/profile/donald-t-valentine/"
+    },
+    {
+      "title": "Apple | Sequoia Capital",
+      "url": "https://sequoiacap.com/companies/apple"
+    },
+    {
+      "title": "Sequoia names Alfred Lin and Pat Grady as new co-stewards as Roelof Botha steps down | TechC…",
+      "url": "https://techcrunch.com/2025/11/04/sequoia-names-alfred-lin-and-pat-grady-as-new-co-stewards-as-roelof-botha-steps-down/"
+    }
+  ],
+  "links": [
+    70,
+    69,
+    25,
+    46,
+    53,
+    79,
+    283,
+    280,
+    41,
+    50,
+    152,
+    156,
+    160,
+    168,
+    169,
+    28,
+    76,
+    92,
+    105,
+    135,
+    136,
+    325
+  ],
+  "metric": "2025 年 · 林君睿与帕特·格雷迪接任",
+  "cast": [
+    {
+      "slug": "don-valentine",
+      "kind": "!",
+      "role": "创始人，由仙童和国家半导体的市场经验转向风险投资，早期支持苹果和思科。"
+    },
+    {
+      "slug": "alfred-lin",
+      "kind": "*",
+      "role": "从 Zappos 运营管理转入投资，负责消费与早期业务，后任联合负责人。"
+    },
+    {
+      "slug": "pat-grady",
+      "kind": "*",
+      "role": "投资企业软件和云数据公司，主持成长投资，后任联合负责人。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "^",
+      "role": "前管理合伙人，参与长期基金改造，2025 年交棒。"
+    },
+    {
+      "slug": "michael-moritz",
+      "kind": "^",
+      "role": "前合伙人，曾报道个人电脑产业，随后参与 Google、PayPal 等投资，转向财富管理。"
+    },
+    {
+      "slug": "doug-leone",
+      "kind": "^",
+      "role": "参与领导红杉全球扩展，推动多个地区建立本地投资团队。"
+    },
+    {
+      "slug": "david-velez",
+      "kind": "-",
+      "role": "曾在红杉研究巴西市场，2013 年创办 Nubank 后获得这家老东家的投资。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1972",
+      "text": "唐·瓦伦丁创立红杉资本。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1974",
+      "text": "瓦伦丁帮助雅达利融资，把投资范围从芯片扩展到直接面向玩家的电子游戏设备。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "红杉将这一年列为与苹果正式合作的起点。投资判断集中在个人消费者是否愿意买一台价格可负担的电脑。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "投资思科，支持网络设备从大学走向企业。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1999",
+      "text": "与凯鹏华盈共同投资 Google，莫里茨加入董事会。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "宣布设立长期基金结构，使部分上市持股可以跨越传统基金期限。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "宣布美国与欧洲、中国、印度与东南亚分别独立运营，后两者采用红杉中国和 Peak XV 等独立品牌。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2025.11.04",
+      "text": "林君睿与帕特·格雷迪接替博塔共同负责。",
+      "refs": [
+        7,
+        13
+      ]
+    },
+    {
+      "date": "2026.11.04",
+      "text": "据公司内部信的公开报道，缩小合伙人队伍并调整海外布局，资源向早期合作集中。",
+      "refs": [
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "jean-hoerni",
+  "name": "Jean Hoerni",
+  "zh": "让·霍尔尼",
+  "role": "参与创办仙童，发展有利于量产的平面制造工艺。",
+  "org": "Fairchild Semiconductor",
+  "orgZh": "仙童半导体",
+  "field": "半导体",
+  "hub": "帕洛阿尔托",
+  "summary": "霍尔尼在仙童处理一个量产难题，晶体管表面一旦受到污染，原来合格的器件也可能失效。他提出保留硅表面的氧化层来保护器件。平面工艺还让后续的金属互连更容易实现，为一块硅片上制造多个器件创造了条件。",
+  "oids": [
+    135
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jean A. Hoerni",
+      "url": "https://www.computer.org/profiles/jean-hoerni"
+    },
+    {
+      "title": "NIHF Inductee Jean A. Hoerni and the Semiconductor Manufacturing Process",
+      "url": "https://www.invent.org/inductees/jean-hoerni"
+    },
+    {
+      "title": "1959: Invention of the \"Planar\" Manufacturing Process | The Silicon Engine | Computer Histor…",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/"
+    },
+    {
+      "title": "Spinoff: Fairchild & the Family Tree of Silicon Valley - CHM",
+      "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+    },
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "安森美 · 以 24 亿美元现金完成对仙童的收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000119312516713492/d237186dex991.htm"
+    },
+    {
+      "title": "Company History | onsemi",
+      "url": "https://www.onsemi.com/company/about-onsemi/company-history"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "AMD Jerry Sanders Chair in Electrical and Computer Engineering | Electrical & Computer Engin…",
+      "url": "https://ece.illinois.edu/about/directory/chairs/sanders-chair"
+    },
+    {
+      "title": "Company backgrounders : LSI Logic Corporation - Mostek, 1976-1991",
+      "url": "https://archive.computerhistory.org/resources/access/text/2013/04/102723451-05-01-acc.pdf#page=26"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "In Memoriam: Charlie Sporck, Former CEO of National Semiconductor – EEJournal",
+      "url": "https://www.eejournal.com/article/in-memoriam-charlie-sporck-former-ceo-of-national-semiconductor/"
+    },
+    {
+      "title": "1958: Silicon Mesa Transistors Enter Commercial Production | The Silicon Engine | Computer H…",
+      "url": "https://www.computerhistory.org/siliconengine/silicon-mesa-transistors-enter-commercial-production/"
+    },
+    {
+      "title": "1960: First Planar Integrated Circuit is Fabricated | The Silicon Engine | Computer History…",
+      "url": "https://www.computerhistory.org/siliconengine/first-planar-integrated-circuit-is-fabricated/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1924",
+      "生于瑞士日内瓦。"
+    ],
+    [
+      "1947—1950",
+      "在日内瓦学习数学和物理。"
+    ],
+    [
+      "1957",
+      "与七名同事共同创办仙童半导体。"
+    ],
+    [
+      "1959",
+      "提出硅平面制造工艺。"
+    ],
+    [
+      "1967",
+      "创办 Intersil 并担任总裁和董事长。"
+    ],
+    [
+      "1997",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "平面工艺",
+      "让原本暴露的元件表面得到保护，提高器件可靠性。"
+    ],
+    [
+      "集成电路",
+      "为诺伊斯提出用金属互连连接同一硅片上的多个器件奠定制造基础。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "技术史 · 计算机历史博物馆",
+      "title": "1959 年平面工艺的发明",
+      "desc": "说明硅表面的保护方法如何改善器件可靠性。",
+      "url": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "日内瓦大学数学学士、物理学博士。",
+  "headline": "仙童半导体联合创始人、平面工艺发明人",
+  "direct": 3,
+  "deceased": true
+}

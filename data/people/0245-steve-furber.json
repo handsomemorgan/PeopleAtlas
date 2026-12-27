@@ -1,0 +1,130 @@
+{
+  "slug": "steve-furber",
+  "name": "Steve Furber",
+  "zh": "史蒂夫·弗伯",
+  "role": "参与 Acorn 早期处理器硬件设计，将精简指令集落实到硅片。",
+  "org": "Arm",
+  "orgZh": "安谋",
+  "field": "半导体",
+  "hub": "剑桥",
+  "summary": "弗伯先学数学和空气动力学，随后在 Acorn 负责把处理器结构变成能够制造的硬件。回到大学后，他开始研究另一种计算机，目标是用大量互连的小型处理核心并行模拟神经系统的活动。",
+  "oids": [
+    36
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Steve Furber's personal page",
+      "url": "https://personalpages.manchester.ac.uk/staff/steve.furber/"
+    },
+    {
+      "title": "Steve Furber - CHM",
+      "url": "https://computerhistory.org/profile/steve-furber/"
+    },
+    {
+      "title": "SteveFurber - Atoms to Bits",
+      "url": "https://www.sites.se.manchester.ac.uk/atoms2bits/stevefurber/"
+    },
+    {
+      "title": "The SpiNNaker project",
+      "url": "https://research.manchester.ac.uk/en/publications/the-spinnaker-project/"
+    },
+    {
+      "title": "The official history of Arm - Arm Newsroom",
+      "url": "https://newsroom.arm.com/blog/arm-official-history"
+    },
+    {
+      "title": "Form 20-F for ARM Holdings PLC UK filed 05/26/2026",
+      "url": "https://investors.arm.com/static-files/0b97f8e1-ac58-4b25-84d8-9df66807ab19#page=58"
+    },
+    {
+      "title": "Arm expands compute platform to silicon products in historic company first - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-agi-cpu-launch"
+    },
+    {
+      "title": "Arm AGI CPU – Arm®",
+      "url": "https://www.arm.com/products/cloud-datacenter/arm-agi-cpu"
+    },
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "SoftBank Announces Expanded Role for Rene Haas; Continues as Arm CEO | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260421"
+    },
+    {
+      "title": "Arm Appoints Rene Haas as Chief Executive Officer - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-appoints-rene-haas-as-ceo"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "Closing of Arm’s Initial Public Offering and Full Exercise of Underwriters’ Option to Purcha…",
+      "url": "https://group.softbank/en/news/press/20230919"
+    },
+    {
+      "title": "Arm delivers a record second quarter, reaching $1.44 billion in total revenue - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-q2-fye27-results"
+    },
+    {
+      "title": "Sophie Wilson - CHM",
+      "url": "https://computerhistory.org/profile/sophie-wilson/"
+    }
+  ],
+  "timeline": [
+    [
+      "1974",
+      "完成数学学士学位。"
+    ],
+    [
+      "1980",
+      "取得空气动力学博士学位。"
+    ],
+    [
+      "1980年代",
+      "与威尔逊合作设计 BBC 微机和早期 ARM 处理器。"
+    ],
+    [
+      "1990",
+      "转到曼彻斯特大学从事计算机工程研究。"
+    ],
+    [
+      "2014",
+      "与同事发表 SpiNNaker 项目的系统设计论文。"
+    ]
+  ],
+  "works": [
+    [
+      "ARM硬件",
+      "把精简指令集落实为 32 位处理器电路，支持 Acorn 后续的计算机产品。"
+    ],
+    [
+      "SpiNNaker",
+      "研究如何通过大量处理核心及专用通信网络传递神经元脉冲事件。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 论文",
+      "title": "The SpiNNaker Project",
+      "desc": "介绍大规模脉冲神经网络模拟系统的处理器与互连设计，讨论如何在大量核心之间分发事件。",
+      "url": "https://research.manchester.ac.uk/en/publications/the-spinnaker-project/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "剑桥大学数学学士、空气动力学博士。",
+  "headline": "处理器设计者、计算机工程教授",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Steve_Furber.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Peter Howkins"
+  },
+  "pic": "portraits/steve-furber.jpg"
+}

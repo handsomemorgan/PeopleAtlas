@@ -1,0 +1,100 @@
+{
+  "slug": "tetsuya-nakano",
+  "name": "Tetsuya Nakano",
+  "zh": "中野铁也",
+  "role": "2004 年加入基恩士，历任控制系统事业部负责人和海外业务强化部长，2025 年 12 月就任社长。",
+  "org": "Keyence",
+  "orgZh": "基恩士",
+  "field": "工业自动化",
+  "hub": "大阪",
+  "summary": "中野铁也从控制系统事业部进入基恩士董事会。接任社长前，他先负责业务推进，又转向海外市场。公司直接面对工厂客户的销售方式，使跨地区培养既懂设备又懂生产现场的团队成为经营重点。",
+  "oids": [
+    249
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "役員紹介 | キーエンス",
+      "url": "https://www.keyence.co.jp/investor/compliance/officers.jsp"
+    },
+    {
+      "title": "代表者名 代表取締役社長 中田",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20251029.pdf#page=1"
+    },
+    {
+      "title": "Corporate Overview | KEYENCE America",
+      "url": "https://www.keyence.com/about-us/corporate/"
+    },
+    {
+      "title": "基恩士 · 公司概要",
+      "url": "https://china.keyence.com/pdf/corporate_profile.pdf#page=3"
+    },
+    {
+      "title": "沿革 | キーエンス",
+      "url": "https://www.keyence.co.jp/company/history.jsp"
+    },
+    {
+      "title": "基恩士 · 2026 财年有价证券报告",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=28"
+    },
+    {
+      "title": "基恩士 · 第 57 届股东大会资料",
+      "url": "https://www.keyence.co.jp/pdf/57thGeneralmeetingConvocation_202605_ja.pdf#page=9"
+    },
+    {
+      "title": "基恩士 · 早期企业沿革",
+      "url": "https://www.keyence.co.jp/pdf/AnnualSecuritiesReport_202606_ja.pdf#page=7"
+    },
+    {
+      "title": "基恩士 · 关于创办人退出董事会的公告",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20260424_01.pdf#page=1"
+    },
+    {
+      "title": "基恩士 · 董事与管理人员履历",
+      "url": "https://www.keyence.co.jp/pdf/information_20250616.pdf#page=27"
+    }
+  ],
+  "timeline": [
+    [
+      "2004.04",
+      "加入基恩士。"
+    ],
+    [
+      "2020.03",
+      "出任控制系统事业部部长。"
+    ],
+    [
+      "2023.06",
+      "成为董事，兼管控制系统事业部和业务推进部门。"
+    ],
+    [
+      "2023.12",
+      "转任海外业务强化部长。"
+    ],
+    [
+      "2025.12",
+      "接替中田有出任代表董事社长。"
+    ]
+  ],
+  "works": [
+    [
+      "工业自动化",
+      "从控制系统产品管理转向海外经营，协调公司面向各地制造客户的业务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 代表董事变更",
+      "title": "基恩士社长交接公告",
+      "desc": "记录中野铁也接任社长和中田有转任董事特别顾问的安排。",
+      "url": "https://www.keyence.co.jp/pdf/PressRelease_20251029.pdf#page=1",
+      "together": [
+        "yu-nakata"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "基恩士代表董事社长",
+  "direct": 2
+}

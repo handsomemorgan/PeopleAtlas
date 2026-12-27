@@ -1,0 +1,76 @@
+{
+  "name": "David Sacks",
+  "zh": "戴维·萨克斯",
+  "hub": "硅谷",
+  "org": "Craft Ventures",
+  "orgZh": "Craft创投",
+  "role": "创始合伙人、美国总统科技顾问委员会联席主席",
+  "field": "风险投资",
+  "summary": "曾任 PayPal 首席运营官，创办企业社交平台 Yammer 后转向投资，近年也参与美国科技政策讨论。",
+  "education": "1994 年获斯坦福大学经济学学士学位，1998 年获芝加哥大学法学院法律博士学位。",
+  "focus": "在 PayPal 负责早期产品与运营，随后创办 Yammer。微软收购后，他创立 Craft Ventures，早期投资经历包括 Airbnb、Facebook、Palantir 和 SpaceX。2026 年3月，他宣布结束在白宫担任人工智能与加密事务特别职务的任期，转任总统科技顾问委员会联席主席。",
+  "timeline": [
+    [
+      "2012",
+      "微软宣布以12亿美元现金收购 Yammer。"
+    ],
+    [
+      "2025",
+      "在白宫负责人工智能与加密事务。"
+    ],
+    [
+      "2026",
+      "3月获任总统科技顾问委员会联席主席。"
+    ]
+  ],
+  "works": [
+    [
+      "Yammer",
+      "将社交信息流引入企业内部沟通，微软宣布将团队并入 Office 部门。"
+    ],
+    [
+      "Craft Ventures",
+      "把创业及产品管理经验用于早期项目筛选和创业团队支持。"
+    ]
+  ],
+  "other": [
+    "PayPal",
+    "Yammer"
+  ],
+  "sources": [
+    {
+      "title": "Craft基金合伙人履历",
+      "url": "https://www.craftventures.com/team/david-sacks"
+    },
+    {
+      "title": "微软收购Yammer公告",
+      "url": "https://news.microsoft.com/source/2012/06/26/microsoft-to-acquire-yammer/"
+    },
+    {
+      "title": "TechCrunch职务变动采访",
+      "url": "https://techcrunch.com/2026/03/26/david-sacks-is-done-as-ai-czar-heres-what-hes-doing-instead/"
+    },
+    {
+      "title": "白宫2026年3月科技顾问委员会公告",
+      "url": "https://www.whitehouse.gov/releases/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/"
+    },
+    {
+      "title": "教育经历资料",
+      "url": "https://en.wikipedia.org/wiki/David_Sacks"
+    }
+  ],
+  "photo": null,
+  "slug": "david-sacks",
+  "credit": {
+    "url": "https://cdn.prod.website-files.com/62e5e7d55b5f310addaa3d88/6978e3fcaa9dcd56db412a83_David%20Sacks.avif",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    107,
+    79,
+    108
+  ]
+}

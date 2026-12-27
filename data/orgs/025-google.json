@@ -1,0 +1,600 @@
+{
+  "id": 25,
+  "name": "Google",
+  "zh": "谷歌",
+  "other": [
+    "谷歌",
+    "Google 搜索"
+  ],
+  "hub": "valley",
+  "city": "山景城",
+  "field": "互联网",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从网页链接到全球信息入口",
+  "story": "佩奇和布林把网页之间的引用当作排序信号，先改善搜索质量，再把与用户意图相关的广告放进结果页。浏览器和移动系统随后掌握了人们接触搜索的入口。今天，直接生成答案的模型又让公司重新权衡内容来源、用户体验和广告位置。",
+  "refs": [
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Marking 20(ish) years of Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/marking-20ish-years-google/"
+    },
+    {
+      "title": "Google Search: A timeline of the 25 biggest moments",
+      "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+    },
+    {
+      "title": "Google's journey from dorm to internet dominance",
+      "url": "https://uk.finance.yahoo.com/news/googles-journey-dorm-internet-dominance-183810783.html"
+    },
+    {
+      "title": "Attention is All You Need",
+      "url": "https://research.google/pubs/attention-is-all-you-need/"
+    },
+    {
+      "title": "A letter from Larry and Sergey",
+      "url": "https://blog.google/alphabet/letter-from-larry-and-sergey/"
+    },
+    {
+      "title": "Announcing Google DeepMind — Google DeepMind",
+      "url": "https://deepmind.google/blog/announcing-google-deepmind/"
+    },
+    {
+      "title": "Alphabet · 2026 年股东大会材料与董事会履历",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Ben Mildenhall",
+      "url": "https://bmild.github.io/data/cv.pdf#page=1"
+    },
+    {
+      "title": "How we started and where we are today - Google - About Google",
+      "url": "https://about.google/company-info/our-story/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "Go: A New Programming Language - Google Developers Blog",
+      "url": "https://developers.googleblog.com/en/go-a-new-programming-language/"
+    },
+    {
+      "title": "Aussie Startup Canva Announces $3 Million seed round from world class investors",
+      "url": "https://www.canva.com/newsroom/news/aussie-startup-canva-announces-3-million-seed-round-world-class-investors/"
+    },
+    {
+      "title": "Marissa Mayer | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/marissa-mayer"
+    },
+    {
+      "title": "Neal Mohan | YouTube Blog",
+      "url": "https://blog.youtube/author/neal-mohan/"
+    },
+    {
+      "title": "Google acquires U of T neural networks company | University of Toronto",
+      "url": "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    },
+    {
+      "title": "Hugo Larochelle becomes the new Scientific Director of Mila | Mila",
+      "url": "https://mila.quebec/en/news/hugo-larochelle-becomes-the-new-scientific-director-of-mila"
+    },
+    {
+      "title": "林斌 | Board Member,Management | Xiaomi Corporation",
+      "url": "https://ir.mi.com/zh-hans/board-member-management/linbin"
+    },
+    {
+      "title": "Bloogleplications. What I wrote when my company got… | by Ev Williams | Medium",
+      "url": "https://ev.medium.com/bloogleplications-dc74e730ec57"
+    },
+    {
+      "title": "Barret Zoph",
+      "url": "https://barretzoph.github.io/"
+    },
+    {
+      "title": "Neural Architecture Search with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/1611.01578"
+    },
+    {
+      "title": "Glow用大数据实现全场景生殖健康管理|界面新闻 · JMedia",
+      "url": "https://www.jiemian.com/article/2209643.html"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Who is Balaji Thiagarajan? Meet Flipkart’s new interim CEO as Kalyan Krishnamurthy exits e-c…",
+      "url": "https://www.livemint.com/companies/people/who-is-balaji-thiagarajan-meet-flipkart-s-new-interim-ceo-as-kalyan-krishnamurthy-exits-e-commerce-giant/amp-11795547837555.html"
+    },
+    {
+      "title": "Freshworks Appoints Dennis Woodside as President | Freshworks Inc.",
+      "url": "https://ir.freshworks.com/news/news-details/2022/Freshworks-Appoints-Dennis-Woodside-as-President-08-31-2022/default.aspx"
+    },
+    {
+      "title": "Case 1:22-cr-00673-LAK Document 538 Filed 11/13/24 Page 2 of 16",
+      "url": "https://www.courthousenews.com/wp-content/uploads/2024/11/gary-wang-prosecution-sentencing-letter.pdf#page=2"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Who is Michael Truell? Meet Cursor’s 25-year-old CEO who cemented a $60 billion deal with Sp…",
+      "url": "https://fortune.com/article/who-is-michael-truell-cursor-ceo-spacex-acquisition/"
+    },
+    {
+      "title": "Gereon Frahling (Official Website)",
+      "url": "https://www.frahling.de/index-en.php"
+    },
+    {
+      "title": "ELECTION OF DIRECTORS",
+      "url": "https://investor.pddholdings.com/static-files/f292d462-a878-45b6-a8c5-8b0f7cfbb767#page=9"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Google CEO Sundar Pichai reflects on Google's 25th birthday",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/google-25th-birthday-sundar-pichai/"
+    },
+    {
+      "title": "Google Maps’ biggest moments over the past 15 years",
+      "url": "https://blog.google/products-and-platforms/products/maps/look-back-15-years-mapping-world/"
+    },
+    {
+      "title": "Happy 10th birthday Chrome—the best is yet to come",
+      "url": "https://blog.google/products-and-platforms/products/chrome/happy-10th-birthday-chrome-best-yet-come/"
+    },
+    {
+      "title": "Expanding AI Overviews and introducing AI Mode",
+      "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
+    },
+    {
+      "title": "Google Search upgrade: Gemini 4 Hydrogen features",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
+    },
+    {
+      "title": "Alphabet Investor Relations - 2026 Q3 Earnings Call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+    },
+    {
+      "title": "Google completes acquisition of Wiz",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Wins Significant Remedies Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-wins-significant-remedies-against-google"
+    },
+    {
+      "title": "Office of Public Affairs | Department of Justice Again Wins Substantial Relief Against Google",
+      "url": "https://www.justice.gov/opa/pr/department-justice-again-wins-substantial-relief-against-google"
+    },
+    {
+      "title": "Gmail turns 15",
+      "url": "https://blog.google/products-and-platforms/products/gmail/hitting-send-on-the-next-15-years-of-gmail/"
+    },
+    {
+      "title": "Google I/O 2024: New generative AI experiences in Search",
+      "url": "https://blog.google/products-and-platforms/products/search/generative-ai-google-search-may-2024/"
+    },
+    {
+      "title": "Welcoming Wiz to Google Cloud: Redefining security for the AI era | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-completes-acquisition-of-wiz"
+    },
+    {
+      "title": "Aidan Gomez | Computer Science & Mathematics",
+      "url": "https://gom.ai/"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Matrix Capsules with EM Routing · ICLR 2018",
+      "url": "https://www.cs.utoronto.ca/~hinton/absps/EMcapsules.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Google Launches Self-Service Advertising Program – News announcements – News from Google – G…",
+      "url": "https://googlepress.blogspot.com/2000/10/google-launches-self-service.html"
+    },
+    {
+      "title": "Google · 2004 年首次公开发行文件与双重股权安排",
+      "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312504138034/ds1a.htm"
+    },
+    {
+      "title": "Google Closes Acquisition of YouTube – News announcements – News from Google – Google",
+      "url": "https://googlepress.blogspot.com/2006/11/google-closes-acquisition-of-youtube_13.html"
+    },
+    {
+      "title": "Celebrating a Sweet Decade of Android",
+      "url": "https://blog.google/products-and-platforms/platforms/android/celebrating-sweet-decade-android/"
+    },
+    {
+      "title": "Reflecting on our ten year App Engine journey | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/gcp/reflecting-on-our-ten-year-app-engine-journey"
+    },
+    {
+      "title": "拉里·佩奇宣布成立 Alphabet 的公开信",
+      "url": "https://abc.xyz/assets/investor/static/pdf/2015_alphabet_annual_report.pdf#page=8"
+    }
+  ],
+  "links": [
+    29,
+    105,
+    8,
+    22,
+    9,
+    10,
+    68,
+    53,
+    42,
+    52,
+    241,
+    155,
+    195,
+    176,
+    28,
+    60,
+    93,
+    104,
+    294,
+    204,
+    210,
+    212,
+    112,
+    137,
+    138,
+    355,
+    14,
+    300
+  ],
+  "metric": "2026 年第三季度搜索及其他广告收入 633 亿美元",
+  "cast": [
+    {
+      "slug": "sundar-pichai",
+      "kind": "*",
+      "role": "领导 Chrome 和 Android 等产品，2015 年起掌舵 Google，2019 年兼任 Alphabet CEO。"
+    },
+    {
+      "slug": "jeff-dean",
+      "kind": "*",
+      "role": "主导分布式计算基础设施和 Google Brain 建设，推进机器学习在全公司的应用。"
+    },
+    {
+      "slug": "demis-hassabis",
+      "kind": "+",
+      "role": "作为 Google DeepMind 负责人，整合研究团队，推进 Gemini 和科学计算。"
+    },
+    {
+      "slug": "larry-page",
+      "kind": "^",
+      "role": "联合创始人，推动 PageRank 和移动战略。2019 年卸任母公司 CEO，保留创始人和董事身份。"
+    },
+    {
+      "slug": "sergey-brin",
+      "kind": "^",
+      "role": "联合创始人，参与原型搜索引擎与前沿项目。2019 年卸任 Alphabet 总裁，仍参与技术工作。"
+    },
+    {
+      "slug": "eric-schmidt",
+      "kind": "^",
+      "role": "2001 至 2011 年任 CEO，引入规模化管理和商业体系，后来卸任执行董事长。"
+    },
+    {
+      "slug": "susan-wojcicki",
+      "kind": "%",
+      "role": "曾领导广告产品，推动收购 YouTube，后出任其 CEO。2024 年去世。"
+    },
+    {
+      "slug": "sheryl-sandberg",
+      "kind": "-",
+      "role": "早期负责全球在线销售与运营，把自助式广告卖给更多中小企业。"
+    },
+    {
+      "slug": "fei-fei-li",
+      "kind": "-",
+      "role": "曾任 Google Cloud 首席 AI 与机器学习科学家，把视觉技术引入云产品。"
+    },
+    {
+      "slug": "ilya-sutskever",
+      "kind": "-",
+      "role": "Google Brain 前研究员，研究序列模型，离开后联合创办 OpenAI。"
+    },
+    {
+      "slug": "andrew-ng",
+      "kind": "-",
+      "role": "Google Brain 创始负责人之一，探索利用大规模计算训练深度网络。"
+    },
+    {
+      "slug": "mustafa-suleyman",
+      "kind": "-",
+      "role": "DeepMind 联合创始人，后来在 Google 负责应用 AI，离开后创办 Inflection AI。"
+    },
+    {
+      "slug": "geoffrey-hinton",
+      "kind": "-",
+      "role": "Google 收购 DNNresearch 后加入，2023 年离开并公开讨论 AI 风险。"
+    },
+    {
+      "slug": "dario-amodei",
+      "kind": "-",
+      "role": "曾在 Google Brain 工作，后来参与 OpenAI 与 Anthropic 的模型研究。"
+    },
+    {
+      "slug": "john-jumper",
+      "kind": "+",
+      "role": "在 Google DeepMind 负责 AlphaFold 研究，推动蛋白质结构预测。"
+    },
+    {
+      "slug": "john-doerr",
+      "kind": "?",
+      "role": "凯鹏华盈的早期投资人、前董事，把目标与关键结果管理方法引入 Google。"
+    },
+    {
+      "slug": "michael-moritz",
+      "kind": "?",
+      "role": "代表红杉参与早期投资和董事会，帮助创始团队寻找管理者。"
+    },
+    {
+      "slug": "ben-mildenhall",
+      "kind": "-",
+      "role": "2021 至 2023 年任研究科学家，研究合成新视角和计算摄影。"
+    },
+    {
+      "slug": "andy-bechtolsheim",
+      "kind": "?",
+      "role": "在谷歌正式成立前，向创业团队开出 10 万美元支票。"
+    },
+    {
+      "slug": "james-gosling",
+      "kind": "-",
+      "role": "离开 Sun 后曾在 Google 短期任职，之后转往海洋机器人公司。"
+    },
+    {
+      "slug": "ken-thompson",
+      "kind": "-",
+      "role": "与罗布·派克等人共同设计 Go 语言，2009 年面向社区发布。"
+    },
+    {
+      "slug": "cameron-adams",
+      "kind": "-",
+      "role": "曾负责产品设计，后与珀金斯等人共同创办 Canva。"
+    },
+    {
+      "slug": "marissa-mayer",
+      "kind": "^",
+      "role": "1999 年加入，参与搜索主页、国际化和 Gmail 等早期产品。"
+    },
+    {
+      "slug": "neal-mohan",
+      "kind": "-",
+      "role": "参与 DoubleClick 并入 Google 的整合，负责广告产品开发。"
+    },
+    {
+      "slug": "alex-krizhevsky",
+      "kind": "?",
+      "role": "通过收购 DNNresearch 引入的研究团队成员，与辛顿和苏茨克维共同开发 AlexNet。"
+    },
+    {
+      "slug": "hugo-larochelle",
+      "kind": "-",
+      "role": "曾领导谷歌在蒙特利尔的人工智能实验室，后来出任 Mila 科学总监。"
+    },
+    {
+      "slug": "lin-bin",
+      "kind": "-",
+      "role": "2006 至 2010 年担任工程总监，离任后共同创办小米。"
+    },
+    {
+      "slug": "evan-williams",
+      "kind": "-",
+      "role": "其创建的 Blogger 团队于 2003 年随 Pyra Labs 的收购进入谷歌。"
+    },
+    {
+      "slug": "barret-zoph",
+      "kind": "-",
+      "role": "在 Google Brain 从事神经网络结构搜索和大型稀疏语言模型研究。"
+    },
+    {
+      "slug": "michael-huang",
+      "kind": "-",
+      "role": "曾在谷歌任产品管理总监，后与列夫琴等人创办健康应用公司 Glow。"
+    },
+    {
+      "slug": "balaji-thiagarajan",
+      "kind": "-",
+      "role": "曾任谷歌软件工程副总裁，随后在出行、金融和零售平台担任技术管理职务。"
+    },
+    {
+      "slug": "dennis-woodside",
+      "kind": "-",
+      "role": "2003 至 2012 年间负责过新兴市场、英国销售与美洲业务，之后出任谷歌收购的摩托罗拉移动 CEO。"
+    },
+    {
+      "slug": "gary-wang",
+      "kind": "-",
+      "role": "早年在波士顿任软件工程师，后离职加入 Alameda。"
+    },
+    {
+      "slug": "sridhar-ramaswamy",
+      "kind": "^",
+      "role": "任职约十五年，曾统管搜索、展示和视频广告等产品，后投身投资和搜索创业。"
+    },
+    {
+      "slug": "michael-truell",
+      "kind": "-",
+      "role": "曾在谷歌实习，后来与同学共同创办 Anysphere。"
+    },
+    {
+      "slug": "gereon-frahling",
+      "kind": "-",
+      "role": "2006 至 2007 年在谷歌纽约团队从事博士后研究，随后创办双语搜索工具 Linguee。"
+    },
+    {
+      "slug": "colin-huang",
+      "kind": "-",
+      "role": "2004 年进入谷歌总部任软件工程师和项目经理，后来参与组建谷歌中国团队。"
+    },
+    {
+      "slug": "lei-chen",
+      "kind": "-",
+      "role": "在美国学习和研究期间曾在谷歌实习，之后与黄峥一起创业。"
+    },
+    {
+      "slug": "aidan-gomez",
+      "kind": "-",
+      "role": "曾在 Google Brain 实习与做学生研究，参与提出 Transformer，负责部分研究工具和实验代码。"
+    },
+    {
+      "slug": "nick-frosst",
+      "kind": "-",
+      "role": "在多伦多研究团队与辛顿、萨布尔合作研究胶囊网络，后来共同创办 Cohere。"
+    },
+    {
+      "slug": "john-hennessy",
+      "kind": "?",
+      "role": "从 2004 年起在董事会担任独立董事，控股架构调整后在 Alphabet 延续董事职责。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998",
+      "text": "两位斯坦福学生把搜索研究带出校园。论文描述了利用网页链接结构排序的 PageRank 思路。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2000",
+      "text": "推出 AdWords，中小广告主获得了按搜索意图接触用户的渠道。",
+      "refs": [
+        48
+      ]
+    },
+    {
+      "date": "2004.04",
+      "text": "推出 Gmail。免费提供 1 GB 存储空间，让用户可以用搜索管理邮件，不必频繁删除旧信。",
+      "refs": [
+        41
+      ]
+    },
+    {
+      "date": "2004",
+      "text": "公司上市。创始人采用双重股权结构以保留长期决策权。",
+      "refs": [
+        49
+      ]
+    },
+    {
+      "date": "2005.02",
+      "text": "桌面版 Google Maps 上线，地图和本地商户成为新的搜索入口。",
+      "refs": [
+        33
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "收购 YouTube，搜索和广告业务拓展到视频内容。",
+      "refs": [
+        50
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "Chrome 浏览器和第一批 Android 手机问世，流量入口从电脑扩展到移动设备。",
+      "refs": [
+        34,
+        51
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "启动云业务，开始向外部开发者提供公司内部长期建设的计算能力。",
+      "refs": [
+        52
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "集团改组为 Alphabet，桑达尔·皮查伊出任 Google 的 CEO，其他探索业务移至母公司层面。",
+      "refs": [
+        53
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "研究团队发表 Transformer 论文，注意力机制随后成为新一代语言模型的基础。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "Google Brain 与 DeepMind 合并为 Google DeepMind，共同开发 Gemini 系列模型。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2024.05",
+      "text": "开始在美国全面推出 AI Overviews，把多份资料的摘要和原文链接呈现在搜索结果中。",
+      "refs": [
+        42
+      ]
+    },
+    {
+      "date": "2025.03",
+      "text": "推出实验性 AI Mode，可把复杂问题拆成多组查询，汇总资料并接受追问。",
+      "refs": [
+        35
+      ]
+    },
+    {
+      "date": "2025.09",
+      "text": "在美国搜索分销案中，联邦地区法院限制谷歌就搜索、Chrome 等签订排他性分发合同。",
+      "refs": [
+        39
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "完成收购云安全公司 Wiz，业务并入 Google Cloud 并保留品牌。",
+      "refs": [
+        38
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "美国广告技术案件另有补救裁决，涉及广告交易平台与第三方广告服务器的互通、出版商导出数据等要求。",
+      "refs": [
+        40
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "Alphabet 在财报会上披露，第三季度搜索及其他广告收入 633 亿美元，Google Cloud 收入 307 亿美元。",
+      "refs": [
+        37
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "宣布将 Gemini 4 Hydrogen 引入搜索，支持多条件提问并以图表、图片和链接组织结果。",
+      "refs": [
+        36
+      ]
+    }
+  ]
+}

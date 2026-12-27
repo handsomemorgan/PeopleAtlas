@@ -1,0 +1,154 @@
+{
+  "id": 36,
+  "name": "Arm",
+  "zh": "安谋",
+  "other": [],
+  "hub": "europe",
+  "city": "剑桥",
+  "field": "半导体",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把处理器架构授权给不同芯片厂",
+  "story": "Acorn 的精简指令集架构适合在电池容量有限的设备上运行。Arm 允许客户按需求购买内核或架构授权，按出货收取版税。多家竞争厂商因此能共用软件生态。进入数据中心后，Arm 又开始提供完整芯片，自己也需要面对客户的产品选择。",
+  "refs": [
+    {
+      "title": "The official history of Arm - Arm Newsroom",
+      "url": "https://newsroom.arm.com/blog/arm-official-history"
+    },
+    {
+      "title": "Form 20-F for ARM Holdings PLC UK filed 05/26/2026",
+      "url": "https://investors.arm.com/static-files/0b97f8e1-ac58-4b25-84d8-9df66807ab19#page=58"
+    },
+    {
+      "title": "Arm expands compute platform to silicon products in historic company first - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-agi-cpu-launch"
+    },
+    {
+      "title": "Arm AGI CPU – Arm®",
+      "url": "https://www.arm.com/products/cloud-datacenter/arm-agi-cpu"
+    },
+    {
+      "title": "SoftBank Group History | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/philosophy/history"
+    },
+    {
+      "title": "SoftBank Announces Expanded Role for Rene Haas; Continues as Arm CEO | SoftBank Group Corp.",
+      "url": "https://group.softbank/en/news/press/20260421"
+    },
+    {
+      "title": "Arm Appoints Rene Haas as Chief Executive Officer - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-appoints-rene-haas-as-ceo"
+    },
+    {
+      "title": "NVIDIA and SoftBank Group Announce Termination of NVIDIA’s Acquisition of Arm Limited | NVID…",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-softbank-group-announce-termination-of-nvidias-acquisition-of-arm-limited"
+    },
+    {
+      "title": "Closing of Arm’s Initial Public Offering and Full Exercise of Underwriters’ Option to Purcha…",
+      "url": "https://group.softbank/en/news/press/20230919"
+    },
+    {
+      "title": "Arm delivers a record second quarter, reaching $1.44 billion in total revenue - Arm Newsroom",
+      "url": "https://newsroom.arm.com/news/arm-q2-fye27-results"
+    },
+    {
+      "title": "Sophie Wilson - CHM",
+      "url": "https://computerhistory.org/profile/sophie-wilson/"
+    },
+    {
+      "title": "Steve Furber - CHM",
+      "url": "https://computerhistory.org/profile/steve-furber/"
+    }
+  ],
+  "links": [
+    34,
+    46,
+    0,
+    54,
+    38,
+    306,
+    86
+  ],
+  "metric": "1990 年 · 三家企业共同出资",
+  "cast": [
+    {
+      "slug": "rene-haas",
+      "kind": "*",
+      "role": "曾负责知识产权产品业务，2022 年出任 CEO，推动重新上市与服务器芯片业务，2026 年兼任软银集团国际业务公司 CEO。"
+    },
+    {
+      "slug": "sophie-wilson",
+      "kind": "^",
+      "role": "在 Acorn 设计早期 ARM 指令集，奠定软件兼容性的基础。"
+    },
+    {
+      "slug": "steve-furber",
+      "kind": "^",
+      "role": "参与 Acorn 早期处理器硬件设计，将精简指令集落实到硅片。"
+    },
+    {
+      "slug": "masayoshi-son",
+      "kind": "?",
+      "role": "作为控股股东软银集团负责人，主导收购和再上市路径。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1990",
+      "text": "Acorn、Apple 和 VLSI Technology 合资成立 Advanced RISC Machines。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1998",
+      "text": "在伦敦和纳斯达克上市，移动电话成为产品扩展的主要市场。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2016.09.05",
+      "text": "软银收购并私有化 Arm。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2022.02.08",
+      "text": "因监管障碍终止向英伟达出售公司的交易，雷内·哈斯接任 CEO。",
+      "refs": [
+        1,
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2023.09.14",
+      "text": "重回纳斯达克，软银保留控股权。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.03.24",
+      "text": "发布与首批合作方 Meta 共同设计的 Arm AGI CPU。客户除了购买设计授权，也可以采购 Arm 直接提供的成品芯片。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2026.11.04",
+      "text": "公布截至 9 月的季度营收约 14.4 亿美元，同比增长 27%。授权等收入为 7.73 亿美元，版税收入为 6.70 亿美元。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

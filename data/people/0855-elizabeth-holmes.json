@@ -1,0 +1,143 @@
+{
+  "slug": "elizabeth-holmes",
+  "name": "Elizabeth Holmes",
+  "zh": "伊丽莎白·霍姆斯",
+  "role": "创始人兼前 CEO，向投资者推介血检平台。判决中对投资者与患者的指控结果不同。",
+  "org": "Theranos",
+  "orgZh": "塞拉诺斯",
+  "field": "医疗检测",
+  "hub": "帕洛阿尔托",
+  "summary": "伊丽莎白·霍姆斯创办 Theranos，向药店和投资者推介少量采血就能完成多种化验的设备。进入零售渠道后，设备实际能做多少种检测、哪些结果来自常规仪器，成为调查和庭审的关键。陪审团认定她在投资者欺诈案中有罪，涉及患者的四项指控获判无罪。",
+  "oids": [
+    250
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Northern District of California | U.S. v. Elizabeth Holmes, et al.",
+      "url": "https://www.justice.gov/usao-ndca/us-v-elizabeth-holmes-et-al"
+    },
+    {
+      "title": "Northern District of California | Elizabeth Holmes Sentenced To More Than 11 Years For Defra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/elizabeth-holmes-sentenced-more-11-years-defrauding-theranos-investors-hundreds"
+    },
+    {
+      "title": "Elizabeth Holmes, et al. and Ramesh \"Sunny\" Balwani",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24069"
+    },
+    {
+      "title": "USA V. HOLMES, No. 22-10312 (9th Cir. 2025) :: Justia",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/22-10312/22-10312-2025-02-24.html"
+    },
+    {
+      "title": "霍姆斯辩护律师提交的联邦判后救济动议（2026 年 12 月）",
+      "url": "https://www.kasowitz.com/media/ypepfniw/20261217-elizabeth-holmes-section-2255-motion.pdf#page=8"
+    },
+    {
+      "title": "Kasowitz On Behalf of Elizabeth Holmes Asks Court to Vacate Conviction, Alleging Government…",
+      "url": "https://www.prnewswire.com/news-releases/kasowitz-on-behalf-of-elizabeth-holmes-asks-court-to-vacate-conviction-alleging-government-suppressed-critical-evidence-302971399.html"
+    },
+    {
+      "title": "Events leading up to the trial of Theranos founder Elizabeth Holmes By Reuters",
+      "url": "https://www.investing.com/news/economy/events-leading-up-to-the-trial-of-theranos-founder-elizabeth-holmes-2610770"
+    },
+    {
+      "title": "Northern District of California | Theranos President Sentenced To More Than 12 Years For Fra…",
+      "url": "https://www.justice.gov/usao-ndca/pr/theranos-president-sentenced-more-12-years-fraud-jeopardized-patient-health-and-bilked"
+    },
+    {
+      "title": "USA v. HOLMES 9",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/12/22/23-1166.pdf#page=9"
+    },
+    {
+      "title": "Who Were the Victims of Elizabeth Holmes' Theranos? | A&E",
+      "url": "https://www.aetv.com/articles/elizabeth-holmes-theranos-victims"
+    },
+    {
+      "title": "Transcript: John Carreyrou on Theranos - The Big Picture",
+      "url": "https://ritholtz.com/2018/07/transcript-john-carreyrou-theranos/"
+    },
+    {
+      "title": "美国最高法院 · Balwani v. United States 案卷 25-1330",
+      "url": "https://www.supremecourt.gov/search.aspx?filename=%2Fdocket%2Fdocketfiles%2Fhtml%2Fpublic%2F25-1330.html"
+    },
+    {
+      "title": "Elizabeth Holmes and Theranos, Inc.",
+      "url": "https://www.sec.gov/files/litigation/complaints/2018/comp-pr2018-41-theranos-holmes.pdf#page=9"
+    },
+    {
+      "title": "Embattled blood-testing firm Theranos to dissolve: WSJ By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/embattled-bloodtesting-firm-theranos-to-dissolve-wsj-1597880"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "离开斯坦福大学，创办 Theranos。"
+    ],
+    [
+      "2013",
+      "与 Walgreens 合作，将检测服务带入药店。"
+    ],
+    [
+      "2015",
+      "《华尔街日报》披露实验室实际使用的仪器与对外宣传存在差距。"
+    ],
+    [
+      "2018",
+      "就美国证交会的民事指控达成和解，接受 50 万美元罚款及十年上市公司高管和董事任职禁令。"
+    ],
+    [
+      "2022.01",
+      "涉及投资者的四项罪名成立，另有部分指控陪审团未能达成一致。"
+    ],
+    [
+      "2022.11",
+      "联邦法院判处 135 个月监禁。"
+    ],
+    [
+      "2025.02",
+      "第九巡回上诉法院维持定罪和量刑。"
+    ],
+    [
+      "2026.12",
+      "辩方依据美国法典第 28 编第 2255 条提出撤销判决动议，指称有证据未获披露。该动议尚待法院处理。"
+    ]
+  ],
+  "works": [
+    [
+      "技术验证",
+      "在零售网点采血与使用自有设备完成检验是两件事。检测项目清单、仪器记录及与第三方实验室的比对决定了技术承诺能否成立。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 上诉判决",
+      "title": "美国诉霍姆斯与巴尔瓦尼",
+      "desc": "上诉法院合并处理两案的法律争点，可分别查阅两人的定罪依据与量刑。",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca9/22-10312/22-10312-2025-02-24.html",
+      "together": [
+        "ramesh-balwani"
+      ]
+    },
+    {
+      "type": "2026 · 辩方文件",
+      "title": "霍姆斯申请撤销判决的动议",
+      "desc": "辩方在定罪后提出的新主张。阅览时应与法院已经作出的裁判区分。",
+      "url": "https://www.kasowitz.com/media/ypepfniw/20261217-elizabeth-holmes-section-2255-motion.pdf#page=8",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾就读斯坦福大学，未完成本科学业。",
+  "headline": "Theranos 创始人、前首席执行官",
+  "direct": 7,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "Photo by Max Morse for TechCrunch TechCrunch"
+  },
+  "pic": "portraits/elizabeth-holmes.jpg"
+}

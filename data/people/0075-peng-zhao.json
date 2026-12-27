@@ -1,0 +1,57 @@
+{
+  "name": "Peng Zhao",
+  "zh": "赵鹏",
+  "hub": "芝加哥",
+  "org": "Citadel Securities",
+  "orgZh": "城堡证券",
+  "role": "首席执行官",
+  "field": "量化交易",
+  "summary": "从统计学博士和量化研究员成长为全球电子做市机构负责人。",
+  "education": "加州大学伯克利分校统计学博士，曾获 Berkeley Fellowship。",
+  "focus": "他的职业路径始于量化研究。出任首席执行官后，公司的交易范围拓展至更多产品和市场。团队将统计分析同软件工程结合，持续计算买卖报价并管理交易风险。",
+  "timeline": [
+    [
+      "2006",
+      "研究生毕业后以高级量化研究员身份加入城堡证券。"
+    ],
+    [
+      "2017",
+      "出任首席执行官，负责业务和市场拓展。"
+    ]
+  ],
+  "works": [
+    [
+      "电子做市",
+      "将市场数据分析、定价模型和执行技术结合起来，使交易双方能够持续获得买卖报价。"
+    ],
+    [
+      "跨市场扩张",
+      "推动公司的定价和执行能力向更多产品及不同地区延伸。"
+    ]
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "城堡证券首席执行官履历",
+      "url": "https://www.citadelsecurities.com/who-we-are/leadership/peng-zhao/"
+    },
+    {
+      "title": "城堡证券·赵鹏入选财富40岁以下精英榜",
+      "url": "https://www.citadelsecurities.com/news-and-insights/peng-zhao-named-to-fortune-magazines-40-under-40-list/"
+    }
+  ],
+  "photo": null,
+  "slug": "peng-zhao",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Peng_Zhao_portrait.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Paul Elledge",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/peng-zhao.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    50
+  ]
+}

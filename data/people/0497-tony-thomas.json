@@ -1,0 +1,101 @@
+{
+  "slug": "tony-thomas",
+  "name": "Tony Thomas",
+  "zh": "托尼·托马斯",
+  "role": "联合创始人，参与在美国开展网络管理软件业务与组建早期团队。",
+  "org": "Zoho",
+  "orgZh": "卓豪",
+  "field": "企业云软件",
+  "hub": "金奈",
+  "summary": "托马斯在美国新泽西州从一套网络管理软件开发工具起步。文布把他介绍给金奈团队，又在硅谷帮他寻找客户。今天的 Zoho 可以追溯到这两支独立团队的合作。",
+  "oids": [
+    238
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Happily Bootstrapping: Zoho CEO Sridhar Vembu (Part 1) - Sramana Mitra - Sramana Mitra",
+      "url": "https://www.sramanamitra.com/2007/07/10/happily-bootstrapping-zoho-ceo-sridhar-vembu-part-1/"
+    },
+    {
+      "title": "[The Turning Point] How Sridhar Vembu-led Zoho came back stronger after dotcom burst",
+      "url": "https://yourstory.com/2022/05/the-turning-point-zoho-sridhar-vembu"
+    },
+    {
+      "title": "Zoho | About Us",
+      "url": "https://www.zoho.com/aboutus.html"
+    },
+    {
+      "title": "AdventNet Inc is now ZOHO Corporation - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/adventnet-inc-is-now-zoho-corporation.html"
+    },
+    {
+      "title": "ABOUT ZOHO CORPORATION",
+      "url": "https://www.zoho.com/sites/zweb/images/analytics/tec-product-review-zoho-analytics-6.0-release.pdf#page=14"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Zoho Turns Two - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/zoho-turns-two.html"
+    },
+    {
+      "title": "Introducing Zoho One - Zoho Blog",
+      "url": "https://www.zoho.com/blog/index.php/pinned/introducing-zoho-one.html"
+    },
+    {
+      "title": "The Freshdesk Story: Where and How it All Started | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/"
+    },
+    {
+      "title": "Shan Krishnasamy",
+      "url": "https://yourstory.com/people/shan-krishnasamy"
+    },
+    {
+      "title": "Zoho Buzz | Newsletter",
+      "url": "https://www.zoho.com/newsletter.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "在新泽西州开发基于 Java 的网络管理程序库，邀请斯里尼瓦斯·卡努穆鲁加入。"
+    ],
+    [
+      "1996",
+      "与文布介绍的金奈团队合作。"
+    ],
+    [
+      "1997",
+      "在拉斯维加斯的网络业展会上与文布共同推销软件，团队把销售收入投进 Web NMS。"
+    ]
+  ],
+  "works": [
+    [
+      "网络管理软件",
+      "最初帮助开发者为网络设备编写管理应用，后来团队将业务扩展为完整的网络管理产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 早期团队回忆",
+      "title": "25 years of Zoho",
+      "desc": "文布回忆托马斯开发的网络管理软件和两人一起参展的经历。",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html",
+      "together": [
+        "sridhar-vembu",
+        "shailesh-kumar-davey"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Zoho 前身 AdventNet 联合创始人",
+  "direct": 3
+}

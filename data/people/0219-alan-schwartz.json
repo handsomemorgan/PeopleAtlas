@@ -1,0 +1,122 @@
+{
+  "slug": "alan-schwartz",
+  "name": "Alan Schwartz",
+  "zh": "艾伦·施瓦茨",
+  "role": "危机时期的 CEO，在流动性快速耗尽时参与出售谈判。",
+  "org": "Bear Stearns",
+  "orgZh": "贝尔斯登",
+  "field": "投资银行",
+  "hub": "纽约",
+  "summary": "施瓦茨从达拉斯的机构股票销售起步，转到研究、投资策略和投资银行。2008 年初他接任贝尔斯登 CEO，两个月后客户和交易对手迅速撤资，银行需要在一个周末内找到买家。交易完成后，他转到古根海姆。",
+  "oids": [
+    197
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bear Stearns' Alan Schwartz Named Board Of Visitors Chairman At Duke's Fuqua School Of Busin…",
+      "url": "https://today.duke.edu/2001/10/schwartz1001.html"
+    },
+    {
+      "title": "Alan Schwartz Joins Guggenheim Partners | Guggenheim Securities",
+      "url": "https://www.guggenheimsecurities.com/about/news/press-release/alan-schwartz-joins-guggenheim-partners-as-executive-chairman"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年 1 月 CEO 交接",
+      "url": "https://www.sec.gov/Archives/edgar/data/777001/000091412108000035/be11616957-ex99_1.txt"
+    },
+    {
+      "title": "Financial Crisis Inquiry Commission",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/2010-0831-Governmental-Rescues.pdf#page=22"
+    },
+    {
+      "title": "Support for Specific Institutions",
+      "url": "https://www.federalreservehistory.org/essays/support-for-specific-institutions"
+    },
+    {
+      "title": "The Fed - Bear Stearns, JPMorgan Chase, and Maiden Lane LLC",
+      "url": "https://www.federalreserve.gov/regreform/reform-bearstearns.htm"
+    },
+    {
+      "title": "Newsmaker: Sanford Weill - CBS News",
+      "url": "https://www.cbsnews.com/news/newsmaker-sanford-weill/"
+    },
+    {
+      "title": "George R. Roberts ’62",
+      "url": "https://resources.finalsite.net/images/v1544814259/culverorg/votmazyvn9cutgk1ljoi/Robertsbrochure.pdf#page=7"
+    },
+    {
+      "title": "Private equity pioneer Jerome Kohlberg dies",
+      "url": "https://finance.yahoo.com/news/private-equity-pioneer-jerome-kohlberg-144559888.html"
+    },
+    {
+      "title": "Oral history interview with Jerome Kohlberg, Jr. - OHS Digital Collections",
+      "url": "https://digitalcollections.ohs.org/sr-1254-oral-history-interview-with-jerome-kohlberg-jr"
+    },
+    {
+      "title": "SEC Charges Two Former Bear Stearns Hedge Fund Managers With Fraud",
+      "url": "https://www.sec.gov/newsroom/press-releases/2008-115-sec-charges-two-former-bear-stearns-hedge-fund-managers-fraud"
+    },
+    {
+      "title": "摩根大通 · 对贝尔斯登的并购会计附注",
+      "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2009AR-Consolidated-Financial-Statements-Notes.pdf#page=10"
+    },
+    {
+      "title": "贝尔斯登 · 2008 年合并交易生效通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000089882208000592/body8k.htm"
+    },
+    {
+      "title": "纽约联储 · Maiden Lane 资产处置",
+      "url": "https://www.newyorkfed.org/markets/maidenlane/"
+    },
+    {
+      "title": "美联储 · 2012 年危机贷款偿付",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monthlyclbsreport201207.pdf#page=24"
+    }
+  ],
+  "timeline": [
+    [
+      "1976",
+      "从贝尔斯登达拉斯办公室的机构销售岗位起步。"
+    ],
+    [
+      "1979",
+      "出任研究主管、普通合伙人及投资组合策略师。"
+    ],
+    [
+      "随后",
+      "主管投资银行业务，后任总裁。"
+    ],
+    [
+      "2008.01",
+      "接替凯恩出任 CEO。"
+    ],
+    [
+      "2008.03",
+      "在流动性危机中参与向摩根大通出售公司的谈判。"
+    ],
+    [
+      "此后",
+      "加入古根海姆合伙公司，任执行董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "危机处置",
+      "即使抵押资产仍有账面价值，短期资金也可能先枯竭。贝尔斯登必须同时解决隔夜融资和收购方案。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "任命公告 · 古根海姆",
+      "title": "Alan Schwartz Joins Guggenheim Partners",
+      "desc": "接收方回顾施瓦茨在贝尔斯登三十二年间承担的不同业务。",
+      "url": "https://www.guggenheimsecurities.com/about/news/press-release/alan-schwartz-joins-guggenheim-partners-as-executive-chairman",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "贝尔斯登末任 CEO、古根海姆执行董事长",
+  "direct": 5
+}

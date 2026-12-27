@@ -1,0 +1,178 @@
+{
+  "id": 293,
+  "name": "Mistral AI",
+  "zh": "米斯特拉尔人工智能",
+  "other": [],
+  "hub": "europe",
+  "city": "巴黎",
+  "field": "人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "小模型如何走进工业现场",
+  "story": "Mistral 先开放一款规模相对小的语言模型，让开发者自己部署和修改，同时经营托管推理和企业软件。工业客户希望在受控环境下使用内部数据。ASML 既投资公司，也与团队探索如何在光刻产品、研发和运营中引入模型，给欧洲本土模型找到了具体的工业试验场。三星电子领投下一轮后，团队继续自建算力，并提供由自己运营的欧洲部署选项。",
+  "refs": [
+    {
+      "title": "About Mistral | Open, frontier AI for all.",
+      "url": "https://mistral.ai/about/"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+    },
+    {
+      "title": "Le Chat | Mistral AI",
+      "url": "https://mistral.ai/news/le-chat-mistral/"
+    },
+    {
+      "title": "Mistral AI raises 1.7B€ to accelerate technological progress with AI | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/"
+    },
+    {
+      "title": "ASML, Mistral AI enter strategic partnership | Tue, 09/09/2025 - 07:00",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership"
+    },
+    {
+      "title": "Le Chat is now Vibe | Mistral Help Center",
+      "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+    },
+    {
+      "title": "Vibe | Mistral documentation",
+      "url": "https://docs.mistral.ai/vibe"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "title": "Mixtral of Experts",
+      "url": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "Introducing Mistral Large 4 | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Launching Vibe: our unified agent across Work, Code, and Chat | Mistral documentation",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-05-28-vibe-unified-agent-launch"
+    }
+  ],
+  "links": [
+    218,
+    22,
+    60,
+    117,
+    14,
+    288,
+    336,
+    62,
+    294,
+    0,
+    239
+  ],
+  "metric": "2026 年 9 月 D 轮融资 30 亿欧元",
+  "cast": [
+    {
+      "slug": "arthur-mensch",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，负责融资、产业伙伴和开放模型与商业服务的组合。"
+    },
+    {
+      "slug": "guillaume-lample",
+      "kind": "*",
+      "role": "联合创始人兼首席科学家，主导大模型研究与科学路线。"
+    },
+    {
+      "slug": "timothee-lacroix",
+      "kind": "*",
+      "role": "联合创始人兼 CTO，负责技术平台与模型工程。"
+    },
+    {
+      "slug": "christophe-fouquet",
+      "kind": "?",
+      "role": "作为 ASML 首席执行官，推动光刻设备企业与 Mistral 的投资及工业 AI 合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2023",
+      "text": "三位研究人员在巴黎创办 Mistral AI。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2023年9月",
+      "text": "发布约 73 亿参数的 Mistral 7B，采用 Apache 2.0 许可。",
+      "refs": [
+        2,
+        8
+      ]
+    },
+    {
+      "date": "2024.01",
+      "text": "团队发表 Mixtral 8×7B 论文。路由器为每个词元在每层的八个专家中选择两个，控制一次推理实际用到的计算量。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "2 月 26 日推出对话助手 Le Chat，让个人也能直接体验模型。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "完成 17 亿欧元 C 轮融资，投后估值 117 亿欧元。领投方 ASML 出资 13 亿欧元，按完全摊薄口径持股约 11%。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2026.05.28",
+      "text": "Vibe 将办公、编程、对话整合到同一入口。既有 Le Chat 用户仍能在对话模式下继续原来的工作。",
+      "refs": [
+        6,
+        7,
+        14
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "三星电子领投 30 亿欧元 D 轮，投后估值超过 210 亿欧元。公司计划增加训练算力并扩展自主部署服务。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "发布 Large 4，提供由 Mistral 在欧洲自行运营的部署选项，面向对数据管辖有要求的客户。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "与英伟达等合作发布 Mistral 5 Nano 和 Flash 预览，延续开放权重与托管接口并行的路线。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

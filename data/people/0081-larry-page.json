@@ -1,0 +1,78 @@
+{
+  "name": "Larry Page",
+  "zh": "拉里·佩奇",
+  "hub": "硅谷",
+  "org": "Google",
+  "orgZh": "谷歌",
+  "role": "联合创始人、Alphabet 前首席执行官",
+  "field": "互联网",
+  "summary": "他在博士研究中把网页之间的链接视为信息，和布林一起将论文中的搜索系统发展成 Google。",
+  "education": "密歇根大学计算机工程学士，斯坦福大学计算机科学硕士，后从博士研究转向创业。",
+  "focus": "佩奇研究网页之间的引用关系，借鉴学术论文的引用网络来衡量网页重要性。二次担任 CEO 后推动公司调整业务组织，最终把搜索广告等成熟业务和长期探索项目放进不同公司。",
+  "timeline": [
+    [
+      "1998",
+      "与布林创办 Google。"
+    ],
+    [
+      "2001",
+      "将 CEO 职务交给施密特。"
+    ],
+    [
+      "2011",
+      "再次担任 Google CEO。"
+    ],
+    [
+      "2015",
+      "担任 Alphabet CEO。"
+    ],
+    [
+      "2019",
+      "交棒给皮查伊。"
+    ]
+  ],
+  "works": [
+    [
+      "PageRank",
+      "利用网页链接结构评估页面重要性。"
+    ],
+    [
+      "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+      "与布林合著，介绍研究型搜索引擎的架构。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Larry Page | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/larry-page/"
+    },
+    {
+      "title": "维基百科 · 拉里·佩奇生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Larry_Page"
+    },
+    {
+      "title": "Larry Page Fast Facts - KESQ",
+      "url": "https://kesq.com/news/national-world/cnn-national/2026/03/20/larry-page-fast-facts-3/"
+    }
+  ],
+  "other": [
+    "Alphabet",
+    "Stanford University"
+  ],
+  "slug": "larry-page",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Larry_Page_in_the_European_Parliament,_17.06.2009.jpg",
+    "license": "CC BY-SA 4.0",
+    "by": "Marcin Mycielski, European Parliament (Stansfield)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "pic": "portraits/larry-page.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    25,
+    29,
+    9
+  ],
+  "photo": null
+}

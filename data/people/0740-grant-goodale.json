@@ -1,0 +1,215 @@
+{
+  "slug": "grant-goodale",
+  "name": "Grant Goodale",
+  "zh": "格兰特·古德尔",
+  "role": "联合创始人，负责早期技术团队与货运匹配产品建设。",
+  "org": "Convoy",
+  "orgZh": "数字货运平台 Convoy",
+  "field": "公路物流",
+  "hub": "西雅图",
+  "summary": "古德尔曾创建游戏工作室、在亚马逊做技术，创办 Convoy 后先带工程团队，后来转到直接研究卡车司机需要什么的岗位。对平台来说，一段路线在地图上看起来合理，还得经得起司机对空驶、等待与回程的判断。",
+  "oids": [
+    359,
+    82
+  ],
+  "other": [
+    "Amazon"
+  ],
+  "sources": [
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    },
+    {
+      "title": "Convoy co-founder Grant Goodale to step down from trucking marketplace startup after 8 years…",
+      "url": "https://www.geekwire.com/2023/convoy-co-founder-grant-goodale-to-step-down-from-trucking-marketplace-startup-by-end-of-month/"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Convoy raises $2.5M from Jeff Bezos, Marc Benioff, others for new on-demand trucking startup…",
+      "url": "https://www.geekwire.com/2015/convoy-raises-2-5m-from-jeff-bezos-marc-benioff-others-for-new-on-demand-trucking-startup/"
+    },
+    {
+      "title": "Trucking startup Convoy reaches $1B valuation after huge $185M investment led by Google VC a…",
+      "url": "https://www.geekwire.com/2018/trucking-startup-convoy-reaches-1b-valuation-huge-198m-investment-led-google-vc-arm/"
+    },
+    {
+      "title": "Convoy valued at $3.8B after raising $260M to hit the gas on digital freight marketplace – G…",
+      "url": "https://www.geekwire.com/2022/convoy-valued-at-3-8b-after-raising-260m-to-hit-the-gas-on-digital-freight-marketplace/"
+    },
+    {
+      "title": "Convoy collapse: Read CEO's memo detailing sudden shutdown of Seattle trucking startup – Gee…",
+      "url": "https://www.geekwire.com/2023/convoy-collapse-read-ceos-memo-detailing-sudden-shutdown-of-seattle-trucking-startup/"
+    },
+    {
+      "title": "Convoy Shuts Down After Failing to Find Buyer - TT",
+      "url": "https://www.ttnews.com/articles/convoy-stops-orders-cuts-jobs"
+    },
+    {
+      "title": "Update on Flexport’s Trucking Business | Flexport",
+      "url": "https://www.flexport.com/blog/update-on-flexports-trucking-business/"
+    },
+    {
+      "title": "Why We Bought, Built, and Sold the Convoy Platform | Flexport",
+      "url": "https://www.flexport.com/blog/why-we-bought-built-and-sold-the-convoy-platform/"
+    },
+    {
+      "title": "History - DAT",
+      "url": "https://www.dat.com/company/history"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "曾在 Reactivity 等技术创业公司任职，创办游戏工作室 Massively Fun，担任 CEO。"
+    ],
+    [
+      "此后",
+      "加入亚马逊。"
+    ],
+    [
+      "2015",
+      "与刘易斯创办 Convoy，任首席技术官，领导工程团队。"
+    ],
+    [
+      "其后",
+      "转任首席体验官，重点研究承运人及司机的使用需求。"
+    ],
+    [
+      "2023.06",
+      "宣布将在当月底转为顾问。"
+    ]
+  ],
+  "works": [
+    [
+      "工程平台",
+      "带领数字货运匹配和移动应用的开发。"
+    ],
+    [
+      "司机体验",
+      "以卡车司机的实际运作方式检验平台功能。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 访谈",
+      "title": "从工程到司机体验",
+      "desc": "古德尔说明如何从技术主管转到直接关注承运人需求。",
+      "url": "https://www.geekwire.com/2023/convoy-co-founder-grant-goodale-to-step-down-from-trucking-marketplace-startup-by-end-of-month/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在南加州大学和康奈尔大学取得计算机科学相关学位。",
+  "focus": "软件工程、物流体验",
+  "headline": "Convoy 联合创始人、原首席技术官",
+  "direct": 4
+}

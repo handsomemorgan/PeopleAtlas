@@ -1,0 +1,128 @@
+{
+  "id": 130,
+  "name": "Confinity",
+  "zh": "康菲尼迪",
+  "other": [],
+  "hub": "valley",
+  "city": "帕洛阿尔托",
+  "field": "金融科技",
+  "state": "合并",
+  "until": "2000",
+  "dead": false,
+  "changed": true,
+  "title": "从掌上设备安全工具转向邮件收款",
+  "story": "工程师最初研究如何在掌上设备间安全地交换信息和资金。需要两台同类设备才能转账，使用场景有限。收款链接改用电子邮箱后，拍卖卖家可以把它发给任何买家，增长很快引来另一家在线银行。",
+  "refs": [
+    {
+      "title": "PayPal — Milestones",
+      "url": "https://www.paypalobjects.com/digitalassets/c/website/marketing/global/shared/global/media-resources/documents/milestones.pdf#page=1"
+    },
+    {
+      "title": "PayPal: A Merger of Enemies That Reshaped Silicon Valley | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-paypal"
+    },
+    {
+      "title": "Form S-1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1345016/000119312511315562/d245328ds1.htm"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=73"
+    },
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "Beaming Money by Email is Web's Next Killer App",
+      "url": "https://www.paypalobjects.com/html/pr-111699.html"
+    },
+    {
+      "title": "PayPal.com and Star Trek's 'Scotty' Put the Power to Beam Money in the Palm Of Your Hand",
+      "url": "https://www.paypalobjects.com/html/pr-121799.html"
+    },
+    {
+      "title": "PayPal · 产品与公司发展时间线",
+      "url": "https://www.paypalobjects.com/webstatic/en_US/mktg/pages/stories/pdf/paypal_infogrpahic_-_key_milestones.pdf#page=1"
+    },
+    {
+      "title": "PayPal",
+      "url": "https://www.paypalobjects.com/html/PayPal_Prospectus.pdf#page=32"
+    }
+  ],
+  "links": [
+    79,
+    162,
+    129
+  ],
+  "metric": "2000 年 3 月 · 与 X.com 合并",
+  "cast": [
+    {
+      "slug": "peter-thiel",
+      "kind": "^",
+      "role": "联合创始人，负责经营与融资，推动支付产品与 X.com 的整合。"
+    },
+    {
+      "slug": "max-levchin",
+      "kind": "^",
+      "role": "联合创始人兼技术负责人，开发早期安全和支付软件。"
+    },
+    {
+      "slug": "luke-nosek",
+      "kind": "^",
+      "role": "创始团队成员，参与营销和早期增长。"
+    },
+    {
+      "slug": "elon-musk",
+      "kind": "?",
+      "role": "竞争与合并方 X.com 的创始人，随后一度执掌合并公司。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1998.12",
+      "text": "列夫琴、蒂尔等组建 Confinity，开发移动设备安全与支付技术。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "1999.11.16",
+      "text": "公开推出 PayPal.com。只要知道收款人的电子邮件地址就能转账，卖家不必先把银行账户号码发给陌生买家。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1999.12.17",
+      "text": "正式发布适用于 Palm 掌上设备的软件，将原先演示过的面对面汇款带到用户手上。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2000.03",
+      "text": "平台用户达到 100 万。Confinity 与 X.com 合并，把两支争夺同一批网络卖家的队伍放进一家公司。",
+      "refs": [
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "合并企业改用 PayPal 名称，支付产品成为主业。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2001.09",
+      "text": "合并后的公司向监管机构披露，前九个月日均处理约 17.1 万笔付款。原先的掌上设备创意变成了商户和消费者日常使用的网络支付服务。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

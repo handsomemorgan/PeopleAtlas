@@ -1,0 +1,90 @@
+{
+  "name": "Marc Andreessen",
+  "zh": "马克·安德森",
+  "hub": "硅谷",
+  "org": "Andreessen Horowitz",
+  "orgZh": "安德森·霍洛维茨",
+  "role": "联合创始人、普通合伙人",
+  "field": "风险投资",
+  "summary": "从参与开发 Mosaic 浏览器到创办网景，他把早期互联网公司的经验带进了风险投资。",
+  "education": "伊利诺伊大学厄巴纳－香槟分校计算机科学学士。",
+  "focus": "在国家超级计算应用中心参与 Mosaic 开发。与 Jim Clark 共同创建网景后，他见证浏览器成为互联网的主要入口。第二次创业与 Ben Horowitz 合作，后来两人把招聘、公关和销售支持纳入同一家投资机构。",
+  "timeline": [
+    [
+      "1993",
+      "发布 Mosaic。"
+    ],
+    [
+      "1994",
+      "共同创立 Netscape。"
+    ],
+    [
+      "1999",
+      "创立 Loudcloud。"
+    ],
+    [
+      "2007",
+      "Opsware 被惠普收购。"
+    ],
+    [
+      "2009",
+      "共同创立 a16z。"
+    ]
+  ],
+  "works": [
+    [
+      "Why Software Is Eating the World",
+      "2011 年文章，讨论传统行业的利润和竞争优势为何向软件公司迁移。"
+    ],
+    [
+      "Netscape Navigator",
+      "面向大众的网页浏览器，帮助早期万维网走向商业化。"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Marc Andreessen, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/marc-andreessen/"
+    },
+    {
+      "title": "Marc Andreessen | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/marc-andreessen/"
+    },
+    {
+      "title": "维基百科 · 马克·安德森生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Marc_Andreessen"
+    }
+  ],
+  "other": [
+    "Netscape",
+    "Loudcloud",
+    "Opsware",
+    "HP"
+  ],
+  "slug": "marc-andreessen",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "by": "JD Lasica",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/marc-andreessen.webp",
+  "reading": [
+    {
+      "type": "2011 · 文章",
+      "title": "Why Software Is Eating the World",
+      "desc": "作者以零售、媒体和物流为例，分析软件企业如何改变行业的成本和分销方式。",
+      "url": "https://a16z.com/why-software-is-eating-the-world/",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "photo": null
+}

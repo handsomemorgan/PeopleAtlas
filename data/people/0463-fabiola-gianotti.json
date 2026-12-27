@@ -1,0 +1,155 @@
+{
+  "slug": "fabiola-gianotti",
+  "name": "Fabiola Gianotti",
+  "zh": "法比奥拉·吉亚诺蒂",
+  "role": "曾任 ATLAS 实验发言人，参与公布希格斯粒子发现，后于 2016 至 2025 年担任 CERN 总干事。",
+  "org": "CERN",
+  "orgZh": "欧洲核子研究中心",
+  "field": "粒子物理",
+  "hub": "日内瓦 · 法瑞边境",
+  "summary": "吉亚诺蒂代表 ATLAS 团队向公众展示了新粒子的证据。结论的分量来自两个独立实验看到了相符的信号。成为 CERN 总干事后，她从负责单个探测器上的合作，转向管理整座跨国实验室，连续担任两届。",
+  "oids": [
+    344
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Fabiola Gianotti – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/fabiola-gianotti/"
+    },
+    {
+      "title": "Second anniversary of the Higgs boson discovery! – ATLAS Experiment at CERN",
+      "url": "https://atlas.cern/updates/news/second-anniversary-higgs-boson-discovery/"
+    },
+    {
+      "title": "CERN bids farewell to the LHC and enters Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/"
+    },
+    {
+      "title": "COTEC · 吉亚诺蒂出任基金会主席",
+      "url": "https://cotec.it/in-occasione-dellassemblea-dei-soci-di-fondazione-cotec-e-stata-nominata-presidente-la-dott-ssa-fabiola-gianotti/"
+    },
+    {
+      "title": "About – Home | CERN",
+      "url": "https://home.cern/about/"
+    },
+    {
+      "title": "The birth of the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web"
+    },
+    {
+      "title": "World Wide Web at 35 – Home | CERN",
+      "url": "https://home.cern/world-wide-web-35"
+    },
+    {
+      "title": "Licensing the Web – Home | CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    },
+    {
+      "title": "CERN experiments observe particle consistent with long-sought Higgs boson – Home | CERN",
+      "url": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/"
+    },
+    {
+      "title": "Mark Thomson – Home | CERN",
+      "url": "https://home.cern/about/who-we-are/our-people/mark-thomson/"
+    },
+    {
+      "title": "All CERN accelerators now on the road to HiLumi – Home | CERN",
+      "url": "https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/"
+    },
+    {
+      "title": "The Z boson – Home | CERN",
+      "url": "https://home.cern/science/physics/z-boson/"
+    },
+    {
+      "title": "Information Management: A Proposal",
+      "url": "https://www.w3.org/History/1989/proposal-msw.html"
+    },
+    {
+      "title": "History | About us | W3C",
+      "url": "https://www.w3.org/about/history/"
+    },
+    {
+      "title": "CERN releases analysis of LHC incident – Home | CERN",
+      "url": "https://home.cern/cern-releases-analysis-of-lhc-incident/"
+    },
+    {
+      "title": "Large Hadron Collider – Home | CERN",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider/"
+    },
+    {
+      "title": "Long Shutdown 3 – Home | CERN",
+      "url": "https://home.cern/science/long-shutdown-3"
+    },
+    {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html"
+    },
+    {
+      "title": "Cascading HTML Style Sheets -- A Proposal",
+      "url": "https://www.w3.org/People/howcome/p/cascade.html"
+    },
+    {
+      "title": "CERN celebrates 40th Anniversary – Home | CERN",
+      "url": "https://home.cern/cern-celebrates-40th-anniversary/"
+    }
+  ],
+  "timeline": [
+    [
+      "1989",
+      "取得米兰大学实验粒子物理学博士学位。"
+    ],
+    [
+      "1994",
+      "以研究物理学家身份加入 CERN。"
+    ],
+    [
+      "2009–2013",
+      "担任大型强子对撞机 ATLAS 实验发言人。"
+    ],
+    [
+      "2012.07.04",
+      "代表 ATLAS 报告与标准模型希格斯玻色子相符的新粒子发现，CMS 独立报告结果。"
+    ],
+    [
+      "2016.01",
+      "成为首位担任 CERN 总干事的女性。"
+    ],
+    [
+      "2021–2025",
+      "进入第二个任期，是首位获续任的 CERN 总干事。"
+    ],
+    [
+      "2026.04",
+      "获意大利 Cotec 基金会 选为主席。"
+    ]
+  ],
+  "works": [
+    [
+      "ATLAS",
+      "负责大型实验的科学协作与结果发布。研究团队从碰撞后的衰变产物重建质量分布，在多种衰变路径中寻找一致证据。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2014 · 实验回顾",
+      "title": "希格斯玻色子发现两周年",
+      "desc": "ATLAS 团队收录质量分布图、现场照片和后续研究进展。",
+      "url": "https://atlas.cern/updates/news/second-anniversary-higgs-boson-discovery/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "米兰大学实验粒子物理学博士。",
+  "focus": "粒子探测、科学合作管理",
+  "headline": "CERN 原总干事、ATLAS 原发言人",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Dr_Fabiola_Gianotti.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "by": "Maximilien Brice"
+  },
+  "pic": "portraits/fabiola-gianotti.jpg"
+}

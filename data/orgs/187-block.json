@@ -1,0 +1,140 @@
+{
+  "id": 187,
+  "name": "Block",
+  "zh": "原 Square 集团",
+  "other": [
+    "Square"
+  ],
+  "hub": "valley",
+  "city": "旧金山湾区",
+  "field": "金融科技",
+  "state": "更名",
+  "until": "2021",
+  "dead": false,
+  "changed": true,
+  "title": "从手机耳机孔读卡器到商户和个人支付",
+  "story": "麦凯尔维卖玻璃制品时无法收下信用卡付款，启发团队把智能手机变成小商户的收款机。Square 先解决商户受理，再增加库存、工资和融资功能。Cash App 从个人转账出发。集团改名 Block 后，原来的 Square 名字继续留给商户业务。",
+  "refs": [
+    {
+      "title": "Square · 2015 年首次公开发行招股书",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000119312515382249/d937622d424b41.pdf#page=27"
+    },
+    {
+      "title": "Square, Inc. Changes Name to Block",
+      "url": "https://squareup.com/gb/en/press/square-changes-name-to-block"
+    },
+    {
+      "title": "sq-20220630",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828022021091/sq-20220630.htm"
+    },
+    {
+      "title": "sq-20241231",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828025007376/sq-20241231.htm"
+    },
+    {
+      "title": "Seven Questions with Roelof Botha",
+      "url": "https://articles.sequoiacap.com/2018-07-11-roelof-botha"
+    },
+    {
+      "title": "科斯拉创投个人履历",
+      "url": "https://www.khoslaventures.com/team/keith-rabois"
+    },
+    {
+      "title": "What is Cash App and How Does it Work? | Cash App",
+      "url": "https://cash.app/learn/getting-started/what-is-cash-app-and-how-does-it-work"
+    },
+    {
+      "title": "Block · 人员调整计划及财务影响",
+      "url": "https://www.sec.gov/Archives/edgar/data/1398656/000139865626000003/CAI_FY25_SOFC_Public_EDGAR.pdf#page=11"
+    },
+    {
+      "title": "Block · 2026 年第三季度股东信",
+      "url": "https://s29.q4cdn.com/628966176/files/content_files/Q3-2026-Shareholder-Letter_Block.pdf#page=9"
+    }
+  ],
+  "links": [
+    164,
+    79,
+    71,
+    203,
+    242,
+    309,
+    233
+  ],
+  "metric": "2022 年 1 月 · 完成 Afterpay 收购",
+  "cast": [
+    {
+      "slug": "jack-dorsey",
+      "kind": "*",
+      "role": "联合创始人，推动移动收款、个人支付和多个产品品牌的整合。"
+    },
+    {
+      "slug": "jim-mckelvey",
+      "kind": "*",
+      "role": "联合创始人，早期从小商户的实际支付困难出发，参与读卡器原型设计。"
+    },
+    {
+      "slug": "roelof-botha",
+      "kind": "?",
+      "role": "作为红杉合伙人参与早期投资与董事会工作，协助业务发展。"
+    },
+    {
+      "slug": "keith-rabois",
+      "kind": "^",
+      "role": "曾任 Square 首席运营官，参与早期商户网络和团队扩张。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2009",
+      "text": "多尔西与麦凯尔维组建公司，原型机把小读卡器插入手机耳机孔。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2013",
+      "text": "推出个人转账服务 Square Cash，后来发展为 Cash App。",
+      "refs": [
+        1,
+        7
+      ]
+    },
+    {
+      "date": "2015",
+      "text": "以 Square 名称在纽约证券交易所挂牌。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "母公司改名 Block，以区分集团与商户产品 Square。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "完成对 Afterpay 的收购，把分期付款服务接到商户和消费者两侧。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "制定人员缩减计划，把组织调整成本计入后续财务披露。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "Cash App 当月有交易的活跃用户达到 6,000 万。Block 第三季度毛利润为 32.4 亿美元，同比增长 22%。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

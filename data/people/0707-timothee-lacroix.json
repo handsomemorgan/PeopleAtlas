@@ -1,0 +1,283 @@
+{
+  "slug": "timothee-lacroix",
+  "name": "Timothée Lacroix",
+  "zh": "蒂莫泰·拉克鲁瓦",
+  "role": "联合创始人兼 CTO，负责技术平台与模型工程。",
+  "org": "Mistral AI",
+  "orgZh": "米斯特拉尔人工智能",
+  "field": "人工智能",
+  "hub": "巴黎",
+  "summary": "蒂莫泰·拉克鲁瓦在 Facebook 人工智能研究团队一边做工程，一边研究怎样用张量分解表示推荐系统中的交互。他后来与同事朗普勒参与 LLaMA 研究，再一起转向创业，在 Mistral 负责模型工程和技术平台。",
+  "oids": [
+    293,
+    60
+  ],
+  "other": [
+    "Meta"
+  ],
+  "sources": [
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Tensor Decompositions for temporal knowledge base completion",
+      "url": "https://arxiv.org/abs/2004.04926"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "title": "Mixtral of Experts",
+      "url": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "title": "About Mistral | Open, frontier AI for all.",
+      "url": "https://mistral.ai/about/"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+    },
+    {
+      "title": "Le Chat | Mistral AI",
+      "url": "https://mistral.ai/news/le-chat-mistral/"
+    },
+    {
+      "title": "Mistral AI raises 1.7B€ to accelerate technological progress with AI | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/"
+    },
+    {
+      "title": "ASML, Mistral AI enter strategic partnership | Tue, 09/09/2025 - 07:00",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership"
+    },
+    {
+      "title": "Le Chat is now Vibe | Mistral Help Center",
+      "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+    },
+    {
+      "title": "Vibe | Mistral documentation",
+      "url": "https://docs.mistral.ai/vibe"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "Introducing Mistral Large 4 | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Launching Vibe: our unified agent across Work, Code, and Chat | Mistral documentation",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-05-28-vibe-unified-agent-launch"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "2015",
+      "从巴黎高师计算机科学专业毕业，加入纽约的 Facebook AI Research。"
+    ],
+    [
+      "2016至2019",
+      "与法国国立路桥学校合作，围绕推荐系统的张量分解完成博士研究。"
+    ],
+    [
+      "2020",
+      "发表带有时间信息的知识图谱研究。"
+    ],
+    [
+      "2023.02",
+      "合著首代 LLaMA 论文。"
+    ],
+    [
+      "2023",
+      "参与创办 Mistral AI，出任技术负责人，团队当年推出 7B 模型。"
+    ],
+    [
+      "2024.01",
+      "参与发表 Mixtral 混合专家论文。"
+    ]
+  ],
+  "works": [
+    [
+      "时间与关系",
+      "一个人在某个年份担任某家公司 CEO，这段关系会随时间改变。他研究的时序知识图谱把有效时间与人物、机构和关系放在一起表示。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 论文",
+      "title": "时序知识图谱的张量分解",
+      "desc": "团队研究如何把时间变化加入关系表示与缺失链接预测。",
+      "url": "https://arxiv.org/abs/2004.04926",
+      "together": []
+    },
+    {
+      "type": "2023 · 模型论文",
+      "title": "LLaMA · 开放而高效的基础语言模型",
+      "desc": "拉克鲁瓦在 FAIR 期间与朗普勒合著的模型研究。",
+      "url": "https://arxiv.org/abs/2302.13971",
+      "together": [
+        "guillaume-lample"
+      ]
+    },
+    {
+      "type": "2023 · 模型论文",
+      "title": "Mistral 7B",
+      "desc": "技术报告讨论长文本推理过程中的计算与内存使用。",
+      "url": "https://arxiv.org/abs/2310.06825",
+      "together": [
+        "arthur-mensch",
+        "guillaume-lample"
+      ]
+    },
+    {
+      "type": "2024 · 模型论文",
+      "title": "Mixtral of Experts",
+      "desc": "研究者在与 7B 近似的骨架中加入稀疏混合专家模块。",
+      "url": "https://arxiv.org/abs/2401.04088",
+      "together": [
+        "arthur-mensch",
+        "guillaume-lample"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "巴黎高师计算机科学专业，巴黎萨克雷大学数学、视觉与学习硕士，在 FAIR 和法国国立路桥学校合作完成博士研究。",
+  "headline": "Mistral AI 联合创始人兼 CTO",
+  "direct": 5
+}

@@ -1,0 +1,236 @@
+{
+  "slug": "david-e-shaw",
+  "name": "David E. Shaw",
+  "zh": "戴维·肖",
+  "role": "创始人，曾教授计算机科学，后来把日常精力转往计算生物化学，仍参与部分战略决策。",
+  "org": "D. E. Shaw",
+  "orgZh": "德劭集团",
+  "field": "量化投资",
+  "hub": "纽约",
+  "summary": "戴维·肖在大学研究计算机科学，转入华尔街后，组织数学家、程序员和金融从业者一起研究市场。把日常投资管理逐步交给同事后，他又组织工程和科学团队研制 Anton 专用计算机，用于观察分子随时间的变化。",
+  "oids": [
+    174,
+    145,
+    90
+  ],
+  "other": [
+    "D. E. Shaw Research",
+    "Morgan Stanley"
+  ],
+  "sources": [
+    {
+      "title": "David E. Shaw",
+      "url": "https://www.computer.org/profiles/david-shaw"
+    },
+    {
+      "title": "Who We Are – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are"
+    },
+    {
+      "title": "D. E. Shaw Research: Core Technologies",
+      "url": "https://www.deshawresearch.com/technology.html"
+    },
+    {
+      "title": "374 David E Shaw - Forbes.com",
+      "url": "https://images.forbes.com/lists/2006/54/biz_06rich400_David-E-Shaw_201Q.html"
+    },
+    {
+      "title": "What We Do - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do/entrepreneurship"
+    },
+    {
+      "title": "D.E. Shaw Explains BofA Loss / Fund's plan similar to Long-Term Capital's",
+      "url": "https://www.sfgate.com/business/article/D-E-Shaw-Explains-BofA-Loss-Fund-s-plan-2984441.php"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/core-principles"
+    },
+    {
+      "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+      "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Bezos, Jeff 1964– | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/bezos-jeff-1964"
+    },
+    {
+      "title": "The D. E. Shaw Group Approved for Private Fund Management License in China",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-approved-for-private-fund-management-license-in-china-300832475.html"
+    },
+    {
+      "title": "The D. E. Shaw Group Raises Combined $1.1 Billion for Two New Funds Focused on Private Marke…",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-raises-combined-1-1-billion-for-two-new-funds-focused-on-private-market-opportunities-301746589.html"
+    },
+    {
+      "title": "德劭 · 第六期 Alkali 信贷基金",
+      "url": "https://qa.deshaw.com/assets/articles/D_E_Shaw_Group_Alkali_Fund_VI.pdf#page=1"
+    },
+    {
+      "title": "What We Do – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do"
+    },
+    {
+      "title": "D. E. Shaw Research: Drug Discovery",
+      "url": "https://www.deshawresearch.com/drug-discovery.html"
+    },
+    {
+      "title": "Simulation and Embedded Software Development for Anton,",
+      "url": "https://www.deshawresearch.com/publications/Simulation%20and%20Embedded%20Software%20Development%20for%20Anton%2C%20a%20Parallel%20Machine%20with%20Heterogeneous%20Multicore%20ASICs.pdf#page=1"
+    },
+    {
+      "title": "D. E. Shaw Research: Resources",
+      "url": "https://www.deshawresearch.com/resources.html"
+    },
+    {
+      "title": "Anton 3 | PSC",
+      "url": "https://www.psc.edu/resources/anton/"
+    },
+    {
+      "title": "Protein Research Leaps Forward with Anton at Pittsburgh Supercomputing Center | PSC",
+      "url": "https://www.psc.edu/protein-research-leaps-forward-with-anton-at-pittsburgh-supercomputing-center/"
+    },
+    {
+      "title": "诺贝尔奖官网 · 2024 年化学奖",
+      "url": "https://www.nobelprize.org/uploads/2024/10/press-chemistryprize2024-3.pdf#page=1"
+    },
+    {
+      "title": "Hot Chips · Anton 3 专用处理器",
+      "url": "https://www.hc33.hotchips.org/assets/program/conference/day2/HC2021.DESRES.AdamButts.v03.pdf#page=14"
+    },
+    {
+      "title": "Third-Generation Anton Supercomputer Operational | PSC",
+      "url": "https://www.psc.edu/anton-3-operational/"
+    },
+    {
+      "title": "Our History",
+      "url": "https://www.morganstanley.com/about-us/history"
+    },
+    {
+      "title": "Our History — Morgan Stanley",
+      "url": "https://ourhistory.morganstanley.com/stories/a-bank-built-on-integrity/story-1935-founding"
+    },
+    {
+      "title": "Morgan Stanley Closes Acquisition of E*TRADE | Morgan Stanley",
+      "url": "https://www.morganstanley.com/press-releases/morgan-stanley-closes-acquisition-of-e-trade"
+    },
+    {
+      "title": "Morgan Stanley Closes Acquisition of Eaton Vance | Morgan Stanley",
+      "url": "https://www.morganstanley.com/press-releases/morgan-stanley-closes-acquisition-of-eaton-vance"
+    },
+    {
+      "title": "摩根士丹利管理委员会履历",
+      "url": "https://www.morganstanley.com/about-us-governance/operating-committee/ted-pick"
+    },
+    {
+      "title": "摩根士丹利董事长交接公告",
+      "url": "https://www.morganstanley.com/press-releases/ted-pick-to-become-chairman-on-january-1--2025"
+    },
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "星展香港｜陈淑珊中文履历",
+      "url": "https://www.dbs.com/hongkong/zh/about-us/our-management/tan-su-shan.page"
+    },
+    {
+      "title": "Board of Directors UBS AG | UBS Global",
+      "url": "https://www.ubs.com/global/en/our-firm/governance/ubs-ag/board-of-directors.html"
+    },
+    {
+      "title": "Colm Kelleher",
+      "url": "https://www.ubs.com/content/dam/assets/cc/investor-relations/annual-report/2024/annual-report-ubs-ag-2024.pdf#page=115"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "WeWork Appoints David Tolley As Chief Executive Officer - WeWork Newsroom",
+      "url": "https://www.wework.com/ideas/newsroom-landing-page/wework-appoints-david-tolley-as-chief-executive-officer"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "美国 SEC · 基金董事及投资管理履历，含博维奇的工作年表",
+      "url": "https://www.sec.gov/Archives/edgar/data/867955/000086795519000013/lp1132.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Board approves, pending a statutory five-day antitrust waiting perio…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20080921a.htm"
+    },
+    {
+      "title": "摩根士丹利美邦 · 合资公司股权变更记录",
+      "url": "https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/shareholder/morganstanley_smithbarney_llc_dec_2013.pdf#page=5"
+    },
+    {
+      "title": "Morgan Stanley Receives Final Regulatory Approvals to Purchase Remaining 35% Interest in MSS…",
+      "url": "https://www.morganstanley.com/press-releases/morgan-stanley-receives-final-regulatory-approvals-to-purchase-remaining-35-interest-in-mssb-wealth-management-joint-venture-fulfilling-key-strategic-priority_8f65faa5-339d-4fb0-94bb-857ed3d4cfbc"
+    },
+    {
+      "title": "摩根士丹利 · 2026 年第三季度业绩",
+      "url": "https://www.morganstanley.com/about-us-ir/shareholder/3q2026.pdf#page=1"
+    },
+    {
+      "title": "Document",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128923000252/exhibit991firesidechat91323.htm"
+    }
+  ],
+  "timeline": [
+    [
+      "1980",
+      "在斯坦福大学取得博士学位。"
+    ],
+    [
+      "1986",
+      "离开哥伦比亚大学的教职，进入摩根士丹利量化交易部门。"
+    ],
+    [
+      "1988",
+      "在纽约创立 D. E. Shaw。"
+    ],
+    [
+      "2001",
+      "起 将更多精力转向计算生物化学研究。"
+    ],
+    [
+      "2002",
+      "成立独立研究机构，后任首席科学家。"
+    ]
+  ],
+  "works": [
+    [
+      "量化投资",
+      "围绕数据和计算组建跨学科投资研究团队。"
+    ],
+    [
+      "专用计算机",
+      "领导 Anton 系列设备研发，将专用计算平台用于科学研究。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "研究机构档案",
+      "title": "专用计算机 Anton 的演进",
+      "desc": "介绍计算研究团队为科学模拟研制的三代设备。",
+      "url": "https://www.deshawresearch.com/technology.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学博士，曾任教于哥伦比亚大学计算机科学系。",
+  "headline": "德劭集团创始人、D. E. Shaw Research 首席科学家",
+  "direct": 4
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "bill-elfers",
+  "name": "Bill Elfers",
+  "zh": "比尔·埃尔弗斯",
+  "role": "联合创始人，从早期风险投资机构 ARD 离开后发起专业合伙制基金。",
+  "org": "Greylock",
+  "orgZh": "格雷洛克创投",
+  "field": "早期投资",
+  "hub": "门洛帕克",
+  "summary": "埃尔弗斯在美国研究与发展公司 ARD 学习风险投资。1965 年，他与格雷戈里离开传统投资管理公司的组织方式，采用有限合伙形式成立 Greylock。出资人把钱交给合伙人，由后者长期陪伴尚未上市的公司。",
+  "oids": [
+    189
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Alumni Partners | Greylock",
+      "url": "https://greylock.com/team/alumni-partners/"
+    },
+    {
+      "title": "William Elfers ’41 | Princeton Alumni Weekly",
+      "url": "https://paw.princeton.edu/memorial/william-elfers-41"
+    },
+    {
+      "title": "William Elfers Obituary (2005) - San Francisco, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-elfers-obituary?id=26537785"
+    },
+    {
+      "title": "A $1 Billion Commitment to Day One | Greylock",
+      "url": "https://greylock.com/blog/announcing-greylock-17/"
+    },
+    {
+      "title": "Reid Hoffman | Greylock",
+      "url": "https://greylock.com/team/reid-hoffman/"
+    },
+    {
+      "title": "LinkedIn | Greylock",
+      "url": "https://greylock.com/portfolio/linkedin/"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "Microsoft to acquire LinkedIn",
+      "url": "https://news.linkedin.com/2016/microsoft-to-acquire-linkedin"
+    },
+    {
+      "title": "Intuit Names Jeff Weiner to Board of Directors",
+      "url": "https://investors.intuit.com/_assets/_85ab9fac85f2c84ae8711d96ca5b2870/intuit/news/2012-04-26_Intuit_Names_Jeff_Weiner_to_Board_of_779.pdf#page=1"
+    },
+    {
+      "title": "Welcome Sean White, Vice President of Technology Strategy",
+      "url": "https://blog.mozilla.org/en/mozilla/welcome-sean-white-vice-president-of-technology-strategy/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "Welcome, Jacob Andreou! | Greylock",
+      "url": "https://greylock.com/blog/welcome-jacob-andreou/"
+    },
+    {
+      "title": "Announcing Copilot leadership update - The Official Microsoft Blog",
+      "url": "https://blogs.microsoft.com/blog/2026/03/17/announcing-copilot-leadership-update/"
+    },
+    {
+      "title": "Sridhar Ramaswamy Named CEO of Snowflake",
+      "url": "https://www.snowflake.com/en/news/press-releases/sridhar-ramaswamy-named-chief-executive-officer-of-snowflake/"
+    },
+    {
+      "title": "Introducing Parallax: America's AI Energy Company | Greylock",
+      "url": "https://greylock.com/blog/introducing-parallax-the-ai-energy-company/"
+    }
+  ],
+  "timeline": [
+    [
+      "1941",
+      "普林斯顿大学毕业。"
+    ],
+    [
+      "早期",
+      "加入 ARD，开始从事风险投资。"
+    ],
+    [
+      "1965",
+      "在波士顿与丹·格雷戈里创办 Greylock。"
+    ],
+    [
+      "投资时期",
+      "主导对 Shipley Company、International Equipment Corporation 等企业的投资。"
+    ],
+    [
+      "2005",
+      "去世。"
+    ]
+  ],
+  "works": [
+    [
+      "基金组织",
+      "共同建立早期专业风险投资合伙企业，给科技创业和机构出资人之间增加一层长期管理。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "校友档案 · 普林斯顿大学",
+      "title": "William Elfers ’41",
+      "desc": "追溯 ARD、Greylock 和埃尔弗斯参与的教育与图书收藏项目。",
+      "url": "https://paw.princeton.edu/memorial/william-elfers-41",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "普林斯顿大学 1941 届。",
+  "headline": "Greylock 联合创始人",
+  "direct": 3,
+  "deceased": true
+}

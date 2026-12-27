@@ -1,0 +1,92 @@
+{
+  "slug": "john-s-toll",
+  "name": "John S. Toll",
+  "zh": "约翰·托尔",
+  "role": "早期校长、物理学家，推动学校从教学为主转向研究型大学。",
+  "org": "Stony Brook University",
+  "orgZh": "石溪大学",
+  "field": "高等教育",
+  "hub": "长岛",
+  "summary": "约翰·托尔从大学物理系主任转任石溪大学第二任校长。上任时该校约有 1,800 名学生，离任时约有 17,000 名。医学院、牙医学院、护理学院和公共事务等单位的设立，让学校能够同时培养科研人员与专业人才。",
+  "oids": [
+    98
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Past Presidents | Office of the President",
+      "url": "https://www.stonybrook.edu/pres/about/past.html"
+    },
+    {
+      "title": "John S. Toll, Chancellor, University System of Maryland",
+      "url": "https://msa.maryland.gov/msa/mdmanual/25univ/system/former/html/msa15833.html"
+    },
+    {
+      "title": "Stony Brook University History | From 1957 to Today",
+      "url": "https://www.stonybrook.edu/about/history/"
+    },
+    {
+      "title": "About - BNL History | BNL | Stony Brook University",
+      "url": "https://www.stonybrook.edu/bnl/about/"
+    },
+    {
+      "title": "Jim Simons, the Mathematician",
+      "url": "https://www.math.stonybrook.edu/sites/default/files/JimSimonstheMathematician.pdf#page=1"
+    },
+    {
+      "title": "Simons Foundation Announces Historic $500M Gift to Stony Brook University Endowment - SBU News",
+      "url": "https://news.stonybrook.edu/university/simons-foundation-announces-historic-500m-gift-to-stony-brook-university-endowment/"
+    },
+    {
+      "title": "西蒙斯基金会·人生和事业回顾",
+      "url": "https://www.simonsfoundation.org/news/remembering-the-life-and-careers-of-jim-simons/"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "Stony Brook University’s Patented Quantum Memory Technology Makes TIME’s Best Inventions Lis…",
+      "url": "https://news.stonybrook.edu/uncategorized/stony-brook-universitys-patented-quantum-memory-technology-makes-times-best-inventions-list-2/"
+    }
+  ],
+  "timeline": [
+    [
+      "1944",
+      "取得物理学学士学位。"
+    ],
+    [
+      "1953—1965",
+      "担任马里兰大学物理与天文学系主任。"
+    ],
+    [
+      "1965—1978",
+      "出任石溪大学校长，扩大研究与医学教育。"
+    ],
+    [
+      "1995—2004",
+      "担任华盛顿学院校长。"
+    ]
+  ],
+  "works": [
+    [
+      "校园扩建",
+      "在文理科和工程教育外增设卫生科学与社会服务相关学院，拓宽大学的学科范围。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "大学档案",
+      "title": "石溪大学历任校长",
+      "desc": "学校记录了托尔任内学生人数、专业学院和校园规模的变化。",
+      "url": "https://www.stonybrook.edu/pres/about/past.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "耶鲁大学物理学学士，后在普林斯顿大学接受物理学研究训练。",
+  "headline": "物理学家、石溪大学第二任校长",
+  "direct": 3,
+  "deceased": true
+}

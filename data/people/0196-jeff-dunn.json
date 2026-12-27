@@ -1,0 +1,98 @@
+{
+  "slug": "jeff-dunn",
+  "name": "Jeff Dunn",
+  "zh": "杰夫·邓恩",
+  "role": "2016 年接任 CEO，推动降价与渠道拓展，并在危机后处理退款。",
+  "org": "Juicero",
+  "orgZh": "Juicero",
+  "field": "消费硬件",
+  "hub": "旧金山",
+  "summary": "杰夫·邓恩长期经营饮料和生鲜食品业务。Juicero 请他接替创始人，希望把一台昂贵的联网机器推向更多销售渠道。价格下调后，消费者对专用机器必要性的质疑仍在，团队最终停止供货。他后来重新参与经营 Bolthouse Farms。",
+  "oids": [
+    268
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Juicero Appoints Jeff Dunn As CEO - BevNET.com",
+      "url": "https://www.bevnet.com/news/2016/juicero-appoints-jeff-dunn-ceo"
+    },
+    {
+      "title": "Amidst Accelerating Growth, Juicero Names Jeff Dunn Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/amidst-accelerating-growth-juicero-names-jeff-dunn-chief-executive-officer-300346142.html"
+    },
+    {
+      "title": "butterfly | Jeff Dunn",
+      "url": "https://www.bfly.com/team/jeff-dunn/"
+    },
+    {
+      "title": "Private equity firm to buy Bolthouse Farms from Campbell Soup | 2019-04-15 | Food Business News",
+      "url": "https://www.foodbusinessnews.net/articles/13620-private-equity-firm-to-buy-bolthouse-farms-from-campbell-soup"
+    },
+    {
+      "title": "High-Priced Juicing Startup Juicero Shutting Down - CBS San Francisco",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/juicing-startup-juicero-shutting-down/"
+    },
+    {
+      "title": "Juicero Closes, Seeks a Buyer as High-Priced Machine Falters (1)",
+      "url": "https://www.mysanantonio.com/business/article/Startup-Juicero-Shutters-Operations-and-Plans-to-12167531.php"
+    },
+    {
+      "title": "Interview: Juicero Founder Discusses Launch of Countertop Cold-Pressing System - BevNET.com",
+      "url": "https://www.bevnet.com/news/2016/interview-juicero-founder-discusses-launch-countertop-cold-pressing-system/"
+    },
+    {
+      "title": "Juicero Cuts Staff, Evans Steps Back - BevNET.com",
+      "url": "https://www.bevnet.com/news/2017/juicero-cuts-staff-evans-steps-back/"
+    },
+    {
+      "title": "Juicero Under Pressure After Internet Wringing - BevNET.com",
+      "url": "https://www.bevnet.com/news/2017/juicero-pressure-internet-wringing/"
+    },
+    {
+      "title": "Hardware Is Hard - So How Can Consumer Hardware Startups Succeed?",
+      "url": "https://www.cbinsights.com/research/report/hardware-startups-failure-success/"
+    }
+  ],
+  "timeline": [
+    [
+      "2000至2004",
+      "任可口可乐北美业务总裁。"
+    ],
+    [
+      "2008",
+      "开始领导果蔬及饮品公司 Bolthouse Farms。"
+    ],
+    [
+      "2016.10",
+      "被任命为 Juicero 首席执行官。"
+    ],
+    [
+      "2017",
+      "接手后的降价、退款和渠道调整未能阻止公司九月停业。"
+    ],
+    [
+      "2019",
+      "参与投资机构 Butterfly 从金宝汤回购 Bolthouse Farms 的交易。"
+    ]
+  ],
+  "works": [
+    [
+      "零售渠道",
+      "生鲜食品可通过现成门店反复销售，专用果蔬包却要求消费者先购买机器。两类商品触达用户的成本差异很大。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "经营者自述 · Butterfly",
+      "title": "重返 Bolthouse Farms",
+      "desc": "邓恩回忆公司并购与后来重新经营的过程。",
+      "url": "https://www.bfly.com/team/jeff-dunn/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Juicero 前首席执行官、食品行业经营者",
+  "direct": 6
+}

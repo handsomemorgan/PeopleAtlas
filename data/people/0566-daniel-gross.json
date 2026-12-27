@@ -1,0 +1,315 @@
+{
+  "slug": "daniel-gross",
+  "name": "Daniel Gross",
+  "zh": "丹尼尔·格罗斯",
+  "role": "联合创始人，负责早期组织与融资，2025 年 6 月离开。",
+  "org": "Safe Superintelligence",
+  "orgZh": "安全超级智能实验室",
+  "field": "人工智能",
+  "hub": "帕洛阿尔托／特拉维夫",
+  "summary": "格罗斯从个人搜索产品 Cue 起步，后来在苹果和 Y Combinator 接触工程管理与创业投资。他参与创办 Safe Superintelligence，负责早期经营和资金组织。离开后，他参与领导 Meta Compute，规划 AI 数据中心资源。",
+  "oids": [
+    92,
+    60,
+    16
+  ],
+  "other": [
+    "Meta",
+    "Y Combinator"
+  ],
+  "sources": [
+    {
+      "title": "Daniel Gross",
+      "url": "https://danielgross.com/"
+    },
+    {
+      "title": "Meta establishes 'Meta Compute,' plans multiple gigawatt-plus scale AI data centers - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-establishes-meta-compute-plans-multiple-gigawatt-plus-scale-ai-data-centers/"
+    },
+    {
+      "title": "Ilya Sutskever, OpenAI's former chief scientist, launches new AI company | TechCrunch",
+      "url": "https://techcrunch.com/2024/06/19/ilya-sutskever-openais-former-chief-scientist-launches-new-ai-company/"
+    },
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/"
+    },
+    {
+      "title": "Safe Superintelligence Inc.",
+      "url": "https://ssi.inc/updates"
+    },
+    {
+      "title": "Ilya Sutskever’s Safe Superintelligence Inc. and NVIDIA Announce Long-Term Strategic Partner…",
+      "url": "https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership"
+    },
+    {
+      "title": "多伦多大学｜伊利亚·苏茨克维获荣誉学位",
+      "url": "https://www.utoronto.ca/news/ilya-sutskever-leader-ai-and-its-responsible-development-receives-u-t-honorary-degree"
+    },
+    {
+      "title": "AI startup Safe Superintelligence to use Google's TPU chips for research - DCD",
+      "url": "https://www.datacenterdynamics.com/en/news/ai-startup-safe-superintelligence-to-use-googles-tpu-chips-for-research/"
+    },
+    {
+      "title": "OpenAI co-founder Ilya Sutskever’s Safe Superintelligence reportedly valued at $32B | TechCrunch",
+      "url": "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b/"
+    },
+    {
+      "title": "The Facebook Company Is Now Meta | Meta",
+      "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+    },
+    {
+      "title": "Introducing Home and Feeds on Facebook",
+      "url": "https://about.fb.com/news/2022/07/home-and-feeds-on-facebook/"
+    },
+    {
+      "title": "Introducing Muse: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+    },
+    {
+      "title": "A Note From Mark Zuckerberg",
+      "url": "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+    },
+    {
+      "title": "Sheryl Sandberg to exit Meta's board",
+      "url": "https://www.axios.com/2024/01/17/sheryl-sandberg-meta-facebook-board"
+    },
+    {
+      "title": "Yann LeCun confirms his new 'world model' startup, reportedly seeks $5B+ valuation | TechCrunch",
+      "url": "https://techcrunch.com/2025/12/19/yann-lecun-confirms-his-new-world-model-startup-reportedly-seeks-5b-valuation/"
+    },
+    {
+      "title": "Mark Zuckerberg, Founder, Chairman and Chief Executive Officer | Meta",
+      "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Christoph Lassner",
+      "url": "https://christophlassner.de/"
+    },
+    {
+      "title": "From Facebook to ∇. After 3 ½ amazing years at Facebook… | by Alexandre Lebrun | Nabla Techn…",
+      "url": "https://medium.com/nabla-technologies/from-facebook-to-e27cca68762a"
+    },
+    {
+      "title": "David Sze | Greylock",
+      "url": "https://greylock.com/team/david-sze/"
+    },
+    {
+      "title": "David Sze, ’88 BA, MBA | Yale University",
+      "url": "https://www.yale.edu/board-trustees/current-trustees/david-sze"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/guillaume-lample/"
+    },
+    {
+      "title": "LLaMA: Open and Efficient Foundation Language Models",
+      "url": "https://arxiv.org/abs/2302.13971"
+    },
+    {
+      "title": "AI Now Summit | Paris, May 28, 2026 | Mistral AI",
+      "url": "https://ainowsummit.com/speakers/timothee-lacroix/"
+    },
+    {
+      "title": "Facebook Announces Pricing of Initial Public Offering",
+      "url": "https://about.fb.com/news/2012/05/facebook-announces-pricing-of-initial-public-offering/"
+    },
+    {
+      "title": "Welcoming Instagram to Facebook",
+      "url": "https://about.fb.com/news/2012/09/welcoming-instagram-to-facebook/"
+    },
+    {
+      "title": "Ten years of FAIR: Advancing the state-of-the-art through open research",
+      "url": "https://ai.meta.com/blog/fair-10-year-anniversary-open-science-meta"
+    },
+    {
+      "title": "Meta - Facebook to Acquire Oculus",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-Oculus/default.aspx"
+    },
+    {
+      "title": "Facebook's $2 Billion Acquisition Of Oculus Closes, Now Official | TechCrunch",
+      "url": "https://techcrunch.com/2014/07/21/facebooks-acquisition-of-oculus-closes-now-official/"
+    },
+    {
+      "title": "Meta - Facebook to Acquire WhatsApp",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2014/Facebook-to-Acquire-WhatsApp/default.aspx"
+    },
+    {
+      "title": "Facebook Closes WhatsApp Acquisition, Jan Koum To Match Zuckerberg's $1 Annual Salary | Tech…",
+      "url": "https://techcrunch.com/2014/10/06/facebook-closes-whatsapp-acquisition/"
+    },
+    {
+      "title": "Meta - Meta Reports Third Quarter 2026 Results",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+    },
+    {
+      "title": "Gowalla Confirms It Will Shut Down As Founders and Team Members Join Facebook | TechCrunch",
+      "url": "https://techcrunch.com/2011/12/05/gowalla-acqhire/"
+    },
+    {
+      "title": "Meet the engineers: Scott Raymond | by AirbnbEng | The Airbnb Tech Blog | Medium",
+      "url": "https://medium.com/airbnb-engineering/meet-the-nerds-scott-raymond-bc9c7e74a7f6"
+    },
+    {
+      "title": "Paris Blockchain Week Summit",
+      "url": "https://www.parisblockchainweek.com/speakers-2024/marcus"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Facebook Secures $25M Investment",
+      "url": "https://about.fb.com/news/2006/04/facebook-secures-25m-investment-2/"
+    },
+    {
+      "title": "How YC Was Created With Jessica Livingston : YC Startup Library",
+      "url": "https://www.ycombinator.com/library/LX-how-yc-was-created-with-jessica-livingston"
+    },
+    {
+      "title": "Jessica Livingston Shares 9 Things She Learned From Founding YC | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/jessica-livingston-shares-9-things-she-learned-from-founding-yc"
+    },
+    {
+      "title": "People | Y Combinator",
+      "url": "https://www.ycombinator.com/people.html"
+    },
+    {
+      "title": "Welcome Home, Garry Tan | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-home-garry-tan"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes"
+    },
+    {
+      "title": "Sam Altman for President | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/sam-altman-for-president"
+    },
+    {
+      "title": "Michael Seibel's Legacy Continues at YC: Transition to Partner Emeritus | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/michael-seibel-partner-emeritus/"
+    },
+    {
+      "title": "Two New Partners: Kirsty Nathoo and Carolynn Levy | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-kirsty-nathoo-and-carolyn"
+    },
+    {
+      "title": "Announcing the Safe, a Replacement for Convertible Notes | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/announcing-the-safe-a-replacement-for-convertible-notes/"
+    },
+    {
+      "title": "Two New YC Partners: Justin Kan and Aaron Harris | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/two-new-yc-partners-justin-kan-and-aaron-harris/"
+    },
+    {
+      "title": "Twitch: A global community creating the future of live entertainment.",
+      "url": "https://www.ycombinator.com/companies/twitch"
+    },
+    {
+      "title": "Harj Taggar: YC Partner",
+      "url": "https://www.ycombinator.com/people/harj-taggar"
+    },
+    {
+      "title": "Razorpay (YC W15) Offers Stripe-Style Payments Focused Squarely On Indian E-Commerce Plays |…",
+      "url": "https://www.ycombinator.com/blog/razorpay-yc-w15-offers-stripe-style-payments-focused-squarely-on-indian-e-commerce-plays"
+    },
+    {
+      "title": "Razorpay: India's only full-stack financial solutions company for businesses.",
+      "url": "https://www.ycombinator.com/companies/razorpay"
+    },
+    {
+      "title": "Jobs at Rappi",
+      "url": "https://www.ycombinator.com/companies/rappi/jobs"
+    },
+    {
+      "title": "Welcome x 11 | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/welcome-x11"
+    },
+    {
+      "title": "Loopt (YC S05) acquired by Green Dot for $43.4M | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/loopt-yc-s05-acquired-by-green-dot-for-434m/"
+    },
+    {
+      "title": "Airbnb: Book accommodations around the world.",
+      "url": "https://www.ycombinator.com/companies/airbnb"
+    },
+    {
+      "title": "Startup School Week 4 Recap - Kat Mañalac and Gustaf Alströmer | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/"
+    },
+    {
+      "title": "YC’s $500,000 Standard Deal | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/ycs-500-000-standard-deal"
+    },
+    {
+      "title": "The Y Combinator Standard Deal",
+      "url": "https://www.ycombinator.com/deal/"
+    },
+    {
+      "title": "2026 Demo Day Dates | Y Combinator",
+      "url": "https://www.ycombinator.com/blog/2026-demo-days"
+    },
+    {
+      "title": "Beeper: One chat app to rule them all",
+      "url": "https://www.ycombinator.com/companies/beeper"
+    }
+  ],
+  "timeline": [
+    [
+      "2013",
+      "苹果收购其共同创办的搜索公司 Cue。"
+    ],
+    [
+      "此后",
+      "在 Y Combinator 担任合伙人并参与建立人工智能项目。"
+    ],
+    [
+      "2024",
+      "共同创办 SSI。"
+    ],
+    [
+      "2025.06",
+      "离开公司，苏茨克维随后接任 CEO。"
+    ],
+    [
+      "之后",
+      "在 Meta 从事计算资源管理。"
+    ]
+  ],
+  "works": [
+    [
+      "Cue",
+      "将个人信息分散在不同服务中的检索需求做成产品。"
+    ],
+    [
+      "早期投资",
+      "与纳特·弗里德曼等人共同投资技术创业团队。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人主页",
+      "title": "Daniel Gross 的职业与投资记录",
+      "desc": "本人列明 Cue、Y Combinator、SSI 和 Meta 等阶段的工作。",
+      "url": "https://danielgross.com/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "SSI 联合创始人、Meta 算力负责人",
+  "direct": 4
+}

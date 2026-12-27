@@ -1,0 +1,501 @@
+{
+  "slug": "joseph-park",
+  "name": "Joseph Park",
+  "zh": "约瑟夫·帕克",
+  "role": "联合创始人、首任 CEO，主导早期市场扩张，2000 年转任董事长。",
+  "org": "Kozmo.com",
+  "orgZh": "科兹莫即时配送",
+  "field": "即时零售",
+  "hub": "纽约",
+  "summary": "帕克从高盛企业融资部门出来，第一次创业就要同时解决采购、仓库和一小时配送。扩张到十个市场后，他把日常管理交给财务负责人。后来在亚马逊，他面对的是另一种问题，商家愿不愿意花钱让用户发现自己的商品。",
+  "oids": [
+    350,
+    82,
+    124,
+    58,
+    342
+  ],
+  "other": [
+    "Amazon",
+    "Goldman Sachs",
+    "New York University",
+    "Harvard University"
+  ],
+  "sources": [
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Kozmo.com Reshuffles Top Management - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-jul-20-fi-55662-story.html"
+    },
+    {
+      "title": "Kozmo.com Cancels IPO - TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/kozmocom-cancels-ipo-1046789"
+    },
+    {
+      "title": "亚马逊 · 2001 年一季度业绩及对 Kozmo 的投资说明",
+      "url": "https://press.aboutamazon.com/2001/4/amazon-com-releases-2001-first-quarter-results-net-sales-up-22-strong-sales-in-electronics-and-international-gross-profit-up-43"
+    },
+    {
+      "title": "Kozmo Delivers Last Rites | WIRED",
+      "url": "https://www.wired.com/2001/04/kozmo-delivers-last-rites/"
+    },
+    {
+      "title": "Kozmo.com lays off workers, seeks to widen business – Computerworld",
+      "url": "https://www.computerworld.com/article/1370258/kozmo-com-lays-off-workers-seeks-to-widen-business.html"
+    },
+    {
+      "title": "The Social Web Will Help Protect Us From Another Dot-Com Fizzle | TechCrunch",
+      "url": "https://techcrunch.com/2013/03/24/the-social-web-will-help-protect-us-from-another-dot-com-fizzle/"
+    },
+    {
+      "title": "星巴克 · 季报中的 Kozmo 归还点与联合营销协议",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000829224/73443ac5-2ed8-4f5d-baef-021ff2ab233a.pdf#page=15"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    },
+    {
+      "title": "In a Paradigm Shift, Goldman Sachs Decides to Go Public | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1999-ipo"
+    },
+    {
+      "title": "Commemorating the 25th Anniversary of Our IPO | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/ipo-anniversary"
+    },
+    {
+      "title": "Landmark IPO Helps an American Retailing Icon Achieve the Next Level of Growth | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1906-sears-roebuck-ipo.html"
+    },
+    {
+      "title": "Goldman Sachs Announces It Will Become a Bank Holding Company | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2008-bank-holding-company"
+    },
+    {
+      "title": "Marcus by Goldman Sachs Leverages Technology and Legacy of Financial Expertise in Dynamic Co…",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2016-marcus.html"
+    },
+    {
+      "title": "高盛管理委员会履历",
+      "url": "https://www.goldmansachs.com/our-firm/our-people-and-leadership/leadership/management-committee/david-solomon"
+    },
+    {
+      "title": "高盛大事记·首席执行官任命",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/2018-solomon-ceo.html"
+    },
+    {
+      "title": "集团首席执行官任命公告",
+      "url": "https://www.lseg.com/en/media-centre/press-releases/2018/london-stock-exchange-group-appoints-david-schwimmer-chief-executive-officer"
+    },
+    {
+      "title": "LAU Chi Ping (Martin Lau) - Tencent",
+      "url": "https://www.tencent.com/zh-cn/team/lau-chi-ping-martin-lau/"
+    },
+    {
+      "title": "Pablo Salame - Citadel",
+      "url": "https://www.citadel.com/who-we-are/leadership/pablo-salame/"
+    },
+    {
+      "title": "LSEG Investor Update - 12 June 2017",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/events/presentation/lseg-investor-event-update-presentation-12jun2017.pdf#page=78"
+    },
+    {
+      "title": "Announcement Regarding Changes of Representative Directors | Media Room",
+      "url": "https://global.rakuten.com/corp/news/press/2013/1219_04.html"
+    },
+    {
+      "title": "James Mitchell - Tencent",
+      "url": "https://www.tencent.com/team/james-mitchell/"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Berkshire Hathaway to Invest $5 Billion in Goldman Sachs | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2008/berkshire-hathaway-invest"
+    },
+    {
+      "title": "Goldman Sachs Announces Agreement to Transition Apple Card Program to Chase | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/goldman-sachs-announces-agreement-to-transition-apple-card-program-to-chase/"
+    },
+    {
+      "title": "Goldman Sachs Reports 2026 Third Quarter Earnings Per Common Share of $17.01 and Annualized…",
+      "url": "https://www.goldmansachs.com/pressroom/press-releases/2026/2026-10-13-q3-results"
+    },
+    {
+      "title": "A New Partner Joins the Family Business | Goldman Sachs",
+      "url": "https://www.goldmansachs.com/our-firm/history/moments/1882-samuel-sachs"
+    },
+    {
+      "title": "About Us | NYU Bulletins",
+      "url": "https://bulletins.nyu.edu/nyu/about/"
+    },
+    {
+      "title": "History of Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/dynamic/about/history-of-courant/"
+    },
+    {
+      "title": "Biography of Richard Courant | NYU Courant",
+      "url": "https://courant.nyu.edu/about/courant_bio.html"
+    },
+    {
+      "title": "Overview | NYU Center for Data Science",
+      "url": "https://cds.nyu.edu/overview/"
+    },
+    {
+      "title": "纽约大学｜2026 年 9 月杨立昆讲者简历",
+      "url": "https://courant.nyu.edu/ai/events/919/"
+    },
+    {
+      "title": "AI Pioneer Yann LeCun Will Address the Class of 2026 at the NYU",
+      "url": "https://engineering.nyu.edu/news/ai-pioneer-yann-lecun-will-address-class-2026-nyu-tandon-commencement"
+    },
+    {
+      "title": "About Us",
+      "url": "https://bulletins.nyu.edu/nyu/about/about.pdf#page=1"
+    },
+    {
+      "title": "Preet Bharara to join NYU Law | NYU School of Law",
+      "url": "https://www.law.nyu.edu/news/Preet-Bharara-distinguished-scholar-criminal-justice-national-security-financial-crime"
+    },
+    {
+      "title": "Ernst Malmsten, Kajsa Leander | Internet | The Guardian",
+      "url": "https://www.theguardian.com/business/1999/oct/05/netrich.internet19"
+    },
+    {
+      "title": "Zexiang LI 李 澤 湘 | DEPARTMENT OF ELECTRONIC & COMPUTER ENGINEERING",
+      "url": "https://ece.hkust.edu.hk/eezxli"
+    },
+    {
+      "title": "Scott D. Hoffman - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/scott-hoffman-two-sigma-impact/791517"
+    },
+    {
+      "title": "Robert Greifeld Named President and CEO of NASDAQ | Nasdaq, Inc.",
+      "url": "https://ir.nasdaq.com/node/58571"
+    },
+    {
+      "title": "Charlie Scharf Biography – Chairman and Chief Executive Officer – Wells Fargo",
+      "url": "https://www.wellsfargo.com/about/corporate/governance/scharf/"
+    },
+    {
+      "title": "Yann LeCun has been awarded Queen Elizabeth Prize for Engineering | The NYU AI Institute",
+      "url": "https://aiinstitute.nyu.edu/news/yann-lecun-has-been-awarded-queen-elizabeth-prize-for-engineering"
+    },
+    {
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead i…",
+      "url": "https://aiinstitute.nyu.edu/news/nyu-launches-faculty-led-artificial-intelligence-institute"
+    },
+    {
+      "title": "YONG KANG | Asphalt Green",
+      "url": "https://www.asphaltgreen.org/people/yong-kang/"
+    },
+    {
+      "title": "Timeline - NYU Stern",
+      "url": "https://www.stern.nyu.edu/experience-stern/fast-facts/timeline"
+    },
+    {
+      "title": "The history of Harvard University",
+      "url": "https://www.harvard.edu/about/history/"
+    },
+    {
+      "title": "History timeline - Harvard University",
+      "url": "https://www.harvard.edu/about/history/timeline/"
+    },
+    {
+      "title": "History of Harvard Medicine | Medical Education",
+      "url": "https://medstudenthandbook.hms.harvard.edu/history-harvard-medicine"
+    },
+    {
+      "title": "These Entrepreneurs Take a Pragmatic Approach to Solving Social Problems | Working Knowledge",
+      "url": "https://www.library.hbs.edu/working-knowledge/these-entrepreneurs-take-a-pragmatic-approach-to-solving-social-problems"
+    },
+    {
+      "title": "Facebook, 10 years after — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2014/02/facebook-10-years-after/"
+    },
+    {
+      "title": "History of the Presidency - Harvard University",
+      "url": "https://www.harvard.edu/president/history/"
+    },
+    {
+      "title": "Biography - Harvard University President",
+      "url": "https://www.harvard.edu/president/biography/"
+    },
+    {
+      "title": "Gates recalls Harvard past, sees problem-solving future — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2018/04/gates-recalls-harvard-past-sees-problem-solving-future/"
+    },
+    {
+      "title": "Two appointed to HMC Board of Directors — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/newsplus/two-appointed-to-hmc-board-of-directors/"
+    },
+    {
+      "title": "Commencement | Preet Bharara | Pace University New York",
+      "url": "https://www.pace.edu/law/academics/registrar/commencement/preet-bharara"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Paul A. Volcker - FEDERAL RESERVE BANK of NEW YORK",
+      "url": "https://www.newyorkfed.org/aboutthefed/PVolckerbio"
+    },
+    {
+      "title": "John Connaughton | Bain Capital",
+      "url": "https://www.baincapital.com/people/john-connaughton"
+    },
+    {
+      "title": "Jonathan S. Lavine | Bain Capital",
+      "url": "https://www.baincapital.com/people/jonathan-s-lavine"
+    },
+    {
+      "title": "274 — Congressional Directory",
+      "url": "https://www.govinfo.gov/content/pkg/CDIR-2022-10-26/pdf/CDIR-2022-10-26-UT.pdf#page=1"
+    },
+    {
+      "title": "Johnson, Abigail | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/culture-magazines/johnson-abigail"
+    },
+    {
+      "title": "Edward C. Johnson II",
+      "url": "https://en.wikipedia.org/wiki/Edward_C._Johnson_II"
+    },
+    {
+      "title": "EDWARD C. JOHNSON 3RD",
+      "url": "https://fiasi.org/wp-content/uploads/2024/09/2016-Hall-of-Fame-Journal.pdf#page=4"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "William Biggerstaff Obituary (2010) - Portola Valley, CA - San Francisco Chronicle",
+      "url": "https://www.legacy.com/us/obituaries/sfgate/name/william-biggerstaff-obituary?id=8126883"
+    },
+    {
+      "title": "Robert C. Merton | MIT Sloan",
+      "url": "https://mitsloan.mit.edu/faculty/directory/robert-c-merton"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Andre Street - Executive Bio, Work History, and Contacts - Equilar ExecAtlas",
+      "url": "https://people.equilar.com/bio/person/andre-street-stoneco-ltd/28469501"
+    },
+    {
+      "title": "Pedro Moreira Salles | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/pedro-moreira-salles"
+    },
+    {
+      "title": "Meet the Moderna Team",
+      "url": "https://www.modernatx.com/about-us/leadership"
+    },
+    {
+      "title": "Derrick Rossi, the stem cell scientist who co-founded Moderna, receives honorary degree | Un…",
+      "url": "https://www.utoronto.ca/news/derrick-rossi-stem-cell-scientist-who-co-founded-moderna-receives-honorary-degree"
+    },
+    {
+      "title": "Who was the first woman to graduate from Harvard College? - Ask an Archivist",
+      "url": "https://askarc.hul.harvard.edu/faq/367683"
+    },
+    {
+      "title": "Garber to lead Harvard beyond 2026-27 academic year — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2025/12/garber-to-lead-harvard-beyond-2026-27-academic-year/"
+    },
+    {
+      "title": "Drew Faust | Department of History",
+      "url": "https://history.fas.harvard.edu/people/drew-faust"
+    },
+    {
+      "title": "Where is the John Harvard Statue? - Ask a Librarian",
+      "url": "https://ask.library.harvard.edu/faq/81910"
+    },
+    {
+      "title": "Lenk - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/news/lenk-2/"
+    },
+    {
+      "title": "LA500 2022: Dan Hart - Los Angeles Business Journal",
+      "url": "https://labusinessjournal.com/special-editions/la500/2022-la500/manufacturing-2022/la500-2022-dan-hart/"
+    },
+    {
+      "title": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312516551530/d151116dex991.htm"
+    },
+    {
+      "title": "Mission North Star as Satyam&#8217;s road map",
+      "url": "https://www.livemint.com/Industry/OIIFKHMxBxwn5ASxvmjkgK/Mission-North-Star-as-Satyam8217s-road-map.html"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在高盛企业融资部门任分析师。"
+    ],
+    [
+      "1997",
+      "与 Yong Kang 筹建 Kozmo，负责公司战略和融资。"
+    ],
+    [
+      "1999",
+      "亚马逊购入 Kozmo 优先股。"
+    ],
+    [
+      "2000.07",
+      "从 CEO 转任董事长，同年公司撤回上市计划。"
+    ],
+    [
+      "此后",
+      "在亚马逊参与开创广告业务，负责新产品开发。"
+    ],
+    [
+      "2013",
+      "将自己担任 CEO 的时尚电商 Bluefly 出售给私募机构，随后担任 Forever 21 全球电商副总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "Kozmo",
+      "以市内仓储和短途配送承接小额即时消费订单。"
+    ],
+    [
+      "零售广告",
+      "帮助亚马逊把购买意图转化为商家的推广机会。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "职业履历",
+      "title": "从一小时配送到零售广告",
+      "desc": "General Assembly 整理的创业、亚马逊与时尚零售经历。",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "纽约大学文学学士，哈佛商学院工商管理硕士。",
+  "focus": "即时零售、广告、服装电商",
+  "headline": "Kozmo 联合创始人、Bluefly 原 CEO",
+  "direct": 4
+}

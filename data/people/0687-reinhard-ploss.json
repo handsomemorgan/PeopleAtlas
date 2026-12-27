@@ -1,0 +1,103 @@
+{
+  "slug": "reinhard-ploss",
+  "name": "Reinhard Ploss",
+  "zh": "赖因哈德·普洛斯",
+  "role": "前 CEO，任内推动汽车和功率器件扩张并完成赛普拉斯交易。",
+  "org": "Infineon",
+  "orgZh": "英飞凌科技",
+  "field": "功率与汽车芯片",
+  "hub": "诺伊比贝格",
+  "summary": "普洛斯的起点是慕尼黑芯片厂的一线工艺。接掌英飞凌后，他领导的业务已经从功率器件延伸到车用微控制器和安全芯片。收购赛普拉斯又带来无线连接与嵌入式系统能力，扩大了公司在汽车与物联网市场的产品组合。",
+  "oids": [
+    224
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "CV Reinhard Ploss",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/press/press-releases/business-financial-press/cv-ploss-2021-en.pdf#page=1"
+    },
+    {
+      "title": "Profile Dr. Reinhard Ploss | Deutsche Telekom",
+      "url": "https://www.telekom.com/en/about-us/corporate-governance/supervisory-board/profile-dr-reinhard-ploss"
+    },
+    {
+      "title": "英飞凌 · 完成收购赛普拉斯",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/infineon-cypress-acquisition-complete-news-v01-00-en.pdf#page=1"
+    },
+    {
+      "title": "英飞凌 · CEO 交接与监事会决议",
+      "url": "https://www.infineon.com/press-release/2021/infxx202111-022"
+    },
+    {
+      "title": "Infineon - Debt Issuance Program - Draft Base Prospectus",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/presentations/2024/infineon-dip-2024-base-prospectus-approved-287-february-2024-29.pdf#page=32"
+    },
+    {
+      "title": "Infineon share | Infineon Technologies",
+      "url": "https://www.infineon.com/about/investor/infineon-share"
+    },
+    {
+      "title": "INFINEON TECHNOLOGIES ANNUAL REPORT 2014",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/annual-reports/archive/infineon-annual-report-report-v13-00-en.pdf#page=259"
+    },
+    {
+      "title": "英飞凌 · 2026 财年业绩",
+      "url": "https://www.infineon.com/press-release/2026/infpr202611-025"
+    }
+  ],
+  "timeline": [
+    [
+      "1986",
+      "在慕尼黑晶圆厂任工艺工程师。"
+    ],
+    [
+      "1993",
+      "负责奥地利菲拉赫芯片厂的技术工作。"
+    ],
+    [
+      "1996",
+      "开始领导功率半导体业务。"
+    ],
+    [
+      "2000",
+      "出任汽车、工业及多元市场业务负责人。"
+    ],
+    [
+      "2007",
+      "进入管理委员会。"
+    ],
+    [
+      "2012",
+      "接任英飞凌 CEO。"
+    ],
+    [
+      "2020",
+      "完成对赛普拉斯的收购。"
+    ],
+    [
+      "2022.04",
+      "向哈内贝克交棒。"
+    ]
+  ],
+  "works": [
+    [
+      "车用芯片",
+      "把功率转换、控制和联网器件组合起来，面向电动车等需要多类芯片的应用。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 交易公告",
+      "title": "Infineon completes acquisition of Cypress",
+      "desc": "阅读普洛斯对连接技术、微控制器与功率器件协同的说明。",
+      "url": "https://www.infineon.com/assets/row/public/documents/corporate/investors/infineon-cypress-acquisition-complete-news-v01-00-en.pdf#page=1",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "慕尼黑工业大学工艺工程专业，1990 年获工程博士学位。",
+  "headline": "英飞凌前首席执行官",
+  "direct": 4
+}

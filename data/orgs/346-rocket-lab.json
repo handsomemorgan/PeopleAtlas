@@ -1,0 +1,181 @@
+{
+  "id": 346,
+  "name": "Rocket Lab",
+  "zh": "火箭实验室",
+  "other": [],
+  "hub": "pacific",
+  "city": "奥克兰 · 长滩",
+  "field": "商业航天",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "把小卫星的发射时间表卖给客户",
+  "story": "小卫星可以搭大型火箭的便车，却不一定能自由挑选时间和轨道。Rocket Lab 用小型专用火箭提供另一种选择。在 Electron 形成发射记录后，公司又向卫星系统和更大运力延伸。新火箭仍要经历独立验证，首飞时间与现役火箭的发射次数应当分开看。",
+  "refs": [
+    {
+      "title": "Rocket Lab Celebrates Rich Ten-Year History | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/"
+    },
+    {
+      "title": "Rocket Lab successfully reaches orbit and deploys payloads | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/"
+    },
+    {
+      "title": "ROCKET LAB PRESS KIT",
+      "url": "https://rocketlabcorp.com/assets/Uploads/Its-Business-Time-Press-Kit6.pdf#page=5"
+    },
+    {
+      "title": "Rocket Lab Completes Merger with Vector Acquisition Corporation to Become Publicly Traded En…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-merger-vector-acquisition-corporation"
+    },
+    {
+      "title": "Rocket Lab appoints Adam Spice as Chief Financial Officer | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/"
+    },
+    {
+      "title": "Form 10-K/A for Rocket LAB USA INC filed 04/30/2025",
+      "url": "https://investors.rocketlabcorp.com/static-files/4d074799-ba33-4605-8048-18af0223ace6#page=4"
+    },
+    {
+      "title": "Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing | Wed, 10…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-provides-update-neutron-development-and-adjusts"
+    },
+    {
+      "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone | Ro…",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone/"
+    },
+    {
+      "title": "Our Team | Rocket Lab",
+      "url": "https://rocketlabcorp.com/about/team/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度 10-Q 报告",
+      "url": "https://investors.rocketlabcorp.com/static-files/e7184018-2d30-4ec7-afed-7ed8659bd281#page=38"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "Rocket Lab · 2026 年第三季度业绩与发射合同",
+      "url": "https://investors.rocketlabcorp.com/node/13486/pdf#page=1"
+    },
+    {
+      "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 | Mon, 1…",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/mission-success-rocket-lab-launches-102nd-electron-mission-and"
+    },
+    {
+      "title": "Rocket Lab USA Poised to Change the Space Industry | Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-usa-poised-to-change-the-space-industry/"
+    }
+  ],
+  "links": [
+    160,
+    343,
+    175,
+    314,
+    236,
+    327,
+    358
+  ],
+  "metric": "2026 年 12 月 · Electron 累计完成第 102 次发射",
+  "cast": [
+    {
+      "slug": "peter-beck",
+      "kind": "*",
+      "role": "创始人兼 CEO，组织新西兰发射场和 Electron 平台建设，并推动公司进入卫星系统业务。"
+    },
+    {
+      "slug": "adam-spice",
+      "kind": "+",
+      "role": "担任首席财务官，负责发射业务扩张、资本市场和新火箭开发阶段的财务安排。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006",
+      "text": "彼得·贝克在新西兰创办 Rocket Lab。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "团队发射 Ātea-1 探空火箭，检验早期推进与飞行技术。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2013.07",
+      "text": "彼得·贝克担任总裁兼 CEO。此后公司在 Electron 上采用 3D 打印火箭发动机、电动泵和碳复合材料贮箱。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2018.01.21",
+      "text": "Electron 首次成功入轨，并搭载商业卫星。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2018.05",
+      "text": "亚当·斯派斯从芯片公司 MaxLinear 转任首席财务官。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "收购航天器部件制造商 Sinclair Interplanetary，进入空间系统市场，收入来源开始超出发射服务。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "与 Vector Acquisition 完成合并，以 RKLB 为代码进入纳斯达克。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2022.07.04",
+      "text": "月球版 Photon 完成轨道机动，释放 NASA 的 CAPSTONE 探测器，展示从发射到深空转移的整套能力。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2026.10.14",
+      "text": "公司更新中型火箭 Neutron 研制计划，将首次发射的预期时间调整至 2027 年。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2026.11.09",
+      "text": "披露第三季度营业收入约 2.68 亿美元，同比增长 73%。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.11.14",
+      "text": "公司宣布 Electron 完成第 100 次发射任务。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "Electron 完成当年第 23 次发射，累计达到 102 次。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

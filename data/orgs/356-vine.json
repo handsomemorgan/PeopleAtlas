@@ -1,0 +1,130 @@
+{
+  "id": 356,
+  "name": "Vine",
+  "zh": "六秒视频 Vine",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "短视频",
+  "state": "停运",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "视频只留六秒，创作者要留下多久",
+  "story": "Vine 的相机在按住时录制，松手就停。用户可以把几个镜头剪进六秒，让结尾与开头恰好接上。循环格式催生了一批新演员和剪辑手法，他们也开始把观众带去其他平台。创始团队先后离开，Twitter 决定关闭公共频道，把拍摄功能短暂保留为一台独立相机。",
+  "refs": [
+    {
+      "title": "Vine (service) | Communication and Mass Media | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/communication-and-mass-media/vine-service/"
+    },
+    {
+      "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+      "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+    },
+    {
+      "title": "Vine: A new way to share video",
+      "url": "https://blog.x.com/en/company/vine-a-new-way-to-share-video"
+    },
+    {
+      "title": "Vine Update. Community and Creators, | by Vine | Medium",
+      "url": "https://medium.com/%40vine/vine-update-59426a5adfab"
+    },
+    {
+      "title": "Vine stars mourn the app that brought them their six seconds of fame | Vine | The Guardian",
+      "url": "https://www.theguardian.com/technology/2016/oct/28/vine-stars-fame-app-shut-down-twitter"
+    },
+    {
+      "title": "Vine shuts off sharing, launches Vine Camera | TechCrunch",
+      "url": "https://techcrunch.com/2017/01/17/download-vine-camera/"
+    },
+    {
+      "title": "The Vine Camera & Archive. Thank you to the hundreds of millions… | by Vine | Medium",
+      "url": "https://medium.com/%40vine/the-vine-camera-archive-d58d65b05024"
+    },
+    {
+      "title": "Colin Kroll, Co-Founder of Vine and HQ Trivia, Found Dead",
+      "url": "https://time.com/5481002/colin-kroll-vine-hq-trivia-found-dead/"
+    },
+    {
+      "title": "HQ Trivia: the gameshow app that's an online smash | Apps | The Guardian",
+      "url": "https://www.theguardian.com/technology/2018/may/04/name-gameshow-app-thats-an-online-smash-hq-trivia"
+    }
+  ],
+  "links": [
+    164,
+    105,
+    55
+  ],
+  "metric": "2013 年 1 月 · 首发视频最长 6 秒",
+  "cast": [
+    {
+      "slug": "dom-hofmann",
+      "kind": "^",
+      "role": "共同创办 Vine，参与最早的剪辑交互与短循环视频产品。"
+    },
+    {
+      "slug": "colin-kroll",
+      "kind": "!",
+      "role": "联合创始人，参与创建短视频应用和工程团队，后来与尤苏波夫再次创业。"
+    },
+    {
+      "slug": "rus-yusupov",
+      "kind": "^",
+      "role": "联合创始人，参与视觉与产品设计，2015 年离开 Twitter。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012.06",
+      "text": "霍夫曼、克罗尔和尤苏波夫开始开发快速拼接视频片段的手机工具。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "产品正式公开前被 Twitter 买下，原团队继续开发应用。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "2013.01.24",
+      "text": "Twitter 介绍 Vine，iPhone 与 iPod touch 用户可以发布不超过六秒的循环视频。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "霍夫曼与克罗尔先后离开 Twitter，三名创始人中只剩尤苏波夫继续任职。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015.10",
+      "text": "Twitter 裁员期间，最后一位仍在公司的联合创始人尤苏波夫离任。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2016.10",
+      "text": "团队宣布将停止原有服务。已有创作者把内容与商业合作扩展到其他视频平台。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2017.01.17",
+      "text": "原应用关闭站内分享、评论、点赞和转发，Vine Camera 保留拍摄功能，用户仍可保存视频。",
+      "refs": [
+        6,
+        7
+      ]
+    }
+  ]
+}

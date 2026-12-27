@@ -1,0 +1,113 @@
+{
+  "slug": "nir-bar-dea",
+  "name": "Nir Bar Dea",
+  "zh": "尼尔·巴尔迪亚",
+  "role": "负责机构运营与管理层交接，后出任 CEO，组织投资委员会以外的公司决策。",
+  "org": "Bridgewater Associates",
+  "orgZh": "桥水基金",
+  "field": "宏观投资",
+  "hub": "韦斯特波特",
+  "summary": "巴尔迪亚先在桥水参与管理研究、技术和投资业务，后来接手整个机构的运营。达利欧逐步移交管理权时，团队要把原先围绕创始人的许多决定交给不同委员会，保留投资研究与日常经营之间的分工。",
+  "oids": [
+    37
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Nir Bar Dea — Bridgewater Associates",
+      "url": "https://www.bridgewater.com/people/nir-bar-dea"
+    },
+    {
+      "title": "Nir Bar Dea Named to Fortune’s “40 Under 40” List — Bridgewater Associates",
+      "url": "https://www.bridgewater.com/people/nir-bar-dea-named-to-fortune-40-under-40-list"
+    },
+    {
+      "title": "Bridgewater’s New Leadership",
+      "url": "https://www.bridgewater.com/people/bridgewaters-new-leadership"
+    },
+    {
+      "title": "Our Founder",
+      "url": "https://www.bridgewater.com/our-founder"
+    },
+    {
+      "title": "Bridgewater’s Completed Transition",
+      "url": "https://www.bridgewater.com/people/bridgewaters-completed-transition"
+    },
+    {
+      "title": "The All Weather Story",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    },
+    {
+      "title": "Bridgewater founder Ray Dalio sells remaining stake in hedge fund, letter says By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/bridgewater-founder-ray-dalio-sells-remaining-stake-in-hedge-fund-letter-says-4164626"
+    },
+    {
+      "title": "People — Bridgewater Associates",
+      "url": "https://www.bridgewater.com/people"
+    },
+    {
+      "title": "providing attractive, relatively stable returns. The strategy was and is passive: in other w…",
+      "url": "https://www.bridgewater.com/resources/all-weather-story.pdf#page=3"
+    },
+    {
+      "title": "LEADERS · 桥水的两大投资策略与组织发展",
+      "url": "https://www.leadersmag.com/issues/2010.3_Jul/PDFs/Bridgewater-Associates-Principles-An-Interview-with-Ray-Dalio.pdf#page=1"
+    },
+    {
+      "title": "ALLW: State Street® Bridgewater® All Weather® ETF",
+      "url": "https://www.ssga.com/us/en/institutional/etfs/state-street-bridgewater-all-weather-etf-allw"
+    },
+    {
+      "title": "Bridgewater’s Greg Jensen Calls for Regulating AI Firms Like Systemically Important Banks",
+      "url": "https://www.bridgewater.com/bridgewaters-greg-jensen-calls-for-regulating-ai-firms-like-systemically-important-banks"
+    }
+  ],
+  "timeline": [
+    [
+      "2014",
+      "在联合国大会期间为以色列常驻联合国代表提供建议、撰写演讲稿。"
+    ],
+    [
+      "2015",
+      "加入桥水。"
+    ],
+    [
+      "2021",
+      "升任副 CEO，参与创始人交接和管理制度调整。"
+    ],
+    [
+      "2022",
+      "开始担任桥水 CEO，初期与另一位负责人共同管理。"
+    ]
+  ],
+  "works": [
+    [
+      "投资研究团队",
+      "在担任投资部门联席负责人期间，参与管理超过 500 人的团队，协调研究与技术开发。"
+    ],
+    [
+      "管理交接",
+      "参与建立分管战略和经营工作的决策委员会。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · 桥水",
+      "title": "投资研究团队怎样工作",
+      "desc": "巴尔迪亚谈投资分析、技术开发和团队管理为什么需要相互配合。",
+      "url": "https://www.bridgewater.com/people/nir-bar-dea-named-to-fortune-40-under-40-list",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "桥水首席执行官",
+  "direct": 3,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nir_Bar_Dea_at_World_Economic_Forum_Annual_Meeting_2025.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "World Economic Forum"
+  },
+  "pic": "portraits/nir-bar-dea.png"
+}

@@ -1,0 +1,174 @@
+{
+  "id": 109,
+  "name": "Spotify",
+  "zh": "声田",
+  "other": [],
+  "hub": "europe",
+  "city": "斯德哥尔摩",
+  "field": "音频平台",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让合法播放比下载文件更方便",
+  "story": "埃克与洛伦特松发现，用户希望立刻听到歌曲，唱片公司却要控制版权和结算。Spotify 通过授权曲库、低延迟播放和广告支持的免费服务吸引听众，再以离线播放等权益促成订阅。播客和有声书扩大了同一个账号里的收听内容。",
+  "refs": [
+    {
+      "title": "Spotify — Spotify: A Visual History",
+      "url": "https://newsroom.spotify.com/spotify-timeline/"
+    },
+    {
+      "title": "Spotify — About Spotify",
+      "url": "https://newsroom.spotify.com/company-info/"
+    },
+    {
+      "title": "Spotify - Governance",
+      "url": "https://investors.spotify.com/governance/"
+    },
+    {
+      "title": "Spotify Announces Leadership Evolution: Daniel Ek to Become Executive Chairman, Alex Norströ…",
+      "url": "https://newsroom.spotify.com/2025-09-30/spotify-announcement-daniel-ek-executive-chairman/"
+    },
+    {
+      "title": "Daniel Ek, Spotify - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+    },
+    {
+      "title": "Lunch with the FT: Daniel Ek",
+      "url": "https://www.euro2day.gr/ftcom_en/article-ft-en/1139430/lunch-with-the-ft-daniel-ek.html"
+    },
+    {
+      "title": "Spotify投资档案",
+      "url": "https://www.accel.com/companies/spotify"
+    },
+    {
+      "title": "Audio-First — Spotify",
+      "url": "https://newsroom.spotify.com/2019-02-06/audio-first/"
+    },
+    {
+      "title": "With Audiobooks Launching in the U.S. Today, Spotify Is the Home for All the Audio You Love…",
+      "url": "https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/"
+    },
+    {
+      "title": "Spotify Reports Third Quarter 2026 Earnings — Spotify",
+      "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
+    }
+  ],
+  "links": [
+    110,
+    111,
+    103,
+    313,
+    303,
+    247,
+    354
+  ],
+  "metric": "2018 年 · 在纽约直接上市",
+  "cast": [
+    {
+      "slug": "daniel-ek",
+      "kind": "*",
+      "role": "联合创始人、执行董事长，推动唱片授权、免费增值模式和国际扩张。"
+    },
+    {
+      "slug": "martin-lorentzon",
+      "kind": "*",
+      "role": "联合创始人，带来广告技术、早期资金和公司治理经验。"
+    },
+    {
+      "slug": "gustav-soderstrom",
+      "kind": "*",
+      "role": "长期领导产品与技术，2026 年成为联席 CEO。"
+    },
+    {
+      "slug": "alex-norstrom",
+      "kind": "*",
+      "role": "负责订阅、业务增长和商业合作，2026 年成为联席 CEO。"
+    },
+    {
+      "slug": "ludvig-strigeus",
+      "kind": "+",
+      "role": "参与早期播放器与高效分发技术开发，曾独立编写 µTorrent。"
+    },
+    {
+      "slug": "sonali-de-rycker",
+      "kind": "?",
+      "role": "作为 Accel 合伙人参与早期投资，支持欧洲流媒体公司发展。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006.04",
+      "text": "埃克和洛伦特松在斯德哥尔摩创办 Spotify。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2008.10",
+      "text": "在欧洲多个国家正式上线，提供免费与付费模式。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2011.07",
+      "text": "进入美国，扩大厂牌合作和听众规模。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.09",
+      "text": "推出自助广告平台 Ad Studio，让品牌可以直接制作和投放音频广告。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2018.04",
+      "text": "在纽交所直接上市，让现有股东通过公开市场交易。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2019.02",
+      "text": "宣布收购内容制作公司 Gimlet 和播客制作工具 Anchor，同时进入节目的生产与分发环节。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2022.09.20",
+      "text": "开始在美国销售有声书。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2023.10",
+      "text": "将部分有声书收听时长纳入 Premium 会员权益，原来的逐本购买之外多了订阅入口。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2026.01.01",
+      "text": "埃克转任执行董事长，原产品与技术负责人瑟德斯特伦和商业负责人诺斯特伦共同担任 CEO。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.10.22",
+      "text": "公布三季度收入 50 亿欧元，同比增长 16%。全球月活跃用户达 7.88 亿，付费订阅用户为 3.06 亿。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

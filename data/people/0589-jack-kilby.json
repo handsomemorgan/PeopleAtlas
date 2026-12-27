@@ -1,0 +1,126 @@
+{
+  "slug": "jack-kilby",
+  "name": "Jack Kilby",
+  "zh": "杰克·基尔比",
+  "role": "展示早期集成电路原型，并参与手持计算器开发，2000 年获诺贝尔物理学奖。",
+  "org": "Texas Instruments",
+  "orgZh": "德州仪器",
+  "field": "半导体",
+  "hub": "达拉斯",
+  "summary": "基尔比试图减少电子设备中需要逐件焊接的元件。1958 年，他在德州仪器演示了一块用单片半导体材料制作的电路。随后，手持计算器等项目又证明了微型化能带来哪些新产品。",
+  "oids": [
+    19
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Jack St. Clair Kilby: Pioneer of the Integrated Circuit",
+      "url": "https://www.tshaonline.org/handbook/entries/kilby-jack-st-clair"
+    },
+    {
+      "title": "Jack S. Kilby | The Grainger College of Engineering | Illinois",
+      "url": "https://grainger.illinois.edu/alumni/hall-of-fame/jack-kilby"
+    },
+    {
+      "title": "Advanced information on the Nobel Prize in Physics 2000",
+      "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2000.pdf.#page=7"
+    },
+    {
+      "title": "About TI | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti"
+    },
+    {
+      "title": "From idea to invention: The origin story of the tiny chip that | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/behind-chip/articles/from-idea-to-invention-the-origin-story-of-the-tiny-chip-that-changed-the-world"
+    },
+    {
+      "title": "Frequently asked questions | Investor relations | TI.com",
+      "url": "https://investor.ti.com/node/5941"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Gregg Lowe Named President and CEO of Freescale Semiconductor | Rose-Hulman",
+      "url": "https://www.rose-hulman.edu/news/archive/2012/gregg-lowe-named-president-and-ceo-of-freescale-semiconductor.html"
+    },
+    {
+      "title": "Power Integrations, Inc. - Power Integrations Names Gregg Lowe to Its Board of Directors",
+      "url": "https://investors.power.com/news/news-details/2025/Power-Integrations-Names-Gregg-Lowe-to-Its-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "0010.tif",
+      "url": "https://newspaper.library.tamu.edu/lccn/sn84009780/1989-11-01/ed-1/seq-10.pdf#page=1"
+    },
+    {
+      "title": "Compaq Computer Corporation: Introducing portable computing | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/perspectives/compaq/"
+    },
+    {
+      "title": "张汝京 | 大国重“芯”",
+      "url": "https://www.eitech.edu.cn/2026/0327/c1493a5109/page2.htm"
+    },
+    {
+      "title": "德州仪器 · 2026 年第三季度 10-Q 报告，含拟收购 Silicon Labs 的安排",
+      "url": "https://investor.ti.com/static-files/b862a18d-c3ee-4f08-ba4d-583019cdd4f8#page=16"
+    },
+    {
+      "title": "Texas Instruments to acquire Silicon Labs | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-02-04-texas-instruments-to-acquire-silicon-labs"
+    },
+    {
+      "title": "TI reports third quarter 2026 financial results and shareholder | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns"
+    }
+  ],
+  "timeline": [
+    [
+      "1947",
+      "在密尔沃基开始从事陶瓷基电路开发。"
+    ],
+    [
+      "1958年9月",
+      "在德州仪器演示可工作的集成电路原型。"
+    ],
+    [
+      "1967",
+      "与团队演示手持计算器原型。"
+    ],
+    [
+      "1978–1984",
+      "在得克萨斯农工大学任电气工程教授。"
+    ],
+    [
+      "2000",
+      "因对集成电路发明的贡献获诺贝尔物理学奖。"
+    ]
+  ],
+  "works": [
+    [
+      "集成电路原型",
+      "证明不同的电路元件可以在同一块半导体材料上制作。诺伊斯随后提出的平面互连方法解决了另一部分量产问题。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2000 · 诺奖资料",
+      "title": "从集成电路到芯片应用",
+      "desc": "诺贝尔奖官网回顾基尔比早期的实验记录与发明过程。",
+      "url": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2000.pdf.#page=7",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "集成电路发明先驱",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jack_Kilby_1960s.png",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "by": "James R. Biard"
+  },
+  "pic": "portraits/jack-kilby.png"
+}

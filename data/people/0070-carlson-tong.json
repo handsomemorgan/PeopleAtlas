@@ -1,0 +1,68 @@
+{
+  "name": "Carlson Tong",
+  "zh": "唐家成",
+  "hub": "香港",
+  "org": "HKEX",
+  "orgZh": "香港交易所",
+  "role": "主席",
+  "field": "证券交易所",
+  "summary": "先后担任大型会计师事务所、证券监管机构和证券交易所的负责人，是香港市场互联互通建设的参与者。",
+  "education": "英格兰及威尔士特许会计师公会和香港会计师公会资深会员。",
+  "focus": "他曾主持联交所上市委员会，并兼具专业会计机构及上市公司治理经验。在香港证监会任主席期间，监督内地与香港股票市场互联互通及基金互认等政策推出。2024 年接任港交所主席。",
+  "timeline": [
+    [
+      "2006",
+      "出任联交所上市委员会主席。"
+    ],
+    [
+      "2007",
+      "出任毕马威中国及香港主席。"
+    ],
+    [
+      "2012–2018",
+      "担任香港证监会主席。"
+    ],
+    [
+      "2024",
+      "5月出任港交所主席。"
+    ]
+  ],
+  "works": [
+    [
+      "股票市场互联互通",
+      "在证监会主席任内监督相关安排推出，让两地投资者通过本地市场接触对方市场的合资格证券。"
+    ],
+    [
+      "基金互认",
+      "参与推动内地和香港合资格公募基金跨境销售安排。"
+    ]
+  ],
+  "other": [
+    "KPMG",
+    "Securities and Futures Commission"
+  ],
+  "sources": [
+    {
+      "title": "香港交易所主席履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Board-and-Committees/Board-of-Directors/Carlson-TONG?sc_lang=en"
+    },
+    {
+      "title": "香港交易所主席任命公告",
+      "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/annouce/documents/2024/240424chairmanappointment_e.pdf#page=1"
+    }
+  ],
+  "photo": null,
+  "slug": "carlson-tong",
+  "credit": {
+    "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Org/boardirect/image/Carlson_Tong.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    89,
+    146,
+    147
+  ]
+}

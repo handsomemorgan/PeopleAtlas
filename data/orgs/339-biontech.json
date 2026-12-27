@@ -1,0 +1,193 @@
+{
+  "id": 339,
+  "name": "BioNTech",
+  "zh": "拜恩泰科",
+  "other": [],
+  "hub": "europe",
+  "city": "美因茨",
+  "field": "生物医药",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从肿瘤研究走到全球疫苗合作",
+  "story": "BioNTech 最初将重点放在癌症免疫治疗。疫情期间，与辉瑞合作让研究团队接入跨国临床、制造和分销网络。疫苗形成大规模商业收入后，公司继续投入肿瘤项目。随后宣布的创业团队分拆计划和管理层交接，又改变了研究资源的组织方式。",
+  "refs": [
+    {
+      "title": "BioNTech | Annual Report 2023",
+      "url": "https://www.biontech.com/content/dam/corporate/pdf/BioNTech_GB23_EN_Online.pdf#page=44"
+    },
+    {
+      "title": "The BioNTech story: Dedicated to translating science into survival",
+      "url": "https://www.biontech.com/int/en/home/about/history.html"
+    },
+    {
+      "title": "BioNTech · 首次公开发行定价",
+      "url": "https://investors.biontech.de/static-files/67160b09-e99b-480f-b84b-cbe8c074a89a#page=1"
+    },
+    {
+      "title": "FDA Approves First COVID-19 Vaccine | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-covid-19-vaccine"
+    },
+    {
+      "title": "Form 6-K for Biontech SE filed 05/05/2026",
+      "url": "https://investors.biontech.de/static-files/dec5da98-5522-40e9-bceb-cf49fc8693a5#page=10"
+    },
+    {
+      "title": "BioNTech Announces Appointment of Guido Oelkers to Management Board as Chief Executive Officer",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/08/BioNTech-Announces-Appointment-of-Guido-Oelkers-to-Management-Board-as-Chief-Executive-Officer.html"
+    },
+    {
+      "title": "Guido Oelkers to Join BioNTech as Chief Executive Officer on 11 January 2027",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/12/Guido-Oelkers-to-Join-BioNTech-as-Chief-Executive-Officer-on-11-January-2027.html"
+    },
+    {
+      "title": "BioNTech · 联合创始人克里斯托夫·胡贝尔履历",
+      "url": "https://www.biontech.com/content/dam/corporate/pdf/management-cvs/supervisory-board/Christoph%20Huber_EN.pdf#page=1"
+    },
+    {
+      "title": "Özlem TÜRECI | Fondation Louis-Jeantet |",
+      "url": "https://www.jeantet.ch/en/laureat/ozlem-tureci/"
+    },
+    {
+      "title": "Global News | Astellas",
+      "url": "https://newsroom.astellas.com/2016-12-21-Astellas-Completes-Acquisition-of-Ganymed-Pharmaceuticals"
+    },
+    {
+      "title": "BioNTech Appoints Dr. Özlem Türeci as Chief Medical Officer",
+      "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2018/05/biontech-appoints-dr-ozlem-tureci-chief-medical-officer.html"
+    },
+    {
+      "title": "Changes in the Supervisory Board of BioNTech SE and Voting Results from the Annual General M…",
+      "url": "https://www.biontech.com/au/en/home/mediaroom/news/press-releases/2023/05/changes-supervisory-board-biontech-se-and-voting-results-annual.html"
+    },
+    {
+      "title": "BioNTech Publishes Final Results of the Exchange Offer for CureVac",
+      "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2025/12/biontech-publishes-final-results-exchange-offer-curevac.html"
+    },
+    {
+      "title": "BioNTech and Co-Founders Announce Plan to Pursue Next-Generation mRNA Innovations in Co-Foun…",
+      "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2026/03/biontech-and-co-founders-announce-plan-pursue-next-generation.html"
+    },
+    {
+      "title": "Guido Oelkers to Join BioNTech as Chief Executive Officer on 11 January 2027",
+      "url": "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/Guido-Oelkers-to-Join-BioNTech-as-Chief-Executive-Officer-on-11-January-2027.html"
+    }
+  ],
+  "links": [
+    338,
+    234,
+    314,
+    165
+  ],
+  "metric": "2026 年 12 月确认次年 1 月的 CEO 交接日期",
+  "cast": [
+    {
+      "slug": "ugur-sahin",
+      "kind": "*",
+      "role": "医生、科学家、联合创始人兼 CEO，长期主持癌症免疫治疗研发与国际合作，已公布交接计划。"
+    },
+    {
+      "slug": "ozlem-tureci",
+      "kind": "*",
+      "role": "医生、联合创始人兼首席医学官，领导临床研究与产品开发，拟与沙欣继续独立创业。"
+    },
+    {
+      "slug": "christoph-huber",
+      "kind": "+",
+      "role": "联合创始人，2023 年因达到年龄上限退出监事会，公司宣布他将转任科学顾问。"
+    },
+    {
+      "slug": "guido-oelkers",
+      "kind": "?",
+      "role": "监事会已任命的继任 CEO，按 2026 年 12 月公告将于 2027 年 1 月 11 日上任。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2001",
+      "text": "三名创始人首次共同创办 Ganymed，在肿瘤研究中积累了从科研到公司经营的经验。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "乌尔·沙欣、厄兹莱姆·图雷西和克里斯托夫·胡贝尔在美因茨共同创办公司。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2016.12",
+      "text": "安斯泰来完成对 Ganymed 的收购，三人较早创办的公司进入另一家制药集团。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2018.06",
+      "text": "图雷西正式出任 BioNTech 首席医学官，负责临床和医学工作。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2019",
+      "text": "10 月公布纳斯达克首次公开发行定价。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "12 月 11 日，辉瑞与 BioNTech 合作的新冠疫苗获得美国 FDA 紧急使用授权。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "美国 FDA 正式批准 Comirnaty，成为美国首款获正式批准的新冠疫苗。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.05",
+      "text": "胡贝尔因达到年龄上限退出监事会，转向科学顾问工作。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2025.12.18",
+      "text": "公司公告完成收购 CureVac 的换股交易。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026年3月",
+      "text": "公司披露两位创始人拟于年末过渡到独立的新公司，启动继任安排。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2026.08.03",
+      "text": "监事会宣布，来自瑞典 Sobi 的厄尔克斯将接替沙欣。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2026年12月",
+      "text": "17 日明确新任 CEO 吉多·厄尔克斯将于 2027 年 1 月 11 日履新。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

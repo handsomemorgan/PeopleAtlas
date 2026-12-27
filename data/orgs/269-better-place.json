@@ -1,0 +1,143 @@
+{
+  "id": 269,
+  "name": "Better Place",
+  "zh": "Better Place",
+  "other": [],
+  "hub": "ashes",
+  "city": "以色列与丹麦",
+  "field": "新能源车",
+  "state": "破产",
+  "until": "2013",
+  "dead": true,
+  "changed": false,
+  "title": "电池、车辆与换电站的三方等待",
+  "story": "Better Place 希望把电池从购车价格中拆出，让车主像订阅通信套餐一样付费使用电池和换电网络。车少时站点的固定开支很重，站点稀疏时买家又难以下决定。可兼容车型有限，让这个循环更难打破。",
+  "refs": [
+    {
+      "title": "Why did Israel's promising electric car maker fail? - Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2013/06/03/israel/why-did-israels-promising-electric-car-maker-fail"
+    },
+    {
+      "title": "Better Place sold for NIS 43M after losing 3B",
+      "url": "https://www.ynetnews.com/business/article/4403479"
+    },
+    {
+      "title": "Israeli electric car start-up Better Place files for bankruptcy - Los Angeles Times",
+      "url": "https://www.latimes.com/world/la-xpm-2013-may-26-la-fg-wn-israel-electric-car-bankruptcy-20130526-story.html"
+    },
+    {
+      "title": "Better Place (company)",
+      "url": "https://en.wikipedia.org/wiki/Better_Place_%28company%29"
+    },
+    {
+      "title": "Dan Cohen appointed Better Place acting CEO - Globes",
+      "url": "https://en.globes.co.il/en/article-1000816321"
+    },
+    {
+      "title": "Better Place CEO: A missed opportunity - Globes",
+      "url": "https://en.globes.co.il/en/article-1000846696"
+    },
+    {
+      "title": "Renault-Nissan and Project Better Place prepare for first mass marketed electric vehicles",
+      "url": "https://global.nissannews.com/en/releases/080121-02-e"
+    },
+    {
+      "title": "Better Place Board Quietly Removes CEO Shai Agassi, Places Evan Thornley At Helm | TechCrunch",
+      "url": "https://techcrunch.com/2012/10/17/better-place-board-quietly-removes-ceo-shai-agassi-places-evan-thornley-at-helm/"
+    },
+    {
+      "title": "Court approves sale of Better Place to Sunrise - Globes",
+      "url": "https://en.globes.co.il/en/article-1000861018"
+    },
+    {
+      "title": "Better Place again for sale - Globes",
+      "url": "https://en.globes.co.il/en/article-1000886624"
+    },
+    {
+      "title": "Renault-Nissan and Project Better Place pursue their strategyof zero-emission vehicles in De…",
+      "url": "https://global.nissannews.com/en/releases/080327-01-e"
+    }
+  ],
+  "links": [
+    113,
+    177,
+    227,
+    275,
+    361
+  ],
+  "metric": "至 2013 年 · 累计筹资约 8 亿美元",
+  "cast": [
+    {
+      "slug": "shai-agassi",
+      "kind": "^",
+      "role": "前 SAP 高管，设计车辆和电池分开计费的商业模式，为基础设施筹资。"
+    },
+    {
+      "slug": "dan-cohen",
+      "kind": "-",
+      "role": "末期 CEO，在销售和融资目标落空后说明申请清算的原因。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2007.10",
+      "text": "沙伊·阿加西发起 Project Better Place，主张让车辆和电池分开计价。",
+      "refs": [
+        7,
+        1
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "与雷诺日产和以色列方面公布电动车基础设施计划，随后扩至丹麦。",
+      "refs": [
+        7,
+        11
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "换电版雷诺汽车在以色列开卖。此后至企业陷入清算，当地累计只售出约 950 辆，难以支撑大规模站点投入。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012.10",
+      "text": "董事会更换首席执行官，创办人阿加西离任，埃文·索恩利接手。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2013.01",
+      "text": "继任 CEO 索恩利仅任职数月就辞职。战略副总裁科恩接手，尝试把资源集中到以色列和丹麦。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2013.05",
+      "text": "董事会停止寻求独立融资，向法院申请清算，后续处置换电资产。",
+      "refs": [
+        3,
+        6
+      ]
+    },
+    {
+      "date": "2013.07",
+      "text": "以色列法院批准向 Sunrise 等出售相关资产的方案，车主关心既有车辆能否继续换电。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2013.10",
+      "text": "出售过程再遇挫折。另一项出售安排被取消，清算人重新寻找接手者。",
+      "refs": [
+        10
+      ]
+    }
+  ]
+}

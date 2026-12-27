@@ -1,0 +1,148 @@
+{
+  "id": 41,
+  "name": "Andreessen Horowitz",
+  "zh": "安德森·霍洛维茨基金",
+  "other": [
+    "a16z",
+    "安德里森霍洛维茨"
+  ],
+  "hub": "valley",
+  "city": "门洛帕克",
+  "field": "风险投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "两次创业后，投资人开始替公司招人",
+  "story": "两名创始人做过浏览器、托管服务和运维软件，亲自经历过上市与业务出售。他们把招聘、销售和媒体关系等职能放进投资机构，供多家被投企业共同使用。随着项目从消费互联网延伸到生物医药和工业技术，资金也按行业与阶段拆成不同基金。",
+  "refs": [
+    {
+      "title": "About | Andreessen Horowitz",
+      "url": "https://a16z.com/about/"
+    },
+    {
+      "title": "Introducing a16z crypto | Andreessen Horowitz",
+      "url": "https://a16z.com/introducing-a16z-crypto/"
+    },
+    {
+      "title": "Why Has Andreessen Horowitz Raised $2.7B in 3 years? | Andreessen Horowitz",
+      "url": "https://a16z.com/why-has-andreessen-horowitz-raised-2-7b-in-3-years/"
+    },
+    {
+      "title": "$9B to Build the Future | Andreessen Horowitz",
+      "url": "https://a16z.com/9b-to-build-the-future/"
+    },
+    {
+      "title": "Why Are We Here? Why Did We Raise $15B? | Andreessen Horowitz",
+      "url": "https://a16z.com/why-did-we-raise-15b/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "Chris Dixon, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/chris-dixon/"
+    },
+    {
+      "title": "New Funds, New Era | Andreessen Horowitz",
+      "url": "https://a16z.com/new-funds-new-era/"
+    },
+    {
+      "title": "GitHub | Andreessen Horowitz",
+      "url": "https://a16z.com/announcement/github/"
+    },
+    {
+      "title": "Fund 5 - a16z crypto",
+      "url": "https://a16zcrypto.com/posts/article/fund-5"
+    },
+    {
+      "title": "Expanding the a16z Growth Fund and Platform | Andreessen Horowitz",
+      "url": "https://a16z.com/expanding-the-a16z-growth-fund-and-platform/"
+    },
+    {
+      "title": "Andreessen Horowitz's new $2.2 billion crypto fund is chasing stablecoins, DeFi, and the bui…",
+      "url": "https://www.coindesk.com/business/2026/05/05/andreessen-horowitz-raises-usd2-2-billion-in-a-new-fund-saying-crypto-fundamentals-are-at-an-all-time-high"
+    }
+  ],
+  "links": [
+    42,
+    43,
+    44,
+    68,
+    53,
+    76,
+    92
+  ],
+  "metric": "2022 年 · 三组基金合计募集 90 亿美元",
+  "cast": [
+    {
+      "slug": "marc-andreessen",
+      "kind": "*",
+      "role": "联合创始人，结合浏览器、企业软件创业经验投资新一代计算和网络平台。"
+    },
+    {
+      "slug": "ben-horowitz",
+      "kind": "*",
+      "role": "联合创始人，推动创始人辅导及运营支持团队，建立文化领袖基金。"
+    },
+    {
+      "slug": "chris-dixon",
+      "kind": "+",
+      "role": "创办 a16z crypto，后以 a16z Frontier 管理合伙人身份投资长期技术项目。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2009",
+      "text": "马克·安德森和本·霍洛维茨创办 a16z，强调支持创始人继续经营公司。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2012.07.09",
+      "text": "宣布向 GitHub 投资 1 亿美元。这笔当时规模最大的单笔投资押注开发者会在同一个平台托管代码并协作。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2018.06.25",
+      "text": "设立专门的加密资产基金，为网络协议和企业股权采用不同投资安排。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "宣布在早期、成长与生物医药基金合计募集 90 亿美元。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.01.09",
+      "text": "宣布合计新募超过 150 亿美元，分别投向应用、基础设施、生物健康、美国工业和成长项目等方向。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.05.05",
+      "text": "加密业务团队宣布规模 22 亿美元的第五只基金。",
+      "refs": [
+        10,
+        12
+      ]
+    },
+    {
+      "date": "2026.08.31",
+      "text": "宣布把第五只成长基金的总规模扩至 85 亿美元，支持已找到市场、仍需追加资金扩大经营的团队。",
+      "refs": [
+        11
+      ]
+    }
+  ]
+}

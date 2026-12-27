@@ -1,0 +1,71 @@
+{
+  "slug": "he-yibing",
+  "name": "He Yibing",
+  "zh": "何一兵",
+  "role": "联合创始人，解决早期网站技术和运营问题，继续发展面向企业的应用服务。",
+  "org": "China Pages",
+  "orgZh": "中国黄页",
+  "field": "企业上网",
+  "hub": "杭州",
+  "summary": "何一兵与马云在杭州做中国黄页时，企业最基本的需求是把公司和产品说明放到网上。此后他继续经营面向企业的应用服务，从发布信息转向帮助企业用电子签章完成线上签署。",
+  "oids": [
+    64
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "董事长_杭州市北航智能无人系统概念验证",
+      "url": "https://www.bhpocc.com/expert/12-71"
+    },
+    {
+      "title": "2.1 培育期的商业探索：中国黄页与携程",
+      "url": "https://www.fjny.edu.cn/__local/9/C2/7D/3F31672DF15E1B456DD6D9D58A8_AFB72F29_214788.pdf#page=9"
+    },
+    {
+      "title": "中国黄页“新兵入伍”浙大网新酝酿香港上市-浙大网新",
+      "url": "https://www.insigma.com.cn/mobile/index.php/news/detail/1826.html"
+    },
+    {
+      "title": "本是同根生 阿里巴巴与中国黄页各走各的路_互联网-国内_科技时代_新浪网",
+      "url": "https://tech.sina.com.cn/i/c/2002-02-11/103017.shtml"
+    },
+    {
+      "title": "马云那些事--24小时滚动新闻-中国共产党新闻网",
+      "url": "https://cpc.people.com.cn/n/2015/0207/c87228-26524020.html"
+    },
+    {
+      "title": "马云的漫长归途",
+      "url": "https://m.thepaper.cn/newsDetail_forward_4388954"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "与马云等人创办中国黄页，为国内企业制作和发布网页。"
+    ],
+    [
+      "1999",
+      "马云另组阿里巴巴团队后，继续从事企业信息化业务。"
+    ],
+    [
+      "2002",
+      "创办杭州天谷信息科技，开展电子签章业务。"
+    ]
+  ],
+  "works": [
+    [
+      "中国黄页",
+      "参与早期企业建站和线上目录建设。"
+    ],
+    [
+      "e签宝",
+      "推动电子签名和电子签章进入企业业务流程。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "education": "北京航空航天大学毕业。",
+  "headline": "中国黄页联合创始人",
+  "direct": 2
+}

@@ -1,0 +1,133 @@
+{
+  "id": 352,
+  "name": "Aereo",
+  "zh": "云端电视 Aereo",
+  "other": [],
+  "hub": "ashes",
+  "city": "纽约",
+  "field": "流媒体电视",
+  "state": "破产",
+  "until": "2014",
+  "dead": true,
+  "changed": false,
+  "title": "把天线拆成几千根，能改变转播的性质吗",
+  "story": "Aereo 为订户分配微型天线，接收当地电视信号，再用网络把节目送到手机或电脑。公司主张设备由用户支配，广播商则认为它在经营转播业务。最高法院从服务实际发挥的作用出发，认定涉案传输属于公开表演。按原有方式继续营业的法律基础消失，设备与商标随后分开出售。",
+  "refs": [
+    {
+      "title": "Aereo Announces $20.5M Series A Financing Led by IAC; New Technology Platform Allows Consume…",
+      "url": "https://www.globenewswire.com/news-release/2012/02/14/1204185/0/en/Aereo-Announces-20-5M-Series-A-Financing-Led-by-IAC-New-Technology-Platform-Allows-Consumers-Access-to-Live-TV-Over-the-Internet.html"
+    },
+    {
+      "title": "The Aereo Timeline | TV Tech",
+      "url": "https://www.tvtechnology.com/news/the-aereo-timeline"
+    },
+    {
+      "title": "Aereo TV broadcast-streaming service launching today... in NYC",
+      "url": "https://www.engadget.com/2012-03-14-aereo-tv-broadcast-streaming-service-nyc-launch.html"
+    },
+    {
+      "title": "Aereo Launches in New York | Next TV | Broadcasting+Cable",
+      "url": "https://www.nexttv.com/news/aereo-launches-new-york-112992"
+    },
+    {
+      "title": "美国最高法院 · ABC 等诉 Aereo，2014 年 6 月 25 日判决",
+      "url": "https://www.law.cornell.edu/supremecourt/text/13-461"
+    },
+    {
+      "title": "Aereo suspends service after U.S. Supreme Court ruling - CBS News",
+      "url": "https://www.cbsnews.com/news/aereo-suspends-service-after-u-s-supreme-court-ruling/"
+    },
+    {
+      "title": "Aereo files for bankruptcy protection - Los Angeles Times",
+      "url": "https://www.latimes.com/business/technology/la-fi-tn-aereo-bankruptcy-protections-20141121-story.html"
+    },
+    {
+      "title": "Aereo files for bankruptcy",
+      "url": "https://www.yahoo.com/news/tv-streaming-provider-aereo-files-114216896.html"
+    },
+    {
+      "title": "Court OKs Aereo Asset Sale | Next TV | Broadcasting+Cable",
+      "url": "https://www.nexttv.com/news/court-oks-aereo-asset-sale-138778"
+    }
+  ],
+  "links": [
+    166,
+    267,
+    359,
+    366
+  ],
+  "metric": "2012 年 · 纽约首发，A 轮融资 2,050 万美元",
+  "cast": [
+    {
+      "slug": "chet-kanojia",
+      "kind": "^",
+      "role": "创始人兼 CEO，提出以个人天线和云端录制向用户提供本地电视节目。"
+    },
+    {
+      "slug": "barry-diller",
+      "kind": "?",
+      "role": "通过 IAC 领投 A 轮，支持将传统广播服务带到网络设备。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2012.02.14",
+      "text": "前身 Bamboom Labs 以 Aereo 名义宣布 2,050 万美元 A 轮融资，由巴里·迪勒领导的 IAC 领投。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2012.03.14",
+      "text": "纽约服务上线。用户在网页选择本地频道，通过分配给自己的天线观看或录制节目。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2013.01",
+      "text": "宣布新融资 3,800 万美元，公布向 22 个城市扩张的计划。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2013.04.01",
+      "text": "美国第二巡回上诉法院维持拒绝初步禁令的裁定，服务得以继续运行。此时案件尚未终审。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2014.06.25",
+      "text": "美国最高法院推翻相关上诉裁定，认定 Aereo 的涉案传输属于版权法意义上的公开表演。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2014.06.28",
+      "text": "公司暂停向用户提供服务。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014.11",
+      "text": "在纽约申请破产保护，寻找出售资产的机会。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2015.03.11",
+      "text": "破产法院批准资产出售，TiVo 以约 100 万美元取得商标与客户名单。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

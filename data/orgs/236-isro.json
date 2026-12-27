@@ -1,0 +1,189 @@
+{
+  "id": 236,
+  "name": "ISRO",
+  "zh": "印度空间研究组织",
+  "other": [],
+  "hub": "india",
+  "city": "班加罗尔",
+  "field": "航天科研",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "卫星服务与深空探测共用的能力",
+  "story": "萨拉巴伊设想用卫星服务分散各地的教育、气象和通信需求。早期卫星依靠外部运力，印度逐步建立自己的运载火箭、测控和任务组织。火星轨道器和月球着陆任务又把导航、远距离通信和自主控制推到更高要求。",
+  "refs": [
+    {
+      "title": "FAQ - About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_AboutISRO.html"
+    },
+    {
+      "title": "Genesis",
+      "url": "https://www.isro.gov.in/genesis.html"
+    },
+    {
+      "title": "Former Chairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/drSSomanath.html"
+    },
+    {
+      "title": "Aryabhata",
+      "url": "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html?timeline=timeline"
+    },
+    {
+      "title": "FAQ - Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/FAQ_MarsOrbiterMission.html"
+    },
+    {
+      "title": "Mars Orbiter Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/MarsOrbiterMissionSpacecraft.html"
+    },
+    {
+      "title": "Release of Chandrayaan-3 science data to the Scientific Community | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "title": "About ISRO | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/profile.html"
+    },
+    {
+      "title": "formerchairman | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/SatishDhawan.html"
+    },
+    {
+      "title": "Chairman ISRO, Secretary DOS | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/ISRO_EN/leadership.html"
+    },
+    {
+      "title": "NISAR – NASA ISRO Synthetic Aperture Radar Mission | ISRO, Department of Space",
+      "url": "https://www.isro.gov.in/Mission_GSLVF16_NISAR_Home.html"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "S. Somanath – Department of Aerospace Engineering",
+      "url": "https://aero.iisc.ac.in/people/dr-s-somanath/"
+    },
+    {
+      "title": "ISRO · SpaDeX 二次对接与双向供电",
+      "url": "https://www.isro.gov.in/Spadex_Successful_demonstration_of_Second_Docking_and_Power_Transfer.html"
+    },
+    {
+      "title": "ISRO · 2026 年度任务进展",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+    }
+  ],
+  "links": [
+    343,
+    347,
+    346
+  ],
+  "metric": "2023 年 8 月 23 日 · 月船三号软着陆",
+  "cast": [
+    {
+      "slug": "vikram-sarabhai",
+      "kind": "!",
+      "role": "印度空间计划奠基人，推动将卫星技术应用于通信、教育和国家发展。"
+    },
+    {
+      "slug": "s-somanath",
+      "kind": "+",
+      "role": "运载火箭工程师、前主席，任内组织月船三号软着陆，2025 年转任萨拉巴伊特聘教授。"
+    },
+    {
+      "slug": "v-narayanan",
+      "kind": "*",
+      "role": "推进系统研究人员，曾任液体推进系统中心主任，2025 年 1 月出任主席。"
+    },
+    {
+      "slug": "satish-dhawan",
+      "kind": "!",
+      "role": "1972 至 1984 年任主席，推动遥感、卫星通信、教育应用和自主发射计划。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1962",
+      "text": "印度设立国家空间研究委员会。",
+      "refs": [
+        2,
+        9
+      ]
+    },
+    {
+      "date": "1969",
+      "text": "印度空间研究组织成立，承接既有空间研究计划。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1972",
+      "text": "纳入印度空间部，形成跨研究中心的任务体系。",
+      "refs": [
+        8,
+        2
+      ]
+    },
+    {
+      "date": "1975",
+      "text": "第一颗印度卫星阿耶波多号由苏联火箭发射。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1980",
+      "text": "印度研制的 SLV-3 将 Rohini 卫星送入轨道，取得自主发射突破。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "火星轨道器成功进入火星轨道，完成印度首次行星际探测的关键步骤。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "8 月 23 日，月船三号在月球南半球高纬度地区软着陆，月球车开展探测。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.01",
+      "text": "液体推进系统中心主任纳拉亚南出任主席。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "SpaDeX 两颗卫星完成第二次在轨对接，并演示双向电力传输，为多航天器协作验证供电能力。",
+      "refs": [
+        14
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "与 NASA 共同研制的雷达卫星 NISAR 升空，双频雷达观测地表与冰层变化。",
+      "refs": [
+        11,
+        12
+      ]
+    },
+    {
+      "date": "2026.12",
+      "text": "NVS-03 经在轨测试后于 12 月 3 日投入使用。NavIC 借助四颗卫星恢复定位、导航和授时服务。",
+      "refs": [
+        15
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Warren Buffett",
+  "zh": "沃伦·巴菲特",
+  "hub": "奥马哈",
+  "org": "Berkshire Hathaway",
+  "orgZh": "伯克希尔·哈撒韦",
+  "role": "已故前董事长、前首席执行官",
+  "field": "投资",
+  "summary": "将保险浮存金、经营企业与股票投资放在同一张资产负债表上，以数十年为尺度配置资本。",
+  "education": "1950 年获内布拉斯加大学商学学士学位，1951 年毕业于哥伦比亚大学商学院，师从价值投资学者本杰明·格雷厄姆。",
+  "focus": "接管一家纺织企业后，他把资金逐步投向回报前景更好的行业。保险业务先收保费、后付赔款，给了公司可运用的资金，承保纪律则决定这笔钱的成本。他在年度股东信中长期解释如何判断企业价值、选任经理人和面对判断失误。2026 年先后交出经营权与董事长职务。",
+  "timeline": [
+    [
+      "1965",
+      "取得伯克希尔控制权，开始将资金从原有业务转向新领域。"
+    ],
+    [
+      "1967",
+      "收购国家赔偿保险等公司，建立保险业务基础。"
+    ],
+    [
+      "2026.01",
+      "格雷格·阿贝尔接任首席执行官。"
+    ],
+    [
+      "2026.09",
+      "卸任董事长，由霍华德·巴菲特接任。"
+    ],
+    [
+      "2026.12",
+      "伯克希尔于12月1日公告其逝世，享年96岁。"
+    ]
+  ],
+  "works": [
+    [
+      "National Indemnity",
+      "收购后以保险承保与资产配置两端的表现衡量长期经济回报。"
+    ],
+    [
+      "伯克希尔致股东信",
+      "借实际收购、持股和资本分配案例解释所有者视角，2014年报还收录了早期交易材料。"
+    ]
+  ],
+  "other": [
+    "Buffett Partnership"
+  ],
+  "sources": [
+    {
+      "title": "内布拉斯加大学校友资料",
+      "url": "https://plainshumanities.unl.edu/encyclopedia/doc/egp.ind.009.html"
+    },
+    {
+      "title": "哥伦比亚商学院追思文章",
+      "url": "https://business.columbia.edu/insights/remembering-warren-buffett-exceptional-and-unusually-disciplined"
+    },
+    {
+      "title": "伯克希尔五十年回顾与收购文件",
+      "url": "https://berkshirehathaway.com/2014ar/2014ar.pdf#page=130"
+    },
+    {
+      "title": "首席执行官交接公告",
+      "url": "https://www.berkshirehathaway.com/news/may0525.pdf#page=1"
+    },
+    {
+      "title": "董事长交接公告",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf#page=1"
+    },
+    {
+      "title": "伯克希尔2026年12月1日公告",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
+    },
+    {
+      "title": "盖茨基金会历史人物简介",
+      "url": "https://www.gatesfoundation.org/about/leadership/warren-buffett"
+    }
+  ],
+  "photo": null,
+  "slug": "warren-buffett",
+  "credit": {
+    "url": "https://www.gatesfoundation.org/wp-content/uploads/2021/02/GA_Warren_Buffett_20210203_0001.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [
+    {
+      "type": "历年 · 股东信",
+      "title": "Berkshire Hathaway 股东信档案",
+      "desc": "可按年份阅读巴菲特任内对资本配置、保险、并购与经营管理的回顾。",
+      "url": "https://www.berkshirehathaway.com/letters/letters.html",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    12,
+    13,
+    322,
+    80,
+    139
+  ],
+  "deceased": true
+}

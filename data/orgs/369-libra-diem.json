@@ -1,0 +1,127 @@
+{
+  "id": 369,
+  "name": "Libra / Diem",
+  "zh": "天秤币计划",
+  "other": [],
+  "hub": "ashes",
+  "city": "日内瓦",
+  "field": "数字支付",
+  "state": "终止",
+  "until": "2022",
+  "dead": true,
+  "changed": false,
+  "title": "钱包、协会和结算资产为何走向不同结局",
+  "story": "Libra 设想建立跨境支付网络。行业协会组织成员，Facebook 团队开发钱包，结算资产的发行和监管安排又是另一层问题。项目一再调整品牌、地点和银行合作方式，仍未能按计划推进。最后协会出售技术与知识产权。这个案例记录一项终止的商业计划，钱包产品和参与企业有各自的生命周期。",
+  "refs": [
+    {
+      "title": "Introducing Libra | Diem Association",
+      "url": "https://www.diem.com/en-us/updates/introducing-libra/"
+    },
+    {
+      "title": "Coming in 2020: Calibra",
+      "url": "https://about.fb.com/news/2019/06/coming-in-2020-calibra/amp/"
+    },
+    {
+      "title": "Libra Association charter press release | Diem Association",
+      "url": "https://www.diem.com/en-us/updates/charter-press-release/"
+    },
+    {
+      "title": "瑞士金融市场监管局 · 2021 年 5 月 12 日支付系统申请撤回",
+      "url": "https://www.finma.ch/en/news/2021/05/20210512-mm-diem/"
+    },
+    {
+      "title": "Welcome to Novi",
+      "url": "https://about.fb.com/news/2020/05/welcome-to-novi/"
+    },
+    {
+      "title": "Diem Announces Partnership with Silvergate and Strategic Shift to the United States | Diem A…",
+      "url": "https://www.diem.com/en-us/updates/diem-silvergate-partnership/"
+    },
+    {
+      "title": "Statement by Diem CEO Stuart Levey on the Sale of the Diem Group’s Assets to Silvergate | Di…",
+      "url": "https://www.diem.com/en-us/updates/stuart-levey-statement-diem-asset-sale/"
+    },
+    {
+      "title": "Silvergate · 关于购买 Diem 技术与其他资产的公告",
+      "url": "https://silvergate.com/wp-content/uploads/2023/10/current1312022.pdf#page=4"
+    },
+    {
+      "title": "Silvergate · 2021 年报中的收购协议和对价",
+      "url": "https://www.sec.gov/Archives/edgar/data/1312109/000131210922000051/si-20211231.htm"
+    }
+  ],
+  "links": [
+    60,
+    308,
+    368
+  ],
+  "metric": "2022 年 1 月 · 相关资产出售对价合计约 1.82 亿美元",
+  "cast": [
+    {
+      "slug": "stuart-levey",
+      "kind": "^",
+      "role": "担任 Diem Networks US 的 CEO，代表项目对外说明资产出售及计划终结的原因。"
+    },
+    {
+      "slug": "david-marcus",
+      "kind": "?",
+      "role": "在 Facebook 负责钱包团队，公布 Calibra 到 Novi 的品牌转换。钱包团队与协会各自承担不同职责。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2019.06.18",
+      "text": "Libra 协会在日内瓦公布计划。Facebook 同时介绍配套钱包 Calibra，后者是用户入口。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2019.10",
+      "text": "首批 21 家成员签署协会章程，建立议事与治理框架。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2020.04",
+      "text": "协会向瑞士金融市场监管局提交支付系统许可申请。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2020.05.26",
+      "text": "大卫·马库斯宣布钱包从 Calibra 更名为 Novi，钱包与支付网络使用不同品牌。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2020.12.01",
+      "text": "Libra 协会更名为 Diem 协会。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2021.05.12",
+      "text": "协会宣布将业务重点转向美国，与 Silvergate Bank 合作。瑞士监管机构确认撤回原支付系统许可申请。",
+      "refs": [
+        6,
+        4
+      ]
+    },
+    {
+      "date": "2022.01.31",
+      "text": "Diem 宣布出售知识产权等资产。负责人称，与美国联邦监管方沟通后，团队判断计划无法继续推进。买方披露现金及股票合计对价约 1.82 亿美元。",
+      "refs": [
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

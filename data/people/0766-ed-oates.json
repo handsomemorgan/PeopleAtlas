@@ -1,0 +1,142 @@
+{
+  "slug": "ed-oates",
+  "name": "Ed Oates",
+  "zh": "埃德·奥茨",
+  "role": "参与创办软件开发实验室和早期数据库工程。",
+  "org": "Oracle",
+  "orgZh": "甲骨文",
+  "field": "数据库与云服务",
+  "hub": "奥斯汀 · 硅谷起家",
+  "summary": "埃德·奥茨是甲骨文三名联合创始人之一。他的技术经历涉及计算机底层工作方式和软件项目管理。早期团队不仅要写出数据库，还要规划交付、适配不同机器，并让外部客户真正用起来。退出公司后，他继续参与母校的科学教育与校友事务。",
+  "oids": [
+    277
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Ed Oates | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/ed-oates/"
+    },
+    {
+      "title": "What Happened to the Co-Founders of Oracle?: DOAG e.V.",
+      "url": "https://www.doag.org/en/home/news/what-happened-to-the-co-founders-of-oracle/"
+    },
+    {
+      "title": "Director Profiles | Tower Foundation",
+      "url": "https://ou10live.sjsu.edu/towerfoundation/about-us/board-of-directors/director-profiles.php"
+    },
+    {
+      "title": "Introduction to Oracle Database",
+      "url": "https://docs.oracle.com/en/database/oracle/oracle-database/21/cncpt/introduction-to-oracle-database.html"
+    },
+    {
+      "title": "About Oracle | Company Information | Oracle",
+      "url": "https://www.oracle.com/corporate/"
+    },
+    {
+      "title": "Oracle and Sun Overview and Frequently Asked Questions for Partners",
+      "url": "https://www.oracle.com/ocom/groups/public/%40ocom/documents/webcontent/042646.pdf#page=1"
+    },
+    {
+      "title": "Oracle Completes Acquisition of Cerner",
+      "url": "https://www.oracle.com/news/announcement/oracle-completes-acquisition-of-cerner-2022-06-07/"
+    },
+    {
+      "title": "Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs",
+      "url": "https://www.oracle.com/news/announcement/oracle-corporation-announces-promotion-of-clay-magouyrk-and-mike-scilia-2025-09-22/"
+    },
+    {
+      "title": "Board of Directors | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/board-of-directors/"
+    },
+    {
+      "title": "Oracle - Oracle Announces Record Q4 and FY 2026 Results Driven by Cloud Infrastructure & Clo…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx"
+    },
+    {
+      "title": "We’re Salesforce, the #1 AI CRM. | Salesforce",
+      "url": "https://www.salesforce.com/company/our-story/"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Executive Leadership | Oracle",
+      "url": "https://www.oracle.com/corporate/executives/"
+    },
+    {
+      "title": "Transitioning Google Cloud After Three Great Years | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/transitioning-google-cloud-after-three-great-years"
+    },
+    {
+      "title": "Balaji Thiagarajan",
+      "url": "https://assets.ctfassets.net/orqped9h4wgz/63VIbcIDSpKcaQDulkv41e/b563edde56630202047cfa1a100be39c/balaji-thiagarajan-bio.pdf#page=1"
+    },
+    {
+      "title": "Benoit Dageville",
+      "url": "https://www.snowflake.com/en/blog/authors/benoit-dageville/"
+    },
+    {
+      "title": "THE BOARD OF DIRECTORS AND CORPORATE GOVERNANCE",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000023/snowflake2026ars.pdf#page=14"
+    },
+    {
+      "title": "Stuart Levey | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/stuart-levey/"
+    }
+  ],
+  "timeline": [
+    [
+      "1968",
+      "在圣何塞州立大学取得数学学位。"
+    ],
+    [
+      "1977",
+      "与迈纳、埃里森共同创办软件开发实验室。"
+    ],
+    [
+      "1979",
+      "公司推出 Oracle V2。"
+    ],
+    [
+      "1986",
+      "甲骨文上市。"
+    ],
+    [
+      "1990年代中期",
+      "结束在甲骨文的工作。母校与行业回顾对具体年份记载不一。"
+    ],
+    [
+      "1999",
+      "出售退休后经营的家庭影院器材商店。"
+    ]
+  ],
+  "works": [
+    [
+      "产品工程",
+      "从客户项目出发安排软件开发和交付，与数据库研发、销售团队合作，把早期技术变为可复制的商业产品。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "校友档案 · 圣何塞州立大学",
+      "title": "数学系校友埃德·奥茨",
+      "desc": "校方回顾其甲骨文副总裁经历及对科学学院的支持。",
+      "url": "https://ou10live.sjsu.edu/towerfoundation/about-us/board-of-directors/director-profiles.php",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "圣何塞州立大学数学学士。",
+  "headline": "甲骨文联合创始人、前副总裁",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ed_Oates.MP.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "by": "Senior Captain Thrawn"
+  },
+  "pic": "portraits/ed-oates.jpg"
+}

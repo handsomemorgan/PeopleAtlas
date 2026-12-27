@@ -1,0 +1,102 @@
+{
+  "slug": "julie-wainwright",
+  "name": "Julie Wainwright",
+  "zh": "朱莉·温赖特",
+  "role": "CEO，负责品牌投放、上市及最终收缩。后来创办奢侈品寄售平台 The RealReal。",
+  "org": "Pets.com",
+  "orgZh": "Pets.com",
+  "field": "电商物流",
+  "hub": "旧金山",
+  "summary": "朱莉·温赖特两次带领电商企业上市。Pets.com 需要把重且利润薄的宠物用品寄到消费者手中，广告带来的知名度没能抵消履约成本。后来她创办 The RealReal，把鉴定、定价与寄售服务用于高单价二手奢侈品。",
+  "oids": [
+    266
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Julie Wainwright — Entrepreneur, Author, Speaker",
+      "url": "https://juliewainwright.com/"
+    },
+    {
+      "title": "The RealReal Founder, CEO Julie Wainwright Steps Down - JCK",
+      "url": "https://www.jckonline.com/editorial-article/realreal-ceo-wainwright-resigns/"
+    },
+    {
+      "title": "Pets.com · 2000 年 11 月董事会清算决定",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581100004383/f66158ex99-1.txt"
+    },
+    {
+      "title": "Julie Wainwright talks of Pets.com, Internet's evolution",
+      "url": "https://www.houstonchronicle.com/tech/article/Julie-Wainwright-talks-of-Pets-com-Internet-s-5565736.php"
+    },
+    {
+      "title": "Amazon.com-Announces-Investment-in-Pets.com - US Press Center",
+      "url": "https://press.aboutamazon.com/1999/3/amazon-com-announces-investment-in-pets-com"
+    },
+    {
+      "title": "Pets.com · 2000 年第二季度 10-Q，运费及毛利",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000089161800004394/e10-q.txt"
+    },
+    {
+      "title": "Pets.com Rolls Over, Prepares to Shut Down - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2000-nov-08-fi-48684-story.html"
+    },
+    {
+      "title": "CNET News.com - WebMagic",
+      "url": "https://www.webmagic.com/cnet-news-com/"
+    },
+    {
+      "title": "IPET Holdings（原 Pets.com）· 2000 年 10-K，公司设立、融资和清算",
+      "url": "https://www.sec.gov/Archives/edgar/data/1100683/000109581101002065/f71096e10-k.txt"
+    }
+  ],
+  "timeline": [
+    [
+      "1997",
+      "出任在线视频零售商 Reel.com 首席执行官。"
+    ],
+    [
+      "1999",
+      "接掌 Pets.com。亚马逊同年宣布投资。"
+    ],
+    [
+      "2000.02",
+      "推动公司上市，当年十一月宣布停止经营。"
+    ],
+    [
+      "2011.06",
+      "创建 The RealReal。"
+    ],
+    [
+      "2019",
+      "带领 The RealReal 上市。"
+    ],
+    [
+      "2022.06",
+      "离任 The RealReal 首席执行官。"
+    ],
+    [
+      "2025",
+      "出版《Time to Get Real》。"
+    ]
+  ],
+  "works": [
+    [
+      "奢侈品寄售",
+      "为卖家处理鉴定、摄影、定价与发货，借助平台信誉降低买家对二手商品真伪的顾虑。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 回忆录",
+      "title": "Time to Get Real",
+      "desc": "温赖特回顾从宠物电商失败到建立奢侈品寄售平台的经历。",
+      "url": "https://juliewainwright.com/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Pets.com 前首席执行官、The RealReal 创始人",
+  "direct": 5
+}

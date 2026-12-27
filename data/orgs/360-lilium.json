@@ -1,0 +1,142 @@
+{
+  "id": 360,
+  "name": "Lilium",
+  "zh": "电动航空 Lilium",
+  "other": [],
+  "hub": "ashes",
+  "city": "慕尼黑",
+  "field": "电动航空",
+  "state": "破产",
+  "until": "2024",
+  "dead": true,
+  "changed": false,
+  "title": "一架原型机，离收费载客还有多远",
+  "story": "把电动涵道风扇装进机翼，起降时向下推，巡航时转向后方。原型机飞起来之后，Lilium 仍须完成适航、生产和交付。几个环节都需要前期投入，乘客却还不能买票。原公司的重组与承接方的再度破产是两件先后发生的事，最终买下约三百项专利资产的是另一家飞行器公司。",
+  "refs": [
+    {
+      "title": "Lilium · 证券申报文件中的创业团队与验证机",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855756/000110465921130300/tm2128480-8_424b3.htm"
+    },
+    {
+      "title": "Archer Aviation - Archer Wins Competitive Bid Process to Acquire Lilium's Patent Portfolio",
+      "url": "https://www.investors.archer.com/news/news-details/2025/Archer-Wins-Competitive-Bid-Process-to-Acquire-Liliums-Patent-Portfolio/default.aspx"
+    },
+    {
+      "title": "Lilium · 合并上市与 Phoenix 原型机试飞记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855756/000110465922044855/tm2210543-3_424b3.htm"
+    },
+    {
+      "title": "Lilium · 年报中的首席执行官任职与空客经历",
+      "url": "https://www.bayern.landtag.de/fileadmin/lobbyregister/DEBYLT015C/0001410578-24-000206.pdf#page=77"
+    },
+    {
+      "title": "Airbus Executive To Take Over As CEO Of EVTOL Startup Lilium | Aviation Week",
+      "url": "https://aviationweek.com/aerospace/advanced-air-mobility/airbus-executive-take-over-ceo-evtol-startup-lilium"
+    },
+    {
+      "title": "eVTOL developer Lilium Aerospace - successor company files for insolvency | GÖRG",
+      "url": "https://www.goerg.de/en/insights/publications/24-02-2025/evtol-developer-lilium-aerospace-successor-company-files-for-insolvency"
+    },
+    {
+      "title": "Archer · 2025 年第三季度业绩及 Lilium 专利交易完成公告",
+      "url": "https://investors.archer.com/news/news-details/2025/Archer-To-Acquire-Los-Angeles-Airport-As-Strategic-Air-Taxi-Network-Hub-and-AI-Testbed/default.aspx"
+    }
+  ],
+  "links": [
+    348,
+    358,
+    175
+  ],
+  "metric": "2025 年 · Archer 以 1,800 万欧元购得约 300 项专利资产",
+  "cast": [
+    {
+      "slug": "daniel-wiegand",
+      "kind": "^",
+      "role": "联合创始人、早期 CEO，参与提出电动涵道风扇构型，后来转向技术创新工作。"
+    },
+    {
+      "slug": "klaus-roewe",
+      "kind": "^",
+      "role": "曾在空客管理 A320 系列，转任 Lilium CEO 后牵头适航、量产准备和融资。"
+    },
+    {
+      "slug": "sebastian-born",
+      "kind": "-",
+      "role": "联合创始人，参与最初飞行器的工程研发与机械设计。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "维甘德、博恩等四名慕尼黑工业大学毕业生共同创业，研究电动垂直起降方案。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2017年底",
+      "text": "启动五座技术验证机 Phoenix 的研制，验证多个分布式推进器协同工作的构型。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2019.05.04",
+      "text": "Phoenix 在多轮地面测试后首次完成无系留、无人驾驶的试飞。试验机与后来规划的商用机型不同。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2021.09.14",
+      "text": "完成与特殊目的收购公司的合并，股票与认股权证在纳斯达克挂牌。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2022.08",
+      "text": "曾主管空客 A320 系列项目的克劳斯·勒韦加入公司，接掌管理层，推进商用机型的研发与适航工作。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "2024.10.29",
+      "text": "德国运营主体申请自行管理下的破产程序，寻找接续资金。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2024.12",
+      "text": "圣诞节前，重组团队找到投资方，尝试通过新公司继续经营。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.02",
+      "text": "承接业务的 Lilium Aerospace 也因预期资金未到位申请破产，原公司资产转入处置。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.10.15",
+      "text": "Archer 宣布在竞标中胜出，拟以 1,800 万欧元购得约 300 项先进空中交通专利资产。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2025.11.06",
+      "text": "Archer 在第三季度业绩发布中确认该批专利完成交割。收购标的是知识产权。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

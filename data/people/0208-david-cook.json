@@ -1,0 +1,114 @@
+{
+  "slug": "david-cook",
+  "name": "David Cook",
+  "zh": "戴维·库克",
+  "role": "创始人，利用数据库提高录像带门店的库存可见度。",
+  "org": "Blockbuster",
+  "orgZh": "百视达",
+  "field": "影视媒体",
+  "hub": "达拉斯",
+  "summary": "戴维·库克原先为得克萨斯的石油与天然气企业提供软件服务。他把计算机库存系统用到录像带出租，既能处理远比普通小店多的片目，也能知道每一盒磁带有没有借出去。首店验证了经营方式，后来的全国扩张由接手的投资团队主导。",
+  "oids": [
+    274
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "First Blockbuster store opens | October 19, 1985 | HISTORY",
+      "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+    },
+    {
+      "title": "Microsoft Word - Blockbusterreport.doc",
+      "url": "https://www.economics-files.pomona.edu/jlikens/SeniorSeminars/sagegroup2005/Reports/Blockbusterreport.pdf#page=4"
+    },
+    {
+      "title": "DEF 14A — ddef14a.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/855612/000093066102001966/ddef14a.txt"
+    },
+    {
+      "title": "Who really killed Blockbuster?",
+      "url": "https://www.retaildive.com/news/who-really-killed-blockbuster/564314/"
+    },
+    {
+      "title": "Last Blockbuster Video Store in the U.S.",
+      "url": "https://www.oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/pdf/#page=1"
+    },
+    {
+      "title": "Blockbuster to End Domestic Retail, DVD By Mail Services",
+      "url": "https://newsroom.notified.com/dish-tv/posts/pressreleases/blockbuster-to-end-domestic-retail-dvd-by-mai"
+    },
+    {
+      "title": "A timeline of Blockbuster's ride from megahit to flop",
+      "url": "https://www.retaildive.com/news/a-timeline-of-blockbusters-ride-from-megahit-to-flop/564305/"
+    },
+    {
+      "title": "Academy of Achievement H Wayne Huizenga | SMEI",
+      "url": "https://smei.org/mission/aboutacademy/honoreesacademy/wayne_huizenga/"
+    },
+    {
+      "title": "Blockbuster CEO to leave in &#0039;07",
+      "url": "https://www.inquirer.com/philly/business/20070321_Blockbuster_CEO_to_leave_in_07.html"
+    },
+    {
+      "title": "How I Did It: Blockbuster’s Former CEO on Sparring with an Activist Shareholder",
+      "url": "https://hbr.org/2011/04/how-i-did-it-blockbusters-former-ceo-on-sparring-with-an-activist-shareholder"
+    },
+    {
+      "title": "Blockbuster 向美国证交会提交的在线租赁业务报道",
+      "url": "https://www.sec.gov/Archives/edgar/data/905895/000119312505049476/d425.htm"
+    },
+    {
+      "title": "Blockbuster adds to online rental program - Los Angeles Times",
+      "url": "https://www.latimes.com/archives/la-xpm-2006-nov-02-fi-briefs2x.6-story.html"
+    },
+    {
+      "title": "DISH Network Completes Acquisition of Blockbuster Assets",
+      "url": "https://www.prnewswire.com/news-releases/dish-network-completes-acquisition-of-blockbuster-assets-120735549.html"
+    },
+    {
+      "title": "Experience: I manage the last Blockbuster in the world | Life and style | The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2019/may/17/i-manager-the-last-blockbuster-store-in-the-world"
+    }
+  ],
+  "timeline": [
+    [
+      "1984",
+      "创办后来名为 ZixIt 的 Amtech 并任董事。"
+    ],
+    [
+      "1985.10",
+      "在达拉斯开出首家百视达，店里约有八千盒录像带。"
+    ],
+    [
+      "1986",
+      "增开三家店。"
+    ],
+    [
+      "1987",
+      "向包括休伊曾加在内的投资者出售部分股权，随后离开百视达。"
+    ],
+    [
+      "1995",
+      "回到 ZixIt 董事会。"
+    ]
+  ],
+  "works": [
+    [
+      "门店数据库",
+      "把片名、库存和顾客的借还记录放进同一套系统，让大店在增加品种的同时保持周转效率。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "商业史 · HISTORY",
+      "title": "首家百视达如何改变录像带租赁",
+      "desc": "从达拉斯首店库存和早期扩张谈起。",
+      "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "百视达创始人、软件创业者",
+  "direct": 4
+}

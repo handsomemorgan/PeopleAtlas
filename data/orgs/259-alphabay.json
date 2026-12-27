@@ -1,0 +1,122 @@
+{
+  "id": 259,
+  "name": "AlphaBay",
+  "zh": "阿尔法湾（初代）",
+  "other": [],
+  "hub": "abyss",
+  "city": "跨国案件",
+  "field": "非法交易平台",
+  "state": "查封",
+  "until": "2017",
+  "dead": true,
+  "changed": false,
+  "title": "跨国行动与市场迁移",
+  "story": "初代 AlphaBay 交易涉及毒品、失窃身份材料等。它与 Hansa 的关停发生在同一次国际协作中。两案对照可以看到，当用户从一个市场转往另一个市场，单一网站的消失并不能反映整个非法市场的变化。",
+  "refs": [
+    {
+      "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+      "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Pleads Guilty to Racketeering Charges Related…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-pleads-guilty-racketeering-charges-related-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Sentenced to 11 Years in Prison for Moderating…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "Office of Public Affairs | Colorado Man Sentenced to 11 Years in Prison for Moderating Dispu…",
+      "url": "https://www.justice.gov/archives/opa/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "美国司法部 · 跨国犯罪的资产追缴案例，AlphaBay",
+      "url": "https://www.justice.gov/usao/page/file/1106771/dl#page=110"
+    },
+    {
+      "title": "AlphaBay-Cazes Forfeiture Complaint and Exhibits",
+      "url": "https://www.justice.gov/archives/opa/press-release/file/982821/dl#page=17"
+    }
+  ],
+  "links": [
+    264,
+    258,
+    260,
+    262
+  ],
+  "metric": "2017 年 7 月 · 初代平台被查封",
+  "cast": [
+    {
+      "slug": "alexandre-cazes",
+      "kind": "!",
+      "role": "美国起诉书指称的初代平台经营者。其死亡后案件终止，生前未就此受审。"
+    },
+    {
+      "slug": "bryan-herrell",
+      "kind": "-",
+      "role": "曾在平台处理交易纠纷，2020 年在美国就参与犯罪组织活动认罪并获刑。"
+    },
+    {
+      "slug": "rob-wainwright",
+      "kind": "?",
+      "role": "时任欧洲刑警组织执行主任，代表协作机构公布跨国行动成果。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2014.12",
+      "text": "据美国起诉书，初代 AlphaBay 在这一时期向公众开放。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2017.06",
+      "text": "加州弗雷斯诺的联邦大陪审团起诉卡兹。查封网站时，针对他的刑事程序已开始。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "美国与泰国等国执法机构协作，查封初代平台并拘捕被指为经营者的亚历山大·卡兹。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "荷兰方面同步宣布对 Hansa 的接管与查封，两个市场之间的用户迁移成为调查的一部分。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "卡兹在泰国羁押期间死亡，美国随后撤销对他的指控，其个人没有经本案审判定罪。",
+      "refs": [
+        1,
+        3
+      ]
+    },
+    {
+      "date": "2020.01",
+      "text": "曾负责处理交易纠纷的赫雷尔在加州认罪，承认参与犯罪组织活动的共谋。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2020.09",
+      "text": "赫雷尔被判 11 年监禁。判决针对他本人参与的行为。",
+      "refs": [
+        3,
+        5
+      ]
+    }
+  ]
+}

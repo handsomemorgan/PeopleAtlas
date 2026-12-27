@@ -1,0 +1,188 @@
+{
+  "id": 164,
+  "name": "Twitter",
+  "zh": "推特 · 现名 X",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山 · 奥斯汀",
+  "field": "社交网络",
+  "state": "更名",
+  "until": "2023",
+  "dead": false,
+  "changed": true,
+  "title": "公共时间线的三次易主",
+  "story": "面向手机短信的字数限制催生了极短的公开消息，关注与转发又使个人可以绕过传统媒体直接触达受众。平台靠广告变现，治理和内容安全的变化很快传导给广告客户。私有化之后，公司试验订阅服务，并逐步成为 Grok 的分发渠道。",
+  "refs": [
+    {
+      "title": "Twitter, Inc.",
+      "url": "https://en.wikipedia.org/wiki/Twitter%2C_Inc."
+    },
+    {
+      "title": "Twitter · 首次公开发行申报文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418091/000095012313007113/filename1.htm"
+    },
+    {
+      "title": "Twitter · 私有化交易交割公告",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001418091/84881052-8f1d-4857-bda8-2fdb55ebce68.pdf#page=4"
+    },
+    {
+      "title": "X’s tumultuous journey under Elon Musk By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/xs-tumultuous-journey-under-elon-musk-4128725"
+    },
+    {
+      "title": "Musk’s social media firm X bought by his AI company, valued at $33 billion By Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/musks-xai-buys-musks-x-social-media-platform-for-33-billion-3929163"
+    },
+    {
+      "title": "SpaceX - Updates",
+      "url": "https://new.spacex.com/updates"
+    },
+    {
+      "title": "Y Combinator",
+      "url": "https://www.ycombinator.com/founders/sachin-agarwal"
+    },
+    {
+      "title": "Today in History: November 7, Twitter becomes public company",
+      "url": "https://apnews.com/article/e99222259c8f253adf17af642408173e"
+    },
+    {
+      "title": "Twitter · 历年季度活跃用户及财务数据",
+      "url": "https://investor.twitterinc.com/files/doc_financials/2015/q1/Q115_Selected_Company_Metrics_and_Financials_FINAL.pdf#page=1"
+    },
+    {
+      "title": "Experimenting to solve cramming",
+      "url": "https://blog.x.com/en/engineering/experimenting-to-solve-cramming"
+    },
+    {
+      "title": "SpaceX · 2026 年第三季度报告及集团合并事项",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "title": "Vine Loses Its Last Co-Founder To Twitter Layoffs | TechCrunch",
+      "url": "https://techcrunch.com/2015/10/16/vine-loses-its-last-co-founder-to-twitter-layoffs/"
+    },
+    {
+      "title": "Colin Kroll, Co-Founder of Vine and HQ Trivia, Found Dead",
+      "url": "https://time.com/5481002/colin-kroll-vine-hq-trivia-found-dead/"
+    }
+  ],
+  "links": [
+    163,
+    160,
+    187,
+    60,
+    73,
+    356
+  ],
+  "metric": "2022 年私有化对价约 440 亿美元",
+  "cast": [
+    {
+      "slug": "jack-dorsey",
+      "kind": "^",
+      "role": "联合创始人、两度担任 CEO，在早期产品和后来移动化中扮演核心角色。"
+    },
+    {
+      "slug": "evan-williams",
+      "kind": "^",
+      "role": "Odeo 联合创始人，支持拆出 Twitter，后任 CEO。"
+    },
+    {
+      "slug": "biz-stone",
+      "kind": "^",
+      "role": "联合创始人，参与早期产品、品牌与社区规则设计。"
+    },
+    {
+      "slug": "elon-musk",
+      "kind": "*",
+      "role": "2022 年收购方，主导私有化、品牌调整和与 xAI 的整合。"
+    },
+    {
+      "slug": "linda-yaccarino",
+      "kind": "^",
+      "role": "曾任广告业务高管，2023 至 2025 年担任 X 的 CEO。"
+    },
+    {
+      "slug": "sachin-agarwal",
+      "kind": "-",
+      "role": "收购 Posterous 后加入，负责手机照片、个人资料页等消费产品。"
+    },
+    {
+      "slug": "dom-hofmann",
+      "kind": "-",
+      "role": "Twitter 收购 Vine 后参与移动视频产品开发，于 2014 年 1 月离任。"
+    },
+    {
+      "slug": "colin-kroll",
+      "kind": "%",
+      "role": "团队被收购后继续开发 Vine，2014 年离开 Twitter，2018 年去世。"
+    },
+    {
+      "slug": "rus-yusupov",
+      "kind": "-",
+      "role": "参与运营短视频应用 Vine，在 2015 年 10 月离开 Twitter。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2006",
+      "text": "Jack Dorsey 等人在播客公司 Odeo 内做出短消息项目，Twitter 向公众开放。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2013.11.07",
+      "text": "Twitter 在纽约证券交易所挂牌。该年第四季度，全球月活跃用户达到 2.41 亿。",
+      "refs": [
+        2,
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2017.11",
+      "text": "将部分语种的推文上限从 140 个字符放宽到 280 个。团队公布的试验结果中，只有 5% 的推文超过旧上限。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2022",
+      "text": "马斯克以约 440 亿美元完成私有化，公司退市并大幅调整人员和产品。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "品牌改为 X，琳达·亚卡里诺出任 CEO，负责商业运营。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025.03.28",
+      "text": "xAI 以换股方式收购 X。交易公布时给 X 股权的估值为 330 亿美元。",
+      "refs": [
+        5,
+        11
+      ]
+    },
+    {
+      "date": "2025.07",
+      "text": "亚卡里诺宣布卸任，结束在 X 约两年的 CEO 任期。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "xAI 并入 SpaceX，社交平台再次改变集团归属。",
+      "refs": [
+        6,
+        11
+      ]
+    }
+  ]
+}

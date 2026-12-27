@@ -1,0 +1,116 @@
+{
+  "slug": "enrico-bondi",
+  "name": "Enrico Bondi",
+  "zh": "恩里科·邦迪",
+  "role": "危机后出任特别管理人，组织债务重组和工业调整，负责维持生产体系的延续。",
+  "org": "Parmalat",
+  "orgZh": "帕玛拉特",
+  "field": "乳制品",
+  "hub": "科莱基奥",
+  "summary": "邦迪学化学出身，因接手陷入困境的大企业而知名。在帕玛拉特，他要同时面对银行、工会和乳品供应商。重组要处理旧股和旧债，维持工厂运转则要保证每天都有钱收奶。",
+  "oids": [
+    364
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Bondi, Enrico - Enciclopedia - Treccani",
+      "url": "https://www.treccani.it/enciclopedia/enrico-bondi/"
+    },
+    {
+      "title": "Agreement signed on industrial relations as Parmalat restructures",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/agreement-signed-industrial-relations-parmalat-restructures"
+    },
+    {
+      "title": "Parmalat shares make confident return – The Irish Times",
+      "url": "https://www.irishtimes.com/business/parmalat-shares-make-confident-return-1.502361"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.lactalis.com/en/our-history"
+    },
+    {
+      "title": "意大利特雷卡尼百科 · 帕玛拉特的产品与扩张",
+      "url": "https://www.treccani.it/enciclopedia/parmalat_%28Lessico-del-XXI-Secolo%29/"
+    },
+    {
+      "title": "Calisto Tanzi, Parmalat founder convicted over huge 2003 bankruptcy, dies at 83 | Euronews",
+      "url": "https://www.euronews.com/2022/01/01/italy-tanzi"
+    },
+    {
+      "title": "Parmalat Finanziaria S.p.A.",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+    },
+    {
+      "title": "Annual Report at December 31, 2005 - merger and acquisition",
+      "url": "https://doczz.net/doc/4971972/annual-report-at-december-31--2005"
+    },
+    {
+      "title": "Parmalat, Cassazione conferma condanne. Lieve sconto a Tanzi | Sky TG24",
+      "url": "https://tg24.sky.it/cronaca/2014/03/07/parmalat_cassazione_conferma_condanne_sconto_calisto_tanzi"
+    },
+    {
+      "title": "意大利证券交易所 · 2019 年摘牌名单",
+      "url": "https://www.borsaitaliana.it/borsaitaliana/statistiche/statistiche-storiche/revoche.en.pdf#page=10"
+    },
+    {
+      "title": "Ex Parmalat chief Tanzi buried in Parma - Business - Ansa.it",
+      "url": "https://www.ansa.it/english/news/business/2022/01/03/ex-parmalat-chief-tanzi-buried-in-parma_a74e8921-abeb-4e64-b8d6-332f4b4049ad.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1957",
+      "踏入工业界。"
+    ],
+    [
+      "1993",
+      "参与意大利工业集团 Montedison 的重整。"
+    ],
+    [
+      "2003.12",
+      "帕玛拉特陷入危机，他接手整顿工作。"
+    ],
+    [
+      "2004.07",
+      "向政府和工会提交重组方案。"
+    ],
+    [
+      "2005.10",
+      "重组后的公司股票恢复交易。"
+    ],
+    [
+      "2011",
+      "法国 Lactalis 取得控制权，他结束在公司的管理工作。"
+    ],
+    [
+      "2012",
+      "转向意大利政府公共采购及支出审查工作。"
+    ]
+  ],
+  "works": [
+    [
+      "特别管理",
+      "调整生产与就业安排，维持核心乳品供应。"
+    ],
+    [
+      "债务重组",
+      "推动债权人与新公司股权之间的重组安排。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2004 · 重组方案",
+      "title": "怎样维持一家乳业公司的日常生产",
+      "desc": "欧洲生活与工作条件改善基金会记录重组对工厂及员工的影响。",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/agreement-signed-industrial-relations-parmalat-restructures",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "毕业于佛罗伦萨大学化学专业。",
+  "focus": "工业管理、企业重整",
+  "headline": "帕玛拉特原特别管理人",
+  "direct": 4
+}

@@ -1,0 +1,123 @@
+{
+  "id": 111,
+  "name": "µTorrent",
+  "zh": "轻量文件传输客户端",
+  "other": [],
+  "hub": "europe",
+  "city": "瑞典",
+  "field": "网络软件",
+  "state": "出售",
+  "until": "2006",
+  "dead": false,
+  "changed": true,
+  "title": "极小的安装包与一支流媒体技术团队",
+  "story": "斯特里格斯把文件分发程序做得体积小、内存占用低。埃克与洛伦特松看中了开发者优化传输与播放的能力。收购随后转手给 BitTorrent，开发者则继续构建 Spotify。这里追踪的是软件项目和人员流动。",
+  "refs": [
+    {
+      "title": "BitTorrent Inc Buys uTorrent * TorrentFreak",
+      "url": "https://torrentfreak.com/BitTorrent-inc-buys-%C2%B5torrent/"
+    },
+    {
+      "title": "BitTorrent Inc. acquires uTorrent - AfterDawn",
+      "url": "https://www.afterdawn.com/news/article.cfm/2006/12/07/bittorrent_inc_acquires_utorrent"
+    },
+    {
+      "title": "Spotify Owned uTorrent Before BitTorrent Inc. Acquired It * TorrentFreak",
+      "url": "https://torrentfreak.com/spotify-owned-utorrent-before-bittorrent-acquired-it-180305/"
+    },
+    {
+      "title": "uTorrent Turns 10 Years Old Today * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-turns-10-years-old-today-150918/"
+    },
+    {
+      "title": "Lunch with the FT: Daniel Ek",
+      "url": "https://www.euro2day.gr/ftcom_en/article-ft-en/1139430/lunch-with-the-ft-daniel-ek.html"
+    },
+    {
+      "title": "uTorrent Breaks 100 Million Monthly Users * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-breaks-100-million-monthly-users-110817/"
+    },
+    {
+      "title": "uTorrent Debuts Native Android Client * TorrentFreak",
+      "url": "https://torrentfreak.com/utorrent-debuts-native-android-client-120905/"
+    },
+    {
+      "title": "BitTorrent launches uTorrent Web to let you download and play files in your browser | Ventur…",
+      "url": "https://venturebeat.com/business/bittorrent-launches-utorrent-web-to-let-you-download-and-play-files-in-your-browser"
+    },
+    {
+      "title": "BitTorrent's uTorrent Web passes 1 million daily active users | VentureBeat",
+      "url": "https://venturebeat.com/business/bittorrents-utorrent-web-passes-1-million-daily-active-users"
+    }
+  ],
+  "links": [
+    109,
+    110
+  ],
+  "metric": "2006 年 12 月 · BitTorrent 收购客户端",
+  "cast": [
+    {
+      "slug": "ludvig-strigeus",
+      "kind": "^",
+      "role": "原始开发者，优化程序体积和性能，随后参与开发 Spotify。"
+    },
+    {
+      "slug": "daniel-ek",
+      "kind": "^",
+      "role": "在软件所有权变动期间短暂担任经营负责人，与开发者合作筹建流媒体服务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005.09.18",
+      "text": "斯特里格斯发布轻量客户端 µTorrent，受到个人电脑用户关注。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "Spotify 早期团队取得该项目，埃克短暂参与经营，斯特里格斯着手建设音乐服务。",
+      "refs": [
+        3,
+        5
+      ]
+    },
+    {
+      "date": "2006.12.07",
+      "text": "BitTorrent 公司宣布收购客户端，软件所有权与原开发者的工作去向分开。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2011.08",
+      "text": "BitTorrent 向 TorrentFreak 确认，µTorrent 每月使用人数超过一亿。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2012.09.05",
+      "text": "发布 Android 原生客户端。用户可以在手机和平板电脑上直接下载文件。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2018.09",
+      "text": "推出 µTorrent Web，把下载管理和视频播放放进浏览器界面。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2018.10.04",
+      "text": "约一个月后，运营方宣布网页版本的日活跃用户超过 100 万。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

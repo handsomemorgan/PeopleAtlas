@@ -1,0 +1,154 @@
+{
+  "id": 336,
+  "name": "Cohere",
+  "zh": "Cohere 企业人工智能",
+  "other": [],
+  "hub": "orbit",
+  "city": "多伦多",
+  "field": "企业人工智能",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "当企业要求数据留在自己的环境里",
+  "story": "企业的文档散在不同系统，员工之间还有权限差异。Cohere 将模型、检索与工作流结合，并支持在受控环境中部署。与德国 Aleph Alpha 的结合，进一步把数据管辖、部署位置和供应商选择带进企业采购决策。",
+  "refs": [
+    {
+      "title": "Cohere and University of Toronto Partner on Responsible AI | Cohere",
+      "url": "https://cohere.com/blog/blog/cohere-university-of-toronto-announcement"
+    },
+    {
+      "title": "About Our Company | Cohere",
+      "url": "https://cohere.com/about"
+    },
+    {
+      "title": "Announcing Command A | Cohere",
+      "url": "https://docs.cohere.com/v2/changelog/command-a"
+    },
+    {
+      "title": "An Overview of Cohere's Models | Cohere",
+      "url": "https://docs.cohere.com/docs/models"
+    },
+    {
+      "title": "Cohere & Aleph Alpha: Transatlantic Sovereign AI | Cohere",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement"
+    },
+    {
+      "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+    },
+    {
+      "title": "AI startup Cohere raises US$40-million for natural language software: Globe and Mail | Unive…",
+      "url": "https://www.utoronto.ca/news/ai-startup-cohere-raises-us40-million-natural-language-software-globe-and-mail"
+    },
+    {
+      "title": "Research | Cohere Labs",
+      "url": "https://cohere.com/research"
+    },
+    {
+      "title": "Attention is All you Need",
+      "url": "https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf#page=1"
+    },
+    {
+      "title": "Canada’s Top 40 Under 40 – Nick Frosst<br><span class=\"with\">with <a href='/honoree/1015/aid…",
+      "url": "https://canadastop40under40.com/honoree/1016/nick-frosst"
+    },
+    {
+      "title": "Ivan Zhang – C.D. Howe Institute",
+      "url": "https://cdhowe.org/our-people/ivan-zhang/"
+    },
+    {
+      "title": "Introducing Command A+ | Cohere",
+      "url": "https://cohere.com/blog/command-a-plus"
+    },
+    {
+      "title": "Introducing North: A secure AI workspace to get more done",
+      "url": "https://cohere.com/blog/north-eap"
+    }
+  ],
+  "links": [
+    212,
+    335,
+    14,
+    293,
+    294,
+    288
+  ],
+  "metric": "2026 年 12 月完成与 Aleph Alpha 的合并",
+  "cast": [
+    {
+      "slug": "aidan-gomez",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，参与 Transformer 原始论文，领导企业模型和私有部署业务。"
+    },
+    {
+      "slug": "nick-frosst",
+      "kind": "*",
+      "role": "联合创始人、机器学习研究人员，参与把语言模型研究转化为企业应用。"
+    },
+    {
+      "slug": "ivan-zhang",
+      "kind": "*",
+      "role": "联合创始人，参与创建 for.ai 研究社区，负责推进 North 企业产品与公共部门合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2017",
+      "text": "戈麦斯和伊万·张参与发起远程研究网络 for.ai。同年，戈麦斯参与发表提出 Transformer 的论文。",
+      "refs": [
+        8,
+        9
+      ]
+    },
+    {
+      "date": "2019.09",
+      "text": "戈麦斯、弗罗斯特和伊万·张在多伦多创办 Cohere。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2022.06",
+      "text": "早期社区以 Cohere For AI 的名称重启，让独立研究者也能远程参与项目。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2024",
+      "text": "发布 Command R 系列模型，强化利用检索结果回答问题和调用工具的能力。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "推出 North 工作平台，将企业信息检索和任务执行连接起来。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.05.20",
+      "text": "发布支持 48 种语言的 Command A+，将推理、视觉和多语言任务放进同一模型。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "宣布与德国 Aleph Alpha 签署业务合并协议，两家公司均面向有数据与部署要求的机构。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026年12月",
+      "text": "23 日宣布获得所需监管批准并完成业务合并。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

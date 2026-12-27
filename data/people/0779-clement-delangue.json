@@ -1,0 +1,134 @@
+{
+  "slug": "clement-delangue",
+  "name": "Clément Delangue",
+  "zh": "克莱芒·德朗格",
+  "role": "联合创始人兼 CEO，推动从聊天应用到开放模型社区的转型。",
+  "org": "Hugging Face",
+  "orgZh": "Hugging Face 模型社区",
+  "field": "开源机器学习",
+  "hub": "纽约 · 巴黎",
+  "summary": "克莱芒·德朗格在大学做过课堂笔记共享工具。几年后，Hugging Face 团队为方便大家使用 BERT，把模型移植到 PyTorch 并开放代码。开发者的回应让他和两位联合创始人看清，聊天应用背后的工具本身就值得经营。",
+  "oids": [
+    288
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Clement Delangue Bio",
+      "url": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/clem_bio.pdf#page=1"
+    },
+    {
+      "title": "Hugging Face: Open-Sourcing the Future of AI | Sequoia Capital",
+      "url": "https://sequoiacap.com/article/clem-delangue-spotlight"
+    },
+    {
+      "title": "Transformers: State-of-the-Art Natural Language Processing",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/"
+    },
+    {
+      "title": "Hugging Face rejoint Nvidia : deux X2003 au cœur de l’essor de l’IA ouverte - École polytech…",
+      "url": "https://www.polytechnique.edu/actualites/hugging-face-rejoint-nvidia-deux-x2003-au-coeur-de-lessor-de-lia-ouverte"
+    },
+    {
+      "title": "英伟达向美国 SEC 申报 · 与 Hugging Face 签署收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "title": "What is Hugging Face? | IBM",
+      "url": "https://www.ibm.com/think/topics/hugging-face"
+    },
+    {
+      "title": "Written Testimony of Clement Delangue",
+      "url": "https://huggingface.co/datasets/huggingface/policy-docs/resolve/refs%2Fpr%2F4/2023_HCSST_CongressionalTestimony.pdf#page=1"
+    },
+    {
+      "title": "XetHub is joining Hugging Face!",
+      "url": "https://huggingface.co/blog/xethub-joins-hf"
+    },
+    {
+      "title": "Introducing The World's Largest Open Multilingual Language Model: BLOOM",
+      "url": "https://huggingface.co/blog/bloom"
+    },
+    {
+      "title": "Hugging Face to sell open-source robots thanks to Pollen Robotics acquisition 🤖",
+      "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+    },
+    {
+      "title": "NVIDIA to Acquire Hugging Face | NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"
+    },
+    {
+      "title": "Ex-Tesla Optimus scientist unveils European humanoid robot startup | Electrek",
+      "url": "https://electrek.co/2026/07/07/tesla-optimus-scientist-uma-humanoid-robot/"
+    }
+  ],
+  "timeline": [
+    [
+      "少年时期",
+      "和哥哥在 eBay 销售进口摩托车与全地形车。"
+    ],
+    [
+      "2011",
+      "在都柏林交换学习期间探索多人协作记笔记，开发 UniShared。"
+    ],
+    [
+      "2012",
+      "大学毕业，曾在计算机视觉创业公司 Moodstocks 做产品，当年离开。"
+    ],
+    [
+      "2016",
+      "在纽约与肖蒙、沃尔夫共同创办 Hugging Face，开发开放域聊天机器人。"
+    ],
+    [
+      "2018",
+      "团队公开 BERT 的 PyTorch 实现，逐渐将重心转到模型工具。"
+    ],
+    [
+      "2020",
+      "与同事在 EMNLP 发表 Transformers 工具库论文。"
+    ],
+    [
+      "2026.09",
+      "公司与英伟达签订收购协议，交割仍取决于监管等条件。"
+    ]
+  ],
+  "works": [
+    [
+      "从用户到开发者",
+      "他早期在视觉识别产品上思考人们会用手机识别什么。转向模型社区后，用户变成了需要在自己产品里接入模型的开发者。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 人物特写",
+      "title": "Hugging Face 如何从聊天应用走向开源",
+      "desc": "文章追溯德朗格的课堂协作项目、初创公司经历，以及开放 BERT 实现后开发者的反应。",
+      "url": "https://sequoiacap.com/article/clem-delangue-spotlight",
+      "together": [
+        "thomas-wolf",
+        "julien-chaumond"
+      ]
+    },
+    {
+      "type": "2020 · EMNLP",
+      "title": "Transformers 工具库",
+      "desc": "从产品团队参与撰写的论文看开放模型接口如何服务开发者。",
+      "url": "https://aclanthology.org/2020.emnlp-demos.6/",
+      "together": [
+        "thomas-wolf",
+        "julien-chaumond"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "Hugging Face 联合创始人兼 CEO",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Cl%C3%A9ment_Delangue_on_SiliconANGLE_theCUBE.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "by": "SiliconANGLE theCUBE"
+  },
+  "pic": "portraits/clement-delangue.jpg"
+}

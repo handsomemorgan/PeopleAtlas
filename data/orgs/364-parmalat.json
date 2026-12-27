@@ -1,0 +1,142 @@
+{
+  "id": 364,
+  "name": "Parmalat",
+  "zh": "帕玛拉特",
+  "other": [],
+  "hub": "veil",
+  "city": "科莱基奥",
+  "field": "乳制品",
+  "state": "重组",
+  "until": "2005",
+  "dead": false,
+  "changed": true,
+  "title": "账上的现金消失了，牛奶还要每天收",
+  "story": "帕玛拉特借常温奶和跨国并购扩大规模。2003 年，一笔由子公司声称持有的巨额银行资产无法核实。账面上的偿债资源消失，牧场却仍在产奶，加工厂和商店也仍需供货。特别管理人把清偿旧债与维持生产分开处理。重组后的股份后来重新挂牌，最终又由法国乳业集团取得控制。",
+  "refs": [
+    {
+      "title": "意大利特雷卡尼百科 · 帕玛拉特的产品与扩张",
+      "url": "https://www.treccani.it/enciclopedia/parmalat_%28Lessico-del-XXI-Secolo%29/"
+    },
+    {
+      "title": "Calisto Tanzi, Parmalat founder convicted over huge 2003 bankruptcy, dies at 83 | Euronews",
+      "url": "https://www.euronews.com/2022/01/01/italy-tanzi"
+    },
+    {
+      "title": "Parmalat Finanziaria S.p.A.",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-18527"
+    },
+    {
+      "title": "Agreement signed on industrial relations as Parmalat restructures",
+      "url": "https://www.eurofound.europa.eu/en/publications/all/agreement-signed-industrial-relations-parmalat-restructures"
+    },
+    {
+      "title": "Parmalat shares make confident return – The Irish Times",
+      "url": "https://www.irishtimes.com/business/parmalat-shares-make-confident-return-1.502361"
+    },
+    {
+      "title": "Annual Report at December 31, 2005 - merger and acquisition",
+      "url": "https://doczz.net/doc/4971972/annual-report-at-december-31--2005"
+    },
+    {
+      "title": "Our history",
+      "url": "https://www.lactalis.com/en/our-history"
+    },
+    {
+      "title": "Parmalat, Cassazione conferma condanne. Lieve sconto a Tanzi | Sky TG24",
+      "url": "https://tg24.sky.it/cronaca/2014/03/07/parmalat_cassazione_conferma_condanne_sconto_calisto_tanzi"
+    },
+    {
+      "title": "意大利证券交易所 · 2019 年摘牌名单",
+      "url": "https://www.borsaitaliana.it/borsaitaliana/statistiche/statistiche-storiche/revoche.en.pdf#page=10"
+    },
+    {
+      "title": "Ex Parmalat chief Tanzi buried in Parma - Business - Ansa.it",
+      "url": "https://www.ansa.it/english/news/business/2022/01/03/ex-parmalat-chief-tanzi-buried-in-parma_a74e8921-abeb-4e64-b8d6-332f4b4049ad.html"
+    }
+  ],
+  "links": [
+    362,
+    255
+  ],
+  "metric": "2003 年 12 月 · 公司承认资产至少虚增 39.5 亿欧元",
+  "cast": [
+    {
+      "slug": "calisto-tanzi",
+      "kind": "!",
+      "role": "创办人，主导乳业扩张。因欺诈性破产案被定罪，2022 年去世。"
+    },
+    {
+      "slug": "enrico-bondi",
+      "kind": "^",
+      "role": "危机后出任特别管理人，组织债务重组和工业调整，负责维持生产体系的延续。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1961",
+      "text": "卡利斯托·坦齐在意大利建立乳品企业，后来推广超高温灭菌奶、酸奶等产品。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "在米兰证券交易所挂牌，随后通过收购加快国内外扩张。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2003.12.19",
+      "text": "公司承认，2002 年经审计报表中的资产至少虚增了 39.5 亿欧元，涉及 Bonlat 子公司声称持有的银行存款和证券。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2003.12",
+      "text": "意大利政府将企业纳入非常管理程序，试图在调查与清偿过程中维持食品生产。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2004.07.20",
+      "text": "特别管理人恩里科·邦迪向政府和工会提交重组方案，安排业务范围、就业和生产调整。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2005.10",
+      "text": "重组后的股票重新在米兰交易，债权人按重组安排取得新公司的股份。",
+      "refs": [
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2011",
+      "text": "法国乳业集团 Lactalis 取得多数股权，将帕玛拉特纳入自身乳制品业务。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2014.03",
+      "text": "意大利最高法院对欺诈性破产案作出终审裁决，维持对坦齐的定罪并调整刑期。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2019.03.05",
+      "text": "按意大利交易所记录，在 Sofil 强制收购要约后摘牌，乳品品牌继续存在。",
+      "refs": [
+        9,
+        7
+      ]
+    }
+  ]
+}

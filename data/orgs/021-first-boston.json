@@ -1,0 +1,132 @@
+{
+  "id": 21,
+  "name": "First Boston",
+  "zh": "第一波士顿",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "投资银行",
+  "state": "并入",
+  "until": "1990",
+  "dead": false,
+  "changed": true,
+  "title": "债券交易与杠杆收购的扩张",
+  "story": "这家投行从银行证券业务中分离，随后成为并购咨询和债券交易的重要参与者。收购融资的风险在市场逆转后回到投行自身，原本的跨大西洋合作关系逐步转为由瑞信控制。",
+  "refs": [
+    {
+      "title": "First Boston",
+      "url": "https://en.wikipedia.org/wiki/First_Boston"
+    },
+    {
+      "title": "First Boston: Company Profile | On the business",
+      "url": "https://business.otrecord.news/company/first-boston/"
+    },
+    {
+      "title": "CREDIT SUISSE FIRST BOSTON LLC AND SUBSIDIARIES",
+      "url": "https://www.sec.gov/Archives/edgar/vprr/0400/04002415.pdf#page=8"
+    },
+    {
+      "title": "More than 160 years. Supporting clients and expanding banking expertise",
+      "url": "https://www.ubs.com/global/en/our-firm/our-history/_jcr_content/root/contentarea/mainpar/toplevelgrid_2100328618/col_1/innergrid/col_1/linklistnewlook/actionbutton.1896932116.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvYWJvdXQtdWJzL2RvYy9tb3JlLXRoYW4tMTYwLXllYXJzLWVuLnBkZg%3D%3D/more-than-160-years-en.pdf#page=14"
+    },
+    {
+      "title": "美国参议院常设调查小组 · 瑞信与第一波士顿持股沿革",
+      "url": "https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/REPORT%20-%20OFFSHORE%20TAX%20EVASION%20%28Feb%2026%202014%29.pdf#page=49"
+    },
+    {
+      "title": "BlackRock Is Remaking the Capital Markets | Institutional Investor",
+      "url": "https://www.institutionalinvestor.com/article/2bszq4knp0u5ik9o5i58g/portfolio/blackrock-is-remaking-the-capital-markets"
+    },
+    {
+      "title": "FIRST BOSTON DEAL EXPANDS CREDIT SUISSE PRESENCE - The Washington Post",
+      "url": "https://www.washingtonpost.com/archive/business/1988/10/11/first-boston-deal-expands-credit-suisse-presence/7d26cbc7-61f0-420f-a57c-dd245d648975/"
+    },
+    {
+      "title": "Money Under the Mattress - by Daehee Park - The Burning Bed",
+      "url": "https://www.burningbed.com/p/money-under-the-mattress"
+    },
+    {
+      "title": "Credit Suisse’s Future Hinges on Overcoming a Fraught Past",
+      "url": "https://www.ndtvprofit.com/personal-finance/credit-suisse-s-future-hinges-on-overcoming-a-fraught-past-10082405"
+    }
+  ],
+  "links": [
+    20,
+    321
+  ],
+  "metric": "1990 年 · 瑞信进一步接管",
+  "cast": [
+    {
+      "slug": "bruce-wasserstein",
+      "kind": "!",
+      "role": "曾主持并购咨询，带领团队参与敌意收购和反收购交易，离职后自行创业。"
+    },
+    {
+      "slug": "larry-fink",
+      "kind": "-",
+      "role": "在第一波士顿建立抵押贷款证券业务，经历交易亏损后更加重视组合风险。"
+    },
+    {
+      "slug": "rob-kapito",
+      "kind": "-",
+      "role": "从事债券和抵押证券业务，离开后与芬克共同创建贝莱德。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1932",
+      "text": "第一波士顿的前身成立，后来承接证券承销相关业务。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "开始与瑞士信贷建立跨大西洋投行合作。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "1983",
+      "text": "罗布·卡皮托重返第一波士顿，进入拉里·芬克所在的抵押债券交易团队。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1986",
+      "text": "芬克所在部门的一笔利率交易造成约 1 亿美元损失。两年后，这批同事在黑石体系内创业，把风险测算列为核心业务。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "瑞士信贷取得第一波士顿 44.5% 股权，合并后的投行使用 CS First Boston 名称。",
+      "refs": [
+        5,
+        7
+      ]
+    },
+    {
+      "date": "1989",
+      "text": "团队为 Ohio Mattress 杠杆收购提供约 4.57 亿美元过桥贷款。融资市场收缩后，原本准备转卖给投资者的风险留在了自己手中。",
+      "refs": [
+        1,
+        8,
+        9
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "瑞士信贷出手支持，到这一年已持有第一波士顿多数股权。",
+      "refs": [
+        1,
+        5
+      ]
+    }
+  ]
+}

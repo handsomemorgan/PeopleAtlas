@@ -1,0 +1,211 @@
+{
+  "slug": "woodrow-wilson",
+  "name": "Woodrow Wilson",
+  "zh": "伍德罗·威尔逊",
+  "role": "以美国总统身份于 1913 年签署立法，是制度创设的外部关键人物。",
+  "org": "Federal Reserve",
+  "orgZh": "美国联邦储备系统",
+  "field": "中央银行",
+  "hub": "华盛顿 · 纽约",
+  "summary": "伍德罗·威尔逊从研究国会制度的学者转入公共事务，先后担任大学校长、州长和美国总统。1913 年，他签署了建立联邦储备系统的法案。他任内的种族隔离政策也影响了普林斯顿大学后来如何评价这位前校长。",
+  "oids": [
+    315
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Woodrow Wilson – The White House",
+      "url": "https://www.whitehouse.gov/presidents/woodrow-wilson/"
+    },
+    {
+      "title": "About Woodrow Wilson | Wilson Center",
+      "url": "https://www.wilsoncenter.org/about-woodrow-wilson"
+    },
+    {
+      "title": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+      "url": "https://history.state.gov/milestones/1914-1920/fourteen-points"
+    },
+    {
+      "title": "Federal Reserve Act Signed into Law",
+      "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed"
+    },
+    {
+      "title": "Board of Trustees' decision on removing Woodrow Wilson's name from public policy school and…",
+      "url": "https://www.princeton.edu/news/2020/06/27/board-trustees-decision-removing-woodrow-wilsons-name-public-policy-school-and"
+    },
+    {
+      "title": "Research Guides: 1912 Presidential Election of Woodrow Wilson: Topics in Chronicling America…",
+      "url": "https://guides.loc.gov/chronicling-america-1912-presidential-election/introduction"
+    },
+    {
+      "title": "Banking Act of 1935",
+      "url": "https://www.federalreservehistory.org/essays/banking-act-of-1935"
+    },
+    {
+      "title": "Volcker's Announcement of Anti-Inflation Measures",
+      "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20200303a1.pdf#page=1"
+    },
+    {
+      "title": "Federal Reserve Board - Jerome H. Powell",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/powell.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh takes oath of office as chairman and a member of the Boa…",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260522a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Reserve Banks Open for Business",
+      "url": "https://www.federalreservehistory.org/essays/reserve-banks-open"
+    },
+    {
+      "title": "Bank Holiday of 1933",
+      "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933"
+    },
+    {
+      "title": "The Treasury-Fed Accord",
+      "url": "https://www.federalreservehistory.org/essays/treasury-fed-accord"
+    },
+    {
+      "title": "Federal Reserve Reform Act of 1977",
+      "url": "https://www.federalreservehistory.org/essays/fed-reform-act-of-1977"
+    },
+    {
+      "title": "Recession of 1981-82",
+      "url": "https://www.federalreservehistory.org/essays/recession-of-1981-82"
+    },
+    {
+      "title": "Federal Reserve Board - FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm"
+    },
+    {
+      "title": "美联储 · 2012 年 1 月长期目标和政策框架文件",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20120125.pdf#page=2"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm"
+    },
+    {
+      "title": "Speech by Chair Powell on new economic challenges and the Fed's monetary policy review - Fed…",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20200827a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm?item=48574B24-10EA-44DB-A43C-62AD0094F3AA"
+    },
+    {
+      "title": "Speech by Chair Powell on the economic outlook and framework review - Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm"
+    },
+    {
+      "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2"
+    },
+    {
+      "title": "Transcript of Chairman Warsh’s Press Conference Opening Statement -- December 9, 2026",
+      "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf#page=1"
+    },
+    {
+      "title": "Leadership and Membership Announcements for the Federal Reserve Bank of San Francisco’s Boar…",
+      "url": "https://www.frbsf.org/news-and-media/news-articles/press-releases/leadership-and-membership-announcements-board-of-directors/"
+    }
+  ],
+  "timeline": [
+    [
+      "1879",
+      "毕业于新泽西学院，即后来的普林斯顿大学。"
+    ],
+    [
+      "1885",
+      "出版《国会政府》，次年以该研究取得博士学位。"
+    ],
+    [
+      "1890",
+      "回到母校任法学与政治经济学教授。"
+    ],
+    [
+      "1902",
+      "出任普林斯顿大学校长。"
+    ],
+    [
+      "1910",
+      "当选新泽西州州长。"
+    ],
+    [
+      "1912",
+      "当选美国总统，次年就职。"
+    ],
+    [
+      "1913.12.23",
+      "签署《联邦储备法》，设立新的中央银行体系。"
+    ],
+    [
+      "1918.01",
+      "向国会提出十四点和平原则。"
+    ],
+    [
+      "1919",
+      "参加巴黎和会并推动成立国际联盟，获当年度诺贝尔和平奖。"
+    ],
+    [
+      "1921",
+      "结束第二届总统任期。"
+    ],
+    [
+      "1924",
+      "在华盛顿去世。"
+    ],
+    [
+      "2020",
+      "普林斯顿校董会以其种族主义政策和言行为由，决定从公共政策学院和一所住宿学院的名称中移除其姓名。"
+    ]
+  ],
+  "works": [
+    [
+      "制度设计",
+      "他在总统任期内支持并签署联储立法。银行的日常运作和货币政策交由依法设立的机构负责。"
+    ],
+    [
+      "制度遗产",
+      "对他的历史评价同时涉及银行立法、国际联盟和联邦政府内部重新实施的种族隔离。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1885 · 著作",
+      "title": "Congressional Government: A Study in American Politics",
+      "desc": "威尔逊研究中心列出书目，并说明这项国会制度研究和他博士论文的关系。",
+      "url": "https://www.wilsoncenter.org/about-woodrow-wilson",
+      "together": []
+    },
+    {
+      "type": "1918 · 演讲背景",
+      "title": "十四点和平原则",
+      "desc": "美国国务院史学资料介绍这篇战时国会演说的背景、要点和外交影响。",
+      "url": "https://history.state.gov/milestones/1914-1920/fourteen-points",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "新泽西学院本科，曾在弗吉尼亚大学学习法律，约翰斯·霍普金斯大学政治学博士。",
+  "focus": "美国政治史与中央银行立法",
+  "headline": "美国第 28 任总统、《联邦储备法》签署人",
+  "direct": 6,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Harris & Ewing, photographer"
+  },
+  "pic": "portraits/woodrow-wilson.jpg"
+}

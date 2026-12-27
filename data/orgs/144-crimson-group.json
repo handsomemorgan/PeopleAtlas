@@ -1,0 +1,128 @@
+{
+  "id": 144,
+  "name": "Crimson Group",
+  "zh": "绯红集团",
+  "other": [],
+  "hub": "asia",
+  "city": "东京",
+  "field": "企业咨询与持股",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从企业咨询到球会持股与乐天股东",
+  "story": "三木谷离开银行后先从事企业咨询，随后另设 MDM，后者成为乐天集团。Crimson Group 曾持有神户胜利船运营公司的股份，后来把这项业务转给乐天。乐天的股东名册仍分别列明三木谷个人与 Crimson Group 的持股。",
+  "refs": [
+    {
+      "title": "三木谷浩史访谈 · 银行工作与创业",
+      "url": "https://www.jef.or.jp/journal/pdf/business%20profiles%20I_0407.pdf#page=1"
+    },
+    {
+      "title": "Mikitani - Grace Science Foundation",
+      "url": "https://www.gracescience.org/people/hiroshi-mikitani"
+    },
+    {
+      "title": "新加坡交易所 · 乐天集团 2021 年 4 月欧元债券发行文件",
+      "url": "https://links.sgx.com/FileOpen/Rakuten%20Group%2C%20Inc.%20-%20Final%20Euro%20Offering%20Circular%20dated%2015%20April%202021.ashx?App=Prospectus&FileID=51823#page=177"
+    },
+    {
+      "title": "Management Team - Rakuten Bank",
+      "url": "https://www.rakuten-bank.co.jp/corp/english/about/management.html"
+    },
+    {
+      "title": "乐天集团 · 2026 年 3 月提交的年度证券报告",
+      "url": "https://corp.rakuten.co.jp/investors/assets/doc/documents/dai29_yuho.pdf#page=101"
+    },
+    {
+      "title": "ヴィッセル神戸 クラブ情報 : クラブ概要",
+      "url": "https://www.vissel-kobe.co.jp/club/"
+    },
+    {
+      "title": "Rakuten Acquires Football Club Vissel Kobe andJoins the J-League | Media Room",
+      "url": "https://global.rakuten.com/corp/news/press/2014/1206_01.html"
+    },
+    {
+      "title": "ヴィッセル神戸 ニュース/レポート : 株式会社クリムゾンフットボールクラブ 株式異動に関するお知らせ",
+      "url": "https://www.vissel-kobe.co.jp/news/article/8428.html"
+    },
+    {
+      "title": "State of Stock and Shareholders | Rakuten, Inc.",
+      "url": "https://global.rakuten.com/corp/investors/stock/overview.html"
+    }
+  ],
+  "links": [
+    143,
+    142
+  ],
+  "metric": "1996 年 2 月 · 董事履历所列任职起点",
+  "cast": [
+    {
+      "slug": "hiroshi-mikitani",
+      "kind": "*",
+      "role": "创办咨询业务，公开管理层履历另列 Crimson Group 合同会社的代表职务。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1995.11",
+      "text": "三木谷离开日本兴业银行，早期访谈把咨询创业的起点放在这一时期。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1996.02",
+      "text": "按乐天银行披露的董事履历，三木谷从此时出任 Crimson Group 的代表董事。",
+      "refs": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "date": "1997.02",
+      "text": "另行创建 MDM，后者成为乐天集团前身。后续履历仍分别列出两项职务。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2004.02",
+      "text": "Crimson Football Club 接手神户胜利船俱乐部的运营。持股方 Crimson Group、运营公司和当时的赞助商乐天各有分工。",
+      "refs": [
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2014.12",
+      "text": "Crimson Group 与乐天签署球会运营公司的股份转让合同，交易取得日本职业足球联赛董事会同意。",
+      "refs": [
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2015.01.05",
+      "text": "俱乐部沿革将这一天记为股份由 Crimson Group 转入乐天的日期。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.12",
+      "text": "截至年末，Crimson Group 持有乐天集团 226,419,000 股，占乐天公布口径的 10.43%。三木谷个人持股另列。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "乐天提交年度证券报告，仍列三木谷为 Crimson Group 合同会社的代表。",
+      "refs": [
+        5
+      ]
+    }
+  ]
+}

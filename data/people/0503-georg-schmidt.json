@@ -1,0 +1,83 @@
+{
+  "slug": "georg-schmidt",
+  "name": "Georg Schmidt",
+  "zh": "格奥尔格·施密特",
+  "role": "瑞再首任经理，接手创立初期的经营工作。",
+  "org": "Swiss Re",
+  "orgZh": "瑞士再保险",
+  "field": "再保险",
+  "hub": "苏黎世",
+  "summary": "施密特从德国火险公司转到瑞士，出任瑞士再保险首任经理。公司当时靠给潜在客户寄送德文和法文信件招揽业务。一份预计亏损的合同，让成立之初的瑞再直面承保定价的风险。",
+  "oids": [
+    180
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Established 1863 | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history/established-1863.html"
+    },
+    {
+      "title": "Swiss Reinsurance Company (Schweizerische Rückversicherungs-Gesellschaft) | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/swiss-reinsurance-company-schweizerische-ruckversicherungs-gesellschaft"
+    },
+    {
+      "title": "The Swiss Re Journey | Swiss Re",
+      "url": "https://www.swissre.com/about-us/history.html"
+    },
+    {
+      "title": "Swiss Re: The making of a global leader",
+      "url": "https://www.swissre.com/dam/jcr%3Ad06472ab-2625-48cf-8b4e-7c7ac8aa63f0/The-essential-guide-to-reinsurance.pdf#page=13"
+    },
+    {
+      "title": "瑞银2023年集团首席执行官任命公告",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230329-change.html"
+    },
+    {
+      "title": "Fundamentals of success",
+      "url": "https://www.swissre.com/dam/jcr%3A6d43806f-86b7-4f99-a6e3-6f1a52a1d4db/150Y-Markt-Broschuere_ANZ_EN_Inhalt_web.pdf#page=19"
+    },
+    {
+      "title": "Swiss Re shareholders approved all proposals put forward by the Board of Directors at Swiss…",
+      "url": "https://www.swissre.com/media/press-release/nr-20210416-annual-general-meeting.html"
+    },
+    {
+      "title": "Sergio P. Ermotti to step down as Swiss Re Chairman on 30 April 2023 after handover to Vice…",
+      "url": "https://www.swissre.com/media/press-release/pr-20230427-chairman-ermotti-vaucleroy-press-release.html"
+    },
+    {
+      "title": "Swiss Re delivers 3% increase in net income to USD 4.2 billion for the first nine months of…",
+      "url": "https://www.swissre.com/media/press-release/pr-20261105-q3-2026-press-release.html"
+    }
+  ],
+  "timeline": [
+    [
+      "早年",
+      "在亚琛与慕尼黑火灾保险公司工作。"
+    ],
+    [
+      "1864.01",
+      "瑞再开始承接赫尔维蒂亚的部分海上保险业务。"
+    ],
+    [
+      "1864.05",
+      "施密特出任经理，负责新公司的初期经营。"
+    ],
+    [
+      "1864.12",
+      "在首个营业年度结束时去世。"
+    ]
+  ],
+  "works": [
+    [
+      "初期承保",
+      "瑞再向保险公司承接部分已有风险，客户的海上运输保险成为它最早的业务来源之一。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "瑞士再保险首任经理",
+  "direct": 2,
+  "deceased": true
+}

@@ -1,0 +1,179 @@
+{
+  "id": 83,
+  "name": "AWS",
+  "zh": "亚马逊云科技",
+  "other": [],
+  "hub": "pacific",
+  "city": "西雅图",
+  "field": "云计算",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "将服务器的购买单位从整台改成小时",
+  "story": "电商团队都要处理存储、网络和服务器申请，重复工作拖慢新品发布。AWS 把基础资源变成开发者能自行调用的服务，早期客户不用先估计全年峰值，而能随使用量增加资源。后来连维护虚拟机的部分工作也交给云平台。",
+  "refs": [
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "Twenty years of Amazon S3 and building what’s next | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/"
+    },
+    {
+      "title": "Happy 20th Birthday, Amazon EC2 | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/happy-20th-birthday-amazon-ec2/"
+    },
+    {
+      "title": "Matt Garman | AWS Security Blog",
+      "url": "https://aws.amazon.com/blogs/security/author/garman/"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon CEO Andy Jassy on his first job and career progression",
+      "url": "https://www.aboutamazon.com/news/workplace/amazon-ceo-andy-jassy-first-job-advice"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "Oracle - Oracle Corporation Announces Promotion of Clay Magouyrk and Mike Sicilia to CEOs; S…",
+      "url": "https://investor.oracle.com/investor-news/news-details/2025/Oracle-Corporation-Announces-Promotion-of-Clay-Magouyrk-and-Mike-Sicilia-to-CEOs-Safra-Catz-Appointed-Executive-Vice-Chair-of-the-Board-of-Directors/default.aspx"
+    },
+    {
+      "title": "Amazon Simple Queue Service (SQS) – 15 Years and Still Queueing! | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/amazon-sqs-15-years-and-still-queueing/"
+    },
+    {
+      "title": "AWS announces next CEO",
+      "url": "https://www.aboutamazon.com/news/company-news/aws-announces-next-ceo"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "AWS builds for more ambitious agents | AWS News Blog",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+    },
+    {
+      "title": "Matt Garman, CEO of Amazon Web Services",
+      "url": "https://www.aboutamazon.com/author/matt-garman"
+    },
+    {
+      "title": "AWS Lambda – Run Code in the Cloud | AWS News Blog",
+      "url": "https://aws.amazon.com/jp/blogs/aws/run-code-cloud/"
+    }
+  ],
+  "links": [
+    82,
+    10,
+    51,
+    112,
+    283,
+    277,
+    282,
+    0
+  ],
+  "metric": "2006 年 · S3 与 EC2 相继开放",
+  "cast": [
+    {
+      "slug": "andy-jassy",
+      "kind": "^",
+      "role": "带领团队把内部基础设施需求发展成外部业务，后任 AWS CEO。"
+    },
+    {
+      "slug": "matt-garman",
+      "kind": "*",
+      "role": "早期参与 EC2 产品建设，负责过全球销售与市场，2024 年出任 CEO。"
+    },
+    {
+      "slug": "adam-selipsky",
+      "kind": "^",
+      "role": "早期参与市场与销售体系建设，2021 至 2024 年领导 AWS。"
+    },
+    {
+      "slug": "clay-magouyrk",
+      "kind": "-",
+      "role": "加入甲骨文云工程团队前曾在 AWS 工作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2004年末",
+      "text": "SQS 消息队列进入早期测试。不同程序可以先把工作放入队列，等下游服务有空时再处理。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2006.03",
+      "text": "S3 上线，开发者可以按需存放和读取对象。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006.08",
+      "text": "EC2 开放测试，客户通过接口租用计算资源。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "发布 Lambda，代码可由事件触发执行，客户不必自行管理每台服务器。",
+      "refs": [
+        15
+      ]
+    },
+    {
+      "date": "2016.04",
+      "text": "安迪·贾西出任 AWS CEO。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2021",
+      "text": "贾西接任亚马逊集团 CEO，亚当·塞利普斯基接管 AWS。",
+      "refs": [
+        5,
+        10
+      ]
+    },
+    {
+      "date": "2024.06.03",
+      "text": "马特·加曼从销售及产品管理岗位接任 CEO。",
+      "refs": [
+        14,
+        11
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "亚马逊披露，AWS 第三季度销售额为 460 亿美元，同比增长约 39%。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2026.12.01",
+      "text": "在 re:Invent 大会上推出可在 Bedrock 使用的开放权重模型 Amazon Ergo，并发布为智能体设置行动权限的 AWS Greenlight。",
+      "refs": [
+        13
+      ]
+    }
+  ]
+}

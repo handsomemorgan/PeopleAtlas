@@ -1,0 +1,515 @@
+{
+  "slug": "john-overdeck",
+  "name": "John Overdeck",
+  "zh": "约翰·奥弗德克",
+  "role": "数学家、联合创始人，参与建立数据驱动的投资研究组织，交接后任联席董事长。",
+  "org": "Two Sigma",
+  "orgZh": "双西格玛",
+  "field": "量化投资",
+  "hub": "纽约",
+  "summary": "约翰·奥弗德克先在德劭研究日本股票，随后转去亚马逊负责个性化推荐和客户关系。两段工作的共同问题是如何从大量数据中找出有用信号，并让一套方法可以在更大规模下运行。他在 2001 年与西格尔创办 Two Sigma。",
+  "oids": [
+    311,
+    82,
+    174,
+    9
+  ],
+  "other": [
+    "Amazon",
+    "D. E. Shaw",
+    "Stanford University"
+  ],
+  "sources": [
+    {
+      "title": "About Our Platform & Our People - Two Sigma",
+      "url": "https://www.twosigma.com/about-us/"
+    },
+    {
+      "title": "John Overdeck - Overdeck Family Foundation",
+      "url": "https://overdeck.org/about/people/john-overdeck/"
+    },
+    {
+      "title": "Two Sigma Announces Leadership Changes - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-announces-leadership-changes/"
+    },
+    {
+      "title": "About Us - Overdeck Family Foundation",
+      "url": "https://overdeck.org/about/"
+    },
+    {
+      "title": "John Overdeck Elected Chair of the IAS Board of Trustees | Press Release | Institute for Adv…",
+      "url": "https://www.ias.edu/news/john-overdeck-elected-chair-ias-board-trustees"
+    },
+    {
+      "title": "Two Sigma Appoints Tom Hill as Chairman of Private Investment Business - Two Sigma",
+      "url": "https://www.twosigma.com/articles/two-sigma-appoints-tom-hill-as-chairman-of-private-investment-business/"
+    },
+    {
+      "title": "SEC Charges Two Sigma for Failing to Address Known Vulnerabilities in its Investment Models",
+      "url": "https://www.sec.gov/newsroom/press-releases/2025-15"
+    },
+    {
+      "title": "Ventures - Two Sigma",
+      "url": "https://www.twosigma.com/ventures/"
+    },
+    {
+      "title": "Venn · 回顾 Two Sigma 的投资组合因子分析方法",
+      "url": "https://www.venn.twosigma.com/hubfs/Revisiting%20the%20Two%20Sigma%20Factor%20Lens.pdf#page=3"
+    },
+    {
+      "title": "Carter Lyons '97 | Lehigh Business",
+      "url": "https://business.lehigh.edu/spotlight/carter-lyons-97"
+    },
+    {
+      "title": "拉扎德 · 2017 年管理层任命",
+      "url": "https://www.lazard.com/media/3budgyrx/lazard-announces-senior-level-appointments-7-26-17.pdf#page=2"
+    },
+    {
+      "title": "MIT welcomes David Siegel SM ’86, PhD ’91 as its next Innovation Fellow | MIT CSAIL",
+      "url": "https://www.csail.mit.edu/news/mit-welcomes-david-siegel-sm-86-phd-91-its-next-innovation-fellow"
+    },
+    {
+      "title": "Two Sigma Ventures Announces the Close of Two Sigma Ventures III, LP, A $288M Venture Capita…",
+      "url": "https://www.prnewswire.com/news-releases/two-sigma-ventures-announces-the-close-of-two-sigma-ventures-iii-lp--a-288m-venture-capital-fund-to-back-data-driven-startups-300991002.html"
+    },
+    {
+      "title": "Amazon-and-Whole-Foods-Market-Announce-Acquisition-to-Close-This-Monday-Will-Work-Together-t…",
+      "url": "https://press.aboutamazon.com/2017/8/amazon-and-whole-foods-market-announce-acquisition-to-close-this-monday-will-work-together-to-make-high-quality-natural-and-organic-food-affordable-for-everyone"
+    },
+    {
+      "title": "Amazon-Marketplace-a-Winner-for-Customers-Sellers-and-Industry-New-Service-Grows-over-200-Pe…",
+      "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+    },
+    {
+      "title": "Amazon.com, Inc. - Officers and directors - Person Details",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=be0a9875-4456-4f84-b4d9-ec2e4b97d1d8"
+    },
+    {
+      "title": "Amazon.com, Inc. - Amazon.com Announces Financial Results and CEO Transition",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2021/Amazon.com-Announces-Fourth-Quarter-Results/"
+    },
+    {
+      "title": "亚马逊｜2026 年股东大会文件中的董事履历",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2026-Proxy-Statement.pdf#page=14"
+    },
+    {
+      "title": "亚马逊董事会｜杰夫·贝索斯",
+      "url": "https://ir.aboutamazon.com/officers-and-directors/default.aspx"
+    },
+    {
+      "title": "Our Origins",
+      "url": "https://aws.amazon.com/about-aws/our-origins/"
+    },
+    {
+      "title": "John Doerr | Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/people/john-doerr/"
+    },
+    {
+      "title": "James Gosling - CHM",
+      "url": "https://computerhistory.org/profile/james-gosling-2/"
+    },
+    {
+      "title": "I've finally retired. After a crazy number of years as a software engineer, it's time for me…",
+      "url": "https://www.linkedin.com/posts/jamesgosling_ive-finally-retired-after-a-crazy-number-activity-7213740307538956289-26YU"
+    },
+    {
+      "title": "AWS leadership update: AWS CEO Adam Selipsky steps down",
+      "url": "https://www.aboutamazon.com/news/company-news/leadership-update-aws-adam-selipsky-matt-garman"
+    },
+    {
+      "title": "Coursera, Inc. - Governance - Management",
+      "url": "https://investor.coursera.com/governance/management/"
+    },
+    {
+      "title": "Blue Origin Fireside Chat with Dean Walker | Daniel Guggenheim School of Aerospace Engineering",
+      "url": "https://ae.gatech.edu/event/2026/10/19/blue-origin-fireside-chat-dean-walker"
+    },
+    {
+      "title": "Billion Dollar Unicorns",
+      "url": "https://1m1m.sramanamitra.com/wp-content/uploads/2013/12/Billion-Dollar-Unicorns.pdf#page=174"
+    },
+    {
+      "title": "THE ENTREPRENEUR’S CORNER",
+      "url": "https://cmp.smu.edu.sg/sites/cmp.smu.edu.sg/files/ami/11.StartSmall_0.pdf#page=1"
+    },
+    {
+      "title": "CPNG-12.31.2023-10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1834584/000114036124022425/ny20021946x3_ars.pdf#page=127"
+    },
+    {
+      "title": "Clay Magouyrk | Executive Biography | Oracle India",
+      "url": "https://www.oracle.com/in/corporate/executives/clay-magouyrk/"
+    },
+    {
+      "title": "Boston Dynamics Appoints Rohit Prasad as Chief Executive Officer | Boston Dynamics",
+      "url": "https://bostondynamics.com/news/boston-dynamics-appoints-rohit-prasad-as-chief-executive-officer/"
+    },
+    {
+      "title": "Recent honors and awards for Amazon scientists - Amazon Science",
+      "url": "https://www.amazon.science/news-and-features/recent-honors-and-awards-for-amazon-scientists-march-april-2023"
+    },
+    {
+      "title": "Amazon.com, Inc. - FAQs",
+      "url": "https://ir.aboutamazon.com/faqs/default.aspx"
+    },
+    {
+      "title": "亚马逊 · 2005 年 Prime 会员初期收费和配送方式",
+      "url": "https://press.aboutamazon.com/2005/7/amazon-com-announces-record-free-cash-flow-fueled-by-lower-prices-and-free-shipping-for-customers"
+    },
+    {
+      "title": "亚马逊 · 发布物流服务与网店工具",
+      "url": "https://press.aboutamazon.com/2006/9/amazon-launches-new-services-to-help-small-and-medium-sized-businesses-enhance-their-customer-offerings-by-accessing-amazons-order-fulfillment-customer-service-and-website-functionality"
+    },
+    {
+      "title": "亚马逊 · 2026 年第三季度业绩",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+    },
+    {
+      "title": "Joseph Park | General Assembly",
+      "url": "https://www.generalassemb.ly/instructors/joseph-park/17705"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Flexport relaunches Convoy trucking marketplace after acquiring tech from Seattle startup –…",
+      "url": "https://www.geekwire.com/2024/flexport-relaunches-convoy-trucking-marketplace-after-acquiring-tech-from-seattle-startup/"
+    },
+    {
+      "title": "Grant Goodale - Speaker Bio - FreightWaves Events",
+      "url": "https://live.freightwaves.com/event-speakers/grant-goodale"
+    },
+    {
+      "title": "Who We Are – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are"
+    },
+    {
+      "title": "What We Do - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do/entrepreneurship"
+    },
+    {
+      "title": "D.E. Shaw Explains BofA Loss / Fund's plan similar to Long-Term Capital's",
+      "url": "https://www.sfgate.com/business/article/D-E-Shaw-Explains-BofA-Loss-Fund-s-plan-2984441.php"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/core-principles"
+    },
+    {
+      "title": "Jeff Bezos: Biography, Amazon Founder, Blue Origin Founder",
+      "url": "https://www.biography.com/business-leaders/jeff-bezos"
+    },
+    {
+      "title": "D. E. Shaw Research: Core Technologies",
+      "url": "https://www.deshawresearch.com/technology.html"
+    },
+    {
+      "title": "Who We Are - The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/who-we-are/leadership"
+    },
+    {
+      "title": "Bezos, Jeff 1964– | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/economics/news-wires-white-papers-and-books/bezos-jeff-1964"
+    },
+    {
+      "title": "The D. E. Shaw Group Approved for Private Fund Management License in China",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-approved-for-private-fund-management-license-in-china-300832475.html"
+    },
+    {
+      "title": "The D. E. Shaw Group Raises Combined $1.1 Billion for Two New Funds Focused on Private Marke…",
+      "url": "https://www.prnewswire.com/news-releases/the-d-e-shaw-group-raises-combined-1-1-billion-for-two-new-funds-focused-on-private-market-opportunities-301746589.html"
+    },
+    {
+      "title": "德劭 · 第六期 Alkali 信贷基金",
+      "url": "https://qa.deshaw.com/assets/articles/D_E_Shaw_Group_Alkali_Fund_VI.pdf#page=1"
+    },
+    {
+      "title": "What We Do – The D. E. Shaw Group",
+      "url": "https://www.deshaw.com/what-we-do"
+    },
+    {
+      "title": "Our History | Stanford University",
+      "url": "https://www.stanford.edu/about/history"
+    },
+    {
+      "title": "Stanford Research Park marks 75 years | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/10/stanford-research-park-75-year-anniversary"
+    },
+    {
+      "title": "A period of transformation | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/a-period-of-transformation"
+    },
+    {
+      "title": "The Anatomy of a Large-Scale Hypertextual",
+      "url": "https://research.google.com/pubs/archive/334.pdf#page=1"
+    },
+    {
+      "title": "Stanford Merges AI and Data Science Efforts Under Single Institute | Stanford HAI",
+      "url": "https://hai.stanford.edu/news/stanford-merges-ai-and-data-science-efforts-under-single-institute"
+    },
+    {
+      "title": "James Landay | Stanford HAI",
+      "url": "https://hai.stanford.edu/people/james-landay"
+    },
+    {
+      "title": "John Etchemendy | Center for Artificial Intelligence in Medicine & Imaging",
+      "url": "https://aimi.stanford.edu/people/john-etchemendy"
+    },
+    {
+      "title": "Christopher Manning | Computer Science",
+      "url": "https://www.cs.stanford.edu/people/christopher-manning"
+    },
+    {
+      "title": "From Recognition to Reasoning",
+      "url": "https://eecs.engin.umich.edu/event/from-recognition-to-reasoning/"
+    },
+    {
+      "title": "Compositional Visual Intelligence",
+      "url": "https://eecs.engin.umich.edu/event/compositional-visual-intelligence/"
+    },
+    {
+      "title": "James H. Clark | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/james-h-clark"
+    },
+    {
+      "title": "Andreas Bechtolsheim | Stanford University School of Engineering",
+      "url": "https://engineering.stanford.edu/about/history/heroes/2012-heroes/andreas-bechtolsheim"
+    },
+    {
+      "title": "Stanford’s Board of Trustees elects two new members | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2017/08/stanfords-board-trustees-elects-two-new-members"
+    },
+    {
+      "title": "paos hbs TK v2",
+      "url": "https://web.stanford.edu/class/e145/2007_fall/materials/Yahoo_1995_STVPCase.pdf#page=10"
+    },
+    {
+      "title": "Silvana Maria Konermann | Stanford Medicine",
+      "url": "https://med.stanford.edu/profiles/230087"
+    },
+    {
+      "title": "Patrick David Hsu's Profile | Stanford Profiles",
+      "url": "https://profiles.stanford.edu/patrick-hsu"
+    },
+    {
+      "title": "Daphne Koller, Instructor | Coursera",
+      "url": "https://www.coursera.org/instructor/koller"
+    },
+    {
+      "title": "Daphne Koller | The Minor Consult | Stanford Medicine",
+      "url": "https://med.stanford.edu/minorconsult/daphne-koller.html"
+    },
+    {
+      "title": "Vikram S Bajaj | Stanford Medicine",
+      "url": "https://prevention.stanford.edu/profiles/vikram-bajaj"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "Jawbone: The Rise and Fall of the First Wearable Technology Company | Sequoia Capital",
+      "url": "https://sequoiacap.com/podcast/crucible-moments-jawbone"
+    },
+    {
+      "title": "Alexander Asseily - INK Talks",
+      "url": "https://inktalks.com/people/alexander-asseily/"
+    },
+    {
+      "title": "Biographies of Silicon Valley protagonists",
+      "url": "https://www.scaruffi.com/svhistory/silicon/gronet.html"
+    },
+    {
+      "title": "Brian Harrison",
+      "url": "https://www.futurehorizons.com/assets/brian_harrison_biography.pdf#page=1"
+    },
+    {
+      "title": "Safra A. Catz | Executive Biography",
+      "url": "https://www.oracle.com/corporate/executives/safra-catz/"
+    },
+    {
+      "title": "Stanford roots – Cisco Story",
+      "url": "https://heritage.cisco.com/1984_roots/"
+    },
+    {
+      "title": "Sandra Lerner | CSU",
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/sandra-lerner.aspx"
+    },
+    {
+      "title": "Leonard Bosack | IT History Society",
+      "url": "https://ithistory.org/honoree/leonard-bosack"
+    },
+    {
+      "title": "Delta Lake: High-Performance ACID Table Storage over Cloud Object Stores",
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/vldb_delta_lake.pdf#page=1"
+    },
+    {
+      "title": "About OTL | Office of Technology Licensing",
+      "url": "https://otl.stanford.edu/about/about-otl"
+    },
+    {
+      "title": "Stanford merges AI and data science efforts under single institute | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2026/05/stanford-merges-hai-data-science"
+    },
+    {
+      "title": "Biography | Office of the President",
+      "url": "https://president.stanford.edu/biography"
+    },
+    {
+      "title": "Vlad Tenev | Management | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/management/vlad-tenev"
+    },
+    {
+      "title": "Baiju Bhatt | Board Member | Robinhood Markets, Inc.",
+      "url": "https://investors.robinhood.com/board-member/baiju-bhatt"
+    },
+    {
+      "title": "Federal Reserve Board - Kevin Warsh, Chairman",
+      "url": "https://www.federalreserve.gov/aboutthefed/bios/board/warsh.htm"
+    },
+    {
+      "title": "Robert W. Medearis Obituary Sep 16, 2024 - Smith Funeral Home",
+      "url": "https://www.smith-funerals.com/obituaries/robert-medearis"
+    },
+    {
+      "title": "Myron S. Scholes | The University of Chicago Booth School of Business",
+      "url": "https://www.chicagobooth.edu/faculty/nobel-laureates/myron-scholes"
+    },
+    {
+      "title": "Myron S. Scholes | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/faculty/myron-s-scholes"
+    },
+    {
+      "title": "David Vélez, ’05, MBA ’12 | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/alumni/news/catalyst/david-velez-05-mba-12"
+    },
+    {
+      "title": "Marcos Galperin | Fundación Konex",
+      "url": "https://www.fundacionkonex.org/b3051-marcos-galperin"
+    },
+    {
+      "title": "The Rise of Mercado Libre | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/rise-mercado-libre"
+    },
+    {
+      "title": "About MELI | Mercado Libre",
+      "url": "https://investor.mercadolibre.com/about-meli"
+    },
+    {
+      "title": "Leadership – Prosus",
+      "url": "https://www.prosus.com/leadership"
+    },
+    {
+      "title": "Roberto Setubal | Baker Library",
+      "url": "https://www.library.hbs.edu/special-collections-and-archives/collections/collection-areas/oral-histories/creating-emerging-markets/interviews/roberto-setubal"
+    },
+    {
+      "title": "Derrick J. Rossi, PhD | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/people/derrick-j-rossi-phd"
+    },
+    {
+      "title": "Alan M. Garber | Health Care Policy",
+      "url": "https://hcp.hms.harvard.edu/people/alan-m-garber"
+    },
+    {
+      "title": "Allen Blue | World Bank Live",
+      "url": "https://live.worldbank.org/en/experts/a/allen-blue"
+    },
+    {
+      "title": "Allen Blue - Agenda Contributor | World Economic Forum",
+      "url": "https://www.weforum.org/people/allen-blue/"
+    },
+    {
+      "title": "Scott Forstall - CHM",
+      "url": "https://computerhistory.org/profile/scott-forstall/"
+    },
+    {
+      "title": "Admit weekend opens Thursday for students accepted to Stanford's Class of 2020 | Stanford Report",
+      "url": "https://news.stanford.edu/stories/2016/04/admit-weekend-opens-thursday-students-accepted-stanfords-class-2020"
+    },
+    {
+      "title": "Expanded Biography | John L. Hennessy",
+      "url": "https://hennessy.stanford.edu/biography/expanded-biography"
+    },
+    {
+      "title": "GloVe: Global Vectors for Word Representation",
+      "url": "https://aclanthology.org/D14-1162/"
+    },
+    {
+      "title": "Christopher Manning, Stanford NLP",
+      "url": "https://www-nlp.stanford.edu/~manning/"
+    },
+    {
+      "title": "Spotlight on HAI at Five: Celebrating 5 Years of Impact",
+      "url": "https://hai.stanford.edu/assets/files/2025-02/2024-hai-annual-report-02252025-digital.pdf#page=3"
+    },
+    {
+      "title": "The future firmly in sight | 100 Years of Stanford Engineering",
+      "url": "https://engineering100.stanford.edu/stories/the-future-firmly-in-sight"
+    },
+    {
+      "title": "Julia Collins | Stanford Graduate School of Business",
+      "url": "https://www.gsb.stanford.edu/programs/mba/life-community/alumni/voices/julia-collins"
+    }
+  ],
+  "timeline": [
+    [
+      "1986",
+      "代表美国参加第 27 届国际数学奥林匹克竞赛并获银牌。"
+    ],
+    [
+      "职业早期",
+      "在德劭升任董事总经理，管理日本股票、股权挂钩投资和伦敦的投资管理业务。"
+    ],
+    [
+      "创业前",
+      "在亚马逊工作两年，先任副总裁及贝索斯的技术助理，后负责客户关系管理。"
+    ],
+    [
+      "2001",
+      "共同创办 Two Sigma。"
+    ],
+    [
+      "2011",
+      "共同设立奥弗德克家族基金会，资助教育研究与学校项目。"
+    ],
+    [
+      "2015",
+      "出任普林斯顿高等研究院理事和投资委员会联席主席。"
+    ],
+    [
+      "2023.05",
+      "获选为高等研究院理事会主席。"
+    ],
+    [
+      "2024.09",
+      "与西格尔一同卸任联席 CEO，留任联席董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "亚马逊的个性化服务",
+      "负责个性化、社区和定向营销功能，改进客户系统，使其能够服务不断增长的用户群。"
+    ],
+    [
+      "教育研究",
+      "家族基金会关注入学准备、在校表现和未来能力，通过资助和研究衡量教育项目的效果。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "基金会历程",
+      "title": "奥弗德克家族基金会",
+      "desc": "从资助课堂教学到研究教育项目如何发挥作用，基金会介绍十多年间的投入方向。",
+      "url": "https://overdeck.org/about/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "斯坦福大学数学学士、统计学硕士。",
+  "focus": "统计学、量化投资与教育公益",
+  "headline": "Two Sigma 联合创始人兼联席董事长",
+  "direct": 5
+}

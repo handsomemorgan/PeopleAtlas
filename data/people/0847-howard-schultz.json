@@ -1,0 +1,137 @@
+{
+  "slug": "howard-schultz",
+  "name": "Howard Schultz",
+  "zh": "霍华德·舒尔茨",
+  "role": "推动现制咖啡试营、收购和全球扩张，曾多次回任 CEO。",
+  "org": "Starbucks",
+  "orgZh": "星巴克",
+  "field": "餐饮零售",
+  "hub": "西雅图",
+  "summary": "舒尔茨去意大利后，想把当地咖啡吧里现场制作饮品和顾客停留的体验带回西雅图。他先独立开店，再买下星巴克的品牌和门店。公司快速扩张后，他几次回任 CEO，重新处理门店效率与咖啡体验的关系。",
+  "oids": [
+    126
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Howard Schultz | Schultz Family Foundation",
+      "url": "https://schultzfamilyfoundation.org/team-member/howard-schultz/"
+    },
+    {
+      "title": "Starbucks’ quest for healthy growth: An interview with Howard Schultz",
+      "url": "https://www.mckinsey.com/featured-insights/employment-and-growth/starbucks-quest-for-healthy-growth-an-interview-with-howard-schultz"
+    },
+    {
+      "title": "Il Giornale - About Starbucks",
+      "url": "https://about.starbucks.com/history/il-giornale/"
+    },
+    {
+      "title": "Starbucks Company Timeline",
+      "url": "https://about.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+    },
+    {
+      "title": "AboutUs-Company Timeline-2.6.23",
+      "url": "https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=6"
+    },
+    {
+      "title": "Starbucks Company Timeline",
+      "url": "https://stories.starbucks.com/uploads/2019/01/AboutUs-Timeline-1.26.17-1.pdf#page=1"
+    },
+    {
+      "title": "Our Founders - About Starbucks",
+      "url": "https://about.starbucks.com/history/our-founders/"
+    },
+    {
+      "title": "Starbucks names Brian Niccol as Chairman and Chief Executive Officer",
+      "url": "https://about.starbucks.com/press/2024/starbucks-names-brian-niccol-as-chairman-and-chief-executive-officer/"
+    },
+    {
+      "title": "Message from Brian: Mellody Hobson to retire from Starbucks Board",
+      "url": "https://about.starbucks.com/press/2025/message-from-brian-mellody-hobson-to-retire-from-starbucks-board/"
+    },
+    {
+      "title": "Gratitude and appreciation to Mellody Hobson as she steps down from the Starbucks board",
+      "url": "https://about.starbucks.com/stories/2025/gratitude-and-appreciation-to-mellody-hobson-as-she-steps-down-from-the-starbucks-board/"
+    },
+    {
+      "title": "Ariel管理层履历",
+      "url": "https://www.arielinvestments.com/person/mellody-hobson/"
+    },
+    {
+      "title": "Company Factsheet - Reference - 2007-SEP-18 - FINAL.doc",
+      "url": "https://about.starbucks.com/uploads/2026/01/AboutUs-Company-Profile-Jan-2026.pdf#page=2"
+    },
+    {
+      "title": "星巴克 · 公司发展年表",
+      "url": "https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=2"
+    },
+    {
+      "title": "Starbucks and Boyu Capital Finalize Joint Venture to Accelerate Long Term Growth in China",
+      "url": "https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/"
+    },
+    {
+      "title": "Starbucks Coffee Company - Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+      "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx"
+    }
+  ],
+  "timeline": [
+    [
+      "1982",
+      "加入星巴克，负责零售运营和市场营销。"
+    ],
+    [
+      "1983",
+      "在意大利考察咖啡吧。"
+    ],
+    [
+      "1984",
+      "带队在门店试卖意式咖啡。"
+    ],
+    [
+      "1987",
+      "通过 Il Giornale 收购星巴克资产。"
+    ],
+    [
+      "1992",
+      "带领公司上市。"
+    ],
+    [
+      "2008",
+      "回任 CEO，整顿高速扩张后的门店业务。"
+    ],
+    [
+      "2022",
+      "再度担任临时 CEO。"
+    ]
+  ],
+  "works": [
+    [
+      "现制饮品",
+      "从供应咖啡豆扩展到店内制作浓缩咖啡和奶咖。"
+    ],
+    [
+      "门店网络",
+      "将门店服务、选址与培训体系推广到多个市场。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "本人访谈 · 麦肯锡",
+      "title": "重返星巴克之后的门店调整",
+      "desc": "讨论 2008 年重回 CEO 职务后怎样识别门店和品牌问题。",
+      "url": "https://www.mckinsey.com/featured-insights/employment-and-growth/starbucks-quest-for-healthy-growth-an-interview-with-howard-schultz",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "星巴克前董事长兼 CEO、Il Giornale 创始人",
+  "direct": 5,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Howard_Schultz_by_Gage_Skidmore.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "by": "Gage Skidmore"
+  },
+  "pic": "portraits/howard-schultz.jpg"
+}

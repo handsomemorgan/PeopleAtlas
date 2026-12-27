@@ -1,0 +1,103 @@
+{
+  "slug": "jon-rickert",
+  "name": "Jon Rickert",
+  "zh": "乔恩·里克特",
+  "role": "带领房地产融资团队，业务出售后随团队加入 GAM。",
+  "org": "Renshaw Bay",
+  "orgZh": "伦敦信贷资管合伙企业",
+  "field": "另类资产管理",
+  "hub": "伦敦",
+  "summary": "里克特长期参与欧洲房地产的债务和权益投资。他在 Renshaw Bay 负责房地产融资。GAM 收购这一业务时，团队和客户关系一起转移，他随后加入买方。之后他还参与建设英仕曼集团的欧洲私人债务业务。",
+  "oids": [
+    159
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "FCS Dublin - Speaker Biog for Jon Rickert",
+      "url": "https://www.financedublin.com/summit/2017/speaker-biog/Jon-Rickert"
+    },
+    {
+      "title": "Man Group hires head of European private debt team | News | Institutional Real Estate, Inc.",
+      "url": "https://irei.com/news/man-group-hires-head-european-private-debt-team/"
+    },
+    {
+      "title": "GAM acquires real estate finance business of Renshaw Bay | 10 Aug 2015 | en",
+      "url": "https://www.gam.com/en/news-articles/press-releases/corporate/gam-acquires-real-estate-finance-business-of-renshaw-bay"
+    },
+    {
+      "title": "Renshaw Bay LLP",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC362386/filing-history/MzE4NjQwMTU4OWFkaXF6a2N4/document#page=4"
+    },
+    {
+      "title": "Reinet Investments S.C.A. - Company Announcements",
+      "url": "https://reinet.com/investor-relations/company-announcements.html?id=45&view=article"
+    },
+    {
+      "title": "渣打管理层履历",
+      "url": "https://www.sc.com/en/people/bill-winters"
+    },
+    {
+      "title": "Reinet · 房地产融资基金的出资承诺",
+      "url": "https://s3-eu-west-1.amazonaws.com/s3.sourceafrica.net/documents/95785/reinet-investments-s-c-a-consolidated-unaudited.pdf#page=6"
+    },
+    {
+      "title": "Reinet · 2013 年报与 Renshaw Bay 投资",
+      "url": "https://dl.bourse.lu/dl?v=smae%2FSrOPSMGD+aPdIAPnHSc%2FIgFUSJHVIc7tiN1t7TSF6+3%2FYI67No4G32chmjaGkgFkXiEzn5ZBkHSu4K0SrRgG7RF4eCvj3LUHz9O7venUd+kumu2J+u2baQfCL%2FtQM296S11ohGEDz6gjqonfqtjTE4iQTCkMLgAVNeAg6Pyn1R0+gUpPlDDzryOtZ7OPFU%2FdrLlvyOpYWIanIrzmA%3D%3D#page=10"
+    },
+    {
+      "title": "英国公司注册处 · Renshaw Bay 合伙企业的基金管理资格",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/OC362386/filing-history/MzE4NjQwMTU4OWFkaXF6a2N4/document#page=14"
+    },
+    {
+      "title": "Reinet · 2016 年报中的业务出售与交易交割",
+      "url": "https://www.sharedata.co.za/data/010831/pdfs/REINET_ar_mar16.pdf#page=13"
+    }
+  ],
+  "timeline": [
+    [
+      "早期",
+      "在金融机构积累房地产债务和权益投资经验。"
+    ],
+    [
+      "Renshaw时期",
+      "担任管理合伙人，主管房地产融资。"
+    ],
+    [
+      "2015.08",
+      "GAM 宣布收购该项业务。"
+    ],
+    [
+      "2015.10",
+      "转入 GAM 的房地产融资团队。"
+    ],
+    [
+      "此后",
+      "获聘负责 Man Global Private Markets 的欧洲私人债务业务。"
+    ]
+  ],
+  "works": [
+    [
+      "地产金融",
+      "为房地产项目组织非银行融资，评估抵押物、现金流和合约安排。"
+    ],
+    [
+      "团队整合",
+      "随业务出售进入新的资产管理平台，继续服务相关客户。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2015 · GAM 收购公告",
+      "title": "Renshaw Bay 房地产融资业务的去向",
+      "desc": "买方说明收购涵盖的业务、人员和相关客户关系。",
+      "url": "https://www.gam.com/en/news-articles/press-releases/corporate/gam-acquires-real-estate-finance-business-of-renshaw-bay",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "范德堡大学经济学学士，路易斯维尔大学布兰代斯法学院法律博士。",
+  "headline": "Renshaw Bay 前管理合伙人、房地产融资主管",
+  "direct": 3
+}

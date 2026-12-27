@@ -1,0 +1,155 @@
+{
+  "slug": "tim-reynolds",
+  "name": "Tim Reynolds",
+  "zh": "蒂姆·雷诺兹",
+  "role": "联合创始人，参与早期交易业务，离开后投入酒店项目与艺术教育资助。",
+  "org": "Jane Street",
+  "orgZh": "简街资本",
+  "field": "量化交易与做市",
+  "hub": "纽约",
+  "summary": "蒂姆·雷诺兹共同创办简街后，把更多精力投入另一类长期项目。他把度假酒店与艺术教育联系起来，由酒店业务支持多年的写实绘画训练，让当地学生有机会接受系统教学。",
+  "oids": [
+    310
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Why Jane Street Capital co-founder left Wall St for art schools",
+      "url": "https://www.forbes.com.au/news/innovation/tim-reynolds-left-wall-st-to-build-art-schools/"
+    },
+    {
+      "title": "FINRA · Jane Street Trading 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_103790.pdf#page=6"
+    },
+    {
+      "title": "FINRA · Jane Street Specialists 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_118232.pdf#page=11"
+    },
+    {
+      "title": "About - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/about-2/"
+    },
+    {
+      "title": "Tim Reynolds - ÀNI Art Academies",
+      "url": "https://aniartacademies.org/team/tim-reynolds/"
+    },
+    {
+      "title": "Kessler foundation receives $1 million to study novel treatments for spinal cord injury | Eu…",
+      "url": "https://www.eurekalert.org/news-releases/838688"
+    },
+    {
+      "title": "Who We Are :: Jane Street",
+      "url": "https://www.janestreet.com/who-we-are/"
+    },
+    {
+      "title": "Overview :: Jane Street",
+      "url": "https://www.janestreet.com/what-we-do/overview/"
+    },
+    {
+      "title": "How Secret Quant Shop Jane Street Emerges As a Wall Street Powerhouse | Observer",
+      "url": "https://observer.com/2024/11/jane-street-quantitative-trading/"
+    },
+    {
+      "title": "The mysterious billionaire boss at Jane Street smashing trading records | The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/the-mysterious-billionaire-boss-at-jane-street-smashing-trading-records"
+    },
+    {
+      "title": "Jane Street Blog - Why OCaml?",
+      "url": "https://blog.janestreet.com/why-ocaml/"
+    },
+    {
+      "title": "简街 · 关于交易型开放式指数基金监管规则的公开意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=1"
+    },
+    {
+      "title": "Alameda Research Appoints Caroline Ellison And Sam Trabucco As Co-Chief Executive Officers",
+      "url": "https://www.prnewswire.com/news-releases/alameda-research-appoints-caroline-ellison-and-sam-trabucco-as-co-chief-executive-officers-301397894.html"
+    },
+    {
+      "title": "FINRA · Jane Street Markets 历史登记",
+      "url": "https://files.brokercheck.finra.org/firm/firm_104485.pdf#page=9"
+    },
+    {
+      "title": "Real World OCaml",
+      "url": "https://dev.realworldocaml.org/"
+    },
+    {
+      "title": "Jane Street · OCaml 在交易系统中的应用",
+      "url": "https://blog.janestreet.com/ocaml-all-the-way-down/"
+    },
+    {
+      "title": "印度证券交易委员会 · 2025 年 7 月对简街集团的临时命令",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jul-2025/interim-order-in-the-matter-of-index-manipulation-by-jane-street-group_95040.html"
+    },
+    {
+      "title": "SEBI | Update on the Jane Street Interim Order",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jul-2025/update-on-the-jane-street-interim-order_95491.html"
+    },
+    {
+      "title": "Indian court orders market regulator to share documents with Jane Street in manipulation cas…",
+      "url": "https://www.investing.com/news/stock-market-news/indian-court-orders-market-regulator-to-share-documents-with-jane-street-in-manipulation-case-5075451"
+    },
+    {
+      "title": "Sebi to not challenge SAT relief to Jane Street in market manipulation case | Company Busine…",
+      "url": "https://www.livemint.com/companies/news/sebi-to-not-challenge-sat-relief-to-jane-street-in-market-manipulation-case-11797249029959.html"
+    },
+    {
+      "title": "Jane Street · 2018 年 10 月就 ETF 监管规则向 SEC 提交的意见",
+      "url": "https://www.sec.gov/comments/s7-15-18/s71518-4467045-175801.pdf#page=2"
+    }
+  ],
+  "timeline": [
+    [
+      "1999.12",
+      "在 Jane Street Trading 的历史备案中列为董事总经理。"
+    ],
+    [
+      "2000",
+      "与三名合伙人在纽约创办简街。"
+    ],
+    [
+      "2006.01",
+      "Jane Street Specialists 的登记文件记录其董事总经理职务。"
+    ],
+    [
+      "2010",
+      "与艺术工作室接洽，筹办 ÀNI 艺术学院。"
+    ],
+    [
+      "2012",
+      "从简街休假，将重心转向办学。第二所学院也在这一年于安圭拉开办。"
+    ],
+    [
+      "2017",
+      "学院网络扩展至斯里兰卡。"
+    ],
+    [
+      "2019",
+      "与家人向凯斯勒基金会捐赠 100 万美元支持脊髓研究。"
+    ]
+  ],
+  "works": [
+    [
+      "艺术教育",
+      "学院与艺术家安东尼·怀丘利斯合作，把工作室的素描和绘画训练带到加勒比地区和亚洲。"
+    ],
+    [
+      "科研资助",
+      "支持凯斯勒基金会的脊髓刺激研究，并参与设立研究实验室。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2023 · 专访",
+      "title": "从华尔街到艺术学校",
+      "desc": "《福布斯》澳大利亚版采访雷诺兹，讲述他为何从短期休假转为长期办学。",
+      "url": "https://www.forbes.com.au/news/innovation/tim-reynolds-left-wall-st-to-build-art-schools/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "focus": "金融交易、艺术教育与公益",
+  "headline": "简街联合创始人、ÀNI 艺术学院创办人",
+  "direct": 6
+}

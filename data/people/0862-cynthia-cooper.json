@@ -1,0 +1,107 @@
+{
+  "slug": "cynthia-cooper",
+  "name": "Cynthia Cooper",
+  "zh": "辛西娅·库珀",
+  "role": "时任内部审计负责人，团队检查了资本支出记录，揭开线路费用入账问题。",
+  "org": "WorldCom",
+  "orgZh": "世通",
+  "field": "通信",
+  "hub": "克林顿（密西西比州）",
+  "summary": "辛西娅·库珀带领世界通信内部审计团队追查一批缺少设备凭证的资本支出。团队沿总账分录查到原本应作当期费用处理的线路成本，直接向董事会审计委员会报告。她后来转向审计、合规和职业伦理教育。",
+  "oids": [
+    252
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "WorldCom 'whistleblower' to share her story at MSU | Mississippi State University News Archive",
+      "url": "https://www.newsarchive.msstate.edu/newsroom/article/2008/02/worldcom-whistleblower-share-her-story-msu"
+    },
+    {
+      "title": "Extraordinary Circumstances: An Interview with Cynthia Cooper",
+      "url": "https://www.acfe.com/fraud-magazine/all-issues/issue/article"
+    },
+    {
+      "title": "Cynthia Cooper - NASBA Center For Public Trust",
+      "url": "https://thecpt.org/about-us/leadership/cynthia-cooper/"
+    },
+    {
+      "title": "WorldCom: Revised Statement Pursuant to Section 21(a)(1) ...",
+      "url": "https://www.sec.gov/news/extra/wcresponserev.htm"
+    },
+    {
+      "title": "WorldCom",
+      "url": "https://www.verizon.com/about/sites/default/files/worldcom/index.html"
+    },
+    {
+      "title": "Southern District of New York | United States v. Bernard Ebbers",
+      "url": "https://www.justice.gov/usao-sdny/united-states-v-bernard-ebbers"
+    },
+    {
+      "title": "03022004: Prepared Remarks of Attorney General John Ashcroft Indictment of Bernard J. Ebbers…",
+      "url": "https://www.justice.gov/archive/ag/speeches/2004/030204agweb.htm"
+    },
+    {
+      "title": "Verizon · 企业史与 MCI 的整合",
+      "url": "https://www.verizon.com/about/sites/default/files/Verizon-History-Brochure-04-2023.pdf#page=25"
+    },
+    {
+      "title": "Complaint: Scott D. Sullivan",
+      "url": "https://www.sec.gov/litigation/complaints/comp18605.htm"
+    },
+    {
+      "title": "Ex-WorldCom CFO Gets 5 Years - CBS News",
+      "url": "https://www.cbsnews.com/news/ex-worldcom-cfo-gets-5-years/"
+    },
+    {
+      "title": "WorldCom · 向 SEC 提交的 MCI 收购记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/732712/000119312505099615/ds4a.htm"
+    },
+    {
+      "title": "Bernard Ebbers, former CEO convicted in WorldCom scandal, dies at 78 - Los Angeles Times",
+      "url": "https://www.latimes.com/world-nation/story/2020-02-02/bernard-ebbers-ex-ceo-convicted-in-corporate-scandal-dies"
+    }
+  ],
+  "timeline": [
+    [
+      "1986",
+      "从密西西比州立大学会计专业毕业。"
+    ],
+    [
+      "1994",
+      "加入 LDDS，参与建立内部审计职能。"
+    ],
+    [
+      "2002.06",
+      "团队发现约 38 亿美元费用被不当资本化，向审计委员会报告。"
+    ],
+    [
+      "2002.12",
+      "获《时代》周刊评选为年度人物之一。"
+    ],
+    [
+      "2008",
+      "出版回忆录《非凡境遇》，记录内审团队的决策过程。"
+    ]
+  ],
+  "works": [
+    [
+      "内部审计",
+      "核对资本预算、总账分录和实物凭证，追问账面资产对应的工程是否真实存在。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "访谈 · ACFE",
+      "title": "辛西娅·库珀回顾世界通信内审",
+      "desc": "第一人称叙述审计团队怎样查找异常分录，以及何时向董事会汇报。",
+      "url": "https://www.acfe.com/fraud-magazine/all-issues/issue/article",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "密西西比州立大学会计学专业。",
+  "headline": "世界通信前内部审计负责人",
+  "direct": 4
+}

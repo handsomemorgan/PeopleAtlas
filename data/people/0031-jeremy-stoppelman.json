@@ -1,0 +1,68 @@
+{
+  "name": "Jeremy Stoppelman",
+  "zh": "杰里米·斯托普尔曼",
+  "hub": "硅谷",
+  "org": "Yelp",
+  "orgZh": "Yelp",
+  "role": "联合创始人兼首席执行官",
+  "field": "互联网",
+  "summary": "与同为 PayPal 工程师的拉塞尔·西蒙斯创办 Yelp，将本地商户检索与用户评价社区结合。",
+  "education": "毕业于伊利诺伊大学厄巴纳－香槟分校电子与计算机工程系，曾在哈佛商学院就读一年。",
+  "focus": "在支付公司出任工程副总裁后，他离职攻读商科。创业项目产生于马克斯·列夫琴支持的孵化环境中。他和搭档选择把评论者身份、社交关系与本地商家资料放在同一平台，帮助消费者了解附近服务。",
+  "timeline": [
+    [
+      "2002",
+      "在 PayPal 升任工程副总裁。"
+    ],
+    [
+      "2003",
+      "离开 PayPal，就读哈佛商学院。"
+    ],
+    [
+      "2004",
+      "共同创办 Yelp，离开商学院投入公司经营。"
+    ]
+  ],
+  "works": [
+    [
+      "Yelp 本地评价社区",
+      "用户可以在餐厅、商店及其他本地服务的页面留下个人体验，评论反过来充实商户信息。"
+    ],
+    [
+      "PayPal 工程管理",
+      "曾管理在线支付公司的工程团队，后来与原同事再次合作创业。"
+    ]
+  ],
+  "other": [
+    "PayPal"
+  ],
+  "sources": [
+    {
+      "title": "Yelp公司管理层",
+      "url": "https://www.yelp-ir.com/governance/management/default.aspx"
+    },
+    {
+      "title": "Yelp董事会履历",
+      "url": "https://www.yelp-ir.com/governance/board-of-directors/default.aspx"
+    },
+    {
+      "title": "伊利诺伊大学·Yelp创始团队",
+      "url": "https://ece.illinois.edu/news/2453"
+    }
+  ],
+  "photo": null,
+  "slug": "jeremy-stoppelman",
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Jeremy_Stoppelman_LeWeb_conference.jpg",
+    "license": "CC BY 2.0",
+    "by": "LeWeb",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "pic": "portraits/jeremy-stoppelman.webp",
+  "reading": [],
+  "full": true,
+  "oids": [
+    78,
+    79
+  ]
+}

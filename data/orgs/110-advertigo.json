@@ -1,0 +1,78 @@
+{
+  "id": 110,
+  "name": "Advertigo",
+  "zh": "广告技术公司 Advertigo",
+  "other": [],
+  "hub": "europe",
+  "city": "斯德哥尔摩",
+  "field": "广告技术",
+  "state": "并入",
+  "until": "2006",
+  "dead": false,
+  "changed": true,
+  "title": "一笔广告软件收购促成下一次创业",
+  "story": "Advertigo 根据网页内容选择相关广告，也提供按广告产生的来电计费的服务。对已经拥有广告主和媒体网络的 TradeDoubler 来说，这套软件可以扩充投放方式。对埃克来说，收购让他结识了拥有分发经验与资本的下一位合伙人。",
+  "refs": [
+    {
+      "title": "TradeDoubler buys provider of Pay-Per-Call and Contextual Advertising Technology - NYORDA AB",
+      "url": "https://news.cision.com/nyorda-ab/r/tradedoubler-buys-provider-of-pay-per-call-and-contextual-advertising-technology%2Cc9466324"
+    },
+    {
+      "title": "TradeDoubler · 2006 年第一季度报告，第 6 至 7 页",
+      "url": "https://mb.cision.com/Main/2680/9466319/159990.pdf#page=6"
+    },
+    {
+      "title": "Daniel Ek, Spotify - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/people/daniel-ek/"
+    }
+  ],
+  "links": [
+    109,
+    111
+  ],
+  "metric": "2006 年 3 月 · 收购价 1,000 万瑞典克朗",
+  "cast": [
+    {
+      "slug": "daniel-ek",
+      "kind": "^",
+      "role": "创办广告技术公司，出售后与收购方的创业者合作。"
+    },
+    {
+      "slug": "martin-lorentzon",
+      "kind": "?",
+      "role": "TradeDoubler 联合创始人，在收购过程中与埃克建立联系，随后参与创办 Spotify。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "埃克创办广告技术公司。软件先分析网页内容，再从库存中挑选相关广告，还能让商家按广告带来的来电付费。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006.03.27",
+      "text": "TradeDoubler 宣布以 1,000 万瑞典克朗购买 Advertigo 全部股份。团队当时只有四名员工。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2006.04",
+      "text": "埃克与收购方联合创始人洛伦特松另行创办 Spotify，把广告经验带到音频平台。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2006年二季度",
+      "text": "收购方在一季报列出后续计划，将在第二、三季度把广告匹配和来电计费业务并入现有平台。",
+      "refs": [
+        2
+      ]
+    }
+  ]
+}

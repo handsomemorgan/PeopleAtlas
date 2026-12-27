@@ -1,0 +1,257 @@
+{
+  "slug": "klaus-tschira",
+  "name": "Klaus Tschira",
+  "zh": "克劳斯·奇拉",
+  "role": "联合创始人，参与早期企业应用与研发管理。",
+  "org": "SAP",
+  "orgZh": "思爱普",
+  "field": "企业管理软件",
+  "hub": "瓦尔多夫",
+  "summary": "物理学出身的奇拉曾在 IBM 工作，随后和四位同事创办 SAP。离开日常经营后，他支持计算科学与科学传播，既出资设立研究机构，也设立专门奖励研究者向公众解释成果的奖项。",
+  "oids": [
+    227,
+    17
+  ],
+  "other": [
+    "IBM"
+  ],
+  "sources": [
+    {
+      "title": "Klaus Tschira | Max-Planck-Gesellschaft",
+      "url": "https://www.mpg.de/11489673/donor_portrait_tschira"
+    },
+    {
+      "title": "KIT - Das KIT - Medien - News - Nachruf Klaus Tschira",
+      "url": "https://www.kit.edu/kit/16567.php"
+    },
+    {
+      "title": "The Founder – Klaus Tschira Stiftung",
+      "url": "https://klaus-tschira-stiftung.de/en/foundation/donors/"
+    },
+    {
+      "title": "SAP-Mitgründer Dietmar Hopp feiert 80. Geburtstag | SAP News Center",
+      "url": "https://news.sap.com/germany/2020/04/dietmar-hopp-geburtstag-80/"
+    },
+    {
+      "title": "SAP History | About SAP",
+      "url": "https://www.sap.com/about/company/history.html"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "History | 2011 - 2020 | About SAP",
+      "url": "https://www.sap.com/about/company/history/2011-2020.html"
+    },
+    {
+      "title": "SAP Co-Chief Executive Officer Christian Klein Continues as CEO, Jennifer Morgan Departs - S…",
+      "url": "https://news.sap.com/africa/2020/04/sap-co-chief-executive-officer-christian-klein-continues-as-ceo-jennifer-morgan-departs/"
+    },
+    {
+      "title": "Christian Klein | Executive Board | About SAP SE",
+      "url": "https://www.sap.com/taiwan/about/company/leadership/christian-klein.html"
+    },
+    {
+      "title": "SAP 2015 Annual Report",
+      "url": "https://www.sap.com/docs/download/investors/2015/sap-2015-annual-report.pdf#page=7"
+    },
+    {
+      "title": "The SAP HANA Revolution - SAP Community",
+      "url": "https://community.sap.com/t5/technology-blog-posts-by-sap/the-sap-hana-revolution/ba-p/13446823"
+    },
+    {
+      "title": "Nachruf auf Dr. Claus Wellenreuther – Portolan",
+      "url": "https://portolancs.com/dcw/nachruf-auf-dr-claus-wellenreuther/"
+    },
+    {
+      "title": "History | 1972 - 1980 | About SAP",
+      "url": "https://www.sap.com/japan/about/company/history/1972-1980.html"
+    },
+    {
+      "title": "Hasso Plattner Steps Down From SAP Supervisory Board | SAP News Center",
+      "url": "https://news.sap.com/2024/05/the-end-of-an-era-hasso-plattner-steps-down/"
+    },
+    {
+      "title": "Shai Agassi | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/shai-agassi"
+    },
+    {
+      "title": "SAP · 2026 年第三季度业绩",
+      "url": "https://news.sap.com/2026/10/sap-announces-q3-2026-results/"
+    },
+    {
+      "title": "The origins of IBM | IBM",
+      "url": "https://www.ibm.com/history/ctr-and-ibm"
+    },
+    {
+      "title": "The IBM System/360 | IBM",
+      "url": "https://www.ibm.com/history/system-360"
+    },
+    {
+      "title": "The IBM PC",
+      "url": "https://www.ibm.com/history/personal-computer"
+    },
+    {
+      "title": "About | IBM",
+      "url": "https://www.ibm.com/about"
+    },
+    {
+      "title": "Peter Brown | Carnegie Mellon University - CSD50",
+      "url": "https://www.cs.cmu.edu/csd50/peter-brown"
+    },
+    {
+      "title": "A Statistical Approach to Machine Translation",
+      "url": "https://aclanthology.org/J90-2002/"
+    },
+    {
+      "title": "Robert L. Mercer receives the 2014 ACL Lifetime Achievement Award | ACL Member Portal",
+      "url": "https://www.aclweb.org/portal/node/2502"
+    },
+    {
+      "title": "Dr. Steven Scheer | SEMICON Taiwan",
+      "url": "https://www.semicontaiwan.org/en/node/14026"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "ASMI-2013-12.31-20F",
+      "url": "https://www.asm.com/media/ypggpbtj/2013_form_20-f.pdf#page=51"
+    },
+    {
+      "title": "Hasso Plattner · Hasso Plattner Foundation",
+      "url": "https://www.plattnerfoundation.org/en/hasso-plattner"
+    },
+    {
+      "title": "Der Stifter & Die Stiftung – Dietmar Hopp Stiftung",
+      "url": "https://dietmar-hopp-stiftung.de/der-stifter-die-stiftung/"
+    },
+    {
+      "title": "Hans-Werner Hector - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Hans%2BWerner%2BHector/00/29060"
+    },
+    {
+      "title": "John Chambers | John Chambers College of Business and Economics | West Virginia University",
+      "url": "https://business.wvu.edu/alumni/roll-of-distinguished-alumni/previous-inductees/john-chambers"
+    },
+    {
+      "title": "John Chambers Biography - JC2 Ventures",
+      "url": "https://www.jc2ventures.com/john-chambers"
+    },
+    {
+      "title": "Thierry Cruanes",
+      "url": "https://www.snowflake.com/en/blog/authors/thierry-cruanes/"
+    },
+    {
+      "title": "Sualeh Asif",
+      "url": "https://www.sualehasif.me/"
+    },
+    {
+      "title": "About us | Revolut Ukraine",
+      "url": "https://www.revolut.com/en-UA/about/"
+    },
+    {
+      "title": "拼多多 · 首次公开发行与上市时间",
+      "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+    },
+    {
+      "title": "Intercontinental Exchange - Governance - Board of Directors & Committee Composition - Person…",
+      "url": "https://ir.theice.com/governance/board-of-directors-and-committee-composition/person-details/default.aspx?ItemId=ea578c4f-6720-4ba6-966c-1316256d3f35"
+    },
+    {
+      "title": "Globant Investor Relations - Board of Directors",
+      "url": "https://investors.globant.com/board-of-directors?item=4"
+    },
+    {
+      "title": "Johny Srouji named Apple’s Chief Hardware Officer - Apple",
+      "url": "https://www.apple.com/newsroom/2026/04/johny-srouji-named-apples-chief-hardware-officer/"
+    },
+    {
+      "title": "Jeff Williams | The Walt Disney Company",
+      "url": "https://thewaltdisneycompany.com/leadership/jeff-williams/"
+    },
+    {
+      "title": "Dr. Jeffrey Jaffe, W3C CEO",
+      "url": "https://www.w3.org/People/Jeff/"
+    },
+    {
+      "title": "IBM Closes Landmark Acquisition of Red Hat for $34 Billion; Defines Open, Hybrid Cloud Future",
+      "url": "https://www.redhat.com/en/about/press-releases/ibm-closes-landmark-acquisition-red-hat-34-billion-defines-open-hybrid-cloud-future"
+    },
+    {
+      "title": "IBM Completes Acquisition of Red Hat",
+      "url": "https://www.ibm.com/investor/news/ibm-completes-acquisition-of-red-hat"
+    },
+    {
+      "title": "Kyndryl Completes Separation from IBM",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2021/11/2021-11-04-Kyndryl-Completes-Separation-from-IBM"
+    },
+    {
+      "title": "IBM Completes Acquisition of Confluent, Making Real Time Data the Engine of Enterprise AI an…",
+      "url": "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent%2C-making-real-time-data-the-engine-of-enterprise-ai-and-agents"
+    },
+    {
+      "title": "IBM RELEASES THIRD-QUARTER RESULTS",
+      "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS?code=c10cL0waN"
+    },
+    {
+      "title": "Remembering Lou Gerstner",
+      "url": "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+    }
+  ],
+  "timeline": [
+    [
+      "1972",
+      "参与创办 SAP。"
+    ],
+    [
+      "1995",
+      "设立克劳斯·奇拉基金会，资助数学、自然科学与计算机科学。"
+    ],
+    [
+      "1997",
+      "发起面向青年研究者的科学传播奖。"
+    ],
+    [
+      "1998",
+      "离开 SAP 执行董事会。"
+    ],
+    [
+      "2010",
+      "创办海德堡理论研究所。"
+    ],
+    [
+      "2015",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "科学传播",
+      "基金会设立的奖项后来名为 KlarText，鼓励研究人员用非专业读者能理解的语言解释研究。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "基金会档案 · 科学传播",
+      "title": "The Founder",
+      "desc": "从计算科学研究所到科学传播奖，了解奇拉如何投入科研与教育。",
+      "url": "https://klaus-tschira-stiftung.de/en/foundation/donors/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "SAP 联合创始人、物理学家",
+  "direct": 4,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Donor_of_the_Planetarium_and_Visitor_centre_presents_(17057134606).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "European Southern Observatory"
+  },
+  "pic": "portraits/klaus-tschira.jpg"
+}

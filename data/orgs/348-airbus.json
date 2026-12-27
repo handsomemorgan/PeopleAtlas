@@ -1,0 +1,215 @@
+{
+  "id": 348,
+  "name": "Airbus",
+  "zh": "空中客车",
+  "other": [],
+  "hub": "europe",
+  "city": "图卢兹",
+  "field": "航空制造",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "分布在欧洲各地的工厂怎样造一架客机",
+  "story": "欧洲制造商面对一项共同难题，单独开发大型客机会承担巨大成本，也很难建立全球售后网络。空客把机翼、机身和总装分配到不同国家，再依靠统一设计与认证交付。A320 家族的电传操纵和相近驾驶舱布局，又让航空公司能跨型号使用训练和维护资源。",
+  "refs": [
+    {
+      "title": "空客 · 联合创始人与 A300 在美国的首个客户",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/882edb9a72485d0b8dca410ee34e91ca_EN-Roger-B%C3%A9teille-obituary-notice.pdf#page=1"
+    },
+    {
+      "title": "1970 - 1991",
+      "url": "https://www.airbus.com/sites/default/files/2021-09/en-Book-80-years%20%284%29.pdf#page=30"
+    },
+    {
+      "title": "Our history: pioneering European aerospace | Airbus",
+      "url": "https://www.airbus.com/en/about-us/our-history"
+    },
+    {
+      "title": "空客 · A300、A310 和 A320 项目年表",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/882edb9a72485d0b8dca410ee34e91ca_EN-Roger-B%C3%A9teille-obituary-notice.pdf#page=2"
+    },
+    {
+      "title": "A320 Family: a story of continuous innovation | Airbus",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family"
+    },
+    {
+      "title": "Airbus A380 | Airbus",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380"
+    },
+    {
+      "title": "Airbus-A350-Family-Facts-and-Figures Sept-2023-CLEAN",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2023-09/Airbus-A350-Family-Facts-and-Figures-September-2023_0.pdf#page=4"
+    },
+    {
+      "title": "Guillaume-FAURY-Biography",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2024-02/Guillaume-FAURY-Biography.pdf#page=1"
+    },
+    {
+      "title": "空客 · 纪尧姆·福里的试飞和管理经历",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2021-10/Biography-Guillaume-Faury.pdf#page=1"
+    },
+    {
+      "title": "Henri Ziegler",
+      "url": "https://www.lemonde.fr/archives/article/1998/07/26/henri-ziegler_3670249_1819218.html"
+    },
+    {
+      "title": "EADS · 空客业务整合与治理结构",
+      "url": "https://www.airbus.com/sites/default/files/2021-07/eads-reference-document-2000.pdf#page=125"
+    },
+    {
+      "title": "空客 · 阿联酋航空调整订单与 A380 停产安排",
+      "url": "https://www.airbus.com/sites/default/files/393ae94617f735e4ef8092c6e5173c6e_EN-Airbus-and-Emirates-agree-fleet-adjustment.pdf#page=1"
+    },
+    {
+      "title": "空客 · A380 产量、技术数据及末架交付",
+      "url": "https://www.airbus.com/sites/default/files/2022-01/EN-Airbus-A380-Facts-and-Figures-January-2022.pdf#page=3"
+    },
+    {
+      "title": "空客 · 2026 年 11 月股东通讯",
+      "url": "https://mediaassets.airbus.com/pm_38_946_946371-m2y4s6v7cr.pdf#page=1"
+    },
+    {
+      "title": "biography ASU 2021 Klaus Roewe",
+      "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2021-11/Biography-ASU-2021-Klaus-Roewe.pdf#page=1"
+    },
+    {
+      "title": "Lilium · 年报中的首席执行官任职与空客经历",
+      "url": "https://www.bayern.landtag.de/fileadmin/lobbyregister/DEBYLT015C/0001410578-24-000206.pdf#page=77"
+    }
+  ],
+  "links": [
+    327,
+    347,
+    160,
+    273,
+    360
+  ],
+  "metric": "1972 年 10 月 28 日 A300B1 首飞",
+  "cast": [
+    {
+      "slug": "guillaume-faury",
+      "kind": "*",
+      "role": "曾管理直升机和商用飞机业务，2019 年接任集团 CEO，统筹跨国供应链与交付。"
+    },
+    {
+      "slug": "roger-beteille",
+      "kind": "!",
+      "role": "空客创始工程负责人，推动 A300 跨国分工、美国市场突破及 A320 技术路线。"
+    },
+    {
+      "slug": "henri-ziegler",
+      "kind": "!",
+      "role": "首任经营负责人，协调多国制造商和政府，建立空客工业联合体。"
+    },
+    {
+      "slug": "klaus-roewe",
+      "kind": "^",
+      "role": "领导过 A320neo 与整个 A320 系列项目，后来转到电动飞机企业 Lilium。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1967",
+      "text": "法国南方航空工业公司任命贝泰耶为法方 A300 项目总工程师。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "1970.12",
+      "text": "空中客车工业以法国经济利益集团的形式成立，由亨利·齐格勒负责经营，罗歇·贝泰耶主持工程整合。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "1972.10.28",
+      "text": "A300B1 首飞，验证双发宽体客机方案。",
+      "refs": [
+        4,
+        3
+      ]
+    },
+    {
+      "date": "1977",
+      "text": "美国东方航空的采购意向成为开拓美国市场的重要突破。",
+      "refs": [
+        2,
+        1
+      ]
+    },
+    {
+      "date": "1978",
+      "text": "A310 立项，空客开始从单一客机走向系列化产品。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "1984",
+      "text": "A320 项目启动，计划将数字电传操纵引入单通道客机。",
+      "refs": [
+        4,
+        5
+      ]
+    },
+    {
+      "date": "1988",
+      "text": "首架 A320 交付，全面数字电传操纵进入商用客机。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "EADS 与 BAE Systems 宣布，整合空客业务所需的监管审批等条件已达成，计划把分散的生产与销售归入一家公司。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2007",
+      "text": "双层 A380 投入商业运营，面向高密度枢纽航线。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2014",
+      "text": "向卡塔尔航空交付首架 A350-900，拓展新一代双发远程客机市场。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2019.02",
+      "text": "阿联酋航空削减 A380 订单。空客判断余下需求不足以维持生产，决定在 2021 年结束交付。",
+      "refs": [
+        12
+      ]
+    },
+    {
+      "date": "2019.04",
+      "text": "纪尧姆·福里出任集团 CEO。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2021.12",
+      "text": "最后一架 A380 交付阿联酋航空，这条生产线结束生产。",
+      "refs": [
+        13
+      ]
+    },
+    {
+      "date": "2026.09",
+      "text": "前三季交付商用飞机 547 架，9 月底尚有 9,310 架在手订单。",
+      "refs": [
+        14
+      ]
+    }
+  ]
+}

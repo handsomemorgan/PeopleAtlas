@@ -1,0 +1,184 @@
+{
+  "id": 361,
+  "name": "Nikola",
+  "zh": "尼古拉汽车",
+  "other": [],
+  "hub": "veil",
+  "city": "菲尼克斯",
+  "field": "新能源重卡",
+  "state": "破产",
+  "until": "2025",
+  "dead": true,
+  "changed": false,
+  "title": "一辆样车、一纸判决和一座工厂",
+  "story": "样车可以展示外形，能不能依靠自己的动力行驶是另一个问题。创始人米尔顿在原型车性能等事项上的陈述成为美国刑事案件的一部分。此后公司确实生产并向经销商交付过燃料电池重卡。把两段历史分开，还能看清公司和解、个人获赦与破产清算分别改变了什么。",
+  "refs": [
+    {
+      "title": "美国 SEC · Nikola 创立、公司转换与高管离职时间",
+      "url": "https://www.sec.gov/files/litigation/admin/2021/33-11018.pdf#page=3"
+    },
+    {
+      "title": "Nikola Corporation to Pay $125 Million to Resolve Fraud Charges",
+      "url": "https://www.sec.gov/newsroom/press-releases/2021-267"
+    },
+    {
+      "title": "Nikola · VectoIQ 合并及重组文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000119312523204013/d515070d424b5.htm"
+    },
+    {
+      "title": "Southern District of New York | Notice To Victims Of The Sentencing Of Former Nikola Motors…",
+      "url": "https://www.justice.gov/usao-sdny/pr/notice-victims-sentencing-former-nikola-motors-ceo-trevor-milton"
+    },
+    {
+      "title": "Nikola · 2023 年 8 月总裁及 CEO 变更",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128923000198/prospectussupplementno6233.htm"
+    },
+    {
+      "title": "Nikola · 2023 年氢燃料电池重卡产量与批发交付量",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128924000002/pressreleaseofnikolacorpor.htm"
+    },
+    {
+      "title": "Southern District of New York | Trevor Milton Sentenced To Four Years In Prison For Securiti…",
+      "url": "https://www.justice.gov/usao-sdny/pr/trevor-milton-sentenced-four-years-prison-securities-fraud-scheme"
+    },
+    {
+      "title": "Nikola · 2024 财年报告及破产申请",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128925000065/nkla-20241231.htm"
+    },
+    {
+      "title": "美国司法部 · 2025 年 3 月 27 日特雷弗·米尔顿赦免令",
+      "url": "https://www.justice.gov/pardon/media/1395001/dl#page=1"
+    },
+    {
+      "title": "Office of the Pardon Attorney | Clemency Grants by President Donald J. Trump (2025-Present)",
+      "url": "https://www.justice.gov/index.php/pardon/clemency-grants-president-donald-j-trump-2025-present"
+    },
+    {
+      "title": "Lucid · 2025 年第二季度报告中的亚利桑那州资产收购",
+      "url": "https://www.sec.gov/Archives/edgar/data/1811210/000181121025000007/lcid-20250630.htm"
+    },
+    {
+      "title": "Nikola 清算信托 · 计划确认与生效日期",
+      "url": "https://document.epiq11.com/document/getdocumentsbydocket/?docketId=1257735&docketNumber=1673&projectCode=NKL&source=DM#page=1"
+    },
+    {
+      "title": "Nikola · 2020 年年报及吉尔斯基任职记录",
+      "url": "https://www.sec.gov/Archives/edgar/data/1731289/000173128921000058/nkla-20201231.htm"
+    }
+  ],
+  "links": [
+    113,
+    269,
+    250
+  ],
+  "metric": "2023 年 · 生产氢燃料电池重卡 42 辆，批发交付 35 辆",
+  "cast": [
+    {
+      "slug": "trevor-milton",
+      "kind": "^",
+      "role": "创办人、原执行董事长。个人于 2022 年被判有罪，2023 年获刑，2025 年就赦令所列罪名获赦。"
+    },
+    {
+      "slug": "steve-girsky",
+      "kind": "^",
+      "role": "曾任通用汽车副董事长，后来在 Nikola 领导董事会，2023 年接手日常经营。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "米尔顿创立 Bluegentech，业务后来转向以电池和氢燃料电池驱动的重型卡车。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2017.07",
+      "text": "前身从有限责任公司转为特拉华州公司，采用 Nikola Corporation 名称。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2020.06.03",
+      "text": "完成与 VectoIQ 的合并，进入公开市场。产品进度、订单和技术能力成为投资者关注的重点。",
+      "refs": [
+        3,
+        2
+      ]
+    },
+    {
+      "date": "2020.09.20",
+      "text": "米尔顿辞去董事职位。美国监管机构随后调查了公司和创始人对原型车等事项的陈述。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "2021.12.21",
+      "text": "美国证券交易委员会公布和解。公司同意支付 1.25 亿美元解决关于产品、技术进展与商业前景的误导性披露指控。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2022.10",
+      "text": "美国联邦陪审团认定米尔顿的证券欺诈和电信欺诈罪名成立。刑事裁决针对创始人个人。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2023.08.04",
+      "text": "斯蒂芬·吉尔斯基获任总裁和 CEO，接替洛舍勒。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023全年",
+      "text": "据公司产销公告，生产 42 辆八级氢燃料电池重卡，向经销商批发 35 辆。批发口径无法说明终端用户实际使用量。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2023.12.18",
+      "text": "米尔顿被判四年监禁。司法部列出的事项包括把不能正常运行的 Nikola One 原型车说成已具备完整功能。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2025.02.19",
+      "text": "公司及部分美国子公司申请第 11 章破产保护。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025.03.27",
+      "text": "米尔顿就赦令所列联邦罪名获总统全面赦免。公司资产仍由破产程序处理。",
+      "refs": [
+        9,
+        10
+      ]
+    },
+    {
+      "date": "2025.04",
+      "text": "Lucid 在季报中确认收购位于亚利桑那州的部分设施与资产，交易不涉及接手 Nikola 整家公司。",
+      "refs": [
+        11
+      ]
+    },
+    {
+      "date": "2025.12.12",
+      "text": "据清算信托提交的报告，清算计划在 9 月 12 日获确认，12 月 12 日生效。",
+      "refs": [
+        12
+      ]
+    }
+  ]
+}

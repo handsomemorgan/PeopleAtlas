@@ -1,0 +1,58 @@
+{
+  "name": "Bob Prince",
+  "zh": "鲍勃·普林斯",
+  "hub": "韦斯特波特",
+  "org": "Bridgewater Associates",
+  "orgZh": "桥水基金",
+  "role": "联席首席投资官、董事会主席",
+  "field": "宏观投资",
+  "summary": "从银行资金管理转入宏观资产配置，参与建立全天候策略，关注整个投资组合在不同环境下的表现。",
+  "education": "塔尔萨大学金融学学位及工商管理硕士学位。",
+  "focus": "早年在塔尔萨第一国民银行负责资金管理时便与桥水合作。转入桥水后，他长期参与投资流程和产品开发，现负责总体投资组合策略，将经济环境、客户的长期目标及可承受风险共同纳入配置考虑。",
+  "timeline": [
+    [
+      "1986",
+      "从银行业转入桥水，参与投资流程建设。"
+    ],
+    [
+      "1996",
+      "与达利欧等研究人员形成全天候投资框架。"
+    ]
+  ],
+  "works": [
+    [
+      "All Weather",
+      "参加早期研究，探索如何通过分散不同类型的风险来平衡资产配置。"
+    ],
+    [
+      "总体投资组合策略",
+      "从委托人整个资产组合出发，协调不同策略所承担的经济风险。"
+    ]
+  ],
+  "other": [
+    "First National Bank of Tulsa"
+  ],
+  "sources": [
+    {
+      "title": "桥水·鲍勃·普林斯履历",
+      "url": "https://www.bridgewater.com/people/bob-prince"
+    },
+    {
+      "title": "桥水·全天候策略的起源",
+      "url": "https://www.bridgewater.com/research-and-insights/the-all-weather-story"
+    }
+  ],
+  "photo": null,
+  "slug": "bob-prince",
+  "credit": {
+    "url": "https://bridgewater.brightspotcdn.com/dims4/default/f8ce3ae/2147483647/strip/true/crop/2158x2667+234+0/resize/560x692!/quality/90/?url=http%3A%2F%2Fbridgewater-brightspot.s3.us-east-1.amazonaws.com%2F1b%2F0d%2Fa01e17534a3a833e6f03cc5e6e31%2Fbob1x11x1.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    37,
+    75
+  ]
+}

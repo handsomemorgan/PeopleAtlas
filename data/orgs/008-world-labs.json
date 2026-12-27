@@ -1,0 +1,145 @@
+{
+  "id": 8,
+  "name": "World Labs",
+  "zh": "世界实验室",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山湾区",
+  "field": "人工智能",
+  "state": "并入",
+  "until": "2026",
+  "dead": false,
+  "changed": true,
+  "title": "由一张图生成可走进去的世界",
+  "story": "语言模型按顺序预测词元，空间模型还要处理视角移动后哪些东西应当留在原位。World Labs 把研究做成可供创作者编辑的三维场景，团队随后与 AMD 合作，将生成模型、图形和机器人仿真放在同一个研发链条上。",
+  "refs": [
+    {
+      "title": "About | World Labs",
+      "url": "https://worldlabs.ai/about"
+    },
+    {
+      "title": "Welcome to Marble - Marble",
+      "url": "https://docs.worldlabs.ai/"
+    },
+    {
+      "title": "World Labs Announces New Funding | World Labs",
+      "url": "https://worldlabs.ai/blog/funding-2026"
+    },
+    {
+      "title": "World Labs is Joining AMD | World Labs",
+      "url": "https://worldlabs.ai/blog/amd-announcement"
+    },
+    {
+      "title": "AMD Completes Acquisition of World Labs - AMD Newsroom",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+      "title": "Generating Worlds | World Labs",
+      "url": "https://worldlabs.ai/blog/generating-worlds"
+    },
+    {
+      "title": "Research & Insights | World Labs",
+      "url": "https://worldlabs.ai/blog"
+    },
+    {
+      "title": "Atlas: A World Model for Spatial Intelligence | World Labs",
+      "url": "https://worldlabs.ai/blog/atlas"
+    },
+    {
+      "title": "Martel: A Persistent 3D World Generator | World Labs",
+      "url": "https://worldlabs.ai/blog/martel"
+    }
+  ],
+  "links": [
+    1,
+    11,
+    9,
+    0,
+    25,
+    62,
+    60
+  ],
+  "metric": "2026 年 11 月 16 日 · AMD 公告收购完成",
+  "cast": [
+    {
+      "slug": "fei-fei-li",
+      "kind": "*",
+      "role": "联合创始人，曾推动 ImageNet。带队研究对三维环境的生成、理解和交互。"
+    },
+    {
+      "slug": "justin-johnson",
+      "kind": "+",
+      "role": "联合创始人、计算机视觉研究者，关注图像理解和三维场景。"
+    },
+    {
+      "slug": "christoph-lassner",
+      "kind": "+",
+      "role": "联合创始人，从图形学与高效渲染切入三维世界模型。"
+    },
+    {
+      "slug": "ben-mildenhall",
+      "kind": "+",
+      "role": "联合创始人，神经辐射场 NeRF 的论文作者之一，研究新视角合成。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2024",
+      "text": "李飞飞、贾斯廷·约翰逊、克里斯托夫·拉斯纳和本·米尔登霍尔共同创办 World Labs，研究空间智能。",
+      "refs": [
+        1,
+        4
+      ]
+    },
+    {
+      "date": "2024.12.02",
+      "text": "首次展示可在浏览器内移动视角的三维世界。演示从单张图片出发，让观看者转到原图看不到的位置。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025.11.12",
+      "text": "发布首款产品 Marble。设计师可用文字、图片或视频生成三维场景，再从不同视角查看。",
+      "refs": [
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2026.02.18",
+      "text": "宣布获得 10 亿美元新融资，出资方包括 AMD、欧特克和爱默生。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.09.01",
+      "text": "介绍世界模型 Atlas，尝试用同一模型表示场景的外观、运动和变化。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.09.28",
+      "text": "宣布与 AMD 签署收购协议。此前的出资方成为买方，交易仍待满足交割条件。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2026.11.16",
+      "text": "AMD 公告交易完成，李飞飞担任执行副总裁兼首席科学家。团队的空间智能研究与 AMD 的芯片和系统研发合流。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026.12.21",
+      "text": "并入后，团队以 World Labs 名义发布 Martel 研究。它从一张图片生成可持续探索的三维场景，使用三维高斯泼溅来表示空间。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

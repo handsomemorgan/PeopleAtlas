@@ -1,0 +1,114 @@
+{
+  "id": 194,
+  "name": "Breyer Capital",
+  "zh": "布雷耶资本",
+  "other": [],
+  "hub": "street",
+  "city": "奥斯汀",
+  "field": "创业投资",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "从社交网络投资转向计算医学",
+  "story": "布雷耶早年在 Accel 支持 Facebook。独立管理自己的投资平台后，他逐渐把计算领域的经验带向医疗。此类项目除了模型表现，还需要临床数据、研究合作和验证路径，因此公司把医疗投资人、医生和学术机构纳入同一研究网络。",
+  "refs": [
+    {
+      "title": "Jim Breyer | Breyer Capital",
+      "url": "https://breyercapital.com/jim-breyer/"
+    },
+    {
+      "title": "Portfolio | Breyer Capital",
+      "url": "https://breyercapital.com/portfolio/"
+    },
+    {
+      "title": "Healthcare and Life Sciences Thesis | Breyer Capital",
+      "url": "https://breyercapital.com/healthcare-thesis/"
+    },
+    {
+      "title": "布雷耶 · 所任职务与任期披露",
+      "url": "https://i.dell.com/sites/doccontent/corporate/secure/en/Documents/DellInc_10K-A.pdf#page=5"
+    },
+    {
+      "title": "Venture capitalist James Breyer to step down from Harvard Corporation — Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2019/05/venture-capitalist-james-breyer-to-step-down-from-harvard-corporation/"
+    },
+    {
+      "title": "哈佛大学董事会任命资料",
+      "url": "https://news.harvard.edu/gazette/story/2013/02/breyer_elected/"
+    },
+    {
+      "title": "Circle · 2014 年 B 轮融资与产品试用",
+      "url": "https://www.circle.com/blog/circle-closes-17-million-series-b-rolls-out-consumer-product-in-invite-only-limited-release"
+    },
+    {
+      "title": "Atropos Health · 2022 年 A 轮融资",
+      "url": "https://www.prnewswire.com/news-releases/atropos-health-announces-14m-series-a-taps-co-founder-as-ceo-301599555.html"
+    }
+  ],
+  "links": [
+    103,
+    60,
+    342,
+    11
+  ],
+  "metric": "2025 年 · 与哈佛医学院开展精准医学合作",
+  "cast": [
+    {
+      "slug": "jim-breyer",
+      "kind": "*",
+      "role": "创办人兼 CEO，关注人工智能、量子技术和计算驱动的医疗投资。"
+    },
+    {
+      "slug": "morgan-cheatham",
+      "kind": "+",
+      "role": "医生和风险投资人，与布雷耶共同负责医疗及生命科学方向。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2005",
+      "text": "布雷耶在 Accel 主导 Facebook 早期投资，为此后独立创投积累经验。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2006",
+      "text": "创办布雷耶资本并出任 CEO，以独立平台投资科技企业。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2014.03",
+      "text": "与 Accel 等共同领投 Circle 的 1,700 万美元 B 轮，支持这家互联网金融公司推出邀请制消费产品。",
+      "refs": [
+        7,
+        2
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "总部设在得克萨斯州奥斯汀，拓展当地创业与研究机构合作。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2022.08",
+      "text": "领投 Atropos Health 的 1,400 万美元 A 轮。这家公司帮助医生从诊疗记录中查找和分析现实世界的证据。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "与哈佛医学院生物医学信息学系合作，支持人工智能辅助的精准医疗研究。",
+      "refs": [
+        1
+      ]
+    }
+  ]
+}

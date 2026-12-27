@@ -1,0 +1,72 @@
+{
+  "name": "Bonnie Chan",
+  "zh": "陈翊庭",
+  "hub": "香港",
+  "org": "HKEX",
+  "orgZh": "香港交易所",
+  "role": "集团行政总裁",
+  "field": "证券交易所",
+  "summary": "从资本市场律师到上市科主管，再到执掌交易所，长期参与香港新股上市和市场制度建设。",
+  "education": "香港大学法学学士，哈佛法学院法学硕士，具香港及美国纽约州律师资格。",
+  "focus": "在摩根士丹利负责亚洲资本市场法律工作后，她加入港交所管理新股交易，随后转往达维律师事务所任合伙人。重返港交所后，她从上市科到集团营运部门，负责推动上市市场和交易基础设施改革。",
+  "timeline": [
+    [
+      "2007",
+      "首次加入港交所，担任新股交易主管。"
+    ],
+    [
+      "2010–2019",
+      "在达维律师事务所专注资本市场业务。"
+    ],
+    [
+      "2020",
+      "回到港交所领导上市科。"
+    ],
+    [
+      "2023",
+      "出任联席营运总监。"
+    ],
+    [
+      "2024",
+      "3月1日就任集团行政总裁。"
+    ]
+  ],
+  "works": [
+    [
+      "新股上市",
+      "以发行律师和交易所管理者两种身份参与企业上市流程。"
+    ],
+    [
+      "上市市场建设",
+      "推动上市审核和市场基础设施改进，兼顾市场质量与融资效率。"
+    ]
+  ],
+  "other": [
+    "Morgan Stanley",
+    "Davis Polk & Wardwell"
+  ],
+  "sources": [
+    {
+      "title": "香港交易所行政总裁履历",
+      "url": "https://www.hkexgroup.com/About-HKEX/Organisation/Management/Chairman-of-the-Management-Committee/Bonnie-Y-CHAN?sc_lang=en"
+    },
+    {
+      "title": "港交所2023年管理层任命公告",
+      "url": "https://www.hkex.com.hk/News/News-Release/2023/2301162news?sc_lang=en"
+    }
+  ],
+  "photo": null,
+  "slug": "bonnie-chan",
+  "credit": {
+    "url": "https://www.hkexgroup.com/-/media/HKEX-Group-Site/Hr/Bonnie-Y-Chan-Bio-Photo--CEO.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [],
+  "full": true,
+  "oids": [
+    89,
+    90,
+    91
+  ]
+}

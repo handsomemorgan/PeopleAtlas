@@ -1,0 +1,200 @@
+{
+  "id": 312,
+  "name": "Bloomberg",
+  "zh": "彭博",
+  "other": [],
+  "hub": "street",
+  "city": "纽约",
+  "field": "金融信息",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "一台终端如何成为金融工作台",
+  "story": "债券报价曾经散在电话、纸张和不同经纪商手中。彭博把实时行情、估值和分析放进同一个界面。记者提供事件背景，交易员又能通过终端沟通。客户积累的工作习惯、联系人和分析流程共同提高了迁移成本。",
+  "refs": [
+    {
+      "title": "Michael R. Bloomberg | CityLab",
+      "url": "https://citylab.bloomberg.org/people/michael-r-bloomberg/"
+    },
+    {
+      "title": "彭博 · 创业与国际化大事记（第 27 页）",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0418_Web-Content-PDF-Combined.pdf#page=27"
+    },
+    {
+      "title": "Case study",
+      "url": "https://data.bloomberglp.com/company/sites/28/2017/01/17_0410_Impact-Book_Final.pdf#page=26"
+    },
+    {
+      "title": "Matthew Winkler | UC Berkeley Journalism",
+      "url": "https://journalism.berkeley.edu/person/matthew-winkler/"
+    },
+    {
+      "title": "Responsible AI: A Bedrock for a Thriving Tech and Financial Industry | Bloomberg Events",
+      "url": "https://go.bloomberg.com/rsvp/invite/responsible-ai-a-bedrock-for-a-thriving-tech-and-financial-industry/"
+    },
+    {
+      "title": "New York City Global Partners",
+      "url": "https://www.nyc.gov/html/unccp/scp/html/about/bio_bloomberg.shtml"
+    },
+    {
+      "title": "MLTalks: Peter Grauer, Vladimir Kliatchko, and Shawn Edwards — MIT Media Lab",
+      "url": "https://www.media.mit.edu/videos/conversations-2014-04-03/"
+    },
+    {
+      "title": "Bloomberg LP names Vlad Kliatchko CEO amid executive promotions -company memo By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/bloomberg-lp-names-vlad-kliatchko-ceo-in-top-level-overhaul--the-information-3158355"
+    },
+    {
+      "title": "The Next Evolution of ASKB: Your Insights, Bloomberg’s Intelligence, One Conversation | Insi…",
+      "url": "https://professional.content.cirrus.bloomberg.com/professional2023/insights/press-announcement/the-next-evolution-of-askb-your-insights-bloombergs-intelligence-one-conversation/"
+    },
+    {
+      "title": "BloombergGPT: A Large Language Model for Finance",
+      "url": "https://arxiv.org/abs/2303.17564"
+    },
+    {
+      "title": "币安 · 公司背景与联合创始人、经营团队",
+      "url": "https://www.binance.com/en/about"
+    }
+  ],
+  "links": [
+    182,
+    211,
+    123,
+    314,
+    313
+  ],
+  "metric": "首家客户美林安装 22 台终端",
+  "cast": [
+    {
+      "slug": "michael-bloomberg",
+      "kind": "*",
+      "role": "创始人，将债券分析、实时数据和通讯服务组合为终端生意，后曾担任纽约市长。"
+    },
+    {
+      "slug": "vlad-kliatchko",
+      "kind": "*",
+      "role": "从软件工程和产品管理走到 CEO 岗位，负责金融专业服务与业务运营。"
+    },
+    {
+      "slug": "matthew-winkler",
+      "kind": "^",
+      "role": "共同创办彭博新闻并担任首任总编辑，建立面向市场专业人士的实时报道团队。"
+    },
+    {
+      "slug": "changpeng-zhao",
+      "kind": "-",
+      "role": "曾领导 Bloomberg Tradebook 期货研发团队，2005 年离开并赴上海创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1981",
+      "text": "迈克尔·布隆伯格离开所罗门兄弟后创办金融信息公司。",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "date": "1982",
+      "text": "美林成为第一家客户，安装 22 台终端。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1987",
+      "text": "在伦敦开设首家海外办公室，四个月后又进入东京。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1990",
+      "text": "布隆伯格与马修·温克勒创立 Bloomberg News，让终端用户在行情旁边看到新闻解释。",
+      "refs": [
+        4,
+        2
+      ]
+    },
+    {
+      "date": "1992",
+      "text": "上线 Bloomberg Message，把市场沟通也放到终端上。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1993",
+      "text": "彭博电台开播，次年彭博电视上线。报道从交易台内的订阅服务走向更广的财经受众。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "1995",
+      "text": "Bloomberg.com 上线。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2002",
+      "text": "布隆伯格开始担任纽约市长，企业日常管理交由职业团队。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2003",
+      "text": "推出 Bloomberg Anywhere。订户通过网络在办公室以外访问金融终端服务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2008",
+      "text": "iPhone 应用随苹果应用商店开放提供全球市场行情。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2009",
+      "text": "收购《商业周刊》，杂志的报道和分析开始进入终端服务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "弗拉德·克利亚奇科出任全球研发负责人。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2023.03",
+      "text": "研究团队发表 BloombergGPT 论文，介绍如何结合金融数据与通用语料训练 500 亿参数的语言模型。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2023.08",
+      "text": "曾主管工程和产品的克利亚奇科出任 CEO。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2026.10",
+      "text": "彭博宣布面向金融专业人士全面开放 ASKB 对话界面。用户可以结合终端内的关注列表、研究和市场数据提问。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

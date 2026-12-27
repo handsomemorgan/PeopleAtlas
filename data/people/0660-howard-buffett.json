@@ -1,0 +1,93 @@
+{
+  "slug": "howard-buffett",
+  "name": "Howard Buffett",
+  "zh": "霍华德·巴菲特",
+  "role": "长期董事，2026 年接任董事长，负责董事会层面的治理延续。",
+  "org": "Berkshire Hathaway",
+  "orgZh": "伯克希尔·哈撒韦",
+  "field": "多元控股",
+  "hub": "奥马哈",
+  "summary": "霍华德·巴菲特长期经营农场，也管理以自己名字命名的慈善基金会。伯克希尔完成日常经营权交接后，董事会选举他接替父亲担任董事长，CEO 格雷格·阿贝尔负责经营。",
+  "oids": [
+    12
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Howard G. Buffett",
+      "url": "https://www.coca-colacompany.com/about-us/board-of-directors/howard-g-buffett-"
+    },
+    {
+      "title": "BRK-A 2026 Proxy Statement",
+      "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf#page=4"
+    },
+    {
+      "title": "About | The Howard G. Buffett Foundation",
+      "url": "https://www.thehowardgbuffettfoundation.org/about/"
+    },
+    {
+      "title": "伯克希尔 · 沃伦·巴菲特出任荣誉董事长，霍华德·巴菲特当选董事长",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf#page=1"
+    },
+    {
+      "title": "Chairman's Letter - 1977",
+      "url": "https://www.berkshirehathaway.com/letters/1977.html"
+    },
+    {
+      "title": "伯克希尔 · BNSF 铁路收购完成与股东选择结果",
+      "url": "https://www.berkshirehathaway.com/news/feb1210.pdf#page=1"
+    },
+    {
+      "title": "Chairman's Letter - 1985",
+      "url": "https://berkshirehathaway.com/letters/1985.html"
+    },
+    {
+      "title": "Executive Officers of the Registrant",
+      "url": "https://www.berkshirehathaway.com/2025ar/202510-k.pdf#page=34"
+    },
+    {
+      "title": "伯克希尔 · 董事会宣布沃伦·巴菲特逝世",
+      "url": "https://www.berkshirehathaway.com/news/dec0126.pdf#page=1"
+    },
+    {
+      "title": "Doris Buffett - Learning by Giving Foundation",
+      "url": "https://learningbygivingfoundation.org/blogs/lxg-team/doris-buffett"
+    },
+    {
+      "title": "伯克希尔 · 1995 年报的 GEICO 收购记录",
+      "url": "https://www.berkshirehathaway.com/1995ar/1995ar.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1999",
+      "开始担任霍华德·G·巴菲特基金会主席和首席执行官。"
+    ],
+    [
+      "2026年1月",
+      "格雷格·阿贝尔接任伯克希尔 CEO，治理与日常经营的交接分步进行。"
+    ],
+    [
+      "2026年9月",
+      "董事会宣布选举霍华德为董事长。"
+    ]
+  ],
+  "works": [
+    [
+      "农业与公益",
+      "通过基金会支持粮食安全及冲突地区的民生项目，将农场经营经验带入公益决策。"
+    ]
+  ],
+  "reading": [],
+  "full": false,
+  "enriched": true,
+  "headline": "董事长",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Howard_Graham_Buffett.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "US Department of State"
+  },
+  "pic": "portraits/howard-buffett.jpg"
+}

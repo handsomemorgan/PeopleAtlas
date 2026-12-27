@@ -1,0 +1,81 @@
+{
+  "name": "Jamie Dimon",
+  "zh": "杰米·戴蒙",
+  "hub": "华尔街",
+  "org": "JPMorgan Chase",
+  "orgZh": "摩根大通",
+  "role": "董事长兼首席执行官",
+  "field": "银行",
+  "summary": "曾参与金融集团合并，后来执掌摩根大通，面对银行业动荡时通过资产和存款承接扩大业务。",
+  "education": "塔夫茨大学学士，哈佛商学院工商管理硕士。",
+  "focus": "早期任职于美国运通和商业信贷公司，参与保险、证券与商业银行业务的合并。执掌第一银行后随合并进入摩根大通，从集团运营转向全面管理。其任内的第一共和银行交易体现了大型银行如何利用资产负债表承接其他机构的客户及风险。",
+  "timeline": [
+    [
+      "2000",
+      "出任第一银行董事长兼首席执行官。"
+    ],
+    [
+      "2004",
+      "两家银行合并后出任摩根大通总裁兼首席运营官。"
+    ],
+    [
+      "2006",
+      "出任首席执行官，次年兼任董事长。"
+    ],
+    [
+      "2023",
+      "公司从美国联邦存款保险公司接手第一共和银行的大部分资产及存款。"
+    ]
+  ],
+  "works": [
+    [
+      "第一银行合并",
+      "整合面向个人和企业的银行业务，也成为他进入摩根大通管理层的起点。"
+    ],
+    [
+      "第一共和银行交易",
+      "经竞标承担该行全部存款和部分其他负债，客户服务得以延续。"
+    ]
+  ],
+  "other": [
+    "Bank One",
+    "American Express",
+    "Travelers Group",
+    "Citigroup"
+  ],
+  "sources": [
+    {
+      "title": "摩根大通领导层履历",
+      "url": "https://www.jpmorganchase.com/about/leadership/jamie-dimon"
+    },
+    {
+      "title": "第一共和银行资产与存款承接公告",
+      "url": "https://www.jpmorganchase.com/ir/news/2023/jpmc-acquires-substantial-majority-of-assets-and-assumes-certain-liabilities-of-first-republic-bank"
+    }
+  ],
+  "photo": null,
+  "slug": "jamie-dimon",
+  "credit": {
+    "url": "https://www.jpmorganchase.com/content/dam/jpmorganchase/images/ir/ceo-letters/2025/chairman-and-ceo/dimon-800x800b.jpg",
+    "by": "原发布页面或机构",
+    "license": ""
+  },
+  "reading": [
+    {
+      "type": "2026 · 股东信",
+      "title": "JPMorgan Chase 2025 年报致股东信",
+      "desc": "回顾摩根大通的经营与长期投资，并分析经济、技术和公共政策对银行客户的影响。",
+      "url": "https://www.jpmorganchase.com/ir/annual-report/2025/ar-ceo-letters",
+      "together": []
+    }
+  ],
+  "full": true,
+  "oids": [
+    3,
+    4,
+    5,
+    6,
+    27,
+    323
+  ]
+}

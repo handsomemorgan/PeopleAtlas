@@ -1,0 +1,122 @@
+{
+  "slug": "alex-karp",
+  "name": "Alex Karp",
+  "zh": "亚历克斯·卡普",
+  "role": "联合创始人兼 CEO，负责政府与大型企业客户策略和业务扩展。",
+  "org": "Palantir",
+  "orgZh": "帕兰提尔",
+  "field": "数据软件",
+  "hub": "丹佛",
+  "summary": "卡普先学习法律和社会理论，创业后长期负责 Palantir 的客户与经营战略。公司最初服务政府情报机构，后来扩展到制造业、医疗和其他企业。客户掌握的数据如何使用、由谁授权，也使公司的公共部门合同长期受到讨论。",
+  "oids": [
+    74
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "pltr-20230425",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000033/pltr-20230425.htm"
+    },
+    {
+      "title": "pltr-20260423",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+    },
+    {
+      "title": "The Technological Republic by Alexander C. Karp, Nicholas W. Zamiska: 9780593798690 | Pengui…",
+      "url": "https://www.penguinrandomhouse.com/books/760945/the-technological-republic-by-alexander-c-karp-and-nicholas-w-zamiska/"
+    },
+    {
+      "title": "Alexander C. Karp | Penguin Random House",
+      "url": "https://www.penguinrandomhouse.com/authors/2307562/alexander-c-karp/"
+    },
+    {
+      "title": "Palantir · 2025 年年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+    },
+    {
+      "title": "Palantir · 首次上市前的招股文件",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001321655/97b89af1-0ad9-4daf-a411-6ca576744e7e.pdf#page=119"
+    },
+    {
+      "title": "Palantir IR - Governance",
+      "url": "https://investors.palantir.com/governance/board-of-directors/"
+    },
+    {
+      "title": "Palantir · 2023 年度报告",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+    },
+    {
+      "title": "Peter Thiel - Founders Fund",
+      "url": "https://foundersfund.com/team/peter-thiel/"
+    },
+    {
+      "title": "YC总裁履历",
+      "url": "https://www.ycombinator.com/people/garry-tan"
+    },
+    {
+      "title": "Palantir IR - News",
+      "url": "https://investors.palantir.com/news-details/2026/Palantir-Reports-Q4-2025-U-S--Comm-Revenue-Growth-of-137-YY-and-Revenue-Growth-of-70-YY-Issues-FY-2026-Revenue-Guidance-of-61-YY-and-U-S--Comm-Revenue-Guidance-of-115-YY-Crushing-Consensus-Expectations"
+    },
+    {
+      "title": "Palantir · 上市文件中的空中客车合作案例",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000119312520239121/d904406ds1a.htm"
+    },
+    {
+      "title": "Palantir · 上市地点变更通知",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000219/pltr-20241114.htm"
+    },
+    {
+      "title": "Palantir · 2026 年第三季度投资者报告",
+      "url": "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf#page=4"
+    }
+  ],
+  "timeline": [
+    [
+      "2003",
+      "与彼得·蒂尔等人共同创办 Palantir。"
+    ],
+    [
+      "早期",
+      "推动数据分析软件进入政府机构。"
+    ],
+    [
+      "2020",
+      "公司在纽约证券交易所直接上市。"
+    ],
+    [
+      "2025",
+      "与尼古拉斯·扎米斯卡合著《技术共和国》。"
+    ]
+  ],
+  "works": [
+    [
+      "机构软件",
+      "领导公司从公共部门的 Gotham 扩展到企业客户使用的 Foundry。"
+    ],
+    [
+      "技术与公共事务",
+      "通过著作讨论工程师与政府应怎样分配公共技术责任。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2025 · 合著",
+      "title": "The Technological Republic",
+      "desc": "作者提出关于硅谷、公共机构和国家技术能力的主张。书中论点代表作者立场。",
+      "url": "https://www.penguinrandomhouse.com/books/760945/the-technological-republic-by-alexander-c-karp-and-nicholas-w-zamiska/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "哈弗福德学院学士，斯坦福法学院法律博士，德国法兰克福歌德大学社会理论博士。",
+  "headline": "Palantir 联合创始人、CEO",
+  "direct": 4,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Alex_Karp_attends_AI_Summit_(53302457013)_4-5_ratio.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "by": "UK Government"
+  },
+  "pic": "portraits/alex-karp.jpg"
+}

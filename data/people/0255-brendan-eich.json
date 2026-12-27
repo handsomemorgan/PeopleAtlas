@@ -1,0 +1,133 @@
+{
+  "slug": "brendan-eich",
+  "name": "Brendan Eich",
+  "zh": "布伦丹·艾克",
+  "role": "在网景设计并实现 JavaScript，后来参与 Mozilla 的组建。",
+  "org": "Netscape",
+  "orgZh": "网景",
+  "field": "互联网",
+  "hub": "山景城",
+  "summary": "艾克要让制作网页的人能写一小段程序，就能在浏览器里响应点击和输入。他在网景设计了 JavaScript，又在 Mozilla 负责浏览器的技术架构。之后创办 Brave，将隐私保护直接做进浏览器产品。",
+  "oids": [
+    42
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Brendan Eich – O’Reilly Author(s) – O’Reilly",
+      "url": "https://www.oreilly.com/people/brendan-eich/"
+    },
+    {
+      "title": "Brendan Eich: AI Companies Revive Old-School Tracking | Brave",
+      "url": "https://brave.com/podcast/e147/"
+    },
+    {
+      "title": "JavaScript: the first 20 years",
+      "url": "https://www.cs.tufts.edu/comp/150FP/archive/brendan-eich/js-hopl.pdf#page=1"
+    },
+    {
+      "title": "Brendan Eich | Biography | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/biography/brendan-eich/"
+    },
+    {
+      "title": "April 4: Marc Andreessen Founds Netscape with Jim Clark | This Day in History | Computer His…",
+      "url": "https://www.computerhistory.org/tdih/april/4/"
+    },
+    {
+      "title": "Networking & The Web | Timeline of Computer History | Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/networking-the-web/"
+    },
+    {
+      "title": "Ben Horowitz, Partner at Andreessen Horowitz",
+      "url": "https://a16z.com/author/ben-horowitz/"
+    },
+    {
+      "title": "History of the Mozilla Project — Mozilla",
+      "url": "https://www.mozilla.org/en-US/about/history/"
+    },
+    {
+      "title": "Netscape",
+      "url": "https://en.wikipedia.org/wiki/Netscape"
+    },
+    {
+      "title": "COMPUTING CONVERSATIONS",
+      "url": "https://ihts.pr4e.com/columns/2013-01-Mitchell-Copyright-IEEE.pdf#page=1"
+    },
+    {
+      "title": "Mike McCue | Stanford Technology Ventures Program",
+      "url": "https://stvp.stanford.edu/people/mike-mccue"
+    },
+    {
+      "title": "Angus Davis",
+      "url": "https://ang.us/content/files/2024/07/bio.pdf#page=1"
+    },
+    {
+      "title": "May 18: US Justice Department Files Antitrust Lawsuit against Microsoft | This Day in Histor…",
+      "url": "https://www.computerhistory.org/tdih/may/18/"
+    },
+    {
+      "title": "AOL completes Netscape purchase",
+      "url": "https://journalrecord.com/1999/03/18/aol-completes-netscape-purchase/"
+    },
+    {
+      "title": "Update: Loudcloud now Opsware, sells part of business to EDS – Computerworld",
+      "url": "https://www.computerworld.com/article/1328758/update-loudcloud-now-opsware-sells-part-of-business-to-eds.html"
+    },
+    {
+      "title": "RIP: AOL kills Netscape – Computerworld",
+      "url": "https://www.computerworld.com/article/1573224/rip-aol-kills-netscape.html"
+    },
+    {
+      "title": "美国波多黎各破产法院 · 停用 Netscape 浏览器的兼容性通知",
+      "url": "https://www.prb.uscourts.gov/notices/08-02.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1995",
+      "在网景开发早期 JavaScript。"
+    ],
+    [
+      "1998",
+      "参与创立 Mozilla.org，任首席架构师。"
+    ],
+    [
+      "此后",
+      "在 Mozilla 担任技术和工程主管，后共同创办 Brave。"
+    ],
+    [
+      "2020",
+      "与艾伦·沃尔夫斯布罗克共同发表 JavaScript 前二十年的历史研究。"
+    ]
+  ],
+  "works": [
+    [
+      "JavaScript",
+      "让网页可以在客户端执行交互逻辑，随后进入多家浏览器共同参与的标准化过程。"
+    ],
+    [
+      "Brave",
+      "推进默认限制跨站追踪的浏览器。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 论文",
+      "title": "JavaScript: The First 20 Years",
+      "desc": "两位作者把语言设计、浏览器竞争和标准制定放进同一段历史，解释今天许多语法选择的由来。",
+      "url": "https://www.cs.tufts.edu/comp/150FP/archive/brendan-eich/js-hopl.pdf#page=1",
+      "together": []
+    },
+    {
+      "type": "访谈 · Brave",
+      "title": "从网景到 Brave 的三十年",
+      "desc": "艾克回顾独立浏览器怎样应对平台变化，以及对隐私的产品取舍。",
+      "url": "https://brave.com/podcast/e147/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "JavaScript 创造者、Brave 联合创始人",
+  "direct": 4
+}

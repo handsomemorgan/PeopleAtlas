@@ -1,0 +1,120 @@
+{
+  "id": 260,
+  "name": "Hydra Market",
+  "zh": "九头蛇市场",
+  "other": [],
+  "hub": "abyss",
+  "city": "德国与俄语区",
+  "field": "非法交易平台",
+  "state": "查封",
+  "until": "2022",
+  "dead": true,
+  "changed": false,
+  "title": "一个市场跨越几套司法程序",
+  "story": "俄语非法交易市场 Hydra 的关闭涉及多国。德国扣押基础设施，美国公布刑事指控，俄罗斯法院另行审理犯罪组织案件。三地材料指向不同的行为和人员，不能把一地对某人的判决套用到另一地的被告。",
+  "refs": [
+    {
+      "title": "Office of Public Affairs | Justice Department Investigation Leads to Shutdown of Largest Onl…",
+      "url": "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace"
+    },
+    {
+      "title": "How To Strengthen International Law Enforcement Cooperation For Detecting, Investigating, An…",
+      "url": "https://www.justice.gov/usdoj-media/ag/media/1225896/dl#page=37"
+    },
+    {
+      "title": "Организатор русскоязычного даркнет-рынка по продаже наркотиков Hydra осужден пожизненно",
+      "url": "https://www.interfax.ru/russia/995517"
+    },
+    {
+      "title": "Russia delivers historic life sentence to suspected founder of darknet marketplace | The Rec…",
+      "url": "https://therecord.media/hyrda-darknet-drug-marketplace-kingpin-sentenced-life-russia"
+    },
+    {
+      "title": "22-cr-00143-CRB Pavlov Dmitry 04-05-2022 - Indictment_Redacted.pdf",
+      "url": "https://www.justice.gov/opa/press-release/file/1490906/dl#page=2"
+    },
+    {
+      "title": "Russia Sentences Alleged Founder of Hydra Darknet Market to Life in Prison - The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2024/12/02/russia-sentences-alleged-founder-of-hydra-darknet-site-to-life-in-prison-a87198"
+    },
+    {
+      "title": "德国联邦刑警局 · 查封 Hydra 市场",
+      "url": "https://bka.de/DE/Presse/Listenseite_Pressemitteilungen/2022/Presse2022/220405_PM_IllegalerDarknetMarktplatz.html"
+    },
+    {
+      "title": "Treasury Sanctions Russia-Based Hydra, World’s Largest Darknet Market, and Ransomware-Enabli…",
+      "url": "https://home.treasury.gov/news/press-releases/jy0701"
+    },
+    {
+      "title": "Прокуратура обжаловала приговор сооснователю «Гидры»",
+      "url": "https://www.kommersant.ru/doc/9166534"
+    }
+  ],
+  "links": [
+    259,
+    263,
+    261
+  ],
+  "metric": "2022 年查封 · 美方披露扣押比特币当时约值 2,500 万美元",
+  "cast": [
+    {
+      "slug": "stanislav-moiseyev",
+      "kind": "^",
+      "role": "俄法院认定的犯罪组织领导者，俄媒将其与 Hydra 联系。平台身份按媒体归因列示。"
+    },
+    {
+      "slug": "dmitry-pavlov",
+      "kind": "?",
+      "role": "美国起诉书指其为相关服务器提供管理服务。这里记录指控，不将其写成定罪。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2015",
+      "text": "美国司法部把平台活动追溯至这一时期，业务以非法药物交易为主。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2021.08",
+      "text": "德国联邦刑警局和法兰克福检方启动调查，为次年的跨境执法行动收集证据。",
+      "refs": [
+        7
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "德国执法机关查封服务器并扣押数字资产，市场停止运行。",
+      "refs": [
+        7,
+        1
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "美国检方对被指提供服务器管理服务的帕夫洛夫提出刑事指控。",
+      "refs": [
+        1,
+        5
+      ]
+    },
+    {
+      "date": "2022.04",
+      "text": "美国财政部同日宣布制裁 Hydra。行政制裁、刑事起诉和查封是三种独立措施。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2024.12",
+      "text": "俄罗斯法院判处莫伊谢耶夫终身监禁。俄媒援引执法消息将其与该市场联系起来，报道对这一身份的依据另有说明。",
+      "refs": [
+        3,
+        6,
+        9
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "alfred-escher",
+  "name": "Alfred Escher",
+  "zh": "阿尔弗雷德·埃舍尔",
+  "role": "推动瑞士铁路与银行体系建设的企业家，发起 Schweizerische Kreditanstalt。",
+  "org": "Credit Suisse",
+  "orgZh": "瑞士信贷",
+  "field": "投资银行",
+  "hub": "苏黎世",
+  "summary": "埃舍尔在苏黎世把铁路、工程教育和金融连在了一起。铁路需要工程师，也需要大量长期资金。他参与创办联邦理工学院，推动成立瑞士信贷银行，让分散的储蓄能投向昂贵的基础设施。",
+  "oids": [
+    321
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Alfred Escher",
+      "url": "https://www.zb.uzh.ch/en/fokus/beitrag/alfred-escher"
+    },
+    {
+      "title": "Schweizer Geschichte - Escher und die Züge für Zürich",
+      "url": "https://blog.nationalmuseum.ch/2019/09/escher-und-die-zuege-fuer-zuerich/"
+    },
+    {
+      "title": "Alfred Escher – the Designer of Modern Switzerland | Welcome",
+      "url": "https://www.zuerich.com/en/alfred-escher"
+    },
+    {
+      "title": "FINMA publishes report and lessons learned from the Credit Suisse crisis | FINMA",
+      "url": "https://www.finma.ch/en/news/2023/12/20231219-mm-cs-bericht/"
+    },
+    {
+      "title": "FINMA approves merger of UBS and Credit Suisse | FINMA",
+      "url": "https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/"
+    },
+    {
+      "title": "UBS completes merger of UBS AG and Credit Suisse AG | UBS Global",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20240531-pbm.html"
+    },
+    {
+      "title": "UBS completes Credit Suisse acquisition | UBS Global",
+      "url": "https://www.ubs.com/global/en/investor-relations/press-releases/overview-news-display-ndp/en-20230612-ubs-credit-suisse-acquisition.html"
+    },
+    {
+      "title": "More than 160 years. Supporting clients and expanding banking expertise",
+      "url": "https://www.ubs.com/global/en/our-firm/our-history/_jcr_content/root/contentarea/mainpar/toplevelgrid_2100328618/col_1/innergrid/col_1/linklistnewlook/actionbutton.1896932116.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvYWJvdXQtdWJzL2RvYy9tb3JlLXRoYW4tMTYwLXllYXJzLWVuLnBkZg%3D%3D/more-than-160-years-en.pdf#page=14"
+    },
+    {
+      "title": "LSEG Investor Update - 12 June 2017",
+      "url": "https://www.lseg.com/content/dam/lseg/en_us/documents/investor-relations/events/presentation/lseg-investor-event-update-presentation-12jun2017.pdf#page=78"
+    },
+    {
+      "title": "RGHL_Annual Report 31 Dec 2025",
+      "url": "https://fs.siteor.com/gsmonline/article_attachments/attachments/322380/original/revolut_annual_report_2025.pdf#page=70"
+    },
+    {
+      "title": "Vlad Yatsenko - Balderton Capital",
+      "url": "https://www.balderton.com/team/vlad-yatsenko/"
+    },
+    {
+      "title": "Management Team — CME Group - CME Group",
+      "url": "https://www.cmegroup.com/investor-relations/management-team.html"
+    },
+    {
+      "title": "UBS successfully completes the client migration in Switzerland – another key milestone in th…",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20260318-client-migration.html"
+    },
+    {
+      "title": "UBS announces changes to Group Executive Board",
+      "url": "https://www.ubs.com/global/en/media/_jcr_content/root/contentarea/mainpar/toplevelgrid_copy/col_1/tabteaser/tabteasersplit/innergrid_copy/col_1/listassets_1482256205.0353083347.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvbWVkaWEvZG9jL21lZGlhLTIwMjQvdWJzLWFubm91bmNlcy1jaGFuZ2VzLXRvLWdyb3VwLWV4ZWN1dGl2ZS1ib2FyZC5wZGY%3D/ubs-announces-changes-to-group-executive-board.pdf#page=1"
+    },
+    {
+      "title": "Axel Lehmann - Munzinger Biographie",
+      "url": "https://www.munzinger.de/register/portrait/biographien/Axel%2BLehmann/00/32821"
+    },
+    {
+      "title": "Credit Suisse Group appoints Axel P. Lehmann as new Chairman; António Horta-Osório has resigned",
+      "url": "https://www.ubs.com/global/en/media/_jcr_content/mainpar/toplevelgrid_copy/col1/tabteaser/tabteasersplit/innergrid_copy/xcol1/listassets_111540114.1828918683.file/PS9jb250ZW50L2RhbS9hc3NldHMvY2MvbWVkaWEvZG9jLzIwMjIvY3JlZGl0LXN1aXNzZS1ncm91cC1hcHBvaW50cy1heGVsLXAtbGVobWFubi1hcy1uZXctY2hhaXJtYW4tYW50b25pby1ob3J0YS1vc29yaW8taGFzLXJlc2lnbmVkLnBkZg%3D%3D/credit-suisse-group-appoints-axel-p-lehmann-as-new-chairman-antonio-horta-osorio-has-resigned.pdf#page=1"
+    },
+    {
+      "title": "How Credit Suisse has evolved over 167 years By Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/how-credit-suisse-has-evolved-over-167-years-3032050"
+    },
+    {
+      "title": "FINMA Report",
+      "url": "https://www.finma.ch/en/~/media/finma/dokumente/dokumentencenter/myfinma/finma-publikationen/cs-bericht/20231219-finma-bericht-cs.pdf?sc_lang=en#page=29"
+    },
+    {
+      "title": "瑞信集团 · 2022 年年度报告与客户资产净流出情况",
+      "url": "https://www.ubs.com/global/en/investor-relations/complementary-financial-information/disclosure-legal-entities/archive-credit-suisse/_jcr_content/root/contentarea/mainpar/toplevelgrid_1145414446/col_1/accordionbox/accordionsplit_1343042181/innergrid/col_1/table.616503185.file/dGFibGVUZXh0PS9jb250ZW50L2RhbS9hc3NldHMvY2MvaW52ZXN0b3ItcmVsYXRpb25zL2NvbXBsZW1lbnRhcnktZmluYW5jaWFsLWluZm9ybWF0aW9uL2FyY2hpdmUvMjAyMi9jc2dhZy1jc2FnLWFyLWVuLTIwMjIucGRm/csgag-csag-ar-en-2022.pdf#page=12"
+    },
+    {
+      "title": "美国证券交易委员会 · 关于国际金融并购的演讲",
+      "url": "https://www.sec.gov/files/news/speech/1988/111088grundfest.pdf#page=8"
+    }
+  ],
+  "timeline": [
+    [
+      "1837",
+      "中学毕业后，在苏黎世大学学习法律。"
+    ],
+    [
+      "1848",
+      "进入苏黎世州政府，至 1855 年，期间担任过州政府主席。"
+    ],
+    [
+      "1852",
+      "推动由私人企业承担铁路建设。"
+    ],
+    [
+      "1853",
+      "通过瑞士东北铁路公司建设以苏黎世为节点的路网。"
+    ],
+    [
+      "1855",
+      "他参与创办的联邦理工学院在苏黎世开学。"
+    ],
+    [
+      "1856",
+      "发起瑞士信贷银行，担任董事长至 1877 年。"
+    ],
+    [
+      "1857",
+      "加入后来发展为瑞士人寿的保险机构监事会。"
+    ],
+    [
+      "1882",
+      "圣哥达铁路通车。同年埃舍尔去世。"
+    ]
+  ],
+  "works": [
+    [
+      "铁路筹资",
+      "借鉴法国工业信贷机构的做法，把小额储蓄集中起来，为铁路建设筹资。"
+    ],
+    [
+      "圣哥达工程",
+      "推动穿越阿尔卑斯山的铁路隧道，工程和融资困难也让他在开通以前就离开了项目领导岗位。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2019 · 博物馆文章",
+      "title": "埃舍尔和开往苏黎世的列车",
+      "desc": "瑞士国家博物馆的文章从铁路线路的选择切入，串联工程人才和资本供给。",
+      "url": "https://blog.nationalmuseum.ch/2019/09/escher-und-die-zuege-fuer-zuerich/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "在苏黎世大学学习法律。",
+  "focus": "铁路、基础设施融资",
+  "headline": "瑞士信贷银行创办人、铁路建设者",
+  "direct": 3,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Escher,_Alfred_(1819-1882)-Portrait-Portr_05342.tif_(cropped).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "Unbekannt"
+  },
+  "pic": "portraits/alfred-escher.jpg"
+}

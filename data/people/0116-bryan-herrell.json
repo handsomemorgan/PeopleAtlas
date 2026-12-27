@@ -1,0 +1,78 @@
+{
+  "slug": "bryan-herrell",
+  "name": "Bryan Herrell",
+  "zh": "布赖恩·赫雷尔",
+  "role": "曾在平台处理交易纠纷，2020 年在美国就参与犯罪组织活动认罪并获刑。",
+  "org": "AlphaBay",
+  "orgZh": "阿尔法湾（初代）",
+  "field": "非法交易平台",
+  "hub": "跨国案件",
+  "summary": "布赖恩·赫雷尔在 AlphaBay 负责买卖双方的纠纷处理和投诉核查。案件记录呈现了一类常被忽略的角色，维持交易秩序的工作人员也可能因明知而参与犯罪组织活动承担刑事责任。他本人就相关共谋认罪。",
+  "oids": [
+    259
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Eastern District of California | Colorado Man Pleads Guilty to Racketeering Charges Related…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-pleads-guilty-racketeering-charges-related-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Office of Public Affairs | Colorado Man Sentenced to 11 Years in Prison for Moderating Dispu…",
+      "url": "https://www.justice.gov/archives/opa/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Eastern District of California | AlphaBay, the Largest Online “Dark Market,” Shut Down",
+      "url": "https://www.justice.gov/usao-edca/pr/alphabay-largest-online-dark-market-shut-down"
+    },
+    {
+      "title": "Eastern District of California | Colorado Man Sentenced to 11 Years in Prison for Moderating…",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-sentenced-11-years-prison-moderating-disputes-darknet-marketplace-alphabay"
+    },
+    {
+      "title": "Massive blow to criminal Dark Web activities after globally coordinated operation - Takedown…",
+      "url": "https://www.europol.europa.eu/media-press/newsroom/news/massive-blow-to-criminal-dark-web-activities-after-globally-coordinated-operation"
+    },
+    {
+      "title": "美国司法部 · 跨国犯罪的资产追缴案例，AlphaBay",
+      "url": "https://www.justice.gov/usao/page/file/1106771/dl#page=110"
+    },
+    {
+      "title": "AlphaBay-Cazes Forfeiture Complaint and Exhibits",
+      "url": "https://www.justice.gov/archives/opa/press-release/file/982821/dl#page=17"
+    }
+  ],
+  "timeline": [
+    [
+      "2017.07",
+      "初代 AlphaBay 被多国联合执法行动关闭。"
+    ],
+    [
+      "2020.01",
+      "在美国加州东区联邦法院承认参与犯罪组织活动共谋。"
+    ],
+    [
+      "2020.09",
+      "联邦法院判处十一年监禁。"
+    ]
+  ],
+  "works": [
+    [
+      "平台分工",
+      "对其经手的大量争议记录和报酬进行核查，帮助检方区分平台日常管理岗位与普通用户。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2020 · 认罪记录",
+      "title": "美国诉布赖恩·赫雷尔",
+      "desc": "可核对认罪罪名及所涉平台管理职责。",
+      "url": "https://www.justice.gov/usao-edca/pr/colorado-man-pleads-guilty-racketeering-charges-related-darknet-marketplace-alphabay",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "初代 AlphaBay 前纠纷处理人员",
+  "direct": 2
+}

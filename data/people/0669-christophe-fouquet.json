@@ -1,0 +1,169 @@
+{
+  "slug": "christophe-fouquet",
+  "name": "Christophe Fouquet",
+  "zh": "克里斯托夫·富凯",
+  "role": "曾负责极紫外产品线，2024 年接掌公司，推动高数值孔径系统进入晶圆厂。",
+  "org": "ASML",
+  "orgZh": "阿斯麦",
+  "field": "光刻设备",
+  "hub": "费尔德霍芬",
+  "summary": "富凯进入阿斯麦时负责市场和产品管理，之后带领极紫外光刻业务。他在光刻机从研发样机走进量产线的阶段接手产品，又在客户开始安装首批高数值孔径系统时接任 CEO。",
+  "oids": [
+    218,
+    293
+  ],
+  "other": [
+    "Mistral AI"
+  ],
+  "sources": [
+    {
+      "title": "Christophe Fouquet, ASML’s new CEO – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-us-gaap.pdf#page=78"
+    },
+    {
+      "title": "TWINSCAN EXE:5000 - EUV lithography systems | ASML",
+      "url": "https://www.asml.com/en/en/products/euv-lithography-systems/twinscan-exe-5000"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "ASML’s founding story: our roots in the semiconductor industry | ASML",
+      "url": "https://www.asml.com/en/company/stories/2024/asml-founding-story"
+    },
+    {
+      "title": "Making EUV: from lab to fab – Stories | ASML",
+      "url": "https://www.asml.com/en/company/stories/2022/making-euv-lab-to-fab"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "ASML · 2026 年股东大会材料",
+      "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+    },
+    {
+      "title": "Samsung Joins ASML’s Customer Co-Investment Program for Innovation, Completing the Program",
+      "url": "https://www.asml.com/en/news/press-releases/2012/samsung-joins-asmls-customer-co-investment-program-for-innovation-completing-the-program"
+    },
+    {
+      "title": "Martin van den Brink – ASML Fellows | Shaping the semiconductor industry",
+      "url": "https://www.asml.com/en/technology/how-we-innovate/fellows/martin-van-den-brink"
+    },
+    {
+      "title": "Chuck del Prado Appointed New CEO of ASM Int'l Effective March 1, 2008",
+      "url": "https://www.sec.gov/Archives/edgar/data/351483/000119312507121060/dex992.htm"
+    },
+    {
+      "title": "Supervisory Board | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/governance/supervisory-board"
+    },
+    {
+      "title": "ASML discloses 2026 AGM results | Wed, 04/22/2026 - 07:00",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-discloses-2026-agm-results"
+    },
+    {
+      "title": "ASML · 2026 年第三季度报告",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+    },
+    {
+      "title": "About Mistral | Open, frontier AI for all.",
+      "url": "https://mistral.ai/about/"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://mistral.ai/news/announcing-mistral-7b/"
+    },
+    {
+      "title": "Le Chat | Mistral AI",
+      "url": "https://mistral.ai/news/le-chat-mistral/"
+    },
+    {
+      "title": "Mistral AI raises 1.7B€ to accelerate technological progress with AI | Mistral AI",
+      "url": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/"
+    },
+    {
+      "title": "ASML, Mistral AI enter strategic partnership | Tue, 09/09/2025 - 07:00",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership"
+    },
+    {
+      "title": "Le Chat is now Vibe | Mistral Help Center",
+      "url": "https://help.mistral.ai/en/articles/682992-le-chat-is-now-vibe"
+    },
+    {
+      "title": "Vibe | Mistral documentation",
+      "url": "https://docs.mistral.ai/vibe"
+    },
+    {
+      "title": "Mistral 7B",
+      "url": "https://arxiv.org/abs/2310.06825"
+    },
+    {
+      "title": "Mixtral of Experts",
+      "url": "https://arxiv.org/abs/2401.04088"
+    },
+    {
+      "title": "Making sovereign, open-weight AI the technology frontier | Mistral",
+      "url": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/"
+    },
+    {
+      "title": "Mistral raises €3B as sovereign AI becomes big business | TechCrunch",
+      "url": "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    },
+    {
+      "title": "Introducing Mistral Large 4 | Mistral",
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Launching Vibe: our unified agent across Work, Code, and Chat | Mistral documentation",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-05-28-vibe-unified-agent-launch"
+    }
+  ],
+  "timeline": [
+    [
+      "2008",
+      "加入阿斯麦，负责市场和产品管理。"
+    ],
+    [
+      "2018",
+      "进入管理委员会，分管极紫外光刻技术。"
+    ],
+    [
+      "2022",
+      "任首席业务官。"
+    ],
+    [
+      "2024",
+      "接任总裁兼 CEO，统筹阿斯麦的设备与服务业务。"
+    ]
+  ],
+  "works": [
+    [
+      "极紫外光刻",
+      "在产品线主管和集团经营岗位上，协调客户的工艺需求、设备交付与下一代系统研发。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2024 · 人物访谈",
+      "title": "Christophe Fouquet, ASML’s new CEO",
+      "desc": "回顾从市场和产品管理到极紫外业务的经历，以及他打算怎样与客户和供应商合作。",
+      "url": "https://www.asml.com/en/company/stories/2024/christophe-fouquet-asml-ceo",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "阿斯麦总裁兼 CEO",
+  "direct": 3
+}

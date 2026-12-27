@@ -1,0 +1,130 @@
+{
+  "id": 354,
+  "name": "Rdio",
+  "zh": "在线音乐 Rdio",
+  "other": [],
+  "hub": "ashes",
+  "city": "旧金山",
+  "field": "音乐订阅",
+  "state": "破产",
+  "until": "2015",
+  "dead": true,
+  "changed": false,
+  "title": "一张好看的唱片架，怎样换来持续订阅",
+  "story": "Rdio 希望听众像逛朋友的唱片架一样发现新音乐。它一开始就向听众收月费，后来借助广播网络推广免费版本。与免费入口同时扩张的对手竞争，用户要转为付费，唱片授权和运营费用却按合同发生。进入破产程序后，Pandora 接手了部分技术，独立订阅服务随之停止。",
+  "refs": [
+    {
+      "title": "Music Startup Rdio Kicks Off US Launch: A Chat With Founders And Management | TechCrunch",
+      "url": "https://techcrunch.com/2010/06/03/rdio-us-launch/"
+    },
+    {
+      "title": "Rdio Names Anthony Bay Chief Executive Officer",
+      "url": "https://www.prnewswire.com/news-releases/rdio-names-anthony-bay-chief-executive-officer-234187531.html"
+    },
+    {
+      "title": "Rdio now open to all, streams music to any device - Ars Technica",
+      "url": "https://arstechnica.com/information-technology/2010/08/streaming-music-service-rdio-goes-public-with-more-selection/"
+    },
+    {
+      "title": "Cumulus takes stake in music-streaming service Rdio - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment/envelope/cotown/la-et-ct-cumulus-rdio-free-service-20130916-story.html"
+    },
+    {
+      "title": "Rdio owed $220 million to creditors when it filed for bankruptcy - Digital Trends",
+      "url": "https://www.digitaltrends.com/music/rdio-owed-220-million-when-it-filed-for-bankruptcy/"
+    },
+    {
+      "title": "Rdio goes bust owing Sony Music $2.4m and Shazam $1.2m - Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/rdio-goes-bust-owing-sony-music-2-4m-shazam-1-2m/"
+    },
+    {
+      "title": "Pandora · 2015 年 11 月 16 日签署 Rdio 收购协议",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027615000046/p-1116158xk.htm"
+    },
+    {
+      "title": "Pandora · 证券申报文件中的 Rdio 停服日期",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027618000019/p-12312017x10k.htm"
+    },
+    {
+      "title": "Pandora · 2016 年报中对 Rdio 的收购会计处理",
+      "url": "https://www.sec.gov/Archives/edgar/data/1230276/000123027617000011/p-12312016x10k.htm"
+    }
+  ],
+  "links": [
+    109,
+    166,
+    82
+  ],
+  "metric": "2015 年 12 月 · Pandora 确认技术及知识产权收购对价 7,750 万美元",
+  "cast": [
+    {
+      "slug": "janus-friis",
+      "kind": "^",
+      "role": "共同发起音乐服务，把此前互联网通信领域的创业经验带入音乐发现。"
+    },
+    {
+      "slug": "niklas-zennstrom",
+      "kind": "?",
+      "role": "通过 Atomico 参与早期筹建和投资，也是弗里斯早年的 Skype 创业伙伴。"
+    },
+    {
+      "slug": "anthony-bay",
+      "kind": "^",
+      "role": "2013 年接任 CEO，在订阅以外拓展免费收听和广播合作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2010.06",
+      "text": "进入美国测试阶段。Skype 创业者弗里斯与曾斯特罗姆通过投资机构参与搭建和支持团队。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2010.08",
+      "text": "服务正式推出，用户可按月订阅，基础方案和移动方案分开定价。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2013.09",
+      "text": "与广播集团 Cumulus 达成合作。对方提供推广资源并参与广告销售，Rdio 得以探索广告支持的免费服务。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2013.12.03",
+      "text": "安东尼·贝获任 CEO。他此前在亚马逊、微软等企业经营数字媒体业务。",
+      "refs": [
+        2
+      ]
+    },
+    {
+      "date": "2015.11",
+      "text": "进入破产程序。媒体根据债务材料报道，债权人包括主要出资方和唱片公司，不能把全部债务都算作音乐版税。",
+      "refs": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "date": "2015.12.22",
+      "text": "原服务停止，用户不能再沿用原来的方式访问曲库。",
+      "refs": [
+        8
+      ]
+    },
+    {
+      "date": "2015.12.23",
+      "text": "Pandora 完成对部分技术和知识产权的收购，财报确认对价 7,750 万美元，包含此前已支付的 250 万美元。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

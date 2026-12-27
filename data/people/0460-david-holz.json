@@ -1,0 +1,263 @@
+{
+  "slug": "david-holz",
+  "name": "David Holz",
+  "zh": "戴维·霍尔茨",
+  "role": "创始人兼 CEO，从 Leap Motion 的手势交互研究转向生成式影像和创作者社区。",
+  "org": "Midjourney",
+  "orgZh": "Midjourney 图像实验室",
+  "field": "生成式影像",
+  "hub": "旧金山",
+  "summary": "戴维·霍尔茨在科学展上用麦克风阵列追踪走动的人，后来在 Leap Motion 做手势追踪。在 Midjourney，他把输入换成文字，并把创作过程放进公共频道。旁观者可以沿着一次生成的过程，学会如何描述自己想要的画面。",
+  "oids": [
+    287,
+    186,
+    343
+  ],
+  "other": [
+    "Leap Motion",
+    "NASA"
+  ],
+  "sources": [
+    {
+      "title": "David Holz",
+      "url": "https://www.societyforscience.org/alumni/notable/david-holz/"
+    },
+    {
+      "title": "From ISEF finalist to Midjourney founder: David Holz reflects on creativity, entrepreneurshi…",
+      "url": "https://www.societyforscience.org/blog/from-isef-to-midjourney-founder-david-holz/"
+    },
+    {
+      "title": "An Interview with Midjourney Founder David Holz about Generative AI, VR, and Silicon Valley…",
+      "url": "https://stratechery.com/2022/an-interview-with-midjourney-founder-david-holz-about-generative-ai-vr-and-silicon-valley/"
+    },
+    {
+      "title": "How Midjourney Built a Business on Discord",
+      "url": "https://discord.com/build-case-studies/midjourney"
+    },
+    {
+      "title": "AI company Midjourney teases hardware product in a new form factor - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2024/08/ai-image-generation-company-midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Midjourney says it's 'getting into hardware' | TechCrunch",
+      "url": "https://techcrunch.com/2024/08/28/midjourney-says-its-getting-into-hardware/"
+    },
+    {
+      "title": "Midjourney hires veteran Apple Vision Pro engineer as head of hardware to build its \"Orb\"",
+      "url": "https://the-decoder.com/apple-vision-pro-engineer-to-build-the-mid-journey-orb/"
+    },
+    {
+      "title": "Legacy Features – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features"
+    },
+    {
+      "title": "Introducing Our V1 Video Model",
+      "url": "https://updates.midjourney.com/introducing-our-v1-video-model/"
+    },
+    {
+      "title": "V7 Alpha",
+      "url": "https://updates.midjourney.com/v7-alpha/"
+    },
+    {
+      "title": "Version – Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "title": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/"
+    },
+    {
+      "title": "Ultraleap launches, ready to redefine interaction – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-09-19c"
+    },
+    {
+      "title": "Ultrahaptics and Leap Motion join forces – IP Group plc",
+      "url": "https://www.ipgroupplc.com/news-and-events/portfolio-news/2019/2019-05-30"
+    },
+    {
+      "title": "About Us — Leap Motion",
+      "url": "https://www.leapmotiontechnology.com/about-us"
+    },
+    {
+      "title": "Augmented Reality: Leap Motion officially launches | WIRED",
+      "url": "https://www.wired.com/2013/07/augmented-reality-leap-motion-officially-launches/"
+    },
+    {
+      "title": "Ultraleap is joining ROLI | ROLI | ROLI",
+      "url": "https://roli.com/blog/ultraleap-is-joining-roli"
+    },
+    {
+      "title": "Mira Murati, Thayer '12 | AI at Dartmouth",
+      "url": "https://ai.dartmouth.edu/people/mira-murati-thayer-12"
+    },
+    {
+      "title": "Ahmad Abbas - Midjourney | LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-abbas-28460662"
+    },
+    {
+      "title": "Ultraleap launches second generation of iconic hand tracking camera - Leap Motion Controller 2",
+      "url": "https://www.prnewswire.com/news-releases/ultraleap-launches-second-generation-of-iconic-hand-tracking-camera--leap-motion-controller-2-301838782.html"
+    },
+    {
+      "title": "Ultraleap社製ハンドトラッキングセンサー「Leap Motion Controller 2」の取り扱いを開始 | 株式会社 アスクのプレスリリース",
+      "url": "https://prtimes.com/main/html/rd/p/000000539.000008686.html"
+    },
+    {
+      "title": "65 Years Ago: NASA Begins Operations - NASA",
+      "url": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/"
+    },
+    {
+      "title": "Apollo 11 - NASA",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "NASA Announces Memorial Service for Astronaut Neil Armstrong - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-memorial-service-for-astronaut-neil-armstrong/"
+    },
+    {
+      "title": "STS-1 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-1/"
+    },
+    {
+      "title": "STS-88 - NASA",
+      "url": "https://www.nasa.gov/mission/sts-88/"
+    },
+    {
+      "title": "NASA Welcomes 15th Administrator Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-15th-administrator-jared-isaacman/"
+    },
+    {
+      "title": "Artemis II: NASA’s First Crewed Lunar Flyby in 50 Years - NASA",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "title": "NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+    },
+    {
+      "title": "Artemis II Flight Day 10: Live Re-Entry Updates - NASA",
+      "url": "https://www.nasa.gov/blogs/missions/2026/04/10/artemis-ii-flight-day-10-re-entry-live-updates/"
+    },
+    {
+      "title": "NASA-ISRO Satellite Lifts Off to Track Earth’s Changing Surfaces - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-isro-satellite-lifts-off-to-track-earths-changing-surfaces/"
+    },
+    {
+      "title": "formerchairman",
+      "url": "https://www.isro.gov.in/ISRO_EN/sarabhaiformer.html"
+    },
+    {
+      "title": "Jared Isaacman - NASA",
+      "url": "https://www.nasa.gov/people/jared-isaacman/"
+    },
+    {
+      "title": "Neil A. Armstrong - NASA",
+      "url": "https://www.nasa.gov/people/neil-a-armstrong/"
+    },
+    {
+      "title": "55 Years Ago: Gemini VIII, the First Docking in Space - NASA",
+      "url": "https://www.nasa.gov/history/55-years-ago-gemini-viii-the-first-docking-in-space/"
+    },
+    {
+      "title": "NASA · 里德·怀斯曼任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/wiseman-gr.pdf#page=2"
+    },
+    {
+      "title": "NASA · 维克托·格洛弗任务履历，2026 年 9 月",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/09/glover-vj.pdf#page=1"
+    },
+    {
+      "title": "Christina Koch - NASA",
+      "url": "https://www.nasa.gov/people/christina-koch-2/"
+    },
+    {
+      "title": "Astronaut Jeremy Hansen's biography | Canadian Space Agency",
+      "url": "https://www.asc-csa.gc.ca/eng/astronauts/canadian/retired/bio-jeremy-hansen.asp"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "title": "The History of Hubble - NASA Science",
+      "url": "https://science.nasa.gov/mission/hubble/overview/the-history-of-hubble/"
+    },
+    {
+      "title": "Shuttle Fleet Left Mark in Space, Hearts - NASA",
+      "url": "https://www.nasa.gov/history/shuttle-fleet-left-mark-in-space-hearts/"
+    },
+    {
+      "title": "CAPSTONE | Rocket Lab",
+      "url": "https://rocketlabcorp.com/missions/launches/capstone/"
+    },
+    {
+      "title": "NASA Astronauts Launch from America in Historic Test Flight of SpaceX Crew Dragon - NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon/"
+    },
+    {
+      "title": "ELaNa 20 CubeSats Deployed - NASA",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2021/01/17/elana-20-cubesats-deployed/"
+    },
+    {
+      "title": "Former Virgin Orbit CEO Dan Hart on the Milestones, Hopes, and Heartbreaks of Virgin Orbit’s…",
+      "url": "https://www.satellitetoday.com/interview/2024/01/22/former-virgin-orbit-ceo-dan-hart-on-the-milestones-hopes-and-heartbreaks-of-virgin-orbits-journey-january-february-2024/"
+    }
+  ],
+  "timeline": [
+    [
+      "2006",
+      "参加国际科学与工程大奖赛，展示三维声源定位与追踪项目。"
+    ],
+    [
+      "研究生阶段",
+      "学习应用数学，曾为马克斯·普朗克研究所和 NASA 兰利研究中心从事神经科学及大气科学研究。"
+    ],
+    [
+      "创业初期",
+      "离开博士项目，共同创办 Leap Motion，任首席技术官。"
+    ],
+    [
+      "2021",
+      "创办 Midjourney。"
+    ],
+    [
+      "2022",
+      "在 Discord 社区开放图像生成服务。"
+    ],
+    [
+      "2024",
+      "邀请 Leap Motion 的老同事阿巴斯加入硬件项目。"
+    ],
+    [
+      "2026",
+      "重返科学展，向参赛学生介绍传感器、激光与大型机器实验。"
+    ]
+  ],
+  "works": [
+    [
+      "共享工作室",
+      "在同一个聊天频道里，文字提示、候选图像与下一轮修改连续出现。别人的创作过程也成了可供模仿的示例。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2026 · 科学展访谈",
+      "title": "从三维声源定位实验到创办 Midjourney",
+      "desc": "霍尔茨讲述如何用一组麦克风定位发声者，以及这个科学展项目如何启发日后的手势追踪工作。",
+      "url": "https://www.societyforscience.org/blog/from-isef-to-midjourney-founder-david-holz/",
+      "together": []
+    },
+    {
+      "type": "创始人访谈 · Stratechery",
+      "title": "生成式图像、虚拟现实与硅谷",
+      "desc": "霍尔茨谈上一家公司积累的交互经验，以及创办独立研究实验室时的选择。",
+      "url": "https://stratechery.com/2022/an-interview-with-midjourney-founder-david-holz-about-generative-ai-vr-and-silicon-valley/",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "曾在北卡罗来纳大学教堂山分校学习应用数学，后离开博士项目。",
+  "headline": "Midjourney 创始人兼 CEO、Leap Motion 联合创始人",
+  "direct": 5
+}

@@ -1,0 +1,152 @@
+{
+  "id": 223,
+  "name": "Zeiss SMT",
+  "zh": "蔡司半导体制造技术",
+  "other": [],
+  "hub": "europe",
+  "city": "奥伯科亨",
+  "field": "光刻光学",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "极紫外光不能穿过普通镜片",
+  "story": "在常规光刻系统中，透镜可以折射光线并形成缩小图像。波长缩短到 13.5 纳米后，多数材料会强烈吸收光，工程师必须改用特殊的多层反射镜。镜面误差、热变形和校准精度共同影响晶圆上的图案。蔡司负责这条光路中的关键光学系统。",
+  "refs": [
+    {
+      "title": "About us as company & team | ZEISS Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/about-us.html"
+    },
+    {
+      "title": "Lithography optics - How it all began | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/technological-milestones/lithography-optics.html"
+    },
+    {
+      "title": "History of ZEISS subsidiaries | ZEISS",
+      "url": "https://www.zeiss.com/corporate/en/about-zeiss/past/history/history-of-zeiss-subsidiaries.html"
+    },
+    {
+      "title": "ASML 2025 Annual Report Based on US GAAP",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=291"
+    },
+    {
+      "title": "Deutscher Zukunftspreis 2020 won by ZEISS SMT EUV team",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/c/2020-deutscher-zukunftspreis-euv-won-by-zeiss-smt.html"
+    },
+    {
+      "title": "Anniversary 50 Years of Semiconductor Manufacturing Technology",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/anniversary-50-years-smt.html"
+    },
+    {
+      "title": "High-NA-EUV Lithography: the next EUV generation | ZEISS SMT",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/inspiring-technology/high-na-euv-lithography.html"
+    },
+    {
+      "title": "Our history | ASML - Supplying the semiconductor industry",
+      "url": "https://www.asml.com/en/company/about-asml/history"
+    },
+    {
+      "title": "蔡司 · 光学设备研发与服务基地扩张",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/smt-capacity-expansion.html"
+    },
+    {
+      "title": "蔡司 · EUV 掩模检测设备",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/aims-euv-3-0-global-footprint.html"
+    },
+    {
+      "title": "Winfried Kaiser honored with the SPIE Frits Zernike Award for Microlithography",
+      "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/winfried-kaiser-honored-with-the-spie-frits-zernike-award-for-microlithography.html"
+    }
+  ],
+  "links": [
+    218,
+    219,
+    221
+  ],
+  "metric": "2017 年 ASML 持股 24.9%",
+  "cast": [
+    {
+      "slug": "peter-kurz",
+      "kind": "*",
+      "role": "长期负责 EUV 及高数值孔径光学系统开发和产品化，代表蔡司团队获得德国未来奖。"
+    },
+    {
+      "slug": "winfried-kaiser",
+      "kind": "+",
+      "role": "光刻光学工程研究人员，参与高数值孔径 EUV 光学系统的早期方案和论文。"
+    },
+    {
+      "slug": "martin-van-den-brink",
+      "kind": "?",
+      "role": "作为设备集成方 ASML 的技术负责人，长期参与新一代光刻平台协作。"
+    }
+  ],
+  "events": [
+    {
+      "date": "1983",
+      "text": "蔡司向飞利浦的光刻项目交付早期投影和照明光学设备，合作延续到后来的 ASML。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2001",
+      "text": "Carl Zeiss SMT 在德国成立，将半导体制造技术组织成专门业务。",
+      "refs": [
+        2,
+        3
+      ]
+    },
+    {
+      "date": "2012",
+      "text": "极紫外光学系统转入系列生产。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2017",
+      "text": "ASML 取得蔡司 SMT 控股公司 24.9% 股权，双方进一步绑定下一代光学研发。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2020",
+      "text": "蔡司、通快与弗劳恩霍夫团队凭 EUV 光刻技术共同获德国未来奖。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "ASML 开始交付高数值孔径系统，蔡司镜组为更高分辨率提供关键光学能力。",
+      "refs": [
+        8,
+        7
+      ]
+    },
+    {
+      "date": "2025年秋",
+      "text": "德国罗斯多夫研发基地扩建 300 平方米洁净室，为研发和验证增加空间。",
+      "refs": [
+        9
+      ]
+    },
+    {
+      "date": "2026.02",
+      "text": "公布新一代 AIMS EUV 3.0 系统的量产线应用，用与曝光设备相应的光源检查掩模上的缺陷是否影响成像。",
+      "refs": [
+        10
+      ]
+    },
+    {
+      "date": "2026.07",
+      "text": "韩国蔡司创新中心开幕，让光学设备团队能更靠近当地芯片制造商开展合作。",
+      "refs": [
+        9
+      ]
+    }
+  ]
+}

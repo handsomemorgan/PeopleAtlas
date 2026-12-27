@@ -1,0 +1,116 @@
+{
+  "id": 134,
+  "name": "Arc Institute",
+  "zh": "弧光研究所",
+  "other": [],
+  "hub": "orbit",
+  "city": "帕洛阿尔托",
+  "field": "科学资助",
+  "state": "运营",
+  "until": "",
+  "dead": false,
+  "changed": false,
+  "title": "让科学家有几年时间研究同一个问题",
+  "story": "两位生命科学研究者与 Stripe 创始人共同设计长期经费机制，支持研究人员减少反复申请短期项目的时间。Arc 还把技术人员和计算资源集中起来，与周围大学共同支持基础研究。大型跨机构论文让外界能检视这种组织方式的成果。",
+  "refs": [
+    {
+      "title": "About | Arc Institute",
+      "url": "https://arcinstitute.org/about"
+    },
+    {
+      "title": "Introducing Arc Institute | Arc Institute",
+      "url": "https://arcinstitute.org/news/introducing-arc-institute"
+    },
+    {
+      "title": "Evo 2: One Year Later | Arc Institute",
+      "url": "https://arcinstitute.org/news/evo-2-one-year-later"
+    },
+    {
+      "title": "Arc Institute Announces New Cohort of Investigators to Accelerate Biomedical Research | Arc…",
+      "url": "https://arcinstitute.org/news/faculty-announcement-2024"
+    },
+    {
+      "title": "About · Patrick Collison",
+      "url": "https://patrickcollison.com/about"
+    },
+    {
+      "title": "Our progress, one year in | Arc Institute",
+      "url": "https://arcinstitute.org/news/our-progress-one-year-in"
+    },
+    {
+      "title": "Virtual Cell Challenge 2026: Winners and Wrap-Up | Arc Institute",
+      "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up"
+    }
+  ],
+  "links": [
+    71,
+    9,
+    99,
+    139
+  ],
+  "metric": "2021 年 · 与湾区三所大学共同启动",
+  "cast": [
+    {
+      "slug": "silvana-konermann",
+      "kind": "*",
+      "role": "共同创办研究所，推动核心研究人员的长期资助和科研组织设计。"
+    },
+    {
+      "slug": "patrick-hsu",
+      "kind": "*",
+      "role": "联合创始人，组织跨学科生物医学与机器学习研究。"
+    },
+    {
+      "slug": "patrick-collison",
+      "kind": "?",
+      "role": "联合发起人及资助者，参与长期经费和科研机构治理机制设计。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2021.12",
+      "text": "宣布成立，与斯坦福大学、加州大学伯克利分校和旧金山分校合作。",
+      "refs": [
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2022年夏",
+      "text": "首批实验室向研究人员开放。核心研究人员可获得跨多年的稳定经费，减少逐项筹资的时间。",
+      "refs": [
+        2,
+        6
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "迁入斯坦福研究园的长期办公和实验空间，规划容纳约 400 名人员。",
+      "refs": [
+        6
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "与合作机构共同发布 Evo 2 研究，展示生物学与计算团队的合作成果。",
+      "refs": [
+        3,
+        4
+      ]
+    },
+    {
+      "date": "2026.03",
+      "text": "公开项目一周年回顾，讨论外部研究者的采用与后续研究。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026.11",
+      "text": "第二届虚拟细胞挑战赛公布结果。1,469 支队伍曾提交验证结果，805 支队伍参加最终评选，Illumina 的 BioInsight AI Lab 夺得第一。",
+      "refs": [
+        7
+      ]
+    }
+  ]
+}

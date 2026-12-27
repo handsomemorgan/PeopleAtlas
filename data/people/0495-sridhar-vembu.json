@@ -1,0 +1,114 @@
+{
+  "slug": "sridhar-vembu",
+  "name": "Sridhar Vembu",
+  "zh": "斯里达尔·文布",
+  "role": "联合创始人，长期坚持独立经营和内部研发，2025 年把 CEO 职责交给戴维。",
+  "org": "Zoho",
+  "orgZh": "卓豪",
+  "field": "企业云软件",
+  "hub": "金奈",
+  "summary": "文布离开高通后，帮助在印度写软件的兄弟和在美国做网络管理程序的托马斯建立合作。他亲自去展会卖软件，再把销售收入投入研发。Zoho 后来从网络管理工具扩展到在线办公、客户管理和企业应用套件。",
+  "oids": [
+    238
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Dr Sridhar Vembu - Anant National University",
+      "url": "https://www.anu.edu.in/faculty/dr-sridhar-vembu/"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Zoho | About Us",
+      "url": "https://www.zoho.com/aboutus.html"
+    },
+    {
+      "title": "AdventNet Inc is now ZOHO Corporation - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/adventnet-inc-is-now-zoho-corporation.html"
+    },
+    {
+      "title": "ABOUT ZOHO CORPORATION",
+      "url": "https://www.zoho.com/sites/zweb/images/analytics/tec-product-review-zoho-analytics-6.0-release.pdf#page=14"
+    },
+    {
+      "title": "25 years of Zoho - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/25-years-of-zoho.html"
+    },
+    {
+      "title": "Zoho Turns Two - Zoho Blog",
+      "url": "https://www.zoho.com/blog/general/zoho-turns-two.html"
+    },
+    {
+      "title": "Introducing Zoho One - Zoho Blog",
+      "url": "https://www.zoho.com/blog/index.php/pinned/introducing-zoho-one.html"
+    },
+    {
+      "title": "The Freshdesk Story: Where and How it All Started | The Works | Freshworks",
+      "url": "https://www.freshworks.com/theworks/company-news/the-freshdesk-story/"
+    },
+    {
+      "title": "Shan Krishnasamy",
+      "url": "https://yourstory.com/people/shan-krishnasamy"
+    },
+    {
+      "title": "Zoho Buzz | Newsletter",
+      "url": "https://www.zoho.com/newsletter.html"
+    }
+  ],
+  "timeline": [
+    [
+      "1996",
+      "帮助金奈与美国两支创业团队建立合作。"
+    ],
+    [
+      "1997",
+      "开始在美国负责销售和业务拓展。"
+    ],
+    [
+      "2000",
+      "出任 CEO。"
+    ],
+    [
+      "2005",
+      "推动 Zoho 品牌的云端应用。"
+    ],
+    [
+      "2009",
+      "AdventNet 更名为 Zoho Corporation。"
+    ],
+    [
+      "2025",
+      "把 CEO 职责交给戴维，转向人工智能等长期研发工作。"
+    ]
+  ],
+  "works": [
+    [
+      "自主研发",
+      "通过经营收入支持多条产品线的开发。"
+    ],
+    [
+      "人才培养",
+      "倡导在印度乡村建设研发团队，让工程师留在当地工作。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "2021 · 创始人自述",
+      "title": "25 years of Zoho",
+      "desc": "文布讲述金奈和新泽西两支小团队怎样汇合，第一批美国客户从何而来。",
+      "url": "https://cdn.zoho.com/blog/general/25-years-of-zoho.html",
+      "together": [
+        "shailesh-kumar-davey",
+        "tony-thomas"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "印度理工学院马德拉斯分校电气工程专业，普林斯顿大学硕士和博士。",
+  "headline": "Zoho 联合创始人、首席科学家",
+  "direct": 4
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "bernard-rothlein",
+  "name": "Bernard Rothlein",
+  "zh": "伯纳德·罗斯林",
+  "role": "创始工程师之一，组织最早的半导体创业团队。",
+  "org": "National Semiconductor",
+  "orgZh": "国家半导体",
+  "field": "半导体",
+  "hub": "圣克拉拉",
+  "summary": "罗斯林和七位工程师离开 Sperry Rand 的半导体部门，在美国东海岸创建国家半导体。原雇主提起并赢得诉讼，公司随后又遇到资金困难。投资者接手后引进仙童管理团队，公司的主要发展地点和经营方式都发生了改变。",
+  "oids": [
+    136
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Companies | The Silicon Engine | Computer History Museum",
+      "url": "https://www.computerhistory.org/siliconengine/companies/"
+    },
+    {
+      "title": "Fairchildren - CHM",
+      "url": "https://computerhistory.org/fairchildren/"
+    },
+    {
+      "title": "National Semiconductor Corp | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/national-semiconductor-corp"
+    },
+    {
+      "title": "Texas Instruments completes acquisition of National Semiconductor | TI.com",
+      "url": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2011/2011-09-23-texas-instruments-completes-acquisition-of-national-semiconductor"
+    },
+    {
+      "title": "Item 2.01 Completion of Acquisition or Disposition of Assets",
+      "url": "https://investor.ti.com/static-files/dbca2f70-a4c6-4c2c-b707-ef26beb3f0c8#page=2"
+    },
+    {
+      "title": "红杉纪念创始人",
+      "url": "https://sequoiacap.com/article/remembering-don-valentine"
+    },
+    {
+      "title": "计算机历史博物馆人物档案",
+      "url": "https://computerhistory.org/profile/donald-t-valentine/"
+    },
+    {
+      "title": "Industry veteran Charlie Sporck dies ...",
+      "url": "https://www.eenewseurope.com/en/industry-veteran-charlie-sporck-dies/"
+    },
+    {
+      "title": "仙童半导体 · 管理层收购与独立运营",
+      "url": "https://www.sec.gov/Archives/edgar/data/1036960/000129993305001614/exhibit2.htm"
+    },
+    {
+      "title": "National Semi Quits the Field | WIRED",
+      "url": "https://www.wired.com/1999/05/national-semi-quits-the-field/"
+    },
+    {
+      "title": "国家半导体 · 2001 年报与退出通用处理器业务",
+      "url": "https://www.sec.gov/Archives/edgar/data/70530/000007053001500005/form10k_080101.txt"
+    },
+    {
+      "title": "National Semiconductor",
+      "url": "https://en.wikipedia.org/wiki/National_Semiconductor"
+    }
+  ],
+  "timeline": [
+    [
+      "1959以前",
+      "在 Sperry Rand 半导体部门任职。"
+    ],
+    [
+      "1959",
+      "与七位工程师在康涅狄格州丹伯里创办国家半导体。"
+    ],
+    [
+      "此后",
+      "公司经历诉讼和财务危机，控制权转入投资者手中。"
+    ],
+    [
+      "1967",
+      "新股东请斯波克等人加入，经营重心逐渐转向加州。"
+    ]
+  ],
+  "works": [
+    [
+      "早期制造",
+      "创办生产半导体器件的工程团队，奠定国家半导体最初的制造业务。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "行业史 · 计算机历史博物馆",
+      "title": "Fairchildren",
+      "desc": "半导体公司之间的人员迁移，包括国家半导体的创办和后续管理变化。",
+      "url": "https://computerhistory.org/fairchildren/",
+      "together": [
+        "charlie-sporck"
+      ]
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "headline": "国家半导体创始工程师",
+  "direct": 3,
+  "deceased": true
+}

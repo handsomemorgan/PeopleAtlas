@@ -1,0 +1,143 @@
+{
+  "slug": "eric-xu-yong",
+  "name": "Eric Xu Yong",
+  "zh": "徐勇",
+  "role": "联合创始人，早期负责商务拓展和经营，协助把中文搜索技术推向门户客户。",
+  "org": "Baidu",
+  "orgZh": "百度",
+  "field": "搜索与人工智能",
+  "hub": "北京",
+  "summary": "徐勇先在中美两地从事生物学研究，在参与拍摄《走进硅谷》时接触了一批技术创业者。与李彦宏共同创业后，他主要负责商业方向和经营，推动团队把中文检索技术提供给门户网站，后来转到创业投资领域。",
+  "oids": [
+    155
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "北京大学生命科学学院",
+      "url": "https://www.bio.pku.edu.cn/homes/Index/news_cont/252/18374.html"
+    },
+    {
+      "title": "亿方科信投资顾问有限公司[Yifang Ventures] - 关于亿方 > 亿方投资创始人简介",
+      "url": "https://www.yifangventures.com/CN/CN_AboutYifang-1Founder.html"
+    },
+    {
+      "title": "北京“十大杰出青年”之李彦宏：创业“百度”-北京大学新闻网",
+      "url": "https://news.pku.edu.cn/info/3021/789831.htm"
+    },
+    {
+      "title": "Robin Li | Management | Baidu Inc",
+      "url": "https://ir.baidu.com/management/robin-li"
+    },
+    {
+      "title": "维基百科 · 李彦宏生平及参考文献",
+      "url": "https://en.wikipedia.org/wiki/Robin_Li"
+    },
+    {
+      "title": "Form 20-F for Baidu INC filed 03/17/2026",
+      "url": "https://ir.baidu.com/static-files/f655f8c4-bfaa-41c5-872c-005087bce94f#page=88"
+    },
+    {
+      "title": "Deep Speech 2: End-to-End Speech Recognition in English and Mandarin",
+      "url": "https://arxiv.org/abs/1512.02595"
+    },
+    {
+      "title": "百度正式发布大语言模型“文心一言” 李彦宏：将影响到每一家企业 | 封面天天见|百度|文心|李彦宏_新浪科技_新浪网",
+      "url": "https://finance.sina.com.cn/tech/roll/2023-03-16/doc-imymaccv4488579.shtml"
+    },
+    {
+      "title": "Baidu Announces Fourth Quarter and Fiscal Year 2025 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-fourth-quarter-and-fiscal-year-2025-results"
+    },
+    {
+      "title": "Andrew Ng - Official Website",
+      "url": "https://www.andrewng.org/"
+    },
+    {
+      "title": "许冉 | Board Member | JD.Com, Inc.",
+      "url": "https://ir.jd.com/zh-hans/node/10591"
+    },
+    {
+      "title": "梅花创投 Plum Ventures",
+      "url": "https://www.plumventures.cn/"
+    },
+    {
+      "title": "DIRECTORS AND SENIOR MANAGEMENT",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2020/0417/2020041700013.pdf#page=43"
+    },
+    {
+      "title": "美團 2025 年度報告 38",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400180_c.pdf#page=39"
+    },
+    {
+      "title": "Baidu.com, Inc. Announces Initial Public Offering | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baiducom-inc-announces-initial-public-offering"
+    },
+    {
+      "title": "Baidu Opens Silicon Valley Lab, Appoints Andrew Ng as Head of Baidu Research | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-opens-silicon-valley-lab-appoints-andrew-ng-head-baidu/"
+    },
+    {
+      "title": "Intelligent Driving System - Baidu Intelligent Driving Solutions and Automotive Intelligent…",
+      "url": "https://www.apollo.auto/en"
+    },
+    {
+      "title": "百度 · Apollo 平台的起源与自动驾驶业务",
+      "url": "https://ir.baidu.com/static-files/dcf894ad-80d3-46df-b52f-76d4d61f7e37#page=8"
+    },
+    {
+      "title": "Baidu Announces Third Quarter 2026 Results | Baidu Inc",
+      "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-third-quarter-2026-results/"
+    }
+  ],
+  "timeline": [
+    [
+      "1982—1989",
+      "在北京大学生物系学习。"
+    ],
+    [
+      "1993",
+      "在美国取得博士学位。"
+    ],
+    [
+      "1994—1996",
+      "在加州大学伯克利分校做博士后研究。"
+    ],
+    [
+      "1998—1999",
+      "作为制片人之一参与制作《走进硅谷》。"
+    ],
+    [
+      "2000",
+      "与李彦宏共同创立百度，曾任执行副总裁、首席策略官。"
+    ],
+    [
+      "此后",
+      "参与亿方科信等投资事业。"
+    ]
+  ],
+  "works": [
+    [
+      "纪录片",
+      "组织走访硅谷，记录高技术企业的创立和成长。"
+    ],
+    [
+      "搜索商业化",
+      "负责创业早期的商务及战略工作，参与开拓中文门户客户。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "母校讲座 · 北京大学",
+      "title": "徐勇谈创业精神和企业文化",
+      "desc": "从百度创办人的视角讲团队和企业成长问题。",
+      "url": "https://www.bio.pku.edu.cn/homes/Index/news_cont/252/18374.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "北京大学生物学学士、硕士，得克萨斯农工大学生物学博士。",
+  "headline": "百度联合创始人、早期投资人",
+  "direct": 3
+}

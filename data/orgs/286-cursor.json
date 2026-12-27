@@ -1,0 +1,129 @@
+{
+  "id": 286,
+  "name": "Cursor",
+  "zh": "Cursor · Anysphere",
+  "other": [],
+  "hub": "valley",
+  "city": "旧金山",
+  "field": "AI 编程",
+  "state": "并入",
+  "until": "2026",
+  "dead": false,
+  "changed": true,
+  "title": "代码编辑器为什么会卖给一家火箭公司",
+  "story": "Cursor 从开发者编辑文件的现场切入，能利用当前项目、选区与修改记录来提出建议。功能从补全一行发展到协同修改多个文件后，团队开始自行训练模型，算力成为重要限制。与 SpaceX 的合作首先针对训练资源，随后发展成收购。",
+  "refs": [
+    {
+      "title": "Anysphere raises $8M from OpenAI to build an AI-powered IDE | TechCrunch",
+      "url": "https://techcrunch.com/2023/10/11/anysphere-raises-8m-from-openai-to-build-an-ai-powered-ide/"
+    },
+    {
+      "title": "SpaceX’s $60B Cursor Deal Mints Four Young A.I. Multibillionaires | Observer",
+      "url": "https://observer.com/2026/06/spacex-cursor-acquisition-makes-founders-young-billionaires/"
+    },
+    {
+      "title": "Past, Present, and Future · Cursor",
+      "url": "https://cursor.com/blog/series-d"
+    },
+    {
+      "title": "Introducing Cursor 2.0 and Composer · Cursor",
+      "url": "https://cursor.com/blog/2-0"
+    },
+    {
+      "title": "Cursor partners with SpaceX on model training · Cursor",
+      "url": "https://cursor.com/blog/spacex-model-training"
+    },
+    {
+      "title": "SpaceX · 2026 年 8 月 14 日与 Anysphere 合并",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026056945/spcx-20260814.htm"
+    },
+    {
+      "title": "Aman Sanger & Sualeh Asif | Gold House",
+      "url": "https://goldhouse.org/people/aman-sanger-sualeh-asif/"
+    },
+    {
+      "title": "Four cofounders of popular AI coding tool Cursor are now billionaires",
+      "url": "https://www.forbes.com.au/news/innovation/four-cofounders-of-popular-ai-coding-tool-cursor-are-now-billionaires/"
+    },
+    {
+      "title": "Cursor Co-Founder Departs — The Information",
+      "url": "https://www.theinformation.com/briefings/cursor-co-founder-departs"
+    }
+  ],
+  "links": [
+    160,
+    163,
+    341,
+    14,
+    51,
+    103
+  ],
+  "metric": "2026 年 8 月合并隐含股权价值 600 亿美元",
+  "cast": [
+    {
+      "slug": "michael-truell",
+      "kind": "*",
+      "role": "联合创始人兼 CEO，主导从编辑器补全走向自主编程模型和多任务工作流。"
+    },
+    {
+      "slug": "sualeh-asif",
+      "kind": "*",
+      "role": "联合创始人，参与确定编程辅助的交互方式和产品工程方向。"
+    },
+    {
+      "slug": "aman-sanger",
+      "kind": "+",
+      "role": "联合创始人，负责产品战略、分发与开发者社区拓展。"
+    },
+    {
+      "slug": "arvid-lunnemark",
+      "kind": "^",
+      "role": "联合创始人，参与早期编辑器开发，2025 年离开另行创业。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2022",
+      "text": "四名麻省理工学院同学创办 Anysphere，开发 AI 编程工具。",
+      "refs": [
+        1,
+        8
+      ]
+    },
+    {
+      "date": "2023",
+      "text": "推出 Cursor 编辑器，获得包括 OpenAI 创业基金在内的早期资金支持。",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "date": "2025",
+      "text": "发布编程模型 Composer 和支持并行任务的 Cursor 2.0 界面。",
+      "refs": [
+        4
+      ]
+    },
+    {
+      "date": "2025年11月",
+      "text": "公司披露年化收入超过 10 亿美元。",
+      "refs": [
+        3
+      ]
+    },
+    {
+      "date": "2026年4月",
+      "text": "宣布与 SpaceX 合作，加快训练模型。",
+      "refs": [
+        5
+      ]
+    },
+    {
+      "date": "2026年8月",
+      "text": "SpaceX 披露合并于 8 月 14 日生效，Cursor 隐含股权价值为 600 亿美元，原产品继续运行。",
+      "refs": [
+        6
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "masaru-ibuka",
+  "name": "Masaru Ibuka",
+  "zh": "井深大",
+  "role": "联合创始人，负责技术与产品构想，希望在旅途中听立体声音乐的需求推动了随身听的诞生。",
+  "org": "Sony",
+  "orgZh": "索尼",
+  "field": "电子与内容",
+  "hub": "东京",
+  "summary": "井深大从影像录音技术起步，创办东京通信工业时亲自写下公司的设立宗旨。团队先研制磁带与录音机，随后把晶体管用到收音机和电视。便携音频产品后来又改变了人们在旅途中听音乐的方式。",
+  "oids": [
+    247
+  ],
+  "other": [],
+  "sources": [
+    {
+      "title": "Masaru Ibuka - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199801/ibuka-e.html"
+    },
+    {
+      "title": "SHMJ | Masaru Ibuka",
+      "url": "https://www.shmj.or.jp/english/pioneers/pnr06.html"
+    },
+    {
+      "title": "設立趣意書 | ソニーグループポータル",
+      "url": "https://www.sony.com/ja/SonyInfo/CorporateInfo/History/prospectus.html"
+    },
+    {
+      "title": "The Founding Prospectus - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/prospectus.html"
+    },
+    {
+      "title": "Sony Celebrates Walkman® 20th Anniversary - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/199907/99-059/"
+    },
+    {
+      "title": "Corporate History - Sony Global - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/company/"
+    },
+    {
+      "title": "Volume 2 Chapter 9 The PlayStation - 80th Anniversary - Sony Group History - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/SonyHistory/2-09.html"
+    },
+    {
+      "title": "SCEI and Sony announce Executive Management Transition<br>at Sony Computer Entertainment Inc…",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/200704/07-0426E/"
+    },
+    {
+      "title": "Changes to Sony Group's Management Structure - Sony Group Portal",
+      "url": "https://www.sony.com/en/SonyInfo/News/Press/202501/25-005E/"
+    },
+    {
+      "title": "（英）年譜 - 盛田昭夫 公式サイト-Akio Morita Official Website",
+      "url": "https://akiomorita.com/en/chronology/"
+    },
+    {
+      "title": "索尼与 TCL 签署家庭娱乐业务合作协议（2026 年 3 月）",
+      "url": "https://www.sony.com/en/SonyInfo/IR/news/20260331_E.pdf#page=1"
+    }
+  ],
+  "timeline": [
+    [
+      "1933",
+      "从早稻田大学毕业，进入从事电影录音与处理的企业。"
+    ],
+    [
+      "1946",
+      "起草设立宗旨，与盛田昭夫等人创办东京通信工业。"
+    ],
+    [
+      "1949",
+      "团队开发磁性录音带。"
+    ],
+    [
+      "1950",
+      "推出录音机。"
+    ],
+    [
+      "1955",
+      "推出日本国产晶体管收音机。"
+    ],
+    [
+      "1979",
+      "参与促成 Walkman 便携立体声产品的诞生。"
+    ],
+    [
+      "1997",
+      "逝世。"
+    ]
+  ],
+  "works": [
+    [
+      "创办宗旨",
+      "在创办文件里说明为何要给工程师创造能发挥能力的工作环境。"
+    ],
+    [
+      "便携音频",
+      "从磁带记录、晶体管小型化到个人立体声设备，关注产品如何改变使用场景。"
+    ]
+  ],
+  "reading": [
+    {
+      "type": "1946 · 创办文件",
+      "title": "The Founding Prospectus",
+      "desc": "井深大为东京通信工业起草的设立宗旨，记录创办团队希望建立怎样的工程组织。",
+      "url": "https://www.sony.com/en/SonyInfo/CorporateInfo/History/prospectus.html",
+      "together": []
+    }
+  ],
+  "full": false,
+  "enriched": true,
+  "education": "早稻田大学理工学部，1933 年毕业。",
+  "headline": "索尼联合创始人、工程师",
+  "direct": 5,
+  "deceased": true,
+  "credit": {
+    "url": "https://commons.wikimedia.org/wiki/File:Ibuka_Masaru.jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "by": "財界研究社、撮影者不明"
+  },
+  "pic": "portraits/masaru-ibuka.jpg"
+}
